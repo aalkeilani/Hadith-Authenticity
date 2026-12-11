@@ -1,0 +1,292 @@
+// Hadith Explorer — browser-only build. Loads the JSON produced by
+// explorer/export_static.py and answers every query client-side.
+{
+const $app = document.getElementById("app");
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const pct = (x) => (x == null ? "—" : (100 * x).toFixed(1) + "%");
+const num = (x, d = 2) => (x == null ? "—" : Number(x).toFixed(d));
+const AR_DIG = "٠١٢٣٤٥٦٧٨٩";
+const toAscii = (s) => String(s ?? "").replace(/[٠-٩]/g, (d) => AR_DIG.indexOf(d)).trim();
+// Arabic normalisation for search: drop harakat/tatweel, unify alef, ya, ta marbuta.
+const norm = (s) => String(s ?? "").replace(/[ً-ٰٟۖ-ۭـ]/g, "")
+  .replace(/[إأآٱ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه").replace(/ؤ/g, "و").replace(/ئ/g, "ي");
+
+const D = { meta: null, books: [], units: {}, texts: {}, nar: null, verdicts: null, teachers: null, students: null, byNum: {}, sorted: {}, inv: null, bnCount: null };
+const slug = (b) => b.replace(/_/g, "-");
+const unslug = (s) => s.replace(/-/g, "_");
+
+async function getJSON(name, onBytes) {
+  const r = await fetch("data/" + name);
+  if (!r.ok) throw new Error(name + " " + r.status);
+  const reader = r.body.getReader(); const chunks = []; let n = 0;
+  for (;;) { const { done, value } = await reader.read(); if (done) break; chunks.push(value); n += value.length; onBytes && onBytes(value.length); }
+  const buf = new Uint8Array(n); let o = 0; for (const c of chunks) { buf.set(c, o); o += c.length; }
+  return JSON.parse(new TextDecoder().decode(buf));
+}
+
+async function boot() {
+  const bar = document.getElementById("bar"), pt = document.getElementById("ptext");
+  let got = 0; const approx = 9.3e6;
+  const tick = (n) => { got += n; bar.style.width = Math.min(100, (100 * got) / approx) + "%"; pt.textContent = (got / 1e6).toFixed(1) + " MB received"; };
+  const m = await getJSON("meta.json", tick);
+  D.meta = m.meta; D.books = m.books;
+  const [nar, edges, ...units] = await Promise.all([getJSON("narrators.json", tick), getJSON("edges.json", tick),
+    ...D.books.map((b) => getJSON(`units_${b.book}.json`, tick))]);
+  D.nar = nar;
+  D.books.forEach((b, i) => {
+    const rows = units[i]; D.units[b.book] = rows;
+    const idx = {}; rows.forEach((r, p) => { const k = toAscii(r[0]); (idx[k] = idx[k] || []).push(p); });
+    D.byNum[b.book] = idx;
+    D.sorted[b.book] = rows.map((r) => r[1]).filter((f) => f != null).sort((a, b) => a - b);
+  });
+  D.teachers = new Map(); D.students = new Map();
+  const f = edges.flat;
+  for (let i = 0; i < f.length; i += 3) {
+    const s = f[i], t = f[i + 1], p = edges.provs[f[i + 2]];
+    if (!D.teachers.has(s)) D.teachers.set(s, []); D.teachers.get(s).push([t, p]);
+    if (!D.students.has(t)) D.students.set(t, []); D.students.get(t).push([s, p]);
+  }
+  document.getElementById("foot").textContent = `${Number(D.meta.narrators).toLocaleString()} narrators · ${D.books.reduce((a, b) => a + b.units, 0).toLocaleString()} units · read-only presentation of the frozen canonical stack`;
+  window.addEventListener("hashchange", route);
+  route();
+}
+
+// ---------------------------------------------------------- data access
+function shortName(h) { h = h || ""; if (h.slice(0, 40).includes(":")) h = h.split(":").slice(1).join(":"); return h.replace(/^[\s\-،.]+|[\s\-،.]+$/g, "").slice(0, 90); }
+function narrator(uid) {
+  const r = D.nar[uid]; if (!r) return null;
+  return { uid, header: r[0], name: shortName(r[0]), death: r[1], is_sahabi: r[2], hon_mean: r[3], hon_sd: r[4], mem_mean: r[5], mem_sd: r[6], n_obs: r[7], taqrib_grade: r[8], post_key_ambiguous: r[9], n_units: r[10], synthesis: uid > 9830 };
+}
+function unit(book, pos) {
+  const r = D.units[book][pos]; if (!r) return null;
+  const u = { book, pos, num: r[0], fused: r[1], best_single: r[2], bottleneck: r[3], n_chains: r[4], n_used: r[5], chains: r[6], balagha: r[7], score_core: r[8], hops: r[9], s05: r[10], s95: r[11], size: D.units[book].length };
+  if (u.fused != null) { const s = D.sorted[book]; let lo = 0, hi = s.length; while (lo < hi) { const m = (lo + hi) >> 1; if (s[m] < u.fused) lo = m + 1; else hi = m; } u.percentile = (100 * lo / s.length).toFixed(1); }
+  return u;
+}
+async function texts(book) {
+  if (!D.texts[book]) D.texts[book] = await getJSON(`texts_${book}.json`);
+  return D.texts[book];
+}
+async function verdicts(uid) { if (!D.verdicts) D.verdicts = await getJSON("verdicts.json"); return D.verdicts[uid] || []; }
+function inverted() {
+  if (D.inv) return D.inv;
+  D.inv = new Map(); D.bnCount = new Map();
+  for (const b of D.books) D.units[b.book].forEach((r, p) => {
+    const seen = new Set();
+    for (const ch of r[6]) for (const x of ch) if (x != null && !seen.has(x)) { seen.add(x); if (!D.inv.has(x)) D.inv.set(x, []); D.inv.get(x).push([b.book, p]); }
+    if (r[3] != null) D.bnCount.set(r[3], (D.bnCount.get(r[3]) || 0) + 1);
+  });
+  return D.inv;
+}
+const bookName = (b) => (D.books.find((x) => x.book === b) || {}).name_en || b;
+
+// ---------------------------------------------------------- render bits
+function latentBar(mean, sd) {
+  if (mean == null) return '<span class="badge warn">no posterior</span>';
+  const w = Math.max(2, Math.min(100, ((mean + 3) / 6) * 100));
+  return `<span class="mini" title="mean ${num(mean)} ± ${num(sd)}"><i style="width:${w}%"></i></span> ${num(mean)}<span class="muted">±${num(sd)}</span>`;
+}
+function badges(n) {
+  if (!n) return "";
+  let b = "";
+  if (n.is_sahabi) b += '<span class="badge">Companion</span>';
+  if (n.synthesis) b += '<span class="badge warn" title="Row synthesised from Taqrib cross-references (uid > 9830): thinner evidence">synthesis row</span>';
+  if (n.post_key_ambiguous) b += '<span class="badge bad" title="Posterior key entry|header[:20] collides across rows">ambiguous posterior key</span>';
+  if (n.mem_mean == null && !n.is_sahabi) b += '<span class="badge warn">unfitted</span>';
+  return b;
+}
+function scoreBar(u) {
+  if (u.fused == null) return '<p class="muted">This unit has no fused score: its chain could not be fully bound, or it is not an isnad unit.</p>';
+  const band = u.s05 != null ? `<div class="band" style="left:${100 * u.s05}%;width:${100 * (u.s95 - u.s05)}%" title="90% Monte-Carlo interval"></div>` : "";
+  return `<div class="scorebar">${band}<div class="pin" style="left:calc(${100 * u.fused}% - 2px)"></div><div class="lbl" style="left:${100 * u.fused}%">${pct(u.fused)}</div></div>`;
+}
+function chainHtml(chain, bn) {
+  return `<div class="chain">${chain.map((x) => {
+    if (x == null) return '<div class="node unbound"><div class="nm">?</div><div class="meta">unbound link: name not resolved to a narrator</div></div>';
+    const n = narrator(x), isBn = x === bn;
+    return `<a class="node ${isBn ? "bn" : ""}" href="#narrator-${x}" style="text-decoration:none;color:inherit">
+      <div class="nm ar" dir="rtl">${esc(n.name)}</div>
+      <div class="meta">${isBn ? "<b style='color:var(--low)'>weakest link</b><br>" : ""}memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>${n.death ? "d. " + esc(n.death) + " AH " : ""}${badges(n)}</div></a>`;
+  }).join('<span class="arrow">←</span>')}</div>`;
+}
+const bookOptions = (sel, all) => (all ? `<option value="">${all}</option>` : "") + D.books.map((b) => `<option value="${b.book}" ${b.book === sel ? "selected" : ""}>${esc(b.name_en)}</option>`).join("");
+
+// ---------------------------------------------------------- views
+function viewOverview() {
+  const total = D.books.reduce((a, b) => a + (b.units || 0), 0), scored = D.books.reduce((a, b) => a + (b.scored_units || 0), 0);
+  $app.innerHTML = `<h2>Eleven books, one probabilistic lens</h2>
+  <div class="grid">
+    <div class="card"><div class="muted">Units indexed</div><div class="kpi">${total.toLocaleString()}</div></div>
+    <div class="card"><div class="muted">Units with a chain score</div><div class="kpi">${scored.toLocaleString()}</div></div>
+    <div class="card"><div class="muted">Narrators (Tahdhib backbone + syntheses)</div><div class="kpi">${Number(D.meta.narrators).toLocaleString()}</div></div>
+    <div class="card"><div class="muted">Narrators with fitted posteriors</div><div class="kpi">${Number(D.meta.posteriors_attached).toLocaleString()}</div></div>
+  </div>
+  <h3>Per book: distribution of chain scores (0 to 1)</h3>
+  <div class="grid">${D.books.map((b) => { const mx = Math.max(1, ...b.hist);
+    return `<div class="card"><h4 class="ar">${esc(b.name_ar)}</h4><div class="muted">${esc(b.name_en)}</div>
+      <div>median <b>${pct(b.p50)}</b> · p10 ${pct(b.p10)} · p90 ${pct(b.p90)}</div>
+      <div class="muted">${(b.scored_units || 0).toLocaleString()} / ${(b.units || 0).toLocaleString()} scored</div>
+      <div class="hist">${b.hist.map((v) => `<div style="height:${(100 * v) / mx}%" title="${v}"></div>`).join("")}</div>
+      <div class="hist-axis"><span>0</span><span>0.5</span><span>1</span></div>
+      <div style="margin-top:.4rem"><a href="#hadith-${slug(b.book)}-p0">open first hadith</a> · <a href="#weak-${slug(b.book)}">weakest links</a></div></div>`; }).join("")}</div>
+  <p class="muted">Canonical stack: ${esc(D.meta.canonical_stack)}</p>`;
+}
+
+async function viewHadith(book, key) {
+  book = book && D.units[book] ? book : "bukhari"; key = key || "p0";
+  let pos, matches = [];
+  if (/^p\d+$/.test(key)) pos = +key.slice(1);
+  else { matches = D.byNum[book][toAscii(key)] || []; pos = matches[0]; }
+  const u = pos == null ? null : unit(book, pos);
+  const form = `<div class="row"><select id="book">${bookOptions(book)}</select><input id="num" inputmode="numeric" value="${u && !/^p/.test(key) ? esc(key) : ""}" size="6" placeholder="number">
+    <button id="go">Show</button><button class="ghost" id="prev">‹ prev</button><button class="ghost" id="next">next ›</button></div>`;
+  if (!u) { $app.innerHTML = `<h2>Look up a hadith</h2>${form}<p class="muted">No unit numbered ${esc(key)} in ${esc(bookName(book))}. Numbering follows the printed edition; some numbers are absent.</p>`; bindHadith(book, null); return; }
+  const [section, body] = (await texts(book))[pos] || ["", ""];
+  const bn = u.bottleneck != null ? narrator(u.bottleneck) : null;
+  const dup = matches.length > 1 ? `<div class="card" style="margin:.8rem 0"><b>${matches.length} units carry the printed number ${esc(u.num)}</b> in this edition (numbering restarts per chapter). Showing position ${pos + 1}. Others: ${matches.map((m) => `<a href="#hadith-${slug(book)}-p${m}">#${m + 1}</a>`).join(" · ")}</div>` : "";
+  $app.innerHTML = `<h2>Look up a hadith</h2>${form}
+   <div class="muted" style="margin-top:.4rem">${esc(bookName(book))} · printed no. ${esc(u.num)} · position ${pos + 1} of ${u.size}</div>${dup}
+   <div class="two"><div>
+    <h3>Chain score: ${pct(u.fused)} ${u.percentile != null ? `<span class="muted" style="font-size:.85rem">(higher than ${u.percentile}% of this book)</span>` : ""}</h3>
+    ${scoreBar(u)}
+    <ul class="explain">
+     <li>${u.n_chains || 0} chain(s) found, ${u.n_used || 0} used in the fusion${u.n_used > 1 ? ". Corroboration across routes lifted the score from the best single route (" + pct(u.best_single) + ")" : ""}.</li>
+     ${u.s05 != null ? `<li>90% interval from narrator-parameter uncertainty: ${pct(u.s05)} – ${pct(u.s95)}.</li>` : "<li class='muted'>No Monte-Carlo interval for this unit yet (Item G covers a stratified sample of 7,235 units).</li>"}
+     ${u.score_core != null ? `<li>Tahdhib-core score (well-evidenced narrators only): ${pct(u.score_core)}${u.hops ? `, after trimming ${u.hops} post-horizon hop(s)` : ""}.</li>` : ""}
+     ${bn ? `<li>Weakest link: <a href="#narrator-${bn.uid}" class="ar">${esc(bn.name)}</a>, the narrator whose reliability most limits this chain.</li>` : ""}
+     ${u.balagha ? "<li>Balagha: no connected chain stated.</li>" : ""}
+    </ul></div>
+    <div><h3>Text ${section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(section)}</span>` : ""}</h3>
+     <div class="text ar" dir="rtl">${esc(body || "(text not available for this unit)")}</div></div></div>
+   <h3>Isnad</h3>${u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to Companion (left)</div>${chainHtml(c, u.bottleneck)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
+  bindHadith(book, u);
+}
+function bindHadith(book, u) {
+  const go = (d) => {
+    const b = document.getElementById("book").value;
+    if (d && u && b === book) { location.hash = `hadith-${slug(b)}-p${Math.max(0, Math.min(u.size - 1, u.pos + d))}`; return; }
+    const v = document.getElementById("num").value.trim();
+    location.hash = `hadith-${slug(b)}-${v ? toAscii(v) : "p0"}`;
+  };
+  document.getElementById("go").onclick = () => go(0);
+  document.getElementById("prev").onclick = () => go(-1);
+  document.getElementById("next").onclick = () => go(1);
+  document.getElementById("book").onchange = () => { document.getElementById("num").value = ""; go(0); };
+  document.getElementById("num").onkeydown = (e) => e.key === "Enter" && go(0);
+}
+
+let lastNarratorQuery = "", lastTextQuery = "", lastTextBook = "bukhari";
+function viewNarrators() {
+  $app.innerHTML = `<h2>Narrators</h2><div class="row"><input id="q" size="30" dir="rtl" placeholder="اكتب اسمًا، مثل: الزهري" value="${esc(lastNarratorQuery)}"><button id="s">Search</button></div>
+    <p class="muted">Matches ignore harakat and alef/ya/ta-marbuta spelling differences.</p><div id="res" class="scroll"></div>`;
+  const run = () => {
+    const v = document.getElementById("q").value.trim(); lastNarratorQuery = v;
+    if (v.length < 2) return;
+    const q = norm(v); const res = [];
+    D.nar.forEach((r, uid) => { if (norm(r[0]).includes(q)) res.push(uid); });
+    res.sort((a, b) => D.nar[b][10] - D.nar[a][10]);
+    document.getElementById("res").innerHTML = `<p class="muted">${res.length} match(es)${res.length > 60 ? ", showing the 60 who appear in most chains" : ""}.</p><table><tr><th>Name</th><th>Died (AH)</th><th>In chains</th><th>memory</th><th>honesty</th></tr>
+      ${res.slice(0, 60).map((uid) => { const n = narrator(uid); return `<tr><td dir="rtl"><a class="ar" href="#narrator-${uid}">${esc(n.name)}</a></td><td>${esc(n.death ?? "—")}</td><td>${n.n_units}</td><td>${num(n.mem_mean)}</td><td>${num(n.hon_mean)}</td></tr>`; }).join("")}</table>`;
+  };
+  document.getElementById("s").onclick = run;
+  document.getElementById("q").onkeydown = (e) => e.key === "Enter" && run();
+  if (lastNarratorQuery) run();
+}
+
+async function viewNarrator(uid) {
+  const n = narrator(uid);
+  if (!n) { $app.innerHTML = `<p>No narrator ${esc(uid)}.</p>`; return; }
+  const inv = inverted();
+  const units = (inv.get(uid) || []).map(([b, p]) => ({ b, p, r: D.units[b][p] }));
+  units.sort((x, y) => (y.r[3] === uid) - (x.r[3] === uid) || (x.r[1] ?? 2) - (y.r[1] ?? 2));
+  const vs = await verdicts(uid);
+  const people = (xs) => xs && xs.length ? xs.slice(0, 200).map(([u]) => `<a class="ar" href="#narrator-${u}">${esc(narrator(u).name)}</a>`).join(" · ") : '<span class="muted">none in graph</span>';
+  const T = D.teachers.get(uid) || [], S = D.students.get(uid) || [];
+  $app.innerHTML = `<h2 class="ar" dir="rtl">${esc(n.name)}</h2>
+    <div class="muted ar" dir="rtl">${esc(n.header)}</div><div>${badges(n)}</div>
+    <div class="grid" style="margin-top:1rem">
+      <div class="card"><div class="muted">Memory (ḍabṭ) posterior</div><div>${latentBar(n.mem_mean, n.mem_sd)}</div></div>
+      <div class="card"><div class="muted">Honesty (ʿadāla) posterior</div><div>${latentBar(n.hon_mean, n.hon_sd)}</div></div>
+      <div class="card"><div class="muted">Critic observations</div><div class="kpi">${n.n_obs ?? 0}</div></div>
+      <div class="card"><div class="muted">Weakest link in</div><div class="kpi">${(D.bnCount.get(uid) || 0).toLocaleString()}</div><div class="muted">units</div></div>
+      <div class="card"><div class="muted">Death (AH)</div><div class="kpi">${esc(n.death ?? "—")}</div></div>
+      <div class="card"><div class="muted">Ibn Ḥajar's Taqrīb grade <span class="badge" title="Held-out benchmark: never used to fit the model">held out</span></div><div class="ar" dir="rtl">${esc(n.taqrib_grade ?? "—")}</div></div>
+    </div>
+    <h3>What the critics said (the verdicts the model was fitted on)</h3>
+    ${vs.length ? `<div class="scroll"><table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${vs.map((g) => `<tr><td dir="rtl" class="ar">${esc(g[0])}</td><td dir="rtl" class="ar">${esc(g[1].join("، "))}</td><td>${esc(g[2].join(", "))}</td><td>${esc(g[3])}${g[4] ? " / " + esc(g[4]) : ""}</td></tr>`).join("")}</table></div>`
+      : '<p class="muted">No extracted verdicts. This narrator\'s score rests on priors, which is why the uncertainty is wide.</p>'}
+    <div class="two"><div><h3>Teachers (${T.length})</h3><div dir="rtl">${people(T)}</div></div>
+    <div><h3>Students (${S.length})</h3><div dir="rtl">${people(S)}</div></div></div>
+    <h3>Hadiths whose chains include this narrator (${units.length.toLocaleString()})</h3>
+    <div class="scroll"><table><tr><th>Book</th><th>No.</th><th>Score</th><th></th></tr>${units.slice(0, 80).map((x) => `<tr><td>${esc(bookName(x.b))}</td><td><a href="#hadith-${slug(x.b)}-p${x.p}">${esc(x.r[0])}</a></td><td>${pct(x.r[1])}</td><td>${x.r[3] === uid ? '<span class="badge bad">weakest link</span>' : ""}</td></tr>`).join("")}</table></div>
+    ${units.length > 80 ? `<p class="muted">Showing 80: units where this narrator is the weakest link first, then lowest scores.</p>` : ""}`;
+}
+
+function viewWeak(book) {
+  inverted();
+  const agg = new Map();
+  for (const b of D.books) { if (book && b.book !== book) continue;
+    for (const r of D.units[b.book]) if (r[3] != null) { const a = agg.get(r[3]) || [0, 0]; a[0]++; a[1] += r[1] ?? 0; agg.set(r[3], a); } }
+  const top = [...agg.entries()].sort((a, b) => b[1][0] - a[1][0]).slice(0, 25);
+  $app.innerHTML = `<h2>Weakest links</h2>
+    <p class="muted">Narrators who most often limit a chain's score. Better biographical evidence about them would move the most scores. Several are well-regarded narrators near the collector, which is queued for audit as a possible structural effect.</p>
+    <div class="row"><select id="b">${bookOptions(book, "All eleven books")}</select></div>
+    <div class="scroll"><table><tr><th>Narrator</th><th>Units where weakest</th><th>Mean score of those units</th><th>memory</th><th>obs</th></tr>
+    ${top.map(([uid, [n, s]]) => { const x = narrator(uid); return `<tr><td dir="rtl"><a class="ar" href="#narrator-${uid}">${esc(x.name)}</a> ${badges(x)}</td><td>${n}</td><td>${pct(s / n)}</td><td>${num(x.mem_mean)}</td><td>${x.n_obs ?? 0}</td></tr>`; }).join("")}</table></div>`;
+  document.getElementById("b").onchange = (e) => (location.hash = e.target.value ? `weak-${slug(e.target.value)}` : "weak");
+}
+
+function viewText() {
+  $app.innerHTML = `<h2>Search the texts</h2><div class="row"><input id="q" size="34" dir="rtl" placeholder="كلمة من المتن، مثل: بالنيات" value="${esc(lastTextQuery)}">
+    <select id="b">${bookOptions(lastTextBook, "All books (loads ~46 MB)")}</select><button id="s">Search</button></div>
+    <p class="muted">Matches ignore harakat and common spelling variants. Each book's text loads the first time you search it.</p><div id="res" class="scroll"></div>`;
+  const run = async () => {
+    const v = document.getElementById("q").value.trim(), bk = document.getElementById("b").value;
+    lastTextQuery = v; lastTextBook = bk;
+    if (v.length < 3) return;
+    const res = document.getElementById("res"); const q = norm(v); const out = [];
+    const books = bk ? [bk] : D.books.map((b) => b.book);
+    for (const b of books) {
+      res.innerHTML = `<p class="muted">Searching ${esc(bookName(b))}…</p>`;
+      const t = await texts(b);
+      if (!D.texts[b + "_n"]) D.texts[b + "_n"] = t.map((x) => norm(x[1]));
+      const tn = D.texts[b + "_n"];
+      for (let p = 0; p < tn.length && out.length < 100; p++) if (tn[p].includes(q)) out.push([b, p]);
+      if (out.length >= 100) break;
+    }
+    res.innerHTML = `<p class="muted">${out.length}${out.length >= 100 ? "+" : ""} match(es).</p><table><tr><th>Book</th><th>No.</th><th>Score</th><th>Text</th></tr>${out.map(([b, p]) => { const r = D.units[b][p]; return `<tr><td>${esc(bookName(b))}</td><td><a href="#hadith-${slug(b)}-p${p}">${esc(r[0])}</a></td><td>${pct(r[1])}</td><td dir="rtl" class="ar">${esc(D.texts[b][p][1].slice(0, 220))}…</td></tr>`; }).join("")}</table>`;
+  };
+  document.getElementById("s").onclick = run;
+  document.getElementById("q").onkeydown = (e) => e.key === "Enter" && run();
+}
+
+function viewAbout() {
+  $app.innerHTML = `<h2>How to read this</h2><div class="card explain"><ul>
+  <li><b>Chain score</b>: the engine's probability that the chain transmitted the report faithfully, fusing every route it could bind. It is isnad-only; the firewalled matn layer is not shown.</li>
+  <li><b>Interval</b>: a 90% band from Monte-Carlo draws over narrator parameters (Item G). A narrow band means consistent evidence; a wide band means thin or conflicting biography evidence.</li>
+  <li><b>Weakest link</b>: the narrator that limits the chain most. New evidence about this person moves the score most.</li>
+  <li><b>Memory / honesty</b>: two latent traits fitted from the critics' words (graded-response model), on the model's latent scale; ± is the posterior standard deviation.</li>
+  <li><b>Synthesis row</b>: a narrator rebuilt from Taqrib cross-references rather than a full Tahdhib biography. Evidence is thinner.</li>
+  <li><b>Taqrib grade</b>: shown for comparison only. It was held out and never used to fit the model, so it is an independent check.</li>
+  <li><b>No ṣaḥīḥ/ḍaʿīf labels</b>: by design (round 112). Scores are evidence-weighted estimates, not rulings.</li>
+  <li><b>Known data issues</b> are listed in docs/IMPROVEMENT_PLAN.md (for example, Bukhari 1's text runs into the editor's introduction, and Muslim's numbers restart per chapter).</li></ul></div>`;
+}
+
+function route() {
+  const h = location.hash.replace(/^#/, "");
+  document.querySelectorAll("nav a").forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + (h.split("-")[0] || "overview")));
+  window.scrollTo(0, 0);
+  let m;
+  if ((m = h.match(/^hadith-(.+)-(p?\d+)$/))) return viewHadith(unslug(m[1]), m[2]);
+  if (h === "hadith") return viewHadith();
+  if ((m = h.match(/^narrator-(\d+)$/))) return viewNarrator(+m[1]);
+  if (h === "narrators") return viewNarrators();
+  if ((m = h.match(/^weak-(.+)$/))) return viewWeak(unslug(m[1]));
+  if (h === "weak") return viewWeak("");
+  if (h === "text") return viewText();
+  if (h === "about") return viewAbout();
+  return viewOverview();
+}
+
+boot().catch((e) => { $app.innerHTML = `<p>Could not load the data: ${esc(e.message)}</p>`; });
+}

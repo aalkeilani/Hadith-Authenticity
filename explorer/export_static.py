@@ -1,0 +1,93 @@
+"""Export the Explorer index to static JSON files for the browser-only build.
+
+    python explorer/export_static.py      # needs explorer/explorer.db
+
+Writes explorer/web/data/*.json. explorer/web/index.html then runs with no
+server: open it through any static host (or the hosted artifact page).
+Read-only over the index; never touches data/.
+"""
+from __future__ import annotations
+
+import json
+import sqlite3
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from build_index import DEFAULT_DB, build  # noqa: E402
+
+OUT = HERE / "web" / "data"
+
+
+def dump(name: str, obj) -> int:
+    p = OUT / name
+    p.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    return p.stat().st_size
+
+
+def r4(x):
+    return None if x is None else round(x, 4)
+
+
+def main():
+    if not DEFAULT_DB.exists():
+        build(DEFAULT_DB)
+    OUT.mkdir(parents=True, exist_ok=True)
+    con = sqlite3.connect(DEFAULT_DB)
+    sizes = {}
+
+    meta = {r[0]: r[1] for r in con.execute("SELECT k, v FROM meta")}
+    books = []
+    for b in con.execute("SELECT book, name_ar, name_en, units, scored_units, p10, p50, p90 FROM books"):
+        hist = [0] * 10
+        for (f,) in con.execute("SELECT fused FROM units WHERE book=? AND fused IS NOT NULL", (b[0],)):
+            hist[min(int(f * 10), 9)] += 1
+        books.append(dict(book=b[0], name_ar=b[1], name_en=b[2], units=b[3], scored_units=b[4],
+                          p10=b[5], p50=b[6], p90=b[7], hist=hist))
+    sizes["meta.json"] = dump("meta.json", {"meta": meta, "books": books})
+
+    # units_<book>.json: rows = [num, fused, best_single, bottleneck, n_chains, n_used,
+    #                            chains, balagha, score_core, hops, s05, s95]
+    # texts_<book>.json: [[section, body], ...] in the same position order.
+    for (book,) in con.execute("SELECT book FROM books").fetchall():
+        rows, texts = [], []
+        for u in con.execute(
+                "SELECT num, fused, best_single, bottleneck, n_chains, n_used, chains, balagha, "
+                "score_core, post_horizon_hops, s05, s95, section, body FROM units WHERE book=? ORDER BY pos",
+                (book,)):
+            rows.append([u[0], r4(u[1]), r4(u[2]), u[3], u[4], u[5], json.loads(u[6]), u[7],
+                         r4(u[8]), u[9], r4(u[10]), r4(u[11])])
+            texts.append([u[12] or "", u[13] or ""])
+        sizes[f"units_{book}.json"] = dump(f"units_{book}.json", rows)
+        sizes[f"texts_{book}.json"] = dump(f"texts_{book}.json", texts)
+
+    # narrators.json: [header, death, is_sahabi, hon, hon_sd, mem, mem_sd, n_obs,
+    #                  taqrib_grade, post_key_ambiguous, n_units]
+    nar, verdicts = [], []
+    for r in con.execute(
+            "SELECT header, death, is_sahabi, hon_mean, hon_sd, mem_mean, mem_sd, n_obs, taqrib_grade, "
+            "post_key_ambiguous, n_units, groups FROM narrators ORDER BY uid"):
+        nar.append([r[0].strip(), r[1], r[2], r[3], r[4], r[5], r[6], r[7], r[8], r[9], r[10]])
+        verdicts.append([[g.get("critic"), g.get("phrases") or [], g.get("semantics") or [],
+                          g.get("scope_kind"), g.get("scope_teacher")] for g in json.loads(r[11])])
+    sizes["narrators.json"] = dump("narrators.json", nar)
+    sizes["verdicts.json"] = dump("verdicts.json", verdicts)
+
+    provs = []
+    flat = []
+    for s, t, p in con.execute("SELECT student, teacher, prov FROM edges"):
+        if p not in provs:
+            provs.append(p)
+        flat += [s, t, provs.index(p)]
+    sizes["edges.json"] = dump("edges.json", {"provs": provs, "flat": flat})
+
+    con.close()
+    total = sum(sizes.values())
+    for k, v in sorted(sizes.items()):
+        print(f"{v / 1e6:8.2f} MB  {k}")
+    print(f"{total / 1e6:8.2f} MB  total")
+
+
+if __name__ == "__main__":
+    main()

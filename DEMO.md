@@ -32,6 +32,14 @@ The Explorer then shows the following:
 It deliberately shows **no ṣaḥīḥ/ḍaʿīf labels**. The scores are evidence
 estimates, not rulings.
 
+## Open it with no install
+
+There is a private hosted copy at
+https://claude.ai/artifact/T9x2JPUQUUA7qCYL6sWb3m . It runs entirely in
+the browser and loads about 9 MB at start. Each book's text loads only
+when a hadith from that book is first opened. The page uses plain `#name`
+links, for example `#hadith-muslim-2`, `#narrator-3188` and `#weak`.
+
 ## Run it on your machine
 
 You need Python 3.11 or newer. You need no other packages: the app is

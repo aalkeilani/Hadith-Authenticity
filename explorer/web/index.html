@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hadith Explorer</title>
+<meta name="claude:search" content="An interactive explorer for a probabilistic hadith isnad-fidelity engine. Look up a hadith from eleven collections to see its chain score, uncertainty band and the narrators of its isnad with the weakest link highlighted, open narrator pages with critics' verdicts, teachers and students, and search narrators and texts. Arabic text in a clean research-tool layout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>.ar,[dir=rtl]{font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif}</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="ar">مستكشف الأسانيد</span> Hadith Explorer</div>
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#hadith">Look up a hadith</a>
+    <a href="#narrators">Narrators</a>
+    <a href="#weak">Weakest links</a>
+    <a href="#text">Text search</a>
+    <a href="#about">How to read this</a>
+  </nav>
+</header>
+<div class="disclaimer">
+  Research instrument, not a ruling. Each score is the engine's estimate that the chain transmitted
+  the report faithfully, under the stated model. It is <b>not</b> a ṣaḥīḥ/ḍaʿīf grade.
+</div>
+<main id="app">
+  <div class="loading"><h2>Loading the canonical stack…</h2>
+    <div class="prog"><i id="bar"></i></div><div class="muted" id="ptext">Starting</div></div>
+</main>
+<footer class="muted" id="foot">Read-only presentation of the frozen canonical stack (data/canonical).</footer>
+<script src="app.js"></script>
+</body>
+</html>

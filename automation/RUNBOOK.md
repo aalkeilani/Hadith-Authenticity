@@ -64,9 +64,18 @@ These come from `docs/IMPROVEMENT_PLAN.md` §2 and `docs/CLAUDE_ROLE.md`.
    - **Not checked**.
 4. Update the "Latest demo" line and add one bullet to "What's new" in
    `DEMO.md`. Update the walkthrough if a step changed.
-5. Mark the task `done <date> — <one-line result>` in TASKS.md.
-6. Commit with a clear message, then `git pull --rebase` and
+5. Keep the hosted copy in step. `explorer/web/` is the browser-only build
+   of the same app: `index.html`, `app.js` and `style.css`. Port every UI
+   feature you add to `explorer/static/` into `explorer/web/app.js` as
+   well. Then run `python3 explorer/export_static.py`. If an artifact
+   publishing tool is available, republish artifact
+   `d3cd76ce-419c-459f-bdf1-d6f31d8b4670` (title "Hadith Explorer") with
+   `index.html`, `style.css`, `app.js` and every file in `data/`. Keep the
+   total under 64 MiB. If no publishing tool is available, say so in the
+   demo note.
+6. Mark the task `done <date> — <one-line result>` in TASKS.md.
+7. Commit with a clear message, then `git pull --rebase` and
    `git push -u origin claude/eloquent-fermi-z300ek`. Never push to
    `main`. Never open a PR.
-7. If the queue has no open tasks, add the next most valuable tasks from
+8. If the queue has no open tasks, add the next most valuable tasks from
    the plan's tracks. Prefer the end-user demo and audits.

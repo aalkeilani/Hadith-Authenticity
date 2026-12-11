@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 explorer/explorer.db
 explorer/*.db-journal
+explorer/web/data/
