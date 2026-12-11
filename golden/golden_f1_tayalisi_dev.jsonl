@@ -1,0 +1,25 @@
+{"book": "tayalisi", "seq": 1, "num": "١", "section": "", "chains": [["شعبة", "عثمان بن المغيرة", "علي بن ربيعة الأسدي", "أسماء - أو أبي أسماء - الفزاري", "علي", "أبو بكر"]], "balagha": false, "an_subject": {"name": "أبو بكر", "kind": "athar_source", "appended": true}}
+{"book": "tayalisi", "seq": 2, "num": "٢", "section": "", "chains": [["أبو عوانة", "عثمان بن المغيرة", "علي بن ربيعة", "أسماء بن الحكم الفزاري", "علي", "أبو بكر"]], "balagha": false, "an_subject": {"name": "أبو بكر", "kind": "athar_source", "appended": true}}
+{"book": "tayalisi", "seq": 3, "num": "٣", "section": "", "chains": [["إبراهيم بن سعد", "الزهري", "عبيد بن السباق", "زيد بن ثابت"]], "balagha": false}
+{"book": "tayalisi", "seq": 4, "num": "٤", "section": "", "chains": [["شعبة", "توبة العنبري", "أبو السوار العنبري", "أبو برزة"]], "balagha": false}
+{"book": "tayalisi", "seq": 5, "num": "٥", "section": "", "chains": [["شعبة", "يزيد بن خمير", "سليم بن عامر", "أوسط البجلي", "أبو بكر"]], "balagha": false}
+{"book": "tayalisi", "seq": 6, "num": "٦", "section": "", "chains": [["ابن المبارك", "إسحاق بن يحيى بن طلحة بن عبيد الله", "عيسى بن طلحة", "عائشة"]], "balagha": false}
+{"book": "tayalisi", "seq": 7, "num": "٧", "section": "", "chains": [["صدقة بن موسى", "فرقد", "مرة", "أبو بكر"], ["همام", "فرقد", "مرة", "أبو بكر"]], "balagha": false}
+{"book": "tayalisi", "seq": 8, "num": "٨", "section": "", "chains": [["صدقة بن موسى", "فرقد", "مرة", "أبو بكر"], ["همام", "فرقد", "مرة", "أبو بكر"]], "balagha": false}
+{"book": "tayalisi", "seq": 9, "num": "٩", "section": "", "chains": [["شعبة", "يعلى بن عطاء", "عمرو بن عاصم الثقفي", "أبو هريرة"]], "balagha": false}
+{"book": "tayalisi", "seq": 10, "num": "١٠", "section": "", "chains": [["شعبة", "عاصم بن عبيد الله", "سالم بن عبد الله", "أبيه"]], "balagha": false, "an_subject": {"name": "عمر بن الخطاب", "kind": "participant", "appended": false}}
+{"book": "tayalisi", "seq": 11, "num": "١١", "section": "", "chains": [["شعبة", "عاصم بن عبيد الله", "سالم", "أبيه"]], "balagha": false, "an_subject": {"name": "عمر", "kind": "participant", "appended": false}}
+{"book": "tayalisi", "seq": 12, "num": "١٢", "section": "", "chains": [["حماد بن زيد", "عمرو بن دينار قهرمان آل الزبير", "سالم", "أبيه", "عمر بن الخطاب"]], "balagha": false}
+{"book": "tayalisi", "seq": 13, "num": "١٣", "section": "", "chains": [["حماد بن زيد", "عمرو بن دينار", "سالم", "ابن عمر", "عمر"]], "balagha": false}
+{"book": "tayalisi", "seq": 14, "num": "١٤", "section": "", "chains": [["شريك", "عاصم بن عبيد الله", "رجل", "ابن عمر", "عمر"]], "balagha": false}
+{"book": "tayalisi", "seq": 15, "num": "١٥", "section": "", "chains": [["شعبة", "قتادة", "سعيد بن المسيب", "ابن عمر", "عمر بن الخطاب"]], "balagha": false}
+{"book": "tayalisi", "seq": 300, "num": "٣٠٠", "section": "", "chains": [["شعبة", "أبو إسحاق", "أبو الأحوص", "عبد الله"]], "balagha": false}
+{"book": "tayalisi", "seq": 600, "num": "٦٠٠", "section": "", "chains": [["عبد الله بن المبارك", "حيوة بن شريح", "يزيد بن أبي حبيب", "أسلم أبو عمران التجيبي مولى تجيب"]], "balagha": false}
+{"book": "tayalisi", "seq": 900, "num": "٩٠٠", "section": "", "chains": [["شعبة", "عبد الملك بن عمير", "عبد الرحمن بن أبي بكرة", "أبيه"]], "balagha": false, "an_subject": {"name": "أبيه", "kind": "kin_anon", "appended": true}}
+{"book": "tayalisi", "seq": 1200, "num": "١٢٠٠", "section": "", "chains": [["ابن أبي ذئب", "الزهري", "أبو سلمة", "معاوية بن الحكم السلمي"]], "balagha": false}
+{"book": "tayalisi", "seq": 1500, "num": "١٥٠٠", "section": "", "chains": [["سفيان", "أبو إسحاق", "الأسود", "عائشة"]], "balagha": false}
+{"book": "tayalisi", "seq": 1800, "num": "١٨٠٠", "section": "", "chains": [["شعبة", "عمرو بن دينار", "جابر بن عبد الله"]], "balagha": false}
+{"book": "tayalisi", "seq": 2100, "num": "٢١٠٠", "section": "", "chains": [["شعبة", "قتادة", "أنس"]], "balagha": false}
+{"book": "tayalisi", "seq": 2400, "num": "٢٤٠٠", "section": "", "chains": [["فليح بن سليمان", "سالم أبو النضر", "سليمان بن يسار", "عبد الله بن عمرو"]], "balagha": false}
+{"book": "tayalisi", "seq": 2700, "num": "٢٧٠٠", "section": "", "chains": [["شعبة", "يعلى بن عطاء", "أبو علقمة", "أبو هريرة"]], "balagha": false}
+{"book": "tayalisi", "seq": 2850, "num": "٢٨٤٩", "section": "", "chains": [["ابن أبي ذئب", "شعبة مولى ابن عباس", "ابن عباس"]], "balagha": false}

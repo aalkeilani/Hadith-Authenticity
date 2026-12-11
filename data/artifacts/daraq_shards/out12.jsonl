@@ -1,0 +1,45 @@
+{"case": 2843, "hub_name": "الزهري", "erring_name": "معمر", "correct_names": ["عقيل", "يونس", "ابن أخي الزهري"], "verdict_quote": "وخالفهم معمر، فرواه عن الزهري، عن سالم، عن أبيه.\nومن قال عن حمزة أصح."}
+{"case": 2845, "none": true, "why": "no verdict given; neither route declared correct or erroneous"}
+{"case": 2847, "hub_name": "الأوزاعي", "erring_name": "عبد الحميد بن أبي العشرين", "correct_names": ["بقية بن الوليد", "أبو المغيرة البابلتي"], "verdict_quote": "فرووه عن الأوزاعي، عن عبد الواحد بن قيس، عن نافع، عن ابن عمر، فعله، غير مرفوع، وهو الصحيح"}
+{"case": 2848, "hub_name": "عبيد الله بن عمر", "erring_name": "أبو هاشم المخزومي", "correct_names": ["أبو أسامة"], "verdict_quote": "عن ابن عمر، موقوفا.\nوالموقوف أصح"}
+{"case": 2855, "none": true, "why": "no adjudication against a named narrator in the primary discussion"}
+{"case": 2858, "hub_name": "الثوري", "erring_name": "إبراهيم بن سعد", "correct_names": ["عبد الرزاق", "يحيى بن آدم", "مخلد بن يزيد"], "verdict_quote": "والمحفوظ، عن الثوري ما قاله عبد الرزاق، ويحيى بن آدم عنه"}
+{"case": 2859, "none": true, "why": "only the erring route's transmitters are named; no named accepted-side students of the hub"}
+{"case": 2876, "hub_name": "إسماعيل بن عياش", "erring_name": "أحمد بن منصور بن إسماعيل الحراني", "correct_names": ["منصور بن أبي مزاحم"], "verdict_quote": "عن إسماعيل بن عياش، عن عبيد الله، عن نافع، عن ابن عمر، ووهم فيه"}
+{"case": 2878, "hub_name": "عبيد الله بن عمر", "erring_name": "شريك", "correct_names": ["ابن نمير", "محمد بن عبيد"], "verdict_quote": "وخالفهم ابن نمير، ومحمد بن عبيد، روياه عن عبيد الله، عن نافع؛ أن ابن عمر كان يفعل ذلك، ولم يرفعاه، وهو الصحيح"}
+{"case": 2879, "none": true, "why": "composite case; no single clean branch adjudication"}
+{"case": 2881, "hub_name": "عبيد الله بن عمر", "erring_name": "سعيد بن عبد الرحمن الجمحي", "correct_names": ["محمد بن بشر العبدي"], "verdict_quote": "ولم يرفعه، وهو الصحيح"}
+{"case": 2889, "none": true, "why": "accepted side (أصحاب مالك) not individually named; no explicit وهم against a named narrator"}
+{"case": 2894, "none": true, "why": "no named narrator's route rejected as error"}
+{"case": 2907, "hub_name": "أيوب السختياني", "erring_name": "سماك بن عطية", "correct_names": ["حماد بن زيد", "حماد بن سلمة", "ابن علية", "عثمان بن عمر", "أبو داود"], "verdict_quote": "وعن سعيد بن جبير، عن ابن عباس، ووهم في قوله: ابن عباس"}
+{"case": 2911, "none": true, "why": "no verdict against the named narrator; المحفوظ attaches to a parallel route"}
+{"case": 2915, "hub_name": "الثوري", "erring_name": "عفيف بن سالم", "correct_names": ["أبو أحمد الزبيري"], "verdict_quote": "وخالفه أبو أحمد الزبيري فرواه عن الثوري، عن موسى بن عقبة، عن نافع، عن ابن عمر، موقوفا، وهو أصح"}
+{"case": 2925, "none": true, "why": "no verdict at all"}
+{"case": 2934, "hub_name": "أبي حازم المدني", "erring_name": "زكريا بن منظور الأنصاري", "correct_names": ["عبد العزيز بن أبي حازم"], "verdict_quote": "ورواه زكريا بن منظور الأنصاري، عن أبي حازم المدني، عن نافع، عن ابن عمر، عن النبي ﷺ، ووهم فيه زكريا"}
+{"case": 2937, "none": true, "why": "sub-dispute carries no verdict"}
+{"case": 2949, "none": true, "why": "all routes declared غير محفوظة; no accepted side"}
+{"case": 2954, "hub_name": "حنظلة بن أبي سفيان", "erring_name": "عنبسة بن عبد الواحد", "correct_names": ["وكيع", "إسحاق بن سليمان الرازي", "قاسم بن مالك المزني", "عبيد الله بن موسى"], "verdict_quote": "ورووه عن حنظلة، عن عكرمة بن خالد، عن ابن عمر، عن النبي ﷺ، وهو الصواب"}
+{"case": 2958, "hub_name": "الزهري", "erring_name": "صالح بن أبي الأخضر", "correct_names": ["يونس بن يزيد", "معمر", "عمر بن سعيد بن سريج"], "verdict_quote": "عن ابن هنيدة، عن ابن عمر، موقوفا.\nوحديث يونس أصح"}
+{"case": 2963, "hub_name": "عبد الله بن شوذب", "erring_name": "ضمرة بن ربيعة", "correct_names": ["الوليد بن مزيد"], "verdict_quote": "وقول الوليد بن مزيد أصح"}
+{"case": 2966, "none": true, "why": "no verdict"}
+{"case": 2973, "none": true, "why": "verdict hedged (وقيل: هو الصحيح) and hub structure unclear"}
+{"case": 2974, "none": true, "why": "accepted side (أصحاب الزهري) not individually named"}
+{"case": 2975, "none": true, "why": "both named routes rejected (وكلاهما وهم); no named accepted side"}
+{"case": 2976, "hub_name": "الزهري", "erring_name": "ابن وهب", "correct_names": ["إبراهيم بن سعد", "عقيل", "قرة"], "verdict_quote": "عن النبي ﷺ، لم يذكر ابن عمر.\nوالأول أصح"}
+{"case": 2977, "hub_name": "داود بن أبي هند", "erring_name": "عمر بن حبيب القاضي", "correct_names": ["خالد الواسطي", "عبد الأعلى", "عبد الحكم بن منصور"], "verdict_quote": "وخالفهم عمر بن حبيب القاضي، فرواه عن داود، عن رياح بن عبيدة، عن أخيه، عن أبيه، عن ابن عمر، ووهم فيه"}
+{"case": 2985, "none": true, "why": "primary block gives no opposing route or verdict"}
+{"case": 2987, "none": true, "why": "no verdict"}
+{"case": 2997, "hub_name": "شعبة", "erring_name": "آدم بن أبي إياس", "correct_names": ["معاذ بن معاذ", "غندر", "علي بن الجعد"], "verdict_quote": "والصواب حديث معاذ بن معاذ، ومن تابعه، عن شعبة"}
+{"case": 3000, "hub_name": "الثوري", "erring_name": "أبو إسحاق الفزاري", "correct_names": ["أبو نعيم", "الفريابي", "الهياج بن بسطام"], "verdict_quote": "وخالفه أبو نعيم، والفريابي، والهياج بن بسطام، فرووه، عن الثوري، عن عبد الله بن دينار، عن ابن عمر، وهو الصواب"}
+{"case": 3013, "hub_name": "عروة", "erring_name": "ابن أبي الزناد", "correct_names": ["هشام بن عروة"], "verdict_quote": "رواه ابن أبي الزناد، عن أبيه، عن عروة، عن ابن عمر، عن النبي ﷺ، ووهم فيه"}
+{"case": 3022, "hub_name": "سعيد بن جبير", "erring_name": "سماك بن حرب", "correct_names": ["داود بن أبي هند"], "verdict_quote": "ولم يرفعه غير سماك، وسماك سيء الحفظ"}
+{"case": 3026, "hub_name": "مسعر", "erring_name": "يونس بن بكير", "correct_names": ["مصعب بن المقدام"], "verdict_quote": "وخالفه يونس بن بكير، فرواه عن مسعر، عن حبيب، عن ابن عمر، لم يذكر فيه: عطاء.\nوقول مصعب أصح"}
+{"case": 3029, "none": true, "why": "no adjudication (فإن كان حفظه فقد أغرب به only)"}
+{"case": 3033, "hub_name": "عبد الله بن دينار", "erring_name": "يونس بن محمد المؤدب", "correct_names": ["شيبان بن فروخ", "مالك", "إسماعيل بن جعفر"], "verdict_quote": "فرووه عن عبد الله بن دينار، عن ابن عمر، عن عمر، قوله: وهو الصواب"}
+{"case": 3041, "hub_name": "يحيى بن سعيد الأنصاري", "erring_name": "زهير بن معاوية", "correct_names": ["عبد الله بن نمير", "يحيى بن سعيد الأموي"], "verdict_quote": "عن عبد الله بن عبد الله بن عمر، عن أبيه، وهو الصواب"}
+{"case": 3075, "none": true, "why": "no verdict declared among the routes"}
+{"case": 3079, "none": true, "why": "verdict only tentative (ويشبه أن يكون)"}
+{"case": 3085, "none": true, "why": "dispute concerns a Companion's hearing, not competing students of one hub"}
+{"case": 3094, "hub_name": "الثوري", "erring_name": "محمد بن الخطاب الموصلي", "correct_names": ["يحيى القطان", "عبد الرحمن بن مهدي", "الفريابي"], "verdict_quote": "فرواه محمد بن الخطاب الموصلي، عن الثوري، عن أبي إسحاق، عن النجراني، عن ابن عمر، ووهم فيه"}
+{"case": 3096, "hub_name": "هشام بن عروة", "erring_name": "أبو معاوية الضرير", "correct_names": ["مالك بن أنس", "ابن جريج", "وهيب بن خالد", "عبد الله بن المبارك", "الضحاك بن عثمان", "المفضل بن فضالة"], "verdict_quote": "عن هشام، عن أبيه، عن عاصم بن عمر بن الخطاب، عن المسور بن مخرمة، وزاد فيه: عاصم بن عمر، ووهم فيه"}
+{"case": 3100, "hub_name": "الزهري", "erring_name": "هشام بن سعد", "correct_names": ["يونس", "معمر", "موسى بن عقبة", "صالح بن كيسان"], "verdict_quote": "رووه عن الزهري، عن عروة، عن المسور، عن عمرو بن عوف، حليف لبني عامر بن لؤي، شهد بدرا مع رسول الله ﷺ، وهو الصحيح"}

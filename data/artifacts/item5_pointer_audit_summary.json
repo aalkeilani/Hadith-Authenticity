@@ -1,0 +1,11 @@
+{
+ "pairs_ge10": 1651,
+ "classes": {
+  "B_name_only_in_teacher_students": 291,
+  "A_name_in_student_list_unbound": 716,
+  "C_absent_from_both_lists": 437,
+  "D_student_spanless": 82,
+  "E_teacher_spanless": 125
+ },
+ "in_legacy": 361
+}

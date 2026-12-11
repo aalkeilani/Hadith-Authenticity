@@ -1,0 +1,45 @@
+{"case": 459, "none": true, "why": "The case discussion only lists transmitters from Mundhir al-Thawri; no branch dispute or verdict."}
+{"case": 460, "hub_name": "الحكم بن عتيبة", "erring_name": "ابن أبي ليلى", "correct_names": ["شعبة"], "verdict_quote": "أسنده عن عمرو بن العاص، وهو الصحيح، وكذلك رواه الأعمش، عن أبي صالح، عن عمرو بن العاص."}
+{"case": 465, "none": true, "why": "Preference for Talq ibn Ghannam's route is only tentative (ويشبه أن يكون القول قول طلق بن غنام)."}
+{"case": 468, "none": true, "why": "The case's own discussion (Juwaybir from al-Dahhak) breaks off with no verdict; the rest is unrelated appended material."}
+{"case": 471, "none": true, "why": "Sharik's deviating route from Mansur is stated with no verdict."}
+{"case": 480, "hub_name": "السدي", "erring_name": "عبد السلام بن حرب", "correct_names": ["إسرائيل", "زائدة"], "verdict_quote": "وخالفهم عبد السلام بن حرب، فرواه عن السدي، عن عبد خير، عن علي.\nقال ذلك علي بن قادم عنه، وقول إسرائيل أصح."}
+{"case": 483, "none": true, "why": "Preference for the addition of Fudayl ibn Iyad and Abu Hamza al-Sukkari is only tentative (ويشبه أن يكون القول قولهما)."}
+{"case": 484, "none": true, "why": "Multi-level dispute (students of Yahya ibn Adam, of Abu Bakr ibn Ayyash, of Asim); the accepted mawquf side at the hub level is an unnamed collective."}
+{"case": 491, "none": true, "why": "The المحفوظ form of Shu'ba's route is transmitted by unnamed غيره, while the named sub-transmitter Yusuf ibn Ya'qub's form differs; the winning side is not cleanly named."}
+{"case": 497, "none": true, "why": "Ata ibn Muslima al-Halabi's route is rejected, but the accepted side is an unnamed collective (أصحاب مسعر)."}
+{"case": 501, "none": true, "why": "Al-Qasim al-Maruzi's wahm is named, but the accepted side from Abu Umayya ibn Ya'la is unnamed (غيره)."}
+{"case": 508, "hub_name": "عثمان بن موهب", "erring_name": "المختار بن يزيد بن عبد الرحمن", "correct_names": ["الثوري"], "verdict_quote": "عن موسى بن طلحة، عن أبيه، عن النبي ﷺ في فضل التسبيح.\nوالمرسل أصح."}
+{"case": 509, "none": true, "why": "Ibn Uyayna's wahm is named, but the accepted side at Yahya ibn Sa'id's level is unnamed (غيره); the named supporters narrate from the next level down (Muhammad ibn Ibrahim)."}
+{"case": 512, "none": true, "why": "The verdict spans parallel routes from different hubs; the وهم (mention of Abu Hurayra) belongs to a sub-branch of the parallel Muhammad ibn Amr route."}
+{"case": 515, "none": true, "why": "Bishr ibn al-Sari's route is declared not المحفوظ, but the accepted side is an unnamed collective (أصحاب ابن عيينة)."}
+{"case": 519, "none": true, "why": "Muhammad ibn Dinar al-Tahi's lone route is ruled وهم, but no accepted side is stated."}
+{"case": 522, "none": true, "why": "The accepted version (via Yahya ibn Abbad, mursal) is transmitted by an unnamed group (أصحاب إسماعيل الحفاظ); the one named alternative, al-Haytham ibn Kharija, has a different form."}
+{"case": 524, "hub_name": "يزيد بن الهاد", "erring_name": "رشدين بن سعد", "correct_names": ["الليث بن سعد", "نافع بن يزيد"], "verdict_quote": "والقول قول الليث، ونافع بن يزيد."}
+{"case": 526, "hub_name": "ابن أبي الزناد", "erring_name": "أبو غزية الأنصاري محمد بن موسى", "correct_names": ["سعيد بن منصور"], "verdict_quote": "وخالفه سعيد بن منصور، فرواه عن ابن أبي الزناد، على الصواب، عن هشام بن عروة، عن أخيه عبد الله، عن الفرافصة، عن الزبير."}
+{"case": 527, "none": true, "why": "Two routes are ruled وهم (al-Balkhi's and Amr ibn Abd al-Ghaffar's), but no side is declared the accepted one."}
+{"case": 528, "hub_name": "هشام", "erring_name": "يحيى الحماني", "correct_names": ["ابن عيينة"], "verdict_quote": "وكذلك رواه غيره من أصحاب هشام، عن هشام.\nوهو الصحيح."}
+{"case": 534, "hub_name": "إسماعيل بن أبي خالد", "erring_name": "إسحاق بن إسماعيل الطالقاني", "correct_names": ["شعبة", "زهير", "يحيى القطان", "هشيم", "علي بن مسهر", "ابن عيينة"], "verdict_quote": "عن إسماعيل، عن قيس، عن الزبير موقوفا.\nوهو الصحيح."}
+{"case": 539, "hub_name": "الحسن", "erring_name": "رويم بن يزيد المقري", "correct_names": ["داود بن أبي هند", "علي بن زيد", "مبارك بن فضالة"], "verdict_quote": "وكذلك رواه داود بن أبي هند وعلي بن زيد ومبارك بن فضالة عن الحسن عن الزبير.\nوهو المحفوظ."}
+{"case": 545, "none": true, "why": "Zayd ibn Hibban's route is rejected, but the accepted side is an unnamed collective (أصحاب محمد بن قيس)."}
+{"case": 546, "hub_name": "يونس بن خباب", "erring_name": "عمرو بن مجمع أبو منذر السكوني", "correct_names": ["الثوري"], "verdict_quote": "ورواه وكيع، وغيره عن الثوري، عن يونس بن خباب، عن أبي سلمة مرسلا.\nوهو الصحيح."}
+{"case": 547, "none": true, "why": "The الصحيح version (Khansa's hadith) comes via a parallel route from Umar ibn Abi Salama, not a branch of the hub Abd al-Aziz ibn Rufay'."}
+{"case": 557, "hub_name": "الليث بن سعد", "erring_name": "عفيف بن سالم", "correct_names": ["يحيى بن بكير", "آدم بن أبي إياس"], "verdict_quote": "فروياه عن الليث، عن عقيل، عن الزهري، عن سلمة بن أبي سلمة، عن أبيه، عن النبي ﷺ مرسلا.\nوهو الصحيح."}
+{"case": 560, "hub_name": "عطاء بن أبي رباح", "erring_name": "المثنى بن الصباح", "correct_names": ["ابن جريج"], "verdict_quote": "وخالفه ابن جريج، رواه عن عطاء، عن أبي سلمة الزهري، عن أبي هريرة، عن النبي ﷺ.\nوهو الصحيح."}
+{"case": 561, "hub_name": "سعد بن إبراهيم", "erring_name": "الحسن بن عمارة", "correct_names": ["إبراهيم بن سعد"], "verdict_quote": "عن حميد بن عبد الرحمن مرسلا أيضا. والمرسل أصح."}
+{"case": 569, "none": true, "why": "All versions of Mufaddal ibn Fadala's routes are rejected as unproven or disturbed; there is no accepted side."}
+{"case": 572, "hub_name": "جعفر بن محمد", "erring_name": "أبي علي عبيد الله بن عبد المجيد الحنفي", "correct_names": ["الثوري", "سليمان بن بلال", "عبد الله بن إدريس", "حفص بن غياث", "أنس بن عياض", "أبو عاصم النبيل"], "verdict_quote": "عن جعفر، عن أبيه مرسلا، عن عبد الرحمن بن عوف، لم يذكروا فيه علي بن الحسين.\nوهو الصواب."}
+{"case": 578, "none": true, "why": "Both named sub-routes (via the two students of Dawud ibn al-Zabarqan) are declared وهم; the صواب is a third route, so there is no single erring narrator at the hub."}
+{"case": 581, "none": true, "why": "Za'ida's and Abu Hanifa's routes deviate, but the accepted side is an unnamed collective (أصحاب عطاء الثقات الحفاظ)."}
+{"case": 588, "hub_name": "أبو إسحاق السبيعي", "erring_name": "إسحاق بن إبراهيم بن سعيد المزني", "correct_names": ["إسرائيل"], "verdict_quote": "قاله إسحاق بن إبراهيم بن سعيد المزني، عن صفوان بن سليم، ووهم فيه، والصواب قول إسرائيل."}
+{"case": 595, "hub_name": "مصعب بن سعد", "erring_name": "الزبير بن عدي", "correct_names": ["إسماعيل بن محمد بن سعد", "الحكم بن عتيبة"], "verdict_quote": "وروى قيس بن أبي حازم، عن سعد، أن رجلا، قال له: مسست ذكري، فقال: إن علمت أن بضعة منك نجس فاقطعها.\nوالقول الأول أصح."}
+{"case": 600, "hub_name": "عبد الله بن جعفر المخرمي", "erring_name": "عبد الرحمن بن مهدي", "correct_names": ["يحيى بن يحيى", "خالد بن مخلد", "أبو عامر العقدي", "أبو سلمة الخزاعي", "أبو سعيد مولى بني هاشم"], "verdict_quote": "وخالفهم عبد الرحمن بن مهدي، ووهم فيه، فرواه عن عبد الله بن جعفر، عن إسماعيل بن محمد، عن أبيه، عن سعد."}
+{"case": 602, "hub_name": "يزيد بن أبي حبيب", "erring_name": "يحيى بن أيوب", "correct_names": ["الليث"], "verdict_quote": "وخالفه يحيى بن أيوب، فرواه عن يزيد بن أبي حبيب، عن عمر، عن سعد والأول أصح."}
+{"case": 608, "hub_name": "الدراوردي", "erring_name": "ضرار بن صرد", "correct_names": ["إبراهيم بن حمزة", "خالد بن خداش", "مصعب الزبيري"], "verdict_quote": "وخالفهم ضرار بن صرد، والحماني، فروياه عن الدراوردي، عن سهيل، فقالا: عن مسلم بن عائذ.\nوالقول الأول أصح."}
+{"case": 618, "hub_name": "وائل بن داود", "erring_name": "الجراح بن الضحاك", "correct_names": ["مروان الفزاري"], "verdict_quote": "وخالفه الجراح بن الضحاك، فرواه عن وائل، عن مصعب بن سعد، عن سعد، والصواب محمد بن سعد."}
+{"case": 619, "hub_name": "أبي إسحاق", "erring_name": "معمر", "correct_names": ["زكريا بن أبي زائدة"], "verdict_quote": "ولا يصح، والصواب حديث محمد بن سعد."}
+{"case": 622, "hub_name": "قتادة", "erring_name": "حماد بن سلمة", "correct_names": ["شعبة"], "verdict_quote": "ورواه حماد بن سلمة، عن قتادة، عن عمر بن سعد، عن سعد ووهم فيه، والقول قول شعبة، ومن تابعه، عن قتادة."}
+{"case": 624, "none": true, "why": "No verdict between the two isnad branches from Kharja ibn Mus'ab; the only وهم concerns a wording attribution in Ishaq ibn Jibril's sub-transmission."}
+{"case": 627, "none": true, "why": "Al-Muharibi's wahm is named, but the accepted mursal side from al-Zuhri is unnamed."}
+{"case": 629, "none": true, "why": "Khalid ibn Khidash's muttasil route is rejected, but the accepted side is an unnamed collective (أصحاب شعبة)."}
+{"case": 640, "none": true, "why": "Both deviating routes are declared وهم and the first قول is الصحيح, but the accepted side is an unnamed collective (أصحاب ابن عيينة)."}

@@ -1,0 +1,212 @@
+[
+ {
+  "synth": 9924,
+  "target": 466,
+  "groups_moved": 4,
+  "target_groups_before": 11,
+  "target_groups_after": 13
+ },
+ {
+  "synth": 9974,
+  "target": 809,
+  "groups_moved": 2,
+  "target_groups_before": 4,
+  "target_groups_after": 4
+ },
+ {
+  "synth": 10094,
+  "target": 8712,
+  "groups_moved": 6,
+  "target_groups_before": 2,
+  "target_groups_after": 7
+ },
+ {
+  "synth": 10166,
+  "target": 8857,
+  "groups_moved": 9,
+  "target_groups_before": 5,
+  "target_groups_after": 13
+ },
+ {
+  "synth": 10176,
+  "target": 2157,
+  "groups_moved": 1,
+  "target_groups_before": 3,
+  "target_groups_after": 3
+ },
+ {
+  "synth": 10183,
+  "target": 2229,
+  "groups_moved": 0,
+  "target_groups_before": 1,
+  "target_groups_after": 1
+ },
+ {
+  "synth": 10213,
+  "target": 2494,
+  "groups_moved": 4,
+  "target_groups_before": 0,
+  "target_groups_after": 4
+ },
+ {
+  "synth": 10234,
+  "target": 2706,
+  "groups_moved": 5,
+  "target_groups_before": 6,
+  "target_groups_after": 11
+ },
+ {
+  "synth": 10256,
+  "target": 2792,
+  "groups_moved": 1,
+  "target_groups_before": 4,
+  "target_groups_after": 5
+ },
+ {
+  "synth": 10292,
+  "target": 2948,
+  "groups_moved": 9,
+  "target_groups_before": 6,
+  "target_groups_after": 12
+ },
+ {
+  "synth": 10295,
+  "target": 9109,
+  "groups_moved": 7,
+  "target_groups_before": 3,
+  "target_groups_after": 10
+ },
+ {
+  "synth": 10300,
+  "target": 2962,
+  "groups_moved": 7,
+  "target_groups_before": 8,
+  "target_groups_after": 12
+ },
+ {
+  "synth": 10301,
+  "target": 2962,
+  "groups_moved": 7,
+  "target_groups_before": 12,
+  "target_groups_after": 12
+ },
+ {
+  "synth": 10386,
+  "target": 3220,
+  "groups_moved": 5,
+  "target_groups_before": 2,
+  "target_groups_after": 7
+ },
+ {
+  "synth": 10405,
+  "target": 3350,
+  "groups_moved": 3,
+  "target_groups_before": 0,
+  "target_groups_after": 3
+ },
+ {
+  "synth": 10408,
+  "target": 3357,
+  "groups_moved": 3,
+  "target_groups_before": 2,
+  "target_groups_after": 4
+ },
+ {
+  "synth": 10435,
+  "target": 3461,
+  "groups_moved": 4,
+  "target_groups_before": 1,
+  "target_groups_after": 5
+ },
+ {
+  "synth": 10458,
+  "target": 3517,
+  "groups_moved": 1,
+  "target_groups_before": 1,
+  "target_groups_after": 2
+ },
+ {
+  "synth": 10506,
+  "target": 3634,
+  "groups_moved": 3,
+  "target_groups_before": 0,
+  "target_groups_after": 3
+ },
+ {
+  "synth": 10626,
+  "target": 4280,
+  "groups_moved": 1,
+  "target_groups_before": 4,
+  "target_groups_after": 4
+ },
+ {
+  "synth": 10648,
+  "target": 4499,
+  "groups_moved": 1,
+  "target_groups_before": 4,
+  "target_groups_after": 4
+ },
+ {
+  "synth": 10688,
+  "target": 9337,
+  "groups_moved": 2,
+  "target_groups_before": 7,
+  "target_groups_after": 9
+ },
+ {
+  "synth": 10737,
+  "target": 4975,
+  "groups_moved": 22,
+  "target_groups_before": 2,
+  "target_groups_after": 23
+ },
+ {
+  "synth": 10774,
+  "target": 5063,
+  "groups_moved": 5,
+  "target_groups_before": 2,
+  "target_groups_after": 7
+ },
+ {
+  "synth": 10821,
+  "target": 9437,
+  "groups_moved": 6,
+  "target_groups_before": 3,
+  "target_groups_after": 9
+ },
+ {
+  "synth": 10847,
+  "target": 9456,
+  "groups_moved": 4,
+  "target_groups_before": 7,
+  "target_groups_after": 11
+ },
+ {
+  "synth": 10877,
+  "target": 5627,
+  "groups_moved": 0,
+  "target_groups_before": 0,
+  "target_groups_after": 0
+ },
+ {
+  "synth": 10886,
+  "target": 5689,
+  "groups_moved": 1,
+  "target_groups_before": 5,
+  "target_groups_after": 6
+ },
+ {
+  "synth": 10963,
+  "target": 6289,
+  "groups_moved": 0,
+  "target_groups_before": 6,
+  "target_groups_after": 6
+ },
+ {
+  "synth": 10998,
+  "target": 6621,
+  "groups_moved": 0,
+  "target_groups_before": 11,
+  "target_groups_after": 11
+ }
+]

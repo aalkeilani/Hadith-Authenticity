@@ -1,0 +1,446 @@
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو بكر", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال الحسين بن محمد القبائي في تاريخ وفاته . ٤٠-[", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال ، وهو وهم، إنما روى مسلم حديثا واحدا عن", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال علي بن", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو الحسين", "source": "deterministic_stub"}
+{"entry": "113", "class": "ORPHAN_STUB", "critic_id": "أبو بكر الرمادي. وبه قال", "seg": "قال أبو بكر الرمادي. وبه قال :", "source": "deterministic_stub"}
+{"entry": "116", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال الحاكم أبو", "source": "deterministic_stub"}
+{"entry": "144", "class": "ORPHAN_STUB", "critic_id": "عبد الوهاب الميداني", "seg": "وقال عبد الوهاب الميداني:", "source": "deterministic_stub"}
+{"entry": "179", "class": "ORPHAN_STUB", "critic_id": "البخاري", "seg": "وقال البخاري :", "source": "deterministic_stub"}
+{"entry": "224", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال البخاري منكر الحديث.", "source": "deterministic_stub"}
+{"entry": "248", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو حاتم لين الحديث ليس بقوي.", "source": "deterministic_stub"}
+{"entry": "277", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال النسائي .", "source": "deterministic_stub"}
+{"entry": "292", "class": "ORPHAN_STUB", "critic_id": "النسائي . روى له الجماعة. ٢٩٤ - خ خد ت س ق", "seg": "قال النسائي . روى له الجماعة. ٢٩٤ - خ خد ت س ق:", "source": "deterministic_stub"}
+{"entry": "337", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال الحافظ أبو بكر الخطيب فيما", "source": "deterministic_stub"}
+{"entry": "349", "class": "ORPHAN_STUB", "critic_id": "عبد الرحمن بن أبي حاتم", "seg": "وقال عبد الرحمن بن أبي حاتم :", "source": "deterministic_stub"}
+{"entry": "389", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال محمد بن", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": "عبد الرحمن بن يوسف بن خراش", "seg": "وقال عبد الرحمن بن يوسف بن خراش :", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال إني إذا لسعيد .", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": "يحيى بن معين", "seg": "قال إسحاق بن منصور ، عن يحيى بن معين:", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": "يحيى بن معين", "seg": "قال عباس الدوري ، عن يحيى بن معين:", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": "عبد الرحمن بن يوسف بن خراش", "seg": "وقال عبد الرحمن بن يوسف بن خراش :", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال علي ابن المديني، وأنه ليس ب", "source": "deterministic_stub"}
+{"entry": "675", "class": "ORPHAN_STUB", "critic_id": "فيه كلاما كثيرا أكثر من هذا -. قال عبد الله", "seg": "وقال فيه كلاما كثيرا أكثر من هذا -. قال عبد الله:", "source": "deterministic_stub"}
+{"entry": "692", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال أحمد بن عبد الله العجلي .", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": "النسائي", "seg": "قال النسائي:", "source": "deterministic_stub"}
+{"entry": "751", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال أبو", "source": "deterministic_stub"}
+{"entry": "870", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال يحيى بن بكير وغيره، في مبلغ سنه، كما قال أبو نعيم.", "source": "deterministic_stub"}
+{"entry": "927", "class": "ORPHAN_STUB", "critic_id": "النسائي . قال البخاري", "seg": "قال النسائي . قال البخاري:", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": "البخاري في تاريخ وفاته . ١٠٦٣ د", "seg": "قال البخاري في تاريخ وفاته . ١٠٦٣ د:", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال مطين في تاريخ وفاته . من اسمه", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال خليفة بن خياط، وكذلك قال مطين في تاريخ وفاته.", "source": "deterministic_stub"}
+{"entry": "1279", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1300", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال أبو", "source": "deterministic_stub"}
+{"entry": "1396", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1415", "class": "ORPHAN_STUB", "critic_id": "سليمان بن أبي شيخ", "seg": "وقال سليمان بن أبي شيخ:", "source": "deterministic_stub"}
+{"entry": "1460", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1465", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1466", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال مغيرة بن حكيم عن أبيه بهذا. من اسمه", "source": "deterministic_stub"}
+{"entry": "1478", "class": "ORPHAN_STUB", "critic_id": "أبو عبد الله البخاري", "seg": "قال أبو عبد الله البخاري:", "source": "deterministic_stub"}
+{"entry": "1523", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1524", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1540", "class": "ORPHAN_STUB", "critic_id": "النسائي", "seg": "وقال النسائي:", "source": "deterministic_stub"}
+{"entry": "1550", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1618", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1638", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو داود ليس بشيء.", "source": "deterministic_stub"}
+{"entry": "1640", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1651", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1693", "class": "ORPHAN_STUB", "critic_id": "مرة ليس بذاك, قال", "seg": "وقال مرة ليس بذاك, قال:", "source": "deterministic_stub"}
+{"entry": "1697", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1730", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1739", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1740", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1760", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1762", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال إسحاق بن منصور عن يحيى بن معين، وأبو زرعة، وأبو", "source": "deterministic_stub"}
+{"entry": "1763", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1772", "class": "ORPHAN_STUB", "critic_id": "أبو القاسم في تاريخ دمشق", "seg": "قال أبو القاسم في تاريخ دمشق:", "source": "deterministic_stub"}
+{"entry": "1776", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1809", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1905", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1907", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1985", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "1993", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2003", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2016", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2050", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2053", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال مطين في تاريخ وفاته كما قال محمد بن سعد .", "source": "deterministic_stub"}
+{"entry": "", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2109", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2112", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2127", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2131", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2158", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2201", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2233", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2235", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2270", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2274", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2299", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2303", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2318", "class": "ORPHAN_STUB", "critic_id": "أبو زرعة", "seg": "قال أبو زرعة:", "source": "deterministic_stub"}
+{"entry": "2339", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال أبو", "source": "deterministic_stub"}
+{"entry": "2353", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2411", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2415", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2470", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2481", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2500", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2538", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2548", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2550", "class": "ORPHAN_STUB", "critic_id": "البخاري. وقال أبو حاتم ابن حبان في كتاب الثقات", "seg": "قال البخاري. وقال أبو حاتم ابن حبان في كتاب الثقات :", "source": "deterministic_stub"}
+{"entry": "2572", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2585", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2587", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2633", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2636", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2640", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2642", "class": "ORPHAN_STUB", "critic_id": "أبو حاتم", "seg": "وقال أبو حاتم :", "source": "deterministic_stub"}
+{"entry": "2664", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2665", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال مستقيم الحديث.", "source": "deterministic_stub"}
+{"entry": "2695", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2700", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2712", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2718", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2724", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2724", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2743", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2750", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2887", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2833", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال عبد العزيز", "source": "deterministic_stub"}
+{"entry": "2846", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2846", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2847", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2912", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2925", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال سعيد بن سليمان الواسطي، عن ميمون أبي", "source": "deterministic_stub"}
+{"entry": "2944", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2947", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2969", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2976", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2991", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2997", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2997", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "2997", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3003", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3010", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3024", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3078", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3088", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3116", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3125", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3132", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3144", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3149", "class": "ORPHAN_STUB", "critic_id": "النسائي . روى له الجماعة. ٣١٥٠ - ع", "seg": "قال النسائي . روى له الجماعة. ٣١٥٠ - ع:", "source": "deterministic_stub"}
+{"entry": "3182", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3195", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3208", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3227", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال عبد الله بن أحمد بن حنبل ، عن أبيه، منكر الحديث.", "source": "deterministic_stub"}
+{"entry": "3231", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال محمد بن", "source": "deterministic_stub"}
+{"entry": "3252", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3253", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال يحيى بن معين ، ومحمد بن عبد الله بن نمير، وعلي بن", "source": "deterministic_stub"}
+{"entry": "3262", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3263", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3267", "class": "ORPHAN_STUB", "critic_id": "لا أعرفه . ٣٢٦٨ - خ خد س ق", "seg": "وقال لا أعرفه . ٣٢٦٨ - خ خد س ق:", "source": "deterministic_stub"}
+{"entry": "3289", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3296", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3318", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال أبو همام الوليد بن شجاع، عن", "source": "deterministic_stub"}
+{"entry": "3321", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو داود فيما روى عنه أبو الحسن بن ال", "source": "deterministic_stub"}
+{"entry": "3329", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أحمد بن", "source": "deterministic_stub"}
+{"entry": "3344", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3353", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال محمد بن", "source": "deterministic_stub"}
+{"entry": "3386", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3397", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3437", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3438", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3466", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3481", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3501", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3507", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3512", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3536", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3539", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3549", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال الحافظ أبو محمد", "source": "deterministic_stub"}
+{"entry": "3551", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3560", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3573", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3575", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3586", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال أحمد بن", "source": "deterministic_stub"}
+{"entry": "3606", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3646", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال عبيد بن عقيل (س) ، عن يونس بن أبي إسحاق، عن", "source": "deterministic_stub"}
+{"entry": "3679", "class": "ORPHAN_STUB", "critic_id": "يحيى بن معين", "seg": "قال عباس الدوري ، عن يحيى بن معين:", "source": "deterministic_stub"}
+{"entry": "3688", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3698", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3700", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3703", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال عباس الدوري ، عن يحيى بن معين، كذاب.", "source": "deterministic_stub"}
+{"entry": "3708", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3714", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3728", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3748", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3748", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو عمر بن", "source": "deterministic_stub"}
+{"entry": "3750", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3772", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3774", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3776", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3796", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو حاتم يكتب حديثه، ولا يحتج به.", "source": "deterministic_stub"}
+{"entry": "3818", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3839", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3873", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3888", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3923", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال عمر بن أبي سلمة بن", "source": "deterministic_stub"}
+{"entry": "3947", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3952", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3964", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3970", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3988", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3992", "class": "ORPHAN_STUB", "critic_id": "يعقوب بن شيبة نحو ذلك . روى له الجماعة. ٣٩٩٣ - خ ٤", "seg": "وقال يعقوب بن شيبة نحو ذلك . روى له الجماعة. ٣٩٩٣ - خ ٤:", "source": "deterministic_stub"}
+{"entry": "3999", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3408", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3416", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال علي بن المديني، منكر الحديث.", "source": "deterministic_stub"}
+{"entry": "3484", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3508", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3525", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3529", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3537", "class": "ORPHAN_STUB", "critic_id": "ابن حجر = روى له الجماعة . ٣٥٤٠ - م س", "seg": "وقال ابن حجر = روى له الجماعة . ٣٥٤٠ - م س:", "source": "deterministic_stub"}
+{"entry": "3548", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3560", "class": "ORPHAN_STUB", "critic_id": "أبو بكر بن أبي عاصم فيمن مات سنة خمسين ومئتين", "seg": "وقال أبو بكر بن أبي عاصم فيمن مات سنة خمسين ومئتين:", "source": "deterministic_stub"}
+{"entry": "3561", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو داود ، وأبو حاتم ، و", "source": "deterministic_stub"}
+{"entry": "3586", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3588", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3589", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال حدثني", "source": "deterministic_stub"}
+{"entry": "3610", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال غيره مات بدمشق . •", "source": "deterministic_stub"}
+{"entry": "3638", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3650", "class": "ORPHAN_STUB", "critic_id": "سفيان، والله أعلم. ٣٦٥٢ - س", "seg": "قال الفريابي عن سفيان، والله أعلم. ٣٦٥٢ - س:", "source": "deterministic_stub"}
+{"entry": "3702", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3740", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3754", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3759", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3775", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3782", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3808", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3829", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال محمد بن", "source": "deterministic_stub"}
+{"entry": "3843", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3876", "class": "ORPHAN_STUB", "critic_id": "البخاري", "seg": "قال البخاري :", "source": "deterministic_stub"}
+{"entry": "3882", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3919", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3932", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال محمد بن سعد .", "source": "deterministic_stub"}
+{"entry": "3938", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "3944", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال النسائي.", "source": "deterministic_stub"}
+{"entry": "3957", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال ، روى عن عثمان وعلي .", "source": "deterministic_stub"}
+{"entry": "3979", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال عباس الدوري ، عن يحيى بن معين، ليس بشيء .", "source": "deterministic_stub"}
+{"entry": "3992", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4048", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو بكر بن أبي خيثمة، عن", "source": "deterministic_stub"}
+{"entry": "4057", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4105", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال الشيخ الخبيث.", "source": "deterministic_stub"}
+{"entry": "4113", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4138", "class": "ORPHAN_STUB", "critic_id": "أبو سعيد بن يونس", "seg": "وقال أبو سعيد بن يونس:", "source": "deterministic_stub"}
+{"entry": "4142", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو", "source": "deterministic_stub"}
+{"entry": "4145", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4159", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4168", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4169", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4171", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال الحافظ أبو بكر الخطيب - فيما", "source": "deterministic_stub"}
+{"entry": "4179", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4206", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4212", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4254", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4258", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4275", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4283", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال القرآن مخلوق فهو كافر. •", "source": "deterministic_stub"}
+{"entry": "4293", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4322", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4330", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4339", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4364", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4367", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4393", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4418", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4456", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4460", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4487", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4498", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4522", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4526", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4544", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4559", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4559", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4602", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4619", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4624", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4635", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4645", "class": "ORPHAN_STUB", "critic_id": "أبو عبد الرحمن القحذمي", "seg": "قال أبو عبد الرحمن القحذمي:", "source": "deterministic_stub"}
+{"entry": "4689", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4735", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4736", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4747", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4782", "class": "ORPHAN_STUB", "critic_id": "العجلي ، والنسائي. وقال محمد بن سعد", "seg": "قال العجلي ، والنسائي. وقال محمد بن سعد :", "source": "deterministic_stub"}
+{"entry": "4783", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4806", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4827", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4848", "class": "ORPHAN_STUB", "critic_id": "الشعبي لقتادة حاطب ليل. قال سفيان", "seg": "قال الشعبي لقتادة حاطب ليل. قال سفيان:", "source": "deterministic_stub"}
+{"entry": "4848", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال سعيد بن جبير، قال أبو قلابة.", "source": "deterministic_stub"}
+{"entry": "4856", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4861", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4888", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4892", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4919", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4921", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4935", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "4996", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5044", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال أبو علي", "source": "deterministic_stub"}
+{"entry": "5049", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال الله، وقال الرسول، وهم يقولون.", "source": "deterministic_stub"}
+{"entry": "5054", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال البخاري ، وأبو القاسم البغوي ، و", "source": "deterministic_stub"}
+{"entry": "5063", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5063", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5081", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5091", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5091", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو موسى", "source": "deterministic_stub"}
+{"entry": "5103", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5112", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5117", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5127", "class": "ORPHAN_STUB", "critic_id": "أبو سعيد بن يونس في كتاب الغرباء", "seg": "وقال أبو سعيد بن يونس في كتاب الغرباء :", "source": "deterministic_stub"}
+{"entry": "5145", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال إبراهيم بن", "source": "deterministic_stub"}
+{"entry": "5154", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5185", "class": "ORPHAN_STUB", "critic_id": "ابن حبان في كتاب الثقات", "seg": "قال ابن حبان في كتاب الثقات :", "source": "deterministic_stub"}
+{"entry": "5209", "class": "ORPHAN_STUB", "critic_id": "البخاري ، وغيره في تاريخ وفاته . ٥٢١٠ - بخ ٤", "seg": "قال البخاري ، وغيره في تاريخ وفاته . ٥٢١٠ - بخ ٤:", "source": "deterministic_stub"}
+{"entry": "5224", "class": "ORPHAN_STUB", "critic_id": "ابن حبان في كتاب الثقات", "seg": "وقال ابن حبان في كتاب الثقات :", "source": "deterministic_stub"}
+{"entry": "5253", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5257", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال القاسم بن إبراهيم بن أحمد الملطي، و", "source": "deterministic_stub"}
+{"entry": "5271", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5284", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5392", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5417", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5419", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5431", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال النسائي، وابن حبان في تاريخ وفاته. وقال", "source": "deterministic_stub"}
+{"entry": "5444", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5454", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5458", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5486", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال علي بن", "source": "deterministic_stub"}
+{"entry": "5511", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5544", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال الحسين بن الحسن الرازي، عن يحيى بن معين كذاب.", "source": "deterministic_stub"}
+{"entry": "5552", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال عمر بن", "source": "deterministic_stub"}
+{"entry": "5569", "class": "ORPHAN_STUB", "critic_id": "ابن حبان في كتاب الثقات", "seg": "وقال ابن حبان في كتاب الثقات :", "source": "deterministic_stub"}
+{"entry": "5570", "class": "ORPHAN_STUB", "critic_id": "يروي أشياء منكرة. وقال صالح بن أحمد بن حنبل", "seg": "وقال يروي أشياء منكرة. وقال صالح بن أحمد بن حنبل:", "source": "deterministic_stub"}
+{"entry": "5586", "class": "ORPHAN_STUB", "critic_id": "أبو بكر بن أبي عاصم في تاريخ وفاته . ٥٥٨٧ - د س", "seg": "قال أبو بكر بن أبي عاصم في تاريخ وفاته . ٥٥٨٧ - د س:", "source": "deterministic_stub"}
+{"entry": "5637", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5639", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5702", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال طلحة بن", "source": "deterministic_stub"}
+{"entry": "5704", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5768", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال البخاري منكر الحديث.", "source": "deterministic_stub"}
+{"entry": "5774", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5802", "class": "ORPHAN_STUB", "critic_id": "أبو حاتم بن حبان في كتاب الثقات", "seg": "قال أبو حاتم بن حبان في كتاب الثقات :", "source": "deterministic_stub"}
+{"entry": "5811", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال القائل السلام على الله ... الحديث. من اسمه", "source": "deterministic_stub"}
+{"entry": "5832", "class": "ORPHAN_STUB", "critic_id": "أبو القاسم في المشايخ النبل", "seg": "وقال أبو القاسم في المشايخ النبل:", "source": "deterministic_stub"}
+{"entry": "5838", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5840", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5841", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5850", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5851", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5912", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5928", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5929", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5944", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5976", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال كما قال ابن مهدي.", "source": "deterministic_stub"}
+{"entry": "5979", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "5990", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6004", "class": "ORPHAN_STUB", "critic_id": "فيه", "seg": "قال فيه:", "source": "deterministic_stub"}
+{"entry": "", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6059", "class": "ORPHAN_STUB", "critic_id": "أبو جعفر الطحاوي في تأريخ وفاته . ٦٠٦٠ - خت س ق", "seg": "قال أبو جعفر الطحاوي في تأريخ وفاته . ٦٠٦٠ - خت س ق:", "source": "deterministic_stub"}
+{"entry": "6070", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6124", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6410", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6154", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6184", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6187", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6210", "class": "ORPHAN_STUB", "critic_id": "إبراهيم بن يعقوب الجوزجاني", "seg": "وقال إبراهيم بن يعقوب الجوزجاني :", "source": "deterministic_stub"}
+{"entry": "6220", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6220", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6226", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6251", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6252", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6293", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال وأين أنا من موسى؟ يرفع موسى ويقدمه على نفسه .", "source": "deterministic_stub"}
+{"entry": "6315", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6344", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6359", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6376", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6376", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6383", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6407", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6412", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6419", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6438", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6476", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6500", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6506", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6517", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6588", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6597", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6602", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6606", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6619", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6630", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال النسائي ليس به بأس، قاله يحيى.", "source": "deterministic_stub"}
+{"entry": "6630", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال النسائي ليس به بأس، قاله يحيى.", "source": "deterministic_stub"}
+{"entry": "6630", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال النسائي ليس به بأس، قاله يحيى.", "source": "deterministic_stub"}
+{"entry": "6632", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6655", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6697", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6700", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو زرعة شيخ لين الحديث.", "source": "deterministic_stub"}
+{"entry": "6700", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو حاتم شيخ يروي عن القاسم أحاديث منكرة.", "source": "deterministic_stub"}
+{"entry": "6700", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6704", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6717", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6719", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6731", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6748", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6748", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6752", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6767", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6771", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6779", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6780", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال إسحاق بن منصور ، عن", "source": "deterministic_stub"}
+{"entry": "6784", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال له الذبح . روى له ابن ماجه،", "source": "deterministic_stub"}
+{"entry": "6846", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6868", "class": "ORPHAN_STUB", "critic_id": "أبو شيخ", "seg": "قال أبو شيخ:", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": "أبو زرعة الدمشقي في تسمية نفر أهل زهد وفضل", "seg": "وقال أبو زرعة الدمشقي في تسمية نفر أهل زهد وفضل:", "source": "deterministic_stub"}
+{"entry": "6882", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6893", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6918", "class": "ORPHAN_STUB", "critic_id": "النسائي", "seg": "قال النسائي :", "source": "deterministic_stub"}
+{"entry": "6925", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال أبو زكريا، قال أبو زكريا.", "source": "deterministic_stub"}
+{"entry": "6936", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6952", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "6956", "class": "ORPHAN_STUB", "critic_id": "أبو حاتم بن حبان في كتاب الثقات", "seg": "وقال أبو حاتم بن حبان في كتاب الثقات :", "source": "deterministic_stub"}
+{"entry": "6974", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7005", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7012", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7022", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7026", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7039", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7047", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7059", "class": "ORPHAN_STUB", "critic_id": null, "seg": "قال إنه لم يسمع من جابر. ٧٠٦٠ -", "source": "deterministic_stub"}
+{"entry": "7080", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7094", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7099", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7111", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7120", "class": "ORPHAN_STUB", "critic_id": "أبي داود", "seg": "وقال أبو عبيد الآجري، عن أبي داود:", "source": "deterministic_stub"}
+{"entry": "7122", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7160", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7162", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7166", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7166", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7185", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7187", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7220", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال خليفة بن خياط ، وأبو عبيد القاسم بن سلام، و", "source": "deterministic_stub"}
+{"entry": "7257", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7299", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال أبو عمر بن عبد البر بعد هذه الترجمة . ٧٣٠٠ -", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": "أبو حاتم الرازي", "seg": "وقال عبد الرحمن بن أبي حاتم ، عن أبيه:", "source": "deterministic_stub"}
+{"entry": "", "class": "ORPHAN_STUB", "critic_id": "ابن حبان في كتاب الثقات", "seg": "وقال ابن حبان في كتاب الثقات :", "source": "deterministic_stub"}
+{"entry": "7421", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7510", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7536", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7578", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7599", "class": "ORPHAN_STUB", "critic_id": null, "seg": "وقال البخاري ليس بالقوي عندهم.", "source": "deterministic_stub"}
+{"entry": "7601", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7609", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7670", "class": "SCOPED_VERDICT", "critic_id": "ابن حبان", "phrases": ["ذكره ابن حبان في كتاب الثقات"], "scope": "GLOBAL", "semantics": ["LISTING_POS"], "source": "deterministic_ibn_hibban"}
+{"entry": "7710", "class": "ORPHAN_STUB", "critic_id": "فيه التوأم . ذكرناه للتمييز بينهما. • د ت ق", "seg": "وقال فيه التوأم . ذكرناه للتمييز بينهما. • د ت ق:", "source": "deterministic_stub"}

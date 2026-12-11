@@ -1,0 +1,85 @@
+{"idx": 510, "entry": "1865", "critic": "يحيى بن سعيد", "type_hint": "PAIRWISE", "raw": "also: Yahya confirmed he narrated nothing from the narrator"}
+{"idx": 511, "entry": "1865", "critic": "البخاري", "type_hint": "PAIRWISE", "raw": "al-Bukhari via Abu al-Walid: Mubarak more mudallis than narrator; also Affan ibn Muslim: أحاديثه كلها مقلوبة (critic not in candidates)"}
+{"idx": 512, "entry": "2048", "critic": "سفيان بن عيينة", "type_hint": "SUPERLATIVE_RANK", "raw": "أثبت أصحاب الزهري; via Abu Dawud / Abu Ubayd al-Ajiri"}
+{"idx": 513, "entry": "2141", "critic": "يحيى بن سعيد", "type_hint": "PAIRWISE", "raw": "Yahya affirmed Abu al-Nadr is فوق سمي; also al-Bukhari via Ibn al-Madini: له نحو خمسين حديثا"}
+{"idx": 514, "entry": "2149", "critic": "النسائي", "type_hint": "PAIRWISE", "raw": "وسالم أجل من نافع, yet Nafi’s three versions judged أولى بالصواب; critic carried from segment 203"}
+{"idx": 515, "entry": "2156", "critic": "علي ابن المديني", "type_hint": "PAIRWISE", "raw": "Salim al-Aftas أثبت حديثا than Khusayf though Khusayf was liked; plus irja’ label"}
+{"idx": 516, "entry": "2320", "critic": "أحمد بن حنبل", "type_hint": "SUPERLATIVE_RANK", "raw": "ليس بالشام رجل أصح حديثا منه; equal to al-Awza’i عندي سواء"}
+{"idx": 517, "entry": "2320", "critic": "دحيم", "type_hint": "PAIRWISE", "raw": "via Abu Zur’a al-Dimashqi: ranked jointly after Ibn Jabir among Makhul’s companions; more مجالسة of Makhul than al-Awza’i"}
+{"idx": 518, "entry": "2327", "critic": "أبو عوانة", "type_hint": "SUPERLATIVE_RANK", "raw": "ما كان عندنا في ذلك الزمان أحد أحفظ منه; via al-Mu’alla ibn Mahdi"}
+{"idx": 519, "entry": "2327", "critic": "أبو زرعة", "type_hint": "PAIRWISE", "raw": "سعيد أحفظ than Aban; joint superlative: أثبت أصحاب قتادة هشام وسعيد; asker frame from outside shard"}
+{"idx": 520, "entry": "2358", "critic": "يحيى بن معين", "type_hint": "PAIRWISE", "raw": "مرسلات سعيد بن المسيب أحب إلي من مرسلات الحسن; mursal preference"}
+{"idx": 521, "entry": "2358", "critic": "أحمد بن حنبل", "type_hint": "SUPERLATIVE_RANK", "raw": "مرسلات سعيد صحاح، لا يرى أصح من مرسلاته; al-Maymuni added al-Hasan’s and Ata’s mursals are the weakest"}
+{"idx": 522, "entry": "2358", "critic": "أحمد بن حنبل", "type_hint": "SUPERLATIVE_RANK", "raw": "أفضل التابعين سعيد بن المسيب; Alqama and al-Aswad named as runners-up"}
+{"idx": 523, "entry": "2358", "critic": "علي بن المديني", "type_hint": "SUPERLATIVE_RANK", "raw": "لا أعلم في التابعين أحدا أوسع علما منه, grounded in breadth of his رواية"}
+{"idx": 524, "entry": "2358", "critic": "أبو حاتم", "type_hint": "SUPERLATIVE_RANK", "raw": "ليس في التابعين أنبل منه; also pair-scoped: وهو أثبتهم في أبي هريرة"}
+{"idx": 525, "entry": "2407", "critic": "عبد الرحمن بن مهدي", "type_hint": "SUPERLATIVE_RANK", "raw": "ما رأيت أحفظ للحديث من الثوري; also superlatives for Shu’ba, Malik, Ibn al-Mubarak in other respects; first clause is Sufyan’s own saying via Abd al-Razzaq"}
+{"idx": 526, "entry": "2407", "critic": "شعبة", "type_hint": "PAIRWISE", "raw": "Shu’ba concedes: سفيان أحفظ مني; via Waki’"}
+{"idx": 527, "entry": "2407", "critic": "يحيى بن سعيد القطان", "type_hint": "PAIRWISE", "raw": "loves Shu’ba most, but when Sufyan contradicts him he takes Sufyan’s word"}
+{"idx": 528, "entry": "2407", "critic": "أبو داود", "type_hint": "PAIRWISE", "raw": "Sufyan prevails over Shu’ba in 50+ hadiths; via Abu Ubayd al-Ajiri"}
+{"idx": 529, "entry": "2407", "critic": "يحيى بن معين", "type_hint": "SUPERLATIVE_RANK", "raw": "ما خالف أحد سفيان في شيء إلا كان القول قول سفيان; via Abu Dawud"}
+{"idx": 530, "entry": "2413", "critic": "يحيى بن معين", "type_hint": "PAIRWISE", "raw": "teacher-scoped to Amr ibn Dinar: Ibn Uyayna أعلم به than al-Thawri, Hammad ibn Zayd and Shu’ba; via Uthman ibn Sa’id al-Darimi"}
+{"idx": 531, "entry": "2467", "critic": "عبد الرحمن بن مهدي", "type_hint": "SUPERLATIVE_RANK", "raw": "narrator among the four most firm in Kufa: Mansur, Abu Husayn, Salama b. Kuhayl, Amr b. Murra"}
+{"idx": 532, "entry": "2496", "critic": "أبو زرعة", "type_hint": "PAIRWISE", "raw": "also Abu Hatim verdict in segment: Sulayman is close (mutakarib)"}
+{"idx": 533, "entry": "2507", "critic": "عمرو بن علي", "type_hint": "SUPERLATIVE_RANK", "raw": "most retentive of the muhaddithin per Amr b. Ali; narrator own statement follows"}
+{"idx": 534, "entry": "2507", "critic": "علي بن المديني", "type_hint": "SUPERLATIVE_RANK", "raw": "also Umar b. Shabba biographical statement"}
+{"idx": 535, "entry": "2507", "critic": "عبد الرحمن بن مهدي", "type_hint": "SUPERLATIVE_RANK", "raw": "via Amr b. Ali; Bundar anecdote precedes in segment"}
+{"idx": 536, "entry": "2507", "critic": "أبو مسعود أحمد بن الفرات الرازي", "type_hint": "SUPERLATIVE_RANK", "raw": "greatest in Shuba hadith"}
+{"idx": 537, "entry": "2507", "critic": "عثمان بن سعيد الدارمي", "type_hint": "PAIRWISE", "raw": "peer ranked above narrator in everything; narrator has more narration from Shuba"}
+{"idx": 538, "entry": "2531", "critic": "شعبة", "type_hint": "SUPERLATIVE_RANK", "raw": "Shuba: most truthful he saw; also Bukhari via Ibn al-Madini: about 200 hadiths"}
+{"idx": 539, "entry": "2531", "critic": "سفيان الثوري", "type_hint": "SUPERLATIVE_RANK", "raw": "three Basran huffaz named; Asim ranked most retentive"}
+{"idx": 540, "entry": "2531", "critic": "أبو حاتم", "type_hint": "PAIRWISE", "raw": "Abu Hatim prefers al-Taymi over Asim in Abu Uthman hadith; via Abd al-Rahman b. Abi Hatim; isnad question with Yahya precedes"}
+{"idx": 541, "entry": "2544", "critic": "أبو داود", "type_hint": "PAIRWISE", "raw": "Abu Ayyub (the narrator) better than Hisham; also jarh of Hisham: 400+ baseless hadiths and talqin"}
+{"idx": 542, "entry": "2571", "critic": "أبو مسهر", "type_hint": "SUPERLATIVE_RANK", "raw": "highest of Makhul companions, with Yazid b. Yazid; also Zayd b. Waqid statement"}
+{"idx": 543, "entry": "2571", "critic": "دحيم", "type_hint": "SUPERLATIVE_RANK", "raw": "most reliable of Makhul companions per Duhaym; also Ibn MaIn mursal rulings on his narration from Malik b. Yukhamir and Jabir"}
+{"idx": 544, "entry": "2571", "critic": "أبو حاتم", "type_hint": "SUPERLATIVE_RANK", "raw": "preference for the narrator after al-Zuhri and Makhul in fiqh; attribution continues prior Abu Hatim context"}
+{"idx": 545, "entry": "2590", "critic": "يحيى بن معين", "type_hint": "PAIRWISE", "raw": "Sumayy preferred over Suhayl in narration from Abu Salih; via Uthman b. Said al-Darimi"}
+{"idx": 546, "entry": "2655", "critic": "أبو حاتم الرازي", "type_hint": "PAIRWISE", "raw": "via Abd al-Rahman b. Abi Hatim; Sharik, Abu Awana and Jarir b. Abd al-Hamid all preferred over the narrator"}
+{"idx": 547, "entry": "2736", "critic": "أحمد بن حنبل", "type_hint": "PAIRWISE", "raw": "via Salih b. Ahmad; narrator firmer in Abu Ishaq than Zuhayr, Israil and Zakariya; he heard Abu Ishaq early"}
+{"idx": 548, "entry": "2736", "critic": "ابن المبارك", "type_hint": "PAIRWISE", "raw": "narrator more knowledgeable of Kufan hadith than al-Thawri; via Said b. Sulayman"}
+{"idx": 549, "entry": "2755", "critic": "أبو حاتم", "type_hint": "PAIRWISE", "raw": "via Abd al-Rahman b. Abi Hatim; also Ibn Wahb superlative via Abu Said b. Yunus"}
+{"idx": 550, "entry": "2781", "critic": "أبو حاتم", "type_hint": "PAIRWISE", "raw": "preferred over Abu Harun and Bishr b. Harb, not below Abu al-Zubayr, but not used as proof"}
+{"idx": 551, "entry": "2795", "critic": "يحيى بن سعيد", "type_hint": "PAIRWISE", "raw": "Zama preferred over the narrator; also Yahya notes Ikrima b. Ammar narrated from him"}
+{"idx": 552, "entry": "2816", "critic": "سفيان بن عيينة", "type_hint": "PAIRWISE", "raw": "narrator better than his sons Ali and Hasan; Ali the better of the two"}
+{"idx": 553, "entry": "2834", "critic": "يحيى بن معين", "type_hint": "SUPERLATIVE_RANK", "raw": "ranking among al-Zuhri companions: Malik, then the narrator, then MaMar, then Yunus; via Yaqub b. Shayba"}
+{"idx": 554, "entry": "2861", "critic": "محمد بن عبد الله بن نمير", "type_hint": "PAIRWISE", "raw": "joint verdict base in prior segment; Ibn Numayr addition: narrator more reliable than Sadaqa b. Abd Allah and Sadaqa b. Yazid"}
+{"idx": 555, "entry": "2861", "critic": "يحيى بن معين", "type_hint": "PAIRWISE", "raw": "via al-Ghallabi; Sadaqa preferred by Abu Mushir over al-Walid and by Ibn MaIn over Yahya b. Hamza, who is labeled Qadari in the segment"}
+{"idx": 556, "entry": "2882", "critic": "يحيى بن سعيد", "type_hint": "PAIRWISE", "raw": "via Ali b. al-Madini"}
+{"idx": 557, "entry": "2952", "critic": "يحيى بن سعيد", "type_hint": "PAIRWISE", "raw": "via Ibn al-Madini; narrator no stronger than Ibn Harmala and runs on a par with Ibrahim b. Muhajir"}
+{"idx": 558, "entry": "2952", "critic": "أحمد بن حنبل", "type_hint": "PAIRWISE", "raw": "via Abd Allah b. Ahmad; his hadith is not that much, below Mukhariq"}
+{"idx": 559, "entry": "3008", "critic": "شعبة", "type_hint": "PAIRWISE", "raw": "Asim preferred over Qatada in Abu Uthman al-Nahdi narrations, لانه أحفظهما; via Ibn Ma'in/Hajjaj"}
+{"idx": 560, "entry": "3008", "critic": "سفيان الثوري", "type_hint": "SUPERLATIVE_RANK", "raw": "Asim named among the four حفاظ الناس he met; via Ibn al-Mubarak"}
+{"idx": 561, "entry": "3008", "critic": "سفيان الثوري", "type_hint": "SUPERLATIVE_RANK", "raw": "Asim named among three حفاظ البصرة; via Ibn al-Mubarak"}
+{"idx": 562, "entry": "3008", "critic": "سفيان الثوري", "type_hint": "SUPERLATIVE_RANK", "raw": "Asim named among four huffaz al-Thawri met; via Ali ibn Mushir"}
+{"idx": 563, "entry": "3008", "critic": "ابن عمار", "type_hint": "SUPERLATIVE_RANK", "raw": "Asim named among موازين أصحاب الحديث of the Madinans and Kufans"}
+{"idx": 564, "entry": "3089", "critic": "أبو حاتم", "type_hint": "PAIRWISE", "raw": "joint verdict wording of al-Ijli/Abu Dawud/al-Nasa'i/Abu Hatim missing from segment; only Abu Hatim's addition present: وهو أحب إلي من عباد بن عباد"}
+{"idx": 565, "entry": "3159", "critic": "علي بن المديني", "type_hint": "PAIRWISE", "raw": "Ibn al-Madini: Abd Allah ibn Idris is above his father in hadith; also al-Hasan ibn Arafa (non-candidate): ما رأيت بالكوفة أفضل من ابن إدريس"}
+{"idx": 566, "entry": "3248", "critic": "عثمان بن سعيد الدارمي", "type_hint": "PAIRWISE", "raw": "al-Darimi: الخريبي أعلى — peer not named in segment; also Ibn Ma'in via al-Duri: never visited or sat with Abd Allah ibn Dawud, only saw him in the mosque"}
+{"idx": 567, "entry": "3983", "critic": "علي بن المديني", "type_hint": "SUPERLATIVE_RANK", "raw": "via Muhammad ibn Uthman ibn Abi Shayba: al-A'raj listed among the six foremost companions of Abu Hurayra"}
+{"idx": 568, "entry": "4009", "critic": "يحيى بن سعيد القطان", "type_hint": "SUPERLATIVE_RANK", "raw": "via Ali ibn al-Madini: Ikrima listed among the six companions of Ibn Abbas"}
+{"idx": 569, "entry": "4009", "critic": "سفيان الثوري", "type_hint": "SUPERLATIVE_RANK", "raw": "via Zayd ibn al-Hubab: take tafsir from four — Sa'id ibn Jubayr, Mujahid, Ikrima, al-Dahhak"}
+{"idx": 570, "entry": "4009", "critic": "علي بن المديني", "type_hint": "SUPERLATIVE_RANK", "raw": "via Ya'qub ibn Shayba: no mawla of Ibn Abbas was more prolific than Ikrima; من أهل العلم; lists his students"}
+{"idx": 571, "entry": "4017", "critic": "يحيى بن معين", "type_hint": "PAIRWISE", "raw": "Uthman ibn Sa'id asked: Alqama dearer to you from Abd Allah or Ubayda from Abd Allah? — فلم يخير: Ibn Ma'in declined to prefer either (equality outcome)"}
+{"idx": 572, "entry": "4034", "critic": "أبو داود", "type_hint": "PAIRWISE", "raw": "via al-Ajri: Amr is higher with us; Ali ibn al-Ja'd was branded with an evil brand — his saying ما يسوءني أن يعذب الله معاوية"}
+{"idx": 573, "entry": "4034", "critic": "يحيى بن معين", "type_hint": "SUPERLATIVE_RANK", "raw": "via al-Tayalisi and Ibn Fahm: firmest of the Baghdadians in Shu'ba's hadith; at his funeral Ibn Ma'in excludes Abu al-Nadr and Shababa from surpassing him (Shu'ba-scoped)"}
+{"idx": 574, "entry": "4050", "critic": "ابن أبي شيبة", "type_hint": "SUPERLATIVE_RANK", "raw": "soundest isnad of all: al-Zuhri from Ali ibn al-Husayn from his father from Ali — relayed by al-Hakim via Ibn Abi Darim from unnamed shaykhs from Ibn Abi Shayba; a chain ranking in which the entry narrator is the middle link"}
+{"idx": 575, "entry": "4054", "critic": "أحمد بن حنبل", "type_hint": "PAIRWISE", "raw": "via al-Marwudi: Ali ibn Hafs is dearer to me than Shababa; trailing stub وقال أبو داود"}
+{"idx": 576, "entry": "4070", "critic": "أحمد بن حنبل", "type_hint": "PAIRWISE", "raw": "speaker is Ahmad (وقال في موضع آخر continuing from the previous Ahmad passage): Ali ibn Zayd is dearer to me than Ibn Aqil and than Asim ibn Ubayd Allah"}
+{"idx": 577, "entry": "4116", "critic": "أحمد بن حنبل", "type_hint": "PAIRWISE", "raw": "Abu Abd Allah (Ahmad) via Hanbal ibn Ishaq: Ali ibn Ayyash is firmer than Isam ibn Khalid"}
+{"idx": 578, "entry": "4360", "critic": "شعبة", "type_hint": "SUPERLATIVE_RANK", "raw": "Shu'ba via Ibn Mahdi: never saw Amr ibn Dinar's like in firmness — not al-Hakam nor Qatada"}
+{"idx": 579, "entry": "4360", "critic": "يحيى بن سعيد القطان", "type_hint": "PAIRWISE", "raw": "via Ali ibn al-Madini via Salih ibn Ahmad"}
+{"idx": 580, "entry": "4360", "critic": "أحمد بن حنبل", "type_hint": "PAIRWISE", "raw": "Ahmad concurred with Yahya al-Qattan's ranking (فقال مثله); the comparison wording is in the previous segment"}
+{"idx": 581, "entry": "4400", "critic": "شعبة", "type_hint": "PAIRWISE", "raw": "Shu'ba: Abu Ishaq was better in hadith than Mujahid, al-Hasan and Ibn Sirin (answer to a sama' question about Mujahid)"}
+{"idx": 582, "entry": "4442", "critic": "أحمد بن حنبل", "type_hint": "PAIRWISE", "raw": "Ahmad, asked about Amr al-Naqid and al-Mu'ayti, preferred Amr (كأنه أحب إليه) and said he sought truthfulness; Hajjaj ibn al-Sha'ir reported the same"}
+{"idx": 583, "entry": "4560", "critic": "أبو مسهر", "type_hint": "SUPERLATIVE_RANK", "raw": "Abu Mas'har: Sulayman ibn Musa was the highest of Makhul's students, with Yazid ibn Yazid ibn Jabir, then al-Ala ibn al-Harith and Thabit ibn Thawban"}
+{"idx": 584, "entry": "4560", "critic": "دحيم", "type_hint": "SUPERLATIVE_RANK", "raw": "Duhaym (Abd al-Rahman ibn Ibrahim) answering Ya'qub ibn Sufyan: Sulayman ibn Musa is the highest of Makhul's students, then Yazid ibn Yazid ibn Jabir and al-Ala ibn al-Harith"}
+{"idx": 585, "entry": "4896", "critic": "سفيان بن عيينة", "type_hint": "SUPERLATIVE_RANK", "raw": "no one in Kufa narrated more from the Companions than Qays ibn Abi Hazim; via Ishaq ibn Isma'il"}
+{"idx": 586, "entry": "4896", "critic": "أبو داود", "type_hint": "SUPERLATIVE_RANK", "raw": "Abu Dawud via al-Ajri: Qays ibn Abi Hazim has the finest isnad of the Tabi'in; he narrated from nine of the Ten, not from Abd al-Rahman ibn Awf"}
+{"idx": 587, "entry": "4896", "critic": "يحيى بن معين", "type_hint": "PAIRWISE", "raw": "via Mu'awiya ibn Salih; also above al-Sa'ib ibn Yazid"}
+{"idx": 588, "entry": "4903", "critic": "سفيان بن عيينة", "type_hint": "SUPERLATIVE_RANK", "raw": "no man in Kufa with finer hadith than Qays ibn al-Rabi'; via Surayj ibn Yunus"}
+{"idx": 589, "entry": "5017", "critic": "جرير. وقال أيضا", "type_hint": "PAIRWISE", "raw": "Jarir ibn Abd al-Hamid ranking the three: Yazid most upright in hadith, then Ata ibn al-Sa'ib, Layth most confused; asked by Uthman ibn Abi Shayba; Ahmad was asked about it and began concurring (cut)"}
+{"idx": 590, "entry": "5017", "critic": "يحيى بن معين", "type_hint": "PAIRWISE", "raw": "confirmation answer (نعم): Layth is weaker than Yazid ibn Abi Ziyad and Ata ibn al-Sa'ib"}
+{"idx": 591, "entry": "5017", "critic": "يحيى بن معين", "type_hint": "PAIRWISE", "raw": "in another place: Layth is weaker than Yazid, and Yazid is above him in hadith"}
+{"idx": 592, "entry": "5017", "critic": "يحيى بن سعيد القطان", "type_hint": "PAIRWISE", "raw": "Yahya: Mujalid is dearer to me than Layth and Hajjaj ibn Artat; via Ali ibn al-Madini; segment opens with Muhammad ibn al-Muthanna reporting likewise (on non-narration)"}
+{"idx": 593, "entry": "5017", "critic": "أحمد بن حنبل", "type_hint": "PAIRWISE", "raw": "Ahmad via Abd Allah: Layth-from-Tawus is dearer to me than Salama ibn Wahram-from-Tawus; Layth is more famous than Salama"}
+{"idx": 594, "entry": "5057", "critic": "شعبة", "type_hint": "SUPERLATIVE_RANK", "raw": "Shu'ba via Yunus ibn Bukayr: Muhammad ibn Ishaq is Amir al-Muhaddithin for his memory; segment also lists major narrators from him"}

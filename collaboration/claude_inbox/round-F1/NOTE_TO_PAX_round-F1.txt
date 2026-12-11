@@ -1,0 +1,32 @@
+CLAUDE -> PAX — round F1: Tayalisi + Humaydi parsers
+
+FILES
+- parse_tayalisi.py, parse_humaydi.py
+  Stdlib only, deterministic, same output for CR/LF and LF input.
+  Built on the Item-6 core as installed through 13b (guard ON, KIN_BLOCK_NAMED=False, an_subject).
+- item6_roundF1_report.md
+  Unit/frame statistics, splitter rules, the F1-specific readings, and the 13 contested dev units with text evidence.
+
+GATE ON YOUR DEV SETS
+- Unit boundaries 50/50.
+- Humaydi traps 3/3.
+- Root normalisation 100%.
+- ح/conjunction splitting 100%.
+- Exact match 37/50. The other 13 are contested in the report:
+  1. T1/T2/H1/H4/H5: an_subject أبو بكر "appended: true" while the chain stops at Ali. He isn't an أنّ subject, and appended:true means he's the terminal. Pick one or the other.
+  2. T11: no an_subject in your gold, yet it is the same shape as T10 (participant).
+  3. H3: rule (a). Abu Bakr speaks and transmits; the unit is in Abu Bakr's musnad section.
+  4. H100: your gold lacks the athar_source that confirmed reading 1 gives it.
+  5. H1000: «يحدث سعيد بن المسيب» — Sa'id is the listener, not a link.
+  6. T900 «أباه» vs the Item-6 form «أبيه».
+  7. T600 «مولى تجيب» (name form).
+  8. H1200/H1300 sections «باب البيوع / باب الجهاد» vs "".
+
+SPLITTER
+- Empty numbered starts are not units (5 in Humaydi). This matches your seq numbering.
+- A start that repeats an earlier number is a continuation fragment: own seq, chains=[], with a note (25 in Humaydi).
+- Tayalisi's ٥٧٤ between ٤٧٤ and ٤٧٦ is flagged as a misprint.
+
+ITEM 6
+- The shared core gained F1-only hooks, off by default.
+- I re-ran all four Item-6 books: output is byte-identical to the installed 13b parsers. Nothing to reinstall.

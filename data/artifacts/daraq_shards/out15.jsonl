@@ -1,0 +1,45 @@
+{"case": 3546, "none": true, "why": "verdict hedged (يشبه أن يكون القول قول سعيد); no explicit وهم against Qatada"}
+{"case": 3549, "none": true, "why": "no adjudication verdict in the case's own discussion"}
+{"case": 3557, "hub_name": "الأعمش", "erring_name": "سعد بن سعيد الجرجاني", "correct_names": ["سعيد بن مسروق", "عاصم بن أبي النجود"], "verdict_quote": "وكذلك رواه سعيد بن مسروق، وعاصم بن أبي النجود، عن أبي الضحى، عن مسروق، وهو الصواب"}
+{"case": 3564, "hub_name": "منصور", "erring_name": "عبد الصمد بن حسان", "correct_names": ["شعبة", "الثوري", "قيس", "جرير بن عبد الحميد"], "verdict_quote": "وخالفهم، عبد الصمد بن حسان، فرواه عن الثوري، عن منصور، عن أبي وائل، عن الأسود، عن عائشة، ووهم في قوله"}
+{"case": 3568, "none": true, "why": "main discussion truncated/absent; no verdict for this case"}
+{"case": 3571, "none": true, "why": "both routes treated as preserved (Abu Damra صحح القولين); no rejection of Isa b. Yunus"}
+{"case": 3575, "hub_name": "ابن عيينة", "erring_name": "محمد بن عبد الرحمن المقرئ", "correct_names": ["الحميدي", "أحمد بن حنبل", "سعيد بن منصور"], "verdict_quote": "ووهم في قوله: سعيد بن إبراهيم، إنما هو سعيد بن أبي سعيد المقبري"}
+{"case": 3576, "hub_name": "موسى بن عقبة", "erring_name": "أبو همام محمد بن الزبرقان", "correct_names": ["عبد العزيز بن المختار", "عبد العزيز بن المطلب", "الحسن بن أبي جعفر", "الأوزاعي"], "verdict_quote": "وخالفهم أبو همام محمد بن الزبرقان، فرواه عن موسى بن عقبة، عن أبي النضر، عن أبي سلمة، عن عائشة والقول الأول أصح"}
+{"case": 3579, "hub_name": "يحيى بن أبي كثير", "erring_name": "أبو داود الطيالسي", "correct_names": ["علي بن المبارك", "أبان بن يزيد العطار", "حرب بن شداد"], "verdict_quote": "ووهم فيه، وإنما هو عن محمد بن إبراهيم بن الحارث"}
+{"case": 3582, "none": true, "why": "no adjudication verdict stated"}
+{"case": 3583, "hub_name": "شريك", "erring_name": "عبد الله بن عامر بن زرارة", "correct_names": ["منجاب"], "verdict_quote": "عن أبي سلمة، عن أبي هريرة، والمرسل أصح"}
+{"case": 3591, "hub_name": "أبو داود", "erring_name": "محمد بن حميد الرازي", "correct_names": ["بكار بن قتيبة", "يحيى بن أبي طالب"], "verdict_quote": "ورواه محمد بن حميد الرازي، عن أبي داود، عن حرب، عن يحيى، عن أبي سلمة، لم يذكر فيه كلاب بن علي والأول أصح"}
+{"case": 3592, "hub_name": "زرارة ابن أوفى", "erring_name": "بهز بن حكيم", "correct_names": ["قتادة"], "verdict_quote": "فرواه عن زرارة بن أوفى، عن عائشة، لم يذكر سعد بن هشام، وقول قتادة أصح"}
+{"case": 3600, "hub_name": "أبو بكر بن أبي مريم", "erring_name": "محمد بن جعد", "correct_names": ["الوليد بن مسلم", "محمد بن حرب", "عيسى بن يونس", "بهلول بن حكيم"], "verdict_quote": "وخالفهم محمد بن جعد، رواه عن أبي بكر بن أبي مريم، عن حكيم بن عمير، وهو والد الأحوص بن حكيم، عن عائشة، والقول الأول أصح"}
+{"case": 3610, "hub_name": "مالك بن مغول", "erring_name": "الحسن بن عجلان", "correct_names": ["يحيى بن يمان", "ابن علية", "أبو أسامة", "وكيع بن الجراح"], "verdict_quote": "فقال: عن سعيد بن عبد الرحمن، عن عائشة، ووهم فيه، وإنما هو عبد الرحمن بن سعيد"}
+{"case": 3611, "hub_name": "إسماعيل ابن علية", "erring_name": "سهل بن صالح", "correct_names": ["أحمد بن حنبل"], "verdict_quote": "فرواه عن ابن علية، عن برد، عن سليمان بن يسار، عن عائشة، وقول أحمد أصح"}
+{"case": 3612, "hub_name": "يحيى بن أبي كثير", "erring_name": "عكرمة بن عمار", "correct_names": ["حرب بن شداد", "عقيل بن خالد", "حسين المعلم", "الأوزاعي", "شيبان"], "verdict_quote": "فرواه عكرمة بن عمار، عن يحيى، عن أبي سلمة، عن سالم، عن عائشة، ووهم فيه عكرمة"}
+{"case": 3615, "hub_name": "الزهري", "erring_name": "الأوزاعي", "correct_names": ["ابن أبي عتيق", "ابن مسافر"], "verdict_quote": "وقال النعمان بن راشد: عن الزهري، عن عروة، وأشبهها قول ابن أبي عتيق، وابن مسافر"}
+{"case": 3616, "hub_name": "الأوزاعي", "erring_name": "وكيع", "correct_names": ["الوليد بن مسلم", "الفريابي"], "verdict_quote": "فروياه عن الأوزاعي، عن عبدة، عن هلال، عن عائشة، وقولهما: عن الأوزاعي أصح من قول وكيع، عنه"}
+{"case": 3618, "none": true, "why": "accepted side transmitters unnamed (غيره); no named correct side"}
+{"case": 3620, "none": true, "why": "no adjudication verdict"}
+{"case": 3628, "none": true, "why": "no verdict accepting or rejecting a side"}
+{"case": 3634, "none": true, "why": "main dispute has no verdict; the وهم targets a lone sub-route with no named correct side at that level"}
+{"case": 3635, "hub_name": "يحيى بن سعيد الأنصاري", "erring_name": "علي بن عاصم", "correct_names": ["عبد الوهاب الثقفي", "يعلى بن عبيد"], "verdict_quote": "فروياه عن يحيى بن سعيد، عن ابن أبي مليكة، عن عبيد بن عمير، مرسلا، عن النبي ﷺ، وهو الصحيح"}
+{"case": 3638, "none": true, "why": "erring narrator unnamed in the text"}
+{"case": 3642, "hub_name": "ابن جريج", "erring_name": "إسماعيل بن عياش", "correct_names": ["حجاج", "عثمان بن عمر", "محمد بن عبد الله الأنصاري", "عبد الوهاب بن عطاء"], "verdict_quote": "رووه، عن ابن جريج، عن أبيه مرسلا، ولم يذكروا ابن أبي مليكة، وهو الصواب"}
+{"case": 3646, "hub_name": "أبي إسحاق السبيعي", "erring_name": "الحجاج", "correct_names": ["الحسن بن صالح"], "verdict_quote": "وخالفه الحجاج، رواه عن أبي إسحاق، عن عمرو بن شرحبيل، عن عائشة والأول أصح"}
+{"case": 3647, "none": true, "why": "no adjudication verdict stated"}
+{"case": 3656, "hub_name": "أشعث بن عبد الملك الحمراني", "erring_name": "النضر بن شميل", "correct_names": ["خالد بن الحارث", "معاذ بن معاذ", "غندر", "محمد بن عبد الله الأنصاري"], "verdict_quote": "فرواه عن أشعث، عن الحسن، عن عبد الله بن شقيق، عن عائشة ووهم في قوله: الحسن"}
+{"case": 3661, "none": true, "why": "accepted (mursal) route's transmitters from Ma'mar unnamed; no single erring narrator singled out"}
+{"case": 3673, "none": true, "why": "error is in the hub's own name (Abu Qutayba inverted it), not a branch-route adjudication"}
+{"case": 3683, "hub_name": "ابن علية", "erring_name": "علي بن حجر", "correct_names": ["يعقوب الدورقي"], "verdict_quote": "وروي، عن علي بن حجر، عن ابن علية، عن أيوب، عن أبي الخليل، عن أبي بردة، عن عائشة، وهو وهم"}
+{"case": 3688, "hub_name": "بديل بن ميسرة", "erring_name": "حماد بن زيد", "correct_names": ["حسين المعلم", "عبد الأعلى بن حسين", "سعيد بن أبي عروبة", "أبان بن يزيد العطار", "عبد الرحمن بن يزيد", "إبراهيم بن طهمان"], "verdict_quote": "وخالفهم حماد بن زيد، رواه عن بديل، عن عبد الله بن شقيق، عن عائشة والقول قول من قال: عن أبي الجوزاء"}
+{"case": 3694, "hub_name": "يحيى بن سعيد الأنصاري", "erring_name": "فرج بن فضالة", "correct_names": ["مالك بن أنس", "الليث بن سعد", "حماد بن سلمة", "جرير بن عبد الحميد", "عباد بن العوام", "حماد بن زيد"], "verdict_quote": "وقول فرج بن فضالة وهم، ومحمد بن إبراهيم هو الصواب، والحديث مرسل"}
+{"case": 3698, "hub_name": "مالك بن أنس", "erring_name": "يحيى بن صالح الوحاظي", "correct_names": ["ابن وهب", "الشافعي", "النفيلي", "القعنبي"], "verdict_quote": "وخالفهما ابن وهب، والشافعي، والنفيلي، والقعنبي، رووه، عن مالك، عن أبي الرجال، عن عمرة، مرسلا، وهو الصحيح"}
+{"case": 3701, "none": true, "why": "verdict conditional (فإن كان معمر حفظه... والله أعلم); no clear rejection of Ma'mar's route"}
+{"case": 3714, "hub_name": "أيوب السختياني", "erring_name": "إبراهيم بن طهمان", "correct_names": ["يزيد بن إبراهيم التستري", "سفيان الثوري"], "verdict_quote": "وخالفهما إبراهيم بن طهمان؛ فرواه، عن أيوب، عن أبي قلابة، عن معاذة، عن عائشة، والأول أصح"}
+{"case": 3721, "hub_name": "الحسن", "erring_name": "أشعث بن عبد الملك", "correct_names": ["يونس بن عبيد"], "verdict_quote": "وخالفهما أشعث بن عبد الملك، رواه عن الحسن، مرسلا عن عائشة، والأول أصح"}
+{"case": 3724, "hub_name": "نافع", "erring_name": "ليث بن أبي سليم", "correct_names": ["أيوب السختياني", "عبد الرحمن السراج", "عبد الله بن سليمان الطويل", "عبد الله بن نافع", "جرير بن حازم", "عبيد الله بن عمر"], "verdict_quote": "فروياه، عن نافع، عن القاسم بن محمد، عن عائشة، وحديث سائبة أشبه بالصواب"}
+{"case": 3726, "none": true, "why": "no adjudication verdict"}
+{"case": 3727, "hub_name": "شعبة", "erring_name": "يزيد بن أبي زياد الخراساني", "correct_names": ["علي بن الجعد", "عاصم بن علي"], "verdict_quote": "والصواب قول من قال: عن صفية، عن عائشة"}
+{"case": 3729, "none": true, "why": "no branch competition; only an identification/name correction about Abu Ishaq's wife"}
+{"case": 3730, "hub_name": "سعد بن إبراهيم", "erring_name": "مسعر", "correct_names": ["شعبة", "الثوري"], "verdict_quote": "ووهم في قوله: عن ابن عمر، وإنما رواه عن امرأة ابن عمر"}
+{"case": 3734, "none": true, "why": "no adjudication; both versions presented without a ruling"}
+{"case": 3738, "hub_name": "جرير بن حازم", "erring_name": "يزيد بن هارون", "correct_names": ["موسى بن إسماعيل أبو سلمة", "وهب بن جرير"], "verdict_quote": "فرواه، عن جرير، عن يزيد بن رومان، عن عروة بن الزبير، عن عائشة، والأول أصح"}

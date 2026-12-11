@@ -1,0 +1,49 @@
+{
+ "union_6777": {
+  "dropped_bleed_edges": {
+   "teachers": 8,
+   "students": 10
+  },
+  "records_with_remapped_refs": 26
+ },
+ "hub_9823": {
+  "t_bound": 28,
+  "t_names": 57,
+  "s_bound": 29,
+  "s_names": 53
+ },
+ "hub_9824": {
+  "t_bound": 1,
+  "t_names": 32,
+  "s_bound": 0,
+  "s_names": 25
+ },
+ "hub_9825": {
+  "t_bound": 19,
+  "t_names": 45,
+  "s_bound": 22,
+  "s_names": 40
+ },
+ "hub_9826": {
+  "t_bound": 8,
+  "t_names": 27,
+  "s_bound": 20,
+  "s_names": 34
+ },
+ "hub_9827": {
+  "t_bound": 0,
+  "t_names": 0,
+  "s_bound": 0,
+  "s_names": 0
+ },
+ "musaffa_teacher_link": 6952,
+ "said_8861": {
+  "teachers_before": 1,
+  "students_before": 0,
+  "teachers_after": 1,
+  "students_after": 0,
+  "names_t": 0,
+  "names_s": 0,
+  "added": 0
+ }
+}

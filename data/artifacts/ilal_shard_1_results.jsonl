@@ -1,0 +1,40 @@
+{"case": 3, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 6, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 7, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "أبو زرعة", "preferred_student": null, "quote": "قلت لأبي زرعة: الوهم ممن هو؟ قال: من الطفاوي"}
+{"case": 8, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 11, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 12, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 15, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "both", "preferred_student": "موسى بن سلمة", "quote": "قالا: هو خطأ؛ إنما هو: عن موسى بن سلمة"}
+{"case": 17, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو حاتم", "preferred_student": "شعبة", "quote": "عن يوسف بن ماهك، عن عبيد بن عمير؛ والصحيح حديث شعبة"}
+{"case": 18, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 19, "usable": true, "mode": "A", "blamed_student_index": 0, "category": "MEMORY", "critic": "أبو زرعة", "preferred_student": null, "quote": "قال أبو زرعة: هذا خطأ؛ أخطأ ضمرة"}
+{"case": 20, "usable": true, "mode": "A", "blamed_student_index": 0, "category": "MEMORY", "critic": "أبو حاتم", "preferred_student": null, "quote": "عن أبيه، عن جده، والوهم من حماد"}
+{"case": 21, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 24, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 25, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 27, "usable": true, "mode": "A", "blamed_student_index": 0, "category": "MEMORY", "critic": "أبو حاتم", "preferred_student": null, "quote": "رواه أبو عاصم؛ حدثنا عمرو بن علي، عنه، وأخطأ فيه"}
+{"case": 32, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "both", "preferred_student": "سعد بن عبيدة", "quote": "فقالا: هذا وهم؛ إنما هو: الأعمش، عن سعد بن عبيدة"}
+{"case": 35, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 37, "usable": true, "mode": "A", "blamed_student_index": 3, "category": "HONESTY", "critic": "أبو حاتم", "preferred_student": null, "quote": "قال أبي: ليس ذا بشيء. قلت: فتعرف أبا عمر الزهري؟ قال: لا"}
+{"case": 38, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 39, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو زرعة", "preferred_student": "غندر", "quote": "فقال أبو زرعة: الصحيح عندي حديث غندر"}
+{"case": 40, "usable": true, "mode": "A", "blamed_student_index": 0, "category": "MEMORY", "critic": "أبو زرعة", "preferred_student": null, "quote": "إن هذا خطأ؛ أخطأ فيه علي بن عاصم"}
+{"case": 41, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو حاتم", "preferred_student": "صفية بنت شيبة", "quote": "قال أبي: هذا خطأ؛ إنما هو: قتادة، عن صفية بنت شيبة، عن عائشة"}
+{"case": 42, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 44, "usable": true, "mode": "A", "blamed_student_index": 0, "category": "MEMORY", "critic": "both", "preferred_student": null, "quote": "إنما هو عبد الله بن عبيدالله بن عباس؛ أخطأ فيه حماد"}
+{"case": 46, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 48, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو حاتم", "preferred_student": "ابن إسحاق", "quote": "قال أبي: حديث ابن إسحاق أشبه، موقوف"}
+{"case": 50, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو حاتم", "preferred_student": "بكر بن مضر", "quote": "عن عراك بن مالك، عن عروة، عن عائشة، موقوف؛ وهذا أشبه"}
+{"case": 52, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "LINK_BREAK", "critic": "أبو حاتم", "preferred_student": null, "quote": "هذا خطأ؛ إنما هو حميد، عن أبي رجاء مولى أبي قلابة، عن أبي قلابة"}
+{"case": 54, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 55, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 56, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 57, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 61, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 70, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "LINK_BREAK", "critic": "أبو حاتم", "preferred_student": null, "quote": "عن ابن أبي الموالي، عن ابن عقيل، عن النبي (ص)، مرسل. قال أبي: والمرسل أشبه"}
+{"case": 74, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 75, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "أبو حاتم", "preferred_student": null, "quote": "قال أبي: إنما يروونه موقوف، وأسنده عبد الرزاق بأخرة"}
+{"case": 76, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "both", "preferred_student": "الحارث بن معاوية", "quote": "الصحيح: حديث مكحول، عن الحارث بن معاوية وأبي جندل، عن بلال"}
+{"case": 77, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 81, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 84, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}

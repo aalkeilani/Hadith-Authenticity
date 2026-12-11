@@ -1,0 +1,592 @@
+{
+ "entry": "١٤٨٢",
+ "header": "١٤٨٢ - خت م ٤: حماد بن سلمة بن دينار البصري ، أبو سلمة بن أبي صخرة مولى ربيعة بن مالك بن حنظلة من بني تميم، ويقال: مولى قريش، ويقال: مولى حميري بن كرامة، وهو ابن أخت حميد الطويل.",
+ "teachers_n": 122,
+ "students_n": 96,
+ "explicit_negative_links": [],
+ "raw_tuples": 49,
+ "pooled_groups": [
+  {
+   "critic": "أحمد بن حنبل",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 2,
+   "phrases": [
+    "أثبت الناس"
+   ],
+   "vias": [
+    "أبو طالب",
+    "الحسن الميموني"
+   ],
+   "feeds": "PEER_RANK"
+  },
+  {
+   "critic": "حنبل بن إسحاق",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "محمد بن حبيب",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "أبو بكر الخلال",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 2,
+   "phrases": [
+    "ثقة"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "لي عفان",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "لي في الحديث",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "أبو عبد الله",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 4,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "له",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 3,
+   "phrases": [
+    "ثقة",
+    "أثبت الناس"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "يحيى بن سعيد",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 3,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 6,
+   "phrases": [
+    "ثقة",
+    "أثبت الناس"
+   ],
+   "vias": [
+    "إسحاق بن منصور",
+    "عباس الدوري",
+    "عباس الدوري",
+    "أبو بكر بن أبي خيثمة",
+    "جعفر بن أبي عثمان الطيالسي",
+    "جعفر بن أبي عثمان الطيالسي"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "علي ابن المديني",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [
+    "أبو الحسن بن البراء"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "عمرو بن عاصم",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [
+    "إسحاق بن سيار النصيبي"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "حجاج بن المنهال",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "عبد الرحمن بن مهدي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 2,
+   "phrases": [],
+   "vias": [
+    "الأصمعي",
+    "عبد الرحمن بن عمرو رستة"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "أبو حاتم الرازي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 3,
+   "phrases": [],
+   "vias": [
+    "عبد الرحمن بن أبي حاتم",
+    "سوار بن عبد الله العنبري",
+    "أبو عبد الله التميمي"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "عبد الله بن المبارك",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "شهاب بن المعمر البلخي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "أبو عمر الجرمي النحوي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "عفان بن مسلم",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [
+    "حاتم بن الليث الجوهري"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "موسى بن إسماعيل",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [
+    "أيضا"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "موسى",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [
+    "أيضا"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "يونس بن محمد المؤدب",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [
+    "محمد بن عبيد الله بن المنادي"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "حاتم بن عبيد الله",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [
+    "رسته"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "البخاري",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 2,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "إسحاق بن عيسى ابن الطباع",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [
+    "سليمان بن عبد الجبار"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "قريش بن أنس",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [
+    "المفضل بن غسان الغلابي"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "حماد بن سلمة",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "محمد بن الحجاج",
+   "scope_kind": "TIME",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "يخطئ",
+    "تغير حفظه"
+   ],
+   "vias": [
+    "إسحاق بن الجراح"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "سليمان بن حرب، ومحمد بن محبوب",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "حجة"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "أبو أحمد الغطريفي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": ": حدثنا أبو أحمد، فذكره استشهد به البخاري، وقيل",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  }
+ ],
+ "comparatives": [
+  {
+   "type": "COMPARATIVE_RANK",
+   "critic": "أحمد بن حنبل",
+   "via": "أبو طالب",
+   "raw": "حماد بن سلمة أثبت الناس في حميد الطويل، سمع منه قديما.",
+   "match": "أثبت الناس في حميد"
+  },
+  {
+   "type": "COMPARATIVE_RANK",
+   "critic": "أحمد بن حنبل",
+   "via": "الحسن الميموني",
+   "raw": "حماد بن سلمة أثبت في ثابت من معمر.",
+   "match": "أثبت في ثابت من معمر."
+  },
+  {
+   "type": "COMPARATIVE_RANK_QA",
+   "critic": "محمد بن حبيب",
+   "via": null,
+   "raw": "وقال محمد بن حبيب: سمعت أبا عبد الله، وسئل عن حماد بن زيد، وحماد بن سلمة أيهما أحب إليك؟ قال: كلاهما. ووصف حماد بن زيد بوقار، وهدي، وعقل."
+  },
+  {
+   "type": "COMPARATIVE_RANK_QA",
+   "critic": "له",
+   "via": null,
+   "raw": "وقيل له: حماد بن سلمة، وحماد بن زيد إذا اجتمعا في حديث أيوب أيهما أحب إليك؟ قال: ما فيهما إلا ثقة، إلا أن ابن سلمة أقدم سماعا كتب عن أيوب في أول أمره، وحماد بن "
+  },
+  {
+   "type": "COMPARATIVE_RANK",
+   "critic": "له",
+   "via": null,
+   "raw": "أخبرني زكريا بن يحيى، قال: حدثنا أبو طالب أن أبا عبد الله، قال: حماد بن سلمة أعلم الناس بحديث حميد، وأصح حديثا. قال: وأخبرني زكريا بن يحيى في موضع آخر أن أبا طا",
+   "match": "أثبت الناس في حميد"
+  },
+  {
+   "type": "COMPARATIVE_RANK",
+   "critic": "يحيى بن معين",
+   "via": "أبو بكر بن أبي خيثمة",
+   "raw": "أثبت الناس في ثابت البناني حماد بن سلمة.",
+   "match": "أثبت الناس في ثابت"
+  }
+ ],
+ "failures": [
+  {
+   "seg": "وقال حنبل بن إسحاق: قلت لأبي عبد الله: وهيب، وحماد بن زيد، وحماد بن سلمة؟ قال: وهيب وهيب كأنه يوثقه، وحماد بن ",
+   "why": "no lexicon phrase matched",
+   "critic": "حنبل بن إسحاق"
+  },
+  {
+   "seg": "وقال أيضا: أخبرني موسى، يعني: ابن حمدون، قال: حدثنا حنبل، قال: سمعت أبا عبد الله يقول: يسند حماد بن سلمة عن أي",
+   "why": "no lexicon phrase matched",
+   "critic": "أبو بكر الخلال"
+  },
+  {
+   "seg": "وقال لي عفان: كان حماد بن زيد ربما",
+   "why": "no lexicon phrase matched",
+   "critic": "لي عفان"
+  },
+  {
+   "seg": "قال لي في الحديث: كيف",
+   "why": "no lexicon phrase matched",
+   "critic": "لي في الحديث"
+  },
+  {
+   "seg": "قال حماد بن سلمة؟",
+   "why": "attribution regex failed"
+  },
+  {
+   "seg": "قال أبو عبد الله: وكان حماد بن سلمة جالس أيوب أولا ثم تركه بعد، ثم لزمه حماد بن زيد بعد ذلك.",
+   "why": "no lexicon phrase matched",
+   "critic": "أبو عبد الله"
+  },
+  {
+   "seg": "وقال أيضا: أخبرني الحسن بن عبد الوهاب، قال: حدثنا الفضل بن زياد، قال: سمعت أبا عبد الله،",
+   "why": "no lexicon phrase matched",
+   "critic": "أبو عبد الله"
+  },
+  {
+   "seg": "وقال أيضا: أخبرني محمد بن جعفر، قال: حدثنا أبو الحارث أن أبا عبد الله قال: ما أحسن ما روى حماد عن حميد.",
+   "why": "no lexicon phrase matched",
+   "critic": "له"
+  },
+  {
+   "seg": "قال يحيى بن سعيد: سألت حميدا عن حديث الحسن فقال: لا أحفظه.",
+   "why": "no lexicon phrase matched",
+   "critic": "يحيى بن سعيد"
+  },
+  {
+   "seg": "وقال أيضا: أخبرني محمد بن علي، قال: حدثنا الأثرم أن أبا عبد الله قال: حميد يختلفون عنه اختلافا شديدا. قال: ولا",
+   "why": "no lexicon phrase matched",
+   "critic": "يحيى بن سعيد"
+  },
+  {
+   "seg": "وقال أيضا: أخبرنا موسى بن حمدون قال: حدثنا حنبل، قال:",
+   "why": "no lexicon phrase matched",
+   "critic": "يحيى بن سعيد"
+  },
+  {
+   "seg": "قال أبو عبد الله:",
+   "why": "no lexicon phrase matched",
+   "critic": "أبو عبد الله"
+  },
+  {
+   "seg": "قال أبو سلمة الخزاعي،",
+   "why": "attribution regex failed"
+  },
+  {
+   "seg": "قال حماد بن سلمة، إنما هو رجل مكان رجل. يعني مثل أحاديث حميد عن أنس، وعن الحسن هذه التي تختلف عنه.",
+   "why": "attribution regex failed"
+  },
+  {
+   "seg": "وقال أيضا: أخبرني عبد الملك الميموني، قال: حدثنا ابن حنبل، قال: حدثنا عفان، قال: حدثنا حماد بن سلمة قال: كانقت",
+   "why": "no lexicon phrase matched",
+   "critic": "أبو عبد الله"
+  },
+  {
+   "seg": "وقال عباس الدوري ، عن يحيى بن معين: حديثه في أول أمره وآخره واحد.",
+   "why": "no lexicon phrase matched",
+   "critic": "يحيى بن معين"
+  },
+  {
+   "seg": "وقال عنه أيضا: من خالف حماد بن سلمة في ثابت فالقول قول حماد. قيل: فسليمان بن المغيرة عن ثابت قال: سليمان ثبت، ",
+   "why": "no lexicon phrase matched",
+   "critic": "يحيى بن معين"
+  },
+  {
+   "seg": "وقال جعفر بن أبي عثمان الطيالسي، عن يحيى بن معين:من سمع من حماد بن سلمة الأصناف ففيها اختلاف، ومن سمع من حماد ",
+   "why": "no lexicon phrase matched",
+   "critic": "يحيى بن معين"
+  },
+  {
+   "seg": "وقال عنه أيضا: إذا رأيت إنسانا يقع في عكرمة، وفي حماد بن سلمة فاتهمه على الإسلام .",
+   "why": "no lexicon phrase matched",
+   "critic": "يحيى بن معين"
+  },
+  {
+   "seg": "وقال أبو الحسن بن البراء ، عن علي ابن المديني: لم يكن في أصحاب ثابت أثبت من حماد بن سلمة . وكان عند يحيى بن ال",
+   "why": "no lexicon phrase matched",
+   "critic": "علي ابن المديني"
+  },
+  {
+   "seg": "وقال إسحاق بن سيار النصيبي، عن عمرو بن عاصم: كتبت عن حماد بن سلمة بضعة عشر ألفا.",
+   "why": "no lexicon phrase matched",
+   "critic": "عمرو بن عاصم"
+  },
+  {
+   "seg": "وقال حجاج بن المنهال: حدثنا حماد بن سلمة، وكان من أئمة الدين.",
+   "why": "no lexicon phrase matched",
+   "critic": "حجاج بن المنهال"
+  },
+  {
+   "seg": "وقال الأصمعي، عن عبد الرحمن بن مهدي: حماد بنسلمة صحيح السماع، حسن اللقى، أدرك الناس، لم يتهم بلون من الألوان، ",
+   "why": "no lexicon phrase matched",
+   "critic": "عبد الرحمن بن مهدي"
+  },
+  {
+   "seg": "وقال عبد الرحمن بن أبي حاتم ، عن أبيه: حماد بن سلمة في ثابت، وعلي بن زيد أحب إلي من همام، وهو أضبط الناس وأعلم",
+   "why": "no lexicon phrase matched",
+   "critic": "أبو حاتم الرازي"
+  },
+  {
+   "seg": "وقال عبد الله بن المبارك: دخلت البصرة فما رأيت أحدا أشبه بمسالك الأول من حماد بن سلمة.",
+   "why": "no lexicon phrase matched",
+   "critic": "عبد الله بن المبارك"
+  },
+  {
+   "seg": "وقال شهاب بن المعمر البلخي: كان حماد بن سلمة يعد من الأبدال، وعلامة الأبدال أن لا يولد لهم، تزوج سبعين امرأة ف",
+   "why": "no lexicon phrase matched",
+   "critic": "شهاب بن المعمر البلخي"
+  },
+  {
+   "seg": "وقال أبو عمر الجرمي النحوي: ما رأيت فقيها قط أفصح من عبد الوارث، وكان حماد بن سلمة أفصح منه.",
+   "why": "no lexicon phrase matched",
+   "critic": "أبو عمر الجرمي النحوي"
+  },
+  {
+   "seg": "وقال حاتم بن الليث الجوهري ، عن عفان بن مسلم: قد رأيت من هو أعبد من حماد بن سلمة، ولكن ما رأيت أشد مواظبة على ",
+   "why": "no lexicon phrase matched",
+   "critic": "عفان بن مسلم"
+  },
+  {
+   "seg": "وقال أيضا ، عن موسى بن إسماعيل: حدثنا حماد بنزيد، قال: ما كنا نأتي أحدا نتعلم شيئا بنية في ذلك الزمان إلا حماد",
+   "why": "no lexicon phrase matched",
+   "critic": "موسى بن إسماعيل"
+  },
+  {
+   "seg": "وقال أيضا عن موسى : لو قلت لكم: أني ما رأيت حماد بن سلمة ضاحكا قط صدقتكم، كان مشغولا بنفسه إما أن يحدث وإما أن",
+   "why": "no lexicon phrase matched",
+   "critic": "موسى"
+  },
+  {
+   "seg": "وقال عبد الرحمن بن عمرو رستة ، عن عبد الرحمن بن مهدي: لو قيل لحماد بن سلمة: إنك تموت غدا ما قدر أن يزيد في الع",
+   "why": "no lexicon phrase matched",
+   "critic": "عبد الرحمن بن مهدي"
+  },
+  {
+   "seg": "وقال محمد بن عبيد الله بن المنادي ، عن يونس بن محمد المؤدب: مات حماد بن سلمة في المسجد وهو يصلي.",
+   "why": "no lexicon phrase matched",
+   "critic": "يونس بن محمد المؤدب"
+  },
+  {
+   "seg": "وقال سوار بن عبد الله العنبري عن أبيه: كنت آتي حماد بن سلمة في سوقه فإذا ربح في ثوب حبة أو حبتين شد جونته فلم ",
+   "why": "no lexicon phrase matched",
+   "critic": "أبو حاتم الرازي"
+  },
+  {
+   "seg": "وقال رسته، عن حاتم بن عبيد الله: كان حماد بن سلمة يدخل السوق فيربح دانقين في ثوب واحد فيرجع، فإذا ربح لو عرض ل",
+   "why": "no lexicon phrase matched",
+   "critic": "حاتم بن عبيد الله"
+  },
+  {
+   "seg": "وقال البخاري: سمعت آدم بن أبي إياس يقول: شهدت حماد بن سلمة ودعوه، يعني: السلطان - فقال: أحمل لحية حمراء إلى هؤ",
+   "why": "no lexicon phrase matched",
+   "critic": "البخاري"
+  },
+  {
+   "seg": "وقال أيضا: سمعت بعض أصحابنا يقول: عاد حماد بن سلمة سفيان الثوري، فقال سفيان: يا أبا سلمة أترى الله يغفر لمثلي؟",
+   "why": "no lexicon phrase matched",
+   "critic": "البخاري"
+  },
+  {
+   "seg": "وقال سليمان بن عبد الجبار، عن إسحاق بن عيسى ابن الطباع: سمعت حماد بن سلمة يقول: من طلب الحديث لغير الله مكر به",
+   "why": "no lexicon phrase matched",
+   "critic": "إسحاق بن عيسى ابن الطباع"
+  },
+  {
+   "seg": "وقال المفضل بن غسان الغلابي، عن قريش بن أنس:",
+   "why": "no lexicon phrase matched",
+   "critic": "قريش بن أنس"
+  },
+  {
+   "seg": "قال حماد بن سلمة: ما كان من شأني أن أحدث أبدا حتى رأيت أيوب، يعني: السختياني - في منامي فقال لي: حدث فإن الناس",
+   "why": "no lexicon phrase matched",
+   "critic": "حماد بن سلمة"
+  },
+  {
+   "seg": "وقال أبو عبد الله التميمي، عن أبيه: رأيت حماد بن سلمة في المنام فقلت: ما فعل بك ربك؟ قال: خيرا: قلت: ماذا؟ قال",
+   "why": "no lexicon phrase matched",
+   "critic": "أبو حاتم الرازي"
+  },
+  {
+   "seg": "وقال أبو أحمد الغطريفي: حدثنا عباس بن أحمد القراطيسي قال: حدثنا محمد بن سفيان بن أبي الزرد، قال: حدثنا الحكم ب",
+   "why": "no lexicon phrase matched",
+   "critic": "أبو أحمد الغطريفي"
+  },
+  {
+   "seg": "قال : حدثنا أبو أحمد، فذكره استشهد به البخاري، وقيل: إنه روى له حديثا واحدا عن أبي الوليد عنه عن ثابت، وروى له",
+   "why": "no lexicon phrase matched",
+   "critic": ": حدثنا أبو أحمد، فذكره استشهد به البخاري، وقيل"
+  }
+ ]
+}

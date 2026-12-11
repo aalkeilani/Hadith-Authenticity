@@ -1,0 +1,333 @@
+{"sid": 2664, "cls": "NOISE"}
+{"sid": 2665, "cls": "OTHER_NARRATOR"}
+{"sid": 2666, "cls": "NOISE"}
+{"sid": 2667, "cls": "NOISE"}
+{"sid": 2668, "cls": "NOISE"}
+{"sid": 2669, "cls": "OTHER_NARRATOR"}
+{"sid": 2670, "cls": "NOISE"}
+{"sid": 2671, "cls": "NOISE"}
+{"sid": 2672, "cls": "NOISE"}
+{"sid": 2673, "cls": "NOISE"}
+{"sid": 2674, "cls": "NOISE"}
+{"sid": 2675, "cls": "NOISE"}
+{"sid": 2676, "cls": "NOISE"}
+{"sid": 2677, "cls": "NOISE"}
+{"sid": 2678, "cls": "NOISE"}
+{"sid": 2679, "cls": "NOISE"}
+{"sid": 2680, "cls": "NOISE"}
+{"sid": 2681, "cls": "NOISE"}
+{"sid": 2682, "cls": "NOISE"}
+{"sid": 2683, "cls": "OTHER_NARRATOR"}
+{"sid": 2684, "cls": "NOISE"}
+{"sid": 2685, "cls": "NOISE"}
+{"sid": 2686, "cls": "NOISE"}
+{"sid": 2687, "cls": "NOISE"}
+{"sid": 2688, "cls": "NOISE"}
+{"sid": 2689, "cls": "NOISE"}
+{"sid": 2690, "cls": "NOISE"}
+{"sid": 2691, "cls": "OTHER_NARRATOR"}
+{"sid": 2692, "cls": "NOISE"}
+{"sid": 2693, "cls": "OTHER_NARRATOR"}
+{"sid": 2694, "cls": "NOISE"}
+{"sid": 2695, "cls": "NOISE"}
+{"sid": 2696, "cls": "OTHER_NARRATOR"}
+{"sid": 2697, "cls": "NOISE"}
+{"sid": 2698, "cls": "OTHER_NARRATOR"}
+{"sid": 2699, "cls": "NOISE"}
+{"sid": 2700, "cls": "OTHER_NARRATOR"}
+{"sid": 2701, "cls": "OTHER_NARRATOR"}
+{"sid": 2702, "cls": "NOISE"}
+{"sid": 2703, "cls": "NOISE"}
+{"sid": 2704, "cls": "NOISE"}
+{"sid": 2705, "cls": "NOISE"}
+{"sid": 2706, "cls": "NOISE"}
+{"sid": 2707, "cls": "NOISE"}
+{"sid": 2708, "cls": "NOISE"}
+{"sid": 2709, "cls": "NOISE"}
+{"sid": 2710, "cls": "NOISE"}
+{"sid": 2711, "cls": "NOISE"}
+{"sid": 2712, "cls": "NOISE"}
+{"sid": 2713, "cls": "NOISE"}
+{"sid": 2714, "cls": "NOISE"}
+{"sid": 2715, "cls": "NOISE"}
+{"sid": 2716, "cls": "NOISE"}
+{"sid": 2717, "cls": "NOISE"}
+{"sid": 2718, "cls": "OTHER_NARRATOR"}
+{"sid": 2719, "cls": "NOISE"}
+{"sid": 2720, "cls": "NOISE"}
+{"sid": 2721, "cls": "NOISE"}
+{"sid": 2722, "cls": "NOISE"}
+{"sid": 2723, "cls": "NOISE"}
+{"sid": 2724, "cls": "VERDICT", "critic": "وكيع", "phrase": "وثقه وكيع"}
+{"sid": 2725, "cls": "NOISE"}
+{"sid": 2726, "cls": "NOISE"}
+{"sid": 2727, "cls": "NOISE"}
+{"sid": 2728, "cls": "NOISE"}
+{"sid": 2729, "cls": "NOISE"}
+{"sid": 2730, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "لا بأس به"}
+{"sid": 2731, "cls": "LISTING"}
+{"sid": 2732, "cls": "NOISE"}
+{"sid": 2733, "cls": "VERDICT", "critic": "البزار", "phrase": "بصري ثقة مأمون"}
+{"sid": 2734, "cls": "NOISE"}
+{"sid": 2735, "cls": "VERDICT", "critic": "النسائي", "phrase": "لا بأس به"}
+{"sid": 2736, "cls": "OTHER_NARRATOR"}
+{"sid": 2737, "cls": "VERDICT", "critic": "النسائي", "phrase": "ثقة"}
+{"sid": 2738, "cls": "NOISE"}
+{"sid": 2739, "cls": "NOISE"}
+{"sid": 2740, "cls": "VERDICT", "critic": "ابن أبي شيبة", "phrase": "أثنى عليه خيرا"}
+{"sid": 2741, "cls": "VERDICT", "critic": "أبو حاتم", "phrase": "ضعفه أبو حاتم الرازي"}
+{"sid": 2742, "cls": "NOISE"}
+{"sid": 2743, "cls": "VERDICT", "critic": "ابن القطان", "phrase": "لا يعرف  حاله"}
+{"sid": 2744, "cls": "NOISE"}
+{"sid": 2745, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "يخطئ"}
+{"sid": 2746, "cls": "OTHER_NARRATOR"}
+{"sid": 2747, "cls": "NOISE"}
+{"sid": 2748, "cls": "OTHER_NARRATOR"}
+{"sid": 2749, "cls": "OTHER_NARRATOR"}
+{"sid": 2750, "cls": "OTHER_NARRATOR"}
+{"sid": 2751, "cls": "VERDICT", "critic": "عبد الرزاق", "phrase": "عدله عبد الرزاق"}
+{"sid": 2752, "cls": "VERDICT", "critic": "الأزدي", "phrase": "منكر الحديث"}
+{"sid": 2753, "cls": "NOISE"}
+{"sid": 2754, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 2755, "cls": "OTHER_NARRATOR"}
+{"sid": 2756, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "كان فاحش الوهم"}
+{"sid": 2757, "cls": "OTHER_NARRATOR"}
+{"sid": 2758, "cls": "VERDICT", "critic": "أبو حاتم", "phrase": "كان صدوقا"}
+{"sid": 2759, "cls": "OTHER_NARRATOR"}
+{"sid": 2760, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "وكان شيخا صالحا، ثقة من ثقات المسلمين"}
+{"sid": 2761, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "كان كثير الوهم، فاحش الخطإ"}
+{"sid": 2762, "cls": "NOISE"}
+{"sid": 2763, "cls": "OTHER_NARRATOR"}
+{"sid": 2764, "cls": "NOISE"}
+{"sid": 2765, "cls": "OTHER_NARRATOR"}
+{"sid": 2766, "cls": "VERDICT", "critic": "شعبة", "phrase": "كان شعبة سيئ الرأي فيه"}
+{"sid": 2767, "cls": "NOISE"}
+{"sid": 2768, "cls": "NOISE"}
+{"sid": 2769, "cls": "VERDICT", "critic": "إبراهيم بن أورمة", "phrase": "شيخ مثل إسماعيل ضيعوه"}
+{"sid": 2770, "cls": "NOISE"}
+{"sid": 2771, "cls": "NOISE"}
+{"sid": 2772, "cls": "OTHER_NARRATOR"}
+{"sid": 2773, "cls": "VERDICT", "critic": "العجلي", "phrase": "وثقه"}
+{"sid": 2774, "cls": "VERDICT", "critic": "أبو الفتح الأزدي", "phrase": "ثقة صدوق"}
+{"sid": 2775, "cls": "NOISE"}
+{"sid": 2776, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "ليس هو بالمعروف"}
+{"sid": 2777, "cls": "NOISE"}
+{"sid": 2778, "cls": "VERDICT", "critic": "الخطابي", "phrase": "أفلت  راويه مجهول"}
+{"sid": 2779, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 2780, "cls": "VERDICT", "critic": "الساجي", "phrase": "حديثا منكرا"}
+{"sid": 2781, "cls": "OTHER_NARRATOR"}
+{"sid": 2782, "cls": "NOISE"}
+{"sid": 2783, "cls": "OTHER_NARRATOR"}
+{"sid": 2784, "cls": "COMPARATIVE", "phrase": "أثبت الناس في نافع أيوب، وعبيد الله"}
+{"sid": 2785, "cls": "VERDICT", "critic": "ابن حجر", "phrase": "وهذا ضعيف"}
+{"sid": 2786, "cls": "VERDICT", "critic": "الساجي", "phrase": "يحدث بأحاديث لا يتابع عليها"}
+{"sid": 2787, "cls": "NOISE"}
+{"sid": 2788, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "أرجو أنه لا بأس به"}
+{"sid": 2789, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "كان ممن يخطئ"}
+{"sid": 2790, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "لا يعتبر بروايته"}
+{"sid": 2791, "cls": "NOISE"}
+{"sid": 2792, "cls": "OTHER_NARRATOR"}
+{"sid": 2793, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "لم أر في أحاديثه منكرا"}
+{"sid": 2794, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ليس بحديثه بأس"}
+{"sid": 2795, "cls": "OTHER_NARRATOR"}
+{"sid": 2796, "cls": "NOISE"}
+{"sid": 2797, "cls": "VERDICT", "critic": "عبد الحق", "phrase": "ضعيف"}
+{"sid": 2798, "cls": "OTHER_NARRATOR"}
+{"sid": 2799, "cls": "VERDICT", "critic": "ابن سعد", "phrase": "يروي أحاديث منكرة، ولا يحتجون بحديثه"}
+{"sid": 2800, "cls": "OTHER_NARRATOR"}
+{"sid": 2801, "cls": "VERDICT", "critic": "أحمد", "phrase": "ليس بأهل أن يحمل عنه"}
+{"sid": 2802, "cls": "VERDICT", "critic": "الجعابي", "phrase": "كان ثقة"}
+{"sid": 2803, "cls": "VERDICT", "critic": "الساجي", "phrase": "فيه لين"}
+{"sid": 2804, "cls": "NOISE"}
+{"sid": 2805, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "لم أر له حديثا منكرا"}
+{"sid": 2806, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "لا يحتج بأخباره إذا انفرد به عن علي"}
+{"sid": 2807, "cls": "OTHER_NARRATOR"}
+{"sid": 2808, "cls": "NOISE"}
+{"sid": 2809, "cls": "OTHER_NARRATOR"}
+{"sid": 2810, "cls": "NOISE"}
+{"sid": 2811, "cls": "NOISE"}
+{"sid": 2812, "cls": "OTHER_NARRATOR"}
+{"sid": 2813, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "كان فاحش الخطإ"}
+{"sid": 2814, "cls": "NOISE"}
+{"sid": 2815, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "ليس إسناده بذاك"}
+{"sid": 2816, "cls": "OTHER_NARRATOR"}
+{"sid": 2817, "cls": "VERDICT", "critic": "القطان", "phrase": "لا بأس به"}
+{"sid": 2818, "cls": "VERDICT", "critic": "ابن القطان", "phrase": "لا يعرف"}
+{"sid": 2819, "cls": "NOISE"}
+{"sid": 2820, "cls": "VERDICT", "critic": "ابن القطان", "phrase": "لا يعرف له حال"}
+{"sid": 2821, "cls": "VERDICT", "critic": "أبو داود", "phrase": "صدوق في الحديث"}
+{"sid": 2822, "cls": "VERDICT", "critic": "أحمد", "phrase": "ليس بمحمود الحديث"}
+{"sid": 2823, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "في حديثه اضطراب"}
+{"sid": 2824, "cls": "OTHER_NARRATOR"}
+{"sid": 2825, "cls": "VERDICT", "critic": "علي بن المديني", "phrase": "متروك"}
+{"sid": 2826, "cls": "NOISE"}
+{"sid": 2827, "cls": "NOISE"}
+{"sid": 2828, "cls": "VERDICT", "critic": "ابن القطان", "phrase": "لا يعرف"}
+{"sid": 2829, "cls": "LISTING"}
+{"sid": 2830, "cls": "VERDICT", "critic": "الحاكم", "phrase": "كان من الثقات"}
+{"sid": 2831, "cls": "VERDICT", "critic": "يحيي", "phrase": "هو ثقة"}
+{"sid": 2832, "cls": "OTHER_NARRATOR"}
+{"sid": 2833, "cls": "NOISE"}
+{"sid": 2834, "cls": "VERDICT", "critic": "أبو زرعة", "phrase": "لا يعرف"}
+{"sid": 2835, "cls": "OTHER_NARRATOR"}
+{"sid": 2836, "cls": "VERDICT", "critic": "البخاري", "phrase": "يتكلمون فيه"}
+{"sid": 2837, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "لا أعلم له شيئا منكرا"}
+{"sid": 2838, "cls": "OTHER_NARRATOR"}
+{"sid": 2839, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "كان صالحا"}
+{"sid": 2840, "cls": "OTHER_NARRATOR"}
+{"sid": 2841, "cls": "NOISE"}
+{"sid": 2842, "cls": "NOISE"}
+{"sid": 2843, "cls": "NOISE"}
+{"sid": 2844, "cls": "NOISE"}
+{"sid": 2845, "cls": "OTHER_NARRATOR"}
+{"sid": 2846, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "وثقه الدارقطني"}
+{"sid": 2847, "cls": "VERDICT", "critic": "محمد بن مسعود", "phrase": "ثقة"}
+{"sid": 2848, "cls": "VERDICT", "critic": "صالح بن محمد", "phrase": "لا بأس به"}
+{"sid": 2849, "cls": "NOISE"}
+{"sid": 2850, "cls": "NOISE"}
+{"sid": 2851, "cls": "VERDICT", "critic": "أبو حاتم", "phrase": "هو مجهول"}
+{"sid": 2852, "cls": "VERDICT", "critic": "عفان", "phrase": "كان عفان يحمل عليه"}
+{"sid": 2853, "cls": "NOISE"}
+{"sid": 2854, "cls": "NOISE"}
+{"sid": 2855, "cls": "OTHER_NARRATOR"}
+{"sid": 2856, "cls": "OTHER_NARRATOR"}
+{"sid": 2857, "cls": "NOISE"}
+{"sid": 2858, "cls": "NOISE"}
+{"sid": 2859, "cls": "OTHER_NARRATOR"}
+{"sid": 2860, "cls": "VERDICT", "critic": "ابن الجارود", "phrase": "ليس بثقة"}
+{"sid": 2861, "cls": "OTHER_NARRATOR"}
+{"sid": 2862, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "يروي عن القاسم وغيره أشياء موضوعة"}
+{"sid": 2863, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "لم أر له في مقدار ما يرويه حديثا منكرا"}
+{"sid": 2864, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "لا أعلم روى غير هذا الحديث الباطل"}
+{"sid": 2865, "cls": "OTHER_NARRATOR"}
+{"sid": 2866, "cls": "VERDICT", "critic": "ابن نمير", "phrase": "كان من أكذب الناس"}
+{"sid": 2867, "cls": "VERDICT", "critic": "مسلمة الأندلسي", "phrase": "وهو ثقة"}
+{"sid": 2868, "cls": "NOISE"}
+{"sid": 2869, "cls": "VERDICT", "critic": "محمد بن وضاح", "phrase": "وثقه محمد بن وضاح"}
+{"sid": 2870, "cls": "OTHER_NARRATOR"}
+{"sid": 2871, "cls": "OTHER_NARRATOR"}
+{"sid": 2872, "cls": "NOISE"}
+{"sid": 2873, "cls": "VERDICT", "critic": "النسائي", "phrase": "وثقه النسائي وحده"}
+{"sid": 2874, "cls": "VERDICT", "critic": "البخاري", "phrase": "روى منكرا"}
+{"sid": 2875, "cls": "VERDICT", "critic": "ابن يونس", "phrase": "كان ثقة"}
+{"sid": 2876, "cls": "NOISE"}
+{"sid": 2877, "cls": "NOISE"}
+{"sid": 2878, "cls": "NOISE"}
+{"sid": 2879, "cls": "NOISE"}
+{"sid": 2880, "cls": "OTHER_NARRATOR"}
+{"sid": 2881, "cls": "NOISE"}
+{"sid": 2882, "cls": "OTHER_NARRATOR"}
+{"sid": 2883, "cls": "VERDICT", "critic": "العقيلي", "phrase": "يخالف في بعض حديثه"}
+{"sid": 2884, "cls": "VERDICT", "critic": "أبو زرعة", "phrase": "صنعاني ثقة"}
+{"sid": 2885, "cls": "NOISE"}
+{"sid": 2886, "cls": "VERDICT", "critic": "ابن حجر", "phrase": "الصواب أنه ضعيف معروف"}
+{"sid": 2887, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "عامة ما يرويه منكر"}
+{"sid": 2888, "cls": "OTHER_NARRATOR"}
+{"sid": 2889, "cls": "OTHER_NARRATOR"}
+{"sid": 2890, "cls": "VERDICT", "critic": "أحمد بن حنبل", "phrase": "هو ثقة من الثقات"}
+{"sid": 2891, "cls": "VERDICT", "critic": "الأزدي", "phrase": "فيه نظر"}
+{"sid": 2892, "cls": "OTHER_NARRATOR"}
+{"sid": 2893, "cls": "NOISE"}
+{"sid": 2894, "cls": "OTHER_NARRATOR"}
+{"sid": 2895, "cls": "OTHER_NARRATOR"}
+{"sid": 2896, "cls": "NOISE"}
+{"sid": 2897, "cls": "VERDICT", "critic": "أبو حاتم", "phrase": "ليس بقوي"}
+{"sid": 2898, "cls": "NOISE"}
+{"sid": 2899, "cls": "VERDICT", "critic": "ابن عبد البر", "phrase": "ليس هو عندهم بالقوي"}
+{"sid": 2900, "cls": "OTHER_NARRATOR"}
+{"sid": 2901, "cls": "OTHER_NARRATOR"}
+{"sid": 2902, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لينه غير أبي حاتم يسيرا"}
+{"sid": 2903, "cls": "VERDICT", "critic": "مسلمة", "phrase": "صالح، لا بأس به"}
+{"sid": 2904, "cls": "NOISE"}
+{"sid": 2905, "cls": "NOISE"}
+{"sid": 2906, "cls": "NOISE"}
+{"sid": 2907, "cls": "VERDICT", "critic": "ابن القطان", "phrase": "لا يعرف"}
+{"sid": 2908, "cls": "NOISE"}
+{"sid": 2909, "cls": "NOISE"}
+{"sid": 2910, "cls": "VERDICT", "critic": "مسلمة", "phrase": "ثقة"}
+{"sid": 2911, "cls": "NOISE"}
+{"sid": 2912, "cls": "NOISE"}
+{"sid": 2913, "cls": "VERDICT", "critic": "مالك", "phrase": "ثقة"}
+{"sid": 2914, "cls": "VERDICT", "critic": "مروان بن محمد", "phrase": "ثقتان، ثبتان"}
+{"sid": 2915, "cls": "NOISE"}
+{"sid": 2916, "cls": "VERDICT", "critic": "أحمد", "phrase": "له أشياء منكرة"}
+{"sid": 2917, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 2918, "cls": "NOISE"}
+{"sid": 2919, "cls": "VERDICT", "critic": "ابن معين", "phrase": "لا أعرفه، وليس بثقة"}
+{"sid": 2920, "cls": "NOISE"}
+{"sid": 2921, "cls": "VERDICT", "critic": "ابن سعد", "phrase": "ثقة"}
+{"sid": 2922, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ليس بشيء"}
+{"sid": 2923, "cls": "NOISE"}
+{"sid": 2924, "cls": "NOISE"}
+{"sid": 2925, "cls": "OTHER_NARRATOR"}
+{"sid": 2926, "cls": "NOISE"}
+{"sid": 2927, "cls": "OTHER_NARRATOR"}
+{"sid": 2928, "cls": "NOISE"}
+{"sid": 2929, "cls": "NOISE"}
+{"sid": 2930, "cls": "OTHER_NARRATOR"}
+{"sid": 2931, "cls": "OTHER_NARRATOR"}
+{"sid": 2932, "cls": "VERDICT", "critic": "إسحاق بن راهويه", "phrase": "يحتج بحديثه"}
+{"sid": 2933, "cls": "VERDICT", "critic": "الترمذي", "phrase": "ليس بالحافظ عندهم"}
+{"sid": 2934, "cls": "NOISE"}
+{"sid": 2935, "cls": "VERDICT", "critic": "النسائي", "phrase": "وكان ثقة، أمينا، مأمونا"}
+{"sid": 2936, "cls": "VERDICT", "critic": "العجلي", "phrase": "وثقه العجلي"}
+{"sid": 2937, "cls": "VERDICT", "critic": "أبو بكر بن أبي شيبة", "phrase": "وكان صدوقا"}
+{"sid": 2938, "cls": "VERDICT", "critic": "الذهبي", "phrase": "متوسط الحال"}
+{"sid": 2939, "cls": "VERDICT", "critic": "يحيى", "phrase": "كوفي ثقة"}
+{"sid": 2940, "cls": "NOISE"}
+{"sid": 2941, "cls": "NOISE"}
+{"sid": 2942, "cls": "NOISE"}
+{"sid": 2943, "cls": "NOISE"}
+{"sid": 2944, "cls": "NOISE"}
+{"sid": 2945, "cls": "VERDICT", "critic": "ابن القطان", "phrase": "لا يعرف حاله"}
+{"sid": 2946, "cls": "NOISE"}
+{"sid": 2947, "cls": "NOISE"}
+{"sid": 2948, "cls": "NOISE"}
+{"sid": 2949, "cls": "NOISE"}
+{"sid": 2950, "cls": "NOISE"}
+{"sid": 2951, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "لم أجد في حديثه أنكر مما ذكرته"}
+{"sid": 2952, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "لم أر له حديثا منكرا"}
+{"sid": 2953, "cls": "NOISE"}
+{"sid": 2954, "cls": "NOISE"}
+{"sid": 2955, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "كان يقلب الأسانيد"}
+{"sid": 2956, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 2957, "cls": "NOISE"}
+{"sid": 2958, "cls": "COMPARATIVE", "phrase": "ما أقربهما"}
+{"sid": 2959, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 2960, "cls": "NOISE"}
+{"sid": 2961, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "لا يعرف"}
+{"sid": 2962, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف هو ولا الراوي عنه"}
+{"sid": 2963, "cls": "VERDICT", "critic": "الجوزجاني", "phrase": "في حديثه لين"}
+{"sid": 2964, "cls": "NOISE"}
+{"sid": 2965, "cls": "NOISE"}
+{"sid": 2966, "cls": "VERDICT", "critic": "ابن معين", "phrase": "شعيب بن صفوان ليس بشيء"}
+{"sid": 2967, "cls": "NOISE"}
+{"sid": 2968, "cls": "NOISE"}
+{"sid": 2969, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "صالح"}
+{"sid": 2970, "cls": "NOISE"}
+{"sid": 2971, "cls": "NOISE"}
+{"sid": 2972, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "وثقه ابن حبان"}
+{"sid": 2973, "cls": "VERDICT", "critic": "ابن أبي عاصم", "phrase": "وكان خيارا"}
+{"sid": 2974, "cls": "VERDICT", "critic": "يزيد بن هارون", "phrase": "وكان ثقة"}
+{"sid": 2975, "cls": "OTHER_NARRATOR"}
+{"sid": 2976, "cls": "OTHER_NARRATOR"}
+{"sid": 2977, "cls": "LINK"}
+{"sid": 2978, "cls": "VERDICT", "critic": "الترمذي", "phrase": "ليس عندهم بذاك القوي"}
+{"sid": 2979, "cls": "NOISE"}
+{"sid": 2980, "cls": "NOISE"}
+{"sid": 2981, "cls": "VERDICT", "critic": "أبو زرعة الدمشقي", "phrase": "يسويان الحديث، يعني يدلسان تدليس التسوية"}
+{"sid": 2982, "cls": "VERDICT", "critic": "ابن معين", "phrase": "منكر الحديث"}
+{"sid": 2983, "cls": "OTHER_NARRATOR"}
+{"sid": 2984, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "يروي المناكير عن المشاهير"}
+{"sid": 2985, "cls": "VERDICT", "critic": "ابن القطان", "phrase": "لا يعرف له حال"}
+{"sid": 2986, "cls": "VERDICT", "critic": "مصعبا الزبيري", "phrase": "الكبير ثقة"}
+{"sid": 2987, "cls": "OTHER_NARRATOR"}
+{"sid": 2988, "cls": "NOISE"}
+{"sid": 2989, "cls": "VERDICT", "critic": "أبو حاتم", "phrase": "لا بأس به"}
+{"sid": 2990, "cls": "NOISE"}
+{"sid": 2991, "cls": "OTHER_NARRATOR"}
+{"sid": 2992, "cls": "NOISE"}
+{"sid": 2993, "cls": "OTHER_NARRATOR"}
+{"sid": 2994, "cls": "OTHER_NARRATOR"}
+{"sid": 2995, "cls": "NOISE"}
+{"sid": 2996, "cls": "NOISE"}

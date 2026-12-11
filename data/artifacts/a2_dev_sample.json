@@ -1,0 +1,1692 @@
+[
+ {
+  "book": "muwatta",
+  "seq": 534,
+  "num": "12",
+  "balagha": false,
+  "bound_chains": [
+   [
+    6241,
+    9596,
+    9148
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9148,
+    "tabaqa": 3,
+    "med_death": 94
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 599,
+  "num": "13",
+  "balagha": false,
+  "bound_chains": [
+   [
+    574,
+    6638,
+    5837,
+    11042
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 11042,
+    "tabaqa": 1,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 1408,
+  "num": "60",
+  "balagha": false,
+  "bound_chains": [
+   [
+    6241,
+    9437,
+    6615
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 6615,
+    "tabaqa": 3,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 1405,
+  "num": "60",
+  "balagha": false,
+  "bound_chains": [
+   [
+    574,
+    3463,
+    2998
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 2998,
+    "tabaqa": 7,
+    "med_death": 171
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 1648,
+  "num": "114",
+  "balagha": false,
+  "bound_chains": [
+   [
+    574,
+    5949,
+    9128,
+    7302
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 1747,
+  "num": "214",
+  "balagha": false,
+  "bound_chains": [
+   [
+    574,
+    11018
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 11018,
+    "tabaqa": 3,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 1872,
+  "num": "14",
+  "balagha": false,
+  "bound_chains": [
+   [
+    6241,
+    9596,
+    9148,
+    8408
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 8408,
+    "tabaqa": null,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 384,
+  "num": "8",
+  "balagha": false,
+  "bound_chains": [
+   [
+    6241,
+    6241,
+    4558
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 4558,
+    "tabaqa": 3,
+    "med_death": 108.5
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 1340,
+  "num": "52",
+  "balagha": false,
+  "bound_chains": [
+   [
+    574,
+    2106,
+    4193,
+    8974
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 8974,
+    "tabaqa": 5,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 476,
+  "num": "10",
+  "balagha": true,
+  "bound_chains": [
+   [
+    574
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 574,
+    "tabaqa": null,
+    "med_death": 91
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 1369,
+  "num": "55",
+  "balagha": false,
+  "bound_chains": [
+   [
+    574,
+    3463,
+    2998
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 2998,
+    "tabaqa": 7,
+    "med_death": 171
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 304,
+  "num": "6",
+  "balagha": false,
+  "bound_chains": [
+   [
+    6241,
+    9437,
+    10495,
+    7302
+   ],
+   [
+    6241,
+    9437,
+    10495,
+    1506
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   },
+   {
+    "uid": 1506,
+    "tabaqa": 3,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 1790,
+  "num": "14",
+  "balagha": false,
+  "bound_chains": [
+   [
+    574
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 574,
+    "tabaqa": null,
+    "med_death": 91
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 465,
+  "num": "10",
+  "balagha": false,
+  "bound_chains": [
+   [
+    6241,
+    9596,
+    9148
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9148,
+    "tabaqa": 3,
+    "med_death": 94
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "muwatta",
+  "seq": 1317,
+  "num": "50",
+  "balagha": false,
+  "bound_chains": [
+   [
+    6241,
+    6241,
+    8870,
+    9186
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9186,
+    "tabaqa": null,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 3045,
+  "num": "3039",
+  "balagha": false,
+  "bound_chains": [
+   [
+    6423,
+    10119,
+    9439,
+    9437
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9437,
+    "tabaqa": 4,
+    "med_death": 124
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 784,
+  "num": "785",
+  "balagha": false,
+  "bound_chains": [
+   [
+    9651,
+    3463,
+    9775,
+    9214,
+    3305,
+    4428
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 4428,
+    "tabaqa": null,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 544,
+  "num": "543",
+  "balagha": false,
+  "bound_chains": [
+   [
+    7288,
+    1151,
+    6741,
+    8602
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 8602,
+    "tabaqa": 11,
+    "med_death": 259
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 294,
+  "num": "294",
+  "balagha": false,
+  "bound_chains": [
+   [
+    8851,
+    1618,
+    5577
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 5577,
+    "tabaqa": 3,
+    "med_death": 113
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 2207,
+  "num": "2209",
+  "balagha": false,
+  "bound_chains": [
+   [
+    3689,
+    9691,
+    9338,
+    5119,
+    2285,
+    10503
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 10503,
+    "tabaqa": 10,
+    "med_death": 228
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 3509,
+  "num": "3495",
+  "balagha": false,
+  "bound_chains": [
+   [
+    9649,
+    9632,
+    9628,
+    4541,
+    157
+   ],
+   [
+    9649,
+    9632,
+    9628,
+    4541,
+    9287
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 157,
+    "tabaqa": 12,
+    "med_death": null
+   },
+   {
+    "uid": 9287,
+    "tabaqa": null,
+    "med_death": 60
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 896,
+  "num": "897",
+  "balagha": false,
+  "bound_chains": [
+   [
+    4483,
+    1376,
+    407,
+    8664
+   ],
+   [
+    4483,
+    1376,
+    1419,
+    8664
+   ],
+   [
+    10035,
+    1376,
+    407,
+    8664
+   ],
+   [
+    10035,
+    1376,
+    1419,
+    8664
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 8664,
+    "tabaqa": null,
+    "med_death": 110
+   },
+   {
+    "uid": 8664,
+    "tabaqa": null,
+    "med_death": 110
+   },
+   {
+    "uid": 8664,
+    "tabaqa": null,
+    "med_death": 110
+   },
+   {
+    "uid": 8664,
+    "tabaqa": null,
+    "med_death": 110
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 3090,
+  "num": "3083",
+  "balagha": false,
+  "bound_chains": [
+   [
+    4578,
+    8883,
+    9214,
+    11018
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 11018,
+    "tabaqa": 3,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 1233,
+  "num": "1235",
+  "balagha": false,
+  "bound_chains": [
+   [
+    3089,
+    9076,
+    9825,
+    4328,
+    null,
+    8908
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 8908,
+    "tabaqa": 8,
+    "med_death": 174.5
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 123,
+  "num": "123",
+  "balagha": false,
+  "bound_chains": [
+   [
+    5447,
+    5878,
+    null,
+    9186
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9186,
+    "tabaqa": null,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 1796,
+  "num": "1798",
+  "balagha": false,
+  "bound_chains": [
+   [
+    9109,
+    10973,
+    3543,
+    5212,
+    1426,
+    7302
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 528,
+  "num": "527",
+  "balagha": false,
+  "bound_chains": [
+   [
+    1246,
+    1364,
+    2280
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 2280,
+    "tabaqa": 7,
+    "med_death": 165
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 3475,
+  "num": "3462",
+  "balagha": false,
+  "bound_chains": [
+   [
+    9215,
+    3578,
+    1714,
+    8997
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 8997,
+    "tabaqa": 3,
+    "med_death": 111
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 2839,
+  "num": "2835",
+  "balagha": false,
+  "bound_chains": [
+   [
+    5214,
+    1376,
+    407,
+    8664,
+    3122
+   ],
+   [
+    5214,
+    1376,
+    1419,
+    8664,
+    3122
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 3122,
+    "tabaqa": null,
+    "med_death": 59
+   },
+   {
+    "uid": 3122,
+    "tabaqa": null,
+    "med_death": 59
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "darimi",
+  "seq": 2525,
+  "num": "2525",
+  "balagha": false,
+  "bound_chains": [
+   [
+    10795,
+    9426,
+    3274,
+    2284,
+    3554,
+    4902,
+    2726
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 2726,
+    "tabaqa": null,
+    "med_death": 47.75
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 83,
+  "num": "61",
+  "balagha": false,
+  "bound_chains": [
+   [
+    105,
+    10973,
+    212,
+    2282,
+    8993,
+    1075
+   ],
+   [
+    8887,
+    6123,
+    2282,
+    2282,
+    8993,
+    1075
+   ],
+   [
+    5168,
+    9331,
+    212,
+    2282,
+    8993,
+    1075
+   ],
+   [
+    680,
+    10835,
+    212,
+    2282,
+    8993,
+    1075
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 1075,
+    "tabaqa": null,
+    "med_death": 36
+   },
+   {
+    "uid": 1075,
+    "tabaqa": null,
+    "med_death": 36
+   },
+   {
+    "uid": 1075,
+    "tabaqa": null,
+    "med_death": 36
+   },
+   {
+    "uid": 1075,
+    "tabaqa": null,
+    "med_death": 36
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 1730,
+  "num": "1184",
+  "balagha": false,
+  "bound_chains": [
+   [
+    10689,
+    3407,
+    9421,
+    6869,
+    7302
+   ],
+   [
+    7064,
+    9292,
+    9421,
+    6869,
+    7302
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   },
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 893,
+  "num": "620",
+  "balagha": false,
+  "bound_chains": [
+   [
+    9237,
+    4990,
+    8861,
+    2398,
+    574
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 574,
+    "tabaqa": null,
+    "med_death": 91
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 503,
+  "num": "352",
+  "balagha": false,
+  "bound_chains": [
+   [
+    1746,
+    3164,
+    332,
+    9437,
+    9197
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9197,
+    "tabaqa": 4,
+    "med_death": 101
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 1644,
+  "num": "1127",
+  "balagha": false,
+  "bound_chains": [
+   [
+    4780,
+    9637
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9637,
+    "tabaqa": 9,
+    "med_death": 198
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 2884,
+  "num": "1939",
+  "balagha": false,
+  "bound_chains": [
+   [
+    4780,
+    58,
+    1862,
+    2212,
+    9152,
+    9106
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9106,
+    "tabaqa": null,
+    "med_death": 68.5
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 2793,
+  "num": "1878",
+  "balagha": false,
+  "bound_chains": [
+   [
+    5263,
+    9255,
+    2787
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 2787,
+    "tabaqa": null,
+    "med_death": 88
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 851,
+  "num": "591",
+  "balagha": false,
+  "bound_chains": [
+   [
+    6442,
+    7105,
+    2282,
+    10585,
+    7244,
+    9516
+   ],
+   [
+    5952,
+    5145,
+    2282,
+    10585,
+    7244,
+    9516
+   ],
+   [
+    8887,
+    6123,
+    2282,
+    10585,
+    7244,
+    9516
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9516,
+    "tabaqa": 10,
+    "med_death": 185
+   },
+   {
+    "uid": 9516,
+    "tabaqa": 10,
+    "med_death": 185
+   },
+   {
+    "uid": 9516,
+    "tabaqa": 10,
+    "med_death": 185
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 1606,
+  "num": "1103",
+  "balagha": false,
+  "bound_chains": [
+   [
+    139,
+    699,
+    8877,
+    5677,
+    9106
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9106,
+    "tabaqa": null,
+    "med_death": 68.5
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 2263,
+  "num": "1531",
+  "balagha": false,
+  "bound_chains": [
+   [
+    8674,
+    6358,
+    3248,
+    8954,
+    null,
+    7302
+   ],
+   [
+    3908,
+    9396,
+    8954,
+    null,
+    7302
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   },
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 1459,
+  "num": "1004",
+  "balagha": false,
+  "bound_chains": [
+   [
+    6442,
+    7105,
+    9456,
+    6861,
+    8647,
+    7286
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 7286,
+    "tabaqa": null,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 3148,
+  "num": "2110",
+  "balagha": false,
+  "bound_chains": [
+   [
+    390,
+    7326,
+    3886,
+    9645,
+    6869,
+    9717
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9717,
+    "tabaqa": null,
+    "med_death": 67.5
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 3577,
+  "num": "2401",
+  "balagha": false,
+  "bound_chains": [
+   [
+    5083,
+    2371,
+    3879,
+    9596,
+    9148,
+    9099
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9099,
+    "tabaqa": null,
+    "med_death": 72.5
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 3672,
+  "num": "2461",
+  "balagha": false,
+  "bound_chains": [
+   [
+    3908,
+    9913,
+    4220,
+    9327,
+    7302
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 2747,
+  "num": "1848",
+  "balagha": false,
+  "bound_chains": [
+   [
+    9734,
+    8883,
+    6869,
+    6869,
+    7302
+   ],
+   [
+    3089,
+    8883,
+    6869,
+    6869,
+    7302
+   ],
+   [
+    7009,
+    10795,
+    6869,
+    6869,
+    7302
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   },
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   },
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 5771,
+  "num": "5606",
+  "balagha": false,
+  "bound_chains": [
+   [
+    4283,
+    5065,
+    1375,
+    9823,
+    9152,
+    8647
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 8647,
+    "tabaqa": 1,
+    "med_death": 73
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 3066,
+  "num": "3047",
+  "balagha": false,
+  "bound_chains": [
+   [
+    4283,
+    9680,
+    null,
+    8883,
+    9238,
+    8803,
+    null
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 8803,
+    "tabaqa": 3,
+    "med_death": 106
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 7575,
+  "num": "7394",
+  "balagha": false,
+  "bound_chains": [
+   [
+    61,
+    null,
+    1376,
+    9421,
+    6869,
+    7302
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 7302,
+    "tabaqa": null,
+    "med_death": 58
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 3636,
+  "num": "3587",
+  "balagha": false,
+  "bound_chains": [
+   [
+    4283,
+    188,
+    9545,
+    9580,
+    5198
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 5198,
+    "tabaqa": 7,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 5498,
+  "num": "5319",
+  "balagha": false,
+  "bound_chains": [
+   [
+    10734,
+    9346,
+    6033,
+    3623,
+    5563,
+    9106
+   ],
+   [
+    10734,
+    9346,
+    6033,
+    9523,
+    5563,
+    9106
+   ],
+   [
+    5170,
+    44,
+    6033,
+    3623,
+    5563,
+    9106
+   ],
+   [
+    5170,
+    44,
+    6033,
+    9523,
+    5563,
+    9106
+   ],
+   [
+    5170,
+    9215,
+    6033,
+    3623,
+    5563,
+    9106
+   ],
+   [
+    5170,
+    9215,
+    6033,
+    9523,
+    5563,
+    9106
+   ],
+   [
+    5170,
+    8770,
+    6033,
+    3623,
+    5563,
+    9106
+   ],
+   [
+    5170,
+    8770,
+    6033,
+    9523,
+    5563,
+    9106
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9106,
+    "tabaqa": null,
+    "med_death": 68.5
+   },
+   {
+    "uid": 9106,
+    "tabaqa": null,
+    "med_death": 68.5
+   },
+   {
+    "uid": 9106,
+    "tabaqa": null,
+    "med_death": 68.5
+   },
+   {
+    "uid": 9106,
+    "tabaqa": null,
+    "med_death": 68.5
+   },
+   {
+    "uid": 9106,
+    "tabaqa": null,
+    "med_death": 68.5
+   },
+   {
+    "uid": 9106,
+    "tabaqa": null,
+    "med_death": 68.5
+   },
+   {
+    "uid": 9106,
+    "tabaqa": null,
+    "med_death": 68.5
+   },
+   {
+    "uid": 9106,
+    "tabaqa": null,
+    "med_death": 68.5
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 2640,
+  "num": "2633",
+  "balagha": false,
+  "bound_chains": [
+   [
+    3083,
+    344,
+    5145,
+    9596,
+    9148,
+    10503
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 10503,
+    "tabaqa": 10,
+    "med_death": 228
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 5641,
+  "num": "5479",
+  "balagha": false,
+  "bound_chains": [
+   [
+    7193,
+    9828
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9828,
+    "tabaqa": null,
+    "med_death": 241
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 1004,
+  "num": "1015",
+  "balagha": false,
+  "bound_chains": [
+   [
+    2573,
+    6005,
+    5591,
+    8922,
+    574
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 574,
+    "tabaqa": null,
+    "med_death": 91
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 2916,
+  "num": "2898",
+  "balagha": false,
+  "bound_chains": [
+   [
+    8907,
+    1097,
+    3164,
+    5835,
+    3879,
+    9437,
+    574
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 574,
+    "tabaqa": null,
+    "med_death": 91
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 7006,
+  "num": "6830",
+  "balagha": false,
+  "bound_chains": [
+   [
+    61,
+    6773,
+    6441,
+    200,
+    9338,
+    9066,
+    5372
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 5372,
+    "tabaqa": 1,
+    "med_death": 96.5
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 5090,
+  "num": "4943",
+  "balagha": false,
+  "bound_chains": [
+   [
+    9420,
+    5006,
+    7105,
+    9456,
+    6161,
+    8880,
+    9256
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9256,
+    "tabaqa": 3,
+    "med_death": null
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 6831,
+  "num": "6656",
+  "balagha": false,
+  "bound_chains": [
+   [
+    9680,
+    4856,
+    200,
+    8814,
+    4801,
+    868
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 868,
+    "tabaqa": 1,
+    "med_death": 59
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 5452,
+  "num": "5267",
+  "balagha": false,
+  "bound_chains": [
+   [
+    4084,
+    116,
+    6241,
+    9437,
+    4039,
+    9106
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9106,
+    "tabaqa": null,
+    "med_death": 68.5
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 2214,
+  "num": "2218",
+  "balagha": false,
+  "bound_chains": [
+   [
+    9420,
+    4780
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 4780,
+    "tabaqa": 10,
+    "med_death": 252
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 5943,
+  "num": "5773",
+  "balagha": false,
+  "bound_chains": [
+   [
+    5202,
+    3648,
+    10973,
+    3543,
+    6113,
+    9530
+   ]
+  ],
+  "terminals": [
+   {
+    "uid": 9530,
+    "tabaqa": 1,
+    "med_death": 50
+   }
+  ],
+  "an_subject": null,
+  "speech_frame": null
+ }
+]

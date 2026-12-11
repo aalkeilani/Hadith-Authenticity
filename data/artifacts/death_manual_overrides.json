@@ -1,0 +1,47 @@
+[
+ {
+  "row": 315,
+  "entry": "297",
+  "name": "أربدة التميمي البصري",
+  "action": "clear",
+  "citation": "Sole candidate 163 (Ya'qub ibn Sufyan clause) is foreign per the b1/A6 census — not in his closing zone, subject unattributable; no Taqrib death. Undated beats a wrong 163."
+ },
+ {
+  "row": 1592,
+  "entry": "1706",
+  "name": "خلف بن خالد العبدي البصري",
+  "action": "clear",
+  "citation": "Both 181 candidates are Khalaf ibn Khalifa's biography (died Baghdad aged 90, per Ibn Sa'd/al-Bukhari snippets) bled in by the stage-1 mis-slice (chunk 1803); Taqrib (no 1730) gives al-Abdi no death. Undated beats a wrong 181."
+ },
+ {
+  "row": 9719,
+  "entry": "3469",
+  "name": "عبد الله بن عون بن أرطبان البصري",
+  "action": "set",
+  "values": [
+   151
+  ],
+  "citation": "His own clause: \"مات ابو عون سنة إحدى وخمسين بعد أيوب بعشرين سنة\" — Abu Awn is his kunya; 51 is relative to Ayyub's death (131) + 20 = 151, corroborated by the 150 (Makki ibn Ibrahim) / 152 (Nuh ibn Habib) bracket. The rest of the set is other men's deaths (Ayyub 131, Mansur 133, Yunus 139)."
+ },
+ {
+  "row": 5895,
+  "entry": "6438",
+  "name": "النعمان بن بشير الأنصاري",
+  "action": "keep_subset",
+  "values": [
+   64,
+   66
+  ],
+  "citation": "Set carried his subject-era values 64/66 (he was killed in the fitna, \"قتل سنة ست وستين\") plus foreign 151/153 clauses (Makki ibn Ibrahim / Ibn Ma'in on 2nd-century men — b1 comparison-clause class). Median 108.5 was the corruption; retained median 65 matches the round-101 specification of d. 64/65."
+ },
+ {
+  "row": 875,
+  "entry": "912",
+  "name": "جرهد الأسلمي",
+  "action": "keep_subset",
+  "values": [
+   61
+  ],
+  "citation": "61 is his own clause (\"مات سنة إحدى وستين\"); 170's snippet names Jarir ibn Hazim (\"مات جرير سنة سبعين ومئة\") — slicer bleed documented in the b1 census (Jarhad dispute)."
+ }
+]

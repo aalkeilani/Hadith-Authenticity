@@ -1,0 +1,40 @@
+{"case": 559, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": "النص لا يتضمن حكما على هذه السلسلة"}
+{"case": 564, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "Abu Zur'ah", "preferred_student": null, "quote": "عن محمد بن عبد الرحمن بن ثوبان، عن رجل، عن أبي سعيد؛ وهو الصحيح"}
+{"case": 568, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "هذا خطأ؛ إنما هو: عن حميد، عن الحسن، بدل: أنس"}
+{"case": 571, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": "لا حكم في النص على هذه الرواية"}
+{"case": 573, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "أما حديث الزهري: فإنه يروى عن الزهري، عمن سمع جابر، عن النبي"}
+{"case": 578, "usable": true, "mode": "A", "blamed_student_index": 3, "category": "LINK_BREAK", "critic": "Abu Hatim", "preferred_student": null, "quote": "إنما هو ثعلبة فقط، ليس فيه: عن أبيه"}
+{"case": 579, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "عن يحيى بن أبي كثير، عن علي بن سلمة، عن أبي هريرة، موقوف؛ وهذا أشبه"}
+{"case": 580, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": "الحكم بالخطأ على أبي داود، وهو ليس في السلسلة"}
+{"case": 581, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": "الكلام على رواية أبي معشر، وهو ليس في السلسلة"}
+{"case": 588, "usable": true, "mode": "A", "blamed_student_index": null, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "هذا حديث منكر بهذا الإسناد"}
+{"case": 590, "usable": true, "mode": "A", "blamed_student_index": null, "category": "HONESTY", "critic": "Abu Hatim", "preferred_student": null, "quote": "هذا حديث موضوع"}
+{"case": 592, "usable": true, "mode": "A", "blamed_student_index": null, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "هذا خطأ"}
+{"case": 594, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "LINK_BREAK", "critic": "Abu Hatim", "preferred_student": null, "quote": "وعبيدة بن حسان لم يدرك طاوسا"}
+{"case": 595, "usable": true, "mode": "A", "blamed_student_index": 0, "category": "MEMORY", "critic": "both", "preferred_student": null, "quote": "قلت لهما: ممن الخطأ؟ قالا: من أيوب بن عتبة"}
+{"case": 596, "usable": true, "mode": "A", "blamed_student_index": 3, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "وإنما يشبه أن يكون يحيى لم يسمعه من زيد، فرواه عن الحضرمي، عن زيد، فوهم"}
+{"case": 599, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": "فضّل هذه الرواية وقال: حماد لم يحفظ"}
+{"case": 600, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "إنما هو: يحيى ابن أبي كثير، عن علي ابن سلمة، عن أبي هريرة، موقوف"}
+{"case": 601, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "Abu Hatim", "preferred_student": "عمر بن عبد الواحد", "quote": "يرفع الحديث إلى رسول الله (ص) . قال أبي: هذا أشبه"}
+{"case": 606, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": "قال أبي: هو صحيح عندي"}
+{"case": 607, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "هذا خطأ؛ إنما هو: الزهري، عن أبي سلمة، عن أبي هريرة، عن النبي (ص)"}
+{"case": 608, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "الحسن عن أبي أمامة! لا يجيء هذا إلا من لين مسكين"}
+{"case": 611, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "Abu Zur'ah", "preferred_student": null, "quote": "أخطأ فيه يحيى؛ وإنما هو: عن محمد بن عبد الرحمن بن ثوبان"}
+{"case": 614, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "Abu Hatim", "preferred_student": "سعيد بن سلمة بن أبي الحسام", "quote": "علة هذا الحديث: ما روى سعيد بن سلمة بن أبي الحسام"}
+{"case": 616, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "MEMORY", "critic": "Abu Zur'ah", "preferred_student": null, "quote": "هذا خطأ؛ إنما هو: سعيد المقبري، عن عبيد سنوطا أبي الوليد، عن خولة بنت قيس"}
+{"case": 617, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": "النص مجتزأ ويدور على رواية عبد الرحمن بن إسحاق"}
+{"case": 619, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "both", "preferred_student": "سفيان الثوري", "quote": "رواه سفيان الثوري، عن عبد الله بن عيسى، عن عبد الله بن أبي الجعد"}
+{"case": 622, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "LINK_BREAK", "critic": "both", "preferred_student": null, "quote": "هذا خطأ؛ إنما هو: همام، عن قتادة، عن أبي الخليل: أن النبي (ص)... مرسل"}
+{"case": 626, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "Abu Hatim", "preferred_student": "جرير بن حازم", "quote": "عن ميمون بن أبي شبيب، عن النبي (ص) ، مرسل ؛ وهو أشبه"}
+{"case": 627, "usable": true, "mode": "A", "blamed_student_index": null, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "هذا حديث منكر"}
+{"case": 628, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "هذا خطأ؛ إنما هو: عن عبد الله ابن دينار، عن أبي صالح، عن أبي هريرة"}
+{"case": 630, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "Abu Hatim", "preferred_student": "حسين بن واقد", "quote": "رواه حسين بن واقد، عن ابن بريدة، عن ابن عباس، موقوف؛ وهو أشبه"}
+{"case": 638, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "إنما هو: عبد الملك، عن أبي الزبير، عن جابر، عن النبي (ص)"}
+{"case": 639, "usable": true, "mode": "A", "blamed_student_index": null, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "هذا حديث خطأ"}
+{"case": 643, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "MEMORY", "critic": "Abu Hatim", "preferred_student": null, "quote": "يروونه عن زيد بن أسلم، عن عطاء بن يسار، عن أبي واقد، عن النبي (ص)"}
+{"case": 647, "usable": true, "mode": "A", "blamed_student_index": 0, "category": "MEMORY", "critic": "Abu Zur'ah", "preferred_student": null, "quote": "هكذا رواه القوار يري، والصحيح موقوف"}
+{"case": 650, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": "لا حكم في النص؛ مقدمة جزء ومسألة أخرى"}
+{"case": 652, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": "لم يصرحا بعلة؛ قالا: لا ندري من أين جاء عبد الرزاق"}
+{"case": 656, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": "الحكم في اسم الراوي فقط: أبو سعيد الخير"}
+{"case": 657, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "LINK_BREAK", "critic": "Abu Hatim", "preferred_student": null, "quote": "هذا خطأ؛ رواه قتادة، عن الحسن، عن علي، عن النبي (ص)؛ وهو مرسل"}
+{"case": 660, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": "تعيين هوية الراوي إبراهيم بن مسلم الهجري، لا حكم بعلة"}

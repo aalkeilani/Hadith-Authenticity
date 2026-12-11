@@ -1,0 +1,23 @@
+# Taqrib entry 623 — the true window.
+#
+# My first window (sent in round 2) was wrong: it was cut between the SECOND '622'
+# header mark and 624, so it showed only entry 622b. The marks around the gap, in
+# stream order, are: 620, 621, 622a, 622b, 624, 625 — the number 622 appears TWICE
+# and 623 never appears. The text between the last 622 and 624 (chars 73468..73591)
+# is entry 622b alone, with no hidden entry inside it.
+#
+# So the question changes: does a 623 entry exist in the book at all, or did the
+# edition simply number two consecutive entries 622 (a print numbering error, with
+# no entry actually missing)? The two 622 entries and their neighbours:
+#
+# 620 - Ayyub ibn Qatan al-Kindi al-Filastini
+# 621 - Ayyub ibn Muhammad ibn Ayyub al-Hashimi al-Salihi
+# 622a - Ayyub ibn Muhammad ibn Ziyad al-Wazzan, Abu Muhammad al-Raqqi, mawla Ibn Abbas
+# 622b - Ayyub ibn Abi Miskin [also: ibn Miskin] al-Tamimi, Abu al-Ala al-Qassab al-Wasiti, d. 140
+# 624 - Ayyub ibn Mansur al-Kufi
+# 625 - Ayyub ibn Musa ibn Amr ibn Sa'id ibn al-As, Abu Musa al-Makki al-Umawi
+#
+# Alphabetical order inside the Ayyub chapter is preserved through the duplicate.
+# Over to you: is this a numbering artifact of the edition, or is an entry's text
+# genuinely absent? (If the edition itself duplicated 622, then taqrib_fixed.json's
+# key space is complete and '623' is a phantom gap, not a lost entry.)

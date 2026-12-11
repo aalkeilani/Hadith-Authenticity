@@ -1,0 +1,85 @@
+{"idx": 0, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 1, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 2, "mode": "SUPERLATIVE", "hub_name": "حديث هشيم", "winners": ["عمرو بن عون", "إبراهيم بن عبد الله"], "losers": []}
+{"idx": 3, "mode": "PAIRWISE", "hub_name": null, "winners": ["الأحوص"], "losers": ["ثور"]}
+{"idx": 4, "mode": "PAIRWISE", "hub_name": null, "winners": ["أسامة بن زيد بن أسلم"], "losers": ["عبد الله بن زيد بن أسلم"]}
+{"idx": 5, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 6, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 7, "mode": "PAIRWISE", "hub_name": null, "winners": ["إسرائيل"], "losers": ["شريك"]}
+{"idx": 8, "mode": "PAIRWISE", "hub_name": null, "winners": ["إسرائيل"], "losers": ["أبو عوانة"]}
+{"idx": 9, "mode": "PAIRWISE", "hub_name": null, "winners": ["إسماعيل"], "losers": ["أيوب"]}
+{"idx": 10, "mode": "SUPERLATIVE", "hub_name": null, "winners": ["إسماعيل بن أبي خالد", "عبد الملك بن أبي سليمان", "يحيى بن سعيد الأنصاري"], "losers": []}
+{"idx": 11, "mode": "SUPERLATIVE", "hub_name": "حديث الشام", "winners": ["إسماعيل"], "losers": []}
+{"idx": 12, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 13, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 14, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 15, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 16, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 17, "mode": "PAIRWISE", "hub_name": null, "winners": ["العلاء بن الحارث"], "losers": ["ثابت بن ثوبان"]}
+{"idx": 18, "mode": "PAIRWISE", "hub_name": null, "winners": ["جبلة بن سحيم"], "losers": ["آدم بن علي"]}
+{"idx": 19, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 20, "mode": "SUPERLATIVE", "hub_name": "حديث علي", "winners": ["الحارث الأعور"], "losers": []}
+{"idx": 21, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 22, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 23, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 24, "mode": "SUPERLATIVE", "hub_name": "ابن وهب", "winners": ["حرملة"], "losers": []}
+{"idx": 25, "mode": "PAIRWISE", "hub_name": null, "winners": ["الحسن بن صالح"], "losers": ["شريك"]}
+{"idx": 26, "mode": "PAIRWISE", "hub_name": "قراءة عاصم", "winners": ["حفص بن سليمان"], "losers": ["أبو بكر بن عياش"]}
+{"idx": 27, "mode": "PAIRWISE", "hub_name": null, "winners": ["ابن إدريس"], "losers": ["حفص بن غياث"]}
+{"idx": 28, "mode": "SUPERLATIVE", "hub_name": "إبراهيم", "winners": ["الحكم", "منصور"], "losers": []}
+{"idx": 29, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 30, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 31, "mode": "PAIRWISE", "hub_name": null, "winners": ["حماد بن زيد"], "losers": ["حماد بن سلمة"]}
+{"idx": 32, "mode": "PAIRWISE", "hub_name": null, "winners": ["حماد بن سلمة"], "losers": ["حماد بن زيد"]}
+{"idx": 33, "mode": "SUPERLATIVE", "hub_name": "حميد الطويل", "winners": ["حماد بن سلمة"], "losers": []}
+{"idx": 34, "mode": "PAIRWISE", "hub_name": "ثابت", "winners": ["حماد بن سلمة"], "losers": ["معمر"]}
+{"idx": 35, "mode": "EQUAL", "hub_name": null, "winners": ["حماد بن زيد", "حماد بن سلمة"], "losers": []}
+{"idx": 36, "mode": "PAIRWISE", "hub_name": "حديث أيوب", "winners": ["حماد بن سلمة"], "losers": ["حماد بن زيد"]}
+{"idx": 37, "mode": "SUPERLATIVE", "hub_name": "حديث حميد", "winners": ["حماد بن سلمة"], "losers": []}
+{"idx": 38, "mode": "PAIRWISE", "hub_name": "ثابت", "winners": ["حماد بن سلمة"], "losers": ["سليمان بن المغيرة"]}
+{"idx": 39, "mode": "SUPERLATIVE", "hub_name": "ثابت البناني", "winners": ["حماد بن سلمة"], "losers": []}
+{"idx": 40, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 41, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 42, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 43, "mode": "PAIRWISE", "hub_name": null, "winners": ["خالد الواسطي"], "losers": ["جرير بن عبد الحميد"]}
+{"idx": 44, "mode": "EQUAL", "hub_name": null, "winners": ["محمد بن كريب", "رشدين بن كريب"], "losers": []}
+{"idx": 45, "mode": "SUPERLATIVE", "hub_name": "كتاب المغازي", "winners": ["زياد البكائي"], "losers": []}
+{"idx": 46, "mode": "SUPERLATIVE", "hub_name": null, "winners": ["الليث بن سعد"], "losers": []}
+{"idx": 47, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 48, "mode": "SUPERLATIVE", "hub_name": "حديث ابن عون", "winners": ["سليم بن أخضر"], "losers": []}
+{"idx": 49, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 50, "mode": "SUPERLATIVE", "hub_name": "قول عبد الله بن مسعود", "winners": ["القاسم بن عبد الرحمن"], "losers": []}
+{"idx": 51, "mode": "SUPERLATIVE", "hub_name": "الأعمش", "winners": ["سفيان"], "losers": []}
+{"idx": 52, "mode": "SUPERLATIVE", "hub_name": "الأصمعي", "winners": ["أبو حاتم"], "losers": []}
+{"idx": 53, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 54, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 55, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 56, "mode": "SUPERLATIVE", "hub_name": "ابن عيينة", "winners": ["الحميدي"], "losers": []}
+{"idx": 57, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 58, "mode": "SUPERLATIVE", "hub_name": "القضاء", "winners": ["أبو قلابة"], "losers": []}
+{"idx": 59, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 60, "mode": "PAIRWISE", "hub_name": null, "winners": ["ابن طاوس"], "losers": ["هشام بن عروة"]}
+{"idx": 61, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 62, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 63, "mode": "PAIRWISE", "hub_name": null, "winners": ["عبد الله بن المبارك"], "losers": ["سفيان الثوري"]}
+{"idx": 64, "mode": "SUPERLATIVE", "hub_name": "الموطإ", "winners": ["عبد الله بن مسلمة القعنبي", "عبد الله بن يوسف"], "losers": []}
+{"idx": 65, "mode": "SUPERLATIVE", "hub_name": "هشام بن عروة", "winners": ["عبد الرحمن بن أبي الزناد"], "losers": []}
+{"idx": 66, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 67, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 68, "mode": "SUPERLATIVE", "hub_name": null, "winners": ["عبد الرحمن بن مهدي"], "losers": []}
+{"idx": 69, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 70, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 71, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 72, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 73, "mode": "SUPERLATIVE", "hub_name": "عطاء", "winners": ["عمرو بن دينار", "ابن جريج"], "losers": []}
+{"idx": 74, "mode": "SUPERLATIVE", "hub_name": "نافع", "winners": ["ابن جريج"], "losers": []}
+{"idx": 75, "mode": "SUPERLATIVE", "hub_name": null, "winners": ["الأصمعي"], "losers": []}
+{"idx": 76, "mode": "PAIRWISE", "hub_name": "الشعر", "winners": ["الأصمعي"], "losers": ["خلف"]}
+{"idx": 77, "mode": "SUPERLATIVE", "hub_name": "حديث سعيد بن أبي عروبة", "winners": ["عبد الوهاب بن عطاء"], "losers": []}
+{"idx": 78, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 79, "mode": "NONE", "hub_name": null, "winners": [], "losers": []}
+{"idx": 80, "mode": "SUPERLATIVE", "hub_name": "حديث عائشة", "winners": ["القاسم بن محمد", "عروة بن الزبير", "عمرة بنت عبد الرحمن"], "losers": []}
+{"idx": 81, "mode": "SUPERLATIVE", "hub_name": "الزهري", "winners": ["مالك بن أنس", "معمر", "يونس", "عقيل", "شعيب بن أبي حمزة", "سفيان بن عيينة"], "losers": []}
+{"idx": 82, "mode": "PAIRWISE", "hub_name": "الزهري", "winners": ["عقيل"], "losers": ["معمر"]}
+{"idx": 83, "mode": "SUPERLATIVE", "hub_name": null, "winners": ["الحسن", "عطاء", "عكرمة"], "losers": []}
+{"idx": 84, "mode": "SUPERLATIVE", "hub_name": null, "winners": ["عكرمة"], "losers": []}

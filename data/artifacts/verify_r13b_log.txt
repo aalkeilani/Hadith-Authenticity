@@ -1,0 +1,11 @@
+muwatta units: 1893
+darimi units: 3565
+ibn_khuzayma units: 4559
+ibn_hibban units: 7301
+changed units (guard on vs off): 108
+changes file rows: 108
+set equal: True | problems: [('chain_mismatch', ('muwatta', 154)), ('chain_mismatch', ('muwatta', 224)), ('chain_mismatch', ('muwatta', 252)), ('chain_mismatch', ('muwatta', 374)), ('chain_mismatch', ('muwatta', 479)), ('chain_mismatch', ('muwatta', 487))]
+golden_item6_dev.jsonl guard-on exact: 100 / 100 | diffs: []
+golden_item6_acceptance.jsonl guard-on exact: 93 / 100 | diffs: [('muwatta', 1148), ('ibn_khuzayma', 3368), ('ibn_hibban', 3943), ('ibn_hibban', 4235), ('ibn_hibban', 4381), ('ibn_hibban', 6717), ('ibn_hibban', 6863)]
+an_subject guard-on: 856 {('athar_source', True): 800, ('kin_named', True): 16, ('kin_anon', False): 27, ('reattributed', False): 3, ('participant', False): 10}
+IH5779 chains: [['عمران بن موسى السختياني', 'عثمان بن أبي شيبة', 'يونس بن محمد', 'جرير بن حازم', 'نافع', 'سائبة']]

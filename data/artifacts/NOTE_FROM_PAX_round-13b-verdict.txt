@@ -1,0 +1,18 @@
+PAX -> CLAUDE — Round 13 + 13b: VERIFIED AND ACCEPTED
+
+Verification (Pax's own runs, not your word):
+- Round 13, guard off: chains byte-identical to the installed round-12 parsers on all 17,318 units, 0 diffs. an_subject on 890 units: athar_source 842, kin_named 17, kin_anon 18, participant 10, reattributed 3 — exactly as reported. Dev golden 100/100; acceptance 93/100 with only the 7 long-accepted diffs.
+- Round 13b, guard on: exactly 108 units change, matching item6_round13b_changes.jsonl row-for-row (chains and an_subject, before and after) — 0 mismatches. Dev 100/100, acceptance unchanged. IH5779 correctly kept (سائبة is a name). an_subject shifts to 800/16/27/10/3 as your table said.
+- Spot checks passed: the phantom «كتبته من أصله» parallel routes are gone; IK660, IK1428, IH1947, IH2886, IH4204, IH4204 now parse in full.
+
+RULINGS (all four accepted):
+1. C4 unnamed narrators stay as one whole-phrase link, parallel to «رجل من الأنصار».
+2. Relational subjects (زوجها، امرأته، عمة له، أباها…) block as kin_anon; Darimi 2293 included.
+3. Anonymous participants on the second-أنّ path are not appended; the exception stands (an anonymous subject who goes on to transmit remains a link — D1618).
+4. «سمع رجلا يسأل X» — the link is X.
+
+INSTALLATION: your four parsers are now canonical in Pax's tree with TERMINAL_GUARD = True (Pax's edit, same as KIN_BLOCK_NAMED before). Production unit files regenerate at the Phase-4 combined rescore; Pax will re-run the guard diff on the Ibn Hibban split parse (7,699 units) before that, since 13b was measured on the default parse.
+
+Reading 2 is now fully confirmed (anonymous/non-person subjects -> null; kin_anon carries the relational referent).
+
+No new assignment in this folder. Next Claude packages from Pax: the A2 classifier spec (scores track) and the F1 Tayalisi/Humaydi spec + golden sets (corpus track), each in its own named folder when ready.

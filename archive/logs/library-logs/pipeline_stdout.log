@@ -1,0 +1,749 @@
+[18:06:33] WORK LIST: 2612 books across 6 categories; already done: 1
+[18:09:54] PROGRESS 25/2612 uploaded (at 247__فضل-الرحيم-الودود-تخريج-سنن-أبي-داود)
+[18:11:49] PROGRESS 50/2612 uploaded (at 3798__سلسلة-الآثار-الصحيحة-أو-الصحيح-المسند-من-أقوال-الصحابة-والتابعين)
+[18:14:44] PROGRESS 75/2612 uploaded (at 5330__نزهة-الألباب-في-قول-الترمذي-وفي-الباب)
+[18:17:19] PROGRESS 100/2612 uploaded (at 674__تخريج-مساجلة-علمية)
+[18:19:48] PROGRESS 125/2612 uploaded (at 8216__عجالة-الراغب-المتمني-في-تخريج-كتاب-عمل-اليوم-والليلة-لابن-السني)
+[18:21:49] PROGRESS 150/2612 uploaded (at 2081__العلل-لابن-المديني)
+[18:24:12]   upload retry 1 for 3241__علل-الدارقطني-العلل-الواردة-في-الأحاديث-النبوية: {
+  "error": {
+    "code": 502,
+    "message": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimu
+[18:24:40] PROGRESS 175/2612 uploaded (at 3409__قواعد-العلل-وقرائن-الترجيح)
+[18:26:03]   fetch retry 1 (Remote end closed connection without response)
+[00:09:42] WORK LIST: 2612 books across 6 categories; already done: 193
+[00:10:11] PROGRESS 200/2612 uploaded (at 6233__مسائل-ابن-أبي-شيبة-عن-شيوخه)
+[01:09:37] WORK LIST: 2612 books across 6 categories; already done: 205
+[20:32:14] WORK LIST: 2612 books across 6 categories; already done: 215
+[20:32:54] PROGRESS 225/2612 uploaded (at 134__مقارنة-المرويات)
+[20:34:19] PROGRESS 250/2612 uploaded (at 2030__نخبة-الفكر-ط-دار-الحديث)
+[20:35:53] PROGRESS 275/2612 uploaded (at 2064__نزهة-السامعين-في-رواية-الصحابة-عن-التابعين)
+[20:37:23] PROGRESS 300/2612 uploaded (at 2722__أثر-علل-الحديث-في-اختلاف-الفقهاء)
+[20:38:53] PROGRESS 325/2612 uploaded (at 3151__الإمام-البخاري-وكتابه-الجامع-الصحيح)
+[20:40:19] PROGRESS 350/2612 uploaded (at 372__في-أحكام-الجرح-والتعديل-ضمن-آثار-المعلمي)
+[20:41:57] PROGRESS 375/2612 uploaded (at 4177__علم-التخريج-ودوره-في-حفظ-السنة-النبوية-محمد-محمود-بكار)
+[20:43:20]   upload retry 1 for 4559__مباحث-في-الحديث-المسلسل: {
+  "error": {
+    "code": 502,
+    "message": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimu
+[20:44:05] PROGRESS 400/2612 uploaded (at 4840__تقييد-العلم-للخطيب-البغدادي)
+[20:45:34] PROGRESS 425/2612 uploaded (at 5990__توثيق-السنة-في-القرن-الثاني-الهجري-أسسه-واتجاهاته)
+[20:47:00] PROGRESS 450/2612 uploaded (at 6492__السنة-ومكانتها-من-التشريع-لعبد-الحليم-محمود)
+[20:48:28] PROGRESS 475/2612 uploaded (at 7410__الجرح-والتعديل-القاسمي)
+[20:50:02] PROGRESS 500/2612 uploaded (at 7836__دروس-في-شرح-البيقونية-سعد-الحميد)
+[20:51:33] PROGRESS 525/2612 uploaded (at 8477__الباعث-الحثيث-شرح-اختصار-علوم-الحديث-ط-ابن-الجوزي)
+[20:54:33] PROGRESS 550/2612 uploaded (at 1474__شرح-السيوطي-على-مسلم)
+[20:59:20] PROGRESS 575/2612 uploaded (at 2553__الإتحافات-السنية-بالأحاديث-القدسية-ومعه-النفحات-السلفية-بشرح-الأحاديث-القدسية)
+[21:01:25]   upload retry 1 for 3297__نيل-الأوطار-شرح-منتقى-الأخبار-ط-الحديث: {
+  "error": {
+    "code": 502,
+    "message": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimu
+[21:03:17]   fetch retry 1 (IncompleteRead(712704 bytes read, 208664 more expected))
+[21:03:24]   fetch retry 2 (IncompleteRead(692695 bytes read, 228673 more expected))
+[21:03:35]   fetch retry 3 (IncompleteRead(511050 bytes read, 410318 more expected))
+[21:03:50] [598/2612] ERROR 3503__الأدب-النبوي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/3503__%D8%A7%D9%84%D8%A3%D8%AF%D8%A8-%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A/pages.jsonl
+[21:03:52]   fetch retry 1 (IncompleteRead(553464 bytes read, 4589651 more expected))
+[21:03:58]   fetch retry 2 (IncompleteRead(863883 bytes read, 4279232 more expected))
+[21:04:10]   fetch retry 3 (IncompleteRead(671682 bytes read, 4471433 more expected))
+[21:04:25] [599/2612] ERROR 3527__منار-القاري-شرح-مختصر-صحيح-البخاري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/3527__%D9%85%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D9%8A-%D8%B4%D8%B1%D8%AD-%D9%85%D8%AE%D8%AA%D8%B5%D8%B1-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A/pages.jsonl
+[21:04:26]   fetch retry 1 (IncompleteRead(827392 bytes read, 4101871 more expected))
+[21:04:33]   fetch retry 2 (IncompleteRead(1174434 bytes read, 3754829 more expected))
+[21:04:44]   fetch retry 3 (IncompleteRead(1168320 bytes read, 3760943 more expected))
+[21:04:59] [600/2612] ERROR 3535__التعليق-الممجد-على-موطأ-محمد: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/3535__%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D9%85%D8%AC%D8%AF-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%B7%D8%A3-%D9%85%D8%AD%D9%85%D8%AF/pages.jsonl
+[21:05:01]   fetch retry 1 (IncompleteRead(2802392 bytes read, 5440754 more expected))
+[21:05:08]   fetch retry 2 (IncompleteRead(2892088 bytes read, 5351058 more expected))
+[21:05:19]   fetch retry 3 (Remote end closed connection without response)
+[21:05:34] [601/2612] ERROR 3538__حاشية-السندي-على-سنن-ابن-ماجه: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/3538__%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%AF%D9%8A-%D8%B9%D9%84%D9%89-%D8%B3%D9%86%D9%86-%D8%A7%D8%A8%D9%86-%D9%85%D8%A7%D8%AC%D9%87/pages.jsonl
+[21:05:36]   fetch retry 1 (IncompleteRead(663552 bytes read, 2177132 more expected))
+[21:05:41]   fetch retry 2 (Remote end closed connection without response)
+[21:05:53]   fetch retry 3 (IncompleteRead(883552 bytes read, 1957132 more expected))
+[21:06:08] [602/2612] ERROR 3545__شرح-البخاري-للسفيري-المجالس-الوعظية-في-شرح-أحاديث-خير-البرية: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/3545__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A-%D9%84%D9%84%D8%B3%D9%81%D9%8A%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B9%D8%B8%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB-%D8%AE%D9%8A%D8%B1-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%A9/pages.jsonl
+[21:06:10]   fetch retry 1 (IncompleteRead(859766 bytes read, 1225427 more expected))
+[21:06:16]   fetch retry 2 (IncompleteRead(638976 bytes read, 1446217 more expected))
+[21:06:27]   fetch retry 3 (IncompleteRead(813388 bytes read, 1271805 more expected))
+[21:06:42] [603/2612] ERROR 3583__تيسير-العلام-شرح-عمدة-الأحكام: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/3583__%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%B1%D8%AD-%D8%B9%D9%85%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85/pages.jsonl
+[21:06:43]   fetch retry 1 (IncompleteRead(385024 bytes read, 138594 more expected))
+[21:06:49]   fetch retry 2 (IncompleteRead(376832 bytes read, 146786 more expected))
+[21:07:00]   fetch retry 3 (IncompleteRead(403250 bytes read, 120368 more expected))
+[21:07:15] [604/2612] ERROR 3613__بهجة-قلوب-الأبرار-وقرة-عيون-الأخيار-ط-الرشد: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/3613__%D8%A8%D9%87%D8%AC%D8%A9-%D9%82%D9%84%D9%88%D8%A8-%D8%A7%D9%84%D8%A3%D8%A8%D8%B1%D8%A7%D8%B1-%D9%88%D9%82%D8%B1%D8%A9-%D8%B9%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%A7%D8%B1-%D8%B7-%D8%A7%D9%84%D8%B1%D8%B4%D8%AF/pages.jsonl
+[21:07:16]   fetch retry 1 (Remote end closed connection without response)
+[21:07:22]   fetch retry 1 (IncompleteRead(745472 bytes read, 222128 more expected))
+[21:07:29]   fetch retry 2 (IncompleteRead(622592 bytes read, 345008 more expected))
+[21:07:39]   fetch retry 3 (IncompleteRead(598288 bytes read, 369312 more expected))
+[21:07:54] [605/2612] ERROR 3706__الحديث-الموضوعي-جامعة-المدينة: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/3706__%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9%D9%8A-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9/pages.jsonl
+[21:07:56]   fetch retry 1 (IncompleteRead(262144 bytes read, 8251 more expected))
+[21:08:07]   fetch retry 1 (IncompleteRead(1392640 bytes read, 2918515 more expected))
+[21:08:13]   fetch retry 2 (IncompleteRead(752088 bytes read, 3559067 more expected))
+[21:08:24]   fetch retry 3 (IncompleteRead(687651 bytes read, 3623504 more expected))
+[21:08:39] [607/2612] ERROR 3800__جامع-العلوم-والحكم-ت-أبي-النور: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/3800__%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%AA-%D8%A3%D8%A8%D9%8A-%D8%A7%D9%84%D9%86%D9%88%D8%B1/pages.jsonl
+[21:08:40]   fetch retry 1 (Remote end closed connection without response)
+[21:08:46]   fetch retry 2 (Remote end closed connection without response)
+[21:08:57]   fetch retry 1 (IncompleteRead(40960 bytes read, 4415 more expected))
+[21:09:03]   fetch retry 2 (IncompleteRead(31587 bytes read, 13788 more expected))
+[21:09:17]   fetch retry 1 (Remote end closed connection without response)
+[21:09:49]   fetch retry 2 (IncompleteRead(7383952 bytes read, 5425972 more expected))
+[21:10:01]   fetch retry 3 (IncompleteRead(7434499 bytes read, 5375425 more expected))
+[21:10:16] [609/2612] ERROR 3821__شرح-صحيح-البخاري-ابن-بطال: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/3821__%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A-%D8%A7%D8%A8%D9%86-%D8%A8%D8%B7%D8%A7%D9%84/pages.jsonl
+[21:10:17]   fetch retry 1 (Remote end closed connection without response)
+[21:10:23]   fetch retry 2 (IncompleteRead(15209 bytes read, 4987 more expected))
+[21:10:34]   fetch retry 3 (IncompleteRead(16384 bytes read, 3812 more expected))
+[21:10:49] [610/2612] ERROR 389__شرح-حديث-آية-المنافق-ثلاث-ضمن-آثار-المعلمي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/389__%D8%B4%D8%B1%D8%AD-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A2%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D9%82-%D8%AB%D9%84%D8%A7%D8%AB-%D8%B6%D9%85%D9%86-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A/pages.jsonl
+[21:10:53] PROGRESS 600/2612 uploaded (at 3950__إشكال-وجوابه-في-حديث-أم-حرام-بنت-ملحان)
+[21:10:58]   fetch retry 1 (IncompleteRead(5962473 bytes read, 5524860 more expected))
+[21:11:05]   fetch retry 2 (IncompleteRead(9916704 bytes read, 1570629 more expected))
+[21:11:18]   fetch retry 3 (IncompleteRead(7737632 bytes read, 3749701 more expected))
+[21:11:33] [612/2612] ERROR 3998__طرح-التثريب-في-شرح-التقريب: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/3998__%D8%B7%D8%B1%D8%AD-%D8%A7%D9%84%D8%AA%D8%AB%D8%B1%D9%8A%D8%A8-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%A8/pages.jsonl
+[21:11:35]   fetch retry 1 (IncompleteRead(16384 bytes read, 4231 more expected))
+[21:11:41]   fetch retry 2 (IncompleteRead(16384 bytes read, 4231 more expected))
+[21:11:53]   fetch retry 3 (IncompleteRead(15202 bytes read, 5413 more expected))
+[21:12:08] [613/2612] ERROR 408__بحث-في-حديث-قيس-بن-عمرو-في-قضاء-سنة-الفجر-بعد-الفريضة-ضمن-آثار-المعلمي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/408__%D8%A8%D8%AD%D8%AB-%D9%81%D9%8A-%D8%AD%D8%AF%D9%8A%D8%AB-%D9%82%D9%8A%D8%B3-%D8%A8%D9%86-%D8%B9%D9%85%D8%B1%D9%88-%D9%81%D9%8A-%D9%82%D8%B6%D8%A7%D8%A1-%D8%B3%D9%86%D8%A9-%D8%A7%D9%84%D9%81%D8%AC%D8%B1-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%B6%D8%A9-%D8%B6%D9%85%D9%86-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A/pages.jsonl
+[21:12:08]   fetch retry 1 (Remote end closed connection without response)
+[21:12:14]   fetch retry 2 (Remote end closed connection without response)
+[21:12:25]   fetch retry 1 (IncompleteRead(229376 bytes read, 22728 more expected))
+[21:12:31]   fetch retry 2 (IncompleteRead(248166 bytes read, 3938 more expected))
+[21:12:47]   fetch retry 1 (IncompleteRead(196608 bytes read, 15721 more expected))
+[21:12:53]   fetch retry 2 (IncompleteRead(153934 bytes read, 58395 more expected))
+[21:13:07]   fetch retry 1 (IncompleteRead(57344 bytes read, 7917 more expected))
+[21:13:13]   fetch retry 2 (IncompleteRead(64355 bytes read, 906 more expected))
+[21:13:24]   fetch retry 3 (IncompleteRead(64354 bytes read, 907 more expected))
+[21:13:39] [616/2612] ERROR 4164__عظات-وعبر-من-أحاديث-سيد-البشر-صلى-الله-عليه-وسلم: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4164__%D8%B9%D8%B8%D8%A7%D8%AA-%D9%88%D8%B9%D8%A8%D8%B1-%D9%85%D9%86-%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB-%D8%B3%D9%8A%D8%AF-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1-%D8%B5%D9%84%D9%89-%D8%A7%D9%84%D9%84%D9%87-%D8%B9%D9%84%D9%8A%D9%87-%D9%88%D8%B3%D9%84%D9%85/pages.jsonl
+[21:13:40]   fetch retry 1 (Remote end closed connection without response)
+[21:13:46]   fetch retry 2 (Remote end closed connection without response)
+[21:13:57]   fetch retry 3 (IncompleteRead(8192 bytes read, 17862 more expected))
+[21:14:12] [617/2612] ERROR 416__بحث-في-حديث-معاذ-بن-جبل-رضي-الله-عنه-في-صلاته-بقومه-ضمن-آثار-المعلمي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/416__%D8%A8%D8%AD%D8%AB-%D9%81%D9%8A-%D8%AD%D8%AF%D9%8A%D8%AB-%D9%85%D8%B9%D8%A7%D8%B0-%D8%A8%D9%86-%D8%AC%D8%A8%D9%84-%D8%B1%D8%B6%D9%8A-%D8%A7%D9%84%D9%84%D9%87-%D8%B9%D9%86%D9%87-%D9%81%D9%8A-%D8%B5%D9%84%D8%A7%D8%AA%D9%87-%D8%A8%D9%82%D9%88%D9%85%D9%87-%D8%B6%D9%85%D9%86-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A/pages.jsonl
+[21:14:12]   fetch retry 1 (Remote end closed connection without response)
+[21:14:19]   fetch retry 2 (IncompleteRead(73728 bytes read, 8649 more expected))
+[21:14:29]   fetch retry 3 (IncompleteRead(65536 bytes read, 16841 more expected))
+[21:14:44] [618/2612] ERROR 4185__قواعد-تناول-الإعجاز-العلمي-والطبي-في-السنة-وضوابطه: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4185__%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%AA%D9%86%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D8%A5%D8%B9%D8%AC%D8%A7%D8%B2-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A-%D9%88%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%88%D8%B6%D9%88%D8%A7%D8%A8%D8%B7%D9%87/pages.jsonl
+[21:14:46]   fetch retry 1 (Remote end closed connection without response)
+[21:14:52]   fetch retry 2 (IncompleteRead(188416 bytes read, 168245 more expected))
+[21:15:03]   fetch retry 3 (IncompleteRead(211809 bytes read, 144852 more expected))
+[21:15:18] [619/2612] ERROR 4204__فتح-القوي-المتين-في-شرح-الأربعين-وتتمة-الخمسين-للنووي-وابن-رجب-رحمهما-الله: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4204__%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%82%D9%88%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%8A%D9%86-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86-%D9%88%D8%AA%D8%AA%D9%85%D8%A9-%D8%A7%D9%84%D8%AE%D9%85%D8%B3%D9%8A%D9%86-%D9%84%D9%84%D9%86%D9%88%D9%88%D9%8A-%D9%88%D8%A7%D8%A8%D9%86-%D8%B1%D8%AC%D8%A8-%D8%B1%D8%AD%D9%85%D9%87%D9%85%D8%A7-%D8%A7%D9%84%D9%84%D9%87/pages.jsonl
+[21:15:19]   fetch retry 1 (Remote end closed connection without response)
+[21:15:28]   fetch retry 2 (IncompleteRead(6803787 bytes read, 5373603 more expected))
+[21:15:43]   fetch retry 3 (IncompleteRead(7082272 bytes read, 5095118 more expected))
+[21:15:58] [620/2612] ERROR 4579__شرح-الموطأ-عبد-الكريم-الخضير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4579__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A3-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%B6%D9%8A%D8%B1/pages.jsonl
+[21:16:20]   fetch retry 1 (IncompleteRead(51680729 bytes read, 5301522 more expected))
+[21:16:48]   fetch retry 2 (IncompleteRead(52721852 bytes read, 4260399 more expected))
+[21:16:59]   fetch retry 3 (Remote end closed connection without response)
+[21:17:14] [621/2612] ERROR 4728__ذخيرة-العقبى-في-شرح-المجتبى: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4728__%D8%B0%D8%AE%D9%8A%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A8%D9%89-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D8%A8%D9%89/pages.jsonl
+[21:17:16]   fetch retry 1 (IncompleteRead(811008 bytes read, 5257581 more expected))
+[21:17:22]   fetch retry 2 (IncompleteRead(1194850 bytes read, 4873739 more expected))
+[21:17:34]   fetch retry 3 (IncompleteRead(1358276 bytes read, 4710313 more expected))
+[21:17:49] [622/2612] ERROR 4935__الشافي-في-شرح-مسند-الشافعي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4935__%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D9%8A-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D9%85%D8%B3%D9%86%D8%AF-%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A/pages.jsonl
+[21:17:50]   fetch retry 1 (Remote end closed connection without response)
+[21:18:15]   fetch retry 1 (IncompleteRead(42896521 bytes read, 5398051 more expected))
+[21:18:33]   fetch retry 2 (IncompleteRead(44673936 bytes read, 3620636 more expected))
+[21:18:50]   fetch retry 3 (IncompleteRead(44751638 bytes read, 3542934 more expected))
+[21:19:05] [623/2612] ERROR 4946__التوضيح-لشرح-الجامع-الصحيح: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4946__%D8%A7%D9%84%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D9%84%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD/pages.jsonl
+[21:19:07]   fetch retry 1 (IncompleteRead(892928 bytes read, 2632923 more expected))
+[21:19:14]   fetch retry 2 (IncompleteRead(1158544 bytes read, 2367307 more expected))
+[21:19:25]   fetch retry 3 (IncompleteRead(1241040 bytes read, 2284811 more expected))
+[21:19:40] [624/2612] ERROR 4947__المعلم-بفوائد-مسلم: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4947__%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85-%D8%A8%D9%81%D9%88%D8%A7%D8%A6%D8%AF-%D9%85%D8%B3%D9%84%D9%85/pages.jsonl
+[21:19:42]   fetch retry 1 (IncompleteRead(991232 bytes read, 1432649 more expected))
+[21:19:49]   fetch retry 2 (IncompleteRead(671744 bytes read, 1752137 more expected))
+[21:20:00]   fetch retry 3 (IncompleteRead(616242 bytes read, 1807639 more expected))
+[21:20:15] [625/2612] ERROR 4956__الإفهام-في-شرح-عمدة-الأحكام: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4956__%D8%A7%D9%84%D8%A5%D9%81%D9%87%D8%A7%D9%85-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%B9%D9%85%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85/pages.jsonl
+[21:20:15]   fetch retry 1 (Remote end closed connection without response)
+[21:20:23]   fetch retry 1 (IncompleteRead(1228800 bytes read, 3241433 more expected))
+[21:20:29]   fetch retry 2 (IncompleteRead(680580 bytes read, 3789653 more expected))
+[21:20:40]   fetch retry 3 (IncompleteRead(669046 bytes read, 3801187 more expected))
+[21:20:55] [626/2612] ERROR 4973__الإفصاح-عن-معاني-الصحاح: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4973__%D8%A7%D9%84%D8%A5%D9%81%D8%B5%D8%A7%D8%AD-%D8%B9%D9%86-%D9%85%D8%B9%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D8%AD/pages.jsonl
+[21:20:57]   fetch retry 1 (IncompleteRead(2867200 bytes read, 5375710 more expected))
+[21:21:04]   fetch retry 2 (IncompleteRead(2811715 bytes read, 5431195 more expected))
+[21:21:16]   fetch retry 3 (IncompleteRead(2801060 bytes read, 5441850 more expected))
+[21:21:31] [627/2612] ERROR 4981__توضيح-الأحكام-من-بلوغ-المرام: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4981__%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D9%86-%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%85/pages.jsonl
+[21:21:38]   fetch retry 1 (IncompleteRead(13264840 bytes read, 5346757 more expected))
+[21:21:50]   fetch retry 2 (IncompleteRead(13187322 bytes read, 5424275 more expected))
+[21:22:07]   fetch retry 3 (IncompleteRead(13302424 bytes read, 5309173 more expected))
+[21:22:22] [628/2612] ERROR 4982__الكواكب-الدراري-في-شرح-صحيح-البخاري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4982__%D8%A7%D9%84%D9%83%D9%88%D8%A7%D9%83%D8%A8-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B1%D9%8A-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A/pages.jsonl
+[21:22:24]   fetch retry 1 (IncompleteRead(1064960 bytes read, 1612423 more expected))
+[21:22:30]   fetch retry 2 (IncompleteRead(622592 bytes read, 2054791 more expected))
+[21:22:41]   fetch retry 3 (IncompleteRead(664464 bytes read, 2012919 more expected))
+[21:22:56] [629/2612] ERROR 4986__تحفة-الأبرار-شرح-مصابيح-السنة: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/4986__%D8%AA%D8%AD%D9%81%D8%A9-%D8%A7%D9%84%D8%A3%D8%A8%D8%B1%D8%A7%D8%B1-%D8%B4%D8%B1%D8%AD-%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D8%AD-%D8%A7%D9%84%D8%B3%D9%86%D8%A9/pages.jsonl
+[21:22:58]   fetch retry 1 (IncompleteRead(73728 bytes read, 11761 more expected))
+[21:23:03]   fetch retry 2 (IncompleteRead(52180 bytes read, 33309 more expected))
+[21:23:15]   fetch retry 3 (IncompleteRead(81920 bytes read, 3569 more expected))
+[21:23:30] [630/2612] ERROR 498__تخريج-أحاديث-شواهد-التوضيح-وملاحظات-على-طبعة-فؤاد-عبد-الباقي-ضمن-آثار-المعلمي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/498__%D8%AA%D8%AE%D8%B1%D9%8A%D8%AC-%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB-%D8%B4%D9%88%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D9%88%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%B7%D8%A8%D8%B9%D8%A9-%D9%81%D8%A4%D8%A7%D8%AF-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%A8%D8%A7%D9%82%D9%8A-%D8%B6%D9%85%D9%86-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A/pages.jsonl
+[21:23:31]   fetch retry 1 (IncompleteRead(32768 bytes read, 5844 more expected))
+[21:23:37]   fetch retry 2 (IncompleteRead(32768 bytes read, 5844 more expected))
+[21:23:48]   fetch retry 3 (IncompleteRead(32768 bytes read, 5844 more expected))
+[21:24:03] [631/2612] ERROR 499__تصحيحات-وتعليقات-على-سبل-السلام-للأمير-الصنعاني-ضمن-آثار-المعلمي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/499__%D8%AA%D8%B5%D8%AD%D9%8A%D8%AD%D8%A7%D8%AA-%D9%88%D8%AA%D8%B9%D9%84%D9%8A%D9%82%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%B3%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D9%84%D9%84%D8%A3%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D9%86%D8%B9%D8%A7%D9%86%D9%8A-%D8%B6%D9%85%D9%86-%D8%A2%D8%AB%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%85%D9%8A/pages.jsonl
+[21:24:13]   fetch retry 1 (IncompleteRead(16461348 bytes read, 5187904 more expected))
+[21:24:19]   fetch retry 2 (Remote end closed connection without response)
+[21:24:29]   fetch retry 3 (Remote end closed connection without response)
+[21:24:44] [632/2612] ERROR 5003__نخب-الأفكار-في-تنقيح-مباني-الأخبار-في-شرح-معاني-الآثار: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5003__%D9%86%D8%AE%D8%A8-%D8%A7%D9%84%D8%A3%D9%81%D9%83%D8%A7%D8%B1-%D9%81%D9%8A-%D8%AA%D9%86%D9%82%D9%8A%D8%AD-%D9%85%D8%A8%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D9%85%D8%B9%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%A2%D8%AB%D8%A7%D8%B1/pages.jsonl
+[21:24:54]   fetch retry 1 (IncompleteRead(14471456 bytes read, 5320426 more expected))
+[21:25:02]   fetch retry 2 (IncompleteRead(14455072 bytes read, 5336810 more expected))
+[21:25:19]   fetch retry 3 (IncompleteRead(14386152 bytes read, 5405730 more expected))
+[21:25:34] [633/2612] ERROR 5009__كوثر-المعاني-الدراري-في-كشف-خبايا-صحيح-البخاري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5009__%D9%83%D9%88%D8%AB%D8%B1-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B1%D9%8A-%D9%81%D9%8A-%D9%83%D8%B4%D9%81-%D8%AE%D8%A8%D8%A7%D9%8A%D8%A7-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A/pages.jsonl
+[21:25:35]   fetch retry 1 (Remote end closed connection without response)
+[21:25:42]   fetch retry 2 (IncompleteRead(6299648 bytes read, 3473904 more expected))
+[21:25:54]   fetch retry 3 (IncompleteRead(4535508 bytes read, 5238044 more expected))
+[21:26:09] [634/2612] ERROR 5012__الإعلام-بفوائد-عمدة-الأحكام: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5012__%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A8%D9%81%D9%88%D8%A7%D8%A6%D8%AF-%D8%B9%D9%85%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85/pages.jsonl
+[21:26:12]   fetch retry 1 (IncompleteRead(968170 bytes read, 1051920 more expected))
+[21:26:18]   fetch retry 2 (IncompleteRead(637350 bytes read, 1382740 more expected))
+[21:26:29]   fetch retry 3 (IncompleteRead(605024 bytes read, 1415066 more expected))
+[21:26:44] [635/2612] ERROR 5013__انتقاض-الاعتراض-في-الرد-على-العيني-في-شرح-البخاري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5013__%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%B6-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D9%8A%D9%86%D9%8A-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A/pages.jsonl
+[21:26:52]   fetch retry 1 (IncompleteRead(14905460 bytes read, 5398255 more expected))
+[21:27:00]   fetch retry 2 (IncompleteRead(18302706 bytes read, 2001009 more expected))
+[21:27:18]   fetch retry 3 (IncompleteRead(14972192 bytes read, 5331523 more expected))
+[21:27:33] [636/2612] ERROR 5032__فتح-المنعم-شرح-صحيح-مسلم: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5032__%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%85%D9%86%D8%B9%D9%85-%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D9%85%D8%B3%D9%84%D9%85/pages.jsonl
+[21:27:35]   fetch retry 1 (IncompleteRead(1015808 bytes read, 1113809 more expected))
+[21:27:40]   fetch retry 2 (IncompleteRead(637395 bytes read, 1492222 more expected))
+[21:27:52]   fetch retry 3 (IncompleteRead(730110 bytes read, 1399507 more expected))
+[21:28:07] [637/2612] ERROR 5038__رسوخ-الأحبار-في-منسوخ-الأخبار: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5038__%D8%B1%D8%B3%D9%88%D8%AE-%D8%A7%D9%84%D8%A3%D8%AD%D8%A8%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D9%86%D8%B3%D9%88%D8%AE-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/pages.jsonl
+[21:28:09]   fetch retry 1 (IncompleteRead(622592 bytes read, 1959360 more expected))
+[21:28:15]   fetch retry 2 (IncompleteRead(554320 bytes read, 2027632 more expected))
+[21:28:26]   fetch retry 3 (IncompleteRead(717076 bytes read, 1864876 more expected))
+[21:28:41] [638/2612] ERROR 503__حاشية-السندي-على-سنن-النسائي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/503__%D8%AD%D8%A7%D8%B4%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%86%D8%AF%D9%8A-%D8%B9%D9%84%D9%89-%D8%B3%D9%86%D9%86-%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A6%D9%8A/pages.jsonl
+[21:28:41]   fetch retry 1 (Remote end closed connection without response)
+[21:28:48]   fetch retry 1 (IncompleteRead(49152 bytes read, 12272 more expected))
+[21:28:54]   fetch retry 2 (IncompleteRead(58101 bytes read, 3323 more expected))
+[21:29:04]   fetch retry 3 (IncompleteRead(49152 bytes read, 12272 more expected))
+[21:29:19] [639/2612] ERROR 5045__درة-الضرع-لحديث-أم-زرع: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5045__%D8%AF%D8%B1%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D8%B9-%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A3%D9%85-%D8%B2%D8%B1%D8%B9/pages.jsonl
+[21:29:21]   fetch retry 1 (Remote end closed connection without response)
+[21:29:27]   fetch retry 2 (IncompleteRead(688128 bytes read, 1752856 more expected))
+[21:29:38]   fetch retry 3 (IncompleteRead(573440 bytes read, 1867544 more expected))
+[21:29:53] [640/2612] ERROR 5047__المنهل-الحديث-في-شرح-الحديث: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5047__%D8%A7%D9%84%D9%85%D9%86%D9%87%D9%84-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/pages.jsonl
+[21:29:56]   fetch retry 1 (IncompleteRead(688128 bytes read, 2046767 more expected))
+[21:30:02]   fetch retry 2 (IncompleteRead(582609 bytes read, 2152286 more expected))
+[21:30:13]   fetch retry 3 (IncompleteRead(1058406 bytes read, 1676489 more expected))
+[21:30:28] [641/2612] ERROR 504__مزيد-فتح-الباري-بشرح-البخاري-مخطوط: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/504__%D9%85%D8%B2%D9%8A%D8%AF-%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A-%D8%A8%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A-%D9%85%D8%AE%D8%B7%D9%88%D8%B7/pages.jsonl
+[21:30:30]   fetch retry 1 (IncompleteRead(811008 bytes read, 3753633 more expected))
+[21:30:36]   fetch retry 2 (IncompleteRead(915877 bytes read, 3648764 more expected))
+[21:30:47]   fetch retry 3 (IncompleteRead(701538 bytes read, 3863103 more expected))
+[21:31:02] [642/2612] ERROR 5062__العدة-في-شرح-العمدة-في-أحاديث-الأحكام-لابن-العطار: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5062__%D8%A7%D9%84%D8%B9%D8%AF%D8%A9-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%B9%D9%85%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D9%84%D8%A7%D8%A8%D9%86-%D8%A7%D9%84%D8%B9%D8%B7%D8%A7%D8%B1/pages.jsonl
+[21:31:04]   fetch retry 1 (IncompleteRead(647168 bytes read, 1633971 more expected))
+[21:31:09]   fetch retry 2 (Remote end closed connection without response)
+[21:31:21]   fetch retry 3 (IncompleteRead(1114112 bytes read, 1167027 more expected))
+[21:31:36] [643/2612] ERROR 5095__عقود-الزبرجد-على-مسند-الإمام-أحمد-ت-القضاة: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5095__%D8%B9%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%B2%D8%A8%D8%B1%D8%AC%D8%AF-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D9%86%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85-%D8%A3%D8%AD%D9%85%D8%AF-%D8%AA-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A9/pages.jsonl
+[21:31:37]   fetch retry 1 (Remote end closed connection without response)
+[21:31:44]   fetch retry 1 (Remote end closed connection without response)
+[21:31:49]   fetch retry 2 (Remote end closed connection without response)
+[21:32:00]   fetch retry 3 (Remote end closed connection without response)
+[21:32:15] [644/2612] ERROR 5096__التحبير-لإيضاح-معاني-التيسير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5096__%D8%A7%D9%84%D8%AA%D8%AD%D8%A8%D9%8A%D8%B1-%D9%84%D8%A5%D9%8A%D8%B6%D8%A7%D8%AD-%D9%85%D8%B9%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AA%D9%8A%D8%B3%D9%8A%D8%B1/pages.jsonl
+[21:32:16]   fetch retry 1 (IncompleteRead(172032 bytes read, 98571 more expected))
+[21:32:25]   fetch retry 1 (Remote end closed connection without response)
+[21:32:31]   fetch retry 2 (Remote end closed connection without response)
+[21:32:41]   fetch retry 3 (Remote end closed connection without response)
+[21:32:56] [646/2612] ERROR 5124__التقصي-لما-في-الموطأ-من-حديث-النبي-صلى-الله-عليه-وسلم-تجريد-التمهيد-لما-في-من: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5124__%D8%A7%D9%84%D8%AA%D9%82%D8%B5%D9%8A-%D9%84%D9%85%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A3-%D9%85%D9%86-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D8%B5%D9%84%D9%89-%D8%A7%D9%84%D9%84%D9%87-%D8%B9%D9%84%D9%8A%D9%87-%D9%88%D8%B3%D9%84%D9%85-%D8%AA%D8%AC%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%AA%D9%85%D9%87%D9%8A%D8%AF-%D9%84%D9%85%D8%A7-%D9%81%D9%8A-%D9%85%D9%86/book_metadata.json
+[21:32:57]   fetch retry 1 (Remote end closed connection without response)
+[21:33:18]   fetch retry 1 (IncompleteRead(18621717 bytes read, 5341442 more expected))
+[21:33:24]   fetch retry 2 (Remote end closed connection without response)
+[21:33:34]   fetch retry 3 (Remote end closed connection without response)
+[21:33:49] [648/2612] ERROR 5173__بذل-المجهود-في-حل-سنن-أبي-داود: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5173__%D8%A8%D8%B0%D9%84-%D8%A7%D9%84%D9%85%D8%AC%D9%87%D9%88%D8%AF-%D9%81%D9%8A-%D8%AD%D9%84-%D8%B3%D9%86%D9%86-%D8%A3%D8%A8%D9%8A-%D8%AF%D8%A7%D9%88%D8%AF/pages.jsonl
+[21:33:51]   fetch retry 1 (IncompleteRead(883666 bytes read, 471140 more expected))
+[21:33:57]   fetch retry 2 (IncompleteRead(507904 bytes read, 846902 more expected))
+[21:34:08]   fetch retry 3 (IncompleteRead(595136 bytes read, 759670 more expected))
+[21:34:23] [649/2612] ERROR 5204__الاقتضاب-في-غريب-الموطأ-وإعرابه-على-الأبواب: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5204__%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B6%D8%A7%D8%A8-%D9%81%D9%8A-%D8%BA%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A3-%D9%88%D8%A5%D8%B9%D8%B1%D8%A7%D8%A8%D9%87-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%A8%D9%88%D8%A7%D8%A8/pages.jsonl
+[21:34:32]   fetch retry 1 (IncompleteRead(13012381 bytes read, 5253006 more expected))
+[21:34:37]   fetch retry 2 (Remote end closed connection without response)
+[21:34:54]   fetch retry 3 (IncompleteRead(13000342 bytes read, 5265045 more expected))
+[21:35:09] [650/2612] ERROR 5214__الكوثر-الجاري-إلى-رياض-أحاديث-البخاري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5214__%D8%A7%D9%84%D9%83%D9%88%D8%AB%D8%B1-%D8%A7%D9%84%D8%AC%D8%A7%D8%B1%D9%8A-%D8%A5%D9%84%D9%89-%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A/pages.jsonl
+[21:35:13]   fetch retry 1 (IncompleteRead(1484266 bytes read, 3166091 more expected))
+[21:35:19]   fetch retry 2 (IncompleteRead(1358171 bytes read, 3292186 more expected))
+[21:35:31]   fetch retry 3 (IncompleteRead(1243426 bytes read, 3406931 more expected))
+[21:35:46] [651/2612] ERROR 5216__النفح-الشذي-شرح-جامع-الترمذي-ط-الصميعي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5216__%D8%A7%D9%84%D9%86%D9%81%D8%AD-%D8%A7%D9%84%D8%B4%D8%B0%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D8%B0%D9%8A-%D8%B7-%D8%A7%D9%84%D8%B5%D9%85%D9%8A%D8%B9%D9%8A/pages.jsonl
+[21:35:46]   fetch retry 1 (Remote end closed connection without response)
+[21:35:53]   fetch retry 1 (IncompleteRead(475893 bytes read, 2774240 more expected))
+[21:35:59]   fetch retry 2 (IncompleteRead(707660 bytes read, 2542473 more expected))
+[21:36:10]   fetch retry 3 (IncompleteRead(595476 bytes read, 2654657 more expected))
+[21:36:25] [652/2612] ERROR 521__نجاح-القاري-شرح-صحيح-البخاري-كتاب-الجنائز: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/521__%D9%86%D8%AC%D8%A7%D8%AD-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%A6%D8%B2/pages.jsonl
+[21:36:29]   fetch retry 1 (IncompleteRead(4784128 bytes read, 4938589 more expected))
+[21:36:34]   fetch retry 2 (Remote end closed connection without response)
+[21:36:46]   fetch retry 3 (IncompleteRead(6127212 bytes read, 3595505 more expected))
+[21:37:01] [653/2612] ERROR 5224__مصابيح-الجامع: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5224__%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D8%AD-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9/pages.jsonl
+[21:37:03]   fetch retry 1 (Remote end closed connection without response)
+[21:37:09]   fetch retry 2 (Remote end closed connection without response)
+[21:37:20]   fetch retry 3 (IncompleteRead(1196032 bytes read, 1324227 more expected))
+[21:37:35] [654/2612] ERROR 5233__تفسير-الموطأ-للقنازعي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5233__%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A3-%D9%84%D9%84%D9%82%D9%86%D8%A7%D8%B2%D8%B9%D9%8A/pages.jsonl
+[21:37:38]   fetch retry 1 (IncompleteRead(1302528 bytes read, 1244709 more expected))
+[21:37:44]   fetch retry 2 (IncompleteRead(843177 bytes read, 1704060 more expected))
+[21:37:55]   fetch retry 3 (Remote end closed connection without response)
+[21:38:10] [655/2612] ERROR 5249__أعلام-الحديث-شرح-صحيح-البخاري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5249__%D8%A3%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A/pages.jsonl
+[21:38:12]   fetch retry 1 (IncompleteRead(1450741 bytes read, 5409286 more expected))
+[21:38:18]   fetch retry 2 (IncompleteRead(1474560 bytes read, 5385467 more expected))
+[21:38:30]   fetch retry 3 (IncompleteRead(1355728 bytes read, 5504299 more expected))
+[21:38:45] [656/2612] ERROR 5256__المفاتيح-في-شرح-المصابيح: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5256__%D8%A7%D9%84%D9%85%D9%81%D8%A7%D8%AA%D9%8A%D8%AD-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D8%AD/pages.jsonl
+[21:38:46]   fetch retry 1 (IncompleteRead(336754 bytes read, 126202 more expected))
+[21:38:53]   fetch retry 2 (IncompleteRead(422666 bytes read, 40290 more expected))
+[21:39:04]   fetch retry 3 (IncompleteRead(255794 bytes read, 207162 more expected))
+[21:39:19] [657/2612] ERROR 5274__شرح-كتاب-الحج-من-بلوغ-المرام: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5274__%D8%B4%D8%B1%D8%AD-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AD%D8%AC-%D9%85%D9%86-%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%85/pages.jsonl
+[21:39:21]   fetch retry 1 (IncompleteRead(319488 bytes read, 107295 more expected))
+[21:39:27]   fetch retry 2 (IncompleteRead(227524 bytes read, 199259 more expected))
+[21:39:37]   fetch retry 3 (IncompleteRead(69896 bytes read, 356887 more expected))
+[21:39:52] [658/2612] ERROR 5309__التنكيت-على-الموطأ: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5309__%D8%A7%D9%84%D8%AA%D9%86%D9%83%D9%8A%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A3/pages.jsonl
+[21:39:54]   fetch retry 1 (IncompleteRead(910069 bytes read, 5431795 more expected))
+[21:40:00]   fetch retry 2 (Remote end closed connection without response)
+[21:40:11]   fetch retry 3 (IncompleteRead(1017756 bytes read, 5324108 more expected))
+[21:40:26] [659/2612] ERROR 5310__مشارق-الأنوار-الوهاجة-ومطالع-الأسرار-البهاجة-في-شرح-سنن-الإمام-ابن-ماجه: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5310__%D9%85%D8%B4%D8%A7%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%86%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D9%88%D9%87%D8%A7%D8%AC%D8%A9-%D9%88%D9%85%D8%B7%D8%A7%D9%84%D8%B9-%D8%A7%D9%84%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%87%D8%A7%D8%AC%D8%A9-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%B3%D9%86%D9%86-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85-%D8%A7%D8%A8%D9%86-%D9%85%D8%A7%D8%AC%D9%87/pages.jsonl
+[21:40:26]   fetch retry 1 (Remote end closed connection without response)
+[21:40:33]   fetch retry 1 (IncompleteRead(942080 bytes read, 4869797 more expected))
+[21:40:39]   fetch retry 2 (IncompleteRead(774523 bytes read, 5037354 more expected))
+[21:40:50]   fetch retry 3 (IncompleteRead(1186338 bytes read, 4625539 more expected))
+[21:41:05] [660/2612] ERROR 5327__رياض-الأفهام-في-شرح-عمدة-الأحكام: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5327__%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A7%D9%84%D8%A3%D9%81%D9%87%D8%A7%D9%85-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%B9%D9%85%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85/pages.jsonl
+[21:41:12]   fetch retry 1 (IncompleteRead(10322893 bytes read, 5502394 more expected))
+[21:41:22]   fetch retry 2 (IncompleteRead(10427868 bytes read, 5397419 more expected))
+[21:41:35]   fetch retry 3 (IncompleteRead(11902456 bytes read, 3922831 more expected))
+[21:41:50] [661/2612] ERROR 532__شرح-الزرقاني-على-الموطأ: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/532__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%B2%D8%B1%D9%82%D8%A7%D9%86%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A3/pages.jsonl
+[21:41:53]   fetch retry 1 (IncompleteRead(2605056 bytes read, 5279876 more expected))
+[21:42:00]   fetch retry 2 (IncompleteRead(2477484 bytes read, 5407448 more expected))
+[21:42:11]   fetch retry 3 (IncompleteRead(2424536 bytes read, 5460396 more expected))
+[21:42:26] [662/2612] ERROR 5335__فتح-السلام-شرح-عمدة-الأحكام-من-فتح-الباري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5335__%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%B4%D8%B1%D8%AD-%D8%B9%D9%85%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D9%86-%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A/pages.jsonl
+[21:42:29]   fetch retry 1 (IncompleteRead(5585124 bytes read, 3117669 more expected))
+[21:42:35]   fetch retry 2 (Remote end closed connection without response)
+[21:42:47]   fetch retry 3 (IncompleteRead(3564067 bytes read, 5138726 more expected))
+[21:43:02] [663/2612] ERROR 5353__كشف-اللثام-شرح-عمدة-الأحكام: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5353__%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D9%84%D8%AB%D8%A7%D9%85-%D8%B4%D8%B1%D8%AD-%D8%B9%D9%85%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85/pages.jsonl
+[21:43:03]   fetch retry 1 (Remote end closed connection without response)
+[21:43:10]   fetch retry 1 (IncompleteRead(99061 bytes read, 4424 more expected))
+[21:43:16]   fetch retry 2 (IncompleteRead(97122 bytes read, 6363 more expected))
+[21:43:27]   fetch retry 3 (IncompleteRead(49152 bytes read, 54333 more expected))
+[21:43:42] [664/2612] ERROR 5403__الفصيحة-العجما-في-الكلام-على-حديث-أحبب-حبيبك-هونا-ما: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5403__%D8%A7%D9%84%D9%81%D8%B5%D9%8A%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D8%AC%D9%85%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A3%D8%AD%D8%A8%D8%A8-%D8%AD%D8%A8%D9%8A%D8%A8%D9%83-%D9%87%D9%88%D9%86%D8%A7-%D9%85%D8%A7/pages.jsonl
+[21:43:44]   fetch retry 1 (IncompleteRead(49152 bytes read, 26577 more expected))
+[21:43:49]   fetch retry 2 (IncompleteRead(49152 bytes read, 26577 more expected))
+[21:44:00]   fetch retry 3 (IncompleteRead(49152 bytes read, 26577 more expected))
+[21:44:15] [665/2612] ERROR 5407__تعليق-لطيف-على-آخر-حديث-في-رياض-الصالحين: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5407__%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D9%84%D8%B7%D9%8A%D9%81-%D8%B9%D9%84%D9%89-%D8%A2%D8%AE%D8%B1-%D8%AD%D8%AF%D9%8A%D8%AB-%D9%81%D9%8A-%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D9%8A%D9%86/pages.jsonl
+[21:44:17]   fetch retry 1 (IncompleteRead(959472 bytes read, 295267 more expected))
+[21:44:23]   fetch retry 2 (IncompleteRead(440742 bytes read, 813997 more expected))
+[21:44:34]   fetch retry 3 (Remote end closed connection without response)
+[21:44:49] [666/2612] ERROR 5410__المعين-على-تفهم-الأربعين-ت-دغش: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5410__%D8%A7%D9%84%D9%85%D8%B9%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%AA%D9%81%D9%87%D9%85-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86-%D8%AA-%D8%AF%D8%BA%D8%B4/pages.jsonl
+[21:44:52]   fetch retry 1 (IncompleteRead(5003736 bytes read, 5345591 more expected))
+[21:45:00]   fetch retry 2 (IncompleteRead(9989659 bytes read, 359668 more expected))
+[21:45:13]   fetch retry 3 (IncompleteRead(4956538 bytes read, 5392789 more expected))
+[21:45:28] [667/2612] ERROR 5411__البدر-التمام-شرح-بلوغ-المرام-ت-الزبن: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5411__%D8%A7%D9%84%D8%A8%D8%AF%D8%B1-%D8%A7%D9%84%D8%AA%D9%85%D8%A7%D9%85-%D8%B4%D8%B1%D8%AD-%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%85-%D8%AA-%D8%A7%D9%84%D8%B2%D8%A8%D9%86/pages.jsonl
+[21:45:30]   fetch retry 1 (IncompleteRead(1823624 bytes read, 5545348 more expected))
+[21:45:36]   fetch retry 2 (IncompleteRead(1953827 bytes read, 5415145 more expected))
+[21:45:48]   fetch retry 3 (IncompleteRead(2025896 bytes read, 5343076 more expected))
+[21:46:03] [668/2612] ERROR 5416__شرح-المصابيح-لابن-الملك: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5416__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D8%AD-%D9%84%D8%A7%D8%A8%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%83/pages.jsonl
+[21:46:04]   fetch retry 1 (IncompleteRead(40960 bytes read, 24979 more expected))
+[21:46:10]   fetch retry 2 (IncompleteRead(47971 bytes read, 17968 more expected))
+[21:46:21]   fetch retry 3 (IncompleteRead(49152 bytes read, 16787 more expected))
+[21:46:36] [669/2612] ERROR 5448__رسالة-لطيفة-في-شرح-حديث-أنت-ومالك-لأبيك: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5448__%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%84%D8%B7%D9%8A%D9%81%D8%A9-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A3%D9%86%D8%AA-%D9%88%D9%85%D8%A7%D9%84%D9%83-%D9%84%D8%A3%D8%A8%D9%8A%D9%83/pages.jsonl
+[21:46:37]   fetch retry 1 (IncompleteRead(122656 bytes read, 8760 more expected))
+[21:46:46]   fetch retry 1 (Remote end closed connection without response)
+[21:46:53]   fetch retry 1 (IncompleteRead(1056768 bytes read, 4408610 more expected))
+[21:46:59]   fetch retry 2 (IncompleteRead(717768 bytes read, 4747610 more expected))
+[21:47:11]   fetch retry 3 (IncompleteRead(686534 bytes read, 4778844 more expected))
+[21:47:26] [671/2612] ERROR 5480__شرح-الإلمام-بأحاديث-الأحكام: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5480__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%A5%D9%84%D9%85%D8%A7%D9%85-%D8%A8%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85/pages.jsonl
+[21:47:26]   fetch retry 1 (Remote end closed connection without response)
+[21:47:39]   fetch retry 1 (IncompleteRead(12977351 bytes read, 5206502 more expected))
+[21:47:45]   fetch retry 2 (Remote end closed connection without response)
+[21:47:58]   fetch retry 3 (IncompleteRead(13930784 bytes read, 4253069 more expected))
+[21:48:13] [672/2612] ERROR 5482__اللامع-الصبيح-بشرح-الجامع-الصحيح: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5482__%D8%A7%D9%84%D9%84%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D8%A8%D9%8A%D8%AD-%D8%A8%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD/pages.jsonl
+[21:48:14]   fetch retry 1 (Remote end closed connection without response)
+[21:48:23]   fetch retry 1 (IncompleteRead(14767264 bytes read, 3558048 more expected))
+[21:48:28]   fetch retry 2 (Remote end closed connection without response)
+[21:48:46]   fetch retry 3 (IncompleteRead(13093496 bytes read, 5231816 more expected))
+[21:49:01] [673/2612] ERROR 5483__منحة-الباري-بشرح-صحيح-البخاري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5483__%D9%85%D9%86%D8%AD%D8%A9-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A-%D8%A8%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A/pages.jsonl
+[21:49:03]   fetch retry 1 (Remote end closed connection without response)
+[21:49:08]   fetch retry 2 (Remote end closed connection without response)
+[21:49:19]   fetch retry 3 (Remote end closed connection without response)
+[21:49:34] [674/2612] ERROR 5499__التوشيح-شرح-الجامع-الصحيح: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5499__%D8%A7%D9%84%D8%AA%D9%88%D8%B4%D9%8A%D8%AD-%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD/pages.jsonl
+[21:49:36]   fetch retry 1 (IncompleteRead(802816 bytes read, 2216674 more expected))
+[21:49:42]   fetch retry 2 (IncompleteRead(906730 bytes read, 2112760 more expected))
+[21:49:53]   fetch retry 3 (IncompleteRead(1178616 bytes read, 1840874 more expected))
+[21:50:08] [675/2612] ERROR 5501__التعليق-على-الموطأ-في-تفسير-لغاته-وغوامض-إعرابه-ومعانيه: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5501__%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D9%88%D8%B7%D8%A3-%D9%81%D9%8A-%D8%AA%D9%81%D8%B3%D9%8A%D8%B1-%D9%84%D8%BA%D8%A7%D8%AA%D9%87-%D9%88%D8%BA%D9%88%D8%A7%D9%85%D8%B6-%D8%A5%D8%B9%D8%B1%D8%A7%D8%A8%D9%87-%D9%88%D9%85%D8%B9%D8%A7%D9%86%D9%8A%D9%87/pages.jsonl
+[21:50:10]   fetch retry 1 (Remote end closed connection without response)
+[21:50:15]   fetch retry 2 (Remote end closed connection without response)
+[21:50:27]   fetch retry 3 (IncompleteRead(1245184 bytes read, 4255120 more expected))
+[21:50:42] [676/2612] ERROR 5503__شرح-سنن-النسائي-المسمى-شروق-أنوار-المنن-الكبرى-الإلهية-بكشف-أسرار-السنن-الصغرى: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5503__%D8%B4%D8%B1%D8%AD-%D8%B3%D9%86%D9%86-%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D9%85%D8%B3%D9%85%D9%89-%D8%B4%D8%B1%D9%88%D9%82-%D8%A3%D9%86%D9%88%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D9%86-%D8%A7%D9%84%D9%83%D8%A8%D8%B1%D9%89-%D8%A7%D9%84%D8%A5%D9%84%D9%87%D9%8A%D8%A9-%D8%A8%D9%83%D8%B4%D9%81-%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%B3%D9%86%D9%86-%D8%A7%D9%84%D8%B5%D8%BA%D8%B1%D9%89/pages.jsonl
+[21:50:42]   fetch retry 1 (Remote end closed connection without response)
+[21:50:53]   fetch retry 1 (IncompleteRead(37066446 bytes read, 3537173 more expected))
+[21:51:11]   fetch retry 2 (IncompleteRead(39489093 bytes read, 1114526 more expected))
+[21:51:22]   fetch retry 3 (Remote end closed connection without response)
+[21:51:37] [677/2612] ERROR 5516__الكوكب-الوهاج-شرح-صحيح-مسلم-بن-الحجاج: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5516__%D8%A7%D9%84%D9%83%D9%88%D9%83%D8%A8-%D8%A7%D9%84%D9%88%D9%87%D8%A7%D8%AC-%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D9%85%D8%B3%D9%84%D9%85-%D8%A8%D9%86-%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%AC/pages.jsonl
+[21:51:39]   fetch retry 1 (IncompleteRead(1253376 bytes read, 5403731 more expected))
+[21:51:46]   fetch retry 2 (IncompleteRead(1302528 bytes read, 5354579 more expected))
+[21:51:57]   fetch retry 3 (IncompleteRead(1251091 bytes read, 5406016 more expected))
+[21:52:12] [678/2612] ERROR 5519__السراج-المنير-شرح-الجامع-الصغير-في-حديث-البشير-النذير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5519__%D8%A7%D9%84%D8%B3%D8%B1%D8%A7%D8%AC-%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%B1-%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1-%D9%81%D9%8A-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%A8%D8%B4%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D8%B0%D9%8A%D8%B1/pages.jsonl
+[21:52:13]   fetch retry 1 (Remote end closed connection without response)
+[21:52:19]   fetch retry 1 (IncompleteRead(278528 bytes read, 486868 more expected))
+[21:52:25]   fetch retry 2 (IncompleteRead(243908 bytes read, 521488 more expected))
+[21:52:36]   fetch retry 3 (IncompleteRead(309504 bytes read, 455892 more expected))
+[21:52:51] [679/2612] ERROR 5547__التعيين-في-شرح-الأربعين: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5547__%D8%A7%D9%84%D8%AA%D8%B9%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86/pages.jsonl
+[21:52:53]   fetch retry 1 (IncompleteRead(647168 bytes read, 2287648 more expected))
+[21:52:59]   fetch retry 2 (IncompleteRead(677597 bytes read, 2257219 more expected))
+[21:53:10]   fetch retry 3 (IncompleteRead(634560 bytes read, 2300256 more expected))
+[21:53:25] [680/2612] ERROR 5548__الميسر-في-شرح-مصابيح-السنة-للتوربشتي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5548__%D8%A7%D9%84%D9%85%D9%8A%D8%B3%D8%B1-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D8%AD-%D8%A7%D9%84%D8%B3%D9%86%D8%A9-%D9%84%D9%84%D8%AA%D9%88%D8%B1%D8%A8%D8%B4%D8%AA%D9%8A/pages.jsonl
+[21:53:27]   fetch retry 1 (IncompleteRead(737280 bytes read, 281148 more expected))
+[21:53:33]   fetch retry 2 (IncompleteRead(388488 bytes read, 629940 more expected))
+[21:53:44]   fetch retry 3 (IncompleteRead(370482 bytes read, 647946 more expected))
+[21:53:59] [681/2612] ERROR 5590__فتح-العلام-بشرح-الإعلام-بأحاديث-الأحكام: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5590__%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%85-%D8%A8%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A8%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85/pages.jsonl
+[21:54:02]   fetch retry 1 (IncompleteRead(2840990 bytes read, 5285636 more expected))
+[21:54:09]   fetch retry 2 (IncompleteRead(2685197 bytes read, 5441429 more expected))
+[21:54:21]   fetch retry 3 (IncompleteRead(2901300 bytes read, 5225326 more expected))
+[21:54:36] [682/2612] ERROR 5591__فتح-الودود-في-شرح-سنن-أبي-داود: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5591__%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%88%D8%AF%D9%88%D8%AF-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%B3%D9%86%D9%86-%D8%A3%D8%A8%D9%8A-%D8%AF%D8%A7%D9%88%D8%AF/pages.jsonl
+[21:54:40]   fetch retry 1 (IncompleteRead(10251549 bytes read, 3711160 more expected))
+[21:54:45]   fetch retry 2 (Remote end closed connection without response)
+[21:54:56]   fetch retry 3 (Remote end closed connection without response)
+[21:55:11] [683/2612] ERROR 5605__المنهل-العذب-المورود-شرح-سنن-أبي-داود: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5605__%D8%A7%D9%84%D9%85%D9%86%D9%87%D9%84-%D8%A7%D9%84%D8%B9%D8%B0%D8%A8-%D8%A7%D9%84%D9%85%D9%88%D8%B1%D9%88%D8%AF-%D8%B4%D8%B1%D8%AD-%D8%B3%D9%86%D9%86-%D8%A3%D8%A8%D9%8A-%D8%AF%D8%A7%D9%88%D8%AF/pages.jsonl
+[21:55:12]   fetch retry 1 (Remote end closed connection without response)
+[21:55:18]   fetch retry 2 (IncompleteRead(49152 bytes read, 38585 more expected))
+[21:55:32]   fetch retry 1 (IncompleteRead(636141 bytes read, 3500165 more expected))
+[21:55:39]   fetch retry 2 (IncompleteRead(933888 bytes read, 3202418 more expected))
+[21:55:50]   fetch retry 3 (IncompleteRead(690282 bytes read, 3446024 more expected))
+[21:56:05] [685/2612] ERROR 5622__الحلل-الإبريزية-من-التعليقات-البازية-على-صحيح-البخاري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5622__%D8%A7%D9%84%D8%AD%D9%84%D9%84-%D8%A7%D9%84%D8%A5%D8%A8%D8%B1%D9%8A%D8%B2%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D8%A7%D8%B2%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A/pages.jsonl
+[21:56:07]   fetch retry 1 (IncompleteRead(1064960 bytes read, 1643613 more expected))
+[21:56:13]   fetch retry 2 (IncompleteRead(801633 bytes read, 1906940 more expected))
+[21:56:24]   fetch retry 3 (IncompleteRead(815529 bytes read, 1893044 more expected))
+[21:56:39] [686/2612] ERROR 5715__تطريز-رياض-الصالحين: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5715__%D8%AA%D8%B7%D8%B1%D9%8A%D8%B2-%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D9%8A%D9%86/pages.jsonl
+[21:56:42]   fetch retry 1 (IncompleteRead(2141884 bytes read, 5454409 more expected))
+[21:56:49]   fetch retry 2 (IncompleteRead(2197400 bytes read, 5398893 more expected))
+[21:57:01]   fetch retry 3 (IncompleteRead(2380082 bytes read, 5216211 more expected))
+[21:57:16] [687/2612] ERROR 5756__سبل-السلام-شرح-بلوغ-المرام-ط-الحديث: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5756__%D8%B3%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%B4%D8%B1%D8%AD-%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%85-%D8%B7-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/pages.jsonl
+[21:57:23]   fetch retry 1 (IncompleteRead(12426613 bytes read, 5231638 more expected))
+[21:57:31]   fetch retry 2 (IncompleteRead(12266759 bytes read, 5391492 more expected))
+[21:57:43]   fetch retry 3 (IncompleteRead(14403123 bytes read, 3255128 more expected))
+[21:57:58] [688/2612] ERROR 5800__فيض-القدير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5800__%D9%81%D9%8A%D8%B6-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D8%B1/pages.jsonl
+[21:58:07]   fetch retry 1 (IncompleteRead(16195599 bytes read, 5436390 more expected))
+[21:58:13]   fetch retry 2 (Remote end closed connection without response)
+[21:58:27]   fetch retry 3 (IncompleteRead(18323518 bytes read, 3308471 more expected))
+[21:58:42] [689/2612] ERROR 5801__تحفة-الأحوذي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5801__%D8%AA%D8%AD%D9%81%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D9%88%D8%B0%D9%8A/pages.jsonl
+[21:58:44]   fetch retry 1 (IncompleteRead(655360 bytes read, 488384 more expected))
+[21:58:50]   fetch retry 2 (IncompleteRead(734312 bytes read, 409432 more expected))
+[21:59:01]   fetch retry 3 (IncompleteRead(409600 bytes read, 734144 more expected))
+[21:59:16] [690/2612] ERROR 5821__شرح-التجريد-الصريح-لأحاديث-الجامع-الصحيح-عبد-الكريم-الخضير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5821__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%B5%D8%B1%D9%8A%D8%AD-%D9%84%D8%A3%D8%AD%D8%A7%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%B6%D9%8A%D8%B1/pages.jsonl
+[21:59:28]   fetch retry 1 (IncompleteRead(35517585 bytes read, 3027646 more expected))
+[21:59:48]   fetch retry 2 (IncompleteRead(33083680 bytes read, 5461551 more expected))
+[22:00:12]   fetch retry 3 (IncompleteRead(33179919 bytes read, 5365312 more expected))
+[22:00:27] [691/2612] ERROR 5822__إرشاد-الساري-لشرح-صحيح-البخاري-ط-عطاءات-العلم: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5822__%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D8%A7%D8%B1%D9%8A-%D9%84%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A-%D8%B7-%D8%B9%D8%B7%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85/pages.jsonl
+[22:00:33]   fetch retry 1 (IncompleteRead(30547542 bytes read, 5356817 more expected))
+[22:00:48]   fetch retry 2 (IncompleteRead(31265056 bytes read, 4639303 more expected))
+[22:00:59]   fetch retry 3 (Remote end closed connection without response)
+[22:01:14] [692/2612] ERROR 5830__إرشاد-الساري-لشرح-صحيح-البخاري-ط-بولاق: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5830__%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D8%A7%D8%B1%D9%8A-%D9%84%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A-%D8%B7-%D8%A8%D9%88%D9%84%D8%A7%D9%82/pages.jsonl
+[22:01:19]   fetch retry 1 (IncompleteRead(31645669 bytes read, 4791024 more expected))
+[22:01:26]   fetch retry 2 (IncompleteRead(34086805 bytes read, 2349888 more expected))
+[22:01:40]   fetch retry 3 (IncompleteRead(31045655 bytes read, 5391038 more expected))
+[22:01:55] [693/2612] ERROR 5831__إرشاد-الساري-لشرح-صحيح-البخاري-ط-العلمية: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5831__%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D8%A7%D8%B1%D9%8A-%D9%84%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A-%D8%B7-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9/pages.jsonl
+[22:01:57]   fetch retry 1 (IncompleteRead(1024000 bytes read, 403462 more expected))
+[22:02:04]   fetch retry 2 (IncompleteRead(802816 bytes read, 624646 more expected))
+[22:02:15]   fetch retry 3 (IncompleteRead(729783 bytes read, 697679 more expected))
+[22:02:30] [694/2612] ERROR 5836__شرح-صحيح-البخاري-عبد-الكريم-الخضير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5836__%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%B6%D9%8A%D8%B1/pages.jsonl
+[22:02:32]   fetch retry 1 (IncompleteRead(340472 bytes read, 179652 more expected))
+[22:02:38]   fetch retry 2 (IncompleteRead(267315 bytes read, 252809 more expected))
+[22:02:49]   fetch retry 3 (IncompleteRead(490338 bytes read, 29786 more expected))
+[22:03:04] [695/2612] ERROR 5842__شرح-كتاب-الفتن-من-صحيح-البخاري-عبد-الكريم-الخضير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5842__%D8%B4%D8%B1%D8%AD-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D9%81%D8%AA%D9%86-%D9%85%D9%86-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%B6%D9%8A%D8%B1/pages.jsonl
+[22:03:06]   fetch retry 1 (IncompleteRead(507904 bytes read, 276032 more expected))
+[22:03:13]   fetch retry 2 (IncompleteRead(671744 bytes read, 112192 more expected))
+[22:03:23]   fetch retry 3 (IncompleteRead(381564 bytes read, 402372 more expected))
+[22:03:39] [696/2612] ERROR 5876__شرح-جوامع-الأخبار-عبد-الكريم-الخضير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5876__%D8%B4%D8%B1%D8%AD-%D8%AC%D9%88%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%B6%D9%8A%D8%B1/pages.jsonl
+[22:03:40]   fetch retry 1 (IncompleteRead(705264 bytes read, 314269 more expected))
+[22:03:47]   fetch retry 2 (IncompleteRead(655360 bytes read, 364173 more expected))
+[22:03:57]   fetch retry 3 (Remote end closed connection without response)
+[22:04:12] [697/2612] ERROR 5883__شرح-الأربعين-النووية-للعثيمين: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5883__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D8%B9%D8%AB%D9%8A%D9%85%D9%8A%D9%86/pages.jsonl
+[22:04:14]   fetch retry 1 (IncompleteRead(194777 bytes read, 56082 more expected))
+[22:04:20]   fetch retry 2 (IncompleteRead(221602 bytes read, 29257 more expected))
+[22:04:31]   fetch retry 3 (IncompleteRead(161973 bytes read, 88886 more expected))
+[22:04:46] [698/2612] ERROR 5885__شرح-حديث-جابر-في-صفة-حجة-النبي-لابن-عثيمين: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5885__%D8%B4%D8%B1%D8%AD-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%AC%D8%A7%D8%A8%D8%B1-%D9%81%D9%8A-%D8%B5%D9%81%D8%A9-%D8%AD%D8%AC%D8%A9-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D9%84%D8%A7%D8%A8%D9%86-%D8%B9%D8%AB%D9%8A%D9%85%D9%8A%D9%86/pages.jsonl
+[22:04:47]   fetch retry 1 (Remote end closed connection without response)
+[22:04:53]   fetch retry 2 (IncompleteRead(16384 bytes read, 17439 more expected))
+[22:05:09]   fetch retry 1 (IncompleteRead(2636028 bytes read, 5318855 more expected))
+[22:05:16]   fetch retry 2 (IncompleteRead(2760828 bytes read, 5194055 more expected))
+[22:05:28]   fetch retry 3 (IncompleteRead(2587352 bytes read, 5367531 more expected))
+[22:05:43] [700/2612] ERROR 5934__شرح-بلوغ-المرام-عبد-الكريم-الخضير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5934__%D8%B4%D8%B1%D8%AD-%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%85-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%B6%D9%8A%D8%B1/pages.jsonl
+[22:05:45]   fetch retry 1 (Remote end closed connection without response)
+[22:05:51]   fetch retry 2 (IncompleteRead(1089536 bytes read, 2812675 more expected))
+[22:06:02]   fetch retry 3 (IncompleteRead(981411 bytes read, 2920800 more expected))
+[22:06:17] [701/2612] ERROR 5935__شرح-عمدة-الأحكام-عبد-الكريم-الخضير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5935__%D8%B4%D8%B1%D8%AD-%D8%B9%D9%85%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%B6%D9%8A%D8%B1/pages.jsonl
+[22:06:19]   fetch retry 1 (IncompleteRead(147456 bytes read, 17622 more expected))
+[22:06:25]   fetch retry 2 (IncompleteRead(159460 bytes read, 5618 more expected))
+[22:06:36]   fetch retry 3 (IncompleteRead(157490 bytes read, 7588 more expected))
+[22:06:51] [702/2612] ERROR 5955__اختيار-الأولى-في-شرح-حديث-اختصام-الملأ-الأعلى-ت-الدوسري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/5955__%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D8%AE%D8%AA%D8%B5%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D9%84%D8%A3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D8%AA-%D8%A7%D9%84%D8%AF%D9%88%D8%B3%D8%B1%D9%8A/pages.jsonl
+[22:06:53]   fetch retry 1 (Remote end closed connection without response)
+[22:06:59]   fetch retry 2 (IncompleteRead(360448 bytes read, 177357 more expected))
+[22:07:10]   fetch retry 3 (IncompleteRead(427563 bytes read, 110242 more expected))
+[22:07:25] [703/2612] ERROR 6033__عقود-الزبرجد-على-مسند-الإمام-أحمد-مجلة-الجامعة-الإسلامية: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/6033__%D8%B9%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%B2%D8%A8%D8%B1%D8%AC%D8%AF-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D9%86%D8%AF-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85-%D8%A3%D8%AD%D9%85%D8%AF-%D9%85%D8%AC%D9%84%D8%A9-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9/pages.jsonl
+[22:07:26]   fetch retry 1 (IncompleteRead(393216 bytes read, 115772 more expected))
+[22:07:32]   fetch retry 2 (IncompleteRead(393147 bytes read, 115841 more expected))
+[22:07:43]   fetch retry 3 (IncompleteRead(421852 bytes read, 87136 more expected))
+[22:07:58] [704/2612] ERROR 6054__التصوير-النبوي-للقيم-الخلقية-والتشريعية-في-الحديث-الشريف: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/6054__%D8%A7%D9%84%D8%AA%D8%B5%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A-%D9%84%D9%84%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D9%84%D9%82%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81/pages.jsonl
+[22:08:01]   fetch retry 1 (IncompleteRead(942080 bytes read, 1523737 more expected))
+[22:08:07]   fetch retry 2 (IncompleteRead(1052269 bytes read, 1413548 more expected))
+[22:08:18]   fetch retry 3 (IncompleteRead(1012924 bytes read, 1452893 more expected))
+[22:08:33] [705/2612] ERROR 6069__شرح-كتاب-الحج-من-صحيح-مسلم-عبد-الكريم-الخضير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/6069__%D8%B4%D8%B1%D8%AD-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AD%D8%AC-%D9%85%D9%86-%D8%B5%D8%AD%D9%8A%D8%AD-%D9%85%D8%B3%D9%84%D9%85-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%B6%D9%8A%D8%B1/pages.jsonl
+[22:08:36]   fetch retry 1 (IncompleteRead(819200 bytes read, 395546 more expected))
+[22:08:42]   fetch retry 2 (IncompleteRead(391409 bytes read, 823337 more expected))
+[22:08:53]   fetch retry 3 (IncompleteRead(750512 bytes read, 464234 more expected))
+[22:09:08] [706/2612] ERROR 6070__شرح-الأربعين-النووية-عبد-الكريم-الخضير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/6070__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%B6%D9%8A%D8%B1/pages.jsonl
+[22:09:10]   fetch retry 1 (IncompleteRead(286720 bytes read, 6157 more expected))
+[22:09:16]   fetch retry 2 (IncompleteRead(196608 bytes read, 96269 more expected))
+[22:09:30]   fetch retry 1 (Remote end closed connection without response)
+[22:09:35]   fetch retry 2 (Remote end closed connection without response)
+[22:09:47]   fetch retry 3 (IncompleteRead(196608 bytes read, 3753 more expected))
+[22:10:02] [708/2612] ERROR 6168__شرح-حديث-جابر-في-صفة-حج-النبي-للخضير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/6168__%D8%B4%D8%B1%D8%AD-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%AC%D8%A7%D8%A8%D8%B1-%D9%81%D9%8A-%D8%B5%D9%81%D8%A9-%D8%AD%D8%AC-%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D9%84%D9%84%D8%AE%D8%B6%D9%8A%D8%B1/pages.jsonl
+[22:10:04]   fetch retry 1 (IncompleteRead(627192 bytes read, 2470583 more expected))
+[22:10:09]   fetch retry 2 (Remote end closed connection without response)
+[22:10:21]   fetch retry 3 (IncompleteRead(814793 bytes read, 2282982 more expected))
+[22:10:36] [709/2612] ERROR 6170__شرح-سنن-الترمذي-عبد-الكريم-الخضير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/6170__%D8%B4%D8%B1%D8%AD-%D8%B3%D9%86%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D8%B0%D9%8A-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%B6%D9%8A%D8%B1/pages.jsonl
+[22:10:36]   fetch retry 1 (Remote end closed connection without response)
+[22:10:42]   fetch retry 1 (IncompleteRead(221184 bytes read, 180668 more expected))
+[22:10:48]   fetch retry 2 (IncompleteRead(245760 bytes read, 156092 more expected))
+[22:10:59]   fetch retry 3 (IncompleteRead(386009 bytes read, 15843 more expected))
+[22:11:14] [710/2612] ERROR 6182__شرح-كتاب-الصيام-من-تقريب-الأسانيد: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/6182__%D8%B4%D8%B1%D8%AD-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D9%85-%D9%85%D9%86-%D8%AA%D9%82%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%A3%D8%B3%D8%A7%D9%86%D9%8A%D8%AF/pages.jsonl
+[22:11:16]   fetch retry 1 (IncompleteRead(66415 bytes read, 2321 more expected))
+[22:11:22]   fetch retry 2 (IncompleteRead(59615 bytes read, 9121 more expected))
+[22:11:33]   fetch retry 3 (IncompleteRead(65536 bytes read, 3200 more expected))
+[22:11:48] [711/2612] ERROR 6228__الحكم-الجديرة-بالإذاعة-ت-الأرنؤوط: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/6228__%D8%A7%D9%84%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%B1%D8%A9-%D8%A8%D8%A7%D9%84%D8%A5%D8%B0%D8%A7%D8%B9%D8%A9-%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1%D9%86%D8%A4%D9%88%D8%B7/pages.jsonl
+[22:11:49]   fetch retry 1 (IncompleteRead(98304 bytes read, 2694 more expected))
+[22:11:55]   fetch retry 2 (Remote end closed connection without response)
+[22:12:05]   fetch retry 3 (Remote end closed connection without response)
+[22:12:20] [712/2612] ERROR 629__حديث-إنما-الأعمال-بالنيات-من-البدر-المنير-الساري-في-الكلام-على-صحيح-البخاري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/629__%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A5%D9%86%D9%85%D8%A7-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%A8%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%B1-%D8%A7%D9%84%D8%B3%D8%A7%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D9%85-%D8%B9%D9%84%D9%89-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A/pages.jsonl
+[22:12:21]   fetch retry 1 (Remote end closed connection without response)
+[22:12:36]   fetch retry 1 (IncompleteRead(19437036 bytes read, 5300231 more expected))
+[22:12:45]   fetch retry 2 (IncompleteRead(20634469 bytes read, 4102798 more expected))
+[22:13:03]   fetch retry 3 (IncompleteRead(19288352 bytes read, 5448915 more expected))
+[22:13:18] [713/2612] ERROR 636__فتح-القريب-المجيب-على-الترغيب-والترهيب: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/636__%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%85%D8%AC%D9%8A%D8%A8-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D8%BA%D9%8A%D8%A8-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%87%D9%8A%D8%A8/pages.jsonl
+[22:13:19]   fetch retry 1 (IncompleteRead(335872 bytes read, 463226 more expected))
+[22:13:28]   fetch retry 1 (Remote end closed connection without response)
+[22:13:40]   fetch retry 1 (IncompleteRead(7068109 bytes read, 5542318 more expected))
+[22:13:46]   fetch retry 2 (Remote end closed connection without response)
+[22:14:02]   fetch retry 3 (IncompleteRead(7278875 bytes read, 5331552 more expected))
+[22:14:17] [715/2612] ERROR 6529__فتح-ذي-الجلال-والإكرام-بشرح-بلوغ-المرام-ط-المكتبة-الإسلامية: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/6529__%D9%81%D8%AA%D8%AD-%D8%B0%D9%8A-%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%A5%D9%83%D8%B1%D8%A7%D9%85-%D8%A8%D8%B4%D8%B1%D8%AD-%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%85-%D8%B7-%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9/pages.jsonl
+[22:14:24]   fetch retry 1 (IncompleteRead(6197531 bytes read, 5483205 more expected))
+[22:14:33]   fetch retry 2 (IncompleteRead(6357987 bytes read, 5322749 more expected))
+[22:14:49]   fetch retry 3 (IncompleteRead(6371267 bytes read, 5309469 more expected))
+[22:15:04] [716/2612] ERROR 665__منحة-العلام-في-شرح-بلوغ-المرام: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/665__%D9%85%D9%86%D8%AD%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%85-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%85/pages.jsonl
+[22:15:05]   fetch retry 1 (IncompleteRead(221184 bytes read, 330933 more expected))
+[22:15:11]   fetch retry 2 (IncompleteRead(442165 bytes read, 109952 more expected))
+[22:15:22]   fetch retry 3 (IncompleteRead(442368 bytes read, 109749 more expected))
+[22:15:37] [717/2612] ERROR 6778__سيل-الأقلام-بفوائد-من-كتاب-العلم-من-صحيح-الإمام: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/6778__%D8%B3%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D9%82%D9%84%D8%A7%D9%85-%D8%A8%D9%81%D9%88%D8%A7%D8%A6%D8%AF-%D9%85%D9%86-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%B9%D9%84%D9%85-%D9%85%D9%86-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85/pages.jsonl
+[22:15:46]   fetch retry 1 (IncompleteRead(12898412 bytes read, 5315442 more expected))
+[22:15:52]   fetch retry 2 (Remote end closed connection without response)
+[22:16:08]   fetch retry 3 (IncompleteRead(12853744 bytes read, 5360110 more expected))
+[22:16:23] [718/2612] ERROR 6862__تحفة-السائل-في-بيان-ما-في-عمدة-الأحكام-من-المسائل: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/6862__%D8%AA%D8%AD%D9%81%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A6%D9%84-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A7%D9%86-%D9%85%D8%A7-%D9%81%D9%8A-%D8%B9%D9%85%D8%AF%D8%A9-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%84/pages.jsonl
+[22:16:28]   fetch retry 1 (Remote end closed connection without response)
+[22:16:34]   fetch retry 1 (Remote end closed connection without response)
+[22:16:39]   fetch retry 2 (IncompleteRead(319488 bytes read, 352134 more expected))
+[22:16:50]   fetch retry 3 (IncompleteRead(327680 bytes read, 343942 more expected))
+[22:17:05] [720/2612] ERROR 7167__مجالس-التذكير-من-حديث-البشير-النذير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7167__%D9%85%D8%AC%D8%A7%D9%84%D8%B3-%D8%A7%D9%84%D8%AA%D8%B0%D9%83%D9%8A%D8%B1-%D9%85%D9%86-%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D8%A8%D8%B4%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D8%B0%D9%8A%D8%B1/pages.jsonl
+[22:17:07]   fetch retry 1 (IncompleteRead(89212 bytes read, 103291 more expected))
+[22:17:12]   fetch retry 2 (IncompleteRead(123637 bytes read, 68866 more expected))
+[22:17:23]   fetch retry 3 (IncompleteRead(179040 bytes read, 13463 more expected))
+[22:17:38] [721/2612] ERROR 7202__حديث-رزية-يوم-الخميس-في-الصحيحين: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7202__%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B1%D8%B2%D9%8A%D8%A9-%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D9%8A%D9%86/pages.jsonl
+[22:17:40]   fetch retry 1 (IncompleteRead(106496 bytes read, 30199 more expected))
+[22:17:45]   fetch retry 2 (IncompleteRead(106914 bytes read, 29781 more expected))
+[22:17:56]   fetch retry 3 (IncompleteRead(80737 bytes read, 55958 more expected))
+[22:18:11] [722/2612] ERROR 7274__السمو-الروحي-الأعظم-والجمال-الفني-في-البلاغة-النبوية: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7274__%D8%A7%D9%84%D8%B3%D9%85%D9%88-%D8%A7%D9%84%D8%B1%D9%88%D8%AD%D9%8A-%D8%A7%D9%84%D8%A3%D8%B9%D8%B8%D9%85-%D9%88%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%81%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D9%84%D8%A7%D8%BA%D8%A9-%D8%A7%D9%84%D9%86%D8%A8%D9%88%D9%8A%D8%A9/pages.jsonl
+[22:18:13]   fetch retry 1 (IncompleteRead(316653 bytes read, 89314 more expected))
+[22:18:19]   fetch retry 2 (IncompleteRead(375179 bytes read, 30788 more expected))
+[22:18:30]   fetch retry 3 (IncompleteRead(223026 bytes read, 182941 more expected))
+[22:18:45] [723/2612] ERROR 7407__تحبير-الوريقات-بشرح-الثلاثيات: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7407__%D8%AA%D8%AD%D8%A8%D9%8A%D8%B1-%D8%A7%D9%84%D9%88%D8%B1%D9%8A%D9%82%D8%A7%D8%AA-%D8%A8%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A7%D8%AA/pages.jsonl
+[22:18:47]   fetch retry 1 (IncompleteRead(622592 bytes read, 1414375 more expected))
+[22:18:53]   fetch retry 2 (IncompleteRead(589824 bytes read, 1447143 more expected))
+[22:19:04]   fetch retry 3 (IncompleteRead(634455 bytes read, 1402512 more expected))
+[22:19:19] [724/2612] ERROR 7414__شرح-الأربعين-النووية-العباد: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7414__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%AF/pages.jsonl
+[22:19:20]   fetch retry 1 (IncompleteRead(622592 bytes read, 384289 more expected))
+[22:19:26]   fetch retry 2 (IncompleteRead(653553 bytes read, 353328 more expected))
+[22:19:38]   fetch retry 3 (IncompleteRead(671267 bytes read, 335614 more expected))
+[22:19:53] [725/2612] ERROR 7421__شرح-الترغيب-والترهيب-للمنذرى-حطيبة: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7421__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%AA%D8%B1%D8%BA%D9%8A%D8%A8-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D9%87%D9%8A%D8%A8-%D9%84%D9%84%D9%85%D9%86%D8%B0%D8%B1%D9%89-%D8%AD%D8%B7%D9%8A%D8%A8%D8%A9/pages.jsonl
+[22:19:55]   fetch retry 1 (IncompleteRead(516096 bytes read, 142186 more expected))
+[22:20:01]   fetch retry 2 (IncompleteRead(475136 bytes read, 183146 more expected))
+[22:20:12]   fetch retry 3 (IncompleteRead(342644 bytes read, 315638 more expected))
+[22:20:27] [726/2612] ERROR 7426__شرح-جامع-الترمذي-الراجحي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7426__%D8%B4%D8%B1%D8%AD-%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%AA%D8%B1%D9%85%D8%B0%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%AC%D8%AD%D9%8A/pages.jsonl
+[22:20:28]   fetch retry 1 (IncompleteRead(746229 bytes read, 2555678 more expected))
+[22:20:35]   fetch retry 2 (IncompleteRead(949442 bytes read, 2352465 more expected))
+[22:20:46]   fetch retry 3 (IncompleteRead(529273 bytes read, 2772634 more expected))
+[22:21:01] [727/2612] ERROR 7434__شرح-رياض-الصالحين-حطيبة: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7434__%D8%B4%D8%B1%D8%AD-%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A7%D9%84%D8%B5%D8%A7%D9%84%D8%AD%D9%8A%D9%86-%D8%AD%D8%B7%D9%8A%D8%A8%D8%A9/pages.jsonl
+[22:21:01]   fetch retry 1 (Remote end closed connection without response)
+[22:21:08]   fetch retry 1 (IncompleteRead(533994 bytes read, 121493 more expected))
+[22:21:18]   fetch retry 1 (IncompleteRead(227546 bytes read, 267880 more expected))
+[22:21:24]   fetch retry 2 (IncompleteRead(338076 bytes read, 157350 more expected))
+[22:21:36]   fetch retry 3 (IncompleteRead(419452 bytes read, 75974 more expected))
+[22:21:51] [729/2612] ERROR 7445__شرح-صحيح-ابن-حبان-الراجحي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7445__%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D8%A8%D9%86-%D8%AD%D8%A8%D8%A7%D9%86-%D8%A7%D9%84%D8%B1%D8%A7%D8%AC%D8%AD%D9%8A/pages.jsonl
+[22:21:53]   fetch retry 1 (IncompleteRead(614400 bytes read, 327289 more expected))
+[22:21:59]   fetch retry 2 (IncompleteRead(592541 bytes read, 349148 more expected))
+[22:22:10]   fetch retry 3 (IncompleteRead(504828 bytes read, 436861 more expected))
+[22:22:25] [730/2612] ERROR 7450__شرح-سنن-أبي-داود-الراجحي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7450__%D8%B4%D8%B1%D8%AD-%D8%B3%D9%86%D9%86-%D8%A3%D8%A8%D9%8A-%D8%AF%D8%A7%D9%88%D8%AF-%D8%A7%D9%84%D8%B1%D8%A7%D8%AC%D8%AD%D9%8A/pages.jsonl
+[22:22:27]   fetch retry 1 (IncompleteRead(458752 bytes read, 435046 more expected))
+[22:22:33]   fetch retry 2 (IncompleteRead(403569 bytes read, 490229 more expected))
+[22:22:43]   fetch retry 3 (Remote end closed connection without response)
+[22:22:58] [731/2612] ERROR 7451__شرح-سنن-النسائي-الراجحي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7451__%D8%B4%D8%B1%D8%AD-%D8%B3%D9%86%D9%86-%D8%A7%D9%84%D9%86%D8%B3%D8%A7%D8%A6%D9%8A-%D8%A7%D9%84%D8%B1%D8%A7%D8%AC%D8%AD%D9%8A/pages.jsonl
+[22:23:00]   fetch retry 1 (IncompleteRead(417792 bytes read, 26842 more expected))
+[22:23:05]   fetch retry 2 (Remote end closed connection without response)
+[22:23:16]   fetch retry 3 (IncompleteRead(422085 bytes read, 22549 more expected))
+[22:23:31] [732/2612] ERROR 7452__شرح-صحيح-ابن-خزيمة-الراجحي: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7452__%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D8%A8%D9%86-%D8%AE%D8%B2%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%AC%D8%AD%D9%8A/pages.jsonl
+[22:23:34]   fetch retry 1 (IncompleteRead(1277952 bytes read, 4885581 more expected))
+[22:23:40]   fetch retry 2 (IncompleteRead(1226992 bytes read, 4936541 more expected))
+[22:23:52]   fetch retry 3 (IncompleteRead(1416523 bytes read, 4747010 more expected))
+[22:24:07] [733/2612] ERROR 7459__شرح-صحيح-مسلم-حسن-أبو-الأشبال: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7459__%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D9%85%D8%B3%D9%84%D9%85-%D8%AD%D8%B3%D9%86-%D8%A3%D8%A8%D9%88-%D8%A7%D9%84%D8%A3%D8%B4%D8%A8%D8%A7%D9%84/pages.jsonl
+[22:24:10]   fetch retry 1 (IncompleteRead(26415392 bytes read, 3986174 more expected))
+[22:24:18]   fetch retry 2 (IncompleteRead(26169632 bytes read, 4231934 more expected))
+[22:24:29]   fetch retry 3 (Remote end closed connection without response)
+[22:24:44] [734/2612] ERROR 7473__شرح-سنن-أبي-داود-للعباد: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7473__%D8%B4%D8%B1%D8%AD-%D8%B3%D9%86%D9%86-%D8%A3%D8%A8%D9%8A-%D8%AF%D8%A7%D9%88%D8%AF-%D9%84%D9%84%D8%B9%D8%A8%D8%A7%D8%AF/pages.jsonl
+[22:24:46]   fetch retry 1 (IncompleteRead(548864 bytes read, 446902 more expected))
+[22:24:51]   fetch retry 2 (IncompleteRead(232066 bytes read, 763700 more expected))
+[22:25:02]   fetch retry 3 (IncompleteRead(568179 bytes read, 427587 more expected))
+[22:25:17] [735/2612] ERROR 7557__شرح-المحرر-في-الحديث-عبد-المحسن-العباد: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7557__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%85%D8%AD%D8%B3%D9%86-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%AF/pages.jsonl
+[22:25:18]   fetch retry 1 (Remote end closed connection without response)
+[22:25:25]   fetch retry 2 (IncompleteRead(737280 bytes read, 2152693 more expected))
+[22:25:36]   fetch retry 3 (IncompleteRead(964800 bytes read, 1925173 more expected))
+[22:25:51] [736/2612] ERROR 761__شرح-سنن-ابن-ماجه-للسيوطي-وغيره: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/761__%D8%B4%D8%B1%D8%AD-%D8%B3%D9%86%D9%86-%D8%A7%D8%A8%D9%86-%D9%85%D8%A7%D8%AC%D9%87-%D9%84%D9%84%D8%B3%D9%8A%D9%88%D8%B7%D9%8A-%D9%88%D8%BA%D9%8A%D8%B1%D9%87/pages.jsonl
+[22:25:52]   fetch retry 1 (IncompleteRead(98304 bytes read, 47603 more expected))
+[22:25:59]   fetch retry 2 (IncompleteRead(131072 bytes read, 14835 more expected))
+[22:26:09]   fetch retry 3 (IncompleteRead(124722 bytes read, 21185 more expected))
+[22:26:24] [737/2612] ERROR 7620__فوائد-من-خطبة-الوداع: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7620__%D9%81%D9%88%D8%A7%D8%A6%D8%AF-%D9%85%D9%86-%D8%AE%D8%B7%D8%A8%D8%A9-%D8%A7%D9%84%D9%88%D8%AF%D8%A7%D8%B9/pages.jsonl
+[22:26:26]   fetch retry 1 (Remote end closed connection without response)
+[22:26:32]   fetch retry 2 (IncompleteRead(243682 bytes read, 10176 more expected))
+[22:26:46]   fetch retry 1 (IncompleteRead(491520 bytes read, 189074 more expected))
+[22:26:52]   fetch retry 2 (IncompleteRead(440561 bytes read, 240033 more expected))
+[22:27:03]   fetch retry 3 (Remote end closed connection without response)
+[22:27:18] [739/2612] ERROR 7696__شرح-صحيح-البخاري-أسامة-سليمان: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7696__%D8%B4%D8%B1%D8%AD-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A-%D8%A3%D8%B3%D8%A7%D9%85%D8%A9-%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86/pages.jsonl
+[22:27:19]   fetch retry 1 (IncompleteRead(73728 bytes read, 9391 more expected))
+[22:27:25]   fetch retry 2 (IncompleteRead(65536 bytes read, 17583 more expected))
+[22:27:36]   fetch retry 3 (IncompleteRead(65536 bytes read, 17583 more expected))
+[22:27:51] [740/2612] ERROR 7922__مسائل-أجاب-عنها-الحافظ-ابن-حجر-العسقلاني: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/7922__%D9%85%D8%B3%D8%A7%D8%A6%D9%84-%D8%A3%D8%AC%D8%A7%D8%A8-%D8%B9%D9%86%D9%87%D8%A7-%D8%A7%D9%84%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D8%A8%D9%86-%D8%AD%D8%AC%D8%B1-%D8%A7%D9%84%D8%B9%D8%B3%D9%82%D9%84%D8%A7%D9%86%D9%8A/pages.jsonl
+[22:27:52]   fetch retry 1 (IncompleteRead(425984 bytes read, 155354 more expected))
+[22:27:58]   fetch retry 2 (IncompleteRead(408024 bytes read, 173314 more expected))
+[22:28:09]   fetch retry 3 (IncompleteRead(339290 bytes read, 242048 more expected))
+[22:28:24] [741/2612] ERROR 8122__شواهد-التوضيح-والتصحيح-لمشكلات-الجامع-الصحيح: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/8122__%D8%B4%D9%88%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D8%AD%D9%8A%D8%AD-%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD/pages.jsonl
+[22:28:25]   fetch retry 1 (Remote end closed connection without response)
+[22:28:31]   fetch retry 2 (Remote end closed connection without response)
+[22:28:48]   fetch retry 3 (IncompleteRead(12889317 bytes read, 5280463 more expected))
+[22:29:03] [742/2612] ERROR 8123__فيض-الباري-على-صحيح-البخاري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/8123__%D9%81%D9%8A%D8%B6-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%8A-%D8%B9%D9%84%D9%89-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A/pages.jsonl
+[22:29:05]   fetch retry 1 (IncompleteRead(82677 bytes read, 14975 more expected))
+[22:29:11]   fetch retry 2 (IncompleteRead(65142 bytes read, 32510 more expected))
+[22:29:26]   fetch retry 1 (IncompleteRead(5455872 bytes read, 4278626 more expected))
+[22:29:34]   fetch retry 2 (IncompleteRead(4375112 bytes read, 5359386 more expected))
+[22:29:46]   fetch retry 3 (IncompleteRead(5623954 bytes read, 4110544 more expected))
+[22:30:01] [744/2612] ERROR 813__الأبواب-والتراجم-لصحيح-البخاري: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/813__%D8%A7%D9%84%D8%A3%D8%A8%D9%88%D8%A7%D8%A8-%D9%88%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D9%85-%D9%84%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A/pages.jsonl
+[22:30:04]   fetch retry 1 (IncompleteRead(736980 bytes read, 435333 more expected))
+[22:30:10]   fetch retry 2 (IncompleteRead(522434 bytes read, 649879 more expected))
+[22:30:21]   fetch retry 3 (IncompleteRead(551372 bytes read, 620941 more expected))
+[22:30:36] [745/2612] ERROR 815__شرح-كتاب-التوحيد-من-صحيح-البخاري-ابن-باز: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/815__%D8%B4%D8%B1%D8%AD-%D9%83%D8%AA%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D9%88%D8%AD%D9%8A%D8%AF-%D9%85%D9%86-%D8%B5%D8%AD%D9%8A%D8%AD-%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A-%D8%A7%D8%A8%D9%86-%D8%A8%D8%A7%D8%B2/pages.jsonl
+[22:30:43]   fetch retry 1 (IncompleteRead(11138950 bytes read, 5288201 more expected))
+[22:30:50]   fetch retry 2 (IncompleteRead(12238938 bytes read, 4188213 more expected))
+[22:31:01]   fetch retry 3 (Remote end closed connection without response)
+[22:31:16] [746/2612] ERROR 8171__التنوير-شرح-الجامع-الصغير: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/8171__%D8%A7%D9%84%D8%AA%D9%86%D9%88%D9%8A%D8%B1-%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1/pages.jsonl
+[22:31:17]   fetch retry 1 (Remote end closed connection without response)
+[22:31:25]   fetch retry 2 (IncompleteRead(5409082 bytes read, 5282381 more expected))
+[22:31:38]   fetch retry 3 (IncompleteRead(6994113 bytes read, 3697350 more expected))
+[22:31:53] [747/2612] ERROR 8185__شرح-المشكاة-للطيبي-الكاشف-عن-حقائق-السنن: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/8185__%D8%B4%D8%B1%D8%AD-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D8%A7%D8%A9-%D9%84%D9%84%D8%B7%D9%8A%D8%A8%D9%8A-%D8%A7%D9%84%D9%83%D8%A7%D8%B4%D9%81-%D8%B9%D9%86-%D8%AD%D9%82%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%B3%D9%86%D9%86/pages.jsonl
+[22:31:54]   fetch retry 1 (Remote end closed connection without response)
+[22:31:59]   fetch retry 2 (IncompleteRead(0 bytes read, 1344 more expected))
+[22:32:11]   fetch retry 1 (Remote end closed connection without response)
+[22:32:17]   fetch retry 2 (IncompleteRead(1481747 bytes read, 3239934 more expected))
+[22:32:29]   fetch retry 3 (IncompleteRead(1310544 bytes read, 3411137 more expected))
+[22:32:44] [748/2612] ERROR 8193__القبس-في-شرح-موطأ-مالك-بن-أنس: fetch failed: https://huggingface.co/datasets/AuthenticIlm/Shamela4_Full_DB/resolve/main/07__%D8%B4%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%AD%D8%AF%D9%8A%D8%AB/8193__%D8%A7%D9%84%D9%82%D8%A8%D8%B3-%D9%81%D9%8A-%D8%B4%D8%B1%D8%AD-%D9%85%D9%88%D8%B7%D8%A3-%D9%85%D8%A7%D9%84%D9%83-%D8%A8%D9%86-%D8%A3%D9%86%D8%B3/pages.jsonl
+[22:32:46]   fetch retry 1 (IncompleteRead(639733 bytes read, 5580691 more expected))
+[04:09:21] WORK LIST: 2612 books across 6 categories; already done: 613
+[05:10:05] WORK LIST: 2612 books across 6 categories; already done: 617
+[05:10:52] PROGRESS 625/2612 uploaded (at 3998__طرح-التثريب-في-شرح-التقريب)
+[06:09:28] WORK LIST: 2612 books across 6 categories; already done: 630
+[07:10:04] WORK LIST: 2612 books across 6 categories; already done: 637
+[07:11:17] PROGRESS 650/2612 uploaded (at 5045__درة-الضرع-لحديث-أم-زرع)
+[08:09:24] WORK LIST: 2612 books across 6 categories; already done: 655
+[09:09:52] WORK LIST: 2612 books across 6 categories; already done: 657
+[10:09:36] WORK LIST: 2612 books across 6 categories; already done: 660
+[11:09:39] WORK LIST: 2612 books across 6 categories; already done: 664
+[12:09:35] WORK LIST: 2612 books across 6 categories; already done: 668
+[12:10:07] PROGRESS 675/2612 uploaded (at 5410__المعين-على-تفهم-الأربعين-ت-دغش)
+[12:16:43] PROGRESS 700/2612 uploaded (at 5831__إرشاد-الساري-لشرح-صحيح-البخاري-ط-العلمية)
+[12:19:11] PROGRESS 725/2612 uploaded (at 7274__السمو-الروحي-الأعظم-والجمال-الفني-في-البلاغة-النبوية)
+[12:21:46] PROGRESS 750/2612 uploaded (at 8196__إكمال-المعلم-بفوائد-مسلم)
+[12:25:29] PROGRESS 775/2612 uploaded (at 8500__الإلمام-بشرح-عمدة-الأحكام)
+[12:27:20] PROGRESS 800/2612 uploaded (at 1064__مختصر-طبقات-الحنابلة-ط-الترقي)
+[12:29:56] PROGRESS 825/2612 uploaded (at 1347__محمد-بن-عبد-الوهاب-مصلح-مظلوم-ومفترى-عليه)
+[12:32:28] PROGRESS 850/2612 uploaded (at 158__المستملح-من-كتاب-التكملة)
+[12:34:57] PROGRESS 875/2612 uploaded (at 185__الروض-الأنيق-في-فضل-الصديق)
+[12:36:50] PROGRESS 900/2612 uploaded (at 1974__فتح-الباب-في-الكنى-والألقاب)
+[12:38:44] PROGRESS 925/2612 uploaded (at 2000__من-روى-عنهم-البخاري-في-الصحيح)
+[12:40:18] PROGRESS 950/2612 uploaded (at 2331__سيرة-الإمام-أحمد-بن-حنبل-لابنه-صالح)
+[12:42:08] PROGRESS 975/2612 uploaded (at 2368__الديباج-المذهب-في-معرفة-أعيان-علماء-المذهب)
+[12:43:46] PROGRESS 1000/2612 uploaded (at 270__المداخل-إلى-آثار-شيخ-الإسلام-ابن-تيمية)
+[12:45:22] PROGRESS 1025/2612 uploaded (at 323__تراجم-منتخبة-من-التهذيب-و-الميزان-ضمن-آثار-المعلمي)
+[12:47:30] PROGRESS 1050/2612 uploaded (at 3844__إنباه-الرواة-على-أنباه-النحاة)
+[12:49:19] PROGRESS 1075/2612 uploaded (at 4252__محمد-بن-عبد-الوهاب-عقيدته-السلفية-ودعوته-الإصلاحية-وثناء-العلماء-عليه)
+[12:51:06] PROGRESS 1100/2612 uploaded (at 45__فاطمة-بنت-النبي-صلى-الله-عليه-وسلم-سيرتها-فضائلها-مسندها-رضي-الله-عنها)
+[12:53:29] PROGRESS 1125/2612 uploaded (at 5020__معجم-المفسرين-من-صدر-الإسلام-وحتى-العصر-الحاضر)
+[12:55:06] PROGRESS 1150/2612 uploaded (at 5533__إتحاف-أعلام-الناس-بجمال-أخبار-حاضرة-مكناس)
+[12:56:54] PROGRESS 1175/2612 uploaded (at 5966__مناقب-الشافعي-للبيهقي)
+[12:58:47] PROGRESS 1200/2612 uploaded (at 6448__من-وافق-اسمه-اسم-أبيه-للأزدي)
+[13:02:28] PROGRESS 1225/2612 uploaded (at 6773__نهاية-السول-في-رواة-الستة-الأصول-ت-عبد-القيوم-ناقص)
+[13:04:13] PROGRESS 1250/2612 uploaded (at 7126__حلية-البشر-في-تاريخ-القرن-الثالث-عشر)
+[13:05:51] PROGRESS 1275/2612 uploaded (at 7848__أم-المؤمنين-سودة-بنت-زمعة)
+[13:07:25] PROGRESS 1300/2612 uploaded (at 8094__ذيل-ديوان-الضعفاء)
+[13:09:37] PROGRESS 1325/2612 uploaded (at 8294__درة-الحجال-فى-أسماء-الرجال)
+[13:12:00] PROGRESS 1350/2612 uploaded (at 893__من-نسب-إلى-أمه-من-الشعراء-ضمن-نوادر-المخطوطات)
+[13:13:36] PROGRESS 1375/2612 uploaded (at 1056__صحيح-سنن-النسائي)
+[13:15:32] PROGRESS 1400/2612 uploaded (at 1229__القراءة-خلف-الإمام-للبيهقي)
+[13:17:47] PROGRESS 1425/2612 uploaded (at 1481__صحيح-مسلم-ت-عبد-الباقي)
+[13:20:22] PROGRESS 1450/2612 uploaded (at 174__زوائد-تاريخ-بغداد-على-الكتب-الستة)
+[13:21:45] PROGRESS 1475/2612 uploaded (at 1917__الفوائد-المنتقاة-والغرائب-الحسان-عن-الشيوخ-الكوفيين-للصوري)
+[13:22:57] PROGRESS 1500/2612 uploaded (at 2016__التحقيق-في-أحاديث-الخلاف)
+[13:24:19] PROGRESS 1525/2612 uploaded (at 2362__مسند-أبي-حنيفة-رواية-أبي-نعيم)
+[13:26:03] PROGRESS 1550/2612 uploaded (at 2855__السنن-الكبرى-البيهقي-ط-العلمية)
+[13:27:38] PROGRESS 1575/2612 uploaded (at 2909__جزء-فيه-مجلسان-من-إملاء-النسائي)
+[13:28:53] PROGRESS 1600/2612 uploaded (at 2935__التوبة-لابن-أبي-الدنيا)
+[13:30:11] PROGRESS 1625/2612 uploaded (at 3138__الأحاديث-الأربعين-النووية-مع-ما-زاد-عليها-ابن-رجب-وعليها-الشرح-الموجز-المفيد)
+[13:31:52] PROGRESS 1650/2612 uploaded (at 3342__فضائل-عثمان-بن-عفان-لعبد-الله-بن-أحمد)
+[13:33:05] PROGRESS 1675/2612 uploaded (at 3373__العشرة-من-مرويات-صالح-بن-أحمد-وزياداتها)
+[13:34:18] PROGRESS 1700/2612 uploaded (at 3413__ذكر-الإمام-أبي-عبد-الله-بن-منده)
+[13:35:42] PROGRESS 1725/2612 uploaded (at 3468__الإملاء-الأنفس-في-ترجمة-عسعس)
+[13:37:11] PROGRESS 1750/2612 uploaded (at 3803__الأربعون-الأبدال-التساعيات-للبخاري-ومسلم-للدمياطي)
+[13:38:57] PROGRESS 1775/2612 uploaded (at 3955__العوالي-لشمس-الدين-الجزري)
+[13:40:41] PROGRESS 1800/2612 uploaded (at 4503__هداية-الرواة-مع-تخريج-المشكاة-الثاني-للألباني)
+[13:42:02] PROGRESS 1825/2612 uploaded (at 4647__مدح-التواضع-لابن-عساكر)
+[13:43:40] PROGRESS 1850/2612 uploaded (at 4746__إكرام-الضيف-لإبراهيم-الحربي)
+[13:44:37]   fetch retry 1 (Remote end closed connection without response)
+[14:09:53] WORK LIST: 2612 books across 6 categories; already done: 1867
+[14:10:29] PROGRESS 1875/2612 uploaded (at 4781__الرضا-عن-الله-بقضائه-لابن-أبي-الدنيا)
+[15:10:12] WORK LIST: 2612 books across 6 categories; already done: 1876
+[16:09:56] WORK LIST: 2612 books across 6 categories; already done: 1887
+[17:09:47] WORK LIST: 2612 books across 6 categories; already done: 1897
+[17:10:02] PROGRESS 1900/2612 uploaded (at 4815__المراسيل-لأبي-داود)
+[17:17:23] WORK LIST: 2612 books across 6 categories; already done: 1909
+[17:17:56]   upload retry 1 for 4827__الهم-والحزن-لابن-أبي-الدنيا: Error: {"error":"policy_denied","approval_id":null,"tool_call_id":"call_01a1db1051ca715bb70f7d5e7fd3f35e","message_id":"f0fc3bf6-02b0-4540-8dde-180bb32090f3","a
+[17:24:02] WORK LIST: 2612 books across 6 categories; already done: 1909
+[17:25:11] PROGRESS 1925/2612 uploaded (at 4849__جزء-البغوي)
+[17:26:55] PROGRESS 1950/2612 uploaded (at 4878__فضائل-الصحابة-لأحمد-بن-حنبل)
+[17:28:37] PROGRESS 1975/2612 uploaded (at 4903__مسند-بلال-بن-رباح)
+[17:31:35] PROGRESS 2000/2612 uploaded (at 5187__موطأ-مالك-رواية-محمد-بن-الحسن-الشيباني)
+[17:34:59] PROGRESS 2025/2612 uploaded (at 5652__شرح-معاني-الآثار-ط-مصر)
+[17:37:01] PROGRESS 2050/2612 uploaded (at 578__الأحاديث-التي-سقطت-من-مطبوع-المعجم-الأوسط-للطبراني)
+[17:38:57] PROGRESS 2075/2612 uploaded (at 5881__جامع-المسانيد-والسنن)
+[17:41:02] PROGRESS 2100/2612 uploaded (at 616__التعليقات-الحسان-على-صحيح-ابن-حبان)
+[17:43:16] PROGRESS 2125/2612 uploaded (at 6264__جزء-الغضائري)
+[17:44:50] PROGRESS 2150/2612 uploaded (at 6294__المشيخة-البغدادية-الأموي-ت-عامر-صبري)
+[17:46:30] PROGRESS 2175/2612 uploaded (at 6334__صفة-النبي-وأجزاء-أخرى-الضياء-المقدسي)
+[17:48:08] PROGRESS 2200/2612 uploaded (at 6368__عوالي-مالك-رواية-زاهر-بن-طاهر-الشحامي)
+[17:49:43] PROGRESS 2225/2612 uploaded (at 6399__حديث-ابن-ديزيل)
+[17:51:17] PROGRESS 2250/2612 uploaded (at 6426__الجامع-ابن-وهب-ت-رفعت-فوزي)
+[17:52:50] PROGRESS 2275/2612 uploaded (at 6463__جزء-يشتمل-على-ثمانية-وخمسين-حديثا)
+[17:54:29] PROGRESS 2300/2612 uploaded (at 6509__الهواتف-هواتف-الجنان-لابن-أبي-الدنيا)
+[17:55:46] PROGRESS 2325/2612 uploaded (at 6560__حديث-خالد-بن-مرداس-السراج)
+[17:56:57] PROGRESS 2350/2612 uploaded (at 6595__ثلاثة-مجالس-من-أمالي-أبي-سعيد-النقاش)
+[17:58:05] PROGRESS 2375/2612 uploaded (at 6620__الحادي-والخمسون-من-أمالي-ابن-عساكر)
+[17:59:16] PROGRESS 2400/2612 uploaded (at 6654__حديث-أبي-بكر-بن-خلاد-النصيبي)
+[18:00:30] PROGRESS 2425/2612 uploaded (at 6685__الثاني-من-الوخشيات)
+[18:01:58] PROGRESS 2450/2612 uploaded (at 6799__جزء-ابن-ثرثال-ت-جرار)
+[18:03:19] PROGRESS 2475/2612 uploaded (at 6892__النجاة-بحمد-الله)
+[18:04:29] PROGRESS 2500/2612 uploaded (at 6917__حديث-عباس-الترقفي)
+[18:05:44] PROGRESS 2525/2612 uploaded (at 6943__منتخب-من-حديث-يونس-بن-عبيد-لأبي-نعيم-الأصبهاني)
+[18:06:58] PROGRESS 2550/2612 uploaded (at 6976__حديث-ذي-النون-المصري)
+[18:08:53] PROGRESS 2575/2612 uploaded (at 775__الحث-على-التجارة-من-الجامع-للخلال-ت-العوضي)
+[18:11:27]   upload retry 1 for 8384__المهذب-في-اختصار-السنن-الكبير: Error: privsep transport failed
+
+Caused by:
+    privsep worker disconnected before returning a complete TrampolineEnvelope
+
+[19:09:38] WORK LIST: 2612 books across 6 categories; already done: 2598
+[19:09:50] PROGRESS 2600/2612 uploaded (at 839__موارد-الظمآن-إلى-زوائد-ابن-حبان-ت-عبد-الرزاق-حمزة)
+[20:09:48] WORK LIST: 2612 books across 6 categories; already done: 2604
+[21:12:32] WORK LIST: 2612 books across 6 categories; already done: 2609
+[21:13:01] PROGRESS 2612/2612 uploaded (at 995__السنة-لأبي-بكر-بن-الخلال)
+[21:13:01] ALL DONE. uploaded=2612 failed=0
+[21:13:03] catalog artifact uploaded: Hadith_Library_Catalog.csv
+[21:13:04] catalog artifact uploaded: README_Hadith_Library.txt
+PIPELINE_COMPLETE
+[16:17:03] WORK LIST: 2747 books across 7 categories; already done: 2612
+[16:18:48] PROGRESS 2625/2747 uploaded (at 1668__القاموس-الفقهي-لغة-واصطلاحا)
+[16:21:55] PROGRESS 2650/2747 uploaded (at 2511__إكمال-الإعلام-بتثليث-الكلام)
+[16:23:56] PROGRESS 2675/2747 uploaded (at 3469__الدلائل-في-غريب-الحديث)
+[16:26:11] PROGRESS 2700/2747 uploaded (at 5102__البارع-في-اللغة)
+[16:28:34] PROGRESS 2725/2747 uploaded (at 6151__النهاية-في-غريب-الحديث-والأثر)
+[16:30:44] PROGRESS 2747/2747 uploaded (at 94__المذكر-والمؤنث)
+[16:30:44] ALL DONE. uploaded=2747 failed=0
+[16:30:46] catalog artifact uploaded: Hadith_Library_Catalog.csv
+[16:30:48] catalog artifact uploaded: README_Hadith_Library.txt
+PIPELINE_COMPLETE

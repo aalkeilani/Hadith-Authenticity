@@ -1,0 +1,1748 @@
+[
+ {
+  "entity": 9645,
+  "resid": 0.997,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 12,
+  "mem": -2.073,
+  "grade": "ثقة ثبت لكنه يدلس ويرسل",
+  "header": " ٦٩٠٧ - ع: يحيى بن أبي كثير الطائي ، مولاهم، أبو نصر اليمامي"
+ },
+ {
+  "entity": 1923,
+  "resid": 0.985,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 3,
+  "mem": 1.669,
+  "grade": "متروك",
+  "header": " ٢٠٩٣ - ت ق: زيد بن جبيرة بن محمود بن أبي جبيرة بن الضحاك ال"
+ },
+ {
+  "entity": 2042,
+  "resid": 0.912,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 12,
+  "mem": -0.99,
+  "grade": "ثقة ثبت وروايته عن ابن عمر مرسلة",
+  "header": " ٢٢٤٢ - ع: سعيد بن أبي بردة ، واسمه عامر بن أبي موسى عبد الل"
+ },
+ {
+  "entity": 3576,
+  "resid": 0.877,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 4,
+  "mem": 0.897,
+  "grade": "متروك كذبه أبو حاتم",
+  "header": "٣٦٠١ - ق: عبد الوهاب بن الضحاك بن أبان السلمي العرضي ، أبو ا"
+ },
+ {
+  "entity": 2398,
+  "resid": 0.871,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.655,
+  "grade": "ثقة ثبت يقال ولد أكمه وهو رأس الطبقة الرابعة",
+  "header": " ٤٨٤٨ - ع: قتادة بن دعامة بن قتادة بن عزيز بن عمرو ابن ربيعة"
+ },
+ {
+  "entity": 9113,
+  "resid": 0.854,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.585,
+  "grade": "ثقة ثبت فاضل من أقران أيوب في العلم والعمل والسن",
+  "header": " ٣٥٤١ - عس: عبد الله بن محمد بن عبد الملك بن مسلم الرقاشي ال"
+ },
+ {
+  "entity": 3960,
+  "resid": 0.832,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.479,
+  "grade": "ثقة ثبت إمام أعلم أهل عصره بالحديث وعلله حتى قال البخاري ما استصغرت نفسي إلا عند علي ابن المديني وقال فيه شيخه ابن عيينة كنت أتعلم منه أكثر مما يتعلم مني وقال النسائي كأن الله خلقه للحديث عابوا عليه إجابته في المحنة لكنه تنصل وتاب واعتذر بأنه كان خاف على نفسه",
+  "header": " ٤٠٩٦ - خ د ت س فق: علي بن عبد الله بن جعفر بن نجيح السعدي ،"
+ },
+ {
+  "entity": 3159,
+  "resid": 0.832,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 2,
+  "mem": 1.835,
+  "grade": "ضعيف",
+  "header": " ٣٦٣٩ - خ م س: عبيد الله سعيد بن يحيى بن برد اليشكري ، مولاه"
+ },
+ {
+  "entity": 9092,
+  "resid": 0.83,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 4,
+  "mem": -2.02,
+  "grade": "ثقة",
+  "header": " ٣٢٠٦ - ت ق: عبد الله بن جعفر بن نجيح السعدي ، مولاهم، أبو ج"
+ },
+ {
+  "entity": 3829,
+  "resid": 0.827,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 7,
+  "mem": -1.948,
+  "grade": "ثقة",
+  "header": " ٣٩٣٥ - خ م س ق: عطاء بن صهيب الأنصاري ، أبو النجاشي مولى را"
+ },
+ {
+  "entity": 3990,
+  "resid": 0.827,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 2,
+  "mem": 1.726,
+  "grade": "ضعيف",
+  "header": "٤١٣١ - علي بن محمد بن عبد الله البصري . روى عنه: النسائي، وق"
+ },
+ {
+  "entity": 4339,
+  "resid": 0.827,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 2,
+  "mem": -1.934,
+  "grade": "ثقة",
+  "header": " ٤٥٦٨ - خت مد س ق: العلاء بن زياد بن مطر بن شريح العدوي أبو "
+ },
+ {
+  "entity": 8869,
+  "resid": 0.818,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 6,
+  "mem": -1.714,
+  "grade": "ثقة",
+  "header": " ٢٣٥٧ - ت ق: سعيد بن مسلمة بن هشام بن عبد الملك بن مروان بن "
+ },
+ {
+  "entity": 9429,
+  "resid": 0.814,
+  "flags": [
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.388,
+  "grade": "ثقة ثبت تغير في آخر عمره",
+  "header": " ٥٥٤٧ - ع: محمد بن الفضل السدوسي ، أبو النعمان البصري، المعر"
+ },
+ {
+  "entity": 6622,
+  "resid": 0.814,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 6,
+  "mem": -1.64,
+  "grade": "ثقة",
+  "header": " ٧٢٤١ - د ت ق: أبو بكر بن عبد الله بن أبي مريم الغساني الشام"
+ },
+ {
+  "entity": 3757,
+  "resid": 0.811,
+  "flags": [
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": 1.607,
+  "grade": "ضعيف قاله أبو داود وقال الترمذي الصواب الضحاك ابن عثمان يعني أنه قلب",
+  "header": "٣٨٢٥ - ت: عثمان بن الضحاك بن عثمان ، حجازي، قيل: إنه الحزامي"
+ },
+ {
+  "entity": 3181,
+  "resid": 0.81,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 2,
+  "mem": 1.604,
+  "grade": "ضعيف",
+  "header": " ٣٦٦٥ - ت ق: - عبد الله بن يزيد الدمشقي . عن: ربيعة بن يزيد "
+ },
+ {
+  "entity": 1892,
+  "resid": 0.809,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 4,
+  "mem": -1.579,
+  "grade": "ثقة عابد",
+  "header": " ٢٠٤٤ - م ت ق: زياد بن أبي زياد ، واسمه ميسرة، المخزومي المد"
+ },
+ {
+  "entity": 617,
+  "resid": 0.807,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -1.568,
+  "grade": "ثقة",
+  "header": "أيوب الموصلي، وأبو حذيفة موسى بن مسعود النهدي، وأبو سعيد مول"
+ },
+ {
+  "entity": 4584,
+  "resid": 0.807,
+  "flags": [],
+  "n_obs": 3,
+  "mem": -0.341,
+  "grade": "ثقة ثبت",
+  "header": " ٤٨٥٢ - ع: قتيبة بن سعيد بن جميل بن طريف بن عبد الله الثقفي،"
+ },
+ {
+  "entity": 2808,
+  "resid": 0.807,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 4,
+  "mem": -1.566,
+  "grade": "ثقة",
+  "header": " ٣٢٠٥ - (تمييز) : عبد الله بن جعفر الرقي المعيطي ، مولى آل ع"
+ },
+ {
+  "entity": 3150,
+  "resid": 0.807,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -1.557,
+  "grade": "ثقة",
+  "header": " ٣٦٢٨ - د: عبيد الله بن حميد بن عبد الرحمن الحميري البصري. "
+ },
+ {
+  "entity": 4670,
+  "resid": 0.806,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": 1.541,
+  "grade": "ضعيف أفرط من نسبه إلى الكذب",
+  "header": "٤٩٤٨ - رد ت ق: كثير بن عبد الله بن عمرو بن عوف ابن زيد بن مل"
+ },
+ {
+  "entity": 9020,
+  "resid": 0.803,
+  "flags": [],
+  "n_obs": 5,
+  "mem": 1.518,
+  "grade": "ضعيف",
+  "header": " ٢٨٣٤ - ع: صالح بن كيسان المدني ، أبو محمد، ويقال: أبو الحار"
+ },
+ {
+  "entity": 8840,
+  "resid": 0.801,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 3,
+  "mem": -1.495,
+  "grade": "ثقة",
+  "header": " ٢٢٦٨ - خ م ت س: سعيد بن الربيع الحرشي ، العامري، انظر الجرح"
+ },
+ {
+  "entity": 4174,
+  "resid": 0.799,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 8,
+  "mem": -1.47,
+  "grade": "ثقة",
+  "header": " ٤٣٥٦ - خ ق: عمرو بن خالد بن فروخ بن سعيد بن عبد الرحمن بن و"
+ },
+ {
+  "entity": 3258,
+  "resid": 0.798,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 3,
+  "mem": 1.381,
+  "grade": "ضعيف",
+  "header": " ٣٧٦٨ - ت ق: - عبد الرحمن بن أبي بكر بن عبيد الله بن أبي ملي"
+ },
+ {
+  "entity": 6017,
+  "resid": 0.795,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 4,
+  "mem": -1.425,
+  "grade": "ثقة",
+  "header": " ٦٥٧٦ - ع: هشام بن زيد بن أنس بن مالك الأنصاري . "
+ },
+ {
+  "entity": 1058,
+  "resid": 0.785,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -1.329,
+  "grade": "ثقة",
+  "header": "حجاج بن أبي منيع عن جده، عن الزهري أن عروة أخبره أن عائشة قا"
+ },
+ {
+  "entity": 6372,
+  "resid": 0.783,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 6,
+  "mem": -1.306,
+  "grade": "ثقة",
+  "header": " ٧٠٠١ - ت ق: يزيد بن سنان بن يزيد التميمي الجزري ، أبو فروة "
+ },
+ {
+  "entity": 2112,
+  "resid": 0.774,
+  "flags": [
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.25,
+  "grade": "ثقة ثبت فيه تشيع قليل كثير الإرسال",
+  "header": " ٢٣٤٢ - ع: سعيد بن فيروز ، وهو ابن أبي عمران، أبوالبختري، ال"
+ },
+ {
+  "entity": 2363,
+  "resid": 0.773,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 7,
+  "mem": -1.182,
+  "grade": "ثقة متقن صاحب حديث",
+  "header": " ٢٦٥٤ - ق: سلام بن سلم ، ويقال: ابن سليم، ويقال: ابن سليمان."
+ },
+ {
+  "entity": 9057,
+  "resid": 0.771,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -1.158,
+  "grade": "ثقة قارىء فاضل",
+  "header": " ٢٩٧٨ - ق: طلحة بن عمرو بن عثمان الحضرمي المكي . "
+ },
+ {
+  "entity": 3922,
+  "resid": 0.771,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.25,
+  "grade": "ثقة ثبت عابد فقيه فاضل مشهور قال ابن عيينة عن الزهري ما رأيت قرشيا أفضل منه",
+  "header": " ٤٠٥٣ - د: علي بن الحسين الرقي . "
+ },
+ {
+  "entity": 2973,
+  "resid": 0.77,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 6,
+  "mem": -1.144,
+  "grade": "ثقة",
+  "header": " ٣٤٠٩ - خ: عبد الله بن عبيدة بن نشيط الربذي ، مولى بني عامر "
+ },
+ {
+  "entity": 6326,
+  "resid": 0.766,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 3,
+  "mem": -1.117,
+  "grade": "ثقة",
+  "header": " ٦٩٥١ - بخ ت: يحيى بن يعلى الأسلمي القطواني ، أبو زكريا الكو"
+ },
+ {
+  "entity": 1298,
+  "resid": 0.765,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.245,
+  "grade": "ثقة ثبت عيب بأخذ الأجرة على الحديث",
+  "header": " ١٣٩٧ - خ د س: حفص بن عمر بن الحارث بن سخبرة الأزدي النمري ،"
+ },
+ {
+  "entity": 3396,
+  "resid": 0.764,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 4,
+  "mem": -1.098,
+  "grade": "ثقة",
+  "header": " ٣٩٣٩ - تم: عبد الرحمن بن قيس الضبي ، أبو معاوية الزعفراني ا"
+ },
+ {
+  "entity": 5038,
+  "resid": 0.764,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -1.084,
+  "grade": "ثقة",
+  "header": " ٥٤٠٦ - ٤: محمد بن عبد الرحمن بن أبي ليلى الأنصاري ، أبو عبد"
+ },
+ {
+  "entity": 6220,
+  "resid": 0.763,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 3,
+  "mem": -1.078,
+  "grade": "ثقة",
+  "header": " ٦٨٠٦ - م ٤: يحيى بن حبيب بن عربي الحارثي ، وقيل: الشيباني، "
+ },
+ {
+  "entity": 3770,
+  "resid": 0.758,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 8,
+  "mem": -1.04,
+  "grade": "ثقة",
+  "header": " ٣٨٤٥ - خ م د س ق: عثمان بن عروة بن الزبير بن العوام القرشي "
+ },
+ {
+  "entity": 5064,
+  "resid": 0.758,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 4,
+  "mem": 1.031,
+  "grade": "ضعيف",
+  "header": "٥٤٤٠ - ع: محمد بن عبيد بن أبي أمية ، ويقال: ابن أبي مية، واس"
+ },
+ {
+  "entity": 5037,
+  "resid": 0.753,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -1.011,
+  "grade": "ثقة",
+  "header": " ٥٤٠٥ - د س: محمد بن عبد الرحمن بن لبيبة ، ويقال: ابن أبي لب"
+ },
+ {
+  "entity": 9184,
+  "resid": 0.751,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -1.011,
+  "grade": "ثقة ربما وهم",
+  "header": " ٤٢١٥ - ق: عمر بن حفص بن عمر بن سعد بن عائذ المدني، أبو حفص "
+ },
+ {
+  "entity": 1393,
+  "resid": 0.746,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.993,
+  "grade": "ثقة",
+  "header": " ١٤٩٦ - ع: حمران بن أبان ، ويقال: ابن أبي، ويقال: ابن أبا، ب"
+ },
+ {
+  "entity": 5171,
+  "resid": 0.743,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.974,
+  "grade": "ثقة",
+  "header": " ٥٥٨٢ - خ د س: محمد بن محبوب البناني ، أبو عبد الله البصري. "
+ },
+ {
+  "entity": 4833,
+  "resid": 0.742,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -0.96,
+  "grade": "ثقة",
+  "header": " ٥١٥٣ - ت: محمد بن الحسن بن أبي يزيد الهمداني ثم المعشاري ، "
+ },
+ {
+  "entity": 3587,
+  "resid": 0.741,
+  "flags": [
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.21,
+  "grade": "ثقة ثبت",
+  "header": " ٣٦١٤ - د: عبدة بن سليمان المروزي ، أبو محمد، ويقال أبو عمرو"
+ },
+ {
+  "entity": 1236,
+  "resid": 0.738,
+  "flags": [
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.904,
+  "grade": "ثقة مخضرم",
+  "header": "الحسين بن أبي كبشة، هو: ابن سلمة، تقدم. ١٣٣١ ق: الحسين بن ال"
+ },
+ {
+  "entity": 1746,
+  "resid": 0.735,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 9,
+  "mem": -0.891,
+  "grade": "ثقة",
+  "header": " ١٨٦٤ - ٤: الربيع بن سليمان بن عبد الجبار بن كامل المرادي ، "
+ },
+ {
+  "entity": 5027,
+  "resid": 0.733,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -0.869,
+  "grade": "ثقة",
+  "header": " ٥٣٩٢ - د ق: محمد بن عبد الرحمن ابن البيلماني الكوفي النحوي "
+ },
+ {
+  "entity": 3022,
+  "resid": 0.731,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 3,
+  "mem": -0.85,
+  "grade": "ثقة فيه تشيع",
+  "header": "٣٤٧٤ - ر ت: عبد الله بن عبيسى الخزاز ، أبو خلف البصري صاحب ا"
+ },
+ {
+  "entity": 4856,
+  "resid": 0.73,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.84,
+  "grade": "ثقة",
+  "header": " ٥١٧٨ - ق: محمد بن خالد بن عبد الله بن عبد الرحمن ابن يزيد ا"
+ },
+ {
+  "entity": 3464,
+  "resid": 0.729,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.839,
+  "grade": "ثقة",
+  "header": " ٣٤١٦ - ق: عبد السلام بن أبي الجنوب المدني . "
+ },
+ {
+  "entity": 3376,
+  "resid": 0.727,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 2,
+  "mem": 0.951,
+  "grade": "ضعيف",
+  "header": " ٣٩١٣ - مد س: عبد الرحمن بن عمار بن أبي زينب التيمي المدني ."
+ },
+ {
+  "entity": 5223,
+  "resid": 0.725,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.799,
+  "grade": "ثقة حافظ",
+  "header": " ٥٦٤٢ - ت س: محمد بن موسى بن نفيع الحرشي ، أبو عبد الله البص"
+ },
+ {
+  "entity": 9013,
+  "resid": 0.723,
+  "flags": [],
+  "n_obs": 2,
+  "mem": 0.936,
+  "grade": "ضعيف",
+  "header": " ٢٨١٦ - ع: صالح بن صالح بن حي ، واسمه حيان، وقيل: صالح بن صا"
+ },
+ {
+  "entity": 4738,
+  "resid": 0.719,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.738,
+  "grade": "ثقة له أفراد",
+  "header": " ٥٠٣٠ - ق: محمد بن إبراهيم بن العلاء الشامي الدمشقي ، أبو عب"
+ },
+ {
+  "entity": 6239,
+  "resid": 0.718,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 3,
+  "mem": 0.93,
+  "grade": "ضعيف",
+  "header": "٦٨٣٢ - ع: يحيى بن سعيد بن حيان ، أبو حيان التيمي. الكوفي، من"
+ },
+ {
+  "entity": 3012,
+  "resid": 0.717,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.735,
+  "grade": "ثقة",
+  "header": " ٣٤٥٨ - ت ق: عبد العزيز بن عبد الله القرشي ، أيو يحيى النرمق"
+ },
+ {
+  "entity": 4169,
+  "resid": 0.714,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 3,
+  "mem": -0.705,
+  "grade": "ثقة فاضل له أوهام",
+  "header": " ٤٣٤٨ - ق: عمرو بن الحصين العقيلي الكلابي ، ويقال: الباهلي، "
+ },
+ {
+  "entity": 2483,
+  "resid": 0.714,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -0.695,
+  "grade": "ثقة ثقة",
+  "header": "٢٨٠٢ - فق: صالح بن حيان القرشي ، ويقال: الفراسي، الكوفي، "
+ },
+ {
+  "entity": 9418,
+  "resid": 0.71,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.677,
+  "grade": "ثقة حافظ جليل",
+  "header": " ٥٤٩٥ - ت: محمد بن عمر بن عبد الله بن فيروز الباهلي، أبو عبد"
+ },
+ {
+  "entity": 3556,
+  "resid": 0.708,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.669,
+  "grade": "ثقة",
+  "header": " ٣٥٦٦ - ع: عبد الملك بن ميسرة الهلالي العامري ، أبو زيد الكو"
+ },
+ {
+  "entity": 9408,
+  "resid": 0.706,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.66,
+  "grade": "ثقة",
+  "header": " ٥٤٣٨ - س: محمد بن عبيد بن يزيد بن إبراهيم الشيباني، مولاهم،"
+ },
+ {
+  "entity": 4118,
+  "resid": 0.706,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 4,
+  "mem": 0.883,
+  "grade": "ضعيف",
+  "header": " ٤٢٨٧ - د ق: عمر بن عطاء بن وراز ، ويقال: ورازة، حجازي. "
+ },
+ {
+  "entity": 5659,
+  "resid": 0.704,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 2,
+  "mem": -0.652,
+  "grade": "ثقة",
+  "header": " ٦١٦٣ - بخ م ٤: المقدام بن شريح بن هاني بن يزيد الحارثي الكو"
+ },
+ {
+  "entity": 2196,
+  "resid": 0.703,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.647,
+  "grade": "ثقة",
+  "header": " ٢٤٥١ - خ ت ق: سلمة بن رجاء التميمي ، أبو عبد الرحمن الكوفي."
+ },
+ {
+  "entity": 156,
+  "resid": 0.702,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.639,
+  "grade": "ثقة إلا أنه يرسل كثيرا",
+  "header": " ١٢٧- خ: أحمد بن يزيد بن إبراهيم بن الورتنيس الورتنيسي أبو ا"
+ },
+ {
+  "entity": 4429,
+  "resid": 0.698,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.617,
+  "grade": "ثقة",
+  "header": " ٧٥٦٠ - د ت ق: أبو غالب الباهلي الخياط البصري، مولى باهلة، ا"
+ },
+ {
+  "entity": 9421,
+  "resid": 0.694,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -0.595,
+  "grade": "ثقة",
+  "header": " ٥٥١٣ - ع: محمد بن عمرو بن علقمة بن وقاص الليثي، أبو عبد الل"
+ },
+ {
+  "entity": 283,
+  "resid": 0.693,
+  "flags": [
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.585,
+  "grade": "ثقة",
+  "header": " ٢٦٣- ت: إبراهيم بن يحيى بن محمد بن عباد بن هاني الشجري ، كا"
+ },
+ {
+  "entity": 478,
+  "resid": 0.692,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.585,
+  "grade": "ثقة حجة",
+  "header": "إسماعيل بن محمد بن إسماعيل بن محمد بن يحيى بن زكريا بن طلحة "
+ },
+ {
+  "entity": 8877,
+  "resid": 0.691,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 3,
+  "mem": 0.836,
+  "grade": "ضعيف",
+  "header": " ٢٣٨١ - ع: سعيد بن يزيد بن مسلمة الأزدي ، ويقال: الطاحي، أبو"
+ },
+ {
+  "entity": 5872,
+  "resid": 0.689,
+  "flags": [
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.585,
+  "grade": "ثقة حافظ",
+  "header": " ٦٤١١ - د: نصر بن المهاجر المصيصي . "
+ },
+ {
+  "entity": 9647,
+  "resid": 0.687,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.585,
+  "grade": "ثقة",
+  "header": " ٦٩١٢ - ت: يحيى بن محمد بن عباد بن هانئ المدني . الشجري، وال"
+ },
+ {
+  "entity": 3437,
+  "resid": 0.684,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.567,
+  "grade": "ثقة لم يرو عنه غير الوليد",
+  "header": " ٣٩٨١ - خ م د س: عبد الرحمن بن نمر اليحصبي ، أبو عمرو الشامي"
+ },
+ {
+  "entity": 3212,
+  "resid": 0.682,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 9,
+  "mem": -0.553,
+  "grade": "ثقة",
+  "header": "٣٧٠٨ - ع: عبد الحميد بن جبير بن شيبة بن عثمان بن أبي طلحة ال"
+ },
+ {
+  "entity": 6145,
+  "resid": 0.681,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.553,
+  "grade": "ثقة",
+  "header": " ٦٧١٩ - تمييز الوليد بن عبدة ، كوفي يروي عن: الأصبغ بن نباتة"
+ },
+ {
+  "entity": 5684,
+  "resid": 0.68,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 3,
+  "mem": -0.539,
+  "grade": "ثقة",
+  "header": "٦١٩٢ - خ س: منصور بن سعد البصري ، صاحب اللؤلؤ. "
+ },
+ {
+  "entity": 2656,
+  "resid": 0.676,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 2,
+  "mem": -0.523,
+  "grade": "ثقة",
+  "header": " ٣٠٢٧ - عاصم بن محمد بن زيد بن عبد الله بن عمر بن الخطاب ، ا"
+ },
+ {
+  "entity": 407,
+  "resid": 0.674,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 6,
+  "mem": -0.518,
+  "grade": "ثقة تكلم فيه بلا حجة",
+  "header": " ٤٠٢- ع: إسرائيل بن يونس بن أبي إسحاق الهمداني السبيعي، أبو "
+ },
+ {
+  "entity": 4900,
+  "resid": 0.673,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -0.503,
+  "grade": "ثقة",
+  "header": " ٥٢٣٣ - ت س ق: محمد بن السائب بن بركة . حجازي يعد في المكيين"
+ },
+ {
+  "entity": 463,
+  "resid": 0.671,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 4,
+  "mem": -0.495,
+  "grade": "ثقة قديم الموت",
+  "header": "إسماعيل بن عبد الله بن عبد الله بن أويس بن مالك بن أبي عامر "
+ },
+ {
+  "entity": 5970,
+  "resid": 0.67,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.49,
+  "grade": "ثقة",
+  "header": " ٦٥٢٧ - دت: هارون بن المغيرة بن حكيم البجلي ، أبو حمزة الراز"
+ },
+ {
+  "entity": 4727,
+  "resid": 0.668,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 12,
+  "mem": -0.078,
+  "grade": "ثقة ثبت فقيه إمام مشهور",
+  "header": " ٥٠١٦ - ع: ليث بن سعد بن عبد الرحمن الفهمي ، أبو الحارث المص"
+ },
+ {
+  "entity": 4977,
+  "resid": 0.668,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.486,
+  "grade": "ثقة",
+  "header": " ٥٣٢٩ - د: محمد بن عبد الله بن إنسان الثقفي الطائفي . "
+ },
+ {
+  "entity": 1375,
+  "resid": 0.668,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.077,
+  "grade": "ثقة ثبت فقيه قيل إنه كان ضريرا ولعله طرأ عليه لأنه صح أنه كان يكتب",
+  "header": "١٤٨١ - ع: حماد بن زيد بن درهم الأزدي الجهضمي ، أبو إسماعيل ا"
+ },
+ {
+  "entity": 347,
+  "resid": 0.667,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.481,
+  "grade": "ثقة حافظ",
+  "header": "إسحاق بن إبراهيم بن يونس بن موسى بن منصور البغدادي، أبو يعقو"
+ },
+ {
+  "entity": 2794,
+  "resid": 0.666,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.479,
+  "grade": "ثقة",
+  "header": " ٣١٨٧ - ت ص: عبد الله بن أبي بكر بن زيد بن المهاجر . "
+ },
+ {
+  "entity": 9446,
+  "resid": 0.664,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.469,
+  "grade": "ثقة",
+  "header": " ٥٦٦٥ - خ د س: محمد بن هشام بن عيسى بن سليمان ابن عبد الرحمن"
+ },
+ {
+  "entity": 3765,
+  "resid": 0.663,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": 1.779,
+  "grade": "مجهول",
+  "header": " ٣٨٣٦ - خ د ت: عثمان بن عبد الرحمن بن عثمان بن عبيد الله الق"
+ },
+ {
+  "entity": 5630,
+  "resid": 0.662,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 8,
+  "mem": -0.061,
+  "grade": "ثقة ثبت",
+  "header": " ٦١٢٦ - ٤: المغيرة بن زياد البجلي ، أبو هشام، ويقال: أبو هاش"
+ },
+ {
+  "entity": 9692,
+  "resid": 0.662,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -2.01,
+  "grade": "صدوق يخطىء ورمي بالرفض",
+  "header": " ٧١٧٤ - بخ ٤: يونس بن خباب الأسيدي ، أبو حمزة، ويقال: أبو ال"
+ },
+ {
+  "entity": 1055,
+  "resid": 0.661,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 3,
+  "mem": -0.453,
+  "grade": "ثقة",
+  "header": "حجاج بن فرافصة الباهلي البصري العابد. "
+ },
+ {
+  "entity": 811,
+  "resid": 0.66,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -0.053,
+  "grade": "ثقة ثبت",
+  "header": " ٨٣٥ - ع: ثابت بن يزيد الأحول ، أبو زيد البصري. "
+ },
+ {
+  "entity": 6135,
+  "resid": 0.66,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 3,
+  "mem": -0.452,
+  "grade": "ثقة",
+  "header": "٦٧٠٩ - م د ت ق: الوليد بن شجاع بن الوليد بن قيس السكوني الكن"
+ },
+ {
+  "entity": 6516,
+  "resid": 0.659,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 6,
+  "mem": -1.93,
+  "grade": "صدوق",
+  "header": "٧١٦٠ - (تمييز) : يوسف بن موسى التستري ، أبو غسان السكري، نزل"
+ },
+ {
+  "entity": 5009,
+  "resid": 0.659,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 6,
+  "mem": -0.435,
+  "grade": "ثقة",
+  "header": " ٥٣٧٥ - ع: محمد بن عبد الله بن مسلم بن عبيد الله بن عبد الله"
+ },
+ {
+  "entity": 540,
+  "resid": 0.658,
+  "flags": [],
+  "n_obs": 2,
+  "mem": -0.423,
+  "grade": "ثقة مات مستترا أيام المحنة سنة خمس وعشرين",
+  "header": "أصبغ بن الفرج بن سعيد بن نافع القرشي الأموي، أبو عبد الله ال"
+ },
+ {
+  "entity": 3039,
+  "resid": 0.658,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": 1.707,
+  "grade": "مجهول",
+  "header": " ٣٤٩٢ - م ٤: عبد الله بن قيس بن مخرمة بن المطلب بن عبد مناف "
+ },
+ {
+  "entity": 9139,
+  "resid": 0.657,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 3,
+  "mem": -0.416,
+  "grade": "ثقة",
+  "header": " ٣٧١١ - م د ق: عبيد بن الحسن المزني ، ويقال: الثعلبي، أبو ال"
+ },
+ {
+  "entity": 6286,
+  "resid": 0.656,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 3,
+  "mem": -0.411,
+  "grade": "ثقة",
+  "header": "٦٨٩٣ - بخ د س ق: يحيى بن أبي عمرو السيباني ، أبو زرعة الشامي"
+ },
+ {
+  "entity": 743,
+  "resid": 0.654,
+  "flags": [],
+  "n_obs": 3,
+  "mem": 1.678,
+  "grade": "مجهول",
+  "header": "٧٥٥ - د: بكر بن مبشر بن جبر الأنصاري المدني، من بني عبيد. قا"
+ },
+ {
+  "entity": 5485,
+  "resid": 0.654,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 7,
+  "mem": -1.766,
+  "grade": "صدوق له أوهام",
+  "header": " ٥٩٥٧ - م صد س ق: مسلمة بن علقمة المازني ، أبو محمد البصري، "
+ },
+ {
+  "entity": 6676,
+  "resid": 0.654,
+  "flags": [
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": 1.677,
+  "grade": "مجهول",
+  "header": " ٧٢٨٥ - بخ س: أبو جعفر الفراء الكوفي، والد عبد الحميد ابن أب"
+ },
+ {
+  "entity": 3882,
+  "resid": 0.653,
+  "flags": [],
+  "n_obs": 2,
+  "mem": 0.737,
+  "grade": "ضعيف وهو أصغر من الذي قبله",
+  "header": " ٤٠٠٤ - خ م د ت س: عكرمة بن خالد بن العاص بن هشام بن المغيرة"
+ },
+ {
+  "entity": 9581,
+  "resid": 0.653,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 6,
+  "mem": -1.748,
+  "grade": "صدوق سيء الحفظ",
+  "header": " ٦٤٤٠ - خت م ٤: النعمان بن راشد الجزري ، أبو إسحاق الرقي، مو"
+ },
+ {
+  "entity": 5363,
+  "resid": 0.652,
+  "flags": [],
+  "n_obs": 2,
+  "mem": -0.398,
+  "grade": "ثقة",
+  "header": "٥٨١٠ - خ د س ق: محل بن خليفة الطائي الكوفي . "
+ },
+ {
+  "entity": 5896,
+  "resid": 0.652,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 2,
+  "mem": -0.398,
+  "grade": "ثقة",
+  "header": " ٦٤٤١ - م ٤: النعمان بن سالم الطائفي . "
+ },
+ {
+  "entity": 6223,
+  "resid": 0.651,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 2,
+  "mem": -0.398,
+  "grade": "ثقة",
+  "header": " ٦٨١٢ - م د س ق: يحيى بن الحصين الأحمسي البجلي . "
+ },
+ {
+  "entity": 3605,
+  "resid": 0.649,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.388,
+  "grade": "ثقة مأمون سني",
+  "header": "٣٦٣٨ - خت: عبيد الله بن سعيد بن مسلم بن عبيد بن مسلم الجعفي "
+ },
+ {
+  "entity": 6359,
+  "resid": 0.648,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": 0.527,
+  "grade": "متروك",
+  "header": " ٦٩٨٨ - عخ س ق: يزيد بن زياد بن أبي الجعد الأشجعي الغطفاني ،"
+ },
+ {
+  "entity": 9328,
+  "resid": 0.647,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 6,
+  "mem": -1.637,
+  "grade": "صدوق اختلط جدا ولم يتميز حديثه فترك",
+  "header": " ٥٠١٧ - خت م ٤: ليث بن أبي سليم بن زنيم القرشي ، أبو بكر، وي"
+ },
+ {
+  "entity": 2976,
+  "resid": 0.647,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": 1.649,
+  "grade": "مجهول الحال",
+  "header": " ٣٤١٢ - خ م د س ق: عبد الله بن عتبة بن مسعود الهذلي ، أبو عب"
+ },
+ {
+  "entity": 1728,
+  "resid": 0.647,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 3,
+  "mem": -1.632,
+  "grade": "صدوق له أوهام",
+  "header": " ١٨٤٦ - بخ م ل س: رباح بن أبي معروف بن أبي سارة المكي . "
+ },
+ {
+  "entity": 6092,
+  "resid": 0.647,
+  "flags": [],
+  "n_obs": 2,
+  "mem": -0.001,
+  "grade": "ثقة ثبت",
+  "header": " ٦٦٦٢ - ع: واصل بن حيان الأحدب الأسدي الكوفي ، بياع السابوري"
+ },
+ {
+  "entity": 2881,
+  "resid": 0.646,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 4,
+  "mem": 1.634,
+  "grade": "مجهول",
+  "header": " ٣٤٠٦ - م ٤: عبد الله بن عبيد بن عمير بن قتادة بن سعد بن عام"
+ },
+ {
+  "entity": 4807,
+  "resid": 0.645,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.377,
+  "grade": "ثقة صحيح الكتاب إلا أن فيه غفلة",
+  "header": " ٥١٢٠ - ع: محمد بن جعفر الهذلي ، مولاهم، أبو عبد الله البصري"
+ },
+ {
+  "entity": 1660,
+  "resid": 0.645,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.363,
+  "grade": "ثقة",
+  "header": " ١٧٦٩ - ٤: داود بن عبد الله الأودي الزعافري ، أبو العلاء الك"
+ },
+ {
+  "entity": 9174,
+  "resid": 0.645,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": 1.609,
+  "grade": "صحابي جليل مشهور من السابقين الأولين بدري قتل مع علي بصفين سنة سبع وثلاثين ع [] عمار مولى بني الحارث ومولى ابن عباس هو ابن أبي عمار تقدم [] عمار أبو نملة الأنصاري في الكنى",
+  "header": " ٤١٧٢ - فق: عمار بن نصر السعدي ، أبو ياسر الخراساني المروزي،"
+ },
+ {
+  "entity": 5953,
+  "resid": 0.644,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.358,
+  "grade": "ثقة",
+  "header": " ٦٥٠٧ - خ م ت س ق: هارون بن إسماعيل الخزاز ، أبو الحسن البصر"
+ },
+ {
+  "entity": 4221,
+  "resid": 0.643,
+  "flags": [
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": 1.602,
+  "grade": "مجهول",
+  "header": " ٤٤٢٠ - د: عمرو بن عمير الحجازي . "
+ },
+ {
+  "entity": 677,
+  "resid": 0.643,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 6,
+  "mem": -1.591,
+  "grade": "صدوق فيه لين",
+  "header": " ٦٨٣ - س ق: بشر بن حرب الأزدي ، أبو عمرو الندبي البصري. وا ى"
+ },
+ {
+  "entity": 5119,
+  "resid": 0.642,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 7,
+  "mem": -0.346,
+  "grade": "ثقة",
+  "header": " ٥٥١٢ - ع: محمد بن عمرو بن عطاء بن عياش بن علقمة بن عبد الله"
+ },
+ {
+  "entity": 4941,
+  "resid": 0.64,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.336,
+  "grade": "ثقة",
+  "header": " ٥٢٨٤ - ت س: محمد بن شجاع المروذي الباكندي ، أبو عبد الله نز"
+ },
+ {
+  "entity": 9414,
+  "resid": 0.64,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.336,
+  "grade": "ثقة عالم",
+  "header": " ٥٤٨٤ - ع: محمد بن علي بن أبي طالب القرشي الهاشمي أبو القاسم"
+ },
+ {
+  "entity": 9091,
+  "resid": 0.64,
+  "flags": [
+   "FRAGMENT_SUSPECT"
+  ],
+  "n_obs": 3,
+  "mem": 0.71,
+  "grade": "ضعيف",
+  "header": " ٣٢٠٤ - ع: عبد الله بن جعفر بن غيلان الرقي ، أبو جعفر القرشي"
+ },
+ {
+  "entity": 4000,
+  "resid": 0.638,
+  "flags": [],
+  "n_obs": 4,
+  "mem": -0.331,
+  "grade": "ثقة حافظ",
+  "header": " ٤١٤٤ - ع: علي بن نصر بن علي بن صهبان بن أبي الجهضمي الحداني"
+ },
+ {
+  "entity": 3442,
+  "resid": 0.638,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 9,
+  "mem": -1.536,
+  "grade": "صدوق",
+  "header": "٣٩٨٩ - م ٤: عبد الرحمن بن وعلة ويقال: ابن أسميفع، ويقال: ابن"
+ },
+ {
+  "entity": 8738,
+  "resid": 0.635,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 9,
+  "mem": -1.511,
+  "grade": "صدوق سيء الحفظ وكان عابدا مجاهدا قال الرامهرمزي هو أول من صنف الكتب بالبصرة",
+  "header": " ١٨٦٥ - خت ت ق: الربيع بن صبيح السعدي ، أبو بكر، ويقال: أبو "
+ },
+ {
+  "entity": 2904,
+  "resid": 0.635,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 3,
+  "mem": 0.036,
+  "grade": "ثقة ثبت رمي بالقدر",
+  "header": " ٣٣١٩ - بخ س ق: عبد الله بن سليمان بن أبي سلمة الأسلمي المدن"
+ },
+ {
+  "entity": 2068,
+  "resid": 0.635,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -0.321,
+  "grade": "ثقة حافظ",
+  "header": " ٢٢٧٩ - د س: سعيد بن سالم القداح ، أبو عثمان المكي، خراساني "
+ },
+ {
+  "entity": 6138,
+  "resid": 0.634,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 7,
+  "mem": -1.502,
+  "grade": "صدوق يهم ورمي بالتشيع",
+  "header": " ٦٧١٢ - بخ د ت ق: الوليد بن عبد الله بن أبي ثور الهمداني الم"
+ },
+ {
+  "entity": 9567,
+  "resid": 0.634,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 2,
+  "mem": -0.32,
+  "grade": "ثقة",
+  "header": " ٦٣٥٢ - د ت س: ناجية بن كعب الأسدي ، ويقال: ناجية ابن خفاف ا"
+ },
+ {
+  "entity": 1896,
+  "resid": 0.633,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 7,
+  "mem": -1.485,
+  "grade": "صدوق ثبت في المغازي وفي حديثه عن غير ابن إسحاق لين ولم يثبت أن وكيعا كذبه وله في البخاري موضع واحد متابعة",
+  "header": " ٢٠٥٣ - خ م ت ق: زياد بن عبد الله بن الطفيل البكائي العامري "
+ },
+ {
+  "entity": 9164,
+  "resid": 0.633,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -1.473,
+  "grade": "صدوق يخطىء ويصر ورمي بالتشيع",
+  "header": " ٤٠٩٤ - د ت ق: علي بن عاصم بن صهيب الواسطي أبو الحسن القرشي "
+ },
+ {
+  "entity": 5168,
+  "resid": 0.632,
+  "flags": [],
+  "n_obs": 5,
+  "mem": 0.041,
+  "grade": "ثقة ثبت",
+  "header": "٥٥٧٩ - ع: محمد بن المثنى بن عبيد بن قيس بن دينار العنزي ، أب"
+ },
+ {
+  "entity": 9257,
+  "resid": 0.632,
+  "flags": [],
+  "n_obs": 3,
+  "mem": -0.315,
+  "grade": "ثقة",
+  "header": " ٤٥٥٠ - م: عون بن سلام القرشي ، أبو جعفر الكوفي، مولى بني ها"
+ },
+ {
+  "entity": 4651,
+  "resid": 0.632,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.312,
+  "grade": "ثقة",
+  "header": " ٤٩٢٦ - م د ق: قيس بن وهب الهمداني الكوفي . "
+ },
+ {
+  "entity": 3227,
+  "resid": 0.632,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": 0.527,
+  "grade": "متروك رماه وكيع بالوضع",
+  "header": "٣٧٢٩ - ق: عبد الحميد بن المنذر بن الجارود العبدي البصري . ول"
+ },
+ {
+  "entity": 8973,
+  "resid": 0.632,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 4,
+  "mem": -1.464,
+  "grade": "صدوق اختلط بأخرة",
+  "header": " ٢٧١٤ - بخ د ق: شرحبيل بن سعد ، أبو سعد الخطمي المدني مولى ا"
+ },
+ {
+  "entity": 4129,
+  "resid": 0.631,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 6,
+  "mem": -0.31,
+  "grade": "ثقة",
+  "header": " ٤٣٠٣ - خ م د س ق: عمر بن محمد بن زيد بن عبد الله ابن عمر بن"
+ },
+ {
+  "entity": 1238,
+  "resid": 0.63,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 3,
+  "mem": -0.309,
+  "grade": "ثقة",
+  "header": "الحسين بن محمد بن بهرام التميمي ، أبو أحمد، ويقال: أبو علي، "
+ },
+ {
+  "entity": 572,
+  "resid": 0.63,
+  "flags": [
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.303,
+  "grade": "ثقة",
+  "header": "أنس بن سيرين الأنصاري، أبو موسى، وقيل: أبو عبد الله، وقيل: أ"
+ },
+ {
+  "entity": 1636,
+  "resid": 0.629,
+  "flags": [
+   "VERDICT_CONFLICT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": -0.303,
+  "grade": "ثقة وكان يرسل",
+  "header": " ١٧٤٦ - ت س: خيثمة بن أبي خيثمة ، واسمه عبد الرحمن فيما يقال"
+ },
+ {
+  "entity": 9595,
+  "resid": 0.629,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -1.442,
+  "grade": "صدوق له أوهام ورمي بالتشيع",
+  "header": " ٦٥٧٧ - خت م ٤: هشام بن سعد المدني ، أبو عباد، ويقال: أبو سع"
+ },
+ {
+  "entity": 3724,
+  "resid": 0.629,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "THIN"
+  ],
+  "n_obs": 1,
+  "mem": 1.346,
+  "grade": "مجهول الحال",
+  "header": " ٣٧٨١ - م ت س ق: عتبة بن غزوان بن جابر بن وهيب بن نسيب بن زي"
+ },
+ {
+  "entity": 5198,
+  "resid": 0.628,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -0.294,
+  "grade": "ثقة",
+  "header": "٥٦١٤ - ع: محمد بن مطرف بن داود بن مطرف بن عبد الله بن سارية "
+ },
+ {
+  "entity": 4850,
+  "resid": 0.628,
+  "flags": [
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 5,
+  "mem": -0.288,
+  "grade": "ثقة",
+  "header": " ٥١٧٢ - م: محمد بن حيان، أبو الأحوص البغوي نزيل بغداد . "
+ },
+ {
+  "entity": 5504,
+  "resid": 0.627,
+  "flags": [
+   "FRAGMENT_SUSPECT",
+   "VERDICT_CONFLICT"
+  ],
+  "n_obs": 4,
+  "mem": -1.419,
+  "grade": "صدوق",
+  "header": " ٥٩٨٠ - د س ق: مصعب بن ثابت بن عبد الله بن الزبير ابن العوام"
+ }
+]

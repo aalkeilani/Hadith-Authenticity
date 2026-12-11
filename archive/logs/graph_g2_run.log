@@ -1,0 +1,14 @@
+assembly normalized: 13431859
+spans assigned (monotone search): 153/11047 | misses: 10894
+rows with lists: 153 | teacher items: 383 | student items: 175
+binding stats: {'unbound': 398, 'rejected': 127, 'tierB': 25, 'kin': 8} | edges so far: 33
+edges after carry: 127136
+provenance: {'teachers_only': 14, 'kin_resolved': 8, 'students_only': 11, 'legacy_carry': 126710, 'surgical_patch': 393}
+empty students (students_n>0): 680 (was 1668) | empty teachers (teachers_n>0): 586 (was 1230)
+era plausibility (dated edges): 29458/39314 = 0.749 (legacy union ~0.85, target >0.95)
+canary Malik -> al-Zuhri : MISSING
+canary Hisham -> 'Urwah : MISSING
+canary Ibn 'Uyayna -> al-Zuhri : MISSING
+canary Shu'ba -> Qatada : legacy_carry
+al-Zuhri students in v49g: 127
+>=5 co-transmission worklist vs v49g: 3722 (was 3717 vs v49f union)

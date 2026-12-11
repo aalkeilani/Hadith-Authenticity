@@ -1,0 +1,175 @@
+{
+ "entry": "خت مق سفيان بن حسين بن الحسن أبو محمد ويقال أبو الحسن الواسطي مولى عبد الله بن",
+ "header": "روى له البخاري في \"الأدب\"والباقون سوى مسلم. ٢٣٩٩ - خت مق ٤: سفيان بن حسين بن الحسن ، أبو محمد، ويقال: أبو الحسن، الواسطي، مولى عبد الله بن خازم السلمي، ويقال: مولى عبد الرحمن بن سمرة القرشي. ",
+ "teachers_n": 16,
+ "students_n": 12,
+ "explicit_negative_links": [],
+ "raw_tuples": 14,
+ "pooled_groups": [
+  {
+   "critic": "أحمد بن حنبل",
+   "scope_kind": "PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "DELTA_PAIR",
+   "n_obs": 1,
+   "phrases": [
+    "ليس بذاك"
+   ],
+   "vias": [
+    "أبو بكر المروذي"
+   ]
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "n_obs": 1,
+   "phrases": [
+    "ليس به بأس"
+   ],
+   "vias": [
+    "عباس الدوري"
+   ]
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "PEER_RANK",
+   "n_obs": 1,
+   "phrases": [
+    "ليس من كبار أصحاب",
+    "من كبار أصحاب"
+   ],
+   "vias": [
+    "عباس الدوري"
+   ]
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "GLOBAL_EXCEPT_PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "GLOBAL_VERDICT",
+   "n_obs": 1,
+   "phrases": [
+    "ثقة",
+    "لا يدفع"
+   ],
+   "vias": [
+    "أبو بكر بن أبي خيثمة"
+   ]
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "DELTA_PAIR",
+   "n_obs": 1,
+   "phrases": [
+    "ليس بذاك"
+   ],
+   "vias": [
+    "أبو بكر بن أبي خيثمة"
+   ]
+  },
+  {
+   "critic": "أحمد بن عبد الله العجلي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "n_obs": 1,
+   "phrases": [
+    "ثقة"
+   ],
+   "vias": []
+  },
+  {
+   "critic": "عثمان بن أبي شيبة",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "n_obs": 1,
+   "phrases": [
+    "ثقة",
+    "مضطرب"
+   ],
+   "vias": []
+  },
+  {
+   "critic": "محمد بن سعد",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "n_obs": 1,
+   "phrases": [
+    "ثقة",
+    "يخطئ"
+   ],
+   "vias": []
+  },
+  {
+   "critic": "يعقوب بن شيبة",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "n_obs": 1,
+   "phrases": [
+    "ثقة",
+    "صدوق"
+   ],
+   "vias": []
+  },
+  {
+   "critic": "النسائي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "n_obs": 1,
+   "phrases": [
+    "ليس به بأس"
+   ],
+   "vias": []
+  },
+  {
+   "critic": "النسائي",
+   "scope_kind": "PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "GLOBAL_VERDICT",
+   "n_obs": 1,
+   "phrases": [],
+   "vias": []
+  },
+  {
+   "critic": "أبو أحمد بن عدي",
+   "scope_kind": "GLOBAL_EXCEPT_PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "GLOBAL_VERDICT",
+   "n_obs": 1,
+   "phrases": [
+    "صالح الحديث"
+   ],
+   "vias": []
+  },
+  {
+   "critic": "أبو أحمد بن عدي",
+   "scope_kind": "PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "SHUDHUDH",
+   "n_obs": 1,
+   "phrases": [
+    "خالف الناس"
+   ],
+   "vias": []
+  }
+ ],
+ "comparatives": [],
+ "sama_notes": [
+  {
+   "critic": "يحيى بن معين",
+   "teacher": "محمد بن مسلم بن شهاب الزهري",
+   "raw": "إنما سمع منه بالموسم ."
+  }
+ ],
+ "failures": []
+}

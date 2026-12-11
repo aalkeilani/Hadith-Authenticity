@@ -1,0 +1,10 @@
+join repair: +61 rows joined (total joined now 7277)
+pre-link: {'teacher_BEST_MATCH': 6585, 'teacher_EXACT': 16713, 'teacher_AMBIGUOUS': 14155, 'student_NO_CANDIDATE': 26032, 'teacher_NO_CANDIDATE': 18935, 'student_AMBIGUOUS': 17405, 'student_BEST_MATCH': 8708, 'student_EXACT': 14899, 'teacher_EMPTY': 1}
+antecedent bindings: 106
+linker v4: {'pair_EXACT': 12, 'pair_BEST_MATCH': 6, 'pair_AMBIGUOUS': 77, 'pair_PRELINKED': 90, 'pair_NO_CANDIDATE': 39, 'sama_EXACT': 17, 'sama_AMBIGUOUS': 47, 'sama_PRELINKED': 65, 'sama_NO_CANDIDATE': 93, 'sama_BEST_MATCH': 2, 'bt_NO_CANDIDATE': 122, 'bt_EXACT': 110, 'bt_AMBIGUOUS': 152, 'bt_BEST_MATCH': 26}
+sama total: 1167 | named: 330 | bt total: 680
+2399 PAIR: محمد بن مسلم بن شهاب الزهري -> 5606 PRELINKED
+2399 PAIR: محمد بن مسلم بن شهاب الزهري -> 5606 PRELINKED
+2399 PAIR: محمد بن مسلم بن شهاب الزهري -> 5606 PRELINKED
+2399 PAIR: محمد بن مسلم بن شهاب الزهري -> 5606 PRELINKED
+ZUHRI: taqrib None | tabaqa None | groups 1

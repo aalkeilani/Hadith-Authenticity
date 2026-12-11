@@ -1,0 +1,302 @@
+[
+ {
+  "book": "darimi",
+  "seq": 2784,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "muwatta",
+  "seq": 454,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 186,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 3523,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 2911,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "darimi",
+  "seq": 3513,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "darimi",
+  "seq": 2520,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 7011,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "darimi",
+  "seq": 1307,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 2791,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "muwatta",
+  "seq": 807,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "muwatta",
+  "seq": 581,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "darimi",
+  "seq": 1818,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 2800,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 3099,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 5254,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "muwatta",
+  "seq": 487,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 2227,
+  "stored_chain_idx": 1,
+  "stored_terminal": 11018
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 2951,
+  "stored_chain_idx": 2,
+  "stored_terminal": 10188
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 2088,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11005
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 2951,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10188
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 1130,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10600
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 4538,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10600
+ },
+ {
+  "book": "darimi",
+  "seq": 1670,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11015
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 324,
+  "stored_chain_idx": 0,
+  "stored_terminal": 11011
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 1734,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10432
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 351,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10503
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 6538,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10503
+ },
+ {
+  "book": "muwatta",
+  "seq": 132,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10503
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 5220,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10387
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 6388,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10226
+ },
+ {
+  "book": "darimi",
+  "seq": 1183,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10746
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 3901,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10503
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 3013,
+  "stored_chain_idx": 0,
+  "stored_terminal": 10503
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 1749,
+  "stored_chain_idx": 0,
+  "stored_terminal": 9164
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 4140,
+  "stored_chain_idx": 0,
+  "stored_terminal": 9775
+ },
+ {
+  "book": "darimi",
+  "seq": 3378,
+  "stored_chain_idx": 0,
+  "stored_terminal": 1354
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 1746,
+  "stored_chain_idx": 1,
+  "stored_terminal": 9186
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 1628,
+  "stored_chain_idx": 2,
+  "stored_terminal": 7302
+ },
+ {
+  "book": "darimi",
+  "seq": 1634,
+  "stored_chain_idx": 0,
+  "stored_terminal": 8670
+ },
+ {
+  "book": "darimi",
+  "seq": 1331,
+  "stored_chain_idx": 0,
+  "stored_terminal": 2270
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 3007,
+  "stored_chain_idx": 0,
+  "stored_terminal": 8664
+ },
+ {
+  "book": "darimi",
+  "seq": 1452,
+  "stored_chain_idx": 0,
+  "stored_terminal": 9186
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 2294,
+  "stored_chain_idx": 0,
+  "stored_terminal": 7302
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 1861,
+  "stored_chain_idx": 0,
+  "stored_terminal": 9735
+ },
+ {
+  "book": "ibn_khuzayma",
+  "seq": 3620,
+  "stored_chain_idx": 0,
+  "stored_terminal": 9106
+ },
+ {
+  "book": "muwatta",
+  "seq": 1469,
+  "stored_chain_idx": 0,
+  "stored_terminal": 4584
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 5758,
+  "stored_chain_idx": 0,
+  "stored_terminal": 7302
+ },
+ {
+  "book": "darimi",
+  "seq": 2375,
+  "stored_chain_idx": 0,
+  "stored_terminal": 1573
+ },
+ {
+  "book": "ibn_hibban",
+  "seq": 2959,
+  "stored_chain_idx": 0,
+  "stored_terminal": 9087
+ }
+]

@@ -1,0 +1,131 @@
+{
+ "entry": "٢٣٩٩",
+ "header": "٢٣٩٩ - خت مق ٤: سفيان بن حسين بن الحسن ، أبو محمد، ويقال: أبو الحسن، الواسطي، مولى عبد الله بن خازم السلمي، ويقال: مولى عبد الرحمن بن سمرة القرشي. ",
+ "teachers_n": 16,
+ "students_n": 12,
+ "explicit_negative_links": [],
+ "raw_tuples": 10,
+ "pooled_groups": [
+  {
+   "critic": "أحمد بن حنبل",
+   "scope_kind": "PAIR_NEG",
+   "scope_teacher": "ومحمد بن مسلم بن شهاب الزهري",
+   "n_obs": 1,
+   "phrases": [
+    "ليس بذاك"
+   ],
+   "vias": [
+    "أبو بكر المروذي"
+   ],
+   "feeds": "DELTA_PAIR"
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "PAIR",
+   "scope_teacher": "ومحمد بن مسلم بن شهاب الزهري",
+   "n_obs": 1,
+   "phrases": [
+    "ليس من كبار أصحاب",
+    "من كبار أصحاب",
+    "ليس به بأس"
+   ],
+   "vias": [
+    "عباس الدوري"
+   ],
+   "feeds": "PEER_RANK"
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "ثقة",
+    "ليس بذاك",
+    "لا يدفع"
+   ],
+   "vias": [
+    "أبو بكر بن أبي خيثمة"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "أحمد بن عبد الله العجلي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "ثقة"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "عثمان بن أبي شيبة",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "ثقة",
+    "مضطرب"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "محمد بن سعد",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 2,
+   "phrases": [
+    "ثقة",
+    "يخطئ"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "يعقوب بن شيبة",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "ثقة",
+    "صدوق"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "النسائي",
+   "scope_kind": "PAIR_NEG",
+   "scope_teacher": "ومحمد بن مسلم بن شهاب الزهري",
+   "n_obs": 1,
+   "phrases": [
+    "ليس به بأس"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "أبو أحمد بن عدي",
+   "scope_kind": "PAIR_POS",
+   "scope_teacher": "ومحمد بن مسلم بن شهاب الزهري",
+   "n_obs": 1,
+   "phrases": [
+    "صالح الحديث",
+    "لين الحديث"
+   ],
+   "vias": [],
+   "feeds": "DELTA_PAIR"
+  }
+ ],
+ "comparatives": [],
+ "failures": [
+  {
+   "seg": "وقال محمد بن سعد : كان مؤدبا مع المهدي، ومات بالري في خلافة المهدي . استشهد به البخاري في \"الصحيح\"، وروى له في",
+   "why": "no lexicon phrase matched",
+   "critic": "محمد بن سعد"
+  }
+ ]
+}

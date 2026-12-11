@@ -1,0 +1,295 @@
+{"entry": "174", "critic": "يحيى بن معين", "phrases": "إبراهيم بن سعد أثبت من الوليد بن كثير ومن ابن إسحاق جميعا", "over_student_name": "الوليد بن كثير", "direction": "preferred", "source": "stage2"}
+{"entry": "214", "critic": "يحيى بن معين", "phrases": "إبراهيم بن عقبة أحب إلي من موسى ابن عقبة", "over_student_name": "موسى بن عقبة", "direction": "preferred", "source": "stage2"}
+{"entry": "249", "critic": "أبو حاتم", "phrases": "وإبراهيم بن المنذر أعرف بالحديث إلا أنه خلط في القرآن", "over_student_name": "إبراهيم بن حمزة", "direction": "preferred", "source": "stage2"}
+{"entry": "250", "critic": "أبو أحمد بن عدي", "phrases": "هو عندي أصلح من إبراهيم الهجري، وحديثه يكتب في الضعفاء", "over_student_name": "إبراهيم الهجري", "direction": "preferred", "source": "stage2"}
+{"entry": "264", "critic": "يحيى بن معين", "phrases": "مراسيل إبراهيم أحب إلي من مراسيل الشعبي", "over_student_name": "الشعبي", "direction": "preferred", "source": "stage2"}
+{"entry": "287", "critic": "أحمد بن حنبل", "phrases": "أبو بكر بن أبي مريم أمثل من الأحوص بن حكيم", "over_student_name": "أبو بكر بن أبي مريم", "direction": "demoted", "source": "stage2"}
+{"entry": "341", "critic": "يعقوب بن شيبة", "phrases": "وعثمان بن محمد وإسحاق بن إسماعيل ثقتان، وإسحاق أتقن من عثمان رواية", "over_student_name": "عثمان بن محمد", "direction": "preferred", "source": "stage2"}
+{"entry": "350", "critic": "أحمد بن حنبل", "phrases": "وإسحاق أحب أبي، وأصح حديثا من النعمان، هو فوقه", "over_student_name": "النعمان بن راشد", "direction": "preferred", "source": "stage2"}
+{"entry": "402", "critic": "يحيى بن سعيد القطان", "phrases": "إسرائيل فوق أبي بكر بن عياش", "over_student_name": "أبو بكر بن عياش", "direction": "preferred", "source": "stage2"}
+{"entry": "402", "critic": "أحمد بن حنبل", "phrases": "إسرائيل كان يؤدي على ما سمع، كان أثبت من شريك، ليس على شريك قياس، كان يحدث الحديث بالتوهم", "over_student_name": "شريك", "direction": "preferred", "source": "stage2"}
+{"entry": "402", "critic": "أحمد بن حنبل", "phrases": "إسرائيل، هو أصح حديثا من شريك إلا في أبي إسحاق، فإن شريكا أضبط عن أبي إسحاق", "over_student_name": "شريك", "direction": "preferred", "source": "stage2"}
+{"entry": "402", "critic": "يحيى بن معين", "phrases": "إسرائيل أثبت في أبي إسحاق من شيبان", "over_student_name": "شيبان", "direction": "preferred", "source": "stage2"}
+{"entry": "402", "critic": "يحيى بن معين", "phrases": "إسرائيل أقرب حديثا، وشريك أحفظ", "over_student_name": "شريك", "direction": "preferred", "source": "stage2"}
+{"entry": "426", "critic": "أحمد بن حنبل", "phrases": "إسماعيل أكبر منه، وأحب إلي", "over_student_name": "أيوب بن موسى", "direction": "preferred", "source": "stage2"}
+{"entry": "667", "critic": "يحيى بن سعيد القطان", "phrases": "بسر بن سعيد أحب إلي من عطاء بن يسار، وكان يذكر بخير", "over_student_name": "عطاء بن يسار", "direction": "preferred", "source": "stage2"}
+{"entry": "738", "critic": "عبد الله بن المبارك", "phrases": "إذا اجتمع إسماعيل بن عياش، وبقية في حديث، فبقية أحب إلي", "over_student_name": "إسماعيل بن عياش", "direction": "preferred", "source": "stage2"}
+{"entry": "738", "critic": "أحمد بن حنبل", "phrases": "بقية أحب إلي، وإذا حدث عن قوم ليسوا بمعروفين فلا تقبلوه", "over_student_name": "إسماعيل بن عياش", "direction": "preferred", "source": "stage2"}
+{"entry": "774", "critic": "أبو حاتم", "phrases": "عمرو بن شعيب عن أبيه عن جده، أحب إلي", "over_student_name": "عمرو بن شعيب", "direction": "demoted", "source": "stage2"}
+{"entry": "812", "critic": "أبو مسهر", "phrases": "أعلى أصحاب مكحول، سليمان ابن موسى، ومعه يزيد بن يزيد بن جابر، ثم العلاء بن الحارث، وثابت بن ثوبان", "over_student_name": "سليمان بن موسى", "direction": "demoted", "source": "stage2"}
+{"entry": "898", "critic": "يحيى بن سعيد", "phrases": null, "over_student_name": "آدم بن علي", "direction": "preferred", "source": "stage2"}
+{"entry": "912", "critic": "يحيى بن معين", "phrases": null, "over_student_name": "أبو الأشهب", "direction": "demoted", "source": "stage2"}
+{"entry": "912", "critic": "عبد الرحمن بن مهدي", "phrases": null, "over_student_name": "قرة بن خالد", "direction": "preferred", "source": "stage2"}
+{"entry": "912", "critic": "يحيى بن معين", "phrases": null, "over_student_name": "أبو الأشهب", "direction": "preferred", "source": "stage2"}
+{"entry": "917", "critic": "يحيى بن معين", "phrases": null, "over_student_name": "شريك", "direction": "preferred", "source": "stage2"}
+{"entry": "1238", "critic": "سفيان بن عيينة", "phrases": "وكان علي خيرهما", "over_student_name": "علي بن صالح", "direction": "demoted", "source": "stage2"}
+{"entry": "1256", "critic": "يحيى بن سعيد القطان", "phrases": "الحسن بن عمرو أثبتهما", "over_student_name": "الحسن بن عمرو", "direction": "demoted", "source": "stage2"}
+{"entry": "1309", "critic": "علي بن المديني", "phrases": "هشام الدستوائي، ثم الأوزاعي، وحسين المعلم", "over_student_name": "هشام الدستوائي", "direction": "demoted", "source": "stage2"}
+{"entry": "1415", "critic": "محمد بن عبد الله بن نمير", "phrases": "حفص بن غياث كان أعلم بالحديث من ابن إدريس", "over_student_name": "عبد الله بن إدريس", "direction": "preferred", "source": "stage2"}
+{"entry": "1415", "critic": "أبو حاتم", "phrases": "حفص أتقن وأحفظ من أبي خالد الأحمر", "over_student_name": "أبو خالد الأحمر", "direction": "preferred", "source": "stage2"}
+{"entry": "1415", "critic": "يحيى بن معين", "phrases": "حفص أثبت من عبد الواحد بن زياد، وهو أثبت من عبد الله بن إدريس", "over_student_name": "عبد الواحد بن زياد", "direction": "preferred", "source": "stage2"}
+{"entry": "1438", "critic": "أحمد بن حنبل", "phrases": "الحكم بن عتيبة، ثم منصور", "over_student_name": "منصور", "direction": "preferred", "source": "stage2"}
+{"entry": "1481", "critic": "كيع بن الجراح", "phrases": "حماد بن زيد (أحفظ)", "over_student_name": "حماد بن سلمة", "direction": "preferred", "source": "stage2"}
+{"entry": "1481", "critic": "أحمد بن حنبل", "phrases": "حماد بن زيد أحب إلينا من عبد الوارث، وهو أحب إلي من حماد بن سلمة", "over_student_name": "حماد بن سلمة", "direction": "preferred", "source": "stage2"}
+{"entry": "1481", "critic": "يحيى بن معين", "phrases": "حماد بن زيد أثبت من عبد الوارث، وابن علية، وعبد الوهاب الثقفي، وابن عيينة", "over_student_name": "عبد الوارث", "direction": "preferred", "source": "stage2"}
+{"entry": "1481", "critic": "يحيى بن معين", "phrases": "إذا اختلف إسماعيل بن علية، وحماد بن زيد في أيوب كان القول قول حماد", "over_student_name": "إسماعيل بن علية", "direction": "preferred", "source": "stage2"}
+{"entry": "1481", "critic": "أبو زرعة", "phrases": "حماد بن زيد أثبت من حماد بن سلمة بكثير، وأصح حديثا، وأتقن", "over_student_name": "حماد بن سلمة", "direction": "preferred", "source": "stage2"}
+{"entry": "1481", "critic": "أبو زرعة", "phrases": "يرون أن حماد بن زيد دون شعبة في الحديث", "over_student_name": "شعبة", "direction": "demoted", "source": "stage2"}
+{"entry": "1482", "critic": "أبو حاتم", "phrases": "حماد بن سلمة في ثابت، وعلي بن زيد أحب إلي من همام، وهو أضبط الناس وأعلمهم بحديثهما", "over_student_name": "همام", "direction": "preferred", "source": "stage2"}
+{"entry": "1482", "critic": "أحمد بن حنبل", "phrases": "فيما روى سفيان وشعبة عن حماد فحماد أحب إلي", "over_student_name": "مغيرة", "direction": "preferred", "source": "stage2"}
+{"entry": "1482", "critic": "أحمد بن حنبل", "phrases": "حماد أصح حديثا من أبي معشر", "over_student_name": "أبو معشر", "direction": "preferred", "source": "stage2"}
+{"entry": "1488", "critic": "أبو حاتم", "phrases": "حماد بن مسعدة أحب إلي", "over_student_name": "محاضر", "direction": "preferred", "source": "stage2"}
+{"entry": "1571", "critic": "يحيى بن سعيد القطان", "phrases": "كان حوشب عندي أثبت من جهير", "over_student_name": "جهير بن يزيد", "direction": "preferred", "source": "stage2"}
+{"entry": "1608", "critic": "يحيى بن معين", "phrases": "هو أحب إلي من عبد الله بن محمد بن عقيل", "over_student_name": "عبد الله بن محمد بن عقيل", "direction": "preferred", "source": "stage2"}
+{"entry": "1655", "critic": "يحيى بن معين", "phrases": "داود", "over_student_name": "داود بن أبي هند", "direction": "demoted", "source": "stage2"}
+{"entry": "1660", "critic": "أحمد بن صالح المصري", "phrases": "كأنه أرفع من هؤلاء وأنبل؟ فشد يده، وقال: نعم", "over_student_name": null, "direction": "preferred", "source": "stage2"}
+{"entry": "1660", "critic": "أحمد بن صالح المصري", "phrases": "أنه أنبل من هذين", "over_student_name": "خالد بن يزيد بن أبي مالك", "direction": "preferred", "source": "stage2"}
+{"entry": "1721", "critic": "أحمد بن حنبل", "phrases": "هو أوثق من خالد بن عبد الرحمن السلمي", "over_student_name": "خالد بن عبد الرحمن السلمي", "direction": "preferred", "source": "stage2"}
+{"entry": "1803", "critic": "أبو حاتم", "phrases": "هو أحب إلي من بكير بن عامر، وعيسى بن المسيب", "over_student_name": "بكير بن عامر", "direction": "preferred", "source": "stage2"}
+{"entry": "1826", "critic": "يحيى بن سعيد القطان", "phrases": "هو أحب إلي من مكحول", "over_student_name": "مكحول", "direction": "preferred", "source": "stage2"}
+{"entry": "1849", "critic": "أحمد بن حنبل", "phrases": "كان يفضل على أخيه", "over_student_name": "ربيع بن إبراهيم", "direction": "preferred", "source": "stage2"}
+{"entry": "1864", "critic": "يحيى بن سعيد القطان", "phrases": "مبارك بن فضالة أحب إلي منه", "over_student_name": "مبارك بن فضالة", "direction": "demoted", "source": "stage2"}
+{"entry": "1864", "critic": "أبو حاتم", "phrases": "رجل صالح المبارك بن فضالة أحب إلي منه", "over_student_name": "مبارك بن فضالة", "direction": "demoted", "source": "stage2"}
+{"entry": "1992", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "إسرائيل", "direction": "preferred", "source": "stage2"}
+{"entry": "2003", "critic": "يحيى بن معين", "phrases": null, "over_student_name": "صالح بن أبي الأخضر", "direction": "demoted", "source": "stage2"}
+{"entry": "2003", "critic": "أبو داود", "phrases": null, "over_student_name": "صالح بن أبي الأخضر", "direction": "demoted", "source": "stage2"}
+{"entry": "2010", "critic": "يعقوب بن شيبة", "phrases": null, "over_student_name": "عبد الله بن محمد بن أبي شيبة", "direction": "preferred", "source": "stage2"}
+{"entry": "2102", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "يزيد الرقاشي", "direction": "preferred", "source": "stage2"}
+{"entry": "2155", "critic": "علي بن المديني", "phrases": null, "over_student_name": "خصيف", "direction": "preferred", "source": "stage2"}
+{"entry": "2318", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "الأوزاعي", "direction": "preferred", "source": "stage2"}
+{"entry": "2318", "critic": "دحيم", "phrases": null, "over_student_name": "الأوزاعي", "direction": "preferred", "source": "stage2"}
+{"entry": "2351", "critic": "سفيان بن عيينة", "phrases": null, "over_student_name": "عبد الكريم الجزري", "direction": "demoted", "source": "stage2"}
+{"entry": "2377", "critic": "علي بن المديني", "phrases": null, "over_student_name": "أبيه", "direction": "preferred", "source": "stage2"}
+{"entry": "2405", "critic": "أبو داود", "phrases": null, "over_student_name": "سليمان", "direction": "preferred", "source": "stage2"}
+{"entry": "2406", "critic": "شعبة", "phrases": null, "over_student_name": "شعبة", "direction": "preferred", "source": "stage2"}
+{"entry": "2406", "critic": "يحيى بن سعيد القطان", "phrases": null, "over_student_name": "شعبة", "direction": "preferred", "source": "stage2"}
+{"entry": "2406", "critic": "أبو داود", "phrases": null, "over_student_name": "شعبة", "direction": "preferred", "source": "stage2"}
+{"entry": "2434", "critic": "أبو زرعة", "phrases": null, "over_student_name": "يزيد الرقاشي", "direction": "preferred", "source": "stage2"}
+{"entry": "2495", "critic": "كيع", "phrases": null, "over_student_name": "عبد الله بن بريدة", "direction": "preferred", "source": "stage2"}
+{"entry": "2495", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "عبد الله بن بريدة", "direction": "preferred", "source": "stage2"}
+{"entry": "2495", "critic": "سفيان بن عيينة", "phrases": null, "over_student_name": "عبد الله بن بريدة", "direction": "preferred", "source": "stage2"}
+{"entry": "2530", "critic": "سفيان الثوري", "phrases": null, "over_student_name": "عاصم الأحول", "direction": "demoted", "source": "stage2"}
+{"entry": "2543", "critic": "أبو داود", "phrases": null, "over_student_name": "هشام بن عمار", "direction": "preferred", "source": "stage2"}
+{"entry": "2567", "critic": "علي بن المديني", "phrases": null, "over_student_name": "حماد بن سلمة", "direction": "demoted", "source": "stage2"}
+{"entry": "2570", "critic": "محمد بن عبد الله بن عمار الموصلي", "phrases": null, "over_student_name": "منصور بن المعتمر", "direction": "demoted", "source": "stage2"}
+{"entry": "2579", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "عبد الملك بن عمير", "direction": "preferred", "source": "stage2"}
+{"entry": "2657", "critic": "حماد بن سلمة", "phrases": null, "over_student_name": "حماد بن زيد", "direction": "preferred", "source": "stage2"}
+{"entry": "2747", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "يونس", "direction": "preferred", "source": "stage2"}
+{"entry": "2754", "critic": "أبو حاتم", "phrases": null, "over_student_name": "عبد الله بن عبد الحكم", "direction": "preferred", "source": "stage2"}
+{"entry": "2833", "critic": "يحيى بن معين", "phrases": null, "over_student_name": "مالك بن أنس", "direction": "demoted", "source": "stage2"}
+{"entry": "2881", "critic": "يحيى بن سعيد القطان", "phrases": null, "over_student_name": "زيد بن أسلم", "direction": "preferred", "source": "stage2"}
+{"entry": "3007", "critic": "شعبة", "phrases": "عاصم أحب إلي من قتادة في أبي عثمان النهدي ، لانه أحفظهما", "over_student_name": "قتادة", "direction": "preferred", "source": "stage2"}
+{"entry": "3012", "critic": "سفيان الثوري", "phrases": "كنا نعرف فضل حديث عاصم، على حديث الحارث", "over_student_name": "الحارث", "direction": "preferred", "source": "stage2"}
+{"entry": "3014", "critic": "يحيى بن معين", "phrases": "عاصم وابن عقيل أضعف الأربعة، والعلاء وسهيل حديثهما قريب من السواء، وحديثهم ليس بالحجج", "over_student_name": "سهيل بن أبي صالح", "direction": "demoted", "source": "stage2"}
+{"entry": "3077", "critic": "أحمد بن حنبل", "phrases": "عباد بن راشد: أثبت حديثا من عباد بن ميسرة المنقري", "over_student_name": "عباد بن ميسرة المنقري", "direction": "preferred", "source": "stage2"}
+{"entry": "3145", "critic": "يحيى بن معين", "phrases": "ما يصلح عبد الاعلى إلا خادما لعباس، وهو كيس", "over_student_name": "عبد الأعلى", "direction": "preferred", "source": "stage2"}
+{"entry": "3179", "critic": "أحمد بن حنبل", "phrases": "كانوا لسليمان بن بريدة أحمد منهم لعبد الله بن بريدة", "over_student_name": "سليمان بن بريدة", "direction": "demoted", "source": "stage2"}
+{"entry": "3179", "critic": "كيع", "phrases": "سليمان أصحهما حديثا", "over_student_name": "سليمان بن بريدة", "direction": "demoted", "source": "stage2"}
+{"entry": "3185", "critic": "أحمد بن حنبل", "phrases": "هو عندي فوق هؤلاء كلهم", "over_student_name": "محمد بن بكر", "direction": "preferred", "source": "stage2"}
+{"entry": "3247", "critic": "عثمان بن سعيد الدارمي", "phrases": "الخريبي أعلى", "over_student_name": null, "direction": "preferred", "source": "stage2"}
+{"entry": "3336", "critic": "النسائي", "phrases": "يحيى بن بكير أحب إلينا من أبي صالح", "over_student_name": "يحيى بن بكير", "direction": "demoted", "source": "stage2"}
+{"entry": "3449", "critic": "علي بن المديني", "phrases": "قد كتبت كتب عبد الوارث، عن عبد الصمد وأنا اشتهي أن اكتبها عن أبي معمر", "over_student_name": "عبد الصمد", "direction": "preferred", "source": "stage2"}
+{"entry": "3449", "critic": "أبو داود", "phrases": "أبو معمر أثبت من عبد الصمد مرارا", "over_student_name": "عبد الصمد", "direction": "preferred", "source": "stage2"}
+{"entry": "3499", "critic": "سفيان بن عيينة", "phrases": "لم يكن بمكة أحد أقرأ من حميد بن قيس، وعبد الله بن كثير", "over_student_name": "حميد بن قيس", "direction": "preferred", "source": "stage2"}
+{"entry": "3512", "critic": "أحمد بن حنبل", "phrases": "ابن لهيعة أجود قراءة لكتبه من ابن وهب", "over_student_name": "ابن وهب", "direction": "preferred", "source": "stage2"}
+{"entry": "3524", "critic": "أحمد بن حنبل", "phrases": "أبو بكر أعجب إلينا من عثمان", "over_student_name": "عثمان بن أبي شيبة", "direction": "preferred", "source": "stage2"}
+{"entry": "3543", "critic": "يحيى بن معين", "phrases": "فأيهم أعجب إليك؟ قال: فلان، ثم علي بن زيد، ثم يزيد بن أبي زياد، ثم ابن عقيل", "over_student_name": "يزيد بن أبي زياد", "direction": "demoted", "source": "stage2"}
+{"entry": "3543", "critic": "يحيى بن سعيد القطان", "phrases": "هو عندي نحو ابن عقيل", "over_student_name": "عاصم بن عبيد الله", "direction": "demoted", "source": "stage2"}
+{"entry": "3543", "critic": "يحيى بن معين", "phrases": "ما أحب واحدا منهما", "over_student_name": "عاصم بن عبيد الله", "direction": "demoted", "source": "stage2"}
+{"entry": "3545", "critic": "أحمد بن حنبل", "phrases": "أحمد بن يونس رجل صالح، والنفيلي صاحب حديث", "over_student_name": "أحمد بن يونس", "direction": "preferred", "source": "stage2"}
+{"entry": "3571", "critic": "أبو حاتم", "phrases": "القعنبي أحب إلي، لم أر أخشع منه", "over_student_name": "إسماعيل بن أبي أويس", "direction": "preferred", "source": "stage2"}
+{"entry": "3701", "critic": "أبو حاتم", "phrases": "هذا أستر", "over_student_name": "عبد الحكم القسملي", "direction": "preferred", "source": "stage2"}
+{"entry": "3701", "critic": "أبو حاتم", "phrases": "هذا أستر", "over_student_name": "عبد الحكم القسملي", "direction": "preferred", "source": "stage2"}
+{"entry": "3708", "critic": "دحيم", "phrases": "ابن أبي العشرين أحب إلي", "over_student_name": "الوليد بن مزيد", "direction": "preferred", "source": "stage2"}
+{"entry": "3744", "critic": "يحيى بن معين", "phrases": "أبو شهاب أحب إلي من أبي بكر في كل شئ", "over_student_name": "أبو بكر بن عياش", "direction": "preferred", "source": "stage2"}
+{"entry": "3796", "critic": "يحيى بن سعيد القطان", "phrases": "محمد بن عمرو أحب إلي من ابن حرملة، وكان ابن حرملة يلقن، ولو شئت أن ألقنه أشياء لفعلت", "over_student_name": "محمد بن عمرو", "direction": "demoted", "source": "stage2"}
+{"entry": "3796", "critic": "يحيى بن سعيد القطان", "phrases": "ليس هو عندي مثل يحيى بن سعيد الأنصاري", "over_student_name": "يحيى بن سعيد الأنصاري", "direction": "demoted", "source": "stage2"}
+{"entry": "3813", "critic": "أبو زرعة الرازي", "phrases": "عبد الرحمن أشبه، وحارثة واهي، وعبد الرحمن أيضا يرفع أشياء لا يعرفها غيره", "over_student_name": "حارثة بن أبي الرجال", "direction": "preferred", "source": "stage2"}
+{"entry": "3815", "critic": "يحيى بن معين", "phrases": "ابن أبي الزناد دون الدراوردي، لا يحتج بحديثه", "over_student_name": "الدراوردي", "direction": "demoted", "source": "stage2"}
+{"entry": "3820", "critic": "أحمد بن حنبل", "phrases": "عبد الله بن زيد بن أسلم، أثبت من عبد الرحمن... كذا ليس مثله. وضعف أمره قليلا", "over_student_name": "عبد الله بن زيد بن أسلم", "direction": "demoted", "source": "stage2"}
+{"entry": "3969", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "يحيى بن سعيد", "direction": "demoted", "source": "stage2"}
+{"entry": "3969", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "وكيع", "direction": "preferred", "source": "stage2"}
+{"entry": "3969", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "وكيع", "direction": "preferred", "source": "stage2"}
+{"entry": "3969", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "وكيع", "direction": "preferred", "source": "stage2"}
+{"entry": "3969", "critic": "علي بن المديني", "phrases": null, "over_student_name": "يحيى بن سعيد", "direction": "preferred", "source": "stage2"}
+{"entry": "3969", "critic": "علي بن المديني", "phrases": null, "over_student_name": "يحيى بن سعيد", "direction": "preferred", "source": "stage2"}
+{"entry": "3408", "critic": "أبو داود", "phrases": "رجل صالح أثبت من أبيه", "over_student_name": "أبيه", "direction": "preferred", "source": "stage2"}
+{"entry": "3415", "critic": "يحيى بن معين", "phrases": null, "over_student_name": "يحيى بن سعيد وعبد الرحمن بن مهدي ووكيع وابن المبارك وأبو نعيم", "direction": "demoted", "source": "stage2"}
+{"entry": "3415", "critic": "يحيى بن معين", "phrases": null, "over_student_name": "هشام بن يوسف", "direction": "preferred", "source": "stage2"}
+{"entry": "3438", "critic": "أبو زرعة", "phrases": null, "over_student_name": "الدراوردي", "direction": "demoted", "source": "stage2"}
+{"entry": "3438", "critic": "أبو حاتم", "phrases": null, "over_student_name": "الدراوردي", "direction": "demoted", "source": "stage2"}
+{"entry": "3453", "critic": "شعبة", "phrases": null, "over_student_name": "قتادة", "direction": "preferred", "source": "stage2"}
+{"entry": "3470", "critic": "يحيى بن معين", "phrases": null, "over_student_name": "فليح بن سليمان", "direction": "preferred", "source": "stage2"}
+{"entry": "3537", "critic": "يحيى بن سعيد القطان", "phrases": null, "over_student_name": "مالك بن أنس", "direction": "preferred", "source": "stage2"}
+{"entry": "3537", "critic": "يحيى بن سعيد القطان", "phrases": null, "over_student_name": "سفيان", "direction": "preferred", "source": "stage2"}
+{"entry": "3546", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "سماك بن حرب", "direction": "demoted", "source": "stage2"}
+{"entry": "3585", "critic": "يحيى بن معين", "phrases": null, "over_student_name": "أبو معاوية الضرير", "direction": "demoted", "source": "stage2"}
+{"entry": "3593", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "أبو داود", "direction": "demoted", "source": "stage2"}
+{"entry": "3595", "critic": "يحيى بن معين", "phrases": null, "over_student_name": "الثقفي", "direction": "preferred", "source": "stage2"}
+{"entry": "3604", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "عبد الوهاب الخفاف", "direction": "preferred", "source": "stage2"}
+{"entry": "3604", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "عبد الأعلى الشامي", "direction": "preferred", "source": "stage2"}
+{"entry": "3605", "critic": "أبو زرعة", "phrases": null, "over_student_name": "علي بن عاصم", "direction": "preferred", "source": "stage2"}
+{"entry": "3668", "critic": "يحيى بن سعيد القطان", "phrases": null, "over_student_name": "مالك بن أنس", "direction": "preferred", "source": "stage2"}
+{"entry": "3668", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "مالك بن أنس", "direction": "preferred", "source": "stage2"}
+{"entry": "3668", "critic": "يحيى بن معين", "phrases": null, "over_student_name": "الزهري", "direction": "preferred", "source": "stage2"}
+{"entry": "3668", "critic": "صالح بن محمد الأسدي", "phrases": null, "over_student_name": "الزهراني (أبو الربيع)", "direction": "preferred", "source": "stage2"}
+{"entry": "3752", "critic": "أحمد بن حنبل", "phrases": "عبيدة أحب إلي وأصلح حديثا منه", "over_student_name": "البكائي", "direction": "preferred", "source": "stage2"}
+{"entry": "3827", "critic": "يحيى بن معين", "phrases": "أحاديثه أصح من أحاديث عبيد الله بن زحر", "over_student_name": "عبيد الله بن زحر", "direction": "preferred", "source": "stage2"}
+{"entry": "3828", "critic": "عبد الرحمن بن مهدي", "phrases": "وكان منصور أثبت أهل الكوفة", "over_student_name": "منصور", "direction": "demoted", "source": "stage2"}
+{"entry": "3828", "critic": "علي بن المديني", "phrases": "أصحاب الشعبي: أبو حصين، ثم إسماعيل", "over_student_name": "إسماعيل", "direction": "preferred", "source": "stage2"}
+{"entry": "3845", "critic": "يحيى بن معين", "phrases": "وهو أصلح حديثا من عثمان بن عطاء الخراساني", "over_student_name": "يعقوب بن عطاء", "direction": "demoted", "source": "stage2"}
+{"entry": "3932", "critic": "يحيى بن سعيد القطان", "phrases": "مرسلات مجاهد أحب إلي من مرسلات عطاء بكثير", "over_student_name": "مجاهد", "direction": "demoted", "source": "stage2"}
+{"entry": "3932", "critic": "عبد الرحمن بن مهدي", "phrases": "ليث أحسنهم حالا عندي", "over_student_name": "ليث بن أبي سليم", "direction": "demoted", "source": "stage2"}
+{"entry": "3966", "critic": "ابن عمار", "phrases": "كان عفيف أحفظ من المعافى بن عمران", "over_student_name": "المعافى بن عمران", "direction": "preferred", "source": "stage2"}
+{"entry": "3979", "critic": "أحمد بن حنبل", "phrases": "البراء بن عبد الله الغنوي أحب إلي منه", "over_student_name": "البراء بن عبد الله الغنوي", "direction": "demoted", "source": "stage2"}
+{"entry": "4001", "critic": "يحيى بن معين", "phrases": "أثبت من روى عن الزهري: مالك بن أنس، ثم معمر، ثم عقيل", "over_student_name": "معمر", "direction": "demoted", "source": "stage2"}
+{"entry": "4031", "critic": "يحيى بن معين", "phrases": "علي بن ثابت أثبت هؤلاء وأكيس", "over_student_name": "عثمان بن عمر وأبو عاصم", "direction": "preferred", "source": "stage2"}
+{"entry": "4033", "critic": "أبو داود", "phrases": "عمرو أعلى عندنا، علي بن الجعد وسم بميسم سوء", "over_student_name": "عمرو بن مرزوق", "direction": "demoted", "source": "stage2"}
+{"entry": "4042", "critic": "أبو داود", "phrases": "من أصحاب ابن المبارك أثبت أصحاب ابن المبارك، وبعده سليمان، وبعده علي بن الحسن بن شقيق", "over_student_name": "سفيان بن زياد وسليمان", "direction": "demoted", "source": "stage2"}
+{"entry": "4042", "critic": "أبو حاتم", "phrases": "هو أحب إلي من علي بن الحسين بن واقد", "over_student_name": "علي بن الحسين بن واقد", "direction": "preferred", "source": "stage2"}
+{"entry": "4053", "critic": "أحمد بن حنبل", "phrases": "علي بن حفص أحب إلي من شبابة", "over_student_name": "شبابة", "direction": "preferred", "source": "stage2"}
+{"entry": "4069", "critic": "أحمد بن حنبل", "phrases": "علي بن زيد أحب إلي من ابن عقيل، ومن عاصم بن عبيد الله", "over_student_name": "ابن عقيل، وعاصم بن عبيد الله", "direction": "preferred", "source": "stage2"}
+{"entry": "4110", "critic": "أبو داود", "phrases": "علي بن علي الرفاعي. وجعل يثني على علي بن علي الرفاعي", "over_student_name": "سليمان بن سليمان", "direction": "preferred", "source": "stage2"}
+{"entry": "4115", "critic": "أحمد بن حنبل", "phrases": "علي بن عياش أثبت من عصام بن خالد", "over_student_name": "عصام بن خالد", "direction": "preferred", "source": "stage2"}
+{"entry": "4124", "critic": "يعقوب بن شيبة السدوسي", "phrases": "علي والأوزاعي ثقتان، والأوزاعي أثبتهما", "over_student_name": "الأوزاعي", "direction": "demoted", "source": "stage2"}
+{"entry": "4124", "critic": "علي بن المديني", "phrases": "علي بن المبارك أحب إلي من أبان", "over_student_name": "أبان", "direction": "preferred", "source": "stage2"}
+{"entry": "4137", "critic": "يحيى بن معين", "phrases": "علي بن مسهر أحب إلي", "over_student_name": "أبو خالد الأحمر", "direction": "preferred", "source": "stage2"}
+{"entry": "4170", "critic": "أبو زرعة", "phrases": "ليس بالقوي، وهو أحسن حالا من عمار ابن سيف", "over_student_name": "عمار بن سيف", "direction": "preferred", "source": "stage2"}
+{"entry": "4177", "critic": "أبو حاتم", "phrases": "ضعيف، أضعف من بشر بن حرب", "over_student_name": "بشر بن حرب", "direction": "demoted", "source": "stage2"}
+{"entry": "4196", "critic": "سفيان بن عيينة", "phrases": "وكانوا يقولون هما أفضل من عميهما", "over_student_name": "ابن شبرمة", "direction": "preferred", "source": "stage2"}
+{"entry": "4234", "critic": "أبو داود", "phrases": "زكريا أعلى من أخيه", "over_student_name": "زكريا", "direction": "demoted", "source": "stage2"}
+{"entry": "4294", "critic": "يحيى بن سعيد القطان", "phrases": null, "over_student_name": "المختار بن عمرو", "direction": "preferred", "source": "stage2"}
+{"entry": "4296", "critic": "أبو داود", "phrases": "من الثقات، وأبوه أشهر منه وأوثق", "over_student_name": "أبوه", "direction": "demoted", "source": "stage2"}
+{"entry": "4303", "critic": "سفيان الثوري", "phrases": "لم يكن في آل ابن عمر أفضل من عمر بن محمد بن زيد العسقلاني", "over_student_name": "آل ابن عمر", "direction": "preferred", "source": "stage2"}
+{"entry": "4341", "critic": "أحمد بن حنبل", "phrases": "ليس فيهم يعني أهل مصر أصح حديثا من الليث، وعمرو بن الحارث يقاربه", "over_student_name": "الليث بن سعد", "direction": "demoted", "source": "stage2"}
+{"entry": "4385", "critic": "أبو حاتم", "phrases": "عمرو أحب إلي", "over_student_name": "بهز بن حكيم", "direction": "preferred", "source": "stage2"}
+{"entry": "4406", "critic": "أبو داود", "phrases": "أبو حنيفة خير من ألف مثل عمرو بن عبيد", "over_student_name": "أبو حنيفة", "direction": "demoted", "source": "stage2"}
+{"entry": "4406", "critic": "يحيى بن سعيد القطان", "phrases": "قلت ليحيى بن سعيد: عمرو أحب إليك أم أشعث؟ قال: عمرو", "over_student_name": "أشعث", "direction": "preferred", "source": "stage2"}
+{"entry": "4410", "critic": "يحيى بن سعيد القطان", "phrases": "عمرو بن عثمان أحب إلي", "over_student_name": "طلحة بن يحيى", "direction": "preferred", "source": "stage2"}
+{"entry": "4410", "critic": "أحمد بن حنبل", "phrases": "عمرو بن عثمان أحب إلي من طلحة بن يحيى", "over_student_name": "طلحة بن يحيى", "direction": "preferred", "source": "stage2"}
+{"entry": "4445", "critic": "علي بن المديني", "phrases": "اختلف إلى مسلم بن إبراهيم ودع عمرو بن مرزوق", "over_student_name": "مسلم بن إبراهيم", "direction": "demoted", "source": "stage2"}
+{"entry": "4451", "critic": "يحيى بن معين", "phrases": "هشام بن حجير أحب إلي منه", "over_student_name": "هشام بن حجير", "direction": "demoted", "source": "stage2"}
+{"entry": "4577", "critic": "أحمد بن حنبل", "phrases": "العلاء بن عبد الرحمن عندي فوق سهيل، وفوق محمد بن عمرو", "over_student_name": "سهيل بن أبي صالح، ومحمد بن عمرو", "direction": "preferred", "source": "stage2"}
+{"entry": "4666", "critic": "أبو داود", "phrases": "عيسى أعجب إلي من شبل", "over_student_name": "شبل", "direction": "preferred", "source": "stage2"}
+{"entry": "4732", "critic": "أحمد بن حنبل", "phrases": "أبا نعيم أثبت من وكيع", "over_student_name": "وكيع", "direction": "preferred", "source": "stage2"}
+{"entry": "4732", "critic": "أحمد بن حنبل", "phrases": "أبو نعيم أقل خطأ من وكيع", "over_student_name": "وكيع", "direction": "preferred", "source": "stage2"}
+{"entry": "4732", "critic": "أبو زرعة", "phrases": "أبو نعيم أتقن الرجلين", "over_student_name": "قبيصة", "direction": "preferred", "source": "stage2"}
+{"entry": "4812", "critic": "أبو زرعة", "phrases": "القاسم بن الفضل أحفظ من أبي هلال الراسبي", "over_student_name": "أبو هلال الراسبي", "direction": "preferred", "source": "stage2"}
+{"entry": "4843", "critic": "أحمد بن حنبل", "phrases": "فكأنه لم يعبأ به", "over_student_name": "عبد الرحمن بن مهدي وأبو نعيم", "direction": "demoted", "source": "stage2"}
+{"entry": "4843", "critic": "أحمد بن حنبل", "phrases": "قبيصة أثبت منه جدا", "over_student_name": "أبو حذيفة", "direction": "preferred", "source": "stage2"}
+{"entry": "4843", "critic": "أبو زرعة", "phrases": "كان قبيصة أفضل الرجلين، وأبو نعيم أتقن الرجلين", "over_student_name": "أبو نعيم", "direction": "preferred", "source": "stage2"}
+{"entry": "4843", "critic": "أبو داود", "phrases": "قبيصة أسلم من عبيد الله", "over_student_name": "عبيد الله بن موسى", "direction": "preferred", "source": "stage2"}
+{"entry": "4848", "critic": "عبد الرحمن بن مهدي", "phrases": "قتادة أحفظ من خمسين مثل حميد", "over_student_name": "حميد الطويل", "direction": "preferred", "source": "stage2"}
+{"entry": "4848", "critic": "أبو زرعة", "phrases": "قتادة من أعلم أصحاب الحسن، ثم يونس بن عبيد", "over_student_name": "يونس بن عبيد", "direction": "preferred", "source": "stage2"}
+{"entry": "4870", "critic": "أبو حاتم", "phrases": "قرة أحب إلي من جرير بن حازم، ومن أبي خلدة، وقرة بن خالد ثبت عندي", "over_student_name": "جرير بن حازم", "direction": "preferred", "source": "stage2"}
+{"entry": "4888", "critic": "يحيى بن سعيد القطان", "phrases": "قعقاع أحب إلي", "over_student_name": "القعقاع بن حكيم", "direction": "demoted", "source": "stage2"}
+{"entry": "4921", "critic": "يحيى بن سعيد القطان", "phrases": "قيس بن مسلم أثبت من أبي قيس", "over_student_name": "أبو قيس", "direction": "preferred", "source": "stage2"}
+{"entry": "5016", "critic": "يحيى بن معين", "phrases": "ليث بن أبي سليم أضعف من يزيد بن أبي زياد، وعطاء بن السائب؟ قال: نعم", "over_student_name": "يزيد بن أبي زياد وعطاء بن السائب", "direction": "demoted", "source": "stage2"}
+{"entry": "5016", "critic": "يحيى بن معين", "phrases": "ليث أضعف من يزيد بن أبي زياد، ويزيد فوقه في الحديث", "over_student_name": "يزيد بن أبي زياد", "direction": "demoted", "source": "stage2"}
+{"entry": "5016", "critic": "يحيى بن سعيد القطان", "phrases": "مجالد أحب إلي من ليث، وحجاج بن أرطاة", "over_student_name": "مجالد", "direction": "demoted", "source": "stage2"}
+{"entry": "5016", "critic": "أحمد بن حنبل", "phrases": "ليث عن طاووسن أحب إلي من سلمة بن وهرام، عن طاووس", "over_student_name": "سلمة بن وهرام", "direction": "preferred", "source": "stage2"}
+{"entry": "5056", "critic": "أحمد بن حنبل", "phrases": "أيما أحب إليك موسى بن عبيدة أو محمد بن إسحاق؟ فقال: محمد ابن إسحاق", "over_student_name": "موسى بن عبيدة", "direction": "preferred", "source": "stage2"}
+{"entry": "5086", "critic": "أبو داود", "phrases": "وهو أثبت من بندار", "over_student_name": "أبو موسى محمد بن المثنى", "direction": "demoted", "source": "stage2"}
+{"entry": "5120", "critic": "علي بن المديني", "phrases": "هو أحب إلي من عبد الرحمن في شعبة", "over_student_name": "عبد الرحمن بن مهدي", "direction": "preferred", "source": "stage2"}
+{"entry": "5120", "critic": "عبد الرحمن بن مهدي", "phrases": "غندر في شعبة أثبت مني", "over_student_name": "عبد الرحمن بن مهدي", "direction": "preferred", "source": "stage2"}
+{"entry": "5172", "critic": "أحمد بن حنبل", "phrases": "أبو معاوية أحب إلينا", "over_student_name": "جرير بن عبد الحميد", "direction": "preferred", "source": "stage2"}
+{"entry": "5172", "critic": "يحيى بن معين", "phrases": "أبو معاوية أثبت من جرير في الأعمش", "over_student_name": "جرير بن عبد الحميد", "direction": "preferred", "source": "stage2"}
+{"entry": "5172", "critic": "يحيى بن معين", "phrases": "بعد سفيان وشعبة: أبو معاوية الضرير", "over_student_name": "سفيان الثوري", "direction": "demoted", "source": "stage2"}
+{"entry": "5209", "critic": "أحمد بن حنبل", "phrases": null, "over_student_name": "محمد بن يحيى", "direction": "demoted", "source": "stage2"}
+{"entry": "5290", "critic": "أبو حاتم", "phrases": "محمد بن شعيب أثبت من محمد بن حمير ومن بقية ومن محمد بن حرب الأبرش", "over_student_name": "محمد بن حمير", "direction": "preferred", "source": "stage2"}
+{"entry": "5375", "critic": "يحيى بن معين", "phrases": "ابن أخي الزهري أحب إلي من محمد بن إسحاق في الزهري", "over_student_name": "محمد بن إسحاق", "direction": "preferred", "source": "stage2"}
+{"entry": "5379", "critic": "أبو داود", "phrases": "محمد بن عبد الله بن نمير أثبت من أبيه", "over_student_name": "أبيه (عبد الله بن نمير)", "direction": "preferred", "source": "stage2"}
+{"entry": "5408", "critic": "أحمد بن حنبل", "phrases": "ابن أبي ذئب في هذا أكبر من مالك، وابن أبي ذئب أصلح في بدنه وأورع ورعا ، وأقوم بالحق من مالك عند السلاطين", "over_student_name": "مالك", "direction": "preferred", "source": "stage2"}
+{"entry": "5488", "critic": "يحيى بن معين", "phrases": "بلغني أن هذا الرجل نظير المعافى أو أفضل منه", "over_student_name": "المعافى", "direction": "preferred", "source": "stage2"}
+{"entry": "5501", "critic": "علي بن المديني", "phrases": "الهيثم بن عدي أوثق عندي من الواقدي، ولا ارضاه في الحديث ولا في الأنساب ولا في شئ", "over_student_name": "الهيثم بن عدي", "direction": "demoted", "source": "stage2"}
+{"entry": "5512", "critic": "يحيى بن سعيد القطان", "phrases": "محمد بن عمرو أعلى منه", "over_student_name": "سهيل بن أبي صالح", "direction": "preferred", "source": "stage2"}
+{"entry": "5512", "critic": "يحيى بن سعيد القطان", "phrases": "محمد بن عمرو أحب إلي من ابن أبي حرملة", "over_student_name": "ابن أبي حرملة", "direction": "preferred", "source": "stage2"}
+{"entry": "5533", "critic": "أبو حاتم", "phrases": "محمد أحب إلي، وكان إسحاق أجل، ومحمد أتقن", "over_student_name": "إسحاق", "direction": "preferred", "source": "stage2"}
+{"entry": "5582", "critic": "يحيى بن معين", "phrases": "كان محمد بن محبوب أكيس في الحديث من مسدد، ومسدد كان خيرا منه", "over_student_name": "مسدد", "direction": "preferred", "source": "stage2"}
+{"entry": "5602", "critic": "يحيى بن معين", "phrases": "أبو الزبير أحب إلي من أبي سفيان", "over_student_name": "أبي سفيان", "direction": "preferred", "source": "stage2"}
+{"entry": "5651", "critic": "أحمد بن حنبل", "phrases": "ما بحديثه عندي بأس، هو أحب إلي حديثا من حسين بن واقد", "over_student_name": "حسين بن واقد", "direction": "preferred", "source": "stage2"}
+{"entry": "5673", "critic": "يحيى بن معين", "phrases": "والزبيدي أثبت من سفيان بن عيينة", "over_student_name": "سفيان بن عيينة", "direction": "preferred", "source": "stage2"}
+{"entry": "5685", "critic": "أحمد بن حنبل", "phrases": "محمد بن يحيى أحفظ، ومحمد بن رافع أورع", "over_student_name": "محمد بن رافع", "direction": "preferred", "source": "stage2"}
+{"entry": "5715", "critic": "يحيى بن سعيد القطان", "phrases": "محمد بن يوسف أثبت من عبد الرحمن بن حميد", "over_student_name": "عبد الرحمن بن حميد", "direction": "preferred", "source": "stage2"}
+{"entry": "5765", "critic": "شعبة", "phrases": "مبارك أحب إلي منه", "over_student_name": "الربيع بن صبيح", "direction": "preferred", "source": "stage2"}
+{"entry": "5765", "critic": "أبو حاتم", "phrases": "هو أحب إلي من الربيع بن صبيح", "over_student_name": "الربيع بن صبيح", "direction": "preferred", "source": "stage2"}
+{"entry": "5771", "critic": "أبو حاتم", "phrases": "أوثق من أبي غفار", "over_student_name": "أبي غفار", "direction": "preferred", "source": "stage2"}
+{"entry": "5783", "critic": "يحيى بن سعيد", "phrases": "مرسلات مجاهد أحب إلي من مرسلات عطاء بكثير", "over_student_name": "عطاء", "direction": "preferred", "source": "stage2"}
+{"entry": "5783", "critic": "أبو داود", "phrases": "مراسيل مجاهد، عطاء كان يحمل عن كل ضرب", "over_student_name": "عطاء", "direction": "preferred", "source": "stage2"}
+{"entry": "5916", "critic": "أبو داود", "phrases": "وهو أحب إلينا من ابن كنيز كان ابن كنيز لا يحفظ", "over_student_name": "ابن كنيز", "direction": "preferred", "source": "stage2"}
+{"entry": "5938", "critic": "أحمد بن حنبل", "phrases": "هو دون ثوير، وليث بن أبي سليم، ويزيد بن أبي زياد، وكان يضعف", "over_student_name": "ثوير، وليث بن أبي سليم، ويزيد بن أبي زياد", "direction": "demoted", "source": "stage2"}
+{"entry": "5976", "critic": "يحيى بن معين", "phrases": "المشتمعل بن ملحان صالح إلا أن ابن إياس أوثق منه كثيرا", "over_student_name": "ابن إياس", "direction": "demoted", "source": "stage2"}
+{"entry": "6000", "critic": "أحمد بن حنبل", "phrases": "ليس عندي فيهم مثل إسماعيل، يعني ابن أبي خالد - قلت: ثم من؟ قال: مطرف", "over_student_name": "إسماعيل بن أبي خالد", "direction": "demoted", "source": "stage2"}
+{"entry": "6017", "critic": "أحمد بن حنبل", "phrases": "وكان أبو كامل أتقن للحديث منهم", "over_student_name": "أبو سلمة الخزاعي، والهيثم بن جميل", "direction": "preferred", "source": "stage2"}
+{"entry": "6043", "critic": "دحيم", "phrases": "معانا أرفعهما وأرجحهما", "over_student_name": "عثمان بن أبي العاتكة", "direction": "preferred", "source": "stage2"}
+{"entry": "6057", "critic": "أحمد بن حنبل", "phrases": "هؤلاء متقاربون في حديث يحيى، وهشام - يعنى الدستوائي - فوق هؤلاء", "over_student_name": "هشام الدستوائي", "direction": "demoted", "source": "stage2"}
+{"entry": "6064", "critic": "أحمد بن حنبل", "phrases": "معاوية كان أنفذ في الحديث منه", "over_student_name": "خلف بن تميم", "direction": "preferred", "source": "stage2"}
+{"entry": "6069", "critic": "يحيى بن معين", "phrases": "معاوية بن يحيى الأطرابلسي أقوى من معاوية بن يحيى الصدفي", "over_student_name": "معاوية بن يحيى الصدفي", "direction": "preferred", "source": "stage2"}
+{"entry": "6069", "critic": "أبو حاتم", "phrases": "الأطرابلسي أحب إلي", "over_student_name": "معاوية بن يحيى الصدفي", "direction": "preferred", "source": "stage2"}
+{"entry": "6101", "critic": "يحيى بن معين", "phrases": "معلى أثبت منه وخير منه", "over_student_name": "إسحاق بن الطباع", "direction": "preferred", "source": "stage2"}
+{"entry": "6136", "critic": "أبو زرعة", "phrases": "هو أحب إلي من عبد الرحمن ابن أبي الزناد", "over_student_name": "عبد الرحمن بن أبي الزناد", "direction": "preferred", "source": "stage2"}
+{"entry": "6143", "critic": "شعبة", "phrases": "كان مغيرة أحفظ من الحكم", "over_student_name": "الحكم بن عتيبة", "direction": "preferred", "source": "stage2"}
+{"entry": "6143", "critic": "يحيى بن معين", "phrases": "ما زال مغيرة أحفظ من حماد بن أبي سليمان", "over_student_name": "حماد بن أبي سليمان", "direction": "preferred", "source": "stage2"}
+{"entry": "6166", "critic": "أحمد بن حنبل", "phrases": "مقسم دون هؤلاء", "over_student_name": "مجاهد، وطاووس، وعطاء بن أبي رباح، وجابر بن زيد، وعكرمة، وسعيد بن جبير", "direction": "demoted", "source": "stage2"}
+{"entry": "6183", "critic": "أبو حاتم", "phrases": "أبو نضرة أحب إلي", "over_student_name": "عطية العوفي", "direction": "preferred", "source": "stage2"}
+{"entry": "6200", "critic": "يحيى بن سعيد القطان", "phrases": "منصور أثبت؛ ما أحد أثبت عن مجاهد وإبراهيم من منصور", "over_student_name": "ابن أبي نجيح", "direction": "preferred", "source": "stage2"}
+{"entry": "6200", "critic": "أحمد بن حنبل", "phrases": "منصور أثبت من إسماعيل بن أبي خالد", "over_student_name": "إسماعيل بن أبي خالد", "direction": "preferred", "source": "stage2"}
+{"entry": "6200", "critic": "يحيى بن معين", "phrases": "منصور أحب إلي من حبيب بن أبي ثابت، ومن عمرو بن مرة، ومن قتادة", "over_student_name": "حبيب بن أبي ثابت", "direction": "preferred", "source": "stage2"}
+{"entry": "6200", "critic": "يحيى بن معين", "phrases": "منصور خير منه ومن أبيه؛ منصور", "over_student_name": "أبو معشر الحنفي", "direction": "preferred", "source": "stage2"}
+{"entry": "6200", "critic": "أبو حاتم", "phrases": "منصور أتقن لا يخلط ولا يدلس", "over_student_name": "الأعمش", "direction": "preferred", "source": "stage2"}
+{"entry": "6234", "critic": "يحيى بن معين", "phrases": "أبو سلمة أتقنهما", "over_student_name": "الحجاج بن المنهال", "direction": "preferred", "source": "stage2"}
+{"entry": "6280", "critic": "يحيى بن سعيد القطان", "phrases": "أحدث عن شريك أعجب إلي منه", "over_student_name": "شريك", "direction": "demoted", "source": "stage2"}
+{"entry": "6281", "critic": "يحيى بن معين", "phrases": "ليس موسى بن عقبة في نافع مثل مالك، وعبيد الله بن عمر", "over_student_name": "مالك", "direction": "demoted", "source": "stage2"}
+{"entry": "6299", "critic": "أحمد بن حنبل", "phrases": "قبيصة أثبت منه حديثا في حديث سفيان؛ أبو حذيفة شبه لا شيء", "over_student_name": "قبيصة", "direction": "demoted", "source": "stage2"}
+{"entry": "6373", "critic": "النسائي", "phrases": "أثبت أصحاب نافع: مالك بن أنس، ثم أيوب، ثم عبيد الله بن عمر", "over_student_name": "أيوب السختياني", "direction": "preferred", "source": "stage2"}
+{"entry": "6373", "critic": "النسائي", "phrases": "سالم أجل من نافع، وأحاديث نافع الثلاثة أولى بالصواب", "over_student_name": "سالم بن عبد الله بن عمر", "direction": "demoted", "source": "stage2"}
+{"entry": "6450", "critic": "يحيى بن معين", "phrases": "كان نعيم أثبتهما وأكبرهما", "over_student_name": "عبد الملك بن حكيم", "direction": "preferred", "source": "stage2"}
+{"entry": "6492", "critic": "يحيى بن سعيد القطان", "phrases": "هو فوق عمر بن الوليد الشني", "over_student_name": "عمر بن الوليد الشني", "direction": "preferred", "source": "stage2"}
+{"entry": "6540", "critic": "أحمد بن حنبل", "phrases": "أبو النضر أثبت من شاذان", "over_student_name": "شاذان", "direction": "preferred", "source": "stage2"}
+{"entry": "6552", "critic": "أحمد بن حنبل", "phrases": "هبيرة بن يريم أحب إلينا من الحارث", "over_student_name": "الحارث الأعور", "direction": "preferred", "source": "stage2"}
+{"entry": "6572", "critic": "يحيى بن سعيد القطان", "phrases": "هشام بن حسان في ابن سيرين أحب إلي من عاصم الاحوال ، وخالد الحذاء في ابن سيرين", "over_student_name": "عاصم الاحوال", "direction": "preferred", "source": "stage2"}
+{"entry": "6582", "critic": "شعبة", "phrases": "كان هشام الدستوائي أحفظ مني عن قتادة", "over_student_name": "شعبة", "direction": "preferred", "source": "stage2"}
+{"entry": "6582", "critic": "شعبة", "phrases": "هشام الدستوائي أعلم بحديث قتادة مني، وأكثر مجالسة له مني", "over_student_name": "شعبة", "direction": "preferred", "source": "stage2"}
+{"entry": "6584", "critic": "أحمد بن حنبل", "phrases": "أبو الوليد أحب إليك في شعبة أو أبو النضر؟ قال: إن كان أبو الوليد يكتب عند شعبة فأبو الوليد", "over_student_name": "أبو النضر", "direction": "preferred", "source": "stage2"}
+{"entry": "6586", "critic": "يحيى بن معين", "phrases": "هشام بن عمار أحب إلي من ابن أبي مالك", "over_student_name": "ابن أبي مالك", "direction": "preferred", "source": "stage2"}
+{"entry": "6592", "critic": "أبو زرعة", "phrases": "كان هشام أصحهم كتابا من اليمانيين", "over_student_name": "محمد بن ثور", "direction": "preferred", "source": "stage2"}
+{"entry": "6595", "critic": "عبد الرحمن بن مهدي", "phrases": "كان هشيم أحفظ للحديث من سفيان الثوري", "over_student_name": "سفيان الثوري", "direction": "preferred", "source": "stage2"}
+{"entry": "6595", "critic": "يحيى بن سعيد القطان", "phrases": "هشيم في حصين أثبت من سفيان، وشعبة", "over_student_name": "سفيان", "direction": "preferred", "source": "stage2"}
+{"entry": "6595", "critic": "عبد الرحمن بن مهدي", "phrases": "هشيم أثبت فيه", "over_student_name": "الثوري", "direction": "preferred", "source": "stage2"}
+{"entry": "6595", "critic": "عبد الرحمن بن مهدي", "phrases": "حفظ هشيم عندي أثبت من حفظ أبي عوانة، وكتاب أبي عوانة أثبت عندي من حفظ هشيم", "over_student_name": "أبي عوانة", "direction": "preferred", "source": "stage2"}
+{"entry": "6595", "critic": "محمد بن عبد الله بن عمار الموصلي", "phrases": "إذا اختلف أبو عوانة وهشيم فالقول قول هشيم، لم يعد عليه خطأ", "over_student_name": "أبو عوانة", "direction": "preferred", "source": "stage2"}
+{"entry": "6595", "critic": "أبو حاتم", "phrases": "هشيم أحفظهما", "over_student_name": "يزيد بن هارون", "direction": "preferred", "source": "stage2"}
+{"entry": "6602", "critic": "يحيى بن معين", "phrases": "وكان همام أفضل عندنا من أبان بن يزيد", "over_student_name": "أبان بن يزيد", "direction": "preferred", "source": "stage2"}
+{"entry": "6602", "critic": "يحيى بن معين", "phrases": "همام في قتادة أحب إلي من أبي عوانة", "over_student_name": "أبو عوانة", "direction": "preferred", "source": "stage2"}
+{"entry": "6602", "critic": "يحيى بن معين", "phrases": "همام أحب إلي من أبي عوانة", "over_student_name": "أبو عوانة", "direction": "preferred", "source": "stage2"}
+{"entry": "6641", "critic": "أحمد بن حنبل", "phrases": "وكان الهيثم أحفظ الثلاثة، وكان أبو كامل أتقن للحديث منه", "over_student_name": "أبو كامل", "direction": "preferred", "source": "stage2"}
+{"entry": "6687", "critic": "أحمد بن حنبل", "phrases": "إذا حدث أبو عوانة من كتابه فهو أثبت، وإذا حدث من غير كتابه ربما وهم", "over_student_name": "شريك", "direction": "preferred", "source": "stage2"}
+{"entry": "6695", "critic": "حماد بن زيد", "phrases": "لو شئت قلت: هذا أرجح من سفيان", "over_student_name": "سفيان", "direction": "preferred", "source": "stage2"}
+{"entry": "6695", "critic": "أحمد بن حنبل", "phrases": "وكان وكيع أحفظ من عبد الرحمن ابن مهدي كثيرا كثيرا", "over_student_name": "عبد الرحمن ابن مهدي", "direction": "preferred", "source": "stage2"}
+{"entry": "6695", "critic": "أحمد بن حنبل", "phrases": "وكيع أكبر في القلب، وعبد الرحمن إمام", "over_student_name": "عبد الرحمن بن مهدي", "direction": "preferred", "source": "stage2"}
+{"entry": "6695", "critic": "أحمد بن حنبل", "phrases": "أبو نعيم أعلم بالشيوخ وأساميهم وبالرجال، ووكيع أفقه", "over_student_name": "أبو نعيم", "direction": "demoted", "source": "stage2"}
+{"entry": "6695", "critic": "يحيى بن معين", "phrases": "ما رأيت أفضل من وكيع", "over_student_name": "ابن المبارك", "direction": "preferred", "source": "stage2"}
+{"entry": "6695", "critic": "يحيى بن معين", "phrases": "وكيع أثبت من ابن أبي زائدة", "over_student_name": "ابن أبي زائدة", "direction": "preferred", "source": "stage2"}
+{"entry": "6695", "critic": "يحيى بن معين", "phrases": "وكيع أثبت من عبد الرحمن في سفيان", "over_student_name": "عبد الرحمن", "direction": "preferred", "source": "stage2"}
+{"entry": "6695", "critic": "يحيى بن معين", "phrases": "فعبد الرحمن أحب إليك، يعني في سفيان، أو وكيع؟ فقال: وكيع", "over_student_name": "عبد الرحمن", "direction": "preferred", "source": "stage2"}
+{"entry": "6695", "critic": "محمد بن عبد الله بن نمير", "phrases": "وكيع أعلم بالحديث من ابن إدريس، ولكن ليس مثل ابن إدريس", "over_student_name": "ابن إدريس", "direction": "preferred", "source": "stage2"}
+{"entry": "6786", "critic": "يحيى بن سعيد القطان", "phrases": "يحيى بن أبي أنيسة أحب إلي من هؤلاء الذين يذكرون: الحجاج بن أرطاة، وأشعث بن سوار، ومحمد بن إسحاق", "over_student_name": "الحجاج بن أرطاة", "direction": "preferred", "source": "stage2"}
+{"entry": "6792", "critic": "أحمد بن حنبل", "phrases": "سئ الحفظ، وهو دون حيوة وسعيد بن أبي أيوب في الحديث", "over_student_name": "حيوة", "direction": "demoted", "source": "stage2"}
+{"entry": "6826", "critic": "يحيى بن معين", "phrases": "يحيى أحب إلي", "over_student_name": "إسماعيل بن زكريا", "direction": "preferred", "source": "stage2"}
+{"entry": "6826", "critic": "محمد بن عبد الله بن نمير", "phrases": "أكبر من ابن إدريس في الإتقان", "over_student_name": "ابن إدريس", "direction": "preferred", "source": "stage2"}
+{"entry": "6836", "critic": "أبو حاتم", "phrases": "يحيى يوازي الزهري", "over_student_name": "يزيد بن عبد الله بن قسيط", "direction": "preferred", "source": "stage2"}
+{"entry": "6836", "critic": "سفيان الثوري", "phrases": "كان يحيى بن سعيد الأنصاري أجل عند أهل المدينة من الزهري", "over_student_name": "الزهري", "direction": "preferred", "source": "stage2"}
+{"entry": "6925", "critic": "صالح بن محمد البغدادي", "phrases": "أما أحمد فأعلم بالفقه والاختلاف، وأما يحيى فأعلم بالرجال والكنى", "over_student_name": "أحمد بن حنبل", "direction": "preferred", "source": "stage2"}
+{"entry": "6941", "critic": "إسحاق بن راهويه", "phrases": "يحيى بن يحيى أثبت من عبد الرحمن بن مهدي", "over_student_name": "عبد الرحمن بن مهدي", "direction": "preferred", "source": "stage2"}
+{"entry": "6958", "critic": "أحمد بن حنبل", "phrases": "هو فوق أبان ابن أبي عياش، وكان يضعف", "over_student_name": "أبان بن أبي عياش", "direction": "preferred", "source": "stage2"}
+{"entry": "6958", "critic": "يحيى بن معين", "phrases": "يزيد بن إبراهيم أثبت من جرير بن حازم", "over_student_name": "جرير بن حازم", "direction": "preferred", "source": "stage2"}
+{"entry": "6958", "critic": "يحيى بن معين", "phrases": "يزيد أحب إلي", "over_student_name": "جعفر بن حيان", "direction": "preferred", "source": "stage2"}
+{"entry": "6990", "critic": "عبد الرحمن بن مهدي", "phrases": "ليث بن أبي سليم، وعطاء بن السائب، ويزيد بن أبي زياد، ليث أحسنهم حالا عندي", "over_student_name": "ليث بن أبي سليم", "direction": "demoted", "source": "stage2"}
+{"entry": "7063", "critic": "دحيم", "phrases": "سليمان بن موسى ويزيد بن يزيد ابن جابر والعلاء بن الحارث", "over_student_name": "سليمان بن موسى", "direction": "demoted", "source": "stage2"}
+{"entry": "7115", "critic": "أحمد بن حنبل", "phrases": "يعلى أصح حديثا من محمد بن عبيد وأحفظ", "over_student_name": "محمد بن عبيد", "direction": "preferred", "source": "stage2"}
+{"entry": "7188", "critic": "ابن المبارك", "phrases": "ما رأيت أحدا أروى للزهري من معمر إلا أن يونس أحفظ للمسند", "over_student_name": "معمر", "direction": "preferred", "source": "stage2"}
+{"entry": "7188", "critic": "أحمد بن حنبل", "phrases": "إلا أنه في قلة روايته أقل خطأ من يونس", "over_student_name": "إبراهيم بن سعد", "direction": "demoted", "source": "stage2"}
+{"entry": "7188", "critic": "أحمد بن حنبل", "phrases": "يونس كثير الخطأ عن الزهري، وعقيل أقل خطأ منه", "over_student_name": "عقيل", "direction": "demoted", "source": "stage2"}
+{"entry": "7188", "critic": "أحمد بن حنبل", "phrases": "من أثبت في الزهري؟ قال: معمر. قيل له: فيونس؟ قال: روى أحاديث منكرة", "over_student_name": "معمر", "direction": "demoted", "source": "stage2"}
+{"entry": "7188", "critic": "يحيى بن معين", "phrases": "يونس أسندهما وهما ثقتان جميعا", "over_student_name": "معمر", "direction": "preferred", "source": "stage2"}
+{"entry": "7241", "critic": "عبد الرحمن بن إبراهيم دحيم", "phrases": "دونهم", "over_student_name": "صفوان وبحير وحريز وأرطاة", "direction": "demoted", "source": "stage2"}

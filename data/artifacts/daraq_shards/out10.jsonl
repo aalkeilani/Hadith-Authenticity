@@ -1,0 +1,45 @@
+{"case": 2422, "none": true, "why": "both routes ruled وهم (وكلاهما وهم); المحفوظ bypasses the alleged hub route and has no named accepted transmitter"}
+{"case": 2425, "none": true, "why": "divergent route noted with والله أعلم only; no ruling"}
+{"case": 2426, "hub_name": "شريك بن أبي نمر", "erring_name": "محمد بن عمار المؤذن", "correct_names": ["مالك", "الثوري", "إسماعيل بن جعفر", "الدراوردي"], "verdict_quote": "ورواه إبراهيم بن طهمان أيضا، عن شريك بن أبي نمر، عن أبي سلمة وهو أصح من حديث أنس"}
+{"case": 2430, "hub_name": "عاصم الأحول", "erring_name": "قيس بن الربيع", "correct_names": ["أبو الأحوص", "إسرائيل", "الحسن بن صالح", "عبد الواحد بن زياد", "عمرو بن أبي قيس"], "verdict_quote": "فرووه عن عاصم الأحول، عن أنس، وهو الصواب"}
+{"case": 2432, "hub_name": "عاصم الأحول", "erring_name": "عبد الله بن الأجلح", "correct_names": ["عبد الواحد بن زياد", "علي بن مسهر", "أبو معاوية", "محاضر"], "verdict_quote": "فرووه عن عاصم الأحول، عن محمد بن سيرين، عن أنس أنه كره ذلك، وهو الصحيح"}
+{"case": 2442, "hub_name": "عاصم", "erring_name": "موسى بن أعين", "correct_names": ["أبو معاوية الضرير", "علي بن مسهر"], "verdict_quote": "وخالفه أصحاب عاصم، منهم: أبو معاوية الضرير، وعلي بن مسهر، فروياه عن عاصم، عن مورق العجلي، عن أنس، وهو الصواب"}
+{"case": 2450, "none": true, "why": "وهم against يعقوب بن محمد الزهري for inserting الشعبي, but the accepted side is the unnamed أصحاب ابن أبي فديك and the اضطراب is blamed on the weak عيسى himself"}
+{"case": 2452, "hub_name": "أيوب السختياني", "erring_name": "حماد بن زيد", "correct_names": ["وهيب", "ابن علية"], "verdict_quote": "وخالفهما حماد بن زيد، فرواه عن أيوب، عن أنس، لم يذكر بينهما أحدا، والأول أصح"}
+{"case": 2455, "hub_name": "أبي إسحاق", "erring_name": "إبراهيم بن طهمان", "correct_names": ["يوسف بن إسحاق بن أبي إسحاق"], "verdict_quote": "وخالفهما يوسف بن إسحاق بن أبي إسحاق، فرواه عن أبي إسحاق، عن بريد بن أبي مريم، عن أنس، وهو الصواب"}
+{"case": 2456, "none": true, "why": "single route وهم فيه; correct version unnamed and erring party ambiguous between نصر بن مهاجر and عمر بن عبيد"}
+{"case": 2457, "none": true, "why": "والمرسل أصح but the accepted version is transmitted by unnamed غيرهما"}
+{"case": 2463, "none": true, "why": "one named route, only tentatively وهم (يقال إن سعيدا وهم); no competing branch"}
+{"case": 2464, "hub_name": "ليث بن أبي سليم", "erring_name": "عمران بن عيينة", "correct_names": ["أبو إسحاق الفزاري", "معتمر", "الطفاوي"], "verdict_quote": "وخالفهم عمران بن عيينة، رواه عن ليث، عن الحسن، عن أنس، ووهم فيه.\nوالمحفوظ: عن عبد الرحمن الأصم"}
+{"case": 2466, "none": true, "why": "single route وهم فيه; رفيع/صهيب name confusion, no branch competition"}
+{"case": 2467, "none": true, "why": "single route وهم; رفيع/صهيب name confusion, no branch competition"}
+{"case": 2475, "hub_name": "إبراهيم بن أبي عبلة", "erring_name": "كثير بن مروان المقدسي", "correct_names": ["محمد بن حمير"], "verdict_quote": "وخالفه كثير بن مروان المقدسي، فرواه عن إبراهيم بن أبي عبلة، عن أنس  .\nوقول ابن حمير أصح"}
+{"case": 2477, "none": true, "why": "three divergent forms; the only وهم targets sub-transmitter الخضر بن محمد and the stated الصواب matches no named branch cleanly"}
+{"case": 2478, "none": true, "why": "وهم against عدي بن أبي عمارة وإسماعيل بن مسلم, but routes split across two hubs (قتادة/الحسن) and the accepted الحسن route runs through the erring إسماعيل"}
+{"case": 2481, "none": true, "why": "erring سعيد بن عامر is clear, but the accepted side is only the unnamed أصحاب شعبة"}
+{"case": 2490, "hub_name": "قتادة", "erring_name": "أبو هلال الراسبي", "correct_names": ["هشام"], "verdict_quote": "وخالفه هشام؛ رواه عن قتادة، عن كعب، قوله وهو أصح"}
+{"case": 2494, "none": true, "why": "المحفوظ version given without a named transmitter; only one named route (معاذ بن هشام عن أبيه)"}
+{"case": 2495, "none": true, "why": "both named routes ruled وهم (وكلاهما وهم); الصواب version has no named transmitter"}
+{"case": 2497, "hub_name": "قتادة", "erring_name": "عمر بن نبهان", "correct_names": ["همام", "سعيد"], "verdict_quote": "وخالفه همام، وسعيد، وهما حافظان، فروياه عن قتادة؛ أن أنسا كان يمسح على جوربيه.\nوهو أصح"}
+{"case": 2502, "hub_name": "سعيد بن أبي عروبة", "erring_name": "عباد بن العوام", "correct_names": ["يزيد بن زريع"], "verdict_quote": "فرواه عباد بن العوام، عن سعيد بن أبي عروبة، عن قتادة، عن أنس، ووهم فيه"}
+{"case": 2503, "none": true, "why": "routes laid out with the majority form corroborated by همام ومعمر, but no explicit verdict term (no صواب/محفوظ/وهم) adjudicating the dispute"}
+{"case": 2505, "hub_name": "معتمر بن سليمان", "erring_name": "عبيد بن محمد العبدي", "correct_names": ["أحمد بن حنبل", "محمد بن عبد الأعلى"], "verdict_quote": "وخالفه أحمد بن حنبل، ومحمد بن عبد الأعلى فروياه عن معتمر، عن أبيه، عن قتادة مرسلا، وهو الصحيح"}
+{"case": 2507, "none": true, "why": "erring موسى بن أيوب النصيبي explicitly ruled وهم, but the accepted side is the unnamed أصحاب ابن المبارك"}
+{"case": 2511, "none": true, "why": "mentioning Anas ruled وهم and المحفوظ stated, but the المحفوظ version has no named transmitter and only one named route competes"}
+{"case": 2516, "hub_name": "قتادة", "erring_name": "إسماعيل بن محمد بن جحادة", "correct_names": ["شعبة", "هشام", "أبان", "همام"], "verdict_quote": "وكذلك رواه شعبة، وهشام، وأبان، وهمام عن قتادة، عن أبي نضرة، عن أبي سعيد، وهو الصحيح"}
+{"case": 2527, "hub_name": "قتادة", "erring_name": "يوسف بن عطية الصفار", "correct_names": ["همام"], "verdict_quote": "وخالفه همام، رواه عن قتادة، عن مطرف، عن عمران بن حصين، وحديث عمران بن حصين أصح"}
+{"case": 2529, "none": true, "why": "يوسف بن عطية الصفار's route ruled وهم and الصواب stated, but no named student transmits the accepted version from the hub"}
+{"case": 2530, "none": true, "why": "accepted side is the unnamed أصحاب شعبة; erring حرمي بن عمارة has no named opposing branch"}
+{"case": 2539, "hub_name": "الأوزاعي", "erring_name": "مسكين بن بكير", "correct_names": ["الوليد بن مسلم", "عمر بن عبد الواحد", "بشر بن بكر"], "verdict_quote": "فرواه مسكين بن بكير، عن الأوزاعي، فقال: إن النبي ﷺ شرب قائما، ووهم في قوله: قائما"}
+{"case": 2542, "none": true, "why": "dispute over the intermediary between ابن عيينة and الزهري with several competing forms; no single named narrator ruled erring"}
+{"case": 2553, "hub_name": "الزهري", "erring_name": "هشام بن سعد", "correct_names": ["مالك", "ابن جريج", "أبو أويس", "عمر بن عثمان المخزومي", "يحيى بن سعيد الأنصاري"], "verdict_quote": "يرويه وكيع، عن هشام بن سعد، عن الزهري، عن أنس، ووهم فيه"}
+{"case": 2554, "hub_name": "مالك", "erring_name": "حماد الخياط", "correct_names": ["معن", "القعنبي", "أبو مصعب"], "verdict_quote": "وخالفهم معن، والقعنبي، وأبو مصعب، فرووه عن مالك، عن زياد بن سعد، عن الزهري مرسلا.\nوالمرسل أصح"}
+{"case": 2563, "none": true, "why": "family-chain tangle (أخو الزهري/ابن أخي الزهري) with عمار بن صهيب ruled وهم, but no single clear hub with competing named students"}
+{"case": 2572, "none": true, "why": "single route corrected (الصحيح...) with no named competing students of the hub"}
+{"case": 2575, "none": true, "why": "all routes declared weak (وكلهم ضعفاء) and the hadith unestablished; no accepted branch"}
+{"case": 2581, "none": true, "why": "accepted mursal version transmitted by unnamed غيره; only عباد بن العوام named on the erring side"}
+{"case": 2590, "none": true, "why": "dispute is only over the name of مالك's shaykh (عبد الله vs محمد بن أبي بكر الثقفي), not a competing transmission branch"}
+{"case": 2591, "none": true, "why": "main branch dispute stated without an explicit verdict term; the sub-dispute's وهم (أسامة بن زيد الكلبي) has its accepted version given without a named transmitter"}
+{"case": 2605, "hub_name": "يحيى بن سعيد", "erring_name": "شريك", "correct_names": ["الثقفي"], "verdict_quote": "ورواه الثقفي، عن يحيى بن سعيد، عن بشير بن يسار مرسلا وهو أصحها"}
+{"case": 2607, "none": true, "why": "accepted side is an unnamed جماعة; only بشر بن عمر named on the erring side"}
+{"case": 2620, "hub_name": "عاصم الأحول", "erring_name": "يزيد بن هارون", "correct_names": ["الثوري"], "verdict_quote": "وقال فيه: قال عاصم: ولم أسمعه من أنس، وقول الثوري أصح"}

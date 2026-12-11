@@ -1,0 +1,45 @@
+{"case": 3739, "none": true, "why": "no adjudication verdict in the main discussion"}
+{"case": 3746, "hub_name": "الزهري", "erring_name": "معمر", "correct_names": ["ابن عيينة", "شعيب بن أبي حمزة", "أسامة بن زيد", "إبراهيم بن سعد", "النعمان بن راشد"], "verdict_quote": "رواه عن الزهري، عن هند بنت الحارث، عن أم سلمة.\nوالصحيح: عن الزهري، عن عروة، عن عائشة"}
+{"case": 3755, "none": true, "why": "verdict hedged (يشبه أن يكون); no specific narrator's route declared error"}
+{"case": 3758, "none": true, "why": "accepted side unnamed collective (أصحاب هشام الحفاظ)"}
+{"case": 3766, "none": true, "why": "both routes declared غير محفوظ عن هشام; no accepted side"}
+{"case": 3773, "none": true, "why": "single-narrator attribution slips (حامد بن سهل, حاجب) without a named competing student group at one hub"}
+{"case": 3775, "none": true, "why": "accepted side unnamed (أصحاب مالك)"}
+{"case": 3781, "hub_name": "إبراهيم", "erring_name": "مغيرة", "correct_names": ["منصور", "الأعمش", "حبيب بن أبي ثابت"], "verdict_quote": "ورواه مغيرة، عن إبراهيم، عن عائشة مرسلا، وقول منصور، والأعمش، أصح"}
+{"case": 3787, "hub_name": "ثور بن يزيد", "erring_name": "الثوري", "correct_names": ["يحيى بن حمزة", "عبد الله بن داود الخريبي"], "verdict_quote": "فرواه عن ثور، عن خالد بن معدان، عن عائشة، أسقط منه ربيعة بن الغاز والقول قول من أثبته فيه"}
+{"case": 3795, "none": true, "why": "erring route's transmitters also gave the correct version (الخفاف wavered); no clean named correct side at a single hub"}
+{"case": 3796, "hub_name": "الثوري", "erring_name": "الأشجعي", "correct_names": ["إسحاق الأزرق"], "verdict_quote": "فرواه عن الثوري، عن علقمة بن مرثد، عن عائشة.\nوقول الأزرق أصح"}
+{"case": 3802, "hub_name": "زياد بن علاقة", "erring_name": "عمرو بن أبي قيس", "correct_names": ["أبو إسحاق الشيباني", "شعبة", "علي بن صالح", "أبو بكر النهشلي", "أبو الأحوص", "الوليد بن أبي ثور"], "verdict_quote": "فرواه عن زياد بن علاقة، عن عمرو بن ميمون، عن ميمونة، ووهم فيه"}
+{"case": 3806, "none": true, "why": "no clear verdict rejecting a named narrator"}
+{"case": 3810, "none": true, "why": "disagreement attributed to the hub's own weak memory (ابن أبي ليلى سيء الحفظ); no student singled out as erring"}
+{"case": 3811, "hub_name": "الثوري", "erring_name": "قبيصة", "correct_names": ["معاوية بن هشام", "ابن عيينة"], "verdict_quote": "رواه عن الثوري، عن ابن جريج، عن عطاء مرسلا.\nوكذلك قال ابن عيينة، عن ابن جريج، وهو الصحيح"}
+{"case": 3812, "none": true, "why": "no adjudication verdict in the case's own discussion"}
+{"case": 3813, "none": true, "why": "no explicit adjudication verdict between the competing routes"}
+{"case": 3814, "hub_name": "إبراهيم بن يزيد", "erring_name": "محمد بن موسى بن أعين", "correct_names": ["يحيى بن داود الواسطي"], "verdict_quote": "فرواه عن إبراهيم بن يزيد، عن رقبة، عن عبد الملك فقال: عن فروة بن نوفل، عن شريك بن طارق، ووهم فيه، والذي قبله أصح"}
+{"case": 3817, "hub_name": "يحيى بن سعيد الأنصاري", "erring_name": "إسماعيل بن عياش", "correct_names": ["يزيد بن هارون", "سويد بن عبد العزيز"], "verdict_quote": "ورواه إسماعيل بن عياش، عن يحيى، عن القاسم، عن عائشة، وقول يزيد بن هارون، وسويد أصح"}
+{"case": 3820, "hub_name": "عباد بن منصور", "erring_name": "محمد بن بكر", "correct_names": ["عبد العزيز بن عبد الصمد", "أبو داود"], "verdict_quote": "فرواه عن عباد بن منصور، عن القاسم، قال: حدثني أبو قعيس، أنه استأذن على عائشة، والأول أصح"}
+{"case": 3821, "none": true, "why": "no branch dispute among named students of a hub; only narrator weakness and a waqf determination"}
+{"case": 3822, "hub_name": "عيسى بن يونس", "erring_name": "أبو خيثمة مصعب بن سعيد", "correct_names": ["نصر بن علي", "علي بن خشرم", "أبو همام", "الحسين بن حريث أبو عمار المروزي", "مخلد بن مالك", "المعافى بن عمران الموصلي"], "verdict_quote": "وخالفهم أبو خيثمة مصعب بن سعيد فرواه عن عيسى، عن حسين المعلم، عن ربيعة، ووهم في ذلك، وإنما هو خالد بن إلياس"}
+{"case": 3824, "none": true, "why": "accepted side's transmitter unnamed; only the erring narrator (Khalid b. Yahya) is named"}
+{"case": 3825, "hub_name": "الأعمش", "erring_name": "عيسى بن يونس", "correct_names": ["أبو جعفر الرازي", "أبو عبيدة بن معن"], "verdict_quote": "وخالفهما أبو جعفر الرازي، وأبو عبيدة بن معن، فروياه عن الأعمش، عن حبيب بن أبي ثابت، عن مجاهد، وهذا أصح"}
+{"case": 3835, "hub_name": "الأوزاعي", "erring_name": "محمد بن مصعب", "correct_names": ["محمد بن عيسى بن سميع", "بشر بن بكر", "الوليد بن مزيد"], "verdict_quote": "فرواه عن الأوزاعي، عن يحيى بن أبي كثير، عن محمد بن إبراهيم، ووهم فيه، وإنما الأوزاعي سمعه من محمد بن إبراهيم"}
+{"case": 3842, "hub_name": "الأعمش", "erring_name": "شعبة", "correct_names": ["الثوري", "علي بن مسهر", "محمد بن فضيل", "يحيى بن أبي زائدة", "أبو معاوية الضرير", "عبد الله بن نمير"], "verdict_quote": "والقول قول الثوري ومن تابعه، عن الأعمش، عن عمارة"}
+{"case": 3843, "none": true, "why": "no adjudication verdict"}
+{"case": 3844, "hub_name": "حجاج بن أرطاة", "erring_name": "أبو معاوية", "correct_names": ["يزيد بن هارون", "أبو خالد الأحمر"], "verdict_quote": "ورواه أبو معاوية، فقال: عن حجاج، عن أبي بكر بن أبي الجهم، عن عمرة، عن عائشة، ووهم في ذلك"}
+{"case": 3846, "hub_name": "ابن جريج", "erring_name": "عبد المجيد", "correct_names": ["هشام بن سليمان", "روح بن عبادة"], "verdict_quote": "وخالفهم هشام بن سليمان، وروح بن عبادة، فروياه عن ابن جريج، قال: حدثت عن يحيى، وهو الصحيح، فإن ابن جريج لم يسمعه من يحيى"}
+{"case": 3849, "hub_name": "مالك", "erring_name": "عبد الملك بن عبد العزيز الماجشون", "correct_names": ["القعنبي", "يحيى بن يحيى", "معن بن عيسى", "أبو مصعب", "محمد بن الحسن", "روح بن عبادة"], "verdict_quote": "عن مالك، فوهم فيه وهما قبيحا، فقال: عن مالك، عن سفيان بن أبي صالح، عن عروة، عن عمرة، عن عائشة"}
+{"case": 3854, "hub_name": "الزهري", "erring_name": "محمد بن إسحاق", "correct_names": ["يونس", "الليث بن سعد", "ابن عيينة"], "verdict_quote": "وخالفه يونس، والليث بن سعد، وابن عيينة، رووه عن الزهري بهذا الإسناد موقوفا، وهو الصحيح"}
+{"case": 3855, "hub_name": "إبراهيم بن مهاجر", "erring_name": "الليث", "correct_names": ["الأعمش", "الثوري"], "verdict_quote": "والصحيح قول من قال: عن صفية بنت شيبة، عن عائشة"}
+{"case": 3859, "none": true, "why": "the محفوظ is an unnamed mursal version; both named routes rejected, no accepted named side"}
+{"case": 3863, "none": true, "why": "no adjudication verdict"}
+{"case": 3873, "hub_name": "محمد بن إسحاق", "erring_name": "يونس بن بكير", "correct_names": ["إبراهيم بن سعد"], "verdict_quote": "فرواه عن ابن إسحاق، عن عبيد الله بن علي بن أبي رافع، عن أبيه، عن أمه: سلمى.\nوقول إبراهيم بن سعد أصح"}
+{"case": 3878, "none": true, "why": "Sharik also narrated the accepted Hafsa version (with doubt); no route declared error"}
+{"case": 3886, "none": true, "why": "multiple divergent versions; final verdict (المرسل أصح) ambiguous in referent, no single winner/erring narrator"}
+{"case": 3895, "hub_name": "ابن جريج", "erring_name": "يحيى بن سعيد الأموي", "correct_names": ["عبد الرزاق", "أبو فروة", "روح بن عبادة"], "verdict_quote": "رواه عن ابن جريج، عن حبيب، عن عبد الرحمن بن الحارث، عن أبي بكر بن الحارث، عن أم سلمة، والقول الأول أصح"}
+{"case": 3904, "hub_name": "عمر بن كثير بن أفلح", "erring_name": "ابن لهيعة", "correct_names": ["سعد بن سعيد بن قيس الأنصاري"], "verdict_quote": "وخالفه ابن لهيعة، فرواه عن سعيد بن أبي هلال والأول أصح"}
+{"case": 3907, "none": true, "why": "dispute over the correct form of a name and a matn detail; no branch route rejected as error"}
+{"case": 3924, "none": true, "why": "ruling settles only Malik's own version; accepted side there unnamed (أصحاب مالك), Hisham-level group not rejected"}
+{"case": 3927, "none": true, "why": "no adjudication verdict"}
+{"case": 3930, "none": true, "why": "conflicting indications (Affan's version declared الصحيح, then the mursal declared أشبه); winner ambiguous"}
+{"case": 3939, "hub_name": "عبد الله بن عثمان بن خثيم", "erring_name": "أبو حنيفة", "correct_names": ["الثوري", "وهيب", "روح بن القاسم", "معمر", "عبد الرحيم بن سليمان", "القاسم بن معن"], "verdict_quote": "فرواه عن ابن خثيم، فوهم في إسناده في موضعين"}
+{"case": 3956, "hub_name": "محمد بن إسحاق", "erring_name": "أبو عبيدة بن معن", "correct_names": ["محمد بن سلمة"], "verdict_quote": "فرواه عن ابن إسحاق، عن محمد بن سلمة، عن بكير بن الأشج، عن سليمان بن يسار، عن ميمونة.\nوالأول أصح"}

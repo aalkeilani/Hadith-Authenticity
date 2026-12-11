@@ -1,0 +1,45 @@
+{"case": 1663, "hub_name": "الزهري", "erring_name": "معمر", "correct_names": ["يونس بن يزيد", "إسحاق بن يحيى", "عبد الرحمن بن يزيد بن جابر"], "verdict_quote": "وكذلك قال عبد الرحمن بن يزيد بن جابر، عن الزهري، عن حميد، عن أبي هريرة، والمحفوظ حديث حميد"}
+{"case": 1666, "none": true, "why": "no verdict stated for the Malik raf'/irsal dispute"}
+{"case": 1684, "hub_name": "يحيى بن سعيد الأنصاري", "erring_name": "أسود بن عامر شاذان", "correct_names": ["شعبة", "الثوري", "مالك بن أنس", "زائدة", "حماد بن زيد", "زهير بن معاوية"], "verdict_quote": "عن يحيى موقوفا على أبي هريرة.\nوهو الصواب"}
+{"case": 1692, "none": true, "why": "main discussion lists one route only; no dispute or verdict in its own text"}
+{"case": 1695, "hub_name": "الأوزاعي", "erring_name": "الوليد بن مسلم", "correct_names": ["بشر بن بكر", "المعافى بن عمران", "الحارث بن عطية"], "verdict_quote": "والصحيح قول من قال، عن الأوزاعي، عن إبراهيم بن مرة"}
+{"case": 1714, "hub_name": "الأوزاعي", "erring_name": "صدقة بن عبد الله بن السمين", "correct_names": ["الوليد بن مسلم"], "verdict_quote": "وخالفه الوليد بن مسلم، رواه عن الأوزاعي، عن حسان بن عطية، عن أبي منيب الجرشي، عن ابن عمر وهو الصحيح"}
+{"case": 1717, "hub_name": "يحيى بن أبي كثير", "erring_name": "الأوزاعي", "correct_names": ["هشام الدستوائي"], "verdict_quote": "وخالفه هشام الدستوائي، فرواه عن يحيى، عن أبي جعفر، عن أبي هريرة.\nوهو الصحيح"}
+{"case": 1719, "hub_name": "يحيى بن أبي كثير", "erring_name": "أيوب بن عتبة", "correct_names": ["هشام الدستوائي", "معمر", "شيبان", "علي بن المبارك"], "verdict_quote": "والصحيح ما رواه هشام الدستوائي، ومعمر وشيبان، وعلي بن المبارك، عن يحيى، عن المهاجر بن عكرمة مرسلا، عن النبي ﷺ"}
+{"case": 1722, "hub_name": "الأوزاعي", "erring_name": "الثوري", "correct_names": ["يحيى بن حمزة", "يحيى البابلتي"], "verdict_quote": "وخالفهم يحيى بن حمزة، ويحيى البابلتي، روياه عن الأوزاعي، عن يحيى، عن أبي سلمة مرسلا وهو الصحيح"}
+{"case": 1729, "hub_name": "محمد بن عمرو", "erring_name": "محمد بن فليح", "correct_names": ["إسماعيل بن جعفر", "خالد الواسطي"], "verdict_quote": "وخالفهم إسماعيل بن جعفر؛\nفرواه محمد بن عمرو، عن أبي سلمة مرسلا.\nوتابعه خالد الواسطي، والمرسل أصح"}
+{"case": 1734, "none": true, "why": "accepted side unnamed (غيره)"}
+{"case": 1737, "hub_name": "محمد بن عمرو", "erring_name": "القاسم بن الفضل", "correct_names": ["يزيد بن زريع", "المحاربي", "النضر بن شميل"], "verdict_quote": "رووه عن محمد بن عمرو، عن أبي الحكم مولى الليثيين، عن أبي هريرة وهو الأصح"}
+{"case": 1745, "hub_name": "الحجاج بن أرطأة", "erring_name": "شريك", "correct_names": ["هشام الدستوائي", "حماد بن سلمة"], "verdict_quote": "فروياه عن حجاج، عن سليط، عن ذهيل بن عوف بن شماخ، عن أبي هريرة وهو الصحيح"}
+{"case": 1747, "none": true, "why": "inserted-name (al-Zuhri) error in a single deep chain; no competing branch or accepted side"}
+{"case": 1748, "none": true, "why": "accepted mursal side unnamed (غيرهما)"}
+{"case": 1790, "none": true, "why": "raf' upheld generally; no single erring narrator designated"}
+{"case": 1791, "none": true, "why": "both raf' and waqf declared correct; no rejected side"}
+{"case": 1792, "hub_name": "هشام بن حسان", "erring_name": "حسين", "correct_names": ["ابن أسامة"], "verdict_quote": "وخالفه ابن أسامة، فرواه عن هشام، عن ابن سيرين أنه قال ذلك، عن ابن عباس.\nوهو أشبه بالصواب"}
+{"case": 1810, "hub_name": "عوف الأعرابي", "erring_name": "يحيى بن أبي الحجاج", "correct_names": ["بشر بن المفضل", "الفضل", "ابن شميل", "إبراهيم بن طهمان"], "verdict_quote": "فرووه عن عوف، عن شهر بن حوشب، عن ابن سيرين، عن أبي هريرة.\nوهو الصواب"}
+{"case": 1821, "hub_name": "الأوزاعي", "erring_name": "عقبة بن علقمة", "correct_names": ["بشر بن بكر"], "verdict_quote": "وخالفه عقبة بن علقمة؛\nفرواه عن الأوزاعي، عن هشام بن حسان، عن ابن سيرين، عن أبي هريرة، عن النبي ﷺ.\nوليس بمحفوظ"}
+{"case": 1822, "none": true, "why": "correct side at the Hishim dispute unnamed (أصحاب هشيم)"}
+{"case": 1831, "hub_name": "الدراوردي", "erring_name": "عبد الله بن عبد الوهاب الحجبي", "correct_names": ["سريج بن يونس", "سعيد بن منصور"], "verdict_quote": "وخالفهما سريج بن يونس وسعيد بن منصور فروياه عن الدراوردي مرسلا، لم يذكرا فيه أبا هريرة"}
+{"case": 1833, "hub_name": "محمد بن فروخ أبو سهل صاحب الساج", "erring_name": "عبد الوهاب بن عطاء", "correct_names": ["بسر بن الفضل"], "verdict_quote": "فرواه عن أبي سهل محمد صاحب الساج، عن إبراهيم بن أبي بكير، عن رجل من الأنصار، عن أبي هريرة، وهو الصحيح"}
+{"case": 1836, "none": true, "why": "two routes from Layth listed; no verdict"}
+{"case": 1840, "hub_name": "كثير بن زيد", "erring_name": "يونس بن يحيى بن نباتة", "correct_names": ["ابن أبي فديك", "الفضل بن موسى"], "verdict_quote": "عن كثير بن زيد، عن المطلب، عن أبي هريرة، وسهل بن سعد، عن النبي ﷺ.\nوالمحفوظ حديث أبي هريرة"}
+{"case": 1843, "none": true, "why": "no verdict stated"}
+{"case": 1848, "none": true, "why": "no verdict stated for the raf'/waqf dispute over al-Thawri"}
+{"case": 1854, "none": true, "why": "no verdict stated"}
+{"case": 1857, "hub_name": "الأعمش", "erring_name": "مالك بن سعير", "correct_names": ["وكيع"], "verdict_quote": "وخالفه وكيع، فرواه عن الأعمش، عن أبي صالح، عن النبي ﷺ مرسلا، وهو الصواب"}
+{"case": 1867, "none": true, "why": "several chain variants listed; no verdict"}
+{"case": 1870, "none": true, "why": "no explicit verdict; mawquf transmission only reported"}
+{"case": 1873, "hub_name": "سهيل بن أبي صالح", "erring_name": "بكير بن عبد الله بن الأشج", "correct_names": ["روح بن القاسم", "سليمان بن بلال", "عبد العزيز بن المختار", "الدراوردي", "ابن أبي حازم", "وهيب بن خالد"], "verdict_quote": "رووه عن سهيل، عن أبيه، عن مرداس الجندعي، عن كعب الأحبار قوله، وهو الصحيح"}
+{"case": 1877, "none": true, "why": "accepted side unnamed (أصحاب الأعمش)"}
+{"case": 1881, "none": true, "why": "no verdict stated"}
+{"case": 1883, "none": true, "why": "accepted version does not pass through the hub; routes too divergent"}
+{"case": 1885, "hub_name": "الزهري", "erring_name": "أبو الأسود النضر بن عبد الجبار", "correct_names": ["عقيل بن خالد", "يونس بن يزيد", "النعمان بن راشد"], "verdict_quote": "والمحفوظ: عن يونس، عن الزهري، عن أبي صالح، عن أبي هريرة"}
+{"case": 1892, "hub_name": "سهيل بن أبي صالح", "erring_name": "حبان بن علي", "correct_names": ["روح بن القاسم"], "verdict_quote": "وخالفه روح بن القاسم، فرواه عن سهيل عن طلحة الخزاعي، عن أم الدرداء، عن النبي ﷺ، وقول روح أصح"}
+{"case": 1899, "none": true, "why": "accepted route given as a chain only; no named correct-side narrator"}
+{"case": 1900, "hub_name": "الأعمش", "erring_name": "أبو حمزة", "correct_names": ["فضيل بن عياض"], "verdict_quote": "وخالفه فضيل بن عياض، رواه عن الأعمش، عن أبي صالح، عن كعب قوله، وهذا أصح"}
+{"case": 1905, "none": true, "why": "accepted mursal route has no named narrator"}
+{"case": 1907, "none": true, "why": "dispute over Abu Qurra's transmission line; accepted side rests on unnamed companions"}
+{"case": 1926, "none": true, "why": "no verdict on the main raf'/waqf split; rejected sub-route's correct side unnamed"}
+{"case": 1929, "none": true, "why": "no verdict stated"}
+{"case": 1938, "hub_name": "سهيل بن أبي صالح", "erring_name": "زيد بن عمر بن عاصم", "correct_names": ["سليمان بن بلال"], "verdict_quote": "وخالفه سليمان بن بلال، رواه، عن سهيل، عن أبيه، عن مرداس، عن كعب، وهو الصحيح"}
+{"case": 1940, "hub_name": "سهيل بن أبي صالح", "erring_name": "عبد الله بن عمر، العمري", "correct_names": ["سليمان بن بلال"], "verdict_quote": "فرواه عبد الله بن عمر، العمري، عن سهيل، عن أبيه، عن أبي هريرة، ووهم فيه"}

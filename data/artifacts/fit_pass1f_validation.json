@@ -1,0 +1,8 @@
+{
+ "spearman_all": 0.481,
+ "spearman_n3": 0.579,
+ "B_mean_sd": 0.828,
+ "A_mean_sd": 0.712,
+ "B_listing_only_sd": 0.9,
+ "A_n12_sd": 0.772
+}

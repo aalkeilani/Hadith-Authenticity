@@ -1,0 +1,8 @@
+muwatta: chains 1596, synth terminals old 104 -> new 21
+darimi: chains 3733, synth terminals old 255 -> new 53
+ibn_khuzayma: chains 4472, synth terminals old 302 -> new 77
+ibn_hibban: chains 7925, synth terminals old 560 -> new 125
+TOTAL chains: 17726
+synthesis terminals: old 1221 -> new 276 | row-11018 terminals: old 285 -> new 0
+terminal agreement old-vs-new: 11742/17726 = 0.662
+non-terminal position agreement: 56104/77403 = 0.7248

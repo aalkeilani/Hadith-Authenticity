@@ -1,0 +1,10 @@
+{
+ "frozen_cases": 92,
+ "sha256": "f8a2e77d7f9c9dc3b48a240e56f781c1a64736a8043d2f6cd74101d9648f38c7",
+ "pool": "779 classifier cases from 4059 segmented",
+ "extracted": 416,
+ "criteria": "hub resolved (direct/structural/agreement), erring+>=1 correct bound, erring graph-student or era-plausible vs hub (or era unverifiable), erring thiqa-class (ent12 mem_mean >= -0.5 or Taqrib grade), >=1 correct thiqa-class",
+ "note": "Frozen BEFORE any variant-diffing code was written or tuned (Gemini round-82 guardrail 1).",
+ "audit": "Two random samples hand-audited against the answers: pre-fix sample 3.5/8 (structural hub binds wrong via specimen-token overlap); post-fix sample 8/8 hub+erring identities correct; the 3 previously-wrong cases now abstain. Residual: some correct-side members bind to kunya-section fragment rows of the right person (identity-correct, record-light).",
+ "disjointness": "Ilal al-Daraqutni was never used in any fitting, tuning, or threshold choice in rounds 1-82; disjoint from the Ibn Abi Hatim benchmark by source book."
+}

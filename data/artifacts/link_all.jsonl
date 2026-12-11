@@ -1,0 +1,526 @@
+{"entry": "129", "critic": null, "teacher_name": null, "raw": "أبو زرعة وأبو حاتم أدركا الراوي ولم يكتبا عنه", "source": "w1"}
+{"entry": "130", "critic": null, "teacher_name": null, "raw": "أحمد بن يوسف السلمي كتب عن عبيد الله بن موسى ثلاثين ألف حديث", "source": "w1"}
+{"entry": "140", "critic": null, "teacher_name": null, "raw": "عبد الرحمن بن مهدي حدث عن سفيان عنه، ويحيى بن سعيد القطان لم يحدث عنه قط", "source": "w1"}
+{"entry": "142", "critic": null, "teacher_name": null, "raw": "أبو عوانة جمع أحاديث الحسن عن الناس ثم أتى بها أبان بن أبي عياش فحدثه بها", "source": "w1"}
+{"entry": "190", "critic": null, "teacher_name": null, "raw": "إبراهيم الهروي سمع كل حديث من حديث هشيم ما بين العشرين مرة إلى الثلاثين مرة", "source": "w1"}
+{"entry": "200", "critic": null, "teacher_name": null, "raw": "شعبة كتب إلى إسرائيل يطلب حديث إبراهيم بن عبد الأعلى بخط إسرائيل فبعث به إليه", "source": "w1"}
+{"entry": "215", "critic": null, "teacher_name": null, "raw": "أحمد بن حنبل أقام على باب إبراهيم بن عقيل بن معقل باليمن حتى وصل إليه فحدثه بحديثين", "source": "w1"}
+{"entry": "233", "critic": null, "teacher_name": null, "raw": "علي بن المديني نسخ حديث قتادة الغريب من كتاب معاذ بن هشام وهو حاضر ولم يسمعه منه عن قتادة", "source": "w1"}
+{"entry": "236", "critic": null, "teacher_name": null, "raw": "إبراهيم بن أبي يحيى ادعى أنه سمع من عطاء سبعة آلاف مسألة", "source": "w1"}
+{"entry": "248", "critic": null, "teacher_name": null, "raw": "يحيى بن سعيد لم يحدث عن سفيان عن الهجري، وعبد الرحمن بن مهدي حدث عن سفيان عنه", "source": "w1"}
+{"entry": "249", "critic": null, "teacher_name": null, "raw": "يحيى بن معين كتب عن إبراهيم بن المنذر أحاديث ابن وهب", "source": "w1"}
+{"entry": "320", "critic": null, "teacher_name": null, "raw": "وكيع وجه أصحابه إلى السماع من أسباط بن محمد القرشي فسمعوا منه آلاف الأحاديث", "source": "w1"}
+{"entry": "337", "critic": null, "teacher_name": null, "raw": "عبد الله بن يوسف وأبو مسهر سمعا الموطأ من مالك بعرض الحنيني، عرضه عليه مرتين", "source": "w1"}
+{"entry": "367", "critic": null, "teacher_name": null, "raw": "علي بن المديني كتب عن أبي غسان أحاديث عبد السلام بن حرب عن إسحاق بن أبي فروة ليعرفها", "source": "w1"}
+{"entry": "402", "critic": null, "teacher_name": null, "raw": "يحيى بن سعيد القطان لم يحدث عن إسرائيل ولا عن شريك", "source": "w1"}
+{"entry": "402", "critic": null, "teacher_name": null, "raw": "أبو إسحاق أملى حديثه على إسرائيل، ويونس بن أبي إسحاق وجه شبابة إلى الكتابة عن إسرائيل", "source": "w1"}
+{"entry": "426", "critic": null, "teacher_name": null, "raw": "إسماعيل بن أمية لم يرو عن عياض بن عبد الله شيئا (نفي رواية عند الدارقطني)", "source": "w1"}
+{"entry": "635", "critic": "يحيى بن سعيد القطان", "teacher_name": null, "raw": "شعبة وزائدة وعبد الله بن عثمان لم يتركوا أبا صالح مولى أم هانئ ورووا عنه، ولم يتكلم فيه أحد من الأصحاب", "source": "w1"}
+{"entry": "635", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "عبد الرحمن بن مهدي ترك حديث أبي صالح مولى أم هانئ", "source": "w1"}
+{"entry": "638", "critic": "يحيى بن معين", "teacher_name": null, "raw": "إسماعيل بن أمية وحده حدث عن صاحب الترجمة فيما بلغه ابن معين", "source": "w1"}
+{"entry": "655", "critic": "يحيى بن معين", "teacher_name": null, "raw": "سمع البصريون من برد بن سنان لإقامته بالبصرة بعد هربه من مروان زمن قتل الوليد", "source": "w1"}
+{"entry": "659", "critic": "عمرو بن علي", "teacher_name": null, "raw": "يحيى القطان وعبد الرحمن بن مهدي لم يحدثا عن سفيان عن صاحب الترجمة بشيء قط", "source": "w1"}
+{"entry": "664", "critic": "الواقدي", "teacher_name": null, "raw": "بسر بن أرطاة لم يسمع من النبي صلى الله عليه وسلم شيئا؛ قبض النبي صلى الله عليه وسلم وبسر صغير", "source": "w1"}
+{"entry": "690", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "بشر بن شعيب لم يسمع من أبيه شعيب بن أبي حمزة ولم يقرئ عليه ولم يقرأ عليه؛ إنما أجاز له، فكتب عنه أحمد على الاعتبار ولم يحدث عنه", "source": "w1"}
+{"entry": "690", "critic": "أبو زرعة", "teacher_name": null, "raw": "سماع بشر بن شعيب من أبيه شعيب كان إجازة كسماع أبي اليمان الحكم بن نافع", "source": "w1"}
+{"entry": "710", "critic": "أبو موسى محمد بن المثنى", "teacher_name": null, "raw": "يحيى بن سعيد القطان وعبد الرحمن بن مهدي لم يحدثا عن بشر بن نمير بشيء قط", "source": "w1"}
+{"entry": "710", "critic": "يحيى بن سعيد القطان", "teacher_name": null, "raw": "يحيى القطان لقي بشر بن نمير وتركه", "source": "w1"}
+{"entry": "710", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "أحمد بن حنبل لا يعلم أنه كتب من حديث بشر بن نمير شيئا", "source": "w1"}
+{"entry": "748", "critic": "أبو حاتم", "teacher_name": null, "raw": "أبو حاتم وأبو زرعة رأيا صاحب الترجمة وكان قاضيا بالكوفة ولم يكتبا عنه", "source": "w1"}
+{"entry": "764", "critic": "يحيى بن سعيد القطان", "teacher_name": null, "raw": "حفص بن غياث ترك بكير بن عامر، وحسبه إذا تركه حفص", "source": "w1"}
+{"entry": "768", "critic": "سفيان الثوري", "teacher_name": null, "raw": "شعبة سمع من بكير بن عطاء أحد حديثيه ولم يسمع الآخر", "source": "w1"}
+{"entry": "814", "critic": "أبو زرعة الدمشقي", "teacher_name": null, "raw": "ثابت بن سعد يحدث عن معاوية بن أبي سفيان وغيره من الكبراء", "source": "w1"}
+{"entry": "880", "critic": "يحيى بن معين", "teacher_name": null, "raw": "جابر بن يزيد بن رفاعة يروي عن مجاهد", "source": "w1"}
+{"entry": "1207", "critic": "أبو زرعة", "teacher_name": null, "raw": "ابن المبارك روى عن الحسن بن ثابت الأحول", "source": "w1"}
+{"entry": "1238", "critic": null, "teacher_name": null, "raw": "عبد الرحمن بن مصعب المعني صحب سفيان الثوري وابني حي (عليا والحسن ابني صالح)", "source": "w1"}
+{"entry": "1336", "critic": null, "teacher_name": null, "raw": "البخاري روى عن الحسين بن محمد بن زياد القباني", "source": "w1"}
+{"entry": "1356", "critic": "يحيى بن معين", "teacher_name": null, "raw": "ابن إسحاق روى عن حصين بن عبد الرحمن بن أسعد بن زرارة", "source": "w1"}
+{"entry": "1381", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "سليمان التيمي هو وحده من روى عن الحضرمي", "source": "w1"}
+{"entry": "1420", "critic": "يحيى بن معين", "teacher_name": null, "raw": "خلف بن خليفة وحده روى عنه — لا أعلم أحدا روى عنه غيره", "source": "w1"}
+{"entry": "1437", "critic": "أبو سعيد بن يونس", "teacher_name": null, "raw": "المفضل بن فضالة وابن وهب رويا عن الحكم بن عبدة الرعيني", "source": "w1"}
+{"entry": "1448", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "أبو اليمان وروايته عن شعيب بن أبي حمزة: قصة عسر شعيب وإذنه لأهل حمص بالرواية عنه", "source": "w1"}
+{"entry": "1448", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "أبو اليمان عن شعيب: تحليل أحمد لكيفية التحمل وقول ابن شعيب إنه أخذ كتب شعيب بعده ويقول أخبرنا", "source": "w1"}
+{"entry": "1448", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "أبو اليمان سمع كتب شعيب بن أبي حمزة مختلطا (قراءة عليه وقراءة منه وإجازة ومناولة) ويقول في الكل: أخبرنا شعيب", "source": "w1"}
+{"entry": "1448", "critic": "يحيى بن معين", "teacher_name": null, "raw": "أبو اليمان عن شعيب: ينفي كونها مناولة (سأله يحيى بن معين)؛ وشعيب أذن عند وفاته بأخذ كتبه المصححة", "source": "w1"}
+{"entry": "1448", "critic": "أبو زرعة الرازي", "teacher_name": null, "raw": "أبو اليمان لم يسمع من شعيب بن أبي حمزة إلا حديثا واحدا والباقي إجازة", "source": "w1"}
+{"entry": "1482", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "حماد بن سلمة جالس أيوب أولا ثم تركه، ولزم حماد بن زيد أيوب بعده", "source": "w1"}
+{"entry": "1482", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "سفيان وشعبة من أصحاب حماد بن أبي سليمان", "source": "w1"}
+{"entry": "1482", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "عامة حديث أبي معشر زياد بن كليب مأخوذ عن حماد بن أبي سليمان", "source": "w1"}
+{"entry": "1525", "critic": null, "teacher_name": null, "raw": "حميد الطويل سمع من ثابت البناني كل علمه ووعاه", "source": "w1"}
+{"entry": "1525", "critic": null, "teacher_name": null, "raw": "حميد: عامة ما يرويه عن أنس سمعه من ثابت", "source": "w1"}
+{"entry": "1525", "critic": "شعبة", "teacher_name": null, "raw": "حميد سمع من أنس خمسة أحاديث فقط", "source": "w1"}
+{"entry": "1525", "critic": "شعبة", "teacher_name": null, "raw": "حميد لم يسمع من أنس إلا أربعة وعشرين حديثا والباقي سمعها من ثابت", "source": "w1"}
+{"entry": "1534", "critic": null, "teacher_name": null, "raw": "حميد بن قيس قرأ على مجاهد", "source": "w1"}
+{"entry": "1587", "critic": "البخاري", "teacher_name": null, "raw": "إسناد حديث أبي قبيل: لا يعرف سماع بعض رواته من بعض", "source": "w1"}
+{"entry": "1618", "critic": "يحيى بن معين", "teacher_name": null, "raw": "هشيم لم يسمع من خالد بن سلمة؛ وسمع منه سفيان الثوري وابن عيينة", "source": "w1"}
+{"entry": "1621", "critic": "البخاري", "teacher_name": null, "raw": "خالد بن أبي الصلت: روايته عن مراك مرسلة (لا سماع)", "source": "w1"}
+{"entry": "1624", "critic": "البخاري", "teacher_name": null, "raw": "خالد بن عبد الله: سمع أبا هريرة (عند البخاري)؛ وخالفه إسحاق بن سيار النصيبي فظن أنه لم يسمع منه شيئا", "source": "w1"}
+{"entry": "1653", "critic": "يعقوب بن شيبة", "teacher_name": null, "raw": "خالد بن معدان لم يلق أبا عبيدة بن الجراح", "source": "w1"}
+{"entry": "1706", "critic": "سفيان بن عيينة", "teacher_name": null, "raw": "خلف بن خليفة لم ير عمرو بن حريث؛ لعله رأى جعفر بن عمرو بن حريث", "source": "w1"}
+{"entry": "1706", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "خلف بن خليفة لم ير عمرو بن حريث؛ ولكنه شُبّه عليه", "source": "w1"}
+{"entry": "1706", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "ابن عيينة وشعبة والحجاج لم يروا عمرو بن حريث أصلا، وخلف شُبّه عليه", "source": "w1"}
+{"entry": "1744", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "خلاس بن عمرو: روايته عن علي بن أبي طالب من كتاب (وجادة)", "source": "w1"}
+{"entry": "1744", "critic": "يحيى بن سعيد القطان", "teacher_name": null, "raw": "يحيى بن سعيد القطان كان يتوقى أن يحدث عن خلاس عن علي خاصة", "source": "w1"}
+{"entry": "1744", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "خلاس لم يسمع من أبي هريرة شيئا، ولم يسمع من حذيفة", "source": "w1"}
+{"entry": "1744", "critic": "أبو داود", "teacher_name": null, "raw": "يُخشى أن يكون خلاس يحدث عن صحيفة الحارث الأعور", "source": "w1"}
+{"entry": "1744", "critic": "أبو زرعة", "teacher_name": null, "raw": "خلاس: روايته عن علي كتاب (قول يحيى بن سعيد)؛ وقد سمع من عمار وعائشة وابن عباس", "source": "w1"}
+{"entry": "1853", "critic": null, "teacher_name": null, "raw": "الربيع بن أنس لازم الحسن البصري وسمع منه عشر سنين", "source": "w1"}
+{"entry": "1872", "critic": "أبو داود", "teacher_name": null, "raw": "أبو توبة الربيع بن نافع سمع من معتمر بن سليمان وأبي أسامة وأبي خالد الأحمر", "source": "w1"}
+{"entry": "1959", "critic": null, "teacher_name": null, "raw": "Abu Hatim narrated/wrote from al-Zubayr ibn Bakkar in Mecca; Abd al-Rahman ibn Abi Hatim saw him but did not write from him", "source": "w1"}
+{"entry": "1969", "critic": null, "teacher_name": null, "raw": "Al-Zubayr ibn Adi has only one known hadith from Anas (per Abu Dawud al-Tayalisi)", "source": "w1"}
+{"entry": "1976", "critic": null, "teacher_name": null, "raw": "Isma'il ibn Abi Khalid heard only the Laylat al-Qadr hadith from Zirr ibn Hubaysh", "source": "w1"}
+{"entry": "1990", "critic": null, "teacher_name": null, "raw": "Sufyan ibn Uyayna (asked by Ibn al-Madini): Zakariya ibn Ishaq did not sit with/hear Ata'; he only possessed a sahifa of Ata's material via Ya'qub ibn Ata'", "source": "w1"}
+{"entry": "2038", "critic": null, "teacher_name": null, "raw": "Abu Hatim: Abu Jahma's (Ziyad ibn al-Husayn's) narration from Ibn Abbas is mursal — no direct hearing", "source": "w1"}
+{"entry": "2061", "critic": null, "teacher_name": null, "raw": "Ziyad ibn Fayyad reached/met Ibn Mas'ud (per Layth ibn Abi Sulaym narrating from him)", "source": "w1"}
+{"entry": "2085", "critic": null, "teacher_name": null, "raw": "Yahya ibn Ma'in (via Abbas al-Duri): Zayd ibn Aslam did not hear from Jabir, nor from Abu Hurayra", "source": "w1"}
+{"entry": "2111", "critic": null, "teacher_name": null, "raw": "Yahya ibn Abi Kathir took the books of Zayd ibn Sallam from his brother Mu'awiya ibn Sallam", "source": "w1"}
+{"entry": "2142", "critic": null, "teacher_name": null, "raw": "Salim ibn Abi al-Ja'd did not hear from Thawban and never met him; Ma'dan ibn Abi Talha stands between them, and those hadiths are not sahih", "source": "w1"}
+{"entry": "2218", "critic": null, "teacher_name": null, "raw": "Denied hearing: the narrator claimed to have heard the presentation ('ard) of Malik's books, but Ahmad notes he stayed in Baghdad and never performed Hajj, so the claimed hearing is rejected", "source": "w1"}
+{"entry": "2246", "critic": null, "teacher_name": null, "raw": "Sa'id ibn Jamhan met Safina at Batn Nakhla in al-Hajjaj's era and stayed with him eight days asking about the Prophet's hadith (per Hashraj ibn Nubata's question)", "source": "w1"}
+{"entry": "2342", "critic": null, "teacher_name": null, "raw": "Abu Dawud: he (Sa'id ibn Abi Aruba) did not hear from Abu Sa'id (al-Khudri)", "source": "w1"}
+{"entry": "2406", "critic": null, "teacher_name": null, "raw": "Ahmad ibn Hanbal: al-Thawri heard only one hadith from Abu Awn (the wudu one); the rest he sent mursal", "source": "w1"}
+{"entry": "2477", "critic": null, "teacher_name": null, "raw": "Al-Bukhari: no hearing is known for Salama from Abu Hurayra, nor for Ya'qub from his father", "source": "w1"}
+{"entry": "2487", "critic": null, "teacher_name": null, "raw": "يزيد بن خمير سمع سليم بن عامر، وكان سليم قد أدرك أصحاب النبي ﷺ", "source": "w1"}
+{"entry": "2501", "critic": null, "teacher_name": null, "raw": "إسماعيل بن إسحاق القاضي سمع من سليمان بن حرب", "source": "w1"}
+{"entry": "2543", "critic": null, "teacher_name": null, "raw": "أبو زرعة الدمشقي حدث عن سليمان بن عبد الرحمن، فقيه أهل دمشق", "source": "w1"}
+{"entry": "2570", "critic": null, "teacher_name": null, "raw": "الأعمش لم يسمع من أنس بن مالك (رآه فقط)؛ سمع أحاديثه من يزيد الرقاشي وأبان عن أنس", "source": "w1"}
+{"entry": "2570", "critic": null, "teacher_name": null, "raw": "الأعمش لم يسمع من أنس بن مالك؛ كل ما رواه عنه فهو مرسل", "source": "w1"}
+{"entry": "2570", "critic": null, "teacher_name": null, "raw": "الأعمش رأى أنس بن مالك ولم يسمع منه استغناء بأصحابه", "source": "w1"}
+{"entry": "2570", "critic": null, "teacher_name": null, "raw": "الأعمش لم يسمع من ابن أبي أوفى ولم يسمع من عكرمة (أبو حاتم)", "source": "w1"}
+{"entry": "2570", "critic": null, "teacher_name": null, "raw": "سليمان بن موسى لم يدرك كثير بن مرة ولا عبد الرحمن بن غنم (أبو مسهر)", "source": "w1"}
+{"entry": "2570", "critic": null, "teacher_name": null, "raw": "سليمان بن موسى لم يلق أبا سيارة، والحديث مرسل", "source": "w1"}
+{"entry": "2579", "critic": null, "teacher_name": null, "raw": "شعبة لا يروي تفسير سماك بن حرب إلا عن عكرمة، ولا يذكر فيه ابن عباس", "source": "w1"}
+{"entry": "2587", "critic": null, "teacher_name": null, "raw": "سمعان لا يعلم له سماع من سمرة بن جندب، ولا للشعبي سماع من سمعان (البخاري)", "source": "w1"}
+{"entry": "2601", "critic": null, "teacher_name": null, "raw": "الزهري لا رواية له عن ابن عمر، وسنين أبو جميلة لا رؤية له من النبي ﷺ", "source": "w1"}
+{"entry": "2619", "critic": null, "teacher_name": null, "raw": "أبو حاتم لم يسمع كتاب شباب في الحروف من شباب، والذي وضعه ليس بمسموع (أبو داود)", "source": "w1"}
+{"entry": "2658", "critic": null, "teacher_name": null, "raw": "سلام بن أبي سلام الحبشي لا يعلم أحد روى عنه؛ الناس يروون عن ابنه معاوية بن سلام (أبو حاتم)", "source": "w1"}
+{"entry": "2671", "critic": null, "teacher_name": null, "raw": "سيار أبو الحكم لم يسمع طارق بن شهاب (وهم من البخاري)؛ الذي يروي عن طارق هو سيار أبو حمزة", "source": "w1"}
+{"entry": "2686", "critic": null, "teacher_name": null, "raw": "محمد بن كعب القرظي لا يعلم له سماع من شبث (البخاري)", "source": "w1"}
+{"entry": "2686", "critic": null, "teacher_name": null, "raw": "محمد بن كعب القرظي لا يعلم له سماع من شبث (البخاري)", "source": "w1"}
+{"entry": "2689", "critic": null, "teacher_name": null, "raw": "شبيب بن بشر لم يرو عنه غير أبي عاصم (يحيى بن معين)", "source": "w1"}
+{"entry": "2701", "critic": null, "teacher_name": null, "raw": "شجاع بن الوليد أبو بدر لم يعرف بالسماع من عطاء بن السائب ولا من مغيرة (وكيع)", "source": "w1"}
+{"entry": "2701", "critic": null, "teacher_name": null, "raw": "أبو بدر شجاع بن الوليد أبى أن يقول «حدثنا خصيف» — لم يصرح بسماعه من خصيف (أحمد بن حنبل)", "source": "w1"}
+{"entry": "2741", "critic": null, "teacher_name": null, "raw": "شعبة مولى ابن عباس روى عنه ابن أبي ذئب وعدة من أهل المدينة، ولم يرو عنه مالك بن أنس", "source": "w1"}
+{"entry": "2747", "critic": null, "teacher_name": null, "raw": "ابن شعيب بن أبي حمزة سمع كتب أبيه منه، وأذن شعيب في أخذها أو سماعها من ابنه", "source": "w1"}
+{"entry": "2754", "critic": null, "teacher_name": null, "raw": "شعيب سمع من جده عبد الله بن عمرو، ومن ابن عباس، ومن ابن عمر", "source": "w1"}
+{"entry": "2754", "critic": null, "teacher_name": null, "raw": "شعيب يروي عن جده عبد الله بن عمرو، ولم يذكر أحد أنه يروي عن أبيه محمد", "source": "w1"}
+{"entry": "2833", "critic": null, "teacher_name": null, "raw": "صالح بن كيسان سمع من ابن عمر ورأى ابن الزبير", "source": "w1"}
+{"entry": "2833", "critic": null, "teacher_name": null, "raw": "صالح بن كيسان سمع من ابن الزبير وابن عمر", "source": "w1"}
+{"entry": "2833", "critic": null, "teacher_name": null, "raw": "صالح بن كيسان رأى ابن عمر وابن الزبير", "source": "w1"}
+{"entry": "3002", "critic": null, "teacher_name": null, "raw": "عاصم قرأ على أبي عبد الرحمن السلمي، وأبو عبد الرحمن قرأ على علي بن أبي طالب", "source": "w1"}
+{"entry": "3002", "critic": null, "teacher_name": null, "raw": "عاصم عرض قراءته على زر بن حبيش، وزر قرأ على عبد الله بن مسعود", "source": "w1"}
+{"entry": "3002", "critic": null, "teacher_name": null, "raw": "أبو عبد الرحمن السلمي قرأ على عثمان بن عفان وعلي بن أبي طالب وزيد بن ثابت", "source": "w1"}
+{"entry": "3017", "critic": "أبو داود", "teacher_name": null, "raw": "لم يسمع من نافع، وسمع من عبد الله بن دينار", "source": "w1"}
+{"entry": "3022", "critic": "يحيى بن معين", "teacher_name": null, "raw": "مالك بن مغول يحدث عن عاصم بن عمرو البجلي، وشعبة سمع منه", "source": "w1"}
+{"entry": "3022", "critic": "يحيى بن معين", "teacher_name": null, "raw": "عبد الله بن نمير رأى عاصم بن عمرو البجلي", "source": "w1"}
+{"entry": "3042", "critic": "أبو حاتم", "teacher_name": null, "raw": "الشعبي لم يسمع من سمرة بن جندب (بينهما سمعان بن مشنج)، ولم يدرك عاصم بن عدي", "source": "w1"}
+{"entry": "3068", "critic": "أبو زرعة الدمشقي", "teacher_name": null, "raw": "أبو إدريس لم يصح له سماع من معاذ بن جبل؛ فما حدث به عن معاذ فمسند إلى يزيد بن عميرة الزبيدي", "source": "w1"}
+{"entry": "3068", "critic": "أبو زرعة الدمشقي", "teacher_name": null, "raw": "الثقات (الزهري وربيعة بن يزيد) يدخلون يزيد بن عميرة الزبيدي بين أبي إدريس ومعاذ بن جبل", "source": "w1"}
+{"entry": "3068", "critic": "أبو زرعة الدمشقي", "teacher_name": null, "raw": "أبو إدريس أدرك عبادة بن الصامت وأبا الدرداء وشداد بن أوس، وفاته معاذ بن جبل", "source": "w1"}
+{"entry": "3068", "critic": "أبو زرعة الدمشقي", "teacher_name": null, "raw": "يزيد بن أبي مريم يروي عن أبي إدريس أنه جلس خلف معاذ بن جبل وهو يصلي", "source": "w1"}
+{"entry": "3144", "critic": null, "teacher_name": null, "raw": "العباس سمع من أبيه وعرض عليه", "source": "w1"}
+{"entry": "3214", "critic": "أبو داود", "teacher_name": null, "raw": "الزهري لم يسمع من عبد الله بن الحارث؛ سمع من ابنيه عبد الله بن عبد الله بن الحارث وعبيد الله بن عبد الله بن الحارث", "source": "w1"}
+{"entry": "3222", "critic": "شعبة", "teacher_name": null, "raw": "الراوي لم يسمع من ابن مسعود ولا من عثمان، ولكنه سمع من علي", "source": "w1"}
+{"entry": "3253", "critic": "خليفة بن خياط", "teacher_name": null, "raw": "أبو الزناد لقي عبد الله بن عمر وأنس بن مالك وأبا أمامة بن سهل بن حنيف", "source": "w1"}
+{"entry": "3254", "critic": "محمد بن إسحاق", "teacher_name": null, "raw": "لا يعرف سماع الزوفي من ابن أبي مرة", "source": "w1"}
+{"entry": "3259", "critic": "ابن حبان", "teacher_name": null, "raw": "عبد الله بن يزيد بن ربيعة الدمشقي روى عن أبي إدريس الخولاني، وروى عنه ابن أبي قيس المصلوب", "source": "w1"}
+{"entry": "3259", "critic": null, "teacher_name": null, "raw": "عبد الله بن يزيد بن ربيعة روى عن أبي إدريس الخولاني وعطية بن قيس؛ روى عنه محمد بن سعد الأنصاري وأبو عقيل عبد الله بن عقيل الثقفي", "source": "w1"}
+{"entry": "3274", "critic": "البخاري", "teacher_name": null, "raw": "قيل: إنه سمع من سلمان؛ وقال أبو حاتم: روى عن سلمان مرسلا وعن أبي الدرداء مرسلا", "source": "w1"}
+{"entry": "3275", "critic": "محمد بن إسحاق", "teacher_name": null, "raw": "ابن سمعان ادعى سماع مجاهد، فأنكر ابن إسحاق: أنا أكبر منه وما رأيت مجاهدا ولا سمعت منه", "source": "w1"}
+{"entry": "3279", "critic": "عمرو بن علي", "teacher_name": null, "raw": "عبد الرحمن بن مهدي حدث عن عبد الله بن زيد بن أسلم وأسامة بن زيد بن أسلم، ولم يحدث عن عبد الرحمن بن زيد بن أسلم", "source": "w1"}
+{"entry": "3328", "critic": "سفيان بن عيينة", "teacher_name": null, "raw": "ابن شبرمة لم يجالس الحسن البصري، ولكنه رأى ابن سيرين بواسط", "source": "w1"}
+{"entry": "3329", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "عبد الله بن شداد لم يسمع من النبي ﷺ", "source": "w1"}
+{"entry": "3336", "critic": "يحيى بن معين", "teacher_name": null, "raw": "أبو صالح كاتب الليث قرأ كتب الليث عليه فأجازها له؛ ويحتمل أن ابن أبي ذئب كتب الدرج إلى الليث", "source": "w1"}
+{"entry": "3336", "critic": null, "teacher_name": null, "raw": "أبو صالح كاتب الليث لم يسمع من الليث إلا كتاب يحيى بن سعيد", "source": "w1"}
+{"entry": "3367", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "الأعمش روى عن الراوي ولقيه ببغداد", "source": "w1"}
+{"entry": "3373", "critic": null, "teacher_name": null, "raw": "روى جعفر بن ربيعة عن الراوي", "source": "w1"}
+{"entry": "3406", "critic": "أبو داود", "teacher_name": null, "raw": "شعبة لم يرو عن الراوي", "source": "w1"}
+{"entry": "3499", "critic": null, "teacher_name": null, "raw": "Abu Amr b. al-Ala' read (qara'a) upon Abdallah b. Kathir al-Makki", "source": "w1"}
+{"entry": "3499", "critic": null, "teacher_name": null, "raw": "Abdallah b. Kathir took the qira'a from Abdallah b. al-Sa'ib al-Makhzumi (per Abu Amr al-Dani); the well-known view is he took it from Mujahid", "source": "w1"}
+{"entry": "3512", "critic": null, "teacher_name": null, "raw": "Ibn Lahi'a actually heard the fire hadith from Ziyad b. Yunus al-Hadrami (in a group hearing from al-Qasim b. Abdallah b. Umar), then later claimed it from Amr b. Shu'ayb", "source": "w1"}
+{"entry": "3512", "critic": null, "teacher_name": null, "raw": "Ibn Wahb alleged Ibn Lahi'a did not hear those hadiths from Amr b. Shu'ayb; Ibn Lahi'a insisted he heard them from Amr directly", "source": "w1"}
+{"entry": "3590", "critic": null, "teacher_name": null, "raw": "Sa'id b. Jubayr did NOT hear from Abdallah b. Mughaffal; his narration from him is mursal", "source": "w1"}
+{"entry": "3600", "critic": null, "teacher_name": null, "raw": "Al-Bukhari: the claim that Abdallah b. Mawhib heard Tamim al-Dari is not sound (ولا يصح)", "source": "w1"}
+{"entry": "3775", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "He did NOT hear anything from Bakr b. Abdallah; he narrates only from his father and from the Syrians", "source": "w1"}
+{"entry": "3817", "critic": "محمد بن المثنى", "teacher_name": null, "raw": "Abu Musa never heard Yahya (al-Qattan) or Abd al-Rahman (b. Mahdi) narrate from Sufyan about al-Ifriqi", "source": "w1"}
+{"entry": "3817", "critic": "عمرو بن علي", "teacher_name": null, "raw": "Al-Qattan never narrated from al-Ifriqi; Ibn Mahdi mentioned him only once, via Sufyan", "source": "w1"}
+{"entry": "3822", "critic": "يحيى بن معين", "teacher_name": null, "raw": "Abd al-Rahman b. Sabit did NOT hear from Sa'd b. Abi Waqqas, Abu Umama, or Jabir; his narrations from them are mursal", "source": "w1"}
+{"entry": "3877", "critic": "يحيى بن معين", "teacher_name": null, "raw": "Abd al-Rahman b. Abdallah and Abu Ubayda b. Abdallah did NOT hear from their father (Abdallah b. Mas'ud)", "source": "w1"}
+{"entry": "3877", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "On Abd al-Rahman's hearing from his father: al-Thawri and Sharik never phrase it as 'I heard'; Isra'il alone says 'sami'tu' in the dab (lizard) hadith", "source": "w1"}
+{"entry": "3951", "critic": "المزي", "teacher_name": null, "raw": "جدّ الراوي علي بن زيد بن جدعان يروي عن أم سلمة في هذا الحديث", "source": "w1"}
+{"entry": "3951", "critic": "المزي", "teacher_name": null, "raw": "نسبة الحديث إلى ابن جدعان عن جدته وهم عند المزي؛ الصواب جده عبد الرحمن بن محمد بن زيد بن جدعان", "source": "w1"}
+{"entry": "3962", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "سفيان الثوري وشعبة رويا عن أبي الحويرث عبد الرحمن بن معاوية", "source": "w1"}
+{"entry": "3989", "critic": "الترمذي", "teacher_name": null, "raw": "محمد بن المنكدر لم يسمع من عبد الرحمن (ابن أسميفع السبئي)", "source": "w1"}
+{"entry": "3989", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "من قال في هذا الحديث: عن ابن المنكدر، عن ابن عبد الرحمن، عن أبيه، فقد أخطأ", "source": "w1"}
+{"entry": "3989", "critic": "محمد بن عبد الله بن نمير", "teacher_name": null, "raw": "من يروي عنه أبو أسامة باسم عبد الرحمن بن يزيد بن جابر ليس بابن جابر المعروف، بل رجل آخر يسمى باسمه وهو ابن تميم", "source": "w1"}
+{"entry": "3989", "critic": "يعقوب بن سفيان", "teacher_name": null, "raw": "يصدق ابن نمير: الرجل هو عبد الرحمن بن فلان بن تميم دخل عليه أبو أسامة فكتب عنه", "source": "w1"}
+{"entry": "3989", "critic": "محمد بن عبد الله بن نمير", "teacher_name": null, "raw": "رواية أبي أسامة عنه لا تشبه سائر حديث ابن جابر الصحاح الذي رواه عنه أهل الشام وأصحابه", "source": "w1"}
+{"entry": "3433", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "عبد الرزاق سمع من عقيل بن معقل ومن أخيه عبد الصمد بن معقل", "source": "w1"}
+{"entry": "3467", "critic": "يحيى بن معين", "teacher_name": null, "raw": "روى مالك عن عبد الملك بن قرير وإنما هو ابن قريب؛ قال الأصمعي: سمع مني مالك", "source": "w1"}
+{"entry": "3467", "critic": "يحيى بن معين", "teacher_name": null, "raw": "ليس يغلط مالك إلا في رجل من رجاله: يقول عبد العزيز بن قرير وإنما هو عبد الملك بن قريب وهو الأصمعي", "source": "w1"}
+{"entry": "3513", "critic": "أبو موسى محمد بن المثنى", "teacher_name": null, "raw": "عبد الرحمن بن مهدي كان يحدث عن سفيان عن عبد الملك بن أعين ثم أمسك عن التحديث عنه", "source": "w1"}
+{"entry": "3537", "critic": "الدارقطني", "teacher_name": null, "raw": "ابن جريج لم يسمع من أبي الزناد، ولم يسمع من أبي إسحاق حديث بسملة التوكل، ولا من عكرمة بن خالد حديث الاعتمار، ولا من يحيى حديث كانوا في الجاهلية؛ وهو ممن يعتمد عليه إذا قال: أخبرني وسمعت", "source": "w1"}
+{"entry": "3550", "critic": "يحيى بن معين", "teacher_name": null, "raw": "مالك بن أنس سمع من الأصمعي عبد الملك بن قريب", "source": "w1"}
+{"entry": "3555", "critic": "البخاري", "teacher_name": null, "raw": "لم يتبين سماع بعضهم من بعض", "source": "w1"}
+{"entry": "3622", "critic": "البخاري", "teacher_name": null, "raw": "عبيد الله بن بسر روى عن أبي أمامة، وروى عنه صفوان بن عمرو", "source": "w1"}
+{"entry": "3622", "critic": "أبو حاتم", "teacher_name": null, "raw": "عبيد الله بن بسر روى عن أبي أمامة، وروى عنه صفوان بن عمرو", "source": "w1"}
+{"entry": "3636", "critic": "أبو حاتم", "teacher_name": null, "raw": "رواية المترجم عن بلال مرسلة؛ ولم يدرك أبا الدرداء", "source": "w1"}
+{"entry": "3657", "critic": "ابن حبان", "teacher_name": null, "raw": "عبيد الله بن عبد الرحمن بن رافع بن خديج روى عن جابر، وروى عنه هشام بن عروة", "source": "w1"}
+{"entry": "3699", "critic": null, "teacher_name": null, "raw": "المترجم يروي عن الضحاك بن مزاحم كتاب الناسخ والمنسوخ", "source": "w1"}
+{"entry": "3710", "critic": null, "teacher_name": null, "raw": "يحيى بن سعيد: سفيان لم يدرك عبيدا أبا الحسن من مشايخ الكوفيين، وسفيان يقول: أدركناه", "source": "w1"}
+{"entry": "3736", "critic": null, "teacher_name": null, "raw": "النسائي: ما أعلم أحدا روى هذا الحديث عن سفيان غير الأشجعي، وهو حديث غريب", "source": "w1"}
+{"entry": "3756", "critic": null, "teacher_name": null, "raw": "عبيدة السلماني: أسلم قبل وفاة النبي ﷺ بسنتين وصلى ولم يلقه", "source": "w1"}
+{"entry": "3782", "critic": null, "teacher_name": null, "raw": "سفيان بن عيينة: أدركته (أدرك صاحب الترجمة)", "source": "w1"}
+{"entry": "3788", "critic": null, "teacher_name": null, "raw": "العجلي: روى الحسن عن عتي بن ضمرة ستة أحاديث ولم يرو عنه غيره", "source": "w1"}
+{"entry": "3788", "critic": null, "teacher_name": null, "raw": "يحيى بن معين: روى قرة بن خالد عن عبد الله بن عتي بن ضمرة عن أبيه", "source": "w1"}
+{"entry": "3828", "critic": null, "teacher_name": null, "raw": "الأعمش: كان أبو حصين يسمع مني ثم يذهب فيرويه", "source": "w1"}
+{"entry": "3834", "critic": null, "teacher_name": null, "raw": "الطبراني: أخبرنا عثمان بن خرزاذ في كتابه ورآه عليلا فلم يسمع منه شيئا", "source": "w1"}
+{"entry": "3887", "critic": null, "teacher_name": null, "raw": "أبو حاتم: روى عدي عن أبيه مرسلا، لم يسمع من أبيه، يدخل بينهما العرس بن عميرة", "source": "w1"}
+{"entry": "3902", "critic": null, "teacher_name": null, "raw": "علي بن المديني: مسلم بن سالم لم يرو عنه جرير بن عبد الحميد شيئا، وروى جرير عن أبي فروة الهمداني", "source": "w1"}
+{"entry": "3904", "critic": null, "teacher_name": null, "raw": "أبو حاتم: عامة أحاديث عروة بن رويم مراسيل؛ وقال إبراهيم بن مهدي المصيصي: ليت شعري ممن سمع", "source": "w1"}
+{"entry": "3910", "critic": null, "teacher_name": null, "raw": "البخاري: عروة بن عياض سمع ابن عمر، وسمع منه ابن جريج مرسلا، وروى عنه ابن أبي مليكة وعمرو بن دينار", "source": "w1"}
+{"entry": "3918", "critic": null, "teacher_name": null, "raw": "أحمد بن حنبل: عزرة بن تميم وعزرة الأعور قد روى عنهما قتادة وخالد", "source": "w1"}
+{"entry": "3918", "critic": null, "teacher_name": null, "raw": "الخطيب: تفرد قتادة بالرواية عن عزرة بن تميم ولا يحفظ له عن أبي هريرة سوى هذا الحديث", "source": "w1"}
+{"entry": "3920", "critic": null, "teacher_name": null, "raw": "أحمد بن حنبل: عزرة روى عنه قتادة وسليمان التيمي وداود بن أبي هند وخالد الحذاء", "source": "w1"}
+{"entry": "3932", "critic": null, "teacher_name": null, "raw": "عطاء بن أبي رباح: أدركت مئتين من أصحاب رسول الله ﷺ", "source": "w1"}
+{"entry": "3932", "critic": null, "teacher_name": null, "raw": "يحيى بن معين: لم يسمع عطاء بن السائب من يعلى بن مرة", "source": "w1"}
+{"entry": "3938", "critic": null, "teacher_name": null, "raw": "أحمد بن حنبل: عطاء بن قرة روى عنه عبد الرحمن بن ثابت بن ثوبان", "source": "w1"}
+{"entry": "3939", "critic": null, "teacher_name": null, "raw": "أبو مسعود الدمشقي: ابن جريج لم يسمع التفسير من عطاء الخراساني، إنما أخذ الكتاب من ابنه ونظر فيه", "source": "w1"}
+{"entry": "3946", "critic": null, "teacher_name": null, "raw": "محمد بن سعد والبخاري: سمع من ابن مسعود؛ وقال أبو حاتم: لم يسمع منه", "source": "w1"}
+{"entry": "3973", "critic": null, "teacher_name": null, "raw": "أبو حاتم: عقبة بن الحارث له صحبة، روى عنه ابن أبي مليكة", "source": "w1"}
+{"entry": "3975", "critic": null, "teacher_name": null, "raw": "نعيم بن حماد: دلني عيسى بن يونس على عقبة بن خالد وروى عنه عيسى", "source": "w1"}
+{"entry": "4033", "critic": null, "teacher_name": null, "raw": "علي بن الجعد: رأيت الأعمش ولم أكتب عنه شيئا", "source": "w1"}
+{"entry": "4042", "critic": null, "teacher_name": null, "raw": "علي بن الحسن بن شقيق سمع الكتب من ابن المبارك أربع عشرة مرة", "source": "w1"}
+{"entry": "4044", "critic": null, "teacher_name": null, "raw": "علي بن الحسن بن سالم الأزدي روى عن عبد الرحيم بن سليمان، وروى عنه محمد بن عبد الله الحضرمي", "source": "w1"}
+{"entry": "4044", "critic": null, "teacher_name": null, "raw": "علي بن الحسن بن سالم الأزدي روى عن عبد الرحيم بن سليمان، وروى عنه محمد بن عبد الله الحضرمي", "source": "w1"}
+{"entry": "4048", "critic": null, "teacher_name": null, "raw": "علي بن الحسين لم يسمع من عائشة (أبو داود)", "source": "w1"}
+{"entry": "4069", "critic": null, "teacher_name": null, "raw": "الحسن البصري لم يسمع من سراقة؛ حديثه عنه إنما يرويه علي بن زيد", "source": "w1"}
+{"entry": "4069", "critic": null, "teacher_name": null, "raw": "قتادة روى عن علي بن زيد قصة الحلة", "source": "w1"}
+{"entry": "4075", "critic": null, "teacher_name": null, "raw": "محمد بن إسماعيل البخاري سمع من علي بن سلمة اللبقي وانتخب من أصوله", "source": "w1"}
+{"entry": "4076", "critic": null, "teacher_name": null, "raw": "علي بن سليمان روى عن مكحول، وروى عنه يزيد بن أبي حبيب", "source": "w1"}
+{"entry": "4090", "critic": null, "teacher_name": null, "raw": "علي بن أبي طلحة لم يسمع التفسير من ابن عباس", "source": "w1"}
+{"entry": "4090", "critic": null, "teacher_name": null, "raw": "علي بن أبي طلحة روى عن ابن عباس الناسخ والمنسوخ ولم يره", "source": "w1"}
+{"entry": "4096", "critic": null, "teacher_name": null, "raw": "قيس بن أبي حازم سمع من أبي بكر وعمر وعثمان وعلي وسعد بن أبي وقاص والزبير وطلحة وغيرهم من الصحابة", "source": "w1"}
+{"entry": "4123", "critic": null, "teacher_name": null, "raw": "علي بن ماجدة السهمي روى عن عمر مرسلا، وروى عنه القاسم بن نافع", "source": "w1"}
+{"entry": "4124", "critic": null, "teacher_name": null, "raw": "علي بن المبارك سمع من يحيى بن أبي كثير كتابا وترك عنده كتابا آخر؛ ورواية يحيى بن سعيد عنه إنما هي مما سمعه من يحيى بن أبي كثير", "source": "w1"}
+{"entry": "4124", "critic": null, "teacher_name": null, "raw": "علي بن المبارك له عن يحيى بن أبي كثير كتاب سماع وكتاب إرسال", "source": "w1"}
+{"entry": "4171", "critic": null, "teacher_name": null, "raw": "عمار الدهني لم يسمع من سعيد بن جبير", "source": "w1"}
+{"entry": "4171", "critic": null, "teacher_name": null, "raw": "عمار الدهني لم يسمع من سعيد بن جبير", "source": "w1"}
+{"entry": "4233", "critic": "البخاري", "teacher_name": null, "raw": "عمر الدمشقي روايته عن أم الدرداء منقطعة، وروى عنه سعيد بن أبي هلال", "source": "w1"}
+{"entry": "4245", "critic": "أبو أحمد بن عدي", "teacher_name": null, "raw": "أحاديثه أفراد لا تروى إلا من طريق بريه عن أبيه", "source": "w1"}
+{"entry": "4247", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "شعبة لم يسمع من عمر بن أبي سلمة شيئا", "source": "w1"}
+{"entry": "4275", "critic": null, "teacher_name": null, "raw": "قرأ على سعيد بن جبير ومجاهد، وقرأ عليه شبل بن عباد", "source": "w1"}
+{"entry": "4287", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "عمر بن عطاء بن أبي الخوار لم يرو عن عكرمة شيئا، ومن روى ابن جريج عنه عن عكرمة فهو ابن وراز", "source": "w1"}
+{"entry": "4325", "critic": null, "teacher_name": null, "raw": "عمرو بن أحيحة سمع من خزيمة بن ثابت، وروى عنه عبد الله بن علي بن السائب", "source": "w1"}
+{"entry": "4330", "critic": "علي بن المديني", "teacher_name": null, "raw": "لم يرو عنه غير أبي قلابة الجرمي", "source": "w1"}
+{"entry": "4338", "critic": null, "teacher_name": null, "raw": "روى عنه علي بن الأقمر", "source": "w1"}
+{"entry": "4341", "critic": null, "teacher_name": null, "raw": "عبد الرحمن بن مهدي طلب من ابن وهب أحاديث عمرو بن الحارث، فكتب له مئتي حديث وحدثه بها", "source": "w1"}
+{"entry": "4385", "critic": null, "teacher_name": null, "raw": "أحمد بن حنبل: عمرو يقول «حدثني أبي»، وأبوه شعيب قد سمع من عبد الله بن عمرو", "source": "w1"}
+{"entry": "4385", "critic": null, "teacher_name": null, "raw": "عمرو بن شعيب سمع من أبيه شعيب، وشعيب سمع من جده عبد الله بن عمرو", "source": "w1"}
+{"entry": "4385", "critic": null, "teacher_name": null, "raw": "شعيب سمع من جده عبد الله بن عمرو، ولم يسمع من جده عمرو بن العاص", "source": "w1"}
+{"entry": "4385", "critic": null, "teacher_name": null, "raw": "عمرو بن شعيب سمع من زينب بنت أبي سلمة ومن الربيع بنت معوذ بن عفراء ولهما صحبة", "source": "w1"}
+{"entry": "4390", "critic": null, "teacher_name": null, "raw": "عمرو بن عاصم كتب عن حماد بن سلمة بضعة عشر ألف حديث", "source": "w1"}
+{"entry": "4416", "critic": null, "teacher_name": null, "raw": "العباس العنبري تعلم الحديث من عمرو بن علي الفلاس", "source": "w1"}
+{"entry": "4434", "critic": null, "teacher_name": null, "raw": "عمرو بن قيس أدرك سبعين أو أكثر من أصحاب النبي ﷺ", "source": "w1"}
+{"entry": "4434", "critic": null, "teacher_name": null, "raw": "عمرو بن قيس حدث عن معاوية بن أبي سفيان وعبد الله بن عمرو بن العاص وعبد الله بن بسر وأبي أمامة والنعمان بن بشير وواثلة بن الأسقع", "source": "w1"}
+{"entry": "4633", "critic": null, "teacher_name": null, "raw": "جرير بن حازم سمع من عيسى بن عاصم بأرمينية", "source": "w1"}
+{"entry": "4732", "critic": null, "teacher_name": null, "raw": "أبو نعيم الفضل بن دكين عنده عن سفيان الثوري أربعة آلاف حديث", "source": "w1"}
+{"entry": "4771", "critic": null, "teacher_name": null, "raw": "الفضيل بن ميسرة سمع أحاديث أبي حريز ثم ذهب كتابه فأخذها بعد ذلك من إنسان", "source": "w1"}
+{"entry": "4825", "critic": null, "teacher_name": null, "raw": "يحيى بن معين (عبر عباس الدوري): القاسم بن مخيمرة لم يُسمع له سماع من أحد من أصحاب النبي ﷺ", "source": "w1"}
+{"entry": "4843", "critic": null, "teacher_name": null, "raw": "أحمد بن حنبل (عبر حنبل بن إسحاق): يحيى بن آدم أصغر من سمع من سفيان", "source": "w1"}
+{"entry": "4843", "critic": null, "teacher_name": null, "raw": "الفريابي (عبر أحمد بن أبي الحواري وأبي زرعة الدمشقي): رأيت قبيصة عند سفيان صغيرا", "source": "w1"}
+{"entry": "4848", "critic": null, "teacher_name": null, "raw": "سفيان بن عيينة: قتادة يقص بصحيفة جابر وكان كتبها عن سليمان اليشكري", "source": "w1"}
+{"entry": "4848", "critic": null, "teacher_name": null, "raw": "أبو سفيان (طلحة بن نافع): سليمان اليشكري كان يكتب عن جابر وأنا لم أكن أكتب", "source": "w1"}
+{"entry": "4848", "critic": null, "teacher_name": null, "raw": "سليمان التيمي (عبر يحيى القطان وابن المديني): ذهبوا بصحيفة جابر إلى قتادة فرواها", "source": "w1"}
+{"entry": "4848", "critic": null, "teacher_name": null, "raw": "يحيى بن معين (عبر أبي بكر بن أبي خيثمة): قتادة لم يسمع من أبي قلابة", "source": "w1"}
+{"entry": "4848", "critic": null, "teacher_name": null, "raw": "شعبة (عبر أبي داود الطيالسي): ما سمعه قتادة يقول فيه «حدثنا فلان» وما لم يسمعه يقول فيه «قال فلان»", "source": "w1"}
+{"entry": "4848", "critic": null, "teacher_name": null, "raw": "شعبة (عبر يحيى القطان وابن المديني): قتادة لم يسمع من أبي العالية إلا ثلاثة أشياء", "source": "w1"}
+{"entry": "4848", "critic": null, "teacher_name": null, "raw": "يحيى بن معين (عبر ابن أبي خيثمة): قتادة لم يسمع من أبي الأسود الديلي وإنما سمع من ابنه أبي حرب", "source": "w1"}
+{"entry": "4848", "critic": null, "teacher_name": null, "raw": "يحيى بن معين: قتادة لم يسمع من سليمان بن يسار ولم يدرك سنان بن سلمة", "source": "w1"}
+{"entry": "4848", "critic": null, "teacher_name": null, "raw": "يحيى بن معين: قتادة لم يسمع من مجاهد شيئا", "source": "w1"}
+{"entry": "4848", "critic": null, "teacher_name": null, "raw": "أبو داود السجستاني: قتادة لم يسمع من أبي رافع", "source": "w1"}
+{"entry": "4865", "critic": null, "teacher_name": null, "raw": "أبو حاتم (عبر ابنه عبد الرحمن): قرظة بن أرطاة روى عن كثير بن شهاب وروى عنه أبو إسحاق السبيعي", "source": "w1"}
+{"entry": "4783", "critic": null, "teacher_name": null, "raw": "يحيى بن معين: لم يسمع الحسن من سمرة", "source": "w1"}
+{"entry": "4902", "critic": null, "teacher_name": null, "raw": "سفيان الثوري (عبر أبي نعيم): قيس بن الربيع قد سمع (الحديث المعروض عليه)", "source": "w1"}
+{"entry": "4902", "critic": null, "teacher_name": null, "raw": "علي بن المديني: قيس بن الربيع لم يسمع من إسماعيل بن كثير شيئا", "source": "w1"}
+{"entry": "4914", "critic": null, "teacher_name": null, "raw": "الترمذي: صاحب الترجمة لم يسمع منه (من الشيخ المتقدم ذكره في قائمة الشيوخ)", "source": "w1"}
+{"entry": "4942", "critic": null, "teacher_name": null, "raw": "ابن أبي حاتم: كثير بن السائب روى عن محمود بن لبيد وابني قريظة، وروى عنه محمد بن إسحاق وهشام بن عروة وعمارة بن خزيمة بن ثابت", "source": "w1"}
+{"entry": "5013", "critic": null, "teacher_name": null, "raw": "الغلابي: أبو لبيد لم يلق عمر بن الخطاب ولقي علي بن أبي طالب وكعب بن سور", "source": "w1"}
+{"entry": "5016", "critic": null, "teacher_name": null, "raw": "الليث بن سعد: لم أسمع من عبيد الله بن أبي جعفر إنما هي مناولة", "source": "w1"}
+{"entry": "5056", "critic": null, "teacher_name": null, "raw": "يحيى بن معين (عبر عباس الدوري): محمد بن إسحاق سمع من أبان بن عثمان وعطاء وأبي سلمة بن عبد الرحمن والقاسم بن محمد", "source": "w1"}
+{"entry": "5056", "critic": null, "teacher_name": null, "raw": "يحيى بن معين: وسمع محمد بن إسحاق من مكحول وعبد الرحمن بن الأسود", "source": "w1"}
+{"entry": "5056", "critic": null, "teacher_name": null, "raw": "هشام بن عروة (عبر يحيى القطان): ابن إسحاق يحدث عن فاطمة بنت المنذر والله إن رآها قط", "source": "w1"}
+{"entry": "5063", "critic": null, "teacher_name": null, "raw": "أبو حاتم: صاحب الترجمة لم يسمع من أبيه شيئا، حملوه على أن يحدث فحدث", "source": "w1"}
+{"entry": "5068", "critic": null, "teacher_name": null, "raw": "أبو داود: صاحب الترجمة سمع من محمد بن عمرو حديثا واحدا (حديث عمر بن عبد العزيز في التفليس)", "source": "w1"}
+{"entry": "5178", "critic": null, "teacher_name": null, "raw": "خالد بن عبد الله (والد محمد بن خالد) كتب حديث الأعمش ولم يسمع منه — وجادة لا سماع", "source": "w1"}
+{"entry": "5178", "critic": "أبو زرعة", "teacher_name": null, "raw": "محمد بن خالد الواسطي أخرج عن أبيه عن الأعمش كتابا (وجادة)", "source": "w1"}
+{"entry": "5224", "critic": "أبو بكر الخطيب", "teacher_name": null, "raw": "رواية هذا الراوي عن ميمون بن مهران خاصة (لا عن غيره)", "source": "w1"}
+{"entry": "5233", "critic": "أبو حاتم", "teacher_name": null, "raw": "سفيان الثوري لم يقصد الرواية عن الكلبي؛ كان يحكي حكاية على التعجب فيعلقها الحاضرون رواية عنه", "source": "w1"}
+{"entry": "5233", "critic": null, "teacher_name": null, "raw": "أبو صالح لم يقرأ على الكلبي من التفسير شيئا (حلف على ذلك)", "source": "w1"}
+{"entry": "5279", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "محمد بن سيرين سمع من أنس وابن عمر وعمران بن حصين وأبي هريرة، ولم يسمع من ابن عباس شيئا — كل ما يرويه عنه فهو نبئت عن ابن عباس", "source": "w1"}
+{"entry": "5279", "critic": "شعبة", "teacher_name": null, "raw": "كل ما قال محمد بن سيرين 'نبئت عن ابن عباس' فإنما سمعه من عكرمة، لقيه أيام المختار بالكوفة", "source": "w1"}
+{"entry": "5282", "critic": "عبد الرحمن بن أبي حاتم", "teacher_name": null, "raw": "أبو حاتم كتب عن هذا الراوي بطرسوس وروى عنه", "source": "w1"}
+{"entry": "5282", "critic": "عبد الرحمن بن أبي حاتم", "teacher_name": null, "raw": "أبو حاتم كتب عن هذا الراوي بطرسوس وروى عنه", "source": "w1"}
+{"entry": "5291", "critic": "أبو سعيد بن يونس", "teacher_name": null, "raw": "روى عن أبي علي الهمداني", "source": "w1"}
+{"entry": "5319", "critic": null, "teacher_name": null, "raw": "محمد بن عباد المكي تفرد برواية حديث ابن عباس عن النبي ﷺ — لا يعلم أحد رواه غيره", "source": "w1"}
+{"entry": "5395", "critic": "أبو بكر الخطيب", "teacher_name": null, "raw": "شعبة لم يرو عن أبي الرجال محمد بن عبد الرحمن شيئا؛ من روى الحديث عن شعبة عنه فقد وهم", "source": "w1"}
+{"entry": "5408", "critic": "يحيى بن معين", "teacher_name": null, "raw": "ابن أبي ذئب لم يسمع من الزهري شيئا — روايته عنه عرض لا سماع", "source": "w1"}
+{"entry": "5408", "critic": "يحيى بن معين", "teacher_name": null, "raw": "ابن أبي ذئب سمع من عكرمة", "source": "w1"}
+{"entry": "5520", "critic": "أبو سعيد بن يونس", "teacher_name": null, "raw": "لم يحدث عن هذا الراوي غير ابن وهب (روى عنه ابن وهب وجده، وهو قريب السن من ابن وهب)", "source": "w1"}
+{"entry": "5533", "critic": "صالح بن محمد الأسدي", "teacher_name": null, "raw": "هشام بن عمار روى حديث مقتل عثمان عن محمد بن عيسى عن ابن أبي ذئب عن الزهري، وأبى أن يقول 'حدثنا ابن أبي ذئب' وقال 'عن ابن أبي ذئب' فقط", "source": "w1"}
+{"entry": "5533", "critic": "صالح بن محمد الأسدي", "teacher_name": null, "raw": "في كتاب محمد بن عيسى: عن إسماعيل بن يحيى ابن عبيد الله، عن ابن أبي ذئب — فليس له سماع مباشر من ابن أبي ذئب في هذا الحديث", "source": "w1"}
+{"entry": "5631", "critic": "أبو حاتم", "teacher_name": null, "raw": "علي بن المديني كتب عن محمد بن المنهال كتاب يزيد بن زريع", "source": "w1"}
+{"entry": "5696", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "يحيى بن سعيد القطان حدث عن هذا الراوي بنحو عشرين حديثا", "source": "w1"}
+{"entry": "5715", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "محمد بن يوسف الفريابي سمع من سفيان الثوري بالكوفة وصحبه وسمع منه", "source": "w1"}
+{"entry": "5715", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "أحمد بن حنبل كتب عن الفريابي بمكة", "source": "w1"}
+{"entry": "5765", "critic": null, "teacher_name": null, "raw": "وهيب بن خالد: رأيت مبارك بن فضالة يجالس يونس بن عبيد ويحدث في حلقته ويونس يسمع", "source": "w1"}
+{"entry": "5783", "critic": null, "teacher_name": null, "raw": "مجاهد بن جبر لم يسمع من عائشة؛ روايته عنها مرسلة (أبو حاتم ويحيى بن معين)", "source": "w1"}
+{"entry": "5783", "critic": null, "teacher_name": null, "raw": "مجاهد بن جبر: عرضت القرآن على ابن عباس ثلاثين مرة", "source": "w1"}
+{"entry": "5818", "critic": null, "teacher_name": null, "raw": "إسحاق بن راهويه سمع من محمود بن غيلان حديثين", "source": "w1"}
+{"entry": "5829", "critic": null, "teacher_name": null, "raw": "أحمد بن حنبل: أخذ مالك كتاب مخرمة بن بكير فنظر فيه، فكل ما يقول مالك «بلغني عن سليمان بن يسار» فهو من كتاب مخرمة", "source": "w1"}
+{"entry": "5829", "critic": null, "teacher_name": null, "raw": "يحيى بن معين: مخرمة بن بكير لم يسمع كتاب أبيه؛ وقع إليه الكتاب (وجادة)", "source": "w1"}
+{"entry": "5829", "critic": null, "teacher_name": null, "raw": "مخرمة بن بكير قال لموسى بن سلمة: لم أدرك أبي، ولكن هذه كتبه", "source": "w1"}
+{"entry": "5829", "critic": null, "teacher_name": null, "raw": "معن بن عيسى: مخرمة سمع من أبيه، وعرض عليه ربيعة أشياء من رأي سليمان بن يسار", "source": "w1"}
+{"entry": "5829", "critic": null, "teacher_name": null, "raw": "علي بن المديني: لا أظن مخرمة سمع من أبيه كتاب سليمان؛ لعله سمع الشيء اليسير", "source": "w1"}
+{"entry": "5829", "critic": null, "teacher_name": null, "raw": "مخرمة بن بكير حلف لمالك أنه سمع من أبيه ما يحدث به عنه", "source": "w1"}
+{"entry": "5949", "critic": null, "teacher_name": null, "raw": "يحيى بن سعيد القطان: قتادة لم يسمع من مسلم بن يسار؛ ولم يسمع من نافع (بينهما يعلى بن حكيم)", "source": "w1"}
+{"entry": "5970", "critic": null, "teacher_name": null, "raw": "يحيى بن معين: المسيب بن رافع لم يسمع من أحد من الصحابة إلا البراء بن عازب وأبا إياس عامر بن عبدة", "source": "w1"}
+{"entry": "5994", "critic": null, "teacher_name": null, "raw": "أبو حاتم: مطر الوراق سمع ممن هو أكبر من حفصة (جوابا لابنه عن سماعه من حفصة)", "source": "w1"}
+{"entry": "6006", "critic": null, "teacher_name": null, "raw": "أبو حاتم: المطلب بن عبد الله بن حنطب لم يدرك عائشة (روايته عنها مرسلة)؛ ويشبه أن يكون أدرك جابرا", "source": "w1"}
+{"entry": "6006", "critic": null, "teacher_name": null, "raw": "أبو حاتم: رواية المطلب عن غير عائشة وجابر من الصحابة مرسلة؛ وعامة حديثه مراسيل", "source": "w1"}
+{"entry": "6006", "critic": null, "teacher_name": null, "raw": "أبو زرعة: نرجو أن يكون المطلب بن عبد الله بن حنطب سمع من عائشة", "source": "w1"}
+{"entry": "6017", "critic": null, "teacher_name": null, "raw": "يحيى بن معين: كنت آخذ عن أبي كامل مظفر بن مدرك هذا الشأن (الحديث)", "source": "w1"}
+{"entry": "6037", "critic": null, "teacher_name": null, "raw": "هشام الدستوائي سمع عن قتادة عشرة آلاف حديث (بقول ابنه معاذ بن هشام)", "source": "w1"}
+{"entry": "6104", "critic": null, "teacher_name": null, "raw": "أبو حاتم: معمر بن راشد أدرك وكتب عن الزهري وعمرو بن دينار وأبي إسحاق والأعمش وقتادة ويحيى بن أبي كثير", "source": "w1"}
+{"entry": "6104", "critic": null, "teacher_name": null, "raw": "معمر بن راشد عرض أحاديث همام بن منبه عليه وسمع منه سماعا نحو ثلاثين حديثا (بقول هشام بن يوسف)", "source": "w1"}
+{"entry": "6112", "critic": null, "teacher_name": null, "raw": "معمر: رأيت الأعمش وانطلقت إليه مرارا وإلى الثوري ومندل بن علي وابن أبي ليلى، ولم أكتب عن الأعمش شيئا", "source": "w1"}
+{"entry": "6112", "critic": null, "teacher_name": null, "raw": "معمر: رأيت الأعمش وانطلقت إليه مرارا وإلى الثوري ومندل بن علي وابن أبي ليلى، ولم أكتب عن الأعمش شيئا", "source": "w1"}
+{"entry": "6143", "critic": null, "teacher_name": null, "raw": "أبو داود: مغيرة سمع من مجاهد وأبي وائل وأبي رزين، وسمع من إبراهيم مئة وثمانين حديثا، ومغيرة لا يدلس", "source": "w1"}
+{"entry": "6143", "critic": null, "teacher_name": null, "raw": "أبو جعفر الرازي: إنما سمع مغيرة من إبراهيم أربعة أحاديث (نقله جرير فلم يعلق)", "source": "w1"}
+{"entry": "6143", "critic": null, "teacher_name": null, "raw": "علي بن المديني: في كتاب جرير مغيرة عن إبراهيم مئة سماع؛ وأبو داود: أدخل مغيرة بينه وبين إبراهيم قريبا من عشرين رجلا", "source": "w1"}
+{"entry": "6161", "critic": null, "teacher_name": null, "raw": "مقاتل بن سليمان يزعم إدراك الضحاك بن مزاحم: كنت آتيه مع أبي ويغلق علينا باب واحد (جوابا لسفيان بن عيينة)", "source": "w1"}
+{"entry": "6161", "critic": null, "teacher_name": null, "raw": "مقاتل يدعي السماع من الضحاك: كان يغلق علي وعليه الباب (سأله ابن عيينة بنقل عبد الرزاق)", "source": "w1"}
+{"entry": "6161", "critic": null, "teacher_name": null, "raw": "مقاتل: أغلق علي وعلى الضحاك باب أربع سنين (دعوى ملازمة طويلة)", "source": "w1"}
+{"entry": "6161", "critic": null, "teacher_name": null, "raw": "إبراهيم: مقاتل لم يسمع من مجاهد شيئا ولم يلقه؛ وإنما جمع تفسير الناس وفسر عليه من غير سماع", "source": "w1"}
+{"entry": "6166", "critic": null, "teacher_name": null, "raw": "شعبة: الحكم بن عتيبة لم يسمع حديث مقسم في الحجامة والصيام من مقسم (نقله أحمد بن حنبل بواسطة الميموني)", "source": "w1"}
+{"entry": "6166", "critic": null, "teacher_name": null, "raw": "أحمد بن حنبل: الحكم لم يسمع من مقسم إلا أربعة أحاديث، وأما غير ذلك فأخذها من كتاب", "source": "w1"}
+{"entry": "6167", "critic": null, "teacher_name": null, "raw": "أبو مسهر: مكحول لم يسمع من عنبسة بن أبي سفيان، ولا يدري أدركه أم لا (رواه يحيى بن معين بواسطة عباس الدوري)", "source": "w1"}
+{"entry": "6167", "critic": null, "teacher_name": null, "raw": "أبو مسهر (سأله أبو حاتم): مكحول سمع من أنس بن مالك؛ ولم يلتفت إلى سماعه من أبي هند الداري، وتوقف في واثلة بن الأسقع", "source": "w1"}
+{"entry": "6167", "critic": null, "teacher_name": null, "raw": "النسائي: مكحول لم يسمع من عنبسة بن أبي سفيان", "source": "w1"}
+{"entry": "6172", "critic": null, "teacher_name": null, "raw": "يحيى بن معين (بواسطة عباس الدوري): يحيى بن أبي كثير لم يلق أبا سلام ولم يسمع منه شيئا", "source": "w1"}
+{"entry": "6172", "critic": null, "teacher_name": null, "raw": "يحيى بن أبي كثير: كل شيء عن أبي سلام فإنما هو كتاب (رواه حرب بن شداد بواسطة عبد الصمد بن عبد الوارث)", "source": "w1"}
+{"entry": "6193", "critic": null, "teacher_name": null, "raw": "يزيد بن أبي حبيب عيّن «منصور» في حديث محمد بن يحيى الذهلي عن أبي الخير عن دحية بأنه منصور بن يزيد الكلبي (نقله الحاكم عن خط أبي عمرو المستملي)", "source": "w1"}
+{"entry": "6196", "critic": null, "teacher_name": null, "raw": "علي بن معبد: حدثنا منصور بن صقير، ورأى أحمد بن حنبل يكتب عنه الحديث", "source": "w1"}
+{"entry": "6240", "critic": null, "teacher_name": null, "raw": "شعبة لقي أبا الفيض الحمصي بواسط (ذكره أبو الحسن بن سميع في الطبقة الرابعة)", "source": "w1"}
+{"entry": "6280", "critic": null, "teacher_name": null, "raw": "يحيى بن معين (بواسطة أحمد بن إبراهيم الدورقي): موسى بن عبيدة عن أخيه عبد الله بن عبيدة عن جابر مرسل", "source": "w1"}
+{"entry": "6281", "critic": null, "teacher_name": null, "raw": "يحيى بن معين (بواسطة عباس الدوري): عبد الله بن المبارك سمع من موسى بن عقبة، وأما إبراهيم ومحمد (أخواه) فلم يسمع منهما", "source": "w1"}
+{"entry": "6335", "critic": null, "teacher_name": null, "raw": "عمرو بن علي الفلاس: ميمون بن أبي شبيب حدث عن عمر بن الخطاب وعبد الله بن مسعود وأصحاب النبي ﷺ، وليس عندنا في شيء منه «سمعت»، ولم يُعلم له سماع منهم", "source": "w1"}
+{"entry": "6335", "critic": null, "teacher_name": null, "raw": "أبو داود: ميمون بن أبي شبيب لم يدرك عائشة", "source": "w1"}
+{"entry": "6346", "critic": null, "teacher_name": null, "raw": "محمد بن المثنى: ما سمعت يحيى بن سعيد القطان ولا عبد الرحمن بن مهدي يحدثان عن سفيان الثوري عن أبي حمزة الأعور (ميمون) شيئا قط", "source": "w1"}
+{"entry": "6347", "critic": null, "teacher_name": null, "raw": "البخاري عن عمرو بن علي الفلاس: ميمون أبو المغلس يروي عن أبي نجيح مرسلا", "source": "w1"}
+{"entry": "6359", "critic": null, "teacher_name": null, "raw": "علي بن المديني (بواسطة أبي الحسن بن البراء): نافع بن جبير بن مطعم آخر الاثني عشر من أصحاب زيد بن ثابت الذين كانوا يأخذون عنه ويفتون بفتواه، وفي القائمة من لقيه ومن لم يلقه", "source": "w1"}
+{"entry": "6429", "critic": null, "teacher_name": null, "raw": "يحيى بن معين أخذ كتاب نافع بن يزيد من أبي الأسود على الصدق بعد تصريح أبي الأسود أن تحمله منه قراءة وتحديثا وإجازة لا يميز بينها، فانتسخه منه (بواسطة هارون بن سعيد الأيلي عن رجل يثق به)", "source": "w1"}
+{"entry": "6465", "critic": null, "teacher_name": null, "raw": "عمرو بن علي الفلاس: يحيى بن سعيد القطان وعبد الرحمن بن مهدي لم يكونا يحدثان عن نفيع أبي داود الأعمى", "source": "w1"}
+{"entry": "6465", "critic": null, "teacher_name": null, "raw": "قتادة (بواسطة همام بن يحيى): أبو داود الأعمى لم يلق البدريين الثمانية عشر الذين يزعم لقاءهم؛ كان سائلا قبل الجارف، وما حدث الحسن ولا سعيد بن المسيب عن بدري مشافهة إلا سعد بن مالك", "source": "w1"}
+{"entry": "6465", "critic": null, "teacher_name": null, "raw": "أحمد بن حنبل (بواسطة أحمد بن أبي يحيى): أبو داود الأعمى يقول «سمعت العبادلة: ابن عمر وابن عباس وابن الزبير» ولم يسمع منهم شيئا", "source": "w1"}
+{"entry": "6527", "critic": null, "teacher_name": null, "raw": "أبو داود حدث عن هارون بن المغيرة", "source": "w1"}
+{"entry": "6540", "critic": null, "teacher_name": null, "raw": "أحمد بن حنبل: أبو النضر هاشم بن القاسم كتب عن شعبة إملاء", "source": "w1"}
+{"entry": "6553", "critic": null, "teacher_name": null, "raw": "عباس بن عبد العظيم العنبري (سمعه عبدان الأهوازي): الذي يحدث به هدبة بن خالد هي كتب أمية بن خالد", "source": "w1"}
+{"entry": "6553", "critic": null, "teacher_name": null, "raw": "هدبة بن خالد أقر بنفسه مرارا: الكتب كتب أمية (بن خالد) — حكاه الفضل بن الحباب وسمعه ابن عدي من بعض أصحابه", "source": "w1"}
+{"entry": "6572", "critic": "يحيى بن سعيد القطان", "teacher_name": null, "raw": "هشام بن حسان لقي أبا مجلز بخراسان وروى عنه حديثا أو حديثين، بشهادة يحيى بن سعيد القطان (بواسطة علي بن المديني)", "source": "w1"}
+{"entry": "6572", "critic": null, "teacher_name": null, "raw": "جرير بن حازم: ما رأيت هشام بن حسان عند الحسن قط، وإنما كان أشعث عنده", "source": "w1"}
+{"entry": "6572", "critic": null, "teacher_name": null, "raw": "جرير بن حازم (يرويه ابنه وهب): جلست إلى الحسن سبع سنين ما رأيت هشاما عنده قط", "source": "w1"}
+{"entry": "6572", "critic": null, "teacher_name": null, "raw": "عمرو بن عبيد: لم أر هشاما عند الحسن قط، ولا جاء معنا عند الحسن قط", "source": "w1"}
+{"entry": "6595", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "أحمد بن حنبل لازم هشيم بن بشير أربع أو خمس سنين وسمع منه", "source": "w1"}
+{"entry": "6595", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "أحمد بن حنبل سمع من هشيم وحفظ كل شيء سمعته منه قبل موته", "source": "w1"}
+{"entry": "6600", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "معمر بن راشد أدرك همام بن منبه وقد كبر فقرأ عليه صحيفته حتى إذا مل أخذ معمر فقرأ عليه الباقي", "source": "w1"}
+{"entry": "6600", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "همام بن منبه جالس أبا هريرة بالمدينة فسمع منه أحاديث، وهي نحو من أربعين ومئة حديث بإسناد واحد، وروى عنه أخوه وهب بن منبه", "source": "w1"}
+{"entry": "6620", "critic": null, "teacher_name": null, "raw": "عمرو بن عاصم الكلابي كتب صحيفة عوف عن هوذة بن خليفة منذ زمن طويل", "source": "w1"}
+{"entry": "6661", "critic": "البخاري", "teacher_name": null, "raw": "الأوزاعي روى عن واصل بن أبي جميل أحاديث مرسلة، لا يوجد فيها مسند", "source": "w1"}
+{"entry": "6665", "critic": "عمرو بن علي", "teacher_name": null, "raw": "يحيى بن سعيد القطان وعبد الرحمن بن مهدي كانا يحدثان عن أبي حرة", "source": "w1"}
+{"entry": "6675", "critic": "سفيان بن عيينة", "teacher_name": null, "raw": "لم يجالس الزهري، وجالس ابنه الزهري", "source": "w1"}
+{"entry": "6675", "critic": "سفيان بن عيينة", "teacher_name": null, "raw": "وائل بن داود لم يسمع من ابنه شيئا، إنما نظر في كتابه حديث الوليمة", "source": "w1"}
+{"entry": "6684", "critic": null, "teacher_name": null, "raw": "ورقاء بن عمر قرأ نصف كتاب التفسير على ابن أبي نجيح، وقرأ ابن أبي نجيح عليه النصف الآخر", "source": "w1"}
+{"entry": "6695", "critic": null, "teacher_name": null, "raw": "وكيع بن الجراح اختلف إلى الأعمش سنتين", "source": "w1"}
+{"entry": "6734", "critic": null, "teacher_name": null, "raw": "الوليد بن محمد الموقري زعم أنه أقام مع الزهري عشر سنين", "source": "w1"}
+{"entry": "6737", "critic": "علي بن المديني", "teacher_name": null, "raw": "علي بن المديني حدث عن عبد الرحمن بن مهدي عن الوليد بن مسلم، ثم سمع من الوليد بن مسلم نفسه", "source": "w1"}
+{"entry": "6772", "critic": "يحيى بن معين", "teacher_name": null, "raw": "أبو مجلز لم يسمع من حذيفة، ولم يلق سمرة بن جندب ولا عمران بن حصين", "source": "w1"}
+{"entry": "6786", "critic": null, "teacher_name": null, "raw": "يحيى بن أكثم سمع من حفص بن غياث عشرة أحاديث فقط ثم نسخ سائر أحاديث حفص", "source": "w1"}
+{"entry": "6786", "critic": "يحيى بن معين", "teacher_name": null, "raw": "يحيى بن أكثم ادعى سماع أربعة آلاف حديث من ابن المبارك عن يونس الأيلي إملاء", "source": "w1"}
+{"entry": "6786", "critic": null, "teacher_name": null, "raw": "يحيى بن أكثم سمع من ابن المبارك وهو صغير", "source": "w1"}
+{"entry": "6786", "critic": "أبو حاتم", "teacher_name": null, "raw": "يحيى بن سعيد لم يكتب عن يحيى بن أبي أنيسة", "source": "w1"}
+{"entry": "6798", "critic": "شعبة", "teacher_name": null, "raw": "يحيى بن الجزار لم يسمع من علي بن أبي طالب إلا ثلاثة أشياء", "source": "w1"}
+{"entry": "6817", "critic": "أبو موسى محمد بن المثنى", "teacher_name": null, "raw": "يحيى بن سعيد القطان وعبد الرحمن بن مهدي لم يحدثا قط عن سفيان الثوري عن أبي جناب الكلبي", "source": "w1"}
+{"entry": "6836", "critic": "العجلي", "teacher_name": null, "raw": "يزيد بن هارون لقي يحيى بن سعيد الأنصاري بالحيرة وروى عنه نحوا من مئة حديث وسبعين حديثا", "source": "w1"}
+{"entry": "6849", "critic": "أبو زرعة", "teacher_name": null, "raw": "إبراهيم بن موسى الرازي وأبو زرعة تعلما الحديث من يحيى بن الضريس", "source": "w1"}
+{"entry": "6868", "critic": "أبو داود", "teacher_name": null, "raw": "أحمد بن حنبل لم يحدث يحيى الحماني بحديث إسحاق الأزرق عن شريك", "source": "w1"}
+{"entry": "6868", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "أحمد بن حنبل لم يحدث يحيى الحماني ولم يسمع الحماني منه شيئا", "source": "w1"}
+{"entry": "6868", "critic": "يحيى بن معين", "teacher_name": null, "raw": "ابن سليم وضرار بن صرد سمعا الأحاديث التي يحدثان بها من يحيى الحماني", "source": "w1"}
+{"entry": "6952", "critic": "أبو داود", "teacher_name": null, "raw": "يحيى بن يعمر لم يسمع من عائشة", "source": "w1"}
+{"entry": "6958", "critic": "عمرو بن علي", "teacher_name": null, "raw": "يحيى بن سعيد القطان لم يكن يحدث عن يزيد الرقاشي، وعبد الرحمن بن مهدي كان يحدث عنه", "source": "w1"}
+{"entry": "6958", "critic": "أبو موسى محمد بن المثنى", "teacher_name": null, "raw": "عبد الرحمن بن مهدي حدث عن الربيع بن صبيح عن يزيد الرقاشي", "source": "w1"}
+{"entry": "6966", "critic": "علي بن المديني", "teacher_name": null, "raw": "إبراهيم النخعي روى عن يزيد بن أوس عن علقمة، ويزيد ممن لم يرو عنه غيره", "source": "w1"}
+{"entry": "7026", "critic": "أبو حاتم الرازي", "teacher_name": null, "raw": "يزيد بن عبد المزني روايته عن النبي ﷺ مرسلة؛ روى عنه أيوب بن موسى", "source": "w1"}
+{"entry": "7035", "critic": "أبو بكر بن خزيمة", "teacher_name": null, "raw": "عمرو بن دينار لم يرو عن يزيد بن عياض؛ من روى عنه عمرو غيره، فعمرو أجل وأكبر سنا من أن يروي عنه", "source": "w1"}
+{"entry": "7058", "critic": "أبو حاتم الرازي", "teacher_name": null, "raw": "يزيد بن نعامة الضبي تابعي لا صحبة له؛ إثبات البخاري لصحبته غلط", "source": "w1"}
+{"entry": "7082", "critic": "يحيى بن معين", "teacher_name": null, "raw": "يحيى بن معين سمع المغازي من يعقوب بن إبراهيم بن سعد", "source": "w1"}
+{"entry": "7089", "critic": "البخاري", "teacher_name": null, "raw": "سلمة بن يعقوب لا يعرف له سماع من أبي هريرة، ويعقوب لا يعرف له سماع من أبيه سلمة", "source": "w1"}
+{"entry": "7116", "critic": "يحيى بن معين", "teacher_name": null, "raw": "هشيم سمع من يعلى بن عطاء وهو صغير جدا", "source": "w1"}
+{"entry": "7158", "critic": "أبو داود", "teacher_name": null, "raw": "لا يروي عن يوسف بن مهران إلا علي بن زيد", "source": "w1"}
+{"entry": "7170", "critic": "يحيى بن معين", "teacher_name": null, "raw": "يحيى بن معين وأبو خيثمة كتبا عن صاحب الترجمة", "source": "w1"}
+{"entry": "7173", "critic": "أبو موسى محمد بن المثنى", "teacher_name": null, "raw": "يحيى القطان وعبد الرحمن بن مهدي لم يحدثا عن سفيان عن يونس بن خباب", "source": "w1"}
+{"entry": "7240", "critic": null, "teacher_name": null, "raw": "ابن جريج روى عن أبي بكر بن أبي سبرة كتابة: كتب له ألف حديث ودفعها إليه، ما قرأها علي ولا قرأتها عليه", "source": "w1"}
+{"entry": "7256", "critic": "أبو داود", "teacher_name": null, "raw": "أبو بكر بن أبي موسى سمع من أبيه أبي موسى الأشعري", "source": "w1"}
+{"entry": "7514", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "لا يعرف لأبي العشراء حديث مروي عنه غير حديث الذكاة", "source": "w1"}
+{"entry": "7558", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "لا يروي عنه أحد غير قتادة", "source": "w1"}
+{"entry": "7592", "critic": "البخاري", "teacher_name": null, "raw": "عبد الله بن سهل سمع عائشة", "source": "w1"}
+{"entry": "7609", "critic": "علي بن المديني", "teacher_name": null, "raw": "لا يروي عنه غير شعبة", "source": "w1"}
+{"entry": "7639", "critic": "البخاري", "teacher_name": null, "raw": "وكيع سمع منه", "source": "w1"}
+{"entry": "7639", "critic": "البخاري", "teacher_name": null, "raw": "وكيع سمع منه", "source": "w1"}
+{"entry": "7655", "critic": "عمرو بن علي", "teacher_name": null, "raw": "يحيى بن سعيد القطان وعبد الرحمن بن مهدي لم يحدثا عن أبي المهزم شيئا قط", "source": "w1"}
+{"entry": "7660", "critic": "علي بن المديني", "teacher_name": null, "raw": "لا يروي عنه غير سليمان بن المغيرة", "source": "w1"}
+{"entry": "7660", "critic": "علي بن المديني", "teacher_name": null, "raw": "لا يروي عنه غير سليمان بن المغيرة", "source": "w1"}
+{"entry": "7689", "critic": "الدارقطني", "teacher_name": null, "raw": "ما حدث عنه غيره", "source": "w1"}
+{"entry": "665", "critic": "", "teacher_name": null, "raw": "قبض رسول الله ﷺ، وبسر صغير، ولم يسمع من رسول الله ﷺ شيئا في روايتنا", "source": "w2"}
+{"entry": "682", "critic": "", "teacher_name": null, "raw": "أخبرني أن سماعه وسماع بشر بن الحارث من عيسى واحد", "source": "w2"}
+{"entry": "691", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "سمعت من ابيك شيئا؟ قال: لا. قال: فقرئ عليه وأنت حاضر؟ قال: لا. قال: فقرأت عليه؟ قال: لا. قال: فأجاز لك؟ قال: نعم", "source": "w2"}
+{"entry": "691", "critic": "أبو زرعة", "teacher_name": null, "raw": "سماعه كسماع أبي اليمان، إنما كان إجازة", "source": "w2"}
+{"entry": "796", "critic": "محمد بن سعد", "teacher_name": null, "raw": "وسمع من كعب علما كثيرا", "source": "w2"}
+{"entry": "1216", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "سمع الحسن من ابن عمر، وأنس، وابن مغفل، وعمرو بن تغلب", "source": "w2"}
+{"entry": "1216", "critic": "أبو حاتم", "teacher_name": null, "raw": "قد سمع من هؤلاء الأربعة، ويصح له السماع من أبي برزة ، ومن غيرهم، ولا يصح له السماع من جندب ولا من معقل بن يسار، ولا من عمران بن حصين، ولا من أبي هريرة", "source": "w2"}
+{"entry": "1216", "critic": "", "teacher_name": null, "raw": "والله ما حدثنا الحسن عن بدري واحد مشافهة", "source": "w2"}
+{"entry": "1216", "critic": "", "teacher_name": null, "raw": "لم يسمع الحسن من سمرة", "source": "w2"}
+{"entry": "1252", "critic": "شعبة", "teacher_name": null, "raw": "روى الحسن بن عمارة، عن الحكم، عن يحيى بن الجزار، عن علي سبعة أحاديث، فسألت الحكم عنها، فقال: ما سمعت منها شيئا", "source": "w2"}
+{"entry": "1252", "critic": "سفيان", "teacher_name": null, "raw": "قال شبيب: إني لم أسمعه من عروة", "source": "w2"}
+{"entry": "1589", "critic": "البخاري", "teacher_name": null, "raw": "فإن صح قول موسى بن عقبة أن يزيد بن ثابت قتل أيام اليمامة في عهد أبي بكر فإن خارجة لم يدرك يزيد", "source": "w2"}
+{"entry": "1619", "critic": "يحيى بن معين", "teacher_name": null, "raw": "هشيم لم يسمع بن خالد بن سلمة وسمع منه الثوري، وابن عيينة", "source": "w2"}
+{"entry": "1707", "critic": "سفيان بن عيينة", "teacher_name": null, "raw": "زعم أنه رأى عمرو بن حريث؟ فقال: كذب لعله رأى جعفر بن عمرو بن حريث", "source": "w2"}
+{"entry": "1707", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "رأى خلف بن خليفة عمرو بن حريث؟ قال: لا ولكنه عندي شبه عليه حين قال: رأيت عمرو بن حريث", "source": "w2"}
+{"entry": "1707", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "هذا ابن عيينة، وشعبة والحجاج لم يروا عمرو بن حريث، يراه خلف؟ ! ما هو عندي إلا شبه عليه", "source": "w2"}
+{"entry": "2088", "critic": "يحيى بن معين", "teacher_name": null, "raw": "لم يسمع من جابر، ولا من أبي هريرة", "source": "w2"}
+{"entry": "2095", "critic": "الحافظ أبو بكر الخطيب", "teacher_name": null, "raw": "عنى بذلك سماع زيد من معاوية بن صالح الحضرمي، وكان يتولى قضاء الأندلس، فظن أحمد أن زيدا سمع منه هناك، وهذا وهم منه ﵀ وأحسب أن زيدا سمع منه بمكة، فإن عبد الرحمن بن مهدي سمع منه بمكة", "source": "w2"}
+{"entry": "2096", "critic": "", "teacher_name": null, "raw": "أنا سمعت من زيد بن حبان قبل أن يفسد أو يتغير", "source": "w2"}
+{"entry": "2149", "critic": "البخاري", "teacher_name": null, "raw": "لم يسمع من عائشة", "source": "w2"}
+{"entry": "2199", "critic": "علي بن المديني", "teacher_name": null, "raw": "سعد بن إبراهيم سمع من عبد الله بن جعفر؟ قال: ليس فيه سماع. ثم قال علي: لم يلق سعد بن إبراهيم أحدا من أصحاب النبي ﷺ", "source": "w2"}
+{"entry": "2199", "critic": "علي بن المديني", "teacher_name": null, "raw": "كان سعد بن إبراهيم لا يحدث بالمدينة، فلذلك لم يكتب عنه أهل المدينة، ومالك لم يكتب عنه، وإنما سمع منه شعبة وسفيان بواسط، وسمع منه ابن عيينة بمكة شيئا يسيرا", "source": "w2"}
+{"entry": "2209", "critic": "أحمد بن صالح المصري", "teacher_name": null, "raw": "سنان بن سعد سمع أنسا؟ فغضب من إجلاله له", "source": "w2"}
+{"entry": "2240", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "ربما ابتدأنا الجريري، وكان قد أنكر", "source": "w2"}
+{"entry": "2240", "critic": "يحيى بن معين", "teacher_name": null, "raw": "لا نكذب الله، سمعنا من الجريري وهو مختلط", "source": "w2"}
+{"entry": "2240", "critic": "أبو داود", "teacher_name": null, "raw": "أرواهم عن الجريري إسماعيل بن علية، وكل من أدرك أيوب فسماعه من الجريري جيد", "source": "w2"}
+{"entry": "2264", "critic": "", "teacher_name": null, "raw": "قد لقي مالكا، وكان أبوه وصي مالك", "source": "w2"}
+{"entry": "2327", "critic": "أبو داود", "teacher_name": null, "raw": "سألت أبا داود عن سماع وكيع فقال: بعد الهزيمة، يعني من سعيد بن أبي عروبة", "source": "w2"}
+{"entry": "2327", "critic": "النسائي", "teacher_name": null, "raw": "من حدث عنه سعيد بن أبي عروبة ولم يسمع منه، لم يسمع من: عمر وبن دينار، ولا من هشام بن عروة، ولا من زيد بن أسلم، ولا من عبيد الله بن عمر، ولا من أبي الزناد، ولا من الحكم، ولا من حماد، ولا من إسماعيل بن أبي خالد", "source": "w2"}
+{"entry": "2357", "critic": "يحيى بن معين", "teacher_name": null, "raw": "كان عنده كتاب عن منصور، فقال له رجل: سمعت هذا من منصور؟ قال: حتى يجئ ابني فاسأله", "source": "w2"}
+{"entry": "2407", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "ما سمع الثوري من آبو عون غير هذا الحديث الواحد، يعني: حديث الوضوء مما مست النار - والباقي يرسلها مرسلة", "source": "w2"}
+{"entry": "2450", "critic": "", "teacher_name": null, "raw": "أبوك سمع من أبي هريرة؟ قال: من حدثك إن أبي سمع من أحد من الصحابة غير سهل بن سعد فقد كذب", "source": "w2"}
+{"entry": "2456", "critic": "البخاري", "teacher_name": null, "raw": "سليمان بن يسار، لم يسمع عندي من سلمة بن صخر", "source": "w2"}
+{"entry": "2469", "critic": "البخاري", "teacher_name": null, "raw": "ولا يعرف أنه سمع من عمار أم لا", "source": "w2"}
+{"entry": "2571", "critic": "أبو مسهر", "teacher_name": null, "raw": "لم يدرك سليمان بن موسى كثير بن مرة، ولا عبد الرحمن بن غنم", "source": "w2"}
+{"entry": "2571", "critic": "أبو حاتم", "teacher_name": null, "raw": "لم يلق سليمان بن موسى أبا سيارة والحديث مرسل", "source": "w2"}
+{"entry": "2702", "critic": "وكيع", "teacher_name": null, "raw": "ما عرفناه بعطاء بن السائب ولا بمغيرة", "source": "w2"}
+{"entry": "2710", "critic": "أبو داود", "teacher_name": null, "raw": "عبد الله بن شداد بن الهاد، عن أبيه سمع النبي ﷺ؟ فقال: قد روي، وما أدري", "source": "w2"}
+{"entry": "2746", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "لم يسمع أبي من شعيب بن حرب ببغداد إنما سمع منه بمكة", "source": "w2"}
+{"entry": "2756", "critic": "", "teacher_name": null, "raw": "التصريح بأن شعيبا سمع من جده عبد الله بن عمرو، ومن ابن عباس، ومن ابن عمر", "source": "w2"}
+{"entry": "2795", "critic": "", "teacher_name": null, "raw": "هذا الكتاب سمعته من الزهري وقرأه علي وقرأته عليه", "source": "w2"}
+{"entry": "2795", "critic": "", "teacher_name": null, "raw": "سألت صالحا عن هذين الحديثين، فقلت: سمعتهما من الزهري؟ قال: نعم", "source": "w2"}
+{"entry": "2795", "critic": "يحيى بن سعيد", "teacher_name": null, "raw": "لا أدري سمعته من الزهري أو قرأته", "source": "w2"}
+{"entry": "2795", "critic": "يحيى بن سعيد", "teacher_name": null, "raw": "سمعت من الزهري وقرأت عليه فلا أدري هذا من هذا", "source": "w2"}
+{"entry": "2795", "critic": "", "teacher_name": null, "raw": "هل سمعت هذا الذي ترويه عن الزهري؟ فقال: منه ما حدثني به ومنه ما قرأت عليه فلا أدري هذا من هذا", "source": "w2"}
+{"entry": "2795", "critic": "يحيى بن سعيد", "teacher_name": null, "raw": "منها ما سمعت ومنها ما لم أسمع، ومنها عرض", "source": "w2"}
+{"entry": "2834", "critic": "يحيى بن معين", "teacher_name": null, "raw": "قد سمع من ابن عمر، ورأى ابن الزبير", "source": "w2"}
+{"entry": "2834", "critic": "يحيى بن معين", "teacher_name": null, "raw": "سمع من ابن الزبير، وابن عمر", "source": "w2"}
+{"entry": "2928", "critic": "شعبة", "teacher_name": null, "raw": "الضحاك سمع من ابن عباس؟ ، قال: ما رآه قط", "source": "w2"}
+{"entry": "2928", "critic": "شعبة", "teacher_name": null, "raw": "الضحاك لم يلق ابن عباس، إنما لقي سعيد بن جبير بالري، فأخذ عنه التفسير", "source": "w2"}
+{"entry": "2928", "critic": "", "teacher_name": null, "raw": "قلت للضحاك: سمعت من ابن عباس؟ قال: لا", "source": "w2"}
+{"entry": "2928", "critic": "شعبة", "teacher_name": null, "raw": "كان ينكر أن يكون لقي ابن عباس قط", "source": "w2"}
+{"entry": "2928", "critic": "البخاري", "teacher_name": null, "raw": "لا أعلم أحدا قال: سمعت ابن عمر إلا أبو نعيم", "source": "w2"}
+{"entry": "2928", "critic": "", "teacher_name": null, "raw": "جاورت ابن عباس سبع سنين", "source": "w2"}
+{"entry": "2958", "critic": "", "teacher_name": null, "raw": "أدركت خمسين من أصحاب رسول الله ﷺ", "source": "w2"}
+{"entry": "2983", "critic": "شعبة", "teacher_name": null, "raw": "حديث أبي سفيان، عن جابر، إنما هي صحيفة، وفي رواية: إنما هو كتاب", "source": "w2"}
+{"entry": "2983", "critic": "سفيان بن عيينة", "teacher_name": null, "raw": "حديث أبي سفيان، عن جابر، إنما هي صحيفة", "source": "w2"}
+{"entry": "2983", "critic": "البخاري", "teacher_name": null, "raw": "جاورت جابرا بمكة ستة أشهر", "source": "w2"}
+{"entry": "3016", "critic": "أبو أحمد بن عدي", "teacher_name": null, "raw": "لا أعلم أحدا حدث بهذا عن شعبة غير عاصم بن علي", "source": "w2"}
+{"entry": "3016", "critic": "أبو أحمد بن عدي", "teacher_name": null, "raw": "لا أعلم رواه عن شعبة بهذا الإسناد غير عاصم", "source": "w2"}
+{"entry": "3046", "critic": "أبو داود", "teacher_name": null, "raw": "حدث عنه أحمد بثلاثة أحاديث، استعار كتاب حجاج الأعور، عن ليث بن سعد، عن هشام بن عروة، فنسخه ثم حدث به عن هشام بن عروة", "source": "w2"}
+{"entry": "3093", "critic": "يحيى بن سعيد القطان", "teacher_name": null, "raw": "قلت لعباد بن منصور الناجي: سمعتما مررت بملإ من الملائكة؟. وأن النبي ﷺ كان يكتحل ثلاثا؟ فقال: حدثني ابن أبي يحيى، عن داود بن حصين، عن عكرمة، عن ابن عباس", "source": "w2"}
+{"entry": "3216", "critic": "أبو داود", "teacher_name": null, "raw": "الزهري. سمع من عبد الله بن الحارث؟ قال: لا، سمع من بنيه من عبد الله بن عبد الله بن الحارث، ومن عبيد الله بن عبد الله بن الحارث", "source": "w2"}
+{"entry": "3280", "critic": "عمرو بن علي", "teacher_name": null, "raw": "سمعت عبد الرحمن يحدث عن عبد الله بن زيد بن أسلم، وأسامة بن زيد بن أسلم. ولم أسمعه يحدث عن عبد الرحمن بن زيد بن أسلم", "source": "w2"}
+{"entry": "3330", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "سئل أبو عبد الله، عن عبد الله بن شداد، أسمع من النبي ﷺ؟ فقال: لا", "source": "w2"}
+{"entry": "3514", "critic": "أبو موسى محمد بن المثنى", "teacher_name": null, "raw": "ما سمعت عبد الرحمن بن مهدي يحدث عن سفيان، عن عبد الملك بن أعين، وكان يحدث فيما أخبرت عنه ثم أمسك", "source": "w2"}
+{"entry": "3711", "critic": "يحيى بن سعيد", "teacher_name": null, "raw": "عبيد أبو الحسن ممن لم يدركه سفيان من مشايخ الكوفيين، وسفيان يقول: أدركناه", "source": "w2"}
+{"entry": "3821", "critic": "", "teacher_name": null, "raw": "عثمان بن أبي سودة قد أدرك عبادة وكان مولاه", "source": "w2"}
+{"entry": "3821", "critic": "أبو مسهر", "teacher_name": null, "raw": "قد أدرك عثمان عبادة بن الصامت", "source": "w2"}
+{"entry": "4050", "critic": "أبو داود", "teacher_name": null, "raw": "سمع علي بن الحسين من عائشة؟ قال: لا", "source": "w2"}
+{"entry": "4070", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "سئل أبي: سمع الحسن من سراقة؟ قال: لا، هذا علي بن زيد", "source": "w2"}
+{"entry": "4116", "critic": "أبو حاتم", "teacher_name": null, "raw": "كنت أفيد الناس عن علي بن عياش وأنا مقيم بدمشق، فيخرجون فيسمعون منه ويرجعون وأنا مقيم بدمشق حتى ورد نعيه", "source": "w2"}
+{"entry": "4260", "critic": "أبو بكر الخطيب", "teacher_name": null, "raw": "هو عمر بن محمد بن صهبان، ولم يرو عن عمر بن محمد بن زيد، ولم يسمع منه شيئا", "source": "w2"}
+{"entry": "4317", "critic": "أبو بكر الخطيب", "teacher_name": null, "raw": "أن ابن جريج تزوج أم عمر بن هارون فمن هناك أكثر السماع منه", "source": "w2"}
+{"entry": "4333", "critic": "أبو موسى محمد بن المثنى", "teacher_name": null, "raw": "ما سمعت عبد الرحمن يحدث عن عمرو بن ثابت", "source": "w2"}
+{"entry": "4360", "critic": "", "teacher_name": null, "raw": "جالست جابرا، وابن عمر، وابن عباس", "source": "w2"}
+{"entry": "4360", "critic": "أبو زرعة", "teacher_name": null, "raw": "سئل أبو زرعة: هل سمع عمرو بن دينار من أبي هريرة؟ قال: لا، لم يسمع منه", "source": "w2"}
+{"entry": "4378", "critic": "أحمد بن صالح المصري", "teacher_name": null, "raw": "كان حسن المذهب، وكان عنده شيء سمعه من الأوزاعي، وشئ عرضه عليه، وشئ أجازه له فكان يقول فيما سمع: حدثنا الأوزاعي ويقول في الباقي : الأوزاعي", "source": "w2"}
+{"entry": "4400", "critic": "شعبة", "teacher_name": null, "raw": "قال رجل لأبي إسحاق: إن شعبة يزعم أنك قد رأيت علقمة ولم تسمع منه. قال: صدق", "source": "w2"}
+{"entry": "4400", "critic": "شعبة", "teacher_name": null, "raw": "لم يسمع جدك من الحارث إلا أربعة أحاديث", "source": "w2"}
+{"entry": "4435", "critic": "", "teacher_name": null, "raw": "هل سمع عمرو بن قيس أو أدرك من أصحاب النبي ﷺ؟ قال: نعم، أدرك سبعين أو أكثر من أصحاب النبي ﷺ", "source": "w2"}
+{"entry": "4435", "critic": "", "teacher_name": null, "raw": "وقال أبو بكر البغدادي صاحب تاريخ الحمصيين : فالذي صح لنا خبرهم ممن لقي من أصحاب رسول الله ﷺ: معاوية بن أبي سفيان أدركه وحدث عنه بحديثين، وحدث عن عبد الله بن عمرو بن العاص بحديثين، وحدث عن عبد الله بن بسر بحديثين، وحدث عن أبي أمامة بحديث، وحدث عن النعمان بن بشير بحديث، وحدث عن واثلة بن الأسقع، وعن المقدام أو المقداد اختلفوا علينا فيه، فقال بعضهم عن المقدام،", "source": "w2"}
+{"entry": "4458", "critic": "البخاري", "teacher_name": null, "raw": "سمع معاذ بن جبل باليمن، وبالشام", "source": "w2"}
+{"entry": "4896", "critic": "علي بن المديني", "teacher_name": null, "raw": "روى عن بلال ولم يلقه، وروى عن عقبة بن عامر، ولا أدري سمع منه أم لا، ولم يسمع من أبي الدرداء، ولا من سلمان", "source": "w2"}
+{"entry": "4903", "critic": "عمرو بن علي", "teacher_name": null, "raw": "كان يحيى، وعبد الرحمن لا يحدثان عن قيس بن الربيع، وكان عبد الرحمن حدثنا عنه قبل ذلك ثم تركه", "source": "w2"}
+{"entry": "4903", "critic": "علي بن المديني", "teacher_name": null, "raw": "ولم يسمع قيس من إسماعيل بن كثير شيئا", "source": "w2"}
+{"entry": "4945", "critic": "عمرو بن علي", "teacher_name": null, "raw": "كان يحيى بن سعيد لا يحدث عنه، فحدثته يوما عن بشر بن المفضل عن كثير بن شنظير، فقال: كثير ابن شنظير! وكان عبد الرحمن بن مهدي يحدث عنه", "source": "w2"}
+{"entry": "5017", "critic": "يحيى بن معين", "teacher_name": null, "raw": "عن يحيى بن سعيد القطان أنه كان لا يحدث عن ليث بن أبي سليم", "source": "w2"}
+{"entry": "5017", "critic": "عمرو بن علي", "teacher_name": null, "raw": "كان يحيى لا يحدث عن ليث ابن أبي سليم، ولا عن حجاج بن أرطاة، وكان عبد الرحمن يحدث عن سفيان وغيره عنهما", "source": "w2"}
+{"entry": "5017", "critic": "شعبة", "teacher_name": null, "raw": "أين اجتمع لك هؤلاء الثلاثة: عطاء، وطاووس، ومجاهد؟", "source": "w2"}
+{"entry": "5017", "critic": "شعبة", "teacher_name": null, "raw": "أين اجتمع لك عطاء، وطاووس، ومجاهد؟", "source": "w2"}
+{"entry": "5057", "critic": "يحيى بن معين", "teacher_name": null, "raw": "قد سمع محمد بن إسحاق بن أبان بن عثمان وسمع من عطاء، وسمع من أبي سلمة بن عبد الرحمن، وسمع أيضا من القاسم بن محمد", "source": "w2"}
+{"entry": "5057", "critic": "يحيى بن معين", "teacher_name": null, "raw": "وسمع من مكحول، وسمع من عبد الرحمن بن الأسود", "source": "w2"}
+{"entry": "5057", "critic": "", "teacher_name": null, "raw": "يحدث ابن إسحاق عن امرأتي فاطمة بنت المنذر والله إن رآها قط", "source": "w2"}
+{"entry": "5057", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "لعله جاء فاستأذن عليها فأذنت له", "source": "w2"}
+{"entry": "5067", "critic": "أبو حاتم", "teacher_name": null, "raw": "لم يسمع من أبيه شيئا، حملوه على أن يحدث فحدث", "source": "w2"}
+{"entry": "5173", "critic": "", "teacher_name": null, "raw": "وقال محمود أيضا : سمعت شبابة يقول: جاء أبو معاوية حتى جلس في مجلس شعبة فرفع رأسه، فقال: من هذا انظروا! فإذا هو أبو معاوية، فقال: يا أبا معاوية سمعت حديث كذا وكذا من الأعمش؟ قال: نعم.", "source": "w2"}
+{"entry": "5234", "critic": "أبو موسى محمد بن المثنى", "teacher_name": null, "raw": "وقال أبو موسى محمد بن المثنى: ما سمعت يحيى ولا عبد الرحمن يحدثان عن سفيان عن الكلبي.", "source": "w2"}
+{"entry": "5234", "critic": "أبو حاتم", "teacher_name": null, "raw": "قال عبد الرحمن بن أبي حاتم: فذكرته لأبي، وقلت: إن الثوري قد روى عنه . قال: كان لا يقصد الراوية عنه ويحكي حكاية تعجبا فيعلقه من حضره، ويجعلونه رواية عنه .", "source": "w2"}
+{"entry": "5234", "critic": "", "teacher_name": null, "raw": "وقال علي بن مسهر ، عن أبي جناب الكلبي: حلف أبو صالح أني لم أقرأ على الكلبي من التفسير شيئا.", "source": "w2"}
+{"entry": "5256", "critic": "عمرو بن علي", "teacher_name": null, "raw": "قال عمرو بن علي : كان يحيى لا يحدث عنه، وكان عبد الرحمن يحدث عنه، وسمعت يزيد بن زريع يقول: عدلت عن أبي بكر الهذلي وأبي هلال عمدا.", "source": "w2"}
+{"entry": "5280", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "سمع من أنس وابن عمر وعمران بن حصين، وأبي هريرة، ولم يسمع من ابن عباس شيئا،. كلها يقول: نبئت عن ابن عباس", "source": "w2"}
+{"entry": "5280", "critic": "", "teacher_name": null, "raw": "وقال شعبة ، عن خالد الحذاء: كل شيء قال محمد: نبئت عن ابن عباس إنما سمعه من عكرمة، لقيه أيام المختار بالكوفة.", "source": "w2"}
+{"entry": "5280", "critic": "علي بن المديني", "teacher_name": null, "raw": "وقال علي بن المديني : أصحاب أبي هريرة هؤلاء الستة: سعيد بن المسيب، وأبو سلمة، والأعرج، وأبو صالح، ومحمد بن سيرين، وطاووس، وكان همام بن منبه يشبه حديثه حديثهم إلا أحرفا.", "source": "w2"}
+{"entry": "5280", "critic": "", "teacher_name": null, "raw": "وقال سليم بن أخضر ، عن ابن عون: كان محمد بن سيرين لا يرفع من حديث أبي هريرة إلا ثلاثة أحاديث: حاكم أهل اليمن، وصلى النبي ﷺ إحدى صلاتي العشي، والآخر نسيه.", "source": "w2"}
+{"entry": "5321", "critic": "", "teacher_name": null, "raw": "لا نعلم في الأرض أحدا روى حديث ابن عباس عن النبي ﷺ غير محمد بن عباد", "source": "w2"}
+{"entry": "5521", "critic": "أبو سعيد بن يونس", "teacher_name": null, "raw": "وقال أبو سعيد بن يونس: روى عنه ابن وهب وجده، وهو قريب السن من ابن وهب، حدث بغرائب وما علمت حدث عنه غير ابن وهب", "source": "w2"}
+{"entry": "5606", "critic": "", "teacher_name": null, "raw": "وقال الذهلي، عن عبد الرزاق: قلت لمعمر: هل سمع الزهري من ابن عمر؟ قال: نعم سمع منه حديثين.", "source": "w2"}
+{"entry": "5606", "critic": "أحمد بن عبد الله العجلي", "teacher_name": null, "raw": "أدرك من أصحاب النبي ﷺ: أنس بن مالك، وسهل بن سعد، وعبد الرحمن بن أزهر، ومحمود بن الربيع الأنصاري. وروى عن عبد الله بن عمر نحوا من ثلاثة أحاديث، وروى عن السائب بن يزيد", "source": "w2"}
+{"entry": "5606", "critic": "", "teacher_name": null, "raw": "وقال سعيد بن عبد العزيز، عن الزهري: جالست سعيد بن المسيب ست سنين. وقال عبد الرزاق ، عن معمر، عن الزهري: جالست سعيد ابن المسيب ثمان سنين تمس ركبتي ركبته.", "source": "w2"}
+{"entry": "5606", "critic": "", "teacher_name": null, "raw": "وقال ابن وهب، عن مالك، عن الزهري: جلست إلى سعيد ابن المسيب ثمان سنين. وقال عبد الرحمن بن مهدي ، عن مالك، عن الزهري: جالسته عشر سنين كيوم واحد.", "source": "w2"}
+{"entry": "5606", "critic": "", "teacher_name": null, "raw": "عليك بابن شهاب فإن ابن شهاب كان يلزمه", "source": "w2"}
+{"entry": "5633", "critic": "أبو حاتم", "teacher_name": null, "raw": "وقال عبد الرحمن بن أبي حاتم: سمعت أبي يقول: كتب عنه علي بن المديني كتاب يزيد بن زريع.", "source": "w2"}
+{"entry": "5716", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "قال حرب بن إسماعيل : قال أحمد بن حنبل: الفريابي سمع من سفيان بالكوفة، وصحبه، وسمع منه.", "source": "w2"}
+{"entry": "5716", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "قال أحمد: وكتبت أنا عن الفريابي بمكة.", "source": "w2"}
+{"entry": "5728", "critic": "يحيى بن سعيد", "teacher_name": null, "raw": "وقال علي أيضا: سمعت يحيى بن سعيد يقول: أصحاب نافع الذين رووا عنه: أيوب، وعبيد الله، ومالك.", "source": "w2"}
+{"entry": "5766", "critic": "عمرو بن علي", "teacher_name": null, "raw": "وقال عمرو بن علي أيضا: كان يحيى، وعبد الرحمن لا يحدثان عنه.", "source": "w2"}
+{"entry": "5766", "critic": "يحيى بن سعيد", "teacher_name": null, "raw": "وقال حنبل بن إسحاق، ومحمد بن عثمان بن أبي شيبة عن علي بن المديني: سمعت يحيى بن سعيد قال: كنا كتبنا عن مبارك بن فضالة في ذاك الزمان عن الحسن، عن علي: إذا سماها فهي طالق .", "source": "w2"}
+{"entry": "5766", "critic": "عبد الرحمن بن مهدي", "teacher_name": null, "raw": "وقال نعيم بن حماد عن عبد الرحمن بن مهدي: لم نكتب للمبارك شيئا الا شيئا يقول فيه: سمعت الحسن.", "source": "w2"}
+{"entry": "5819", "critic": "", "teacher_name": null, "raw": "وقال عبد الله بن محمد بن سيار، عن محمود بن غيلان: سمع مني إسحاق بن راهويه حديثين.", "source": "w2"}
+{"entry": "6038", "critic": "علي بن المديني", "teacher_name": null, "raw": "وقال عباس بن عبد العظيم العنبري عن علي بن المديني: سمعت معاذ بن هشام يقول: سمع أبي عن قتادة عشرة آلاف.", "source": "w2"}
+{"entry": "6058", "critic": "يحيى بن سعيد", "teacher_name": null, "raw": "سألت يحيى بن سعيد عنه، فقال: ما كنا نأخذ عنه ذلك الزمان ولا حرفا", "source": "w2"}
+{"entry": "6107", "critic": "صالح بن محمد البغدادي", "teacher_name": null, "raw": "لو سمعت بهذا عن غير أبيك عن محمد لأنكرته أشد الإنكار لأني لم أعلم قط أن أبا عبيدة حدث عن هشام بن عروة شيئا", "source": "w2"}
+{"entry": "6151", "critic": "أبو داود", "teacher_name": null, "raw": "ابن وهب لم يحدث عن المفضل بن فضالة، وذلك أنه قضى عليه بقضية", "source": "w2"}
+{"entry": "6168", "critic": "أبو مسهر", "teacher_name": null, "raw": "قال أبو مسهر: لم يسمع مكحول من عنبسة بن أبي سفيان. ولا أدري أدركه أم لا", "source": "w2"}
+{"entry": "6168", "critic": "أبو مسهر", "teacher_name": null, "raw": "سمعت أبا مسهر وسألته: هل سمع مكحول من أحد من أصحاب النبي ﷺ؟ فقال: سمع من أنس", "source": "w2"}
+{"entry": "6168", "critic": "النسائي", "teacher_name": null, "raw": "لم يسمع من عنبسة بن أبي سفيان", "source": "w2"}
+{"entry": "6282", "critic": "يحيى بن معين", "teacher_name": null, "raw": "سمع ابن المبارك من موسى بن عقبة، وأما إبراهيم ومحمد فلم يسمع منهما", "source": "w2"}
+{"entry": "6352", "critic": "علي بن المديني", "teacher_name": null, "raw": "ناجية بن خفاف أبو خفاف العنزي لم يسمعه عندي من عمار", "source": "w2"}
+{"entry": "6466", "critic": "عمرو بن علي", "teacher_name": null, "raw": "كان يحيى، وعبد الرحمن لا يحدثان عن نفيع أبي داود", "source": "w2"}
+{"entry": "6466", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "أبو داود الأعمى يقول: سمعت العبادلة: ابن عمر، وابن عباس، وابن الزبير، ولم يسمع منهم شيئا", "source": "w2"}
+{"entry": "6788", "critic": "", "teacher_name": null, "raw": "فما سمع من حفص بن غياث إلا عشرة أحاديث، فنسخ أحاديث حفص كلها", "source": "w2"}
+{"entry": "6788", "critic": "يحيى بن معين", "teacher_name": null, "raw": "سمعت من ابن المبارك عن يونس الأيلي أربعة آلاف حديث", "source": "w2"}
+{"entry": "6788", "critic": "صالح بن محمد البغدادي", "teacher_name": null, "raw": "كان يحدث عن عبد الله بن إدريس بأحاديث لم يسمعها منه", "source": "w2"}
+{"entry": "6788", "critic": "", "teacher_name": null, "raw": "لما سمع يحيى بن أكثم من ابن المبارك وكان صغيرا", "source": "w2"}
+{"entry": "6789", "critic": "أبو حاتم", "teacher_name": null, "raw": "يحيى بن سعيد لم يكتب عن يحيى بن أبي أنيسة", "source": "w2"}
+{"entry": "6800", "critic": "شعبة", "teacher_name": null, "raw": "لم يسمع يحيى بن الجزار من علي إلا ثلاثة أشياء", "source": "w2"}
+{"entry": "6831", "critic": "", "teacher_name": null, "raw": "سمعوا المغازي سماعا من ابن إسحاق، فأما أنا وأبو يوسف، يعني القاضي - وأصحاب لنا عرضا", "source": "w2"}
+{"entry": "6907", "critic": "", "teacher_name": null, "raw": "كل شيء عن أبي سلام إنما هو كتاب", "source": "w2"}
+{"entry": "6975", "critic": "أبو داود", "teacher_name": null, "raw": "لم يسمع من الزهري", "source": "w2"}
+{"entry": "7171", "critic": "يحيى بن معين", "teacher_name": null, "raw": "قد متبت عنه", "source": "w2"}
+{"entry": "7174", "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "كان عبد الرحمن بن مهدي لا يحدث عن يونس بن خباب", "source": "w2"}
+{"entry": "7174", "critic": "أبو موسى محمد بن المثنى", "teacher_name": null, "raw": "ما سمعت يحيى ولا عبد الرحمن يحدثان عن سفيان عن يونس بن خباب", "source": "w2"}

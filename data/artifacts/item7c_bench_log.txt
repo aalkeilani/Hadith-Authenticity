@@ -1,0 +1,4 @@
+weak strata (tirmidhi ord<=1): 329
+tier A1 (sahihayn+muwatta) n= 10886 AUC vs weak: 0.727
+ibn_khuzayma raw n= 2455 median 0.205 AUC vs weak: 0.503 | trimmed n= 2458 median 0.289 AUC vs weak: 0.625
+ibn_hibban raw n= 6312 median 0.11 AUC vs weak: 0.308 | trimmed n= 6151 median 0.19 AUC vs weak: 0.459

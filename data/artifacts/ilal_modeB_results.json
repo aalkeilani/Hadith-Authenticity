@@ -1,0 +1,599 @@
+{
+ "summary": {
+  "scored": 52,
+  "correct_side": 30,
+  "form_only": 5,
+  "unbound": 3,
+  "no_rivals_bound": 6,
+  "consensus_cases": 8
+ },
+ "details": [
+  {
+   "case": 15,
+   "hub": "ابن عباس",
+   "challenger": "سعيد بن جبير",
+   "rivals": [
+    "موسى بن سلمة"
+   ],
+   "S_chall": 1.55,
+   "W_peers": 7.661,
+   "correct": true
+  },
+  {
+   "case": 17,
+   "hub": "عمرو بن مرة",
+   "challenger": "الحجاج",
+   "rivals": [
+    "شعبة"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 3.189,
+   "correct": true
+  },
+  {
+   "case": 32,
+   "hub": "الأعمش",
+   "challenger": "أبي سفيان",
+   "rivals": [
+    "سعد بن عبيدة"
+   ],
+   "S_chall": 4.62,
+   "W_peers": 1.188,
+   "correct": false
+  },
+  {
+   "case": 41,
+   "hub": "قتادة",
+   "challenger": "الحسن",
+   "rivals": [
+    "صفية بنت شيبة"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 1.62,
+   "correct": false
+  },
+  {
+   "case": 48,
+   "hub": "عطاء بن السائب",
+   "challenger": "يحيى بن كثير",
+   "rivals": [
+    "ابن إسحاق"
+   ],
+   "S_chall": 1.361,
+   "W_peers": 1.532,
+   "correct": false
+  },
+  {
+   "case": 50,
+   "hub": "عراك بن مالك",
+   "challenger": "خالد بن أبي الصلت",
+   "rivals": [
+    "جعفر بن ربيعة"
+   ],
+   "S_chall": 0.178,
+   "W_peers": 1.742,
+   "correct": true
+  },
+  {
+   "case": 76,
+   "hub": "مكحول",
+   "challenger": "نعيم بن خمار",
+   "rivals": [
+    "الحارث بن معاوية",
+    "أبو جندل"
+   ],
+   "S_chall": -0.197,
+   "W_peers": 0.788,
+   "correct": true
+  },
+  {
+   "case": 140,
+   "hub": "الزهري",
+   "challenger": "عطاء بن يزيد",
+   "rivals": [
+    "عبيد بن السباق"
+   ],
+   "S_chall": 1.581,
+   "W_peers": 7.552,
+   "correct": true
+  },
+  {
+   "case": 177,
+   "hub": "منصور",
+   "challenger": "الحكم",
+   "rivals": [
+    "سعد بن عبيدة"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 1.703,
+   "correct": true
+  },
+  {
+   "case": 179,
+   "hub": "أبي سلمة",
+   "challenger": "عمرو بن أمية الضمري",
+   "rivals": [
+    "جعفر ابن عمرو بن أمية"
+   ],
+   "S_chall": 3.421,
+   "W_peers": 2.448,
+   "correct": false
+  },
+  {
+   "case": 189,
+   "hub": "سعيد المقبري",
+   "challenger": "أيوب بن موسى",
+   "rivals": [
+    "عبد الله بن رافع"
+   ],
+   "S_chall": 2.196,
+   "W_peers": 2.224,
+   "correct": false
+  },
+  {
+   "case": 191,
+   "hub": "الزهري",
+   "challenger": "عقيل",
+   "rivals": [
+    "معمر"
+   ],
+   "S_chall": 1.66,
+   "W_peers": 1.91,
+   "correct": true
+  },
+  {
+   "case": 218,
+   "hub": "يحيى بن أبي كثير",
+   "challenger": "ابن شهاب الزهري",
+   "rivals": [
+    "معاوية بن سلام"
+   ],
+   "S_chall": 2.348,
+   "W_peers": 3.31,
+   "correct": true
+  },
+  {
+   "case": 271,
+   "hub": "هلال بن يساف",
+   "challenger": "حصين",
+   "rivals": [
+    "عمرو بن مرة"
+   ],
+   "S_chall": 4.412,
+   "W_peers": 6.737,
+   "correct": true
+  },
+  {
+   "case": 294,
+   "hub": "الأعمش",
+   "challenger": "الحجاج بن أرطاة",
+   "rivals": [
+    "أبو الأحوص"
+   ],
+   "S_chall": 1.353,
+   "W_peers": 5.966,
+   "correct": true
+  },
+  {
+   "case": 297,
+   "hub": "قتادة",
+   "challenger": "أبان العطار",
+   "rivals": [
+    "سعيد بن أبي عروبة"
+   ],
+   "S_chall": 2.105,
+   "W_peers": 8.369,
+   "correct": true
+  },
+  {
+   "case": 299,
+   "hub": "أبي إسحاق",
+   "challenger": "شعبة",
+   "rivals": [
+    "سفيان"
+   ],
+   "S_chall": 3.147,
+   "W_peers": 0.936,
+   "correct": false
+  },
+  {
+   "case": 332,
+   "hub": "القاسم بن عبد الرحمن",
+   "challenger": "الحجاج",
+   "rivals": [
+    "المسعودي"
+   ],
+   "S_chall": 1.368,
+   "W_peers": 1.62,
+   "correct": true
+  },
+  {
+   "case": 334,
+   "hub": "حماد بن سلمة",
+   "challenger": "روح",
+   "rivals": [
+    "أبو سلمة"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 2.426,
+   "correct": true
+  },
+  {
+   "case": 348,
+   "hub": "زيد بن أسلم",
+   "challenger": "عطاء بن يسار",
+   "rivals": [
+    "عبد الرحمن بن أبي سعيد"
+   ],
+   "S_chall": 2.52,
+   "W_peers": 1.603,
+   "correct": false
+  },
+  {
+   "case": 381,
+   "hub": "زبيد",
+   "challenger": "يزيد بن زياد بن أبي الجعد",
+   "rivals": [
+    "الثوري"
+   ],
+   "S_chall": 1.687,
+   "W_peers": 1.547,
+   "correct": false
+  },
+  {
+   "case": 385,
+   "hub": "هرير",
+   "challenger": "إبراهيم بن إسماعيل بن مجمع",
+   "rivals": [
+    "إبراهيم بن سليمان المؤدب"
+   ],
+   "S_chall": 2.007,
+   "W_peers": 1.461,
+   "correct": false
+  },
+  {
+   "case": 426,
+   "hub": "الحسن",
+   "challenger": "قتادة",
+   "rivals": [
+    "أنس بن حكيم"
+   ],
+   "S_chall": 2.811,
+   "W_peers": 0.87,
+   "correct": false
+  },
+  {
+   "case": 427,
+   "hub": "حبيب بن الشهيد",
+   "challenger": "محمد بن يزيد",
+   "rivals": [
+    "حماد بن سلمة"
+   ],
+   "S_chall": 0.57,
+   "W_peers": 1.018,
+   "correct": false
+  },
+  {
+   "case": 463,
+   "hub": "الزهري",
+   "challenger": "سفيان بن حسين",
+   "rivals": [
+    "يونس بن يزيد",
+    "جماعة"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 8.937,
+   "correct": true
+  },
+  {
+   "case": 468,
+   "hub": "ابن أبي ذئب",
+   "challenger": "وكيع",
+   "rivals": [
+    "الليث بن سعد",
+    "ابن أبي فديك",
+    "الوليد بن مسلم",
+    "عبد العزيز بن محمد"
+   ],
+   "S_chall": 1.638,
+   "W_peers": 8.5,
+   "correct": true
+  },
+  {
+   "case": 485,
+   "hub": "محمد بن إبراهيم",
+   "challenger": "يحيى بن أبي كثير",
+   "rivals": [
+    "يحنس"
+   ],
+   "S_chall": 1.359,
+   "W_peers": 2.464,
+   "correct": true
+  },
+  {
+   "case": 486,
+   "hub": "حميد بن عبد الرحمن",
+   "challenger": "الزهري",
+   "rivals": [
+    "عبيدالله بن عبد الله بن عمر"
+   ],
+   "S_chall": 2.348,
+   "W_peers": 0.679,
+   "correct": false
+  },
+  {
+   "case": 489,
+   "hub": "إسماعيل بن محمد بن سعد",
+   "challenger": "ابن ثوبان",
+   "rivals": [
+    "عمه"
+   ],
+   "S_chall": 2.042,
+   "W_peers": 1.62,
+   "correct": false
+  },
+  {
+   "case": 492,
+   "hub": "محمد بن عمرو",
+   "challenger": "أبي ضمرة",
+   "rivals": [
+    "إبراهيم بن عبد الله بن حنين"
+   ],
+   "S_chall": 1.763,
+   "W_peers": 1.62,
+   "correct": false
+  },
+  {
+   "case": 504,
+   "hub": "عطاء",
+   "challenger": "ابن جريج",
+   "rivals": [
+    "سعد بن سعيد"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 1.188,
+   "correct": false
+  },
+  {
+   "case": 506,
+   "hub": "يزيد بن أبي حبيب",
+   "challenger": "محمد بن إسحاق",
+   "rivals": [
+    "حيوة",
+    "ابن لهيعة"
+   ],
+   "S_chall": 1.331,
+   "W_peers": 1.62,
+   "correct": true
+  },
+  {
+   "case": 511,
+   "hub": "عبد الرحمن بن شماسة",
+   "challenger": "يزيد بن أبي حبيب",
+   "rivals": [
+    "عقبة ابن عامر"
+   ],
+   "S_chall": 1.378,
+   "W_peers": 6.412,
+   "correct": true
+  },
+  {
+   "case": 514,
+   "hub": "مالك بن دينار",
+   "challenger": "الحارث بن وجيه",
+   "rivals": [
+    "سالم"
+   ],
+   "S_chall": 0.25,
+   "W_peers": 2.303,
+   "correct": true
+  },
+  {
+   "case": 523,
+   "hub": "بسر بن سعيد",
+   "challenger": "يعقوب بن عبد الله بن الأشج",
+   "rivals": [
+    "زينب الثقفية"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 1.62,
+   "correct": false
+  },
+  {
+   "case": 524,
+   "hub": "إسماعيل بن أبي حبيبة",
+   "challenger": "عبد العزيز الدراوردي",
+   "rivals": [
+    "الفروي"
+   ],
+   "S_chall": 1.002,
+   "W_peers": 1.084,
+   "correct": false
+  },
+  {
+   "case": 525,
+   "hub": "عمرو بن دينار",
+   "challenger": "زكريا بن إسحاق",
+   "rivals": [
+    "شعبة",
+    "حماد بن زيد",
+    "محمد بن مسلم",
+    "حماد بن سلمة",
+    "سفيان بن عيينة"
+   ],
+   "S_chall": 2.175,
+   "W_peers": 7.779,
+   "correct": true
+  },
+  {
+   "case": 529,
+   "hub": "عاصم بن أبي النجود",
+   "challenger": "عمرو بن قيس الملائي",
+   "rivals": [
+    "حماد بن سلمة",
+    "زيد بن أبي أنيسة",
+    "أبو بكر بن عياش"
+   ],
+   "S_chall": 1.768,
+   "W_peers": 12.371,
+   "correct": true
+  },
+  {
+   "case": 540,
+   "hub": "حبيب",
+   "challenger": "سفيان",
+   "rivals": [
+    "أبي موسى الحذاء"
+   ],
+   "S_chall": 2.133,
+   "W_peers": 1.584,
+   "correct": false
+  },
+  {
+   "case": 549,
+   "hub": "شعبة",
+   "challenger": "سليمان بن حرب",
+   "rivals": [
+    "أبو الوليد",
+    "آدم العسقلاني"
+   ],
+   "S_chall": 2.173,
+   "W_peers": 3.684,
+   "correct": true
+  },
+  {
+   "case": 555,
+   "hub": "يحيى بن عباد",
+   "challenger": "الحسن بن الحكم",
+   "rivals": [
+    "منصور"
+   ],
+   "S_chall": 1.183,
+   "W_peers": 2.482,
+   "correct": true
+  },
+  {
+   "case": 558,
+   "hub": "سالم بن أبي الجعد",
+   "challenger": "منصور",
+   "rivals": [
+    "شرحبيل بن السمط"
+   ],
+   "S_chall": 3.574,
+   "W_peers": 2.632,
+   "correct": false
+  },
+  {
+   "case": 601,
+   "hub": "يحيى بن الحارث",
+   "challenger": "سويد بن عبد العزيز",
+   "rivals": [
+    "عمر بن عبد الواحد"
+   ],
+   "S_chall": 0.659,
+   "W_peers": 2.272,
+   "correct": true
+  },
+  {
+   "case": 614,
+   "hub": "محمد بن المنكدر",
+   "challenger": "زهير بن محمد",
+   "rivals": [
+    "سعيد بن سلمة بن أبي الحسام"
+   ],
+   "S_chall": 1.168,
+   "W_peers": 1.128,
+   "correct": false
+  },
+  {
+   "case": 619,
+   "hub": "عبد الله بن عيسى",
+   "challenger": "عمر بن شبيب",
+   "rivals": [
+    "سفيان الثوري"
+   ],
+   "S_chall": 1.75,
+   "W_peers": 1.547,
+   "correct": false
+  },
+  {
+   "case": 626,
+   "hub": "الأعمش",
+   "challenger": "عبد العزيز بن مسلم",
+   "rivals": [
+    "جرير بن حازم"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 1.724,
+   "correct": true
+  },
+  {
+   "case": 677,
+   "hub": "الحكم بن عتيبة",
+   "challenger": "سفيان بن حسين",
+   "rivals": [
+    "شعبة"
+   ],
+   "S_chall": 0.641,
+   "W_peers": 3.189,
+   "correct": true
+  },
+  {
+   "case": 679,
+   "hub": "مطرف بن عبد الله بن الشخير",
+   "challenger": "أبي العلاء",
+   "rivals": [
+    "قتادة"
+   ],
+   "S_chall": 1.55,
+   "W_peers": 3.202,
+   "correct": true
+  },
+  {
+   "case": 685,
+   "hub": "قتادة",
+   "challenger": "أبان العطار",
+   "rivals": [
+    "سعيد بن أبي عروبة",
+    "معمر"
+   ],
+   "S_chall": 2.105,
+   "W_peers": 3.677,
+   "correct": true
+  },
+  {
+   "case": 686,
+   "hub": "سعيد الجريري",
+   "challenger": "إسماعيل بن علية",
+   "rivals": [
+    "عبد الوارث",
+    "حماد بن سلمة"
+   ],
+   "S_chall": 1.886,
+   "W_peers": 4.917,
+   "correct": true
+  },
+  {
+   "case": 698,
+   "hub": "زيد بن أسلم",
+   "challenger": "عبد الرحمن بن زيد بن أسلم",
+   "rivals": [
+    "سفيان الثوري"
+   ],
+   "S_chall": 1.148,
+   "W_peers": 1.547,
+   "correct": true
+  },
+  {
+   "case": 709,
+   "hub": "عاصم بن أبي النجود",
+   "challenger": "عكرمة بن إبراهيم",
+   "rivals": [
+    "شيبان"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 1.62,
+   "correct": false
+  }
+ ]
+}

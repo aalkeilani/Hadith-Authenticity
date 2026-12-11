@@ -1,0 +1,41 @@
+{
+ "taqrib_conflict": {
+  "records": 272,
+  "rows": 164,
+  "verdicts": {
+   "UNDECIDABLE": 42,
+   "ALTERNATIVE_LOST": 41,
+   "CORRECT_LOST": 144,
+   "OWN_MISPARSED": 21,
+   "DISCARD_RIGHT_FOREIGN": 16,
+   "NOT_LOST_STILL_KEPT": 6,
+   "DISCARD_RIGHT_SPAN_ERROR": 2
+  },
+  "rows_with_correct_lost": 79
+ },
+ "superseded_by_zone": {
+  "records": 91,
+  "rows": 72,
+  "verdicts": {
+   "UNDECIDABLE": 33,
+   "ALTERNATIVE_LOST": 20,
+   "NOT_LOST_STILL_KEPT": 21,
+   "DISCARD_RIGHT_FOREIGN": 11,
+   "OWN_MISPARSED": 6
+  },
+  "rows_with_correct_lost": 0
+ },
+ "taqrib_unconfirmed": {
+  "records": 85,
+  "rows": 57,
+  "verdicts": {
+   "NOT_LOST_STILL_KEPT": 4,
+   "ALTERNATIVE_LOST": 33,
+   "DISCARD_RIGHT_FOREIGN": 38,
+   "UNDECIDABLE": 3,
+   "OWN_MISPARSED": 6,
+   "CORRECT_LOST_VIA_MISPARSE": 1
+  },
+  "rows_with_correct_lost": 1
+ }
+}

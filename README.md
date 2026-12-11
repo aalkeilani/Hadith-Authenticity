@@ -1,0 +1,74 @@
+# Hadith Authenticity — a probabilistic re-examination engine
+
+A research project that re-examines traditional hadith classifications
+(صحيح، حسن، موضوع، مرسل، غريب…) with a probabilistic model: every hadith
+receives an authenticity/credibility score with an uncertainty interval,
+built from narrator biographies (علم الرجال / الجرح والتعديل), transmission
+graphs, and cross-book corroboration.
+
+**This is a research instrument, not a fatwa machine.** Scores are
+evidence-weighted estimates with explicit uncertainty — a مجهول (unknown)
+narrator widens the interval rather than zeroing the score.
+
+## Status (December 2026) — Phase 4 of 4, in progress
+
+- **Phase 1 — Corpus:** ~2,750 books collected in searchable digital Arabic
+  text (hadith collections + narrator-biography works). See `library/`.
+- **Phase 2 — Design:** the scoring model, gates, and benchmarks are locked
+  in the design record (`docs/design-record/GOAL.md`, rounds 1–116).
+- **Phase 3 — Backbone built and frozen:** 11,047 narrator rows
+  (Tahdhib-based, with verdict groups), an 88,405-edge transmission graph,
+  Layer-3 link probabilities, and frozen narrator posteriors.
+  60,842 units across 11 books carry scores (Six Books fusion, Musnad
+  Ahmad, Muwatta, Darimi, Ibn Khuzayma, Ibn Hibban + cluster layer).
+- **Phase 4 — in progress:** sequence A → A2 → E → one combined 11-book
+  rescore → B0 → B1 (shawahid corroboration layer), with the report layer
+  (score intervals) in parallel.
+  - Item A (binder terminal-repair) — **closed**: synthesis terminal
+    captures fell 1,221 → 276; binder `fusion_v49e11` adopted.
+  - Item A2 (marfuʿ/mawquf classifier) — **design accepted** (42/42 on
+    decided dev units); goes live at the combined rescore.
+  - Item D (Tahdhib-core sidecar) and Item G (Monte-Carlo score
+    intervals) — **done**.
+  - Item E (residue sweep: duplicate tombstones + identity bindings) —
+    in progress.
+  - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — Claude's
+    draft at 87/105 on Pax's goldens; revision round F1b requested.
+
+Frozen benchmarks: Spearman ρ 0.708 against held-out Taqrib grades
+(never used as features); Daraqutni agreement 74/92 (hard no-regression
+gate); Mode A / Mode B transfer suites in `docs/BENCHMARKS.md`.
+
+## Repository layout
+
+| Path | What it holds |
+|---|---|
+| `WHITEPAPER.md` | The project whitepaper |
+| `docs/` | Design docs (DESIGN, PIPELINE, DATA, BENCHMARKS, GLOSSARY, ROADMAP, CLAUDE_ROLE, ONBOARDING, AUDIT_STEP0) + all round reports, specs and item notes from the working directory |
+| `docs/design-record/` | `GOAL.md` — the complete design record, rounds 1–116, plus the goal workspace files |
+| `library/` | The Phase-1 library: `pipeline.py`, the book catalog (`Hadith_Library_Catalog.csv`, `catalog_rows.jsonl`), collection state, and `data/` |
+| `engine/` | All engine code (450+ Python files): parsers, the chain binder (`fusion_v49e11.py` is the adopted rescore binder), graph rebuilds, scoring passes, evaluators. File names are preserved exactly as worked — scripts reference each other by these names |
+| `data/canonical/` | The frozen canonical stack: `tahdhib_merged_v49ks.jsonl`, `graph_v49g2.jsonl` (+ edges), `layer3_edges_ent20h.jsonl`, `fit_pass1_ent19_posteriors.json`, Pass-2 BT files, the fused score files, cluster files, the Item-D sidecar and Item-G intervals |
+| `data/texts/` | Raw book texts as parsed (Musnad Ahmad, Tayalisi, Humaydi, Tahdhib assembly…) |
+| `data/units/` | Parsed per-book unit files and cluster-unit files |
+| `data/artifacts/` | Every other working artifact: intermediate passes, shard outputs (`*_shards/`, `stage2_*`, `phrase_pass_*`, `relay/`), audits, diagnostics |
+| `golden/` | Hand-labelled golden sets that gate every component (item-6 parsers, A2 classifier, terminal binder, F1 parsers) |
+| `collaboration/` | Claude's delivered rounds (`claude_inbox/`) — parser/classifier drafts that Pax verified against the goldens before adoption |
+| `results/` | Evaluation results and summaries (Six Books, Tirmidhi validation, Daraqutni…) |
+| `archive/` | Parser backups (`.bak_*`) and run logs, kept for provenance |
+
+## How work is verified
+
+No component ships on its author's say-so. Parsers and binders must pass
+hand-labelled golden sets; design changes are adjudicated in the design
+record; benchmark suites (Tirmidhi, Daraqutni, Mode A/B) are frozen and
+act as no-regression gates. Division of labour: Pax (architecture,
+verification, sole writer of the canonical datasets), Claude (code audit,
+parser/classifier drafts — proposal tables only), Gemini (design
+adjudication).
+
+## Working copies
+
+This repository is the organized archive of the project. The live working
+directories (Pax's machine) remain the source of new work; verified
+milestones are pushed here.

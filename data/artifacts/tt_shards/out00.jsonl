@@ -1,0 +1,333 @@
+{"sid": 0, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة صدوق"}
+{"sid": 1, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة صدوق"}
+{"sid": 2, "cls": "VERDICT", "critic": "العجلي", "phrase": "ثقة"}
+{"sid": 3, "cls": "VERDICT", "critic": "العجلي", "phrase": "متروك"}
+{"sid": 4, "cls": "NOISE"}
+{"sid": 5, "cls": "OTHER_NARRATOR"}
+{"sid": 6, "cls": "NOISE"}
+{"sid": 7, "cls": "NOISE"}
+{"sid": 8, "cls": "VERDICT", "critic": "ابن حجر", "phrase": "من أهل الصدق"}
+{"sid": 9, "cls": "NOISE"}
+{"sid": 10, "cls": "VERDICT", "critic": "مالك", "phrase": "ليس بثقة"}
+{"sid": 11, "cls": "NOISE"}
+{"sid": 12, "cls": "VERDICT", "critic": "ابن حجر", "phrase": "الضعف الشديد"}
+{"sid": 13, "cls": "VERDICT", "critic": "العقيلي", "phrase": "ثقة"}
+{"sid": 14, "cls": "OTHER_NARRATOR"}
+{"sid": 15, "cls": "OTHER_NARRATOR"}
+{"sid": 16, "cls": "NOISE"}
+{"sid": 17, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "ثقة ثبتا"}
+{"sid": 18, "cls": "VERDICT", "critic": "الخليلي", "phrase": "ثقة"}
+{"sid": 19, "cls": "VERDICT", "critic": "الأزدي", "phrase": "منكر الحديث"}
+{"sid": 20, "cls": "VERDICT", "critic": "العجلي", "phrase": "ثقة"}
+{"sid": 21, "cls": "VERDICT", "critic": "البخاري", "phrase": "فيه نظر"}
+{"sid": 22, "cls": "LINK"}
+{"sid": 23, "cls": "VERDICT", "critic": "الذهبي", "phrase": "محله الصدق"}
+{"sid": 24, "cls": "NOISE"}
+{"sid": 25, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "ثقة"}
+{"sid": 26, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "ثقة"}
+{"sid": 27, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "ضعيف"}
+{"sid": 28, "cls": "VERDICT", "critic": "ابن معين", "phrase": "تضعيفه"}
+{"sid": 29, "cls": "NOISE"}
+{"sid": 30, "cls": "VERDICT", "critic": "يحيى بن معين", "phrase": "ثقة"}
+{"sid": 31, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "ضعيف"}
+{"sid": 32, "cls": "VERDICT", "critic": "صالح بن محمد", "phrase": "صدوق"}
+{"sid": 33, "cls": "OTHER_NARRATOR"}
+{"sid": 34, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "كان ضعيفا"}
+{"sid": 35, "cls": "NOISE"}
+{"sid": 36, "cls": "VERDICT", "critic": "العجلي", "phrase": "ثقة"}
+{"sid": 37, "cls": "OTHER_NARRATOR"}
+{"sid": 38, "cls": "VERDICT", "critic": "ابن نمير", "phrase": "كان صدوقا"}
+{"sid": 39, "cls": "VERDICT", "critic": "ابن الجارود", "phrase": "ليس حديثه بشيء"}
+{"sid": 40, "cls": "VERDICT", "critic": "العقيلي", "phrase": "ضعيف"}
+{"sid": 41, "cls": "VERDICT", "critic": "ابن يونس", "phrase": "ثقة ثبتا"}
+{"sid": 42, "cls": "VERDICT", "critic": "سعيد بن عثمان", "phrase": "ثقة"}
+{"sid": 43, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "ثقة"}
+{"sid": 44, "cls": "VERDICT", "critic": "ابن يونس", "phrase": "كان ثقة"}
+{"sid": 45, "cls": "VERDICT", "critic": "مطين", "phrase": "كان ثقة"}
+{"sid": 46, "cls": "VERDICT", "critic": "أحمد بن صالح المصري", "phrase": "ثقة"}
+{"sid": 47, "cls": "NOISE"}
+{"sid": 48, "cls": "VERDICT", "critic": "أحمد", "phrase": "ثقة ثقة"}
+{"sid": 49, "cls": "NOISE"}
+{"sid": 50, "cls": "VERDICT", "critic": "ابن خراش", "phrase": "ثقة ثقة"}
+{"sid": 51, "cls": "VERDICT", "critic": "الخليلي", "phrase": "ثقة"}
+{"sid": 52, "cls": "VERDICT", "critic": "يحيى بن زكريا النيسابوري", "phrase": "كان ثقة جليلا"}
+{"sid": 53, "cls": "VERDICT", "critic": "عليك الرازي", "phrase": "ثقة ثقة"}
+{"sid": 54, "cls": "VERDICT", "critic": "النسائي", "phrase": "ثقة"}
+{"sid": 55, "cls": "OTHER_NARRATOR"}
+{"sid": 56, "cls": "VERDICT", "critic": "الأزدي", "phrase": "منكر الحديث"}
+{"sid": 57, "cls": "VERDICT", "critic": "أبو إسحاق الحبال", "phrase": "ثقة"}
+{"sid": 58, "cls": "VERDICT", "critic": "عثمان بن أبي شيبة", "phrase": "كان ثقة، وليس بحجة"}
+{"sid": 59, "cls": "VERDICT", "critic": "عثمان بن أبي شيبة", "phrase": "كان ثقة، وليس بحجة"}
+{"sid": 60, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "كان ثقة مأمونا ثبتا"}
+{"sid": 61, "cls": "VERDICT", "critic": "الأزدي", "phrase": "ضعيف"}
+{"sid": 62, "cls": "VERDICT", "critic": "أبو سعيد بن يونس", "phrase": "لا تقوم بحديثه حجة"}
+{"sid": 63, "cls": "VERDICT", "critic": "أبو زرعة", "phrase": "صدوق"}
+{"sid": 64, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "ثقة مأمون"}
+{"sid": 65, "cls": "VERDICT", "critic": "البزار", "phrase": "ثقة"}
+{"sid": 66, "cls": "VERDICT", "critic": "أحمد", "phrase": "ثقة ثقة"}
+{"sid": 67, "cls": "VERDICT", "critic": "أحمد", "phrase": "لا بأس به"}
+{"sid": 68, "cls": "VERDICT", "critic": "الذهبي", "phrase": "صدوق"}
+{"sid": 69, "cls": "VERDICT", "critic": "أحمد", "phrase": "صدوق اللهجة"}
+{"sid": 70, "cls": "VERDICT", "critic": "أحمد", "phrase": "ما أعلم أحدا يدفعه بحجة"}
+{"sid": 71, "cls": "VERDICT", "critic": "أبو علي الحافظ النيسابوري", "phrase": "متروك الحديث"}
+{"sid": 72, "cls": "VERDICT", "critic": "الخطيب", "phrase": "لا بأس به"}
+{"sid": 73, "cls": "NOISE"}
+{"sid": 74, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ليس به بأس"}
+{"sid": 75, "cls": "NOISE"}
+{"sid": 76, "cls": "VERDICT", "critic": "عبد الحق", "phrase": "ضعيف"}
+{"sid": 77, "cls": "VERDICT", "critic": "السليماني", "phrase": "منكر الحديث"}
+{"sid": 78, "cls": "VERDICT", "critic": "عثمان بن أبي شيبة", "phrase": "ثقة صدوق"}
+{"sid": 79, "cls": "VERDICT", "critic": "عثمان بن أبي شيبة", "phrase": "ثقة صدوق"}
+{"sid": 80, "cls": "NOISE"}
+{"sid": 81, "cls": "VERDICT", "critic": "الأزدي", "phrase": "فيه لين"}
+{"sid": 82, "cls": "VERDICT", "critic": "ابن نمير", "phrase": "ثقة"}
+{"sid": 83, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "ثقة"}
+{"sid": 84, "cls": "VERDICT", "critic": "النسائي", "phrase": "صالح"}
+{"sid": 85, "cls": "VERDICT", "critic": "الأزدي", "phrase": "منكر الحديث"}
+{"sid": 86, "cls": "VERDICT", "critic": "البزار", "phrase": "ثقة مأمون"}
+{"sid": 87, "cls": "VERDICT", "critic": "أبو داود", "phrase": "صدوق"}
+{"sid": 88, "cls": "VERDICT", "critic": "أحمد", "phrase": "ثقة"}
+{"sid": 89, "cls": "OTHER_NARRATOR"}
+{"sid": 90, "cls": "VERDICT", "critic": "ابن حجر", "phrase": "منكر الحديث"}
+{"sid": 91, "cls": "NOISE"}
+{"sid": 92, "cls": "VERDICT", "critic": "أبو داود", "phrase": "لا يكتب حديثه"}
+{"sid": 93, "cls": "VERDICT", "critic": "البرقي", "phrase": "ثقة"}
+{"sid": 94, "cls": "VERDICT", "critic": "أبو علي النيسابوري", "phrase": "صدوق"}
+{"sid": 95, "cls": "VERDICT", "critic": "أبو علي النيسابوري", "phrase": "صدوق"}
+{"sid": 96, "cls": "VERDICT", "critic": "الأزدي", "phrase": "ذاهب الحديث"}
+{"sid": 97, "cls": "NOISE"}
+{"sid": 98, "cls": "NOISE"}
+{"sid": 99, "cls": "OTHER_NARRATOR"}
+{"sid": 100, "cls": "VERDICT", "critic": "أبو حاتم", "phrase": "ضعفه"}
+{"sid": 101, "cls": "OTHER_NARRATOR"}
+{"sid": 102, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة حجة"}
+{"sid": 103, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة حجة"}
+{"sid": 104, "cls": "OTHER_NARRATOR"}
+{"sid": 105, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة"}
+{"sid": 106, "cls": "NOISE"}
+{"sid": 107, "cls": "OTHER_NARRATOR"}
+{"sid": 108, "cls": "VERDICT", "critic": "ابن خراش", "phrase": "صدوق"}
+{"sid": 109, "cls": "VERDICT", "critic": "الأزدي", "phrase": "متروك"}
+{"sid": 110, "cls": "VERDICT", "critic": "الفسوي", "phrase": "ثقة"}
+{"sid": 111, "cls": "VERDICT", "critic": "شريك بن عبد الله النخعي", "phrase": "صدوق الحديث"}
+{"sid": 112, "cls": "VERDICT", "critic": "ابن حجر", "phrase": "ثقة صحيح الحديث"}
+{"sid": 113, "cls": "VERDICT", "critic": "أحمد", "phrase": "صالح الحديث"}
+{"sid": 114, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة"}
+{"sid": 115, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 116, "cls": "VERDICT", "critic": "الأزدي", "phrase": "ضعيف"}
+{"sid": 117, "cls": "VERDICT", "critic": "أبو علي ابن السكن", "phrase": "ثقة ثقة"}
+{"sid": 118, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة"}
+{"sid": 119, "cls": "VERDICT", "critic": "يحيى", "phrase": "ليس بثقة"}
+{"sid": 120, "cls": "VERDICT", "critic": "صالح جزرة", "phrase": "ضعيف، لا يكتب حديثه"}
+{"sid": 121, "cls": "VERDICT", "critic": "صالح جزرة", "phrase": "ضعيف، لا يكتب حديثه"}
+{"sid": 122, "cls": "VERDICT", "critic": "أبو علي النيسابوري", "phrase": "ليس بالقوي"}
+{"sid": 123, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 124, "cls": "VERDICT", "critic": "محمد بن سعد", "phrase": "كان ثقة"}
+{"sid": 125, "cls": "LISTING"}
+{"sid": 126, "cls": "OTHER_NARRATOR"}
+{"sid": 127, "cls": "VERDICT", "critic": "الأزدي", "phrase": "منكر الحديث"}
+{"sid": 128, "cls": "VERDICT", "critic": "العجلي", "phrase": "ثقة"}
+{"sid": 129, "cls": "VERDICT", "critic": "بشر بن المفضل", "phrase": "كذاب"}
+{"sid": 130, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ليس بثقة"}
+{"sid": 131, "cls": "NOISE"}
+{"sid": 132, "cls": "NOISE"}
+{"sid": 133, "cls": "OTHER_NARRATOR"}
+{"sid": 134, "cls": "NOISE"}
+{"sid": 135, "cls": "NOISE"}
+{"sid": 136, "cls": "VERDICT", "critic": "أبو أحمد بن عدي", "phrase": "لا يجوز الاحتجاج بحديثه"}
+{"sid": 137, "cls": "VERDICT", "critic": "أبو داود", "phrase": "لا بأس به"}
+{"sid": 138, "cls": "VERDICT", "critic": "الثوري", "phrase": "لا بأس به"}
+{"sid": 139, "cls": "OTHER_NARRATOR"}
+{"sid": 140, "cls": "OTHER_NARRATOR"}
+{"sid": 141, "cls": "LINK"}
+{"sid": 142, "cls": "VERDICT", "critic": "ابن سعد", "phrase": "كان ثقة"}
+{"sid": 143, "cls": "OTHER_NARRATOR"}
+{"sid": 144, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 145, "cls": "LINK"}
+{"sid": 146, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 147, "cls": "VERDICT", "critic": "ابن البرقي", "phrase": "ضعيف"}
+{"sid": 148, "cls": "VERDICT", "critic": "أحمد", "phrase": "متروك الحديث"}
+{"sid": 149, "cls": "VERDICT", "critic": "أبو أحمد بن عدي", "phrase": "في عداد من يكتب حديثه"}
+{"sid": 150, "cls": "VERDICT", "critic": "ابن سعد", "phrase": "ضعيف"}
+{"sid": 151, "cls": "VERDICT", "critic": "ابن سعد", "phrase": "ضعيف"}
+{"sid": 152, "cls": "VERDICT", "critic": "علي بن الجنيد", "phrase": "متروك"}
+{"sid": 153, "cls": "VERDICT", "critic": "مجاهد بن موسى", "phrase": "ثقة"}
+{"sid": 154, "cls": "NOISE"}
+{"sid": 155, "cls": "VERDICT", "critic": "الأزدي", "phrase": "كذاب ساقط"}
+{"sid": 156, "cls": "VERDICT", "critic": "أحمد", "phrase": "منكر الحديث"}
+{"sid": 157, "cls": "NOISE"}
+{"sid": 158, "cls": "VERDICT", "critic": "النسائي", "phrase": "ضعيف"}
+{"sid": 159, "cls": "VERDICT", "critic": "محمد بن عوف", "phrase": "ضعيف الحديث"}
+{"sid": 160, "cls": "VERDICT", "critic": "الأزدي", "phrase": "ضعيف"}
+{"sid": 161, "cls": "VERDICT", "critic": "الأزدي", "phrase": "ضعيف"}
+{"sid": 162, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 163, "cls": "VERDICT", "critic": "أبو زرعة", "phrase": "ثقة"}
+{"sid": 164, "cls": "VERDICT", "critic": "أبو أحمد الفراء", "phrase": "ثقة صدوق"}
+{"sid": 165, "cls": "VERDICT", "critic": "أبو أحمد الفراء", "phrase": "ثقة صدوق"}
+{"sid": 166, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "متروك"}
+{"sid": 167, "cls": "VERDICT", "critic": "أبو حاتم", "phrase": "صالح الحديث، صدوق"}
+{"sid": 168, "cls": "VERDICT", "critic": "أبو حاتم", "phrase": "صالح الحديث، صدوق"}
+{"sid": 169, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ضعيف"}
+{"sid": 170, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة صالح"}
+{"sid": 171, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ليس به بأس"}
+{"sid": 172, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة"}
+{"sid": 173, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة"}
+{"sid": 174, "cls": "VERDICT", "critic": "النسائي", "phrase": "ثقة"}
+{"sid": 175, "cls": "OTHER_NARRATOR"}
+{"sid": 176, "cls": "VERDICT", "critic": "ابن معين", "phrase": "صدوق"}
+{"sid": 177, "cls": "VERDICT", "critic": "الخليلي", "phrase": "ثقة"}
+{"sid": 178, "cls": "NOISE"}
+{"sid": 179, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 180, "cls": "NOISE"}
+{"sid": 181, "cls": "VERDICT", "critic": "ابن وضاح", "phrase": "ثقة"}
+{"sid": 182, "cls": "VERDICT", "critic": "الخليلي", "phrase": "ثقة"}
+{"sid": 183, "cls": "VERDICT", "critic": "ابن معين", "phrase": "حديثه ليس بذاك"}
+{"sid": 184, "cls": "VERDICT", "critic": "ابن معين", "phrase": "حديثه ليس بذاك"}
+{"sid": 185, "cls": "VERDICT", "critic": "ابن معين", "phrase": "حديثه ليس بذاك"}
+{"sid": 186, "cls": "VERDICT", "critic": "ابن معين", "phrase": "حديثه ليس بذاك"}
+{"sid": 187, "cls": "OTHER_NARRATOR"}
+{"sid": 188, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة مأمون"}
+{"sid": 189, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 190, "cls": "NOISE"}
+{"sid": 191, "cls": "NOISE"}
+{"sid": 192, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "يخطئ ويهم"}
+{"sid": 193, "cls": "OTHER_NARRATOR"}
+{"sid": 194, "cls": "OTHER_NARRATOR"}
+{"sid": 195, "cls": "VERDICT", "critic": "ابن سعد", "phrase": "كان ثقة"}
+{"sid": 196, "cls": "VERDICT", "critic": "البزار", "phrase": "كان ثقة"}
+{"sid": 197, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ليس بشيء"}
+{"sid": 198, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "ثقة"}
+{"sid": 199, "cls": "OTHER_NARRATOR"}
+{"sid": 200, "cls": "VERDICT", "critic": "محمد بن عبد الله بن نمير", "phrase": "ثقة"}
+{"sid": 201, "cls": "COMPARATIVE", "phrase": "هو خير من أيوب بن عتبة"}
+{"sid": 202, "cls": "VERDICT", "critic": "أبو علي الطوسي", "phrase": "صالح الحديث"}
+{"sid": 203, "cls": "NOISE"}
+{"sid": 204, "cls": "VERDICT", "critic": "أحمد", "phrase": "ثقة"}
+{"sid": 205, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ليس بشيء"}
+{"sid": 206, "cls": "VERDICT", "critic": "أبو هشام", "phrase": "ثقة"}
+{"sid": 207, "cls": "VERDICT", "critic": "أبو هشام", "phrase": "ثقة"}
+{"sid": 208, "cls": "OTHER_NARRATOR"}
+{"sid": 209, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "ثقة ثبت"}
+{"sid": 210, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 211, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ضعيف"}
+{"sid": 212, "cls": "VERDICT", "critic": "ابن الجارود", "phrase": "ضعيف"}
+{"sid": 213, "cls": "VERDICT", "critic": "أبو الفتح الأزدي", "phrase": "فيه نظر"}
+{"sid": 214, "cls": "VERDICT", "critic": "ابن المديني", "phrase": "ضعيف"}
+{"sid": 215, "cls": "NOISE"}
+{"sid": 216, "cls": "VERDICT", "critic": "النسائي", "phrase": "أرجو أن لا يكون به بأس"}
+{"sid": 217, "cls": "OTHER_NARRATOR"}
+{"sid": 218, "cls": "VERDICT", "critic": "البرديجي", "phrase": "كان ثقة"}
+{"sid": 219, "cls": "VERDICT", "critic": "أحمد", "phrase": "ثقة"}
+{"sid": 220, "cls": "VERDICT", "critic": "أحمد", "phrase": "ثقة"}
+{"sid": 221, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "أرجو أنه لا بأس به"}
+{"sid": 222, "cls": "VERDICT", "critic": "يعقوب الفسوي", "phrase": "لا بأس به"}
+{"sid": 223, "cls": "VERDICT", "critic": "يعقوب الفسوي", "phrase": "لا بأس به"}
+{"sid": 224, "cls": "VERDICT", "critic": "أبو علي الحافظ", "phrase": "ثقة"}
+{"sid": 225, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ضعيف"}
+{"sid": 226, "cls": "VERDICT", "critic": "علان الحراني", "phrase": "ثقة"}
+{"sid": 227, "cls": "NOISE"}
+{"sid": 228, "cls": "VERDICT", "critic": "أحمد", "phrase": "ثقة"}
+{"sid": 229, "cls": "OTHER_NARRATOR"}
+{"sid": 230, "cls": "VERDICT", "critic": "البزار", "phrase": "ليس بالقوي"}
+{"sid": 231, "cls": "VERDICT", "critic": "ابن الجارود", "phrase": "ليس بالقوي"}
+{"sid": 232, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ضعيف"}
+{"sid": 233, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ضعيف"}
+{"sid": 234, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "لا بأس به"}
+{"sid": 235, "cls": "VERDICT", "critic": "ابن عبد البر", "phrase": "ثقة"}
+{"sid": 236, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "مجهول متروك"}
+{"sid": 237, "cls": "VERDICT", "critic": "عثمان بن سعيد الدارمي", "phrase": "ثقة"}
+{"sid": 238, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة"}
+{"sid": 239, "cls": "VERDICT", "critic": "العجلي", "phrase": "ثقة"}
+{"sid": 240, "cls": "NOISE"}
+{"sid": 241, "cls": "NOISE"}
+{"sid": 242, "cls": "VERDICT", "critic": "يعقوب بن شيبة", "phrase": "ثقة"}
+{"sid": 243, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "ضعيف"}
+{"sid": 244, "cls": "VERDICT", "critic": "عثمان بن أبي شيبة", "phrase": "كان ثقة"}
+{"sid": 245, "cls": "VERDICT", "critic": "عثمان بن أبي شيبة", "phrase": "كان ثقة"}
+{"sid": 246, "cls": "VERDICT", "critic": "عثمان بن أبي شيبة", "phrase": "كان ثقة"}
+{"sid": 247, "cls": "VERDICT", "critic": "أبو الفتح الأزدي", "phrase": "غير حجة"}
+{"sid": 248, "cls": "VERDICT", "critic": "ابن حجر", "phrase": "ضعيف  مجهول"}
+{"sid": 249, "cls": "COMPARATIVE", "phrase": "جميعا ضعيفان"}
+{"sid": 250, "cls": "COMPARATIVE", "phrase": "جميعا ضعيفان"}
+{"sid": 251, "cls": "COMPARATIVE", "phrase": "جميعا ضعيفان"}
+{"sid": 252, "cls": "NOISE"}
+{"sid": 253, "cls": "VERDICT", "critic": "مطين", "phrase": "كان صدوقا"}
+{"sid": 254, "cls": "NOISE"}
+{"sid": 255, "cls": "VERDICT", "critic": "الأزدي", "phrase": "منكر الحديث"}
+{"sid": 256, "cls": "NOISE"}
+{"sid": 257, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة ثقة"}
+{"sid": 258, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "ليس به بأس"}
+{"sid": 259, "cls": "VERDICT", "critic": "البزار", "phrase": "ثقة مأمون"}
+{"sid": 260, "cls": "OTHER_NARRATOR"}
+{"sid": 261, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة"}
+{"sid": 262, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 263, "cls": "VERDICT", "critic": "بندار", "phrase": "ثقة"}
+{"sid": 264, "cls": "NOISE"}
+{"sid": 265, "cls": "VERDICT", "critic": "أبو داود", "phrase": "كان صدوقا"}
+{"sid": 266, "cls": "VERDICT", "critic": "أبو داود", "phrase": "كان صدوقا"}
+{"sid": 267, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "ثقة محتج به"}
+{"sid": 268, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 269, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "يروي عن الثقات الموضوعات"}
+{"sid": 270, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة"}
+{"sid": 271, "cls": "OTHER_NARRATOR"}
+{"sid": 272, "cls": "OTHER_NARRATOR"}
+{"sid": 273, "cls": "NOISE"}
+{"sid": 274, "cls": "NOISE"}
+{"sid": 275, "cls": "NOISE"}
+{"sid": 276, "cls": "VERDICT", "critic": "يعقوب بن شيبة", "phrase": "صدوق"}
+{"sid": 277, "cls": "COMPARATIVE", "phrase": "وهو أثبت من ابن عون"}
+{"sid": 278, "cls": "VERDICT", "critic": "الحربي", "phrase": "ليس بحجة"}
+{"sid": 279, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ضعيف"}
+{"sid": 280, "cls": "NOISE"}
+{"sid": 281, "cls": "NOISE"}
+{"sid": 282, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ليس بشيء"}
+{"sid": 283, "cls": "VERDICT", "critic": "يحيى", "phrase": "ليس به بأس"}
+{"sid": 284, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "ليس بقوي"}
+{"sid": 285, "cls": "VERDICT", "critic": "الدارقطني", "phrase": "ليس بقوي"}
+{"sid": 286, "cls": "VERDICT", "critic": "الإسماعيلي", "phrase": "فيه نظر"}
+{"sid": 287, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ضعيف"}
+{"sid": 288, "cls": "VERDICT", "critic": "أبو الفضل الهروي", "phrase": "كان ثقة"}
+{"sid": 289, "cls": "VERDICT", "critic": "الأزدي", "phrase": "منكر الحديث"}
+{"sid": 290, "cls": "OTHER_NARRATOR"}
+{"sid": 291, "cls": "VERDICT", "critic": "أحمد", "phrase": "ثقة"}
+{"sid": 292, "cls": "VERDICT", "critic": "الجوزقاني", "phrase": "متروك"}
+{"sid": 293, "cls": "VERDICT", "critic": "الجوزقاني", "phrase": "متروك"}
+{"sid": 294, "cls": "VERDICT", "critic": "أبو أحمد الحاكم", "phrase": "ليس بالقوي"}
+{"sid": 295, "cls": "VERDICT", "critic": "ابن المديني", "phrase": "ثقة"}
+{"sid": 296, "cls": "VERDICT", "critic": "صالح جزرة", "phrase": "شيخ صدوق"}
+{"sid": 297, "cls": "VERDICT", "critic": "صالح جزرة", "phrase": "شيخ صدوق"}
+{"sid": 298, "cls": "VERDICT", "critic": "الرازي", "phrase": "متروك"}
+{"sid": 299, "cls": "VERDICT", "critic": "الطحاوي", "phrase": "ثقة حجة"}
+{"sid": 300, "cls": "VERDICT", "critic": "الطحاوي", "phrase": "ثقة حجة"}
+{"sid": 301, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 302, "cls": "VERDICT", "critic": "يعقوب بن شيبة", "phrase": "صدوق"}
+{"sid": 303, "cls": "VERDICT", "critic": "الخليلي", "phrase": "فيه لين"}
+{"sid": 304, "cls": "NOISE"}
+{"sid": 305, "cls": "VERDICT", "critic": "الخليلي", "phrase": "ثقة"}
+{"sid": 306, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ثقة"}
+{"sid": 307, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ليس بشيء"}
+{"sid": 308, "cls": "VERDICT", "critic": "أبو أحمد الحاكم", "phrase": "ليس بالقوي"}
+{"sid": 309, "cls": "VERDICT", "critic": "ابن خراش", "phrase": "متروك"}
+{"sid": 310, "cls": "VERDICT", "critic": "يحيى بن معين", "phrase": "ثقة"}
+{"sid": 311, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة"}
+{"sid": 312, "cls": "VERDICT", "critic": "محمود", "phrase": "صدوق"}
+{"sid": 313, "cls": "VERDICT", "critic": "الذهبي", "phrase": "محله الصدق"}
+{"sid": 314, "cls": "NOISE"}
+{"sid": 315, "cls": "VERDICT", "critic": "علي بن الجنيد", "phrase": "متروك"}
+{"sid": 316, "cls": "VERDICT", "critic": "الأزدي", "phrase": "ضعيف"}
+{"sid": 317, "cls": "NOISE"}
+{"sid": 318, "cls": "VERDICT", "critic": "عثمان بن أبي شيبة", "phrase": "ثقة صدوق"}
+{"sid": 319, "cls": "VERDICT", "critic": "عثمان بن أبي شيبة", "phrase": "ثقة صدوق"}
+{"sid": 320, "cls": "VERDICT", "critic": "النسائي", "phrase": "ثقة"}
+{"sid": 321, "cls": "NOISE"}
+{"sid": 322, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "ثقة"}
+{"sid": 323, "cls": "VERDICT", "critic": "أبو أحمد الفراء", "phrase": "ثقة مأمون"}
+{"sid": 324, "cls": "VERDICT", "critic": "البزار", "phrase": "ليس بقوي"}
+{"sid": 325, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ثقة"}
+{"sid": 326, "cls": "OTHER_NARRATOR"}
+{"sid": 327, "cls": "VERDICT", "critic": "العجلي", "phrase": "لا بأس به"}
+{"sid": 328, "cls": "VERDICT", "critic": "أبو داود", "phrase": "ليس بالمتروك"}
+{"sid": 329, "cls": "VERDICT", "critic": "أحمد", "phrase": "صالح الحديث"}
+{"sid": 330, "cls": "VERDICT", "critic": "أحمد", "phrase": "صالح الحديث"}
+{"sid": 331, "cls": "VERDICT", "critic": "أحمد", "phrase": "ثقة صالح"}
+{"sid": 332, "cls": "VERDICT", "critic": "يحيى بن معين", "phrase": "ثقة"}

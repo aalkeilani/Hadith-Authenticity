@@ -1,0 +1,50 @@
+{"case": 1, "book": "darimi", "seq": 2784, "mention": "أبو هريرة", "current_uid": 11018, "gold_uid": 7302, "current_correct": false, "note": "stub 11018 prose contains 'هو أبو هريرة'"}
+{"case": 2, "book": "muwatta", "seq": 454, "mention": "عطاء بن يسار", "current_uid": 11018, "gold_uid": 3836, "current_correct": false, "note": "stub is a cross-ref ABOUT Ata; real row 3836"}
+{"case": 3, "book": "ibn_hibban", "seq": 186, "mention": "عطاء بن يسار", "current_uid": 11018, "gold_uid": 3836, "current_correct": false, "note": ""}
+{"case": 4, "book": "ibn_khuzayma", "seq": 3523, "mention": "أبو هريرة", "current_uid": 11018, "gold_uid": 7302, "current_correct": false, "note": ""}
+{"case": 5, "book": "ibn_khuzayma", "seq": 2911, "mention": "أبو الدرداء", "current_uid": 11018, "gold_uid": 6779, "current_correct": false, "note": ""}
+{"case": 6, "book": "darimi", "seq": 3513, "mention": "أبو الدرداء", "current_uid": 11018, "gold_uid": 6779, "current_correct": false, "note": "mid-link أم الدرداء also captured by 11018"}
+{"case": 7, "book": "darimi", "seq": 2520, "mention": "أبو الدرداء", "current_uid": 11018, "gold_uid": 6779, "current_correct": false, "note": ""}
+{"case": 8, "book": "ibn_hibban", "seq": 7011, "mention": "أبو هريرة", "current_uid": 11018, "gold_uid": 7302, "current_correct": false, "note": ""}
+{"case": 9, "book": "darimi", "seq": 1307, "mention": "أبو هريرة", "current_uid": 11018, "gold_uid": 7302, "current_correct": false, "note": ""}
+{"case": 10, "book": "ibn_hibban", "seq": 2791, "mention": "أبو هريرة", "current_uid": 11018, "gold_uid": 7302, "current_correct": false, "note": ""}
+{"case": 11, "book": "muwatta", "seq": 807, "mention": "عطاء بن يسار", "current_uid": 11018, "gold_uid": 3836, "current_correct": false, "note": ""}
+{"case": 12, "book": "muwatta", "seq": 581, "mention": "عطاء بن يسار", "current_uid": 11018, "gold_uid": 3836, "current_correct": false, "note": "parser also truncated before Umm Salama (parser note, not binder)"}
+{"case": 13, "book": "darimi", "seq": 1818, "mention": "أبو هريرة", "current_uid": 11018, "gold_uid": 7302, "current_correct": false, "note": ""}
+{"case": 14, "book": "ibn_khuzayma", "seq": 2800, "mention": "أبو هريرة", "current_uid": 11018, "gold_uid": 7302, "current_correct": false, "note": ""}
+{"case": 15, "book": "ibn_khuzayma", "seq": 3099, "mention": "أبو هريرة", "current_uid": 11018, "gold_uid": 7302, "current_correct": false, "note": ""}
+{"case": 16, "book": "ibn_hibban", "seq": 5254, "mention": "أبو الدرداء", "current_uid": 11018, "gold_uid": 6779, "current_correct": false, "note": ""}
+{"case": 17, "book": "muwatta", "seq": 487, "mention": "رجل", "current_uid": 11018, "gold_uid": null, "current_correct": false, "note": "anonymous questioner; effective terminal al-Muttalib 3034"}
+{"case": 18, "book": "ibn_khuzayma", "seq": 2227, "mention": "أبو هريرة", "current_uid": 11018, "gold_uid": 7302, "current_correct": false, "note": ""}
+{"case": 19, "book": "ibn_hibban", "seq": 2951, "mention": "سليمان بن صرد", "current_uid": 10188, "gold_uid": 10188, "current_correct": true, "note": "CONTROL: synthesis is his only/full entry — correct denotation"}
+{"case": 20, "book": "ibn_hibban", "seq": 2088, "mention": "سفيان بن وهب", "current_uid": 11005, "gold_uid": null, "current_correct": false, "note": "no row for Sufyan ibn Wahb al-Khawlani; 11005 = Abu Sufyan mawla Ibn Abi Ahmad"}
+{"case": 22, "book": "ibn_hibban", "seq": 1130, "mention": "أبيه", "current_uid": 10600, "gold_uid": 4153, "current_correct": true, "note": "GOLD CORRECTED by Pax 2026-11-23: Amr ibn Umayya HAS a backbone row 4153 (entry 4328, full nasab); 10600 is its synthesis duplicate. v49e11's backbone-swap found 4153."}
+{"case": 23, "book": "ibn_khuzayma", "seq": 4538, "mention": "جده", "current_uid": null, "gold_uid": 4153, "current_correct": false, "note": "gold corrected with case 22: grandfather = Amr ibn Umayya = backbone 4153 (was 10600, the synthesis duplicate)"}
+{"case": 24, "book": "darimi", "seq": 1670, "mention": "مصدق", "current_uid": 11015, "gold_uid": null, "current_correct": false, "note": "unnamed musaddiq; 11015 is a cross-ref stub about this very report"}
+{"case": 25, "book": "ibn_hibban", "seq": 324, "mention": "حميد بن عبد الرحمن بن عوف", "current_uid": 11011, "gold_uid": 8163, "current_correct": false, "note": "11011 = al-Himyari cross-ref stub; 8163 = only row for the Zuhri (itself a cross-ref synthesis; parser also truncated before Abu Hurayra)"}
+{"case": 26, "book": "ibn_hibban", "seq": 1734, "mention": "أبيه", "current_uid": 10432, "gold_uid": 3448, "current_correct": false, "note": "synthesis duplicates backbone 3448 (Abd al-Rahman ibn Ya'qub)"}
+{"case": 27, "book": "ibn_khuzayma", "seq": 351, "mention": "عائشة", "current_uid": 10503, "gold_uid": 8417, "current_correct": false, "note": "10503 = Ibn Aisha, substring magnet"}
+{"case": 28, "book": "ibn_hibban", "seq": 6538, "mention": "عائشة", "current_uid": 10503, "gold_uid": 8417, "current_correct": false, "note": ""}
+{"case": 29, "book": "muwatta", "seq": 132, "mention": "عائشة", "current_uid": 10503, "gold_uid": 8417, "current_correct": false, "note": ""}
+{"case": 30, "book": "ibn_hibban", "seq": 5220, "mention": "أبيه", "current_uid": null, "gold_uid": 5914, "current_correct": false, "note": "kin unresolved: father = Abu Bakra Nufay' ibn al-Harith (10905 is a synthesis duplicate of 5914)"}
+{"case": 31, "book": "ibn_hibban", "seq": 6388, "mention": "أبيه", "current_uid": 10226, "gold_uid": 9054, "current_correct": false, "note": "synthesis duplicates backbone Tawus 9054"}
+{"case": 32, "book": "darimi", "seq": 1183, "mention": "طاوس", "current_uid": 10746, "gold_uid": 9054, "current_correct": false, "note": "descendant synthesis (Muhammad ibn Abd Allah ibn Tawus)"}
+{"case": 33, "book": "ibn_hibban", "seq": 3901, "mention": "عائشة", "current_uid": 10503, "gold_uid": 8417, "current_correct": false, "note": ""}
+{"case": 34, "book": "ibn_khuzayma", "seq": 3013, "mention": "عائشة", "current_uid": 10503, "gold_uid": 8417, "current_correct": false, "note": "mid-link Abu Yunus mawla Aisha also misbound to 577 (Anis ibn Abi Yahya)"}
+{"case": 35, "book": "ibn_hibban", "seq": 1749, "mention": "صهيب مولى العتواريين", "current_uid": 9164, "gold_uid": 9040, "current_correct": false, "note": "GOLD CORRECTED by Pax 2026-11-23: Suhayb has row 9040 (entry 2908, header spells العتواري without ين); old binder's 9164 was wrong, v49e11 found 9040"}
+{"case": 36, "book": "ibn_khuzayma", "seq": 4140, "mention": "ابن جريج", "current_uid": 9775, "gold_uid": 9775, "current_correct": true, "note": "CONTROL: 9775 is Ibn Jurayj's full Tahdhib entry (3539)"}
+{"case": 37, "book": "darimi", "seq": 3378, "mention": "أبو الأحوص", "current_uid": 1354, "gold_uid": 4327, "current_correct": false, "note": "1354 = Hakim ibn Umayr ibn al-Ahwas; gold = Awf ibn Malik al-Jushami"}
+{"case": 38, "book": "ibn_khuzayma", "seq": 1746, "mention": "ابن عمر", "current_uid": 9186, "gold_uid": 3482, "current_correct": false, "note": "father capture: 9186 = Umar; gold = Abd Allah ibn Umar"}
+{"case": 39, "book": "ibn_hibban", "seq": 1628, "mention": "أبو هريرة", "current_uid": 7302, "gold_uid": 7302, "current_correct": true, "note": "CONTROL correct"}
+{"case": 40, "book": "darimi", "seq": 1634, "mention": "الحسن بن علي", "current_uid": 8670, "gold_uid": 1164, "current_correct": false, "note": "8670 = al-Hasan ibn Ali al-Khallal (later shaykh); gold = the Companion"}
+{"case": 41, "book": "darimi", "seq": 1331, "mention": "معاذ", "current_uid": 2270, "gold_uid": 9513, "current_correct": false, "note": "2270 = Sulayman ibn Qarm ibn Mu'adh; gold = Mu'adh ibn Jabal"}
+{"case": 42, "book": "ibn_hibban", "seq": 3007, "mention": "الحسن", "current_uid": 8664, "gold_uid": 8664, "current_correct": true, "note": "CONTROL: al-Hasan al-Basri correct"}
+{"case": 43, "book": "darimi", "seq": 1452, "mention": "ابن عمر", "current_uid": 9186, "gold_uid": 3482, "current_correct": false, "note": "mid-link Nafi' also misbound 5826 (true 5837)"}
+{"case": 44, "book": "ibn_hibban", "seq": 2294, "mention": "أبو هريرة", "current_uid": 7302, "gold_uid": 7302, "current_correct": true, "note": "CONTROL correct"}
+{"case": 45, "book": "ibn_hibban", "seq": 1861, "mention": "عبد الجبار بن وائل بن حجر", "current_uid": 9735, "gold_uid": 9735, "current_correct": true, "note": "CONTROL correct"}
+{"case": 46, "book": "ibn_khuzayma", "seq": 3620, "mention": "ابن عباس", "current_uid": 9106, "gold_uid": 9106, "current_correct": true, "note": "CONTROL correct"}
+{"case": 47, "book": "muwatta", "seq": 1469, "mention": "طريف", "current_uid": 4584, "gold_uid": null, "current_correct": false, "note": "4584 = Qutayba ibn Sa'id ibn Tarif (descendant magnet); Tarif has no row"}
+{"case": 48, "book": "ibn_hibban", "seq": 5758, "mention": "أبو هريرة", "current_uid": 7302, "gold_uid": 7302, "current_correct": true, "note": "CONTROL correct"}
+{"case": 49, "book": "darimi", "seq": 2375, "mention": "أبيه", "current_uid": null, "gold_uid": 1573, "current_correct": false, "note": "kin under-extension: father = Khuzayma ibn Thabit; son misbound to father's row mid-chain"}
+{"case": 50, "book": "ibn_hibban", "seq": 2959, "mention": "نسوة من الأنصار", "current_uid": 9087, "gold_uid": null, "current_correct": false, "note": "anonymous group; effective terminal Abu Hurayra 7302 (position 2)"}
+{"case": 51, "book": "ibn_hibban", "seq": 1199, "mention": "قتادة", "current_uid": 2398, "gold_uid": 2398, "current_correct": true, "note": "CONTROL correct (replaces duplicate sample of case 19)"}

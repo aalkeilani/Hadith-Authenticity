@@ -1,0 +1,4 @@
+clusters fused: 2898
+clusters with an Ahmad delta: 1178 | median delta 0.121 | mean 0.154 | zero-delta share 0.29 | delta>=0.05 share 0.64
+clusters with a new-books delta: 199 | median delta 0.053 | mean 0.091 | zero-delta share 0.28 | delta>=0.05 share 0.52
+muttafaq clusters: 15 | fused median 0.703

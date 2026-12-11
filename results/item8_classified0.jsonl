@@ -1,0 +1,217 @@
+{"idx": 0, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 3, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 6, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 9, "class": "LINK_ATTESTATION", "critic": "يحيى بن معين", "phrase": null, "scope": null, "note": "نفى رؤية سنين أبي جميلة من النبي ﷺ؛ وليس للزهري عن ابن عمر رواية"}
+{"idx": 12, "class": "SCOPED_VERDICT", "critic": "يحيى بن معين", "phrase": "لا أعرفه", "scope": null, "note": "سأله الدارمي عن عبد الله بن عثمان بن سعد: كيف هو؟ قال: لا أعرفة"}
+{"idx": 15, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 18, "class": "LINK_ATTESTATION", "critic": "عمرو بن علي", "phrase": null, "scope": null, "note": "يحيى بن سعيد القطان لا يحدث عن عبد الله بن عمر العمري؛ وعبد الرحمن بن مهدي يحدث عنه"}
+{"idx": 21, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 24, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 27, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 30, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 33, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 36, "class": "COMPARATIVE_RANK", "critic": "عثمان البتي", "phrase": null, "scope": null, "note": "ما رأت عيناي مثل ابن عون"}
+{"idx": 39, "class": "COMPARATIVE_RANK", "critic": "عبد الله بن المبارك", "phrase": null, "scope": null, "note": "كل من وصف لي ثم لقيته كان دون ما وصف إلا حيوة وابن عون وسفيان"}
+{"idx": 42, "class": "SCOPED_VERDICT", "critic": "أبو القاسم البغوي", "phrase": "من خيار عباد الله", "scope": null, "note": ""}
+{"idx": 45, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 48, "class": "SCOPED_VERDICT", "critic": "شريك بن عبد الله", "phrase": "رجل صدق", "scope": null, "note": "أثنى عليه شريك وقال: كان رجل صدق"}
+{"idx": 51, "class": "SCOPED_VERDICT", "critic": "علي بن المديني", "phrase": "منكر", "scope": null, "note": "وقال ابن معين: كان يتشيع (يوجد أيضا انتماء مذهبي)"}
+{"idx": 54, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 57, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 60, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 63, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 66, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 69, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 72, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 75, "class": "SCOPED_VERDICT", "critic": "أحمد بن حنبل", "phrase": "صحاح", "scope": "قتيبة بن سعيد", "note": "قال لقتيبة: أحاديثك عن ابن لهيعة صحاح، لأنها كتبت من كتاب عبد الله بن وهب ثم سمعت منه"}
+{"idx": 78, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 81, "class": "COMPARATIVE_RANK", "critic": "أحمد بن حنبل", "phrase": null, "scope": null, "note": "ابن لهيعة أجود قراءة لكتبه من عبد الله بن وهب"}
+{"idx": 84, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 87, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 90, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 93, "class": "COMPARATIVE_RANK", "critic": "سفيان بن عيينة", "phrase": null, "scope": null, "note": "ما رأى للصحابة فضلا عن ابن المبارك إلا بصحبتهم النبي ﷺ وغزوهم معه"}
+{"idx": 96, "class": "COMPARATIVE_RANK", "critic": "عبد الرحمن بن مهدي", "phrase": null, "scope": null, "note": "ما رأت عيناي مثل أربعة؛ وابن المبارك أنصحهم للأمة"}
+{"idx": 99, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 102, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 105, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 108, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 111, "class": "SCOPED_VERDICT", "critic": null, "phrase": "ثقة", "scope": null, "note": "وكان ثقة مأمونا إماما حجة كثير الحديث (بلا ناقد مسمى في المقطع)"}
+{"idx": 114, "class": "COMPARATIVE_RANK", "critic": "أبو عبيد القاسم بن سلام", "phrase": null, "scope": null, "note": "انتهى الحديث إلى أربعة؛ وأبو بكر بن أبي شيبة أسردهم له"}
+{"idx": 117, "class": "COMPARATIVE_RANK", "critic": "صالح بن محمد البغدادي", "phrase": null, "scope": null, "note": "أحفظهم عند المذاكرة أبو بكر بن أبي شيبة"}
+{"idx": 120, "class": "LINK_ATTESTATION", "critic": "علي بن المديني", "phrase": null, "scope": null, "note": "مالك بن أنس لا يروي عن عبد الله بن محمد بن عقيل"}
+{"idx": 123, "class": "LINK_ATTESTATION", "critic": "علي بن المديني", "phrase": null, "scope": null, "note": "لم يرو عنه مالك بن أنس ولا يحيى بن سعيد القطان"}
+{"idx": 126, "class": "SCOPED_VERDICT", "critic": "سفيان بن عيينة", "phrase": "في حفظه شيء", "scope": null, "note": "وقال أبو معمر القطيعي: كان ابن عيينة لا يحمد حفظه"}
+{"idx": 129, "class": "SCOPED_VERDICT", "critic": "يحيى بن معين", "phrase": "متشابهان في ضعف الحديث", "scope": null, "note": "قرن ابن عقيل بعاصم بن عبيد الله في ضعف الحديث"}
+{"idx": 132, "class": "SCOPED_VERDICT", "critic": "أحمد بن عبد الله العجلي", "phrase": "ثقتان", "scope": null, "note": "قال في الحسن وعبد الله ابني محمد بن الحنفية: ثقتان؛ وأحدهما مرجئ والآخر شيعي"}
+{"idx": 135, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 138, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 141, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 144, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 147, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 150, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 153, "class": "LINK_ATTESTATION", "critic": "سفيان الثوري", "phrase": null, "scope": null, "note": "عبد الأعلى بن عامر لم يسمع من محمد بن الحنفية شيئا؛ وكان ابن مهدي لا يحدث عنه ويحيى بن سعيد يحدث عنه"}
+{"idx": 156, "class": "SCOPED_VERDICT", "critic": "أبو حاتم", "phrase": "صالح", "scope": null, "note": "وقال أحمد بن حنبل: رأيته عند ابن عيينة، حسن الأخذ"}
+{"idx": 159, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 162, "class": "SCOPED_VERDICT", "critic": "أبو زرعة الرازي", "phrase": "حديثه مستقيم", "scope": null, "note": "وقال دحيم لما قورن بالوليد بن مزيد: ابن أبي العشرين أحب إلي، ولم يكن صاحب حديث"}
+{"idx": 165, "class": "SCOPED_VERDICT", "critic": "يحيى بن معين", "phrase": "يضعفه", "scope": null, "note": "وقال أحمد بن حنبل: ما به بأس"}
+{"idx": 168, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 171, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 174, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 177, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 180, "class": "SCOPED_VERDICT", "critic": "سعيد بن المسيب", "phrase": "لم تجرب عليه كذبة قط", "scope": null, "note": "في عبد الرحمن بن أبي بكر الصديق"}
+{"idx": 183, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 186, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 189, "class": "SCOPED_VERDICT", "critic": "عمرو بن علي", "phrase": "فيه ضعف", "scope": null, "note": "ما حدث بالمدينة أصح مما حدث ببغداد؛ وكان ابن مهدي يخط على حديثه"}
+{"idx": 192, "class": "SCOPED_VERDICT", "critic": "النسائي", "phrase": "لا يحتج بحديثه", "scope": null, "note": "وقال ابن عدي: وبعض ما يرويه لا يتابع عليه"}
+{"idx": 195, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 198, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 201, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 204, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 207, "class": "SCOPED_VERDICT", "critic": "يحيى بن معين", "phrase": "صحيح السماع", "scope": null, "note": "مشروط بزمن السماع من المسعودي: في زمان أبي جعفر صحيح، وفي زمان المهدي ليس بشيء"}
+{"idx": 210, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 213, "class": "SCOPED_VERDICT", "critic": "أحمد بن حنبل", "phrase": "طرح الناس حديثه", "scope": null, "note": "نقله البخاري عن أحمد وعبد الله بن أحمد عن أبيه"}
+{"idx": 216, "class": "SCOPED_VERDICT", "critic": "أبو داود", "phrase": "صالح", "scope": null, "note": "وكان علي بن المديني لا يحدث عنه؛ وقال أحمد: ما أسوأ رأي البصريين فيه"}
+{"idx": 219, "class": "LINK_ATTESTATION", "critic": "أبو أحمد الحاكم", "phrase": null, "scope": null, "note": "الأوزاعي رأى الحسن البصري ومحمد بن سيرين"}
+{"idx": 222, "class": "COMPARATIVE_RANK", "critic": "عبد الرحمن بن مهدي", "phrase": null, "scope": null, "note": "الأئمة في الحديث أربعة: الأوزاعي ومالك وسفيان الثوري وحماد بن زيد"}
+{"idx": 225, "class": "SCOPED_VERDICT", "critic": "سفيان بن عيينة", "phrase": "إمام", "scope": null, "note": "كان الأوزاعي إمام أهل زمانه"}
+{"idx": 228, "class": "SCOPED_VERDICT", "critic": "ابن حبان", "phrase": "خيرا فاضلا", "scope": null, "note": "ذكره ابن حبان في الثقات"}
+{"idx": 231, "class": "SCOPED_VERDICT", "critic": "هشام بن عروة", "phrase": "ملي عن ملي", "scope": null, "note": "قاله هشام في عبد الرحمن بن القاسم عن أبيه"}
+{"idx": 234, "class": "COMPARATIVE_RANK", "critic": "سفيان بن عيينة", "phrase": null, "scope": null, "note": "لم يكن بالمدينة رجل أرضى من عبد الرحمن بن القاسم"}
+{"idx": 237, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 240, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 243, "class": "SCOPED_VERDICT", "critic": "يحيى بن معين", "phrase": "كذاب", "scope": null, "note": "قال: بالكوفة كذابان: أبو نعيم النخعي وأبو نعيم ضرار بن صرد"}
+{"idx": 246, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 249, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 252, "class": "SCOPED_VERDICT", "critic": "أحمد بن حنبل", "phrase": "ضعفه", "scope": null, "note": "قال: قلب أحاديث شهر بن حوشب فجعلها عن الزهري وضعفه"}
+{"idx": 255, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 258, "class": "COMPARATIVE_RANK", "critic": "أبو حاتم وأبو زرعة", "phrase": null, "scope": null, "note": "ابن أبي حازم أفقه من الدراوردي، والدراوردي أوسع حديثا منه"}
+{"idx": 261, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 264, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 267, "class": "SCOPED_VERDICT", "critic": "البخاري", "phrase": "لا يتابع عليه", "scope": null, "note": "في حديثه عن عيسى بن يونس عن بدر"}
+{"idx": 270, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 273, "class": "SCOPED_VERDICT", "critic": "يحيى بن معين", "phrase": "ردئ", "scope": "عطاء بن أبي رباح", "note": "حديث عبد الكريم الجزري عن عطاء ردئ"}
+{"idx": 276, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 279, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 282, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 285, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 288, "class": "SCOPED_VERDICT", "critic": "سفيان الثوري", "phrase": "الميزان", "scope": null, "note": "كان سفيان يقول: حدثني الميزان (لقب مدح لعبد الملك بن أبي سليمان)"}
+{"idx": 291, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 294, "class": "SCOPED_VERDICT", "critic": "أحمد بن حنبل", "phrase": "من عيون الكوفيين", "scope": null, "note": ""}
+{"idx": 297, "class": "SCOPED_VERDICT", "critic": null, "phrase": "صدوق", "scope": null, "note": "وقال: صدوق (الناقد غير مسمى في المقطع)"}
+{"idx": 300, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 303, "class": "COMPARATIVE_RANK", "critic": "عطاء بن أبي رباح", "phrase": null, "scope": null, "note": "سيد شباب أهل الحجاز ابن جريج"}
+{"idx": 306, "class": "SCOPED_VERDICT", "critic": "يحيى بن سعيد القطان", "phrase": "كتب الأمانة", "scope": null, "note": "كنا نسمي كتب ابن جريج كتب الأمانة"}
+{"idx": 309, "class": "SCOPED_VERDICT", "critic": "مالك بن أنس", "phrase": "حاطب ليل", "scope": null, "note": "وقال يزيد بن زريع: كان ابن جريج صاحب غثاء"}
+{"idx": 312, "class": "COMPARATIVE_RANK", "critic": "مخلد بن الحسين", "phrase": null, "scope": null, "note": "ما رأيت خلقا أصدق لهجة من ابن جريج"}
+{"idx": 315, "class": "SCOPED_VERDICT", "critic": "أبو زرعة الرازي", "phrase": "من الأئمة", "scope": null, "note": "سئل أبو زرعة عن ابن جريج فقال: بخ، من الأئمة"}
+{"idx": 318, "class": "SCOPED_VERDICT", "critic": "أحمد بن حنبل", "phrase": "لا يبالي من أين يأخذها", "scope": null, "note": "بعض الأحاديث التي كان يرسلها ابن جريج أحاديث موضوعة"}
+{"idx": 321, "class": "SCOPED_VERDICT", "critic": "أبو داود", "phrase": "في حديثه نكارة", "scope": null, "note": "وكان عبد الرحمن بن مهدي يثني عليه، وكان مالك يحدث عنه"}
+{"idx": 324, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 327, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 330, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 333, "class": "COMPARATIVE_RANK", "critic": "الشافعي", "phrase": null, "scope": null, "note": "ما رأيت بذلك العسكر أصدق لهجة من الأصمعي"}
+{"idx": 336, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 339, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 342, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 345, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 348, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 351, "class": "SCOPED_VERDICT", "critic": "أبو حاتم", "phrase": "كان يكذب", "scope": null, "note": "ترك أبو حاتم حديثه والرواية عنه؛ وقال أبو اليمان: لا يكتب عنه هذا قاص؛ وحدث بأحاديث كثيرة موضوعة"}
+{"idx": 354, "class": "SCOPED_VERDICT", "critic": "أحمد بن حنبل", "phrase": "رجل صالح", "scope": null, "note": "عبد الوهاب الوراق رجل صالح مثله يوفق لإصابة الحق"}
+{"idx": 357, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 360, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 363, "class": "COMPARATIVE_RANK", "critic": "أبو زرعة الرازي", "phrase": null, "scope": null, "note": "عبد الوهاب الخفاف أصلح من علي بن عاصم قليلا"}
+{"idx": 366, "class": "SCOPED_VERDICT", "critic": "ابن عدي", "phrase": "لا يتابع عليه", "scope": null, "note": "عامة ما يرويه لا يتابع عليه"}
+{"idx": 369, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 372, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 375, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 378, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 381, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 384, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 387, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 390, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 393, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 396, "class": "COMPARATIVE_RANK", "critic": "عبد الواحد بن غياث", "phrase": null, "scope": null, "note": "ما رأى أبو زرعة بعينه مثل نفسه أبدا"}
+{"idx": 399, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 402, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 405, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 408, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 411, "class": "COMPARATIVE_RANK", "critic": "يونس بن عبد الأعلى", "phrase": null, "scope": null, "note": "أبو زرعة وأبو حاتم إماما خراسان؛ وما رأيت أكثر تواضعا من أبي زرعة"}
+{"idx": 414, "class": "COMPARATIVE_RANK", "critic": "محمد بن عمر الرازي الحافظ", "phrase": null, "scope": null, "note": "لم يكن في هذه الأمة أحفظ من أبي زرعة الرازي"}
+{"idx": 417, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 420, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 423, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 426, "class": "LINK_ATTESTATION", "critic": null, "phrase": null, "scope": null, "note": "عبيد الله الأشجعي قال: سمعت من سفيان الثوري ثلاثين ألف حديث"}
+{"idx": 429, "class": "COMPARATIVE_RANK", "critic": "يحيى بن معين", "phrase": null, "scope": null, "note": "ما كان بالكوفة أحد أعلم بسفيان من الأشجعي؛ أعلم به من ابن مهدي ويحيى بن سعيد وأبي أحمد الزبيري وقبيصة وأبي حذيفة"}
+{"idx": 432, "class": "SCOPED_VERDICT", "critic": "يحيى بن معين", "phrase": "من الثقات", "scope": null, "note": "وسأله الدارمي: مالك أحب إليك عن نافع أو عبيد الله؟ قال: كلاهما ولم يفضل"}
+{"idx": 435, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 438, "class": "COMPARATIVE_RANK", "critic": "صالح بن محمد البغدادي", "phrase": null, "scope": null, "note": "القواريري أثبت من الزهراني وأشهر وأعلم بحديث البصرة"}
+{"idx": 441, "class": "SCOPED_VERDICT", "critic": "العقيلي", "phrase": "في حديثه مناكير", "scope": null, "note": "لا يتابع على كثير من حديثه"}
+{"idx": 444, "class": "SCOPED_VERDICT", "critic": "ابن حبان", "phrase": "يروي الموضوعات عن الثقات", "scope": null, "note": "حدث عن هشام بن عروة بنسخة موضوعة؛ وقال العقيلي: لا يكاد يقيم من الحديث شيئا"}
+{"idx": 447, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 450, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 453, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 456, "class": "COMPARATIVE_RANK", "critic": "أبو الوليد الطيالسي", "phrase": null, "scope": null, "note": "ما رأيت عيناي مثل عثمان بن زائدة"}
+{"idx": 459, "class": "SCOPED_VERDICT", "critic": "عبد الرحمن بن أبي حاتم", "phrase": "صدوق", "scope": null, "note": "كان رفيق أبيه في كتابة الحديث؛ أدركه ولم يسمع منه"}
+{"idx": 462, "class": "LINK_ATTESTATION", "critic": null, "phrase": null, "scope": null, "note": "الطبراني دخل على عثمان بن خرزاذ وهو عليل فلم يسمع منه شيئا"}
+{"idx": 465, "class": "SCOPED_VERDICT", "critic": "أبو عروبة الحراني", "phrase": "يروي عن مجهولين", "scope": null, "note": "وعنده عجائب؛ وهو في الجزريين كبقية في الشاميين"}
+{"idx": 468, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 471, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 474, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 477, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 480, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 483, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 486, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 489, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 492, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 495, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 498, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 501, "class": "SCOPED_VERDICT", "critic": "يحيى بن معين", "phrase": "ما أعرفهما", "scope": null, "note": "سأله الدارمي عن عمر بن عثمان المدني وعن أبيه صاحب الترجمة: ما حالهما؟ قال: ما أعرفهما"}
+{"idx": 504, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 507, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 510, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 513, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 516, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 519, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 522, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 525, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 528, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 531, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 534, "class": "LINK_ATTESTATION", "critic": "علي بن المديني", "phrase": null, "scope": null, "note": "جرير بن عبد الحميد لم يرو عن مسلم بن سالم شيئا؛ وروى عن أبي فروة الهمداني عروة بن الحارث"}
+{"idx": 537, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 540, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 543, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 546, "class": "COMPARATIVE_RANK", "critic": "محمد الباقر", "phrase": null, "scope": null, "note": "عليكم بعطاء، هو والله خير لكم مني"}
+{"idx": 549, "class": "COMPARATIVE_RANK", "critic": "أبو حازم سلمة بن دينار", "phrase": null, "scope": null, "note": "ما أدركت أحدا أعلم بالحج من عطاء بن أبي رباح"}
+{"idx": 552, "class": "COMPARATIVE_RANK", "critic": "عمرو بن دينار", "phrase": null, "scope": null, "note": "قال عمرو بن دينار ومجاهد وغيرهما من أهل مكة: استبان فضل عطاء علينا بعد رجوعه من المدينة"}
+{"idx": 555, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 558, "class": "COMPARATIVE_RANK", "critic": "سعيد بن جبير", "phrase": null, "scope": null, "note": "ما لنا ها هنا مع عطاء شيء"}
+{"idx": 561, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 564, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 567, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 570, "class": "COMPARATIVE_RANK", "critic": "عبد الرحمن بن مهدي", "phrase": null, "scope": null, "note": "ليث بن أبي سليم وعطاء بن السائب ويزيد بن أبي زياد؛ ليث أحسنهم حالا عندي"}
+{"idx": 573, "class": "SCOPED_VERDICT", "critic": "شعبة بن الحجاج", "phrase": "نسيا", "scope": null, "note": "حدثنا عطاء بن السائب وكان نسيا"}
+{"idx": 576, "class": "SCOPED_VERDICT", "critic": "شعبة بن الحجاج", "phrase": "في القلب منهم هاجس", "scope": null, "note": "ثلاثة في القلب منهم هاجس: عطاء بن السائب ويزيد بن أبي زياد ورجل آخر"}
+{"idx": 579, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 582, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 585, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 588, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 591, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 594, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 597, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 600, "class": "LINK_ATTESTATION", "critic": "أبو بكر الخطيب البغدادي", "phrase": null, "scope": null, "note": "عطاء الخراساني لم يسمع من ابن عباس ولا لقيه، وإنما كان يرسل الرواية عنه"}
+{"idx": 603, "class": "SCOPED_VERDICT", "critic": "أحمد بن حنبل", "phrase": "ليس به بأس", "scope": null, "note": ""}
+{"idx": 606, "class": "SCOPED_VERDICT", "critic": "هشيم بن بشير", "phrase": "يضعف حديث عطية", "scope": null, "note": "وكنى عطية الكلبي أبا سعيد (تدليس الشيوخ)"}
+{"idx": 609, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 612, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 615, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 618, "class": "COMPARATIVE_RANK", "critic": "أحمد بن حنبل", "phrase": null, "scope": null, "note": "ما رأيت الألفاظ في كتاب أحد من أصحاب شعبة أكثر منها عند عفان"}
+{"idx": 621, "class": "COMPARATIVE_RANK", "critic": "أبو داود", "phrase": null, "scope": null, "note": "عفان أثبت من حبان بن هلال"}
+{"idx": 624, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 627, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 630, "class": "COMPARATIVE_RANK", "critic": "يحيى بن معين", "phrase": null, "scope": null, "note": "أصحاب الحديث خمسة: مالك وابن جريج والثوري وشعبة وعفان"}
+{"idx": 633, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 636, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 639, "class": "COMPARATIVE_RANK", "critic": "يحيى بن معين", "phrase": null, "scope": null, "note": "عفان أثبت من عبد الرحمن بن مهدي"}
+{"idx": 642, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 645, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}
+{"idx": 648, "class": "BIOGRAPHICAL_NOISE", "critic": null, "phrase": null, "scope": null, "note": ""}

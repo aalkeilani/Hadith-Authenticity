@@ -1,0 +1,4 @@
+wild-jump purged: 1891
+joined 6447/10456; verdict-bearing 4051/4981 = 81%
+methods: {'blocked': 1039, 'global': 5577, 'sandwich': 1048, 'global_gated': 674} | death filtered: 918
+GRM-eligible 11957 | quarantined 1695

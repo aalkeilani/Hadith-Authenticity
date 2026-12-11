@@ -1,0 +1,107 @@
+muwatta units 1893 | sig<4: 200 | anchors: {'tabii_or_later': 996, 'none': 65, 'companion': 832}
+darimi units 3565 | sig<4: 236 | anchors: {'companion': 1458, 'tabii_or_later': 2055, 'none': 49, 'malik_root': 3}
+ibn_khuzayma units 4559 | sig<4: 473 | anchors: {'tabii_or_later': 1612, 'companion': 1281, 'none': 1665, 'malik_root': 1}
+ibn_hibban units 7699 | sig<4: 946 | anchors: {'none': 320, 'tabii_or_later': 3893, 'companion': 3486}
+ahmad sig<4: 2149 of 26890
+muwatta 772 UNIQUE {"best_cont": 0.3}
+muwatta 363 UNIQUE {"best_cont": 0.43}
+muwatta 937 ANCHOR_MISS {"match": ["abudawud", "٣٠٧٣", 0.5, 1.0], "my_anchor": [9148, "companion"], "their_anchor": [8828, "tabii_or_later"]}
+muwatta 1545 SHOULD_HAVE_JOINED {"match": ["ibn_hibban", "4398", 0.71, 0.86]}
+muwatta 117 WORDING {"match": ["muwatta", "1245", 0.1, 0.56], "jac_after_strip": 0.1}
+muwatta 172 BLEED {"match": ["tirmidhi", "٤٥٣", 0.27, 0.73], "jac_after_strip": 0.27}
+muwatta 1277 ANCHOR_MISS {"match": ["nasai", "٥١٢", 0.07, 0.83], "my_anchor": [2998, "tabii_or_later"], "their_anchor": [2726, "companion"]}
+muwatta 226 SHOULD_HAVE_JOINED {"match": ["bukhari", "٧١٩٦", 0.76, 1.0]}
+muwatta 869 ANCHOR_MISS {"match": ["abudawud", "٢٤٠٥", 0.55, 1.0], "my_anchor": [574, "companion"], "their_anchor": [1419, "tabii_or_later"]}
+muwatta 1386 ANCHOR_MISS {"match": ["ahmad", "9998", 1.0, 1.0], "my_anchor": [7302, "companion"], "their_anchor": [9128, "tabii_or_later"]}
+muwatta 140 ANCHOR_MISS {"match": ["bukhari", "٧٣٥١", 0.82, 0.93], "my_anchor": [7302, "companion"], "their_anchor": [1702, "companion"]}
+muwatta 1215 UNIQUE {"best_cont": 0.36}
+muwatta 512 UNIQUE {"best_cont": 0.27}
+muwatta 92 ANCHOR_MISS {"match": ["ahmad", "24085", 0.57, 0.85], "my_anchor": [8408, "tabii_or_later"], "their_anchor": [9596, "tabii_or_later"]}
+muwatta 207 UNIQUE {"best_cont": 0.45}
+muwatta 1039 ANCHOR_MISS {"match": ["bukhari", "٤٠٦٨", 0.18, 0.86], "my_anchor": [574, "companion"], "their_anchor": [9437, "tabii_or_later"]}
+muwatta 999 ANCHOR_MISS {"match": ["ahmad", "5428", 1.0, 1.0], "my_anchor": [3482, "tabii_or_later"], "their_anchor": [9098, "tabii_or_later"]}
+muwatta 166 ANCHOR_MISS {"match": ["bukhari", "٦٢٦٣", 0.53, 1.0], "my_anchor": [3482, "tabii_or_later"], "their_anchor": [9098, "tabii_or_later"]}
+muwatta 574 UNIQUE {"best_cont": 0.5}
+muwatta 218 ANCHOR_MISS {"match": ["tirmidhi", "٢٩٢٢", 0.24, 0.92], "my_anchor": [7316, "companion"], "their_anchor": [990, "tabii_or_later"]}
+muwatta 1310 UNIQUE {"best_cont": 0.62}
+muwatta 1015 UNIQUE {"best_cont": 0.35}
+muwatta 144 UNIQUE {"best_cont": 0.68}
+muwatta 1345 ANCHOR_MISS {"match": ["ahmad", "4189", 0.55, 1.0], "my_anchor": [9186, "tabii_or_later"], "their_anchor": [9437, "tabii_or_later"]}
+muwatta 302 UNIQUE {"best_cont": 0.56}
+darimi 1012 UNIQUE {"best_cont": 0.48}
+darimi 2922 WORDING {"match": ["darimi", "573", 0.26, 0.58], "jac_after_strip": 0.26}
+darimi 2908 ANCHOR_MISS {"match": ["ahmad", "7019", 0.35, 1.0], "my_anchor": [10308, "tabii_or_later"], "their_anchor": [8991, "tabii_or_later"]}
+darimi 2699 ANCHOR_MISS {"match": ["ahmad", "18483", 0.45, 1.0], "my_anchor": [652, "companion"], "their_anchor": [8826, "companion"]}
+darimi 274 UNIQUE {"best_cont": 0.54}
+darimi 2672 ANCHOR_MISS {"match": ["ahmad", "14403", 0.34, 0.92], "my_anchor": [5247, "tabii_or_later"], "their_anchor": [6813, "tabii_or_later"]}
+darimi 2710 UNIQUE {"best_cont": 0.47}
+darimi 1829 ANCHOR_MISS {"match": ["abudawud", "١٧٣٧", 0.52, 0.92], "my_anchor": [9186, "tabii_or_later"], "their_anchor": [5837, "tabii_or_later"]}
+darimi 222 UNIQUE {"best_cont": 0.47}
+darimi 1003 ANCHOR_MISS {"match": ["darimi", "1121", 0.38, 0.75], "my_anchor": [8602, "tabii_or_later"], "their_anchor": [10544, "tabii_or_later"]}
+darimi 206 UNIQUE {"best_cont": 0.62}
+darimi 2581 UNIQUE {"best_cont": 0.69}
+darimi 594 UNIQUE {"best_cont": 0.42}
+darimi 1316 ANCHOR_MISS {"match": ["darimi", "1315", 0.57, 0.8], "my_anchor": [574, "companion"], "their_anchor": [10503, "tabii_or_later"]}
+darimi 1935 UNIQUE {"best_cont": 0.5}
+darimi 646 UNIQUE {"best_cont": 0.69}
+darimi 2509 ANCHOR_MISS {"match": ["ahmad", "21314", 0.74, 0.92], "my_anchor": [4072, "tabii_or_later"], "their_anchor": [3673, "tabii_or_later"]}
+darimi 526 UNIQUE {"best_cont": 0.47}
+darimi 2645 BLEED {"match": ["darimi", "2646", 0.27, 0.8], "jac_after_strip": 0.27}
+darimi 1407 WORDING {"match": ["ibn_khuzayma", "2428", 0.32, 0.51], "jac_after_strip": 0.32}
+darimi 2596 BLEED {"match": ["darimi", "2161", 0.5, 0.78], "jac_after_strip": 0.5}
+darimi 3153 UNIQUE {"best_cont": 0.5}
+darimi 810 UNIQUE {"best_cont": 0.6}
+darimi 459 WORDING {"match": ["darimi", "1156", 0.2, 0.42], "jac_after_strip": 0.2}
+darimi 2693 ANCHOR_MISS {"match": ["ahmad", "2006", 0.58, 1.0], "my_anchor": [9106, "companion"], "their_anchor": [9152, "tabii_or_later"]}
+ibn_khuzayma 2771 BLEED {"match": ["ibn_khuzayma", "1207", 0.3, 0.78], "jac_after_strip": 0.3}
+ibn_khuzayma 3107 SHOULD_HAVE_JOINED {"match": ["ibn_khuzayma", "45", 0.6, 0.75]}
+ibn_khuzayma 933 ANCHOR_MISS {"match": ["tirmidhi", "٢٧٤", 0.29, 1.0], "my_anchor": [4798, "tabii_or_later"], "their_anchor": [6861, "tabii_or_later"]}
+ibn_khuzayma 1832 UNIQUE {"best_cont": 0.44}
+ibn_khuzayma 494 WORDING {"match": ["ibn_khuzayma", "4262", 0.37, 0.55], "jac_after_strip": 0.37}
+ibn_khuzayma 2653 UNIQUE {"best_cont": 0.67}
+ibn_khuzayma 3452 ANCHOR_MISS {"match": ["nasai", "٢٦١٨", 0.15, 0.8], "my_anchor": [3704, "tabii_or_later"], "their_anchor": [6869, "companion"]}
+ibn_khuzayma 324 SHOULD_HAVE_JOINED {"match": ["ibn_khuzayma", "45", 0.6, 0.75]}
+ibn_khuzayma 2738 ANCHOR_MISS {"match": ["bukhari", "٩١٥", 0.45, 0.83], "my_anchor": [574, "companion"], "their_anchor": [1419, "tabii_or_later"]}
+ibn_khuzayma 310 WORDING {"match": ["ibn_khuzayma", "266", 0.2, 0.48], "jac_after_strip": 0.2}
+ibn_khuzayma 3004 UNIQUE {"best_cont": 0.35}
+ibn_khuzayma 1023 WORDING {"match": ["ibn_khuzayma", "4059", 0.19, 0.55], "jac_after_strip": 0.19}
+ibn_khuzayma 2415 ANCHOR_MISS {"match": ["ibn_khuzayma", "2414", 0.29, 1.0], "my_anchor": [1376, "tabii_or_later"], "their_anchor": [7302, "companion"]}
+ibn_khuzayma 3308 WORDING {"match": ["darimi", "2207", 0.07, 0.64], "jac_after_strip": 0.07}
+ibn_khuzayma 2582 SHOULD_HAVE_JOINED {"match": ["ibn_khuzayma", "1028", 0.59, 0.83]}
+ibn_khuzayma 2095 ANCHOR_MISS {"match": ["abudawud", "١١٦٩", 0.72, 0.87], "my_anchor": [8647, "companion"], "their_anchor": [9665, "tabii_or_later"]}
+ibn_khuzayma 3761 SHOULD_HAVE_JOINED {"match": ["ibn_khuzayma", "3732", 0.75, 0.86]}
+ibn_khuzayma 1557 UNIQUE {"best_cont": 0.44}
+ibn_khuzayma 2275 WORDING {"match": ["ibn_khuzayma", "2265", 0.15, 0.4], "jac_after_strip": 0.15}
+ibn_khuzayma 2841 UNIQUE {"best_cont": 0.5}
+ibn_khuzayma 4458 WORDING {"match": ["ibn_khuzayma", "4446", 0.29, 0.55], "jac_after_strip": 0.29}
+ibn_khuzayma 2216 UNIQUE {"best_cont": 0.43}
+ibn_khuzayma 1785 SHOULD_HAVE_JOINED {"match": ["ibn_khuzayma", "96", 0.6, 0.75]}
+ibn_khuzayma 1490 ANCHOR_MISS {"match": ["ibnmajah", "١٢١٠", 0.68, 0.88], "my_anchor": [7286, "tabii_or_later"], "their_anchor": [11018, "tabii_or_later"]}
+ibn_khuzayma 1233 SHOULD_HAVE_JOINED {"match": ["ibn_khuzayma", "45", 0.6, 0.75]}
+ibn_hibban 7525 UNIQUE {"best_cont": 0.44}
+ibn_hibban 1668 ANCHOR_MISS {"match": ["ahmad", "9328", 0.26, 0.93], "my_anchor": [7302, "companion"], "their_anchor": [2887, "companion"]}
+ibn_hibban 6633 UNIQUE {"best_cont": 0.6}
+ibn_hibban 7390 UNIQUE {"best_cont": 0.62}
+ibn_hibban 2271 ANCHOR_MISS {"match": ["ibn_hibban", "2272", 0.33, 1.0], "my_anchor": [4072, "tabii_or_later"], "their_anchor": [4327, "tabii_or_later"]}
+ibn_hibban 755 ANCHOR_MISS {"match": ["ibnmajah", "٢١٨", 0.52, 0.71], "my_anchor": [9569, "tabii_or_later"], "their_anchor": [9437, "tabii_or_later"]}
+ibn_hibban 5431 UNIQUE {"best_cont": 0.45}
+ibn_hibban 2781 ANCHOR_MISS {"match": ["ibn_hibban", "2780", 0.3, 0.89], "my_anchor": [null, "none"], "their_anchor": [8790, "companion"]}
+ibn_hibban 4935 ANCHOR_MISS {"match": ["ahmad", "14778", 0.54, 1.0], "my_anchor": [5247, "tabii_or_later"], "their_anchor": [6813, "tabii_or_later"]}
+ibn_hibban 4661 ANCHOR_MISS {"match": ["bukhari", "٥٤٢٩", 0.6, 0.89], "my_anchor": [574, "companion"], "their_anchor": [6241, "tabii_or_later"]}
+ibn_hibban 3169 UNIQUE {"best_cont": 0.52}
+ibn_hibban 6925 UNIQUE {"best_cont": 0.62}
+ibn_hibban 4206 WORDING {"match": ["ibn_hibban", "4207", 0.43, 0.65], "jac_after_strip": 0.43}
+ibn_hibban 2676 ANCHOR_MISS {"match": ["ibnmajah", "١٢١٠", 0.34, 0.71], "my_anchor": [7286, "tabii_or_later"], "their_anchor": [11018, "tabii_or_later"]}
+ibn_hibban 5790 ANCHOR_MISS {"match": ["ibn_hibban", "2309", 0.32, 0.78], "my_anchor": [9784, "tabii_or_later"], "their_anchor": [9106, "companion"]}
+ibn_hibban 671 UNIQUE {"best_cont": 0.65}
+ibn_hibban 1079 ANCHOR_MISS {"match": ["ibnmajah", "٤١٠٥", 0.31, 0.95], "my_anchor": [11018, "tabii_or_later"], "their_anchor": [3240, "tabii_or_later"]}
+ibn_hibban 4811 UNIQUE {"best_cont": 0.42}
+ibn_hibban 3906 ANCHOR_MISS {"match": ["bukhari", "١٨٠٠", 0.23, 0.93], "my_anchor": [10503, "tabii_or_later"], "their_anchor": [9596, "tabii_or_later"]}
+ibn_hibban 1520 ANCHOR_MISS {"match": ["ibn_hibban", "6948", 0.33, 0.77], "my_anchor": [6629, "tabii_or_later"], "their_anchor": [7302, "companion"]}
+ibn_hibban 7189 UNIQUE {"best_cont": 0.31}
+ibn_hibban 3156 UNIQUE {"best_cont": 0.64}
+ibn_hibban 1390 ANCHOR_MISS {"match": ["tirmidhi", "٢١٦٩", 0.24, 1.0], "my_anchor": [2590, "tabii_or_later"], "their_anchor": [6106, "tabii_or_later"]}
+ibn_hibban 4608 ANCHOR_MISS {"match": ["bukhari", "١٤٣٣", 0.43, 0.97], "my_anchor": [7302, "companion"], "their_anchor": [1294, "tabii_or_later"]}
+ibn_hibban 3943 ANCHOR_MISS {"match": ["ahmad", "4370", 0.25, 0.94], "my_anchor": [5404, "companion"], "their_anchor": [51, "tabii_or_later"]}
+
+Counter({'ANCHOR_MISS': 39, 'UNIQUE': 38, 'WORDING': 11, 'SHOULD_HAVE_JOINED': 8, 'BLEED': 4})

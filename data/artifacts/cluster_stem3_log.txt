@@ -1,0 +1,5 @@
+units total: 75669 | ahmad: 44606 | matns changed by slicing: 16257
+ihala stubs: 642 | inherited: 542 | unresolved (left un-clustered): 100
+new unions: 4861
+clusters total 3663 | gaining ahmad 1415 | ahmad-only 1151 | ahmad units clustered 4309
+B&M (muttafaq) clusters: 15

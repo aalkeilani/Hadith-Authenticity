@@ -1,0 +1,45 @@
+{"case": 1944, "none": true, "why": "single transmitter's error; no competing branch from a shared hub"}
+{"case": 1953, "none": true, "why": "no verdict stated"}
+{"case": 1956, "hub_name": "الحسن", "erring_name": "سعيد بن بشير", "correct_names": ["حميد الطويل"], "verdict_quote": "وخالفه حميد الطويل، فرواه عن الحسن مرسلا، والمرسل أصح"}
+{"case": 1957, "none": true, "why": "no verdict stated"}
+{"case": 1969, "none": true, "why": "discussion incomplete; no verdict"}
+{"case": 1979, "hub_name": "محمد بن عجلان", "erring_name": "ابن عيينة", "correct_names": ["عبد الله بن إدريس"], "verdict_quote": "فضبط إسناده وجوده، رواه عن ربيعة بن عثمان، عن محمد بن يحيى بن حبان، عن الأعرج، عن أبي هريرة، وهو الصحيح"}
+{"case": 1983, "none": true, "why": "accepted side unnamed (غيره)"}
+{"case": 1998, "hub_name": "قتادة", "erring_name": "عمران القطان", "correct_names": ["شعبة", "همام"], "verdict_quote": "وخالفهما عمران القطان، فرواه عن قتادة، عن عبد الله بن رياح، عن أبي هريرة، ولم يذكر الحسن، والاول أصح"}
+{"case": 2005, "none": true, "why": "no verdict stated"}
+{"case": 2010, "hub_name": "سعيد المقبري", "erring_name": "زهير بن معاوية", "correct_names": ["مالك بن أنس"], "verdict_quote": "عن سعيد المقبري، عن أبي هريرة، وأسنده عن النبي ﷺ، والمحفوظ: ما قاله مالك"}
+{"case": 2018, "hub_name": "المقبري", "erring_name": "محمد بن موسى الفطري", "correct_names": ["محمد بن عجلان", "عبد الله بن سعيد", "أسامة بن زيد الليثي"], "verdict_quote": "ولم يقولوا: عن أبيه، والأشبه بالصواب، قول من لم يقل: عن أبيه"}
+{"case": 2020, "hub_name": "موسى بن عبدة الربذي", "erring_name": "بكار بن عبد الله بن عبيدة الربذي", "correct_names": ["زيد بن الحباب"], "verdict_quote": "وقوله: زيد بن الحباب أشبه بالصواب"}
+{"case": 2023, "hub_name": "سعيد المقبري", "erring_name": "عبد المجيد بن جعفر", "correct_names": ["الليث"], "verdict_quote": "وخالفه عبد المجيد بن جعفر، فرواه عن المقبري، عن أبي هريرة، وقول الليث أصح"}
+{"case": 2025, "hub_name": "عبيد الله بن عمر", "erring_name": "محمد بن المعلى بن عبد الكريم بن أبي العلا بن عبد الكريم", "correct_names": ["موسى بن عقبة", "معتمر بن سليمان", "علي بن يونس", "عقبة بن خالد", "سليمان بن بلال", "الدراوردي"], "verdict_quote": "فرواه عن عبيد الله بن عمر، عن أبي سعيد، هكذا قال عن أبي هريرة.\nوالأول أصح"}
+{"case": 2027, "none": true, "why": "erring transmitter excused and correct side unnamed (الحفاظ)"}
+{"case": 2032, "hub_name": "محمد بن عجلان", "erring_name": "الوليد بن مسلم", "correct_names": ["روح بن القاسم", "الليث بن سعد", "أبو عاصم النبيل", "المفضل بن فضالة", "بشر بن المفضل", "جرير"], "verdict_quote": "والصواب قول من قال: عن سعيد المقبري، عن أبي هريرة"}
+{"case": 2049, "none": true, "why": "no verdict stated"}
+{"case": 2066, "hub_name": "عمرو بن دينار", "erring_name": "حمزة بن أبي حمزة النصيبي", "correct_names": ["حماد بن زيد"], "verdict_quote": "وخالفهم حماد بن زيد، فرواه عن عمرو، عن طاووس، مرسلا، وهو الصحيح"}
+{"case": 2077, "none": true, "why": "correct side unnamed collective (الحفاظ)"}
+{"case": 2080, "none": true, "why": "no verdict stated"}
+{"case": 2087, "none": true, "why": "no verdict stated"}
+{"case": 2089, "none": true, "why": "two rival versions both declared mahfuz; no single rejected narrator"}
+{"case": 2091, "none": true, "why": "verdict cites Shu'ba, who is not among the named transmitters; winner ambiguous"}
+{"case": 2092, "hub_name": "قتادة", "erring_name": "سعيد بن بشير", "correct_names": ["سعيد بن أبي عروبة", "هشام الدستوائي", "هشام"], "verdict_quote": "عن أبي هريرة، ووهم فيه، والصواب قول ابن أبي عروبة ومن تابعه"}
+{"case": 2100, "hub_name": "إسماعيل بن مسلم المكي", "erring_name": "علي بن غراب", "correct_names": ["قيس بن الربيع", "أبو حفص الأبار"], "verdict_quote": "فروياه عن إسماعيل بن مسلم، عن عمرو بن دينار، عن عطاء بن يسار، عن ابن عباس، وهو الصحيح"}
+{"case": 2104, "none": true, "why": "no verdict stated"}
+{"case": 2113, "none": true, "why": "correct side unnamed (غير واحد)"}
+{"case": 2116, "hub_name": "معاوية بن صالح", "erring_name": "أسد بن موسى", "correct_names": ["ابن وهب"], "verdict_quote": "فرواه عن معاوية بن صالح، عن أبي بشر، عن عامر بن لدين، عن النبي ﷺ، ووهم فيه أسد.\nوالصحيح عن أبي هريرة"}
+{"case": 2122, "hub_name": "حماد بن سلمة", "erring_name": "النضر بن شميل", "correct_names": ["سليمان بن حرب", "حجاج بن منهال", "سريج بن النعمان"], "verdict_quote": "رووه عن حماد بن سلمة موقوفا.\nووقفه عمر، عن سماك، والموقوف أصح"}
+{"case": 2129, "none": true, "why": "accepted version (via his father) has no named transmitter"}
+{"case": 2132, "none": true, "why": "routes reconciled (لعل), no side rejected"}
+{"case": 2140, "hub_name": "يونس", "erring_name": "سعيد بن يحيى المعروف بسعدان اللخمي", "correct_names": ["القاسم بن مبرور"], "verdict_quote": "عن أبي هريرة، موقوفا أيضا، وهو الصواب"}
+{"case": 2145, "hub_name": "شريك", "erring_name": "أبو أحمد الزبيري", "correct_names": ["أبو النضر"], "verdict_quote": "وخالفه أبو النضر، فرواه عن شريك، عن الأسود بن قيس، عن نبيح العنزي، عن أبي سعيد الخدري، قوله غير مرفوع، وهو الصواب"}
+{"case": 2159, "none": true, "why": "transmitters of the competing versions not named; accepted version unattributed"}
+{"case": 2165, "none": true, "why": "multi-hub variants; marfu' rejected globally, no single erring narrator"}
+{"case": 2167, "none": true, "why": "no verdict stated"}
+{"case": 2179, "hub_name": "إبراهيم بن طهمان", "erring_name": "كنانة بن جبلة", "correct_names": ["حفص بن عبد الله النيسابوري"], "verdict_quote": "وقول حفص أصح من قول كنانة"}
+{"case": 2183, "hub_name": "خالد بن الحارث", "erring_name": "محمد بن عبد الله الرزي", "correct_names": ["علي بن المديني"], "verdict_quote": "وخالفهما علي بن المديني، فرواه عن خالد بن الحارث، عن سعيد، عن قتادة، وهو الصواب"}
+{"case": 2205, "hub_name": "شعبة", "erring_name": "الجدي", "correct_names": ["غندر", "محمد بن كثير", "عفان"], "verdict_quote": "وكذلك رواه شريك، عن معاوية بن إسحاق، عن أبي صالح مرسلا، وهو الصواب"}
+{"case": 2210, "none": true, "why": "hadith declared unestablished; no accepted side"}
+{"case": 2211, "none": true, "why": "only a sub-transmitter's slip flagged; main Malik dispute has no verdict"}
+{"case": 2226, "none": true, "why": "correct side unnamed collective (أصحاب مالك)"}
+{"case": 2228, "none": true, "why": "same narrator (Ibn Wahb) on both sides; no distinct erring narrator"}
+{"case": 2231, "none": true, "why": "wording-addition variants listed; no verdict"}
+{"case": 2232, "hub_name": "الزهري", "erring_name": "عبد الرحمن بن إسحاق", "correct_names": ["يونس", "معمر"], "verdict_quote": "فرواه عن الزهري، عن سعيد بن المسيب، عن أبي هريرة.\nولا يصح فيه سعيد، والصحيح ما ذكرنا"}

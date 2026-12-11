@@ -1,0 +1,1459 @@
+# -*- coding: utf-8 -*-
+"""parse_ibn_hibban.py — Item 6 parser draft (Claude, round 12 patch; proposal for Pax).
+
+al-Ihsan fi taqrib Sahih Ibn Hibban (Arna'ut ed.) parser.
+
+Chains begin with Ibn Hibban's shaykh (collector implicit).  قال: حدثنا frames are followed
+harakat-tolerantly; continuation lines of the isnad are joined; ذكر tarjamas, [تعليق] and
+duplicate '[N]' lines end the head.  SPLIT_UNDASHED (default False, gold-compatible)
+controls the 398 numbered starts not written 'N - '.
+
+Round 11: chains continue through continuation frames (أنّ + named person, audition /
+encounter frames, links inside the terminal narrator's speech, dialogue routes).
+Round 12: rule (a) is blocked when the أنّ subject is a kin term, addresses the
+Prophet (… قال: يا رسول الله), or the clause re-attributes the report onward
+(… فحدثه/فأخبره + name); a bare verb is never emitted as a name; frame words glued
+to the next name (حدثنايحيى, عنالزهري) are split.
+
+Contract: parse(text) -> list[dict] with keys book, seq, num, section, body, chains,
+balagha (+ optional notes).  stdlib only, deterministic, no network.  Name strings
+are harakat-stripped, as in golden_item6_dev.jsonl.
+"""
+import re
+
+
+HARAKAT_RE = re.compile('[\u064B-\u0652\u0670\u0640]')
+START_RE = re.compile(r'^([٠-٩0-9]+)[ \t]*-(?=\s|$)')
+HDR_RE = re.compile(r'^(?:بَابُ|باب)\s')
+SECTION_MAXLEN = 86
+PAGE_RE = re.compile(r'^-{2,}\s*\[صفحة\s*[^\]]*\]\s*-{2,}\s*$')
+VOL_RE = re.compile(r'^#{3,}\s*الجزء\b.*#{3,}\s*$')
+AR = 'ء-ي'
+DIGITS = str.maketrans('٠١٢٣٤٥٦٧٨٩',
+                       '0123456789')
+
+
+def strip_h(s):
+    return HARAKAT_RE.sub('', s)
+
+
+def akey(w):
+    """Alef-normalised key for matching function words (never used for output)."""
+    return w.replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا').replace('ى', 'ي')
+
+
+# ----------------------------------------------------------------- segmentation
+UNDASHED_RE = re.compile('^([\u0660-\u06690-9]+)[ \t]*[-\u0640]?[ \t]*(?=[\u064B-\u0652]*(?:أ|ا|ح)[\u064B-\u0652]*'
+                         '(?:خ|د)[\u064B-\u0652]*(?:ب|ث)[\u064B-\u0652]*(?:ر|ن)[\u064B-\u0652]*(?:ن|ا))')
+GLUED_RE = re.compile('(?<=[\u0621-\u064A\u064B-\u0652])([\u0660-\u0669]{2,5})[ \t]*-[ \t]*(?=[\u064B-\u0652]*'
+                      '(?:أ|ح)[\u064B-\u0652]*(?:خ|د)[\u064B-\u0652]*(?:ب|ث)[\u064B-\u0652]*(?:ر|ن))')
+
+
+def split_units(text, split_undashed=False):
+    """Return list of raw units: dict(num, seq, section, lines).
+    split_undashed=True additionally opens a unit at numbered hadith starts that the
+    'N - ' convention misses ('١٧١١-أخبرنا', '٥٧٥٧  أخبرنا', '…به٨٩٢ - أخبرنا')."""
+    text = text.replace('\r\n', '\n').replace('\r', '\n')
+    lines = text.split('\n')
+    if split_undashed:
+        fixed = []
+        for ln in lines:
+            m = GLUED_RE.search(ln)
+            if m and not START_RE.match(ln.strip()):
+                fixed.append(ln[:m.start()])
+                ln = m.group(1) + ' - ' + ln[m.end():]
+            s0 = ln.strip()
+            m2 = UNDASHED_RE.match(s0)
+            if m2 and not START_RE.match(s0):
+                ln = m2.group(1) + ' - ' + s0[m2.end():]
+            fixed.append(ln)
+        lines = fixed
+    units = []
+    section = ''
+    cur = None
+    for ln in lines:
+        s = ln.strip()
+        m = START_RE.match(s)
+        if m:
+            cur = {'num': m.group(1).translate(DIGITS), 'section': section,
+                   'lines': [ln], 'trail': []}
+            units.append(cur)
+            continue
+        if HDR_RE.match(s) and len(s) <= SECTION_MAXLEN:
+            section = s
+            if cur is not None:
+                cur['trail'].append(len(cur['lines']))   # header line: not unit text
+            if cur is not None:
+                cur['lines'].append(ln)
+            continue
+        if cur is not None:
+            cur['lines'].append(ln)
+    for i, u in enumerate(units):
+        u['seq'] = i + 1
+    return units
+
+
+def body_of(u):
+    out = []
+    skip = set(u['trail'])
+    for i, ln in enumerate(u['lines']):
+        s = ln.strip()
+        if i in skip or PAGE_RE.match(s) or VOL_RE.match(s):
+            continue
+        out.append(ln.rstrip())
+    while out and not out[-1].strip():
+        out.pop()
+    return '\n'.join(out)
+
+
+# --------------------------------------------------------------- head assembly
+def head_text(u, hard_stop):
+    """Unit start line plus continuation lines, up to the first hard boundary."""
+    parts = []
+    for i, ln in enumerate(u['lines']):
+        s = ln.strip()
+        if i == 0:
+            parts.append(START_RE.sub('', s, count=1))
+            continue
+        if not s or PAGE_RE.match(s):
+            continue
+        if VOL_RE.match(s) or hard_stop(s):
+            break
+        parts.append(s)
+        if len(parts) >= 6:
+            break
+    return ' \u2029 '.join(parts)
+
+
+def common_hard_stop(s):
+    t = strip_h(s)
+    return (t.startswith('[') or t.startswith('ذكر ') or HDR_RE.match(s) is not None
+            or t.startswith('باب') or t.startswith('كتاب') or t.startswith('فصل ')
+            or t.startswith('قال الأعظمي') or t.startswith('قال الألباني')
+            or t.startswith('علق الألباني') or t.startswith('قال أبو حاتم')
+            or t.startswith('قال أبو بكر'))
+
+
+# ------------------------------------------------------------------ cleaning
+HONORIFIC_RE = re.compile('[﵀-﵏﷿﷾]')
+WORDV_RE = re.compile('[' + AR + '\u064B-\u0652\u0670]+')
+ACC_END_RE = re.compile('(?:\u0651?\u064B\u0627|\u0627\u0651?\u064B)$')
+
+
+def _acc(m):
+    w = m.group(0)
+    if ACC_END_RE.search(w) and len(strip_h(w)) >= 4:
+        return ACC_END_RE.sub('', w)
+    return w
+
+
+def clean_head(raw):
+    s = raw
+    s = WORDV_RE.sub(_acc, s)         # accusative tanwin-alif: zaydan -> zayd
+    s = strip_h(s)
+    s = re.sub(r'⦗[^⦘]*⦘', ' ', s)                       # inline page markers
+    s = re.sub(r'\(¬?[٠-٩0-9]+\)', ' ', s)     # (¬١) footnote refs
+    s = re.sub(r'\[[٠-٩0-9 :]+\]', ' ', s)    # [٦٤:٣]
+    s = re.sub('(?<=[' + AR + '])[٠-٩0-9]+', '', s)   # يعفور١
+    s = HONORIFIC_RE.sub(' ', s)
+    s = re.sub(r'رضى الله تعالى عنه|رضي الله عنه', ' ', s)
+    # dash asides: "- وهذا حديث المخزومي -", "- يعني -"
+    s = re.sub(r'[-–—][ \t]*((?:[' + AR + r']+[ \t:]+){0,11}[' + AR + r']+)[ \t:]*[-–—]', ' ', s)
+    s = s.replace('…', ' . ')
+    s = re.sub(r'قرأت على|قرات على', ' قراتعلى ', s)
+    s = re.sub(r'قرئ على', ' قرئعلى ', s)
+    s = re.sub(r'كل هؤلاء', ' كلهم ', s)
+    s = re.sub(r'(?<![' + AR + r'])مرة أخرى(?![' + AR + r'])', ' ', s)
+    s = re.sub(r'(?<![' + AR + r'])منذ [' + AR + r']+ (?:سنة|عاما|عام)(?![' + AR + r'])', ' ', s)
+    s = re.sub(r'(?<![' + AR + r'])بمثل (?:هذا اللفظ|حديث [' + AR + r']+)(?![' + AR + r'])', ' ', s)
+    s = re.sub(r'(?<![' + AR + r'])(ثنا|نا|حدثنا|أخبرنا|حدثني|أخبرني|أنبأنا)\s+به(?![' + AR + r'])', r'\1', s)
+    s = re.sub(r'كتب إلي(?![' + AR + r'])', ' كتبإلي ', s)
+    s = re.sub(r'سمعه من(?![' + AR + r'])', ' سمعهمن ', s)
+    s = re.sub(r'سمعته من(?![' + AR + r'])', ' سمعهمن ', s)
+    s = re.sub(r'حفظته\s+(?:عن|من)(?![' + AR + r'])', ' حفظتهمن ', s)     # حفظته عن/من X (rule b)
+    s = re.sub(r'[،,]?\s*وهذا\s*[،,]?\s*(?:حديث|لفظ)(?:\s+(?!(?:ثنا|نا|حدثنا|أخبرنا|قالا|قالوا|قال)(?![' + AR
+               + r']))[' + AR + r']+){1,2}', ' ', s)
+    s = re.sub(r'[،,]?\s*وأنا أسمع', ' ', s)
+    s = re.sub(r'"\s*[\u0660-\u06690-9]+\s*"', ' ', s)          # " ١ " footnote marks
+    s = re.sub(r'\[\s*([' + AR + r' ]+?)\s*\]', r' \1 ', s)       # [ خالد ] editorial supply
+    s = re.sub(r'\s(?:بخبر غريب الإسناد|بخبر غريب|ما لا أحصي من مرة|في آخرين|في عقبه'
+               r'|رضي الله تعالى عنه)(?=[\s،,])', ' ', s)
+    s = re.sub(r'\s*:\s*(هو|يعني)\s+', r' \1 ', s)
+    s = re.sub(r'(?<![' + AR + r'])(أخبرنا|اخبرنا|حدثنا|حدثني|أخبرني|أنبأنا)(?=[' + AR + r']{2,})'
+               r'(?!(?:ه|هم|ها|هما|كم|كما|ني)(?![' + AR + r']))', r'\1 ', s)     # حدثنايحيى -> حدثنا يحيى
+    s = re.sub(r'(?<![' + AR + r'])عن(?=ال[' + AR + r']{2,}|عبد)', 'عن ', s)        # عنالزهري -> عن الزهري
+    s = re.sub(r'(?<![' + AR + r'])بن(?=أ|إ|ال|عبد)', 'بن ', s)
+    s = re.sub(r'(?<=[' + AR + r']{3})(عن|ذكر|حدثنا|أخبرنا)(?=\s)', r' \1', s)
+    s = s.replace('اللهبن', 'الله بن')
+    s = re.sub(r'(?<![' + AR + r'])بن(?=ذكر)', 'بن ', s)
+    s = re.sub(r'\s(?:من أصل كتابه|من كتابه|في كتابه|إملاء من حفظه|إملاء)(?=\s*[،,:]?\s*(?:قال|قالا|قالوا|حدثنا|أخبرنا|ثنا|نا)(?![' + AR + r']))', ' ', s)
+    s = re.sub(r'\s+(هو|يعني)\s*:\s*', r' \1 ', s)
+    return s
+
+
+TOKEN_RE = re.compile('[' + AR + ']+|[٠-٩0-9]+|ﷺ|\\S')
+
+
+class Toks(list):
+    """Token list that remembers where the head's source lines begin."""
+    breaks = frozenset()
+
+
+def tokenize(s):
+    out = Toks()
+    br = set()
+    for p, part in enumerate(s.split('\u2029')):
+        if p:
+            br.add(len(out))
+        out.extend(TOKEN_RE.findall(part))
+    out.breaks = frozenset(br)
+    return out
+
+
+# ------------------------------------------------------------------ lexicon
+FRAMES_ALL = {'حدثنا', 'حدثني', 'حدثناه', 'حدثنيه', 'اخبرنا', 'اخبرني', 'اخبرناه',
+              'انبانا', 'انباني', 'نبانا', 'سمعت', 'سمعنا', 'عن', 'ثنا', 'ثناه',
+              'حدثانا', 'اخبرانا', 'اخبرا', 'قراتعلي', 'قرئعلي', 'كتبالي', 'سمعهمن', 'حفظتهمن',
+              'حدثتني', 'اخبرتني', 'حدثتنا', 'اخبرتنا'}
+FRAMES_ABBR = {'نا', 'انا', 'ناه'}
+PUNCT = set('،,:؛;.')
+STOPWORDS = {'قال', 'قالت', 'قالا', 'قالوا', 'يقول', 'تقول', 'يقولان', 'يقولون',
+             'يحدث', 'ان', 'انه', 'انها', 'انهما', 'انهم', 'في', 'كان', 'كانت',
+             'يرفعه', 'رفعه', 'يرفع', 'به', 'بهذا', 'بنحوه', 'نحوه', 'مثله', 'بمثله',
+             'رسول', 'النبي', 'سمع', 'سال', 'سئل', 'سالت', 'سالنا', 'راي', 'رايت',
+             'قلت', 'قلنا', 'بلغه', 'حدثه', 'اخبره', 'حدثهم', 'اخبرهم', 'حدثها',
+             'اخبرها', 'ح', 'يبلغ', 'قالتا', 'كلاهما', 'جميعا', 'جميع', 'كلهم',
+             'وكان', 'وكانت', 'وهو', 'هو', 'يعني', 'مرسل', 'مرسلا', 'موقوف',
+             'اذ', 'اذا', 'لما', 'حين', 'ثم', 'وعن', 'او', 'اما', 'انما', 'لا',
+             'على', 'الى', 'ما', 'ذلك', 'هذا', 'هذه', 'نهى', 'امر', 'قضى', 'عام', 'يوم',
+             'ليلة', 'زمن', 'زمان', 'بخبر', 'سكن', 'ياثره', 'يحدثه', 'يحدثان', 'اسمه',
+             'واسمه', 'ذكر', 'اي', 'وسئل', 'وقال', 'وقالت', 'قيل', 'فقال', 'فقالت', 'مثل',
+             'انهما', 'كلهم', 'لان', 'يخبر', 'هي', 'وهي', 'زعم', 'وزعم', 'فذكر', 'فذكره',
+             'فذكرت', 'ونحن', 'نحن', 'فحدثت', 'حدثت', 'منذ', 'كتابه', 'كتابي', 'الذي', 'التي', 'يقال', 'لامها', 'لامه', 'لابيه',
+             'اخبراهم', 'حدثاهم', 'اخبرتاه', 'حدثتاه'}
+STOPWORDS = {akey(w) for w in STOPWORDS} - {'علي'}
+STOPWORDS |= {'اخبرته', 'حدثته', 'اخبرتها', 'حدثتها', 'اخبرتهم', 'حدثتهم', 'اخبراه', 'حدثاه',
+              'اخبروه', 'حدثوه', 'يحدثونه', 'يحدثانه', 'يخبره', 'يخبرانه', 'يخبرونه', 'يحدثه'}
+JOIN_WORDS = {'يعني', 'هو', 'وهو'}
+DUAL_TELL = {'اخبراه', 'حدثاه', 'اخبروه', 'حدثوه', 'يحدثونه', 'يحدثانه', 'يخبره', 'يخبرانه',
+             'يخبرونه', 'يحدثه', 'حدثاني', 'اخبراني', 'حدثانا', 'اخبرانا'}
+CONV_WORDS = {'كلاهما', 'جميعا', 'جميع', 'كلهم', 'كلاهم'}
+DUAL_SAID = {'قالا', 'قالوا', 'قالتا'}
+TELL_VERBS = {'حدثه', 'اخبره', 'حدثهم', 'اخبرهم', 'حدثها', 'اخبرها', 'حدثني', 'اخبرني',
+              'حدثنا', 'اخبرنا', 'اخبرته', 'حدثته'}
+CONNECTORS = {'بن', 'ابن', 'بنت', 'ابنة', 'ابي', 'ابو', 'ابا', 'ام', 'عبد', 'مولي', 'مولاة',
+              'من', 'اهل', 'اصحاب', 'اخي', 'اخو', 'اخت', 'ال', 'بني', 'ولد', 'زوج', 'صاحب',
+              'ذي', 'ذو', 'عم', 'خال', 'جد'}
+DESC_HEADS = {'مولي', 'زوج', 'صاحب', 'خادم', 'ابن', 'اخو', 'اخي', 'ختن', 'كاتب', 'يعني', 'وهو', 'هو'}
+KIN_WORDS = {'ابيه', 'جده', 'جدي', 'عمه', 'عمي', 'خاله', 'خالي', 'امه', 'امي', 'جدته',
+             'جدتي', 'ابي', 'اباه', 'ابوه', 'مولاي', 'اخيه', 'اخي', 'اخته', 'اختي', 'عمته',
+             'عمتي', 'خالته', 'خالتي', 'اخاه', 'اخوه', 'جدك', 'ابوك', 'ابيك', 'امك', 'عمك', 'خالك',
+             'اخوك', 'اخيك'}
+KIN_3P = {'جدي': 'جده', 'عمي': 'عمه', 'خالي': 'خاله', 'امي': 'أمه', 'جدتي': 'جدته',
+          'ابي': 'أبيه', 'اباه': 'أبيه', 'ابوه': 'أبيه', 'مولاي': 'مولاه', 'اخي': 'أخيه',
+          'اختي': 'أخته', 'عمتي': 'عمته', 'خالتي': 'خالته', 'اخاه': 'أخيه', 'اخوه': 'أخيه'}
+WAW_NAMES = {'وكيع', 'وهب', 'وهيب', 'وائل', 'واصل', 'ورقاء', 'وبرة', 'وضاح', 'وراد',
+             'وابصة', 'وحشي', 'وردان', 'وداعة', 'واقد', 'واثلة', 'ورد', 'وهبان', 'وثاب',
+             'وقاص', 'ولاد', 'وازع', 'وشاح', 'والان', 'واسع', 'واضح', 'وعلة', 'وهرام',
+             'وديعة', 'وصيف', 'وزير', 'وليد', 'واحد', 'والد', 'ولد', 'ولده', 'والدة',
+             'وارة', 'واهب', 'وثيمة', 'وقدان', 'والبة', 'ورقة', 'وحيد', 'واسمه'}
+PLACE_FIRST = {'بحران', 'ببست', 'بدمشق', 'بتستر', 'بعسكر', 'بواسط', 'بحمص', 'ببغداد',
+               'ببيت', 'بصيدا', 'بفم', 'بعسقلان', 'ببيروت', 'بمصر', 'باذنة', 'بنسا',
+               'بمرو', 'بعكبرا', 'بعكبراء', 'بمكة', 'ببلد', 'بحلب', 'بطرسوس', 'بجرجان',
+               'بعبدان', 'بعبادان', 'بقرية', 'ببخاري', 'بنصيبين', 'بهراة', 'بطرطوس',
+               'بصغد', 'بمنبج', 'بمنبح', 'بانطاكية', 'بسنج', 'بسرخس', 'بهمذان',
+               'بسمرقند', 'باطرابلس', 'بارغيان', 'بتنيس', 'بنيسابور', 'باصبهان',
+               'بجنديسابور', 'بكرمان', 'بحمص', 'بمنيح', 'ببلخ', 'بمرو', 'بغزة'}
+
+
+class Cfg(object):
+    def __init__(self, abbr=False, bare_an_root=False, root_names=()):
+        self.frames = set(FRAMES_ALL) | (FRAMES_ABBR if abbr else set())
+        self.abbr = abbr
+        self.bare_an_root = bare_an_root     # Muwatta: "عن مالك" opens a normal unit
+        self.root_names = set(root_names)
+
+
+def is_word(t):
+    return bool(re.match('[' + AR + ']', t))
+
+
+def frame_of(t, cfg):
+    """'F' plain frame, 'WF' waw+frame (may open a parallel route), None."""
+    k = akey(t)
+    if k in cfg.frames:
+        return 'F'
+    if k.startswith('و') and k[1:] in cfg.frames:
+        return 'WF'
+    if k.startswith('ف') and k[1:] in cfg.frames and k[1:] != 'عن':
+        return 'FF'      # ف+frame: isnad only at the opening or after قرأت على
+    return None
+
+
+def is_prophet(tokens, i):
+    if i >= len(tokens):
+        return False
+    k = akey(tokens[i])
+    return k in ('رسول', 'النبي', 'نبي', 'ﷺ', 'الرسول', 'جبريل', 'جبرائيل', 'ميكائيل') \
+        or k.startswith('النبي')
+
+
+# --------------------------------------------------------------- name strings
+# deliberately excludes verb forms that are also narrator names (أسلم, طلق, …)
+NARRATIVE_VERBS = {akey(v) for v in (
+    'أعتق', 'أعتقت', 'أتى', 'أتت', 'غزا', 'كان', 'كانت', 'قال', 'قالت', 'رأى', 'رأت', 'سأل', 'سألت', 'دعا',
+    'دعت', 'أراد', 'أرادت', 'خرج', 'خرجت', 'دخل', 'دخلت', 'جاء', 'جاءت', 'ذهب', 'صلى', 'توفي', 'توفيت',
+    'مات', 'ماتت', 'هلك', 'هلكت', 'باع', 'باعت', 'اشترى', 'أوصى', 'أوصت', 'حج', 'حجت', 'اعتمر',
+    'أسلمت', 'نذر', 'نذرت', 'حلف', 'قضى', 'كتب', 'أمر', 'نهى', 'أهدى', 'أهدت', 'أعطى', 'أعطاه',
+    'أعطته', 'ولدت', 'وضعت', 'قتل', 'أصاب', 'أخذ', 'أكل', 'شرب', 'نام', 'قام', 'جلس', 'ركب', 'سافر',
+    'تزوج', 'تزوجت', 'نكح', 'استأذن', 'استأذنت', 'ضحى', 'ذبح', 'لبس', 'بعث', 'أرسل', 'أرسلت', 'كسا',
+    'كست', 'تصدق', 'تصدقت', 'اشتكى', 'مرض', 'حدث', 'أخبر', 'ذكر', 'ذكرت', 'سمع', 'سمعت', 'وجد',
+    'وجدت', 'نزل', 'كفن', 'ابتاع', 'استعمل', 'عاد', 'أقام', 'أفطر', 'صام', 'اغتسل', 'توضأ')}
+
+
+def finish_name(words, ctx):
+    """words: list of stripped tokens of one name; ctx: 'an' | 'tell' | 'acc' | 'conj'."""
+    w = [x for x in words if x not in ('-', '–', '—')]
+    while len(w) > 1 and akey(w[-1]) in CONNECTORS:
+        w = w[:-1]
+    if not w:
+        return ''
+    if ctx == 'acc' and len(w[0]) >= 3 and w[0].endswith('ا') and akey(w[0]) not in (
+            'زكريا', 'ابا', 'ايا', 'اما'):
+        w = [w[0][:-1]] + w[1:]
+    # interpolations: X يعني ابن Y / X هو ابن Y / X وهو ابن Y
+    out = []
+    i = 0
+    while i < len(w):
+        if akey(w[i]) in JOIN_WORDS and out:
+            nxt = w[i + 1] if i + 1 < len(w) else ''
+            if nxt in ('ابن', 'بن'):
+                out.append('بن')
+                i += 2
+                continue
+            i += 1
+            continue
+        out.append(w[i])
+        i += 1
+    w = out
+    if len(w) > 1 and akey(w[0]) == 'اياه':
+        w = w[1:]
+    # place-of-hearing suffix
+    for j in range(1, len(w)):
+        k = akey(w[j])
+        if k in PLACE_FIRST or (k.startswith('بال') and len(k) > 4 and w[j - 1] != 'بن'):
+            w = w[:j]
+            break
+    # kinship word in front of a full name / first person -> third person
+    k0 = akey(w[0])
+    ubayy = k0 == 'ابي' and len(w) > 1 and w[1] in ('بن', 'ابن')
+    if k0 in KIN_WORDS and not ubayy:
+        if len(w) > 1 and akey(w[1]) in NARRATIVE_VERBS:
+            w = w[:1]                  # "أباه أعتق …": keep the kin term, never emit the verb
+            k0 = akey(w[0])
+        if len(w) > 1 and not (k0 == 'ابي' and ctx in ('an', 'acc', 'conj')):
+            w = w[1:]
+        elif len(w) == 1:
+            if k0 in KIN_3P:
+                w = [KIN_3P[k0]]
+    # name-initial kunya case
+    if len(w) > 1 and w[0] in ('أبي', 'أبا', 'ابي', 'ابا') and not ubayy:
+        w[0] = 'أبو'
+    for j in range(1, len(w)):
+        if akey(w[j]) in ('ابا', 'ابي') and j + 1 < len(w) and akey(w[j - 1]) not in CONNECTORS:
+            w[j] = 'أبو'
+    if w[0] == 'بن':
+        w[0] = 'ابن'
+    if akey(w[0]) in NARRATIVE_VERBS:
+        return ''                      # a bare verb is never a narrator's name
+    if len(w) == 1 and w[0] == 'أبي':
+        w = ['أبيه']
+    return ' '.join(w)
+
+
+# --------------------------------------------------------------- isnad parser
+OPEN_PREFIX = {'قال', ':', '،', 'ثم', 'كذلك', 'وقد', 'قد', 'مكرر', '-', 'و', 'وقال', 'برنا'}
+SKIP_PUNCT = {'،', ',', ':', '؛', ';'}
+AUTHOR_KUNYA = {'ابو بكر', 'ابو محمد', 'ابو حاتم'}
+NONFRAME_TELL = {'حدثه', 'اخبره', 'حدثهم', 'اخبرهم', 'حدثها', 'اخبرها', 'اخبرته', 'حدثته',
+                 'اخبرتها', 'حدثتها', 'اخبرتهم', 'حدثتهم', 'اخبراه', 'حدثاه', 'اخبروه', 'حدثوه',
+                 'اخبراهم', 'حدثاهم', 'اخبرتاه', 'حدثتاه'}
+NON_PERSON = {'النساء', 'الناس', 'قوم', 'ناس', 'القوم', 'اهل', 'الرجال'}
+# not a named person (round 11, rule a): anonymous / collective subjects of an أنّ-clause
+ANON = NON_PERSON | {'رجل', 'رجلا', 'رجلين', 'رجلان', 'رجال', 'امراة', 'نساء', 'اعرابي', 'غلام',
+                     'جارية', 'ناسا', 'قوما', 'اصحاب', 'بني', 'نفر', 'نفرا', 'رهط', 'صبي', 'يهودي',
+                     'يهودية', 'شيخ', 'فتي', 'وفد', 'عبدا', 'اناسا', 'اناس', 'المسلمين', 'الانصار',
+                     'المهاجرين', 'قريش', 'قريشا', 'العرب', 'اليهود', 'النصاري', 'ابنا', 'ابنة', 'بنتا'}
+PLACE_NOUNS = {'المدينة', 'مكة', 'البيت', 'المسجد', 'الكعبة', 'السوق', 'الشام', 'اليمن', 'العراق',
+               'الكوفة', 'البصرة', 'مني', 'عرفة', 'عرفات', 'خيبر', 'الطائف', 'الجمعة', 'الصلاة',
+               'المسجد الحرام', 'الحج', 'العمرة', 'باب', 'دار', 'بيت', 'منزل', 'الحمام', 'ارض'}
+ENC_ALA = {'دخلنا', 'دخلت'}                              # دخلنا/دخلت على X
+ENC_DIRECT = {'اتانا', 'اتاني', 'اتينا', 'اتيت', 'جاءنا', 'جاءني', 'لقيت', 'لقينا', 'لقيني'}
+SPEECH_FRAMES = {'حدثني', 'حدثنا', 'اخبرنا', 'اخبرني', 'سمعت'}
+
+
+def is_conj_token(t):
+    k = akey(t)
+    if len(k) < 3 or not k.startswith('و') or not is_word(t) or k in SKIP_WORDS:
+        return False
+    if k in WAW_NAMES or k in STOPWORDS:
+        return False
+    if k[1:] in STOPWORDS or k[1:] in FRAMES_ALL or k[1:] in FRAMES_ABBR:
+        return False
+    return True
+
+
+def read_name(tokens, i, cfg):
+    """Read the words of one name from tokens[i:]. Returns (words, j)."""
+    words = []
+    j = i
+    n = len(tokens)
+    while j < n:
+        t = tokens[j]
+        k = akey(t)
+        if t in ('-', '–', '—', '¶'):
+            j += 1
+            continue
+        if not is_word(t):
+            break
+        if k in JOIN_WORDS and words:
+            nxt = tokens[j + 1] if j + 1 < n else ''
+            if nxt in ('ابن', 'بن') or (k == 'وهو' and nxt.startswith('ال') and akey(nxt) not in ('الذي', 'التي')) or (k in ('يعني', 'هو') and is_word(nxt)
+                                         and frame_of(nxt, cfg) is None
+                                         and akey(nxt) not in STOPWORDS):
+                words.append(t)
+                j += 1
+                continue
+            break
+        if words and akey(words[-1]) in ('بن', 'ابن', 'بنت') and k in ('جميع', 'عام'):
+            words.append(t)            # "ثابت بن الوليد بن جميع": a stop-word that is a name here
+            j += 1
+            continue
+        if k == 'يقال' and words and akey(tok(tokens, j + 1)) in ('له', 'لها') and \
+                is_word(tok(tokens, j + 2)) and akey(tok(tokens, j + 2)) not in STOPWORDS:
+            words = []                 # "مولاة لبني عدي يقال لها زبراء" -> زبراء
+            j += 2
+            continue
+        if k == 'ثم' and words and tok(tokens, j + 1).startswith('ال'):   # القرشي ثم الجمحي
+            words.append(t)
+            j += 1
+            continue
+        if frame_of(t, cfg) or k in STOPWORDS or (k[:1] == 'و' and k[1:] in STOPWORDS):
+            break
+        if words and is_conj_token(t) and akey(words[-1]) not in CONNECTORS | KIN_WORDS:
+            break
+        if akey(t) in SKIP_WORDS:
+            break
+        words.append(t)
+        j += 1
+    return words, j
+
+
+SKIP_WORDS = {'وغيرهما', 'وغيره', 'وغيرهم', 'ايض', 'ايضا', 'غريب', 'املي', 'نحوه', 'مثله',
+              'بنحوه', 'بمثله'}
+
+
+def is_place(t):
+    k = akey(t)
+    return k in PLACE_FIRST or (k.startswith('بال') and len(k) > 4)
+
+
+def skip_p(tokens, j):
+    while j < len(tokens) and (tokens[j] in SKIP_PUNCT or tokens[j] in ('-', '–', '—')
+                               or akey(tokens[j]) in SKIP_WORDS or is_place(tokens[j])):
+        j += 1
+    return j
+
+
+def tok(tokens, j):
+    return tokens[j] if 0 <= j < len(tokens) else ''
+
+
+def read_descriptor(tokens, j, cfg):
+    """', مولى ابن عباس،' is kept only when the chain continues after it."""
+    if tok(tokens, j) not in ('،', ','):
+        return None, j
+    k = j + 1
+    if akey(tok(tokens, k)) not in DESC_HEADS:
+        return None, j
+    d = [tokens[k]]
+    k += 1
+    while k < len(tokens) and is_word(tokens[k]) and frame_of(tokens[k], cfg) is None \
+            and akey(tokens[k]) not in STOPWORDS and len(d) < 12:
+        d.append(tokens[k])
+        k += 1
+    k2 = skip_p(tokens, k)
+    nk = akey(tok(tokens, k2))
+    gloss = akey(d[0]) in ('وهو', 'هو') and (len(d) < 2 or d[1] not in ('ابن', 'بن'))
+    if nk in ('قال', 'قالت') and frame_of(tok(tokens, skip_p(tokens, k2 + 1)), cfg) == 'F':
+        return ([] if gloss else d), k          # "، مولى ثقيف، قال: حدثنا"
+    if frame_of(tok(tokens, k2), cfg) == 'F' or nk in NONFRAME_TELL or \
+            (nk == 'انه' and akey(tok(tokens, k2 + 1)) in NONFRAME_TELL) or \
+            (gloss and nk in ('قال', 'قالت')):
+        if gloss:
+            return [], k              # ', وهو جد فلان،' gloss: skipped, not part of the name
+        return d, k
+    return None, j
+
+
+def conj_valid(tokens, j, cfg, depth=0):
+    j = skip_p(tokens, j)
+    t = tok(tokens, j)
+    k = akey(t)
+    if frame_of(t, cfg) == 'F' or k in DUAL_SAID or k in CONV_WORDS or t == 'ح' \
+            or k in ('يقولان', 'يقولون'):
+        return True
+    if k in ('ان', 'انه', 'انها', 'انهما', 'انهم') and not is_prophet(tokens, j + 1) \
+            or (k == 'ان' and is_prophet(tokens, j + 1)):
+        return True                      # terminal co-narrators: "عن سالم، وعبيد الله ابني عبد الله، أن …"
+    if is_conj_token(t) and depth < 8:
+        w, j2 = read_name([t[1:]] + tokens[j + 1:], 0, cfg)
+        return bool(w) and conj_valid(tokens, j + j2, cfg, depth + 1)
+    if k == 'قال' and depth < 8:
+        return attribution(tokens, j, cfg, [], need_match=False) is not None
+    return False
+
+
+def lam_name(t):
+    """'لعبد' -> 'عبد'; 'للربيع' -> 'الربيع'."""
+    if t.startswith('لل'):
+        return 'ال' + t[2:]
+    return t[1:]
+
+
+def looks_verbal(t):
+    """Dual/plural verb endings or a few narrative verbs ('اختلفا', 'ذكرتا', 'كانوا', 'يذكر')."""
+    k = akey(t)
+    return (len(k) >= 4 and (k.endswith('ا') or k.endswith('وا') or k.endswith('تا'))) or \
+        k in ('يذكر', 'يذكره', 'ياثره', 'يرويه', 'يسنده')
+
+
+def trim_terminal(name):
+    """Cut a terminal name where matn words run on without punctuation
+    ('عبد الله بن مسعود ابتاع جارية' -> 'عبد الله بن مسعود')."""
+    w = name.split()
+    out = w[:1]
+    for p in range(1, len(w)):
+        t, prev = w[p], w[p - 1]
+        if akey(prev) in CONNECTORS or akey(t) in CONNECTORS or t.startswith('ال') \
+                or (p == 2 and akey(w[0]) in ('ابو', 'ام') and not looks_verbal(t)):
+            out.append(t)
+            continue
+        break
+    while len(out) > 1 and akey(out[-1]) in CONNECTORS:
+        out.pop()
+    return ' '.join(out)
+
+
+def read_level(tokens, i, cfg, ctx):
+    names = []
+    w, j = read_name(tokens, i, cfg)
+    if not w:
+        return [], j
+    d, j2 = read_descriptor(tokens, j, cfg)
+    if d is not None:
+        w = w + d
+        j = j2
+    names.append(finish_name(w, ctx))
+    while True:
+        k = j
+        if tok(tokens, k) in ('،', ','):
+            k += 1
+        t = tok(tokens, k)
+        if akey(t) == 'وعن' and ctx in ('an', 'conj') and not is_prophet(tokens, k + 1):
+            w2, j2 = read_name(tokens, k + 1, cfg)
+            if w2:
+                d, jd = read_descriptor(tokens, j2, cfg)
+                if d is not None:
+                    w2 = w2 + d
+                    j2 = jd
+                names.append(finish_name(w2, 'an'))
+                j = j2
+                continue
+            break
+        if not is_conj_token(t):
+            break
+        sub = [t[1:]] + tokens[k + 1:]
+        w2, j2 = read_name(sub, 0, cfg)
+        if not w2:
+            break
+        jj = k + j2
+        if not conj_valid(tokens, jj, cfg):
+            break
+        d, jd = read_descriptor(tokens, jj, cfg)
+        if d is not None:
+            w2 = w2 + d
+            jj = jd
+        names.append(finish_name(w2, 'conj' if ctx == 'an' else ctx))
+        j = jj
+    return dual_nasab(names), j
+
+
+def dual_nasab(names):
+    """'عبد الله' + 'الحسن ابني محمد بن علي' -> both get 'بن محمد بن علي'."""
+    if len(names) < 2:
+        return names
+    w = names[-1].split()
+    for p, x in enumerate(w):
+        if akey(x) in ('ابني', 'ابنا') and p + 1 < len(w):
+            tail = ' '.join(w[p + 1:])
+            out = [nm + ' بن ' + tail for nm in names[:-1]]
+            out.append(' '.join(w[:p]) + ' بن ' + tail)
+            return out
+    return names
+
+
+GENERIC_ATTR = {'الاخران', 'الاخرون', 'الباقون', 'الاخر', 'غيره', 'كلهم', 'الاخرين'}
+
+
+def attr_match(attr, levels):
+    """Does an attribution name ('زياد', 'ابن رافع', 'الشهيدي') refer to one of the
+    narrators already read in a multi-name level?"""
+    a = [x for x in akey(attr).split() if x not in ('بن', 'ابن', 'ابو', 'عبد', 'ابي')]
+    if not a:
+        return False
+    if ' '.join(akey(attr).split()) in GENERIC_ATTR:
+        return True
+    for lv in levels:
+        if len(lv) < 2:
+            continue
+        for nm in lv:
+            toks = akey(nm).split()
+            toks = toks + [t[2:] for t in toks if t.startswith('ال')]
+            for x in a:
+                x2 = x[2:] if x.startswith('ال') else x
+                if x in toks or x2 in toks or (x.endswith('ي') and x[:-1] in toks):
+                    return True
+    return False
+
+
+def attribution(tokens, j, cfg, levels, need_match=True, allow_empty=False):
+    """At tokens[j] == قال/وقال: 'قال زياد: قال: ثنا …' / 'قال ابن رافع: ثنا …'.
+    Returns the index of the frame after the attribution clause, else None."""
+    if akey(tok(tokens, j)) not in ('قال', 'وقال'):
+        return None
+    j1 = skip_p(tokens, j + 1)
+    names = []
+    if is_word(tok(tokens, j1)) and not frame_of(tok(tokens, j1), cfg) and \
+            akey(tok(tokens, j1)) != 'قال':
+        if is_prophet(tokens, j1):
+            return None
+        names, j1 = read_level(tokens, j1, cfg, 'tell')
+        if not names:
+            return None
+        if need_match and not all(attr_match(nm, levels) for nm in names):
+            return None
+    if not names and not allow_empty:
+        return None
+    j2 = skip_p(tokens, j1)
+    if akey(tok(tokens, j2)) == 'قال':
+        j2 = skip_p(tokens, j2 + 1)
+    f = frame_of(tok(tokens, j2), cfg)
+    if f in ('F', 'WF'):
+        return j2
+    return None
+
+
+def names_match_loose(a, b):
+    if name_match(a, b):
+        return True
+    x, y = akey(a).split(), akey(b).split()
+    return bool(x and y) and x[-1] == y[-1] and ('ابن' in (x[0], y[0]))
+
+
+def skip_variant(tokens, j, cfg, cur):
+    """', وقال مؤمل، عن أيوب' — a wording variant that re-reaches the current
+    narrator; returns the index after it, else None."""
+    if akey(tok(tokens, j)) != 'وقال':
+        return None
+    j2 = attribution(tokens, j, cfg, cur, need_match=False)
+    if j2 is None:
+        return None
+    target = cur[-1]
+    for _ in range(6):
+        if not frame_of(tok(tokens, j2), cfg):
+            return None
+        lv, j3 = read_level(tokens, j2 + 1, cfg, frame_ctx(tokens[j2]))
+        if not lv:
+            return None
+        if any(names_match_loose(m, t) for m in lv for t in target):
+            return j3
+        j2 = skip_p(tokens, j3)
+        if akey(tok(tokens, j2)) in ('قال',):
+            j2 = skip_p(tokens, j2 + 1)
+    return None
+
+
+def frame_ctx(t):
+    k = akey(t)
+    if k[:1] in ('و', 'ف') and k[1:] in FRAMES_ALL | FRAMES_ABBR:
+        k = k[1:]
+    if k in ('عن', 'قراتعلي', 'قرئعلي', 'سمعهمن', 'حفظتهمن'):
+        return 'an'
+    if k in ('سمعت', 'سمعنا'):
+        return 'acc'
+    return 'tell'
+
+
+def find_open(tokens, cfg):
+    """(index, implicit) of the opening frame; implicit=True when the text opens
+    directly with the shaykh's name and the frame word is elided."""
+    j = 0
+    steps = 0
+    if akey(tok(tokens, 0)) == 'كتاب':          # "كتاب الطهارة وحدثني عن مالك …" on one line
+        for q in range(1, min(8, len(tokens))):
+            if frame_of(tokens[q], cfg) in ('F', 'WF'):
+                j = q
+                break
+            if not is_word(tokens[q]) and tokens[q] != '¶':
+                break
+    while j < len(tokens) and steps < 6:
+        t = tokens[j]
+        k = akey(t)
+        if t == 'ح' or frame_of(t, cfg):
+            if not cfg.bare_an_root and k in ('عن', 'وعن') and steps == 0:
+                return None, False
+            return j, False
+        if k == 'قال' and akey(tok(tokens, j + 1)) == 'ابو' and \
+                'ابو ' + akey(tok(tokens, j + 2)) in AUTHOR_KUNYA:
+            j2 = skip_p(tokens, j + 3)
+            if frame_of(tok(tokens, j2), cfg) and akey(tok(tokens, j2)) not in ('عن', 'وعن'):
+                return j2, False
+            return None, False
+        if k in OPEN_PREFIX or t in OPEN_PREFIX:
+            j += 1
+            steps += 1
+            continue
+        break
+    # elided opening frame: "<name>، نا ..." / "أن <name>، حدثنا ..."
+    j0 = 1 if akey(tok(tokens, 0)) in ('ان', 'لان') else 0
+    t0 = tok(tokens, j0)
+    if is_word(t0) and not is_conj_token(t0) and akey(t0) not in STOPWORDS:
+        lv, j = read_level(tokens, j0, cfg, 'tell')
+        if lv and len(lv[0].split()) >= 1:
+            j2 = skip_p(tokens, j)
+            t2 = tok(tokens, j2)
+            if (frame_of(t2, cfg) == 'F' and (akey(t2) != 'عن' or cfg.bare_an_root)) \
+                    or akey(t2) in DUAL_SAID:
+                return j0, True
+    return None, False
+
+
+KIN_BLOCK_NAMED = False
+REATTR = {'حدثه', 'فحدثه', 'اخبره', 'فاخبره', 'حدثهم', 'فحدثهم', 'اخبرهم', 'فاخبرهم', 'حدثها',
+          'فحدثها', 'اخبرها', 'فاخبرها'}
+
+
+def rule_a_blocked(tokens, w, j5, cfg, limit=60):
+    """Round 12 blocks on rule (a): the أنّ subject is not appended when
+    - it is a kin pronoun (أن أباه أعتق …);
+    - it addresses the Prophet directly (أن عويمرا قال: يا رسول الله …);
+    - the clause re-attributes the report to someone else who told the subject
+      (أن عمر خرج … فحدثه عبد الرحمن بن عوف عن النبي ﷺ)."""
+    if akey(w[0]) in KIN_WORDS:
+        # literal reading of the round-12 ruling: kin subject blocks rule (a) even
+        # with an explicit name in apposition (أن أباه عروة بن الزبير كان …).
+        # Set KIN_BLOCK_NAMED = False to block only bare kin / kin + verb.
+        if KIN_BLOCK_NAMED or len(w) == 1 or akey(w[1]) in NARRATIVE_VERBS:
+            return True
+    k5 = akey(tok(tokens, j5))
+    if k5 in ('قال', 'قالت', 'فقال', 'فقالت'):
+        j6 = skip_p(tokens, j5 + 1)
+        if akey(tok(tokens, j6)) == 'يا' and is_prophet(tokens, j6 + 1):
+            return True
+    breaks = getattr(tokens, 'breaks', frozenset())
+    for q in range(j5, min(len(tokens), j5 + limit)):
+        t = tokens[q]
+        if (q > j5 and q in breaks) or t in ('«', 'ح') or is_prophet(tokens, q):
+            return False
+        if akey(t) in REATTR:
+            w2, _ = read_name(tokens, q + 1, cfg)
+            if w2 and is_named(w2):
+                return True
+    return False
+
+
+def is_named(words):
+    """A named person (or kin term) rather than an anonymous / collective subject."""
+    if not words:
+        return False
+    k0 = akey(words[0])
+    if k0 in ANON or k0 in PLACE_NOUNS or (k0 == 'عبد' and len(words) == 1) \
+            or k0.startswith('اهل') or k0 in ('مولي', 'مولاة', 'صلاة', 'كتاب', 'حديث', 'الحديث', 'احد', 'احسن',
+                                            'احدا', 'احدهم', 'بعض', 'بعضهم') \
+            or (k0.startswith('بال') and len(k0) > 4) or k0 in ('بهذا', 'بذلك', 'بصلاة', 'بحديث', 'بنحو'):
+        return False
+    return not is_prophet(words, 0)
+
+
+def encounter(tokens, j, cfg):
+    """Rule (b): 'دخلنا على X' / 'أتانا X' / 'لقيت X' at tokens[j] -> (name, end)."""
+    k = akey(tok(tokens, j))
+    if k in ENC_ALA and akey(tok(tokens, j + 1)) == 'علي':
+        s0 = j + 2
+    elif k in ENC_DIRECT:
+        s0 = j + 2 if akey(tok(tokens, j + 1)) == 'علي' and tok(tokens, j + 2) in ('ابن', 'أبا', 'أبي', 'ابا') \
+            else j + 1
+    else:
+        return None
+    if is_prophet(tokens, s0):
+        return None
+    w, je = read_name(tokens, s0, cfg)
+    if not w or not is_named(w):
+        return None
+    return trim_terminal(finish_name(w, 'acc')), je
+
+
+PROPHET_KUNYA = {'ابو القاسم', 'خليلي ابو القاسم', 'خليلي', 'حبيبي', 'الصادق المصدوق'}
+SCAN_BAD_PREV = {'ما', 'حين', 'لولا', 'اما', 'بني', 'تعال', 'لا', 'لم', 'لن', 'اذا', 'كما', 'مما',
+                 'حتي', 'لما', 'كيف', 'هل', 'متي', 'ان', 'فلما', 'وما', 'فما', 'الا', 'لو', 'ولو'}
+SCAN_NOT_NAMES = {'منك', 'منه', 'منها', 'منهم', 'فيمن', 'النداء', 'الاذان', 'الاقامة', 'اعجب', 'قريب',
+                  'هل', 'من', 'ما', 'انت', 'انا', 'هو', 'هي', 'نحن', 'انتم', 'صوت', 'كلام', 'قول', 'بكذا',
+                  'به', 'بها', 'بمثله', 'بنحوه', 'بشيء', 'فلان', 'فلانا', 'خليلي', 'حبيبي', 'صاحبكم'}
+
+
+def speech_continuation(tokens, j, cfg, limit=100, seen=()):
+    """Round 11: a حدثني/أخبرنا/سمعت link inside the terminal narrator's speech extends
+    the chain.  Scan forward from j (same line only) for the first plain audition frame
+    followed by a named narrator; give up at any mention of the Prophet, at «, or at a
+    line break."""
+    end = min(len(tokens), j + limit)
+    breaks = getattr(tokens, 'breaks', frozenset())
+    for q in range(j, end):
+        t = tokens[q]
+        if (q > j and q in breaks) or t in ('«', 'ح') or is_prophet(tokens, q) \
+                or frame_of(t, cfg) == 'WF':
+            return None
+        if akey(t) == 'قال' and akey(tok(tokens, q + 1)) == 'ابو' and \
+                'ابو ' + akey(tok(tokens, q + 2)) in AUTHOR_KUNYA:
+            return None
+        if akey(t) in SPEECH_FRAMES:
+            pk = akey(tok(tokens, q - 1))
+            if pk in SCAN_BAD_PREV and not (pk == 'ما' and akey(tok(tokens, q - 2)) == 'هذا'):
+                continue                          # negated / conditional / temporal audition
+            if is_prophet(tokens, q + 1):
+                return None
+            w, je = read_name(tokens, q + 1, cfg)
+            if not w or akey(w[0]) in SCAN_NOT_NAMES or not is_named(w):
+                continue
+            if (tok(tokens, je) == 'ﷺ' and akey(finish_name(w, 'acc')) in PROPHET_KUNYA) \
+                    or is_prophet(tokens, je):
+                return None                       # "سمعت خليلي أبا القاسم ﷺ"
+            nm = finish_name(w, 'acc')
+            if any(names_match_loose(nm, x) or (len(nm.split()) == 1 and nm == x.split()[0])
+                   for x in seen) or nm in cfg.root_names:
+                return None                       # back to a narrator already in the chain
+            return q
+    return None
+
+
+def dialogue_open(tokens, cfg):
+    """Rule (c): a unit that opens with a route stated by a narrator —
+    'قال A: (و|ف)حدثني B …' or 'قال A: فحدثت به B فقال: حدثني C عن D' — is the chain
+    [A, (B,) …], not a back-reference.  Returns (prefix_names, start_index) or None."""
+    if akey(tok(tokens, 0)) not in ('قال', 'قالت'):
+        return None
+    j = skip_p(tokens, 1)
+    if not is_word(tok(tokens, j)) or frame_of(tok(tokens, j), cfg) or is_prophet(tokens, j):
+        return None
+    if akey(tok(tokens, j)) == 'ابو' and 'ابو ' + akey(tok(tokens, j + 1)) in AUTHOR_KUNYA:
+        return None                     # the collector himself (قال أبو بكر/أبو محمد/أبو حاتم)
+    w, j1 = read_name(tokens, j, cfg)
+    if not w or not is_named(w):
+        return None
+    prefix = [finish_name(w, 'tell')]
+    j2 = skip_p(tokens, j1)
+    if akey(tok(tokens, j2)) in ('فحدثت', 'حدثت', 'وحدثت', 'فحدثته'):
+        j3 = j2 + 1
+        while akey(tok(tokens, j3)) in ('به', 'بهذا', 'بذلك', 'الحديث'):
+            j3 += 1
+        w2, j4 = read_name(tokens, j3, cfg)
+        if not w2:
+            return None
+        prefix.append(finish_name(w2, 'acc'))
+        j2 = skip_p(tokens, j4)
+        if akey(tok(tokens, j2)) in ('فقال', 'قال'):
+            j2 = skip_p(tokens, j2 + 1)
+        if not frame_of(tok(tokens, j2), cfg):
+            return prefix, None
+        return prefix, j2
+    f = frame_of(tok(tokens, j2), cfg)
+    if f is None or (akey(tok(tokens, j2)) in ('عن', 'وعن') and not cfg.bare_an_root):
+        return None
+    return prefix, j2
+
+
+def parse_isnad(tokens, cfg, start=None, implicit=False):
+    """Return (chains, notes)."""
+    notes = []
+    if start is None:
+        start, implicit = find_open(tokens, cfg)
+        if start is None:
+            dl = dialogue_open(tokens, cfg)
+            if dl is None:
+                return [], notes
+            prefix, st = dl
+            notes.append('unit opens with a route stated by a narrator (قال A: …); chain starts at A')
+            if st is None:
+                return [prefix], notes
+            rest, n2 = parse_isnad(tokens, cfg, start=st)
+            notes.extend(n2)
+            return ([prefix + c for c in rest] if rest else [prefix]), notes
+        if implicit:
+            notes.append('opening transmission word absent in text; chain read from the first name')
+    i = start
+    routes = []
+    cur = []
+    conv = None
+    cont = False          # next و+frame continues the route instead of opening a new one
+    n = len(tokens)
+    first = True
+    prev_key = ''
+    used_attr = False
+    last_end = i
+    scans = 0
+    tell_frame = False
+    used_scan = False
+    used_rule_a = False
+    speech_stop = False
+    while True:
+        while i < n:
+            t = tokens[i]
+            if first and implicit:
+                ctx = 'tell'
+            else:
+                if t == 'ح':
+                    if cur:
+                        routes.append((cur, conv))
+                    cur, conv = [], None
+                    i = skip_p(tokens, i + 1)
+                    cont = False
+                    continue
+                f = frame_of(t, cfg)
+                if f is None and tell_frame and akey(t) in NONFRAME_TELL:
+                    f = 'F'                     # "X، حدثه Y" (rule b)
+                tell_frame = False
+                if f is None:
+                    break
+                if f == 'FF' and cur and prev_key != 'قراتعلي':
+                    break
+                if f == 'WF' and cur and not cont and akey(t) != 'وعن':
+                    routes.append((cur, conv))
+                    cur, conv = [], None
+                ctx = frame_ctx(t)
+                prev_key = akey(t)
+                i += 1
+            first = False
+            cont = False
+            level, i = read_level(tokens, i, cfg, ctx)
+            if not level:
+                j = i
+                lac = False
+                while j < n and (tokens[j] in SKIP_PUNCT or tokens[j] in ('.', '-')
+                                 or akey(tokens[j]) in DUAL_SAID):
+                    if tokens[j] == '.':
+                        lac = True
+                    j += 1
+                if lac:
+                    notes.append('lacuna in the opening of the isnad; chain starts at the first recoverable name')
+                    i = j
+                    continue
+                # frame followed by "أن Y حدثه/أخبرهم": Y is the transmitter
+                if akey(tok(tokens, j)) == 'ان' and not is_prophet(tokens, j + 1):
+                    w, j4 = read_name(tokens, j + 1, cfg)
+                    j5 = skip_p(tokens, j4)
+                    if w and akey(tok(tokens, j5)) in NONFRAME_TELL:
+                        level = [finish_name(w, 'acc')]
+                        i = j4
+                if not level:
+                    ja = attribution(tokens, skip_p(tokens, j), cfg, cur, need_match=False,
+                                     allow_empty=True)
+                    if ja is not None:
+                        i = ja
+                        cont = True
+                        continue
+                    i = j
+                    continue
+            if any(is_prophet(nm.split(), 0) for nm in level) or (
+                    tok(tokens, i) == 'ﷺ' and any(akey(nm) in PROPHET_KUNYA for nm in level)):
+                break
+            cur.append(level)
+            last_end = i
+            speech_stop = False
+            if level[0] in cfg.root_names:
+                cont = True
+            # ---------------- what follows the name
+            j = skip_p(tokens, i)
+            t = tok(tokens, j)
+            k = akey(t)
+            if k in ('واسمه', 'اسمه'):                 # "… واسمه سليم بن جبير عن …" aside
+                for j2 in range(j + 1, min(j + 10, n)):
+                    if frame_of(tokens[j2], cfg) == 'F':
+                        break
+                else:
+                    break
+                if frame_of(tok(tokens, j2), cfg) == 'F':
+                    i = j2
+                    continue
+                break
+            if k == 'انه' and akey(tok(tokens, j + 1)) == 'قال':      # "أنه قال: سمعت X"
+                j2 = skip_p(tokens, j + 2)
+                if frame_of(tok(tokens, j2), cfg) == 'F' and akey(tok(tokens, j2)) != 'عن':
+                    i = j2
+                    cont = True
+                    continue
+            if k == 'انه' and akey(tok(tokens, j + 1)) in NONFRAME_TELL:
+                j2 = skip_p(tokens, j + 2)
+                if frame_of(tok(tokens, j2), cfg):
+                    i = j2
+                    cont = True
+                    continue
+                if akey(tok(tokens, j2)) == 'ان':
+                    j, t, k = j2, tok(tokens, j2), 'ان'
+            if k in ('انه', 'انها') and akey(tok(tokens, j + 1)) in ('قال', 'قالت') and \
+                    akey(tok(tokens, skip_p(tokens, j + 2))) in {'سالت', 'سالنا', 'قلت', 'قلنا'} | ENC_ALA | ENC_DIRECT:
+                j = j + 1
+                t, k = tokens[j], akey(tokens[j])
+            if k in NONFRAME_TELL:                      # "X، حدثهم، عن" / "X أخبره قال: أخبرنا"
+                j2 = skip_p(tokens, j + 1)
+                if akey(tok(tokens, j2)) in ('قال', 'قالت'):
+                    j2 = skip_p(tokens, j2 + 1)
+                if frame_of(tok(tokens, j2), cfg):
+                    i = j2
+                    cont = True
+                    continue
+                if k in ('حدثه', 'اخبره') and is_word(tok(tokens, j + 1)) and \
+                        not frame_of(tok(tokens, j + 1), cfg) and akey(tok(tokens, j + 1)) not in STOPWORDS \
+                        and not is_prophet(tokens, j + 1):
+                    i = j
+                    tell_frame = True
+                    cont = True
+                    continue
+            if t == 'ح' or frame_of(t, cfg):
+                i = j
+                continue
+            if k in DUAL_SAID:
+                speech_stop = True
+                j2 = skip_p(tokens, j + 1)
+                if frame_of(tok(tokens, j2), cfg):
+                    i = j2
+                    cont = True
+                    continue
+                break
+            if k in ('انهما', 'انهم') and akey(tok(tokens, j + 1)) in DUAL_TELL:
+                j2 = skip_p(tokens, j + 2)
+                if frame_of(tok(tokens, j2), cfg) == 'F':
+                    i = j2
+                    cont = True
+                    continue
+                break
+            if k in CONV_WORDS:
+                conv = len(cur)
+                j2 = skip_p(tokens, j + 1)
+                if akey(tok(tokens, j2)) in DUAL_TELL | NONFRAME_TELL | {'يقول', 'يقولون', 'قالوا', 'قال'}:
+                    j2 = skip_p(tokens, j2 + 1)
+                if frame_of(tok(tokens, j2), cfg):
+                    i = j2
+                    cont = True
+                    continue
+                break
+            if k in ('قال', 'وقال'):
+                jv = skip_variant(tokens, j, cfg, cur)
+                if jv is not None:
+                    used_attr = True
+                    i = jv
+                    j = skip_p(tokens, i)
+                    if frame_of(tok(tokens, j), cfg) or tok(tokens, j) == 'ح':
+                        i = j
+                        continue
+                    break
+                ja = attribution(tokens, j, cfg, cur)
+                if ja is not None:
+                    used_attr = True
+                    i = ja
+                    cont = True
+                    continue
+            if k in ENC_ALA or k in ENC_DIRECT:          # "… دخلنا على X" (rule b)
+                enc = encounter(tokens, j, cfg)
+                if enc:
+                    cur.append([enc[0]])
+                    last_end = enc[1]
+                    speech_stop = True
+                break
+            if k == 'سمع':                               # "X سمع Y يقول" (rule b)
+                speech_stop = True
+                if is_prophet(tokens, j + 1):
+                    break
+                w, j4 = read_name(tokens, j + 1, cfg)
+                if not w:
+                    break
+                cur.append([finish_name(w, 'acc')])
+                last_end = j4
+                j5 = skip_p(tokens, j4)
+                if akey(tok(tokens, j5)) in ('يقول', 'قال', 'يحدث'):
+                    j6 = skip_p(tokens, j5 + 1)
+                    if frame_of(tok(tokens, j6), cfg) and akey(tok(tokens, j6)) != 'عن':
+                        i = j6
+                        cont = True
+                        continue
+                break
+            if k in ('قال', 'قالت', 'يقول', 'تقول', 'يحدث', 'يخبر'):
+                speech_stop = True
+                j2 = skip_p(tokens, j + 1)
+                t2 = tok(tokens, j2)
+                k2 = akey(t2)
+                if frame_of(t2, cfg) and (k2 not in ('عن', 'وعن') or k in ('يحدث', 'يخبر')):
+                    i = j2
+                    cont = True
+                    continue
+                if t2 == 'ح':
+                    i = j2
+                    continue
+                if k in ('قال', 'قالت') and (k2 in ENC_ALA or k2 in ENC_DIRECT):
+                    enc = encounter(tokens, j2, cfg)
+                    if enc:
+                        cur.append([enc[0]])
+                        last_end = enc[1]
+                    break
+                if k2 in ('قال', 'قالت'):
+                    speech_stop = False          # the speech that follows is a third party's
+                    j3 = skip_p(tokens, j2 + 1)
+                    if is_prophet(tokens, j3):
+                        break
+                    w, j4 = read_name(tokens, j3, cfg)
+                    j5 = skip_p(tokens, j4)
+                    if w and (frame_of(tok(tokens, j5), cfg) or tok(tokens, j5) == 'ح') \
+                            and not akey(tok(tokens, j5)).startswith('ف') \
+                            and trim_terminal(' '.join(w)) == ' '.join(w):
+                        cur.append([finish_name(w, 'tell')])
+                        last_end = j4
+                        i = j5
+                        cont = True
+                        continue
+                    break
+                if k2 in ('سالت', 'سالنا'):
+                    if not is_prophet(tokens, j2 + 1):
+                        w, je = read_name(tokens, j2 + 1, cfg)
+                        if w and is_named(w):
+                            cur.append([finish_name(w, 'acc')])
+                            last_end = je
+                    break
+                if k2 in ('قلت', 'قلنا'):
+                    j3 = skip_p(tokens, j2 + 1)
+                    t3 = tok(tokens, j3)
+                    if t3.startswith('ل') and len(t3) > 2:
+                        w, je = read_name([lam_name(t3)] + tokens[j3 + 1:j3 + 40], 0, cfg)
+                        if w and is_named(w):
+                            cur.append([finish_name(w, 'acc')])
+                            last_end = j3 + je
+                    break
+                break
+            if k in ('قلت', 'قلنا'):
+                speech_stop = True
+                j3 = skip_p(tokens, j + 1)
+                t3 = tok(tokens, j3)
+                if t3.startswith('ل') and len(t3) > 2:
+                    w, je = read_name([lam_name(t3)] + tokens[j3 + 1:j3 + 40], 0, cfg)
+                    if w and is_named(w):
+                        cur.append([finish_name(w, 'acc')])
+                        last_end = j3 + je
+                break
+            if k in ('سالت', 'سالنا'):
+                speech_stop = True
+                if not is_prophet(tokens, j + 1):
+                    w, je = read_name(tokens, j + 1, cfg)
+                    if w and is_named(w):
+                        cur.append([finish_name(w, 'acc')])
+                        last_end = je
+                break
+            if k in ('انه', 'انها') and akey(tok(tokens, j + 1)) in ('قال', 'قالت', 'كان', 'كانت', 'يقول',
+                                                                 'تقول', 'سمع'):
+                speech_stop = True
+            if k == 'انه' and akey(tok(tokens, j + 1)) == 'سمع':
+                j3 = j + 2
+                if is_prophet(tokens, j3):
+                    break
+                w, j4 = read_name(tokens, j3, cfg)
+                if not w:
+                    break
+                cur.append([finish_name(w, 'acc')])
+                last_end = j4
+                j5 = skip_p(tokens, j4)
+                if akey(tok(tokens, j5)) in ('يقول', 'قال', 'يحدث'):
+                    j6 = skip_p(tokens, j5 + 1)
+                    if frame_of(tok(tokens, j6), cfg) and akey(tok(tokens, j6)) != 'عن':
+                        i = j6
+                        cont = True
+                        continue
+                    if akey(tok(tokens, j6)) in ('قال', 'قالت'):
+                        speech_stop = False      # X quotes a third party
+                break
+            if k == 'ان':
+                # "أن Y، حدثه/أخبره" -> Y transmits; "أن Y <verb>" -> matn (Y excluded)
+                nxt = None
+                jj = j
+                while akey(tok(tokens, jj)) == 'ان':
+                    if is_prophet(tokens, jj + 1):
+                        break
+                    w, j4 = read_name(tokens, jj + 1, cfg)
+                    if not w:
+                        break
+                    if akey(w[-1]) in DESC_HEADS:        # "أن عائشة زوج النبي ﷺ أخبرته"
+                        while akey(tok(tokens, j4)) in ('النبي', 'رسول', 'الله') or tok(tokens, j4) == 'ﷺ':
+                            j4 += 1
+                    d, j4b = read_descriptor(tokens, j4, cfg)
+                    if d is not None:
+                        w = w + d
+                        j4 = j4b
+                    ylevel = [finish_name(w, 'acc')]
+                    strong = []                           # conjunct is comma-separated or kunya/ism-headed
+                    while True:                           # "أن A، وB أخبراه"
+                        comma = tok(tokens, j4) in ('،', ',')
+                        jc = j4 + 1 if comma else j4
+                        if not is_conj_token(tok(tokens, jc)):
+                            break
+                        w3, j3 = read_name([tok(tokens, jc)[1:]] + tokens[jc + 1:jc + 40], 0, cfg)
+                        if not w3:
+                            break
+                        ylevel.append(finish_name(w3, 'acc'))
+                        strong.append(comma or akey(w3[0]) in ('ابو', 'ابا', 'ابي', 'ابن', 'عبد', 'ام'))
+                        j4 = jc + j3
+                        if akey(w3[-1]) in DESC_HEADS:    # "وعائشة زوج النبي ﷺ، كانوا"
+                            while akey(tok(tokens, j4)) in ('النبي', 'رسول', 'الله') or tok(tokens, j4) == 'ﷺ':
+                                j4 += 1
+                    pk = akey(tok(tokens, skip_p(tokens, j4)))
+                    plural_pred = len(pk) >= 3 and (pk.endswith('ا') or pk.endswith('اه') or pk.endswith('ان')
+                                                    or pk.endswith('ون') or pk.endswith('وا'))
+                    if not plural_pred:
+                        strong = [False] * len(strong)
+                    j5 = skip_p(tokens, j4)
+                    if akey(tok(tokens, j5)) in ('وكان', 'وكانت', 'وهو', 'وهي'):
+                        for jq in range(j5 + 1, min(len(tokens), j5 + 12)):
+                            if akey(tokens[jq]) in NONFRAME_TELL:
+                                j5 = jq        # aside ("وكان من أصحاب رسول الله ﷺ") before أخبره
+                                break
+                            if tokens[jq] in ('«', ':') or frame_of(tokens[jq], cfg):
+                                break
+                    if akey(tok(tokens, j5)) not in NONFRAME_TELL:
+                        # rule (a): "عن X أن Y قال/كان يقول/فعل …" -> Y is the terminal link
+                        if is_named(w) and not frame_of(tok(tokens, j5), cfg) \
+                                and not rule_a_blocked(tokens, w, j5, cfg):
+                            keep = [ylevel[0]]
+                            for nm, ok in zip(ylevel[1:], strong):
+                                if not ok or not is_named(nm.split()):
+                                    break
+                                keep.append(nm)
+                            cur.append([trim_terminal(x) for x in dual_nasab(keep)])
+                            used_rule_a = True
+                            speech_stop = True
+                            last_end = j4
+                            if akey(tok(tokens, j5)) in ('قال', 'قالت', 'يقول', 'تقول'):
+                                j6 = skip_p(tokens, j5 + 1)
+                                if frame_of(tok(tokens, j6), cfg) == 'F' and akey(tok(tokens, j6)) != 'عن':
+                                    nxt = j6
+                        break
+                    cur.append(dual_nasab(ylevel))
+                    last_end = j4
+                    j6 = skip_p(tokens, j5 + 1)
+                    if akey(tok(tokens, j6)) in ('قال', 'قالت') or akey(tok(tokens, j6)) in DUAL_SAID:
+                        j7 = skip_p(tokens, j6 + 1)
+                        if frame_of(tok(tokens, j7), cfg):
+                            j6 = j7
+                    t6 = tok(tokens, j6)
+                    if frame_of(t6, cfg) or t6 == 'ح':
+                        nxt = j6
+                        break
+                    if akey(t6) == 'ان':
+                        if is_prophet(tokens, j6 + 1):
+                            break
+                        w2, j7 = read_name(tokens, j6 + 1, cfg)
+                        j8 = j7
+                        if w2 and akey(w2[-1]) in DESC_HEADS:
+                            while akey(tok(tokens, j8)) in ('النبي', 'رسول', 'الله') or tok(tokens, j8) == 'ﷺ':
+                                j8 += 1
+                        j8 = skip_p(tokens, j8)
+                        if w2 and akey(tok(tokens, j8)) in NONFRAME_TELL:
+                            jj = j6
+                            continue
+                        if w2 and akey(w2[0]) not in NON_PERSON:     # round-10 behaviour kept
+                            cur.append([finish_name(w2, 'acc')])
+                            last_end = j7
+                        break
+                    break
+                if nxt is None:
+                    break
+                i = nxt
+                cont = True
+                continue
+            break
+        # round 11: a حدثني/أخبرنا/سمعت link inside the terminal narrator's speech
+        if cur and speech_stop and scans < 3 and last_end is not None:
+            q = speech_continuation(tokens, last_end, cfg,
+                                    seen=[nm for lv in cur for nm in lv])
+            if q is not None and q >= last_end:
+                i = q
+                cont = True
+                scans += 1
+                used_scan = True
+                last_end = None
+                continue
+        break
+    if cur:
+        cur[-1] = [trim_terminal(nm) for nm in cur[-1]]
+        routes.append((cur, conv))
+    chains, by_depth = expand(routes)
+    if by_depth:
+        notes.append('parallel route joined to the shared suffix by depth (no common narrator or '
+                     'convergence word at the join)')
+    if used_attr:
+        notes.append('wording-attribution clause (قال فلان: … / وقال فلان: …) read as non-structural')
+    if used_scan:
+        notes.append('chain continued through a حدثني/أخبرنا/سمعت link found later in the narrator\'s '
+                     'speech (round 11)')
+    return chains, notes
+
+
+def expand(routes):
+    """routes: list of (levels, conv). Partial routes (closed by ح or و+frame) are
+    completed with the final route's suffix below the join; same-level alternatives
+    are expanded into separate chains."""
+    if not routes:
+        return [], False
+    final, fconv = routes[-1]
+    full = []
+    by_depth = False
+    for levels, conv in routes[:-1]:
+        if fconv is not None:
+            suffix = final[fconv:]
+        else:
+            last = set(levels[-1])
+            idx = None
+            for p, lv in enumerate(final):
+                if last & set(lv):
+                    idx = p
+            if idx is not None:
+                suffix = final[idx + 1:]
+            else:
+                suffix = final[len(levels):]
+                by_depth = True
+        full.append(levels + suffix)
+    full.append(final)
+    chains = []
+    for levels in full:
+        acc = [[]]
+        for lv in levels:
+            acc = [a + [nm] for a in acc for nm in lv]
+        for a in acc:
+            a = [x for x in a if x]
+            if a and a not in chains:
+                chains.append(a)
+    return chains, by_depth
+
+
+# ------------------------------------------------------ back-reference splice
+BACKREF = {'حدثناه', 'ناه', 'ثناه', 'اخبرناه', 'حدثنيه', 'وحدثناه', 'وناه', 'وثناه',
+           'واخبرناه', 'وحدثنيه'}
+CITE_HEAD = {'رواه', 'ورواه', 'وقال', 'وروي', 'وروى', 'جاء', 'وجاء', 'وهكذا', 'هكذا'}
+
+
+def name_match(a, b):
+    a, b = akey(a).split(), akey(b).split()
+    if not a or not b:
+        return False
+    m = min(len(a), len(b))
+    return a[:m] == b[:m] and (m >= 2 or len(a) == len(b))
+
+
+def backref_splice(tokens, cfg):
+    """'ورواه S، عن A، عن B … ناه P، نا S' -> [P, S', A, B …]. The pronoun ـه of
+    the author's back-referenced frame points at the route cited just before it."""
+    bi = None
+    for j, t in enumerate(tokens):
+        if akey(t) in BACKREF:
+            bi = j
+            break
+    if bi is None:
+        return None
+    cite = tokens[:bi]
+    # cited transmitter (subject) and the cited route below him
+    ci = None
+    for j, t in enumerate(cite):
+        if akey(t) in CITE_HEAD:
+            ci = j
+            break
+    if ci is None:
+        return None
+    j = ci + 1
+    if akey(tok(cite, j)) in ('رواه',):
+        j += 1
+    subj, j2 = read_name(cite, j, cfg)
+    if not subj:
+        # "وجاء خالد بن حيان الرقي بطامة رواه عن …"
+        return None
+    if akey(tok(cite, j2)) not in ('عن',) and akey(tok(cite, skip_p(cite, j2))) != 'عن':
+        # subject followed by other words up to "رواه عن"
+        r = None
+        for k in range(j2, len(cite)):
+            if akey(cite[k]) == 'رواه' and akey(tok(cite, k + 1)) == 'عن':
+                r = k + 1
+                break
+        if r is None:
+            return None
+        an = r
+    else:
+        an = skip_p(cite, j2)
+    sub, _ = parse_isnad(cite, cfg, start=an)
+    cited = [finish_name(subj, 'tell')] + (sub[0] if sub else [])
+    auth, _ = parse_isnad(tokens, cfg, start=bi)
+    if not auth:
+        return None
+    a = auth[0]
+    for q in range(len(cited) - 1, -1, -1):
+        if name_match(a[-1], cited[q]):
+            return [a + cited[q + 1:]]
+    return None
+
+
+# ---------------------------------------------------------------------------
+# Book-specific layer
+# ---------------------------------------------------------------------------
+BOOK = 'ibn_hibban'
+CFG = Cfg(abbr=False)
+# Gold-compatible default: only 'N - ' (hyphen + whitespace) opens a unit.  Setting this
+# to True also opens units at the 398 numbered starts written 'Nـ' (tatweel), 'N-أخبرنا',
+# 'N أخبرنا' or glued mid-line ('…به٨٩٢ - أخبرنا'); see the delivery report.
+SPLIT_UNDASHED = False
+
+
+def hard_stop(s):
+    return common_hard_stop(s)
+
+
+def unit_chains(u):
+    toks = tokenize(clean_head(head_text(u, hard_stop)))
+    chains, notes = parse_isnad(toks, CFG)
+    return chains, False, notes
+
+
+def parse(text, split_undashed=None):
+    if split_undashed is None:
+        split_undashed = SPLIT_UNDASHED
+    res = []
+    for u in split_units(text, split_undashed):
+        chains, bal, notes = unit_chains(u)
+        d = {'book': BOOK, 'seq': u['seq'], 'num': u['num'], 'section': u['section'],
+             'body': body_of(u), 'chains': chains, 'balagha': bal}
+        if notes:
+            d['notes'] = '; '.join(notes)
+        res.append(d)
+    return res
+
+
+if __name__ == '__main__':
+    import json
+    import sys
+    with open(sys.argv[1], encoding='utf-8') as fh:
+        units = parse(fh.read())
+    out = open(sys.argv[2], 'w', encoding='utf-8') if len(sys.argv) > 2 else sys.stdout
+    for u in units:
+        out.write(json.dumps(u, ensure_ascii=False) + '\n')

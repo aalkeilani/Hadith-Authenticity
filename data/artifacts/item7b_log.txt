@@ -1,0 +1,10 @@
+graded+scored rows: 2240 | shawahid-backed: 476
+ALL        fused: (0.116, 2240)  single: (0.131, 2233)
+SHAWAHID   fused: (0.057, 476)  single: (0.057, 473)
+SINGLE-RT  fused: (0.134, 1764)  single: (0.154, 1760)
+HASAN-only with shawahid n= 93  without n= 339
+NORM  S raw: (0.131, 2233)  S^(1/L): (0.145, 2233)
+NORM single-route S raw: (0.154, 1760)  S^(1/L): (0.165, 1760)
+clustered graded tirmidhi units: 148
+  unit rho: (0.169, 148)  cluster-mean rho: (0.199, 148)
+saved item7b_results.json

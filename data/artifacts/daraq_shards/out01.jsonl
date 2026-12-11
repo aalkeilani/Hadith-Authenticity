@@ -1,0 +1,45 @@
+{"case": 231, "hub_name": "واصل الأحدب", "erring_name": "ليث بن أبي سليم", "correct_names": ["الثوري"], "verdict_quote": "وخالفه الثوري رواه عن واصل عن ابنه المعرور عن المعرور عن عمر\nوقال الثوري أصح."}
+{"case": 233, "hub_name": "عبد الله بن شوذب", "erring_name": "ضمرة بن ربيعة", "correct_names": ["ابن المبارك", "أيوب بن سويد الرملي"], "verdict_quote": "ووهم وأصحها قول ابن المبارك ومن تابعه."}
+{"case": 244, "none": true, "why": "The erring narrator (Ya'qub al-Hadrami) is named, but the accepted side is an unnamed group (الثقات الحفاظ عن داود)."}
+{"case": 251, "none": true, "why": "Several sub-disputes (al-Hassani's wahm inside Yazid's line, an invalid قيل version, a second strand from Sa'id declared صحيح); no single clean branch adjudication."}
+{"case": 261, "hub_name": "الحسن بن سعد", "erring_name": "حجاج بن أرطاة", "correct_names": ["مهدي بن ميمون", "جرير بن حازم"], "verdict_quote": "وخالفهما حجاج بن أرطاة، فرواه عن الحسن بن سعد، عن أبيه، وأسند الحديث عن علي بن أبي طالب، عن النبي ﷺ.\nوالقول الأول أصح."}
+{"case": 263, "hub_name": "القاسم بن الفضل", "erring_name": "معتمر بن سليمان", "correct_names": ["أبو داود الطيالسي"], "verdict_quote": "وخالفهم معتمر بن سليمان، فرواه عن القاسم بن الفضل، عن عمرو بن مرة، عن أبي البختري، عن سلمان.\nووهم فيه"}
+{"case": 274, "hub_name": "إبراهيم", "erring_name": "أبو معشر زياد بن كليب", "correct_names": ["منصور", "الأعمش", "أبو حمزة ميمون", "حماد بن أبي سليمان", "المغيرة", "الحسن بن عبيد الله"], "verdict_quote": "والمحفوظ عن ابن مسعود، ولم يتابع أبو معشر على قوله، عن عثمان."}
+{"case": 278, "hub_name": "أبو إسحاق السبيعي", "erring_name": "يونس بن أبي إسحاق", "correct_names": ["زيد بن أبي أنيسة", "شعبة", "عبد الكبير بن دينار"], "verdict_quote": "وقول شعبة، ومن تابعه أشبه بالصواب، والله أعلم."}
+{"case": 283, "hub_name": "شعبة", "erring_name": "الحجاج بن نصير", "correct_names": ["غندر"], "verdict_quote": "وخالفه غندر، فرواه عن شعبة، عن العوام بن مراجم، عن أبي السليل، عن أبي عثمان، عن سلمان موقوفا، وهو الصواب."}
+{"case": 284, "none": true, "why": "Preference for Hashim ibn al-Qasim's route is only tentative (ويشبه أن يكون هذا أصح); no narrator is ruled in error."}
+{"case": 286, "hub_name": "عاصم بن أبي النجود", "erring_name": "همام بن يحيى", "correct_names": ["سليمان الأعمش", "أبو خالد الدالاني", "شيبان النحوي", "إسرائيل بن يونس", "أبو بكر بن عياش", "سلام أبو المنذر"], "verdict_quote": "وخالفهم همام بن يحيى، فرواه عن عاصم، عن أبي وائل، عن عبد الله، والقول من قال: عن زر، وهو الصواب."}
+{"case": 292, "hub_name": "هشام بن عروة", "erring_name": "محمد بن إسحاق", "correct_names": ["سفيان الثوري", "حماد بن زيد", "يحيى بن سعيد القطان", "سفيان بن عيينة", "جرير", "وكيع"], "verdict_quote": "وقولهم أولى بالصواب من قول ابن إسحاق لاتفاقهم على خلافه، والله أعلم."}
+{"case": 293, "none": true, "why": "Ibn Uyayna's muttasil route and the other students' mursal route from Ja'far are stated with no verdict."}
+{"case": 303, "hub_name": "عطاء بن السائب", "erring_name": "عمران بن عيينة", "correct_names": ["أبو عوانة", "أبو حمزة السكري"], "verdict_quote": "والقول قول أبي عوانة، وأبي حمزة."}
+{"case": 309, "none": true, "why": "Several sub-disputes (students of al-Shaybani and of al-Thawri) with no verdict stated."}
+{"case": 311, "none": true, "why": "No verdict between the main branches from Asim; only a قيل sub-version (via Hajjaj ibn Minhal) is invalidated."}
+{"case": 315, "hub_name": "شعبة", "erring_name": "روح بن عبادة", "correct_names": ["غندر", "مسلم بن إبراهيم"], "verdict_quote": "عن سماك، عن الأغر، عن علي موقوفا.\nوكذلك رواه أبو الأحوص، عن سماك، عن الأغر، عن علي موقوفا.\nوهو: أصح."}
+{"case": 316, "hub_name": "حبيب بن أبي ثابت", "erring_name": "عبد الرحمن بن عبد الله المسعودي", "correct_names": ["منصور بن المعتمر", "شعبة", "الثوري", "حمزة الزيات"], "verdict_quote": "لم يذكروا فيه عليا، وهو الصواب."}
+{"case": 320, "none": true, "why": "The case discussion lists transmitters from al-Sha'bi and breaks off without any verdict."}
+{"case": 323, "hub_name": "مجالد", "erring_name": "عبيدة بن الأسود", "correct_names": ["حماد بن زيد", "جرير بن حازم"], "verdict_quote": "وقولهما أثبت، وأشبه بالصواب."}
+{"case": 328, "none": true, "why": "Preference for Yahya ibn Yaman is tentative (أشبه بالصواب) and the slip is tentatively attributed to the hub Mujalid himself."}
+{"case": 332, "none": true, "why": "Habib ibn Habib's lone route is rejected, but the accepted side is an unnamed collective (أصحاب أبي إسحاق)."}
+{"case": 336, "none": true, "why": "The صواب is the mawquf version, but its transmitters are unnamed and the raf' comes through several weak links, not one named erring student of a hub."}
+{"case": 338, "none": true, "why": "Ibn Ghaylan's wahm in raising it is named, but the accepted mawquf side is unnamed (غيره), and it is a sub-transmission dispute."}
+{"case": 340, "hub_name": "مجالد", "erring_name": "أبو خالد الأحمر", "correct_names": ["شريك"], "verdict_quote": "وخالفه شريك، وغيره رووه عن مجالد موقوفا.\nوهو الصحيح."}
+{"case": 341, "none": true, "why": "Shu'ba's and al-A'mash's versions from Amr ibn Murra are stated with no verdict (والله أعلم)."}
+{"case": 345, "hub_name": "الثوري", "erring_name": "سفيان بن وكيع", "correct_names": ["عبد الرحمن بن مهدي"], "verdict_quote": "وكذلك رواه عبد الرحمن بن مهدي، وغيره عن الثوري موقوفا.\nوهو الصحيح."}
+{"case": 351, "hub_name": "قتادة", "erring_name": "همام بن يحيى", "correct_names": ["هشام الدستوائي", "حماد بن سلمة"], "verdict_quote": "وخالفه هشام الدستوائي، وحماد بن سلمة، فرواه عن قتادة مرسلا، عن النبي ﷺ.\nوالمرسل أصح."}
+{"case": 353, "none": true, "why": "Two narrators are said to have erred (Ibn Abi Hammad, Ibrahim ibn Sa'd), but the accepted Abu Mas'ud route has no named students of the hub Mansur."}
+{"case": 356, "hub_name": "عاصم بن بهدلة", "erring_name": "سلام أبو المنذر", "correct_names": ["زائدة", "أبو بكر بن عياش", "حماد بن سلمة"], "verdict_quote": "وخالفهم سلام أبو المنذر، فرواه عن عاصم، عن أبي عبد الرحمن السلمي، عن علي.\nوالمحفوظ حديث زر."}
+{"case": 368, "none": true, "why": "Waki's musnad route is rejected in favor of the mursal, but the accepted side is an unnamed collective (أصحاب هشام)."}
+{"case": 376, "hub_name": "الأعمش", "erring_name": "جرير بن حازم", "correct_names": ["أبو معاوية الضرير"], "verdict_quote": "والصواب حديث أبي الضحى."}
+{"case": 382, "hub_name": "الأعمش", "erring_name": "أبو جعفر الرازي", "correct_names": ["عيسى بن يونس", "حفص بن غياث"], "verdict_quote": "فرواه عيسى بن يونس، عن الأعمش، عن عمرو بن مرة على الصواب، عن عبد الله بن سلمة، عن علي."}
+{"case": 384, "none": true, "why": "Preference for Sharik's route is only tentative (ويشبه أن يكون القول قول شريك)."}
+{"case": 390, "hub_name": "كثير النواء", "erring_name": "أبو غيلان سعد بن طالب", "correct_names": ["فطر بن خليفة", "قيس بن الربيع", "أبو عبد الرحمن المسعودي", "ابن عيينة", "جعفر الأحمر", "حمزة الزيات"], "verdict_quote": "والمحفوظ حديث عبد الله بن مليل."}
+{"case": 391, "none": true, "why": "No verdict between the two main branches from al-A'mash; the only وهم is Jarir's name-form slip inside his own branch."}
+{"case": 392, "none": true, "why": "Abu Ishaq al-Fazari's route is rejected, but the accepted side is an unnamed collective (أصحاب خالد الحذاء)."}
+{"case": 398, "none": true, "why": "No side is declared correct; the disturbance is attributed to the hub Ibn Abi Layla himself (سيء الحفظ)."}
+{"case": 402, "none": true, "why": "No verdict on the main mursal-vs-muttasil branch question; the only explicit وهم is a name detail (Qatada for Matar) in a sub-route."}
+{"case": 419, "hub_name": "الأعمش", "erring_name": "إسماعيل بن عمرو البجلي", "correct_names": ["حفص بن غياث", "عيسى بن يونس", "وكيع"], "verdict_quote": "وخالفهم إسماعيل بن عمرو البجلي فرواه عن حفص بن غياث  ، عن الأعمش، عن أبي إسحاق، عن الحارث عن علي، ووهم في قوله الحارث."}
+{"case": 422, "none": true, "why": "The mursal is only tentatively preferred (أشبه بالصواب) and the accepted side is an unnamed collective (أصحاب جعفر)."}
+{"case": 425, "none": true, "why": "The answer breaks off mid-list of Abu Ishaq's transmitters; no dispute or verdict."}
+{"case": 430, "hub_name": "شعبة", "erring_name": "غندر", "correct_names": ["أبو الوليد"], "verdict_quote": "وخالفه أبو الوليد عن شعبة فذكر فيه عليا.\nكما قال الثوري وإسرائيل، وهو الصحيح."}
+{"case": 438, "none": true, "why": "Both named routes are declared wahm (وكلاهما وهم); the صواب is an unnamed mursal route."}
+{"case": 452, "hub_name": "أبو بكر النهشلي", "erring_name": "عبد الرحيم بن سليمان", "correct_names": ["عبد الرحمن بن مهدي", "موسى بن داود", "أحمد بن يونس"], "verdict_quote": "ووهم في رفعه.\nوخالفه جماعة من الثقات، منهم: عبد الرحمن بن مهدي، وموسى بن داود، وأحمد بن يونس"}

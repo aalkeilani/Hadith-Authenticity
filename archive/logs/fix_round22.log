@@ -1,0 +1,18 @@
+join audit: 4044 auditable pairs, 496 conflicts purged
+  purged: ('', '3102', ('أحمد', 'إسحاق'), ('عامر', 'عبد'))
+  purged: ('', '103', ('أحمد', 'علي'), ('أحمد', 'محمد'))
+  purged: ('127', '270', ('أحمد', 'يزيد'), ('إبراهيم', 'يزيد'))
+  purged: ('138', '138', ('أبان', 'صعصعة'), ('أبان', 'صمعة'))
+  purged: ('168', '214', ('إبراهيم', 'خالد'), ('إبراهيم', 'عبيد'))
+  purged: ('170', '151', ('إبراهيم', 'خالد'), ('إبراهيم', 'إسماعيل'))
+  purged: ('171', '252', ('إبراهيم', 'دينار'), ('إبراهيم', 'مسلم'))
+  purged: ('172', '174', ('إبراهيم', 'زياد'), ('إبراهيم', 'دينار'))
+  purged: ('173', '373', ('إبراهيم', 'سالم'), ('إسحاق', 'عمر'))
+  purged: ('205', '257', ('إبراهيم', 'عبد'), ('إبراهيم', 'مهدي'))
+double-claim 2518: kept 2478, freed ['2477']
+rematched: 63 | total joined: 6843
+backfill: refreshed 170, tabaqa backfilled 71, death backfilled 490
+reciprocal: checked 31560 ambiguous items, resolved 6965
+rebind: {'pair_AMBIGUOUS': 67, 'pair_NO_CANDIDATE': 38, 'pair_PRELINKED': 108, 'pair_EXACT': 11, 'sama_AMBIGUOUS': 83, 'sama_PRELINKED': 113, 'sama_NO_CANDIDATE': 125, 'sama_EXACT': 9, 'bt_NO_CANDIDATE': 97, 'bt_AMBIGUOUS': 260, 'bt_EXACT': 53}
+ZUHRI v28: taq 6296 | tabaqa 4 | death 125
+2399 PAIR -> 5606 PRELINKED

@@ -1,0 +1,86 @@
+{
+ "narrator": {
+  "id_tahdhib": 2399,
+  "name": "سفيان بن حسين بن الحسن",
+  "kunya": "أبو محمد (ويقال: أبو الحسن)",
+  "nisba": "الواسطي",
+  "city": "واسط / الري",
+  "death_interval": "خلافة المهدي (158-169هـ)، مات بالري",
+  "six_books_codes": "خت مق ٤ — البخاري تعليقاً، مسلم في المقدمة، أصحاب السنن الأربعة",
+  "teachers_count": 16,
+  "students_count": 13,
+  "key_teacher": "محمد بن مسلم بن شهاب الزهري"
+ },
+ "verdicts": [
+  {
+   "critic": "أحمد بن حنبل",
+   "via": "أبو بكر المروذي",
+   "phrase": "ليس بذاك",
+   "scope": "PAIR: في حديثه عن الزهري",
+   "polarity": "negative"
+  },
+  {
+   "critic": "يحيى بن معين",
+   "via": "عباس الدوري",
+   "phrase": "ليس به بأس + وفي حديثه ضعف ما روى عن الزهري + ليس من كبار أصحاب الزهري",
+   "scope": "GLOBAL mild + PAIR الزهري",
+   "polarity": "mixed"
+  },
+  {
+   "critic": "يحيى بن معين",
+   "via": "ابن أبي خيثمة",
+   "phrase": "ثقة في غير الزهري لا يدفع، وحديثه عن الزهري ليس بذاك، إنما سمع منه بالموسم",
+   "scope": "CONTRASTIVE PAIR + samaa circumstance",
+   "polarity": "split"
+  },
+  {
+   "critic": "أحمد بن عبد الله العجلي",
+   "via": null,
+   "phrase": "ثقة",
+   "scope": "GLOBAL",
+   "polarity": "positive"
+  },
+  {
+   "critic": "عثمان بن أبي شيبة",
+   "via": null,
+   "phrase": "كان ثقة، ولكنه كان مضطربا في الحديث",
+   "scope": "GLOBAL: integrity+ / fidelity-",
+   "polarity": "split hon/mem"
+  },
+  {
+   "critic": "محمد بن سعد",
+   "via": null,
+   "phrase": "ثقة يخطئ في حديثه كثيرا",
+   "scope": "GLOBAL: integrity+ / fidelity--",
+   "polarity": "split hon/mem"
+  },
+  {
+   "critic": "يعقوب بن شيبة",
+   "via": null,
+   "phrase": "صدوق ثقة، وفي حديثه ضعف، وقد حمل الناس عنه",
+   "scope": "GLOBAL + usage datum",
+   "polarity": "mixed"
+  },
+  {
+   "critic": "النسائي",
+   "via": null,
+   "phrase": "ليس به بأس إلا في الزهري",
+   "scope": "GLOBAL mild + PAIR exception",
+   "polarity": "mixed"
+  },
+  {
+   "critic": "ابن عدي",
+   "via": null,
+   "phrase": "في غير الزهري صالح الحديث، وفي الزهري يروي أشياء خالف الناس",
+   "scope": "CONTRASTIVE PAIR + shudhudh datum",
+   "polarity": "split"
+  },
+  {
+   "critic": "عبد الرحمن بن يوسف بن خراش",
+   "via": null,
+   "phrase": "لين الحديث",
+   "scope": "GLOBAL",
+   "polarity": "negative"
+  }
+ ]
+}

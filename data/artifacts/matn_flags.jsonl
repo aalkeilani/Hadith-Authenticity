@@ -1,0 +1,8 @@
+{"book": "bukhari", "idx": 10, "num": "١٢", "cluster": "single:bukhari:10", "lr_matn": -1.0, "flags": [{"detector": "anachronism", "lr": -1.0, "evidence": "Baghdad (founded 145H)"}]}
+{"book": "bukhari", "idx": 115, "num": "١١٨", "cluster": "single:bukhari:115", "lr_matn": -1.0, "flags": [{"detector": "anachronism", "lr": -1.0, "evidence": "Cairo (founded 358H)"}]}
+{"book": "bukhari", "idx": 138, "num": "١٤٠", "cluster": "single:bukhari:138", "lr_matn": -1.0, "flags": [{"detector": "anachronism", "lr": -1.0, "evidence": "Cairo (founded 358H)"}]}
+{"book": "abudawud", "idx": 94, "num": "٩٧", "cluster": "single:abudawud:94", "lr_matn": -1.0, "flags": [{"detector": "anachronism", "lr": -1.0, "evidence": "Baghdad (founded 145H)"}]}
+{"book": "tirmidhi", "idx": 857, "num": "٨٨٢", "cluster": "single:tirmidhi:857", "lr_matn": -0.5, "flags": [{"detector": "anachronism", "lr": -0.5, "evidence": "ahl al-sunna party label"}]}
+{"book": "tirmidhi", "idx": 3653, "num": "٣٧٢٦", "cluster": "single:tirmidhi:3653", "lr_matn": -1.0, "flags": [{"detector": "payoff", "lr": -1.0, "evidence": "الف الف"}]}
+{"book": "tirmidhi", "idx": 3705, "num": "٣٧٧٩", "cluster": "single:tirmidhi:3705", "lr_matn": -1.0, "flags": [{"detector": "payoff", "lr": -1.0, "evidence": "الف الف"}]}
+{"book": "ibnmajah", "idx": 1557, "num": "١٥٦٩", "cluster": "single:ibnmajah:1557", "lr_matn": -1.0, "flags": [{"detector": "payoff", "lr": -1.0, "evidence": "الف الف"}]}

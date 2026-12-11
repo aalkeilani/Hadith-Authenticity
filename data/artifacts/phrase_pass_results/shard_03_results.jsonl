@@ -1,0 +1,169 @@
+{"phrase": "كان رجل يشتهي الحديث فيأخذ كتب الناس فيضعها في كتبه", "hon_tier": 1, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "appropriates others' books into his own — hadith misappropriation"}
+{"phrase": "كان ابن إسحاق يدلس", "hon_tier": null, "mem_tier": 2, "scope_note": "GLOBAL", "override_check": false, "note": "tadlis — transmission-mode defect, mapped to the accuracy axis"}
+{"phrase": "اختبره أهل الحديث فرأوا صدقا وخيرا", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "tested by the hadith folk: found truthful and good"}
+{"phrase": "ما رأيت أحدا يتهم ابن إسحاق", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "defense: no one accuses Ibn Ishaq"}
+{"phrase": "ما وجدت عليه إلا في حديثين ويمكن أن يكونا صحيحين", "hon_tier": null, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "only two hadiths faulted, and they may be sound — near-exoneration"}
+{"phrase": "حديثه عندي صحيح", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "his hadith is sound with me"}
+{"phrase": "لم أجد لابن إسحاق إلا حديثين منكرين", "hon_tier": null, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "only two munkar hadiths found in his corpus"}
+{"phrase": "الناس يشتهون حديثه", "hon_tier": null, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "his hadith is sought after — acceptability"}
+{"phrase": "جبل الحفظ وإمام الدنيا في فقه الحديث", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "mountain of memorization and imam of fiqh al-hadith"}
+{"phrase": "لا يرى بالكتاب عن هؤلاء الشيوخ بأسا", "hon_tier": null, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "indirect: sees no harm in writing from these teachers"}
+{"phrase": "لم يكن صاحب حديث، تركناه لم نسمع منه", "hon_tier": 1, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "not a hadith man; abandoned, not heard from"}
+{"phrase": "ترك أبو زرعة حديثه ولم يقرأه علينا", "hon_tier": 1, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "Abu Zur'a abandoned his hadith and did not read it to us"}
+{"phrase": "أنه كان يضع الحديث فتركت حديثه", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "he used to fabricate hadith, so I left his hadith"}
+{"phrase": "أنكر ما روى", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "FRAGMENT"}
+{"phrase": "لا يزال بالري علم مادام محمد بن حميد حيا", "hon_tier": null, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "praise of his learning and standing in Rayy, not a transmission grade"}
+{"phrase": "محمد بن حميد الرازي كثير المناكير", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "many manakir"}
+{"phrase": "كل شيء كان يحدثنا ابن حميد كنا نتهمه فيه", "hon_tier": 1, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "everything he narrated to us, we suspected him in it"}
+{"phrase": "كان يأخذ أحاديث الناس فيقلب بعضه على بعض", "hon_tier": 1, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "deliberate inversion (qalb) of other people's hadiths"}
+{"phrase": "ما رأيت أحدا جبلة، بالكذب من رجلين: سليمان الشاذكوني، ومحمد بن حميد الرازي", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "singled out with al-Shadhakuni as disposed to lying"}
+{"phrase": "كان يتعمد", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "FRAGMENT"}
+{"phrase": "وكان والله يكذب", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "by God, he used to lie"}
+{"phrase": "كان من الثقات وربما دلس", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "among the thiqat; occasional tadlis noted"}
+{"phrase": "متحريا للصدق في حديثه", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "keen on truthfulness in his hadith"}
+{"phrase": "كثر المناكير في روايته، فاستحق ترك الاحتجاج به", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "Ibn Hibban: abandonment follows the mass of manakir (memory), not an accusation"}
+{"phrase": "ما أخطأ في حديث واحد", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "he did not err in a single hadith"}
+{"phrase": "إذا أردت أبا نعيم فعليك بابن سابق", "hon_tier": null, "mem_tier": 4, "scope_note": "PAIR_EDGE", "override_check": false, "note": "the route to Abu Nu'aym's hadith is through him"}
+{"phrase": "عجبا لمن يروي عن الكلبي", "hon_tier": 1, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "indirect: wonder at whoever narrates from al-Kalbi"}
+{"phrase": "كذب", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "Ibn Ma'in on his narration: a lie"}
+{"phrase": "من أهل العدالة، وحديثه يدل على صدقه", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "of the people of 'adala; his hadith shows his truthfulness"}
+{"phrase": "يصدق", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "terse: he is truthful / to be believed"}
+{"phrase": "يحول منه", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "FRAGMENT"}
+{"phrase": "لا يجوز الاحتجاج به بحال", "hon_tier": 1, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "Ibn Hibban total-rejection formula: no probative use at all"}
+{"phrase": "هذا الحديث منكر بهذا الإسناد، وكل رجاله ثقات سوى محمد بن سليمان بن هشام والحمل فيه عليه", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "one munkar hadith whose blame is pinned on him; not a global grade"}
+{"phrase": "ثلاثة يتقى حديثهم: محمد بن طلحة بن مصرف، وأيوب بن عتبة، وفليح بن سليمان", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "one of three whose hadith is avoided"}
+{"phrase": "كذب وباطل", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "of the narration: a lie and falsehood"}
+{"phrase": "هو أظرف من أن يكذب", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "too noble/refined to lie — defense"}
+{"phrase": "شهد على خالي بالزور", "hon_tier": 1, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "bore false testimony against my uncle (shahadat al-zur) — integrity crime"}
+{"phrase": "حديثه يدل على كذبه", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "his hadith indicates his lying"}
+{"phrase": "هو من التابعين لا يسأل عن مثله", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "a Tabi'i; one like him is not questioned"}
+{"phrase": "رجل صالح ليس بأحفظ الناس للحديث", "hon_tier": 2, "mem_tier": 2, "scope_note": "GLOBAL", "override_check": false, "note": "righteous man, but not the most retentive for hadith"}
+{"phrase": "لبيب كيس", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "praise of intellect (labib, kayyis); no transmission grade"}
+{"phrase": "أبو جعفر كيس فهم", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "praise of intellect (kayyis, fahm); no transmission grade"}
+{"phrase": "كان يحفظ نحوا من أربعين ألف حديث، وكان ربما دلس", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "memorized some forty thousand hadiths; occasional tadlis"}
+{"phrase": "روى عجائب، وضعفه", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "narrated oddities ('aja'ib) and he weakened him"}
+{"phrase": "كان يضع الحديث", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "he used to fabricate hadith"}
+{"phrase": "يروي الموضوعات عن الأثبات لا يحل كتب حديثه إلا على سبيل الاعتبار", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "Ibn Hibban fabricator formula: narrates fabrications from the reliable"}
+{"phrase": "تغير في أخر عمره", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "late-life deterioration (ikhtilat)"}
+{"phrase": "لم أكتبها تركتها على عمد", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "deliberate omission of his hadiths — indirect rejection, fragment"}
+{"phrase": "كتبه صحاح", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "his books are sound — written transmission"}
+{"phrase": "ليس هو بشيء", "hon_tier": 1, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "Ibn Ma'in's dismissal: he is nothing"}
+{"phrase": "جهمي خبيث، عدو الله", "hon_tier": null, "mem_tier": null, "scope_note": "DOCTRINAL", "override_check": false, "note": "Jahmi label with invective"}
+{"phrase": "ولم يكن يكذب", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "defense: he did not lie"}
+{"phrase": "ما بحديثه عندي بأس", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "no harm in his hadith with me"}
+{"phrase": "ذكره بصلاح", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "he mentioned him with righteousness"}
+{"phrase": "أبو حمزة صاحب حديث", "hon_tier": null, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "a hadith man — competent in the field"}
+{"phrase": "صحيحا الكتاب", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "his book is sound"}
+{"phrase": "الإتباع ما كان عليه الحسين بن واقد، وأبو حمزة السكري", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "praise of adherence to the way of Husayn ibn Waqid and Abu Hamza; no transmission grade"}
+{"phrase": "ضابطا لروايته، حافظا لأحاديثه، محترزا من الوهم بصيرا بالعلم", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "precise in his narration, retentive, wary of error, insightful in knowledge"}
+{"phrase": "كان محمد بن يحيى من أئمة العلم", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "among the imams of knowledge"}
+{"phrase": "لا تلقه على أبي هشام فيسرقه", "hon_tier": 1, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "warning: do not dictate it to Abu Hisham lest he steal it"}
+{"phrase": "كان أضعفنا طلبا وأكثرنا غرائب", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "weakest of us in seeking and the most oddities (ghara'ib)"}
+{"phrase": "سماعهم من سفيان قريب من السواء", "hon_tier": null, "mem_tier": null, "scope_note": "COMPARATIVE", "override_check": false, "note": "their hearing from Sufyan is near-equal"}
+{"phrase": "كان من أفضل أهل زمانه", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "al-Bukhari's superlative praise: among the best of his age"}
+{"phrase": "إن سرك أن تكتب عن رجل ليس في قلبك منه شيء، فاكتب عن أبي غسان", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "write from Abu Ghassan with no reservation in your heart"}
+{"phrase": "ما كان أشد انتقاد مالك للرجال وأعلمه بشأنهم", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "about Malik's severity as a critic of men, not about his narration"}
+{"phrase": "لا يتابع عليه", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "al-Bukhari: he is not corroborated on it"}
+{"phrase": "رجل صالح مبرز في الفضل", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "a righteous man, outstanding in virtue"}
+{"phrase": "صالحان", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "dual: both are righteous"}
+{"phrase": "يحسن الثناء على مبارك بن فضالة", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "reported: Yahya ibn Sa'id used to praise Mubarak ibn Fadala well"}
+{"phrase": "كان مبارك بن فضالة يرفع حديثا كثيرا", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "Mubarak frequently raised hadith (raf') — misattribution upward"}
+{"phrase": "هو صالح وسط", "hon_tier": 2, "mem_tier": 2, "scope_note": "GLOBAL", "override_check": false, "note": "righteous, middling"}
+{"phrase": "كان شديد التدليس", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "severe tadlis"}
+{"phrase": "أحاديث موضوعة كذب", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "of his hadiths: fabricated lies"}
+{"phrase": "أحاديثه بواطيل", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "his hadiths are falsehoods (bawatil)"}
+{"phrase": "هو بين الأمر في الضعف", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "manifest in weakness"}
+{"phrase": "تكتب كذبا كثيرا", "hon_tier": 1, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "accused of writing much falsehood"}
+{"phrase": "ليس مجالد بقوي الحديث", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "Mujalid is not strong in hadith"}
+{"phrase": "كان مغفلا جدا", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "extremely heedless (mughaffal)"}
+{"phrase": "يروي عن الأعرج ما ليس من حديثه", "hon_tier": 1, "mem_tier": null, "scope_note": "PAIR_EDGE", "override_check": false, "note": "narrates from al-A'raj what is not al-A'raj's hadith"}
+{"phrase": "كان يأتي بالمناكير عن المشاهير", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "brings manakir from famous narrators"}
+{"phrase": "لايعرف له غير هذا الحديث", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "only this one hadith is known for him; no quality grade"}
+{"phrase": "إنه كان يذهب مذهب أهل العلم", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "he followed the way of the people of knowledge; no transmission grade"}
+{"phrase": "لو أتيت مسددا فحدثته في بيته لكان يستأهل", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "idiom of high worth: Musaddad would deserve to be visited at home for his hadith"}
+{"phrase": "كأنها الدنانير", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "his hadiths are like dinars — sound-currency idiom"}
+{"phrase": "كنا نسمي مسعرا المصحف", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "we called Mis'ar 'the Mushaf' for his precision"}
+{"phrase": "كان مسعر عندنا من معادن الصدق", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "Mis'ar was among our mines of truthfulness"}
+{"phrase": "لضعفه", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "fragment: 'because of his weakness'"}
+{"phrase": "ليس عندي بالقوي", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "not strong with me"}
+{"phrase": "كان ممن يقلب الأسانيد ويروي عن الثقات ما ليس عندهم", "hon_tier": 1, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "Ibn Hibban: inverts isnads and narrates from the thiqat what they do not have"}
+{"phrase": "في حديثه شيء", "hon_tier": null, "mem_tier": 2, "scope_note": "GLOBAL", "override_check": false, "note": "there is something amiss in his hadith — mild reservation"}
+{"phrase": "مصعب الزبيري مستثبت", "hon_tier": null, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "Mus'ab al-Zubayri is a careful verifier (mustathbit)"}
+{"phrase": "حدثني ذاك الرجل الصالح", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "'that righteous man narrated to me'"}
+{"phrase": "ياقوتة العلماء", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "epithet: the ruby of the scholars"}
+{"phrase": "امتحنوا أهل الموصل بالمعافى بن عمران", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "the people of Mosul were tested by al-Mu'afa — he was their touchstone"}
+{"phrase": "ليس برضى", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "he is not approved (laysa bi-rida)"}
+{"phrase": "لم يكن يدري أي شيء الحديث", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "he did not know what hadith is — incompetence"}
+{"phrase": "متقاربين", "hon_tier": null, "mem_tier": null, "scope_note": "COMPARATIVE", "override_check": false, "note": "the two are close (mutual comparison)"}
+{"phrase": "صحح روايته", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "he authenticated his narration"}
+{"phrase": "أثبت أصحاب مالك وأوثقهم معن بن عيسى", "hon_tier": 2, "mem_tier": 4, "scope_note": "PAIR_EDGE", "override_check": false, "note": "the most precise and most reliable of Malik's students is Ma'n ibn Isa"}
+{"phrase": "ما رأيت قرشيا أفضل منه ولا أشد تواضعا", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "virtue praise: no Qurashi better or more humble"}
+{"phrase": "رجل صدق", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "a man of truthfulness (rajul sidq)"}
+{"phrase": "بحمل الإمامة وموضع الأمانة يقبلون قوله ويعملون بخبره", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "bearer of the imamate and seat of trust; his word accepted, his reports acted on"}
+{"phrase": "هؤلاء الاعدين الذين لا شك فيهم", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "among the counted ones about whom there is no doubt"}
+{"phrase": "إذا جاء التحصيل جئنا بمنصور بن المعتمر", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "when verification (tahsil) is wanted, we bring Mansur ibn al-Mu'tamir"}
+{"phrase": "هذا الشرف على الكراسي", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "FRAGMENT"}
+{"phrase": "كان رجلا صالحا لا يفهم الحديث، وكان كثر الخطأ", "hon_tier": 2, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "righteous but did not understand hadith and made many errors"}
+{"phrase": "فكان يأتي بالشئ توهما فبطل الاحتجاج بأخباره", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "he brought things by delusion (tawahhum), voiding probative use — error-based"}
+{"phrase": "تسأل عنه وهو يروي عن مكحول", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "rhetorical: 'you ask about him, when he narrates from Makhul?' — direction ambiguous"}
+{"phrase": "يأتي عن الثقات بالمعضلات لا تحل الرواية عنه إلا على سبيل الاعتبار", "hon_tier": 1, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "Ibn Hibban: brings intractable problems (mu'dalat) from the thiqat"}
+{"phrase": "في حديثه اضطراب", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "disturbance (idtirab) in his hadith"}
+{"phrase": "من لم يكتب عن أبي سلمة كتب عن رجل عنه", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "about Abu Salama's centrality as a source; no grade of the man"}
+{"phrase": "كتاب موسى بن عقبة، عن الزهري من أصح هذه الكتب", "hon_tier": null, "mem_tier": 4, "scope_note": "PAIR_EDGE", "override_check": false, "note": "Musa ibn Uqba's book from al-Zuhri is among the soundest of these books"}
+{"phrase": "حديثه مناكير", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": true, "note": "al-Bukhari: his hadith has manakir — Bukhari's munkar idiom approaches abandonment"}
+{"phrase": "من أهل الصدق", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "among the people of truthfulness"}
+{"phrase": "هو مثلهم", "hon_tier": null, "mem_tier": null, "scope_note": "COMPARATIVE", "override_check": false, "note": "he is like them — bare comparison"}
+{"phrase": "لم يكن من أهل الكذب", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "defense: he was not of the people of lying"}
+{"phrase": "لا أعلم إلا خيرا", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "I know only good of him"}
+{"phrase": "جليل", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "bare epithet of standing (jalil); no technical grade"}
+{"phrase": "أنكر الأئمة حديثه لسوء مذهبه", "hon_tier": null, "mem_tier": null, "scope_note": "DOCTRINAL", "override_check": false, "note": "the imams rejected his hadith for his bad doctrine — rejection attributed to doctrine"}
+{"phrase": "أحاديث مناكير لا يتابع منها على شئ", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "manakir hadiths, none of them corroborated"}
+{"phrase": "درة بين مروين ضائعة", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "idiom: a pearl lost between the two Marws — unrecognized excellence"}
+{"phrase": "كان أبو حنيفة عندنا من أهل الصدق، ولم يتهم بالكذب", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "Abu Hanifa was among our people of truthfulness and was not accused of lying"}
+{"phrase": "ضعيف، كثير الغلط", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "weak, many mistakes"}
+{"phrase": "أحاديثه مقلوبة", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "his hadiths are inverted (maqluba)"}
+{"phrase": "يروي عن الثقات الموضوعات توهما، لا يجوز الاحتجاج به", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "narrates fabrications from the thiqat by error (tawahhuman) — integrity expressly not impugned"}
+{"phrase": "ليس بن بأس", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "scribal form of laysa bihi ba's (no harm in him)"}
+{"phrase": "يروي عن الثقات ما ليس من أحاديثهم، لا يحل كتب حديثه إلاعلى التعجب", "hon_tier": 1, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "narrates from the thiqat what is not their hadith; his hadith written only in wonder"}
+{"phrase": "لم يكن هشام بن سعد بالحافظ", "hon_tier": null, "mem_tier": 2, "scope_note": "GLOBAL", "override_check": false, "note": "Hisham ibn Sa'd did not reach the rank of hafiz"}
+{"phrase": "ليس هو محكم الحديث", "hon_tier": null, "mem_tier": 2, "scope_note": "GLOBAL", "override_check": false, "note": "his hadith is not firmly precise (laysa bi-muhkam)"}
+{"phrase": "كلاهما، ولم يفضل", "hon_tier": null, "mem_tier": null, "scope_note": "COMPARATIVE", "override_check": false, "note": "both of them — and he did not prefer one"}
+{"phrase": "أخوين ثقتين", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "dual verdict: two brothers, both thiqa"}
+{"phrase": "كان قد تغير قبل موته", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "he had changed before his death — late-life ikhtilat"}
+{"phrase": "ما أشبه حديثه بحديثهما", "hon_tier": null, "mem_tier": null, "scope_note": "COMPARATIVE", "override_check": false, "note": "how similar his hadith is to theirs — bare comparison"}
+{"phrase": "إذا حدث أبو عوانة من كتابه فهو أثبت", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "conditional: when Abu Awana narrates from his book he is most precise"}
+{"phrase": "ذكره ابن حيان في كتاب الثقات", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": true, "note": "Ibn Hibban listed him in Kitab al-Thiqat — a lenient critic; listing-positive, not a full thiqa verdict"}
+{"phrase": "لا بأس بحديثه", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "no harm in his hadith"}
+{"phrase": "ذلك الدجال", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "'that Dajjal' — fabricator epithet"}
+{"phrase": "أخي يحيى يكذب", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "my brother Yahya lies"}
+{"phrase": "يرميه بالكذب", "hon_tier": 1, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "he accuses him of lying (ramy bi-l-kadhib) — accusation reported"}
+{"phrase": "يذكره بالذم", "hon_tier": null, "mem_tier": 2, "scope_note": "GLOBAL", "override_check": false, "note": "he mentions him with blame — unspecified jarh (mubham)"}
+{"phrase": "لا ينبغي لأهل العلم أن يشغلوا أنفسهم بحديث هؤلاء", "hon_tier": 1, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "the people of knowledge should not occupy themselves with these men's hadith — dismissal"}
+{"phrase": "كان كثير الحديث صالحه", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "he had much hadith and was righteous/sound"}
+{"phrase": "أثبت الناس", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "the most precise of people (athbat al-nas)"}
+{"phrase": "ما كان أضبطه وأشد تفقده", "hon_tier": null, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "how precise he was and how thorough his checking"}
+{"phrase": "يحيى بن سليم كذا وكذا", "hon_tier": null, "mem_tier": 2, "scope_note": "GLOBAL", "override_check": false, "note": "Ahmad's evasive idiom 'kadha wa-kadha' — vague disparagement of Yahya ibn Sulaym"}
+{"phrase": "لم يكن به بأس", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "there was no harm in him"}
+{"phrase": "ينفرد بأشياء ليس لها أصول من حديث رسول الله ﷺ، لا يرتاب الممعن في الصناعة أنها معمولة", "hon_tier": 0, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "sole narrator of baseless items that experts do not doubt are fabricated (ma'mula)"}
+{"phrase": "كان يذكر بالتدليس", "hon_tier": null, "mem_tier": 2, "scope_note": "GLOBAL", "override_check": false, "note": "he was mentioned with tadlis"}
+{"phrase": "مرسلات يحيى بن أبي كثير شبه الريح", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "Yahya ibn Abi Kathir's mursal reports specifically are 'like wind' — mode-specific"}
+{"phrase": "فيه ضعف شديد", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "severe weakness in him"}
+{"phrase": "أحاديثه منكرة", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "his hadiths are munkar"}
+{"phrase": "لم يكن يحيى بن سعيد يرضاه", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "reported: Yahya ibn Sa'id did not approve of him"}
+{"phrase": "كان من ثقات الناس", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "he was among the reliable people (thiqat al-nas)"}
+{"phrase": "كان من الثقات", "hon_tier": 2, "mem_tier": 4, "scope_note": "GLOBAL", "override_check": false, "note": "he was among the thiqat"}
+{"phrase": "ليس بثبت، لم يكن يبالي أي شيء حدث، كان يتوهم الحديث", "hon_tier": null, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "not precise, cared not what he narrated, imagined hadith (yatawahham)"}
+{"phrase": "حدث عن الثوري بعجائب", "hon_tier": null, "mem_tier": 1, "scope_note": "PAIR_EDGE", "override_check": false, "note": "narrated oddities ('aja'ib) from al-Thawri"}
+{"phrase": "ليست من أحاديث سفيان", "hon_tier": 1, "mem_tier": null, "scope_note": "PAIR_EDGE", "override_check": false, "note": "Waki' denies the material is Sufyan's hadith — false attribution on that edge"}
+{"phrase": "حديثه حسن", "hon_tier": null, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "his hadith is hasan"}
+{"phrase": "كان يزيد بن أبي زياد رفاعا", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "Yazid ibn Abi Ziyad was a rafa' — he raised (mawquf) reports"}
+{"phrase": "سمعتهم يضعفون حديثه", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "reported: I heard them weakening his hadith"}
+{"phrase": "فأثنى عليه", "hon_tier": 2, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "reported praise by Ahmad, wording unspecified"}
+{"phrase": "ليس حديثه بذاك", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "his hadith is not that (much) — laysa bi-dhak"}
+{"phrase": "ليس هو ممن يعتمد عليه، هو صالح وسط", "hon_tier": 2, "mem_tier": 2, "scope_note": "GLOBAL", "override_check": false, "note": "not one to be relied on; he is righteous, middling"}
+{"phrase": "رجل مجهول", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "an unknown man (majhul) — no quality verdict"}
+{"phrase": "ما سمعت إلا خيرا", "hon_tier": 2, "mem_tier": 3, "scope_note": "GLOBAL", "override_check": false, "note": "I heard only good"}
+{"phrase": "أما في الحديث فلا أعلمه", "hon_tier": null, "mem_tier": null, "scope_note": "GLOBAL", "override_check": false, "note": "'as for hadith, I do not know him' — no knowledge, no grade"}
+{"phrase": "ما تعجبنا الرواية عن يونس بن خباب", "hon_tier": null, "mem_tier": 1, "scope_note": "GLOBAL", "override_check": false, "note": "narration from Yunus ibn Khabbab does not please us"}
+{"phrase": "لا شئ", "hon_tier": 1, "mem_tier": 0, "scope_note": "GLOBAL", "override_check": false, "note": "terse form of Ibn Ma'in's laysa bi-shay' — he is nothing"}
+{"phrase": "وقد رأيت أحاديث شعبة عنه مستقيمة", "hon_tier": null, "mem_tier": 3, "scope_note": "PAIR_EDGE", "override_check": false, "note": "I saw what Shu'ba narrated from him as straight/sound"}

@@ -1,0 +1,14 @@
+{"case": 3971, "hub_name": "قتادة", "erring_name": "ابن أبي عروبة", "correct_names": ["شعبة", "همام", "حماد بن الجعد"], "verdict_quote": "وقول شعبة ومن تابعه أشبه"}
+{"case": 3974, "hub_name": "يزيد بن أبي زياد", "erring_name": "جرير بن عبد الحميد", "correct_names": ["إسماعيل بن زكريا"], "verdict_quote": "وخالفه جرير بن عبد الحميد فرواه عن يزيد، عن قيس بن الأحنف، عن أسماء، لم يذكر فيه القاسم، والأول أصح"}
+{"case": 3978, "none": true, "why": "accepted (mursal) side transmitters unnamed (غيرهما)"}
+{"case": 3980, "none": true, "why": "no adjudication verdict (only قيل variants)"}
+{"case": 3984, "none": true, "why": "multiple threads; the only verdict (المرسل أصح) attaches to a sub-line, main dispute unruled"}
+{"case": 3991, "none": true, "why": "wasl/mursal resolved only generally (المرسل أصح); al-Thawri transmitted both ways by his own students, no single erring narrator singled out"}
+{"case": 4000, "hub_name": "عبد الله بن محمد بن عقيل", "erring_name": "أبو أيوب الإفريقي عبد الله بن علي", "correct_names": ["عبيد الله بن عمرو", "شريك", "ابن جريج", "عمرو بن ثابت", "زهير بن محمد", "إبراهيم بن أبي يحيى"], "verdict_quote": "فرواه أبو أيوب الإفريقي عبد الله بن علي، عن عبد الله بن محمد بن عقيل، عن جابر، ووهم فيه"}
+{"case": 4001, "none": true, "why": "accepted side of the Ibn Uyayna sub-dispute unnamed (أصحاب ابن عيينة); main Zuhri route has no rejected named narrator"}
+{"case": 4003, "hub_name": "هشام بن عروة", "erring_name": "ابن الهاد", "correct_names": ["أبو معاوية الضرير", "القاسم بن معن", "جعفر بن عون"], "verdict_quote": "والصحيح قول من قال: عن هشام، عن أبيه، عن أم هانئ"}
+{"case": 4010, "hub_name": "ابن سيرين", "erring_name": "إسماعيل بن مسلم", "correct_names": ["أشعث بن سوار", "منصور بن زاذان", "هشام بن حسان"], "verdict_quote": "وكذلك رواه منصور بن زاذان، وهشام بن حسان، عن ابن سيرين، عن أم عطية، وهو الصحيح"}
+{"case": 4014, "hub_name": "أبو موسى محمد بن المثنى", "erring_name": "أبو علي محمد بن سليمان المالكي", "correct_names": ["ابن مبشر"], "verdict_quote": "وخالفه في الموضعين، والأول أصح"}
+{"case": 4030, "none": true, "why": "accepted side's route as written belongs to a different isnad (Yahya/Umra/Aisha); text appears mixed, no clean adjudication for this case"}
+{"case": 4042, "hub_name": "الثوري", "erring_name": "الفضل بن موسى", "correct_names": ["وكيع"], "verdict_quote": "وخالفه وكيع فرواه عن الثوري كذلك، ولم يقل على عهد رسول الله ﷺ، وقال: فأمرت أن تعتد بحيضة، وهو الصحيح"}
+{"case": 4046, "hub_name": "بديل بن ميسرة", "erring_name": "هشام الدستوائي", "correct_names": ["حماد بن زيد"], "verdict_quote": "فرواه: عن بديل، عن المغيرة بن حكيم، عن صفية، عن أم ولد شيبة.\nوقول حماد أشبه"}

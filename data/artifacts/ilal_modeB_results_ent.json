@@ -1,0 +1,2361 @@
+{
+ "summary": {
+  "scored": 88,
+  "correct_side": 55,
+  "form_only": 5,
+  "unbound": 8,
+  "no_rivals_bound": 8,
+  "cov_cases": [
+   {
+    "case": 15,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 17,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 32,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 41,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 48,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 50,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 76,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 140,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 177,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 179,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 189,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 191,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 218,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 271,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 294,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 297,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 299,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 332,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 334,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 348,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 381,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 385,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 426,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 427,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 463,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 468,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 485,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 486,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 489,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 492,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 504,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 506,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 511,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 514,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 523,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 524,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 525,
+    "pi_scoped": true,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 529,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 540,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 549,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 555,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 558,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 601,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 614,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 619,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 626,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 677,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 679,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 685,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 686,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 698,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 709,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 824,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 843,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 791,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 793,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 747,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 944,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 876,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1118,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 968,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1205,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 1324,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1366,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 1479,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 1448,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1445,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1506,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1375,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1720,
+    "pi_scoped": true,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1586,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1595,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 1569,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1725,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1938,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 1950,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1833,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 1931,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1799,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 1758,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 2026,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 2085,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 2067,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 2578,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 2195,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 2583,
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   {
+    "case": 2287,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   {
+    "case": 2509,
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   }
+  ],
+  "consensus_cases": 16
+ },
+ "details": [
+  {
+   "case": 15,
+   "hub": "ابن عباس",
+   "hub_id": 8941,
+   "chall_id": 3697,
+   "rival_ids": [
+    8941
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "موسى بن سلمة"
+   ],
+   "S_chall": 1.55,
+   "W_peers": 7.638,
+   "correct": true
+  },
+  {
+   "case": 17,
+   "hub": "عمرو بن مرة",
+   "hub_id": 4158,
+   "chall_id": 4158,
+   "rival_ids": [
+    211
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "شعبة"
+   ],
+   "S_chall": 2.461,
+   "W_peers": 2.184,
+   "correct": false
+  },
+  {
+   "case": 32,
+   "hub": "الأعمش",
+   "hub_id": 5652,
+   "chall_id": 8885,
+   "rival_ids": [
+    1814
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سعد بن عبيدة"
+   ],
+   "S_chall": 3.399,
+   "W_peers": 0.463,
+   "correct": false
+  },
+  {
+   "case": 41,
+   "hub": "قتادة",
+   "hub_id": 2394,
+   "chall_id": 133,
+   "rival_ids": [
+    3662
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "صفية بنت شيبة"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 1.62,
+   "correct": false
+  },
+  {
+   "case": 48,
+   "hub": "عطاء بن السائب",
+   "hub_id": 1938,
+   "chall_id": 153,
+   "rival_ids": [
+    3821
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "ابن إسحاق"
+   ],
+   "S_chall": 1.362,
+   "W_peers": 1.555,
+   "correct": false
+  },
+  {
+   "case": 50,
+   "hub": "عراك بن مالك",
+   "hub_id": 3793,
+   "chall_id": 1330,
+   "rival_ids": [
+    1764
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "جعفر بن ربيعة"
+   ],
+   "S_chall": 0.906,
+   "W_peers": 1.953,
+   "correct": true
+  },
+  {
+   "case": 76,
+   "hub": "مكحول",
+   "hub_id": 4924,
+   "chall_id": 673,
+   "rival_ids": [
+    842
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "الحارث بن معاوية",
+    "أبو جندل"
+   ],
+   "S_chall": 0.446,
+   "W_peers": 1.914,
+   "correct": true
+  },
+  {
+   "case": 140,
+   "hub": "الزهري",
+   "hub_id": 199,
+   "chall_id": 9677,
+   "rival_ids": [
+    2094
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "عبيد بن السباق"
+   ],
+   "S_chall": 1.613,
+   "W_peers": 7.582,
+   "correct": true
+  },
+  {
+   "case": 177,
+   "hub": "منصور",
+   "hub_id": 9545,
+   "chall_id": 9199,
+   "rival_ids": [
+    3691
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سعد بن عبيدة"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 1.971,
+   "correct": true
+  },
+  {
+   "case": 179,
+   "hub": "أبي سلمة",
+   "hub_id": 4081,
+   "chall_id": 3823,
+   "rival_ids": [
+    4798
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "جعفر ابن عمرو بن أمية"
+   ],
+   "S_chall": 2.941,
+   "W_peers": 2.463,
+   "correct": false
+  },
+  {
+   "case": 189,
+   "hub": "سعيد المقبري",
+   "hub_id": 8819,
+   "chall_id": 5615,
+   "rival_ids": [
+    1828
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "عبد الله بن رافع"
+   ],
+   "S_chall": 1.979,
+   "W_peers": 2.15,
+   "correct": true
+  },
+  {
+   "case": 191,
+   "hub": "الزهري",
+   "hub_id": 199,
+   "chall_id": 238,
+   "rival_ids": [
+    216
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "معمر"
+   ],
+   "S_chall": 1.663,
+   "W_peers": 1.91,
+   "correct": true
+  },
+  {
+   "case": 218,
+   "hub": "يحيى بن أبي كثير",
+   "hub_id": 3164,
+   "chall_id": 9440,
+   "rival_ids": [
+    8769
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "معاوية بن سلام"
+   ],
+   "S_chall": 2.806,
+   "W_peers": 3.214,
+   "correct": true
+  },
+  {
+   "case": 271,
+   "hub": "هلال بن يساف",
+   "hub_id": 6068,
+   "chall_id": 8902,
+   "rival_ids": [
+    3823
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "عمرو بن مرة"
+   ],
+   "S_chall": 3.39,
+   "W_peers": 8.014,
+   "correct": true
+  },
+  {
+   "case": 294,
+   "hub": "الأعمش",
+   "hub_id": 5652,
+   "chall_id": 176,
+   "rival_ids": [
+    6544
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "أبو الأحوص"
+   ],
+   "S_chall": 1.362,
+   "W_peers": 6.02,
+   "correct": true
+  },
+  {
+   "case": 297,
+   "hub": "قتادة",
+   "hub_id": 2394,
+   "chall_id": 170,
+   "rival_ids": [
+    60
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سعيد بن أبي عروبة"
+   ],
+   "S_chall": 2.151,
+   "W_peers": 7.187,
+   "correct": true
+  },
+  {
+   "case": 299,
+   "hub": "أبي إسحاق",
+   "hub_id": 286,
+   "chall_id": 211,
+   "rival_ids": [
+    659
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سفيان"
+   ],
+   "S_chall": 1.714,
+   "W_peers": 1.144,
+   "correct": false
+  },
+  {
+   "case": 332,
+   "hub": "القاسم بن عبد الرحمن",
+   "hub_id": 4543,
+   "chall_id": 2428,
+   "rival_ids": [
+    157
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "المسعودي"
+   ],
+   "S_chall": 1.618,
+   "W_peers": 1.62,
+   "correct": false
+  },
+  {
+   "case": 334,
+   "hub": "حماد بن سلمة",
+   "hub_id": 1373,
+   "chall_id": 156,
+   "rival_ids": [
+    6870
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "أبو سلمة"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 3.061,
+   "correct": true
+  },
+  {
+   "case": 348,
+   "hub": "زيد بن أسلم",
+   "hub_id": 1916,
+   "chall_id": 3831,
+   "rival_ids": [
+    132
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "عبد الرحمن بن أبي سعيد"
+   ],
+   "S_chall": 0.819,
+   "W_peers": 1.808,
+   "correct": true
+  },
+  {
+   "case": 381,
+   "hub": "زبيد",
+   "hub_id": 2811,
+   "chall_id": 2238,
+   "rival_ids": [
+    746
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "الثوري"
+   ],
+   "S_chall": 1.97,
+   "W_peers": 3.085,
+   "correct": true
+  },
+  {
+   "case": 385,
+   "hub": "هرير",
+   "hub_id": 3636,
+   "chall_id": 4762,
+   "rival_ids": [
+    175
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "إبراهيم بن سليمان المؤدب"
+   ],
+   "S_chall": 2.274,
+   "W_peers": 1.164,
+   "correct": false
+  },
+  {
+   "case": 426,
+   "hub": "الحسن",
+   "hub_id": 133,
+   "chall_id": 2394,
+   "rival_ids": [
+    305
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "أنس بن حكيم"
+   ],
+   "S_chall": 1.541,
+   "W_peers": 1.143,
+   "correct": false
+  },
+  {
+   "case": 427,
+   "hub": "حبيب بن الشهيد",
+   "hub_id": 1023,
+   "chall_id": 2497,
+   "rival_ids": [
+    1046
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "حماد بن سلمة"
+   ],
+   "S_chall": 2.755,
+   "W_peers": 2.272,
+   "correct": false
+  },
+  {
+   "case": 463,
+   "hub": "الزهري",
+   "hub_id": 9569,
+   "chall_id": 2470,
+   "rival_ids": [
+    6533,
+    2780
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "يونس بن يزيد",
+    "جماعة"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 10.145,
+   "correct": true
+  },
+  {
+   "case": 468,
+   "hub": "ابن أبي ذئب",
+   "hub_id": 734,
+   "chall_id": 2166,
+   "rival_ids": [
+    8992,
+    734,
+    6161,
+    46
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "الليث بن سعد",
+    "ابن أبي فديك",
+    "الوليد بن مسلم",
+    "عبد العزيز بن محمد"
+   ],
+   "S_chall": 1.685,
+   "W_peers": 8.766,
+   "correct": true
+  },
+  {
+   "case": 485,
+   "hub": "محمد بن إبراهيم",
+   "hub_id": 136,
+   "chall_id": 3164,
+   "rival_ids": [
+    2951
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "يحنس"
+   ],
+   "S_chall": 1.439,
+   "W_peers": 2.117,
+   "correct": true
+  },
+  {
+   "case": 486,
+   "hub": "حميد بن عبد الرحمن",
+   "hub_id": 9390,
+   "chall_id": 9440,
+   "rival_ids": [
+    3095
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "عبيدالله بن عبد الله بن عمر"
+   ],
+   "S_chall": 3.056,
+   "W_peers": 0.982,
+   "correct": false
+  },
+  {
+   "case": 489,
+   "hub": "إسماعيل بن محمد بن سعد",
+   "hub_id": 251,
+   "chall_id": 9334,
+   "rival_ids": [
+    5344
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "عمه"
+   ],
+   "S_chall": 2.391,
+   "W_peers": 1.62,
+   "correct": false
+  },
+  {
+   "case": 492,
+   "hub": "محمد بن عمرو",
+   "hub_id": 131,
+   "chall_id": 2577,
+   "rival_ids": [
+    35
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "إبراهيم بن عبد الله بن حنين"
+   ],
+   "S_chall": 1.167,
+   "W_peers": 1.826,
+   "correct": true
+  },
+  {
+   "case": 504,
+   "hub": "عطاء",
+   "hub_id": 751,
+   "chall_id": 4906,
+   "rival_ids": [
+    1814
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سعد بن سعيد"
+   ],
+   "S_chall": 1.199,
+   "W_peers": 0.463,
+   "correct": false
+  },
+  {
+   "case": 506,
+   "hub": "يزيد بن أبي حبيب",
+   "hub_id": 9085,
+   "chall_id": 25,
+   "rival_ids": [
+    1473
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "حيوة",
+    "ابن لهيعة"
+   ],
+   "S_chall": 1.581,
+   "W_peers": 1.62,
+   "correct": false
+  },
+  {
+   "case": 511,
+   "hub": "عبد الرحمن بن شماسة",
+   "hub_id": 3317,
+   "chall_id": 132,
+   "rival_ids": [
+    4569
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "عقبة ابن عامر"
+   ],
+   "S_chall": 1.629,
+   "W_peers": 6.438,
+   "correct": true
+  },
+  {
+   "case": 514,
+   "hub": "مالك بن دينار",
+   "hub_id": 5297,
+   "chall_id": 990,
+   "rival_ids": [
+    158
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "سالم"
+   ],
+   "S_chall": 0.156,
+   "W_peers": 1.989,
+   "correct": true
+  },
+  {
+   "case": 523,
+   "hub": "بسر بن سعيد",
+   "hub_id": 7378,
+   "chall_id": 9280,
+   "rival_ids": [
+    7540
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "زينب الثقفية"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 1.62,
+   "correct": false
+  },
+  {
+   "case": 524,
+   "hub": "إسماعيل بن أبي حبيبة",
+   "hub_id": 173,
+   "chall_id": 3494,
+   "rival_ids": [
+    385
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "الفروي"
+   ],
+   "S_chall": 1.75,
+   "W_peers": 1.434,
+   "correct": false
+  },
+  {
+   "case": 525,
+   "hub": "عمرو بن دينار",
+   "hub_id": 3823,
+   "chall_id": 336,
+   "rival_ids": [
+    211,
+    331,
+    131,
+    4081,
+    1552
+   ],
+   "sig": {
+    "pi_scoped": true,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "شعبة",
+    "حماد بن زيد",
+    "محمد بن مسلم",
+    "حماد بن سلمة",
+    "سفيان بن عيينة"
+   ],
+   "S_chall": 2.192,
+   "W_peers": 7.84,
+   "correct": true
+  },
+  {
+   "case": 529,
+   "hub": "عاصم بن أبي النجود",
+   "hub_id": 60,
+   "chall_id": 221,
+   "rival_ids": [
+    1373,
+    221,
+    734
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "حماد بن سلمة",
+    "زيد بن أبي أنيسة",
+    "أبو بكر بن عياش"
+   ],
+   "S_chall": 1.65,
+   "W_peers": 13.042,
+   "correct": true
+  },
+  {
+   "case": 540,
+   "hub": "حبيب",
+   "hub_id": 9530,
+   "chall_id": 9219,
+   "rival_ids": [
+    221
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "أبي موسى الحذاء"
+   ],
+   "S_chall": 1.55,
+   "W_peers": 1.62,
+   "correct": false
+  },
+  {
+   "case": 549,
+   "hub": "شعبة",
+   "hub_id": 211,
+   "chall_id": 8911,
+   "rival_ids": [
+    132,
+    3644
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "أبو الوليد",
+    "آدم العسقلاني"
+   ],
+   "S_chall": 2.295,
+   "W_peers": 3.423,
+   "correct": true
+  },
+  {
+   "case": 555,
+   "hub": "يحيى بن عباد",
+   "hub_id": 282,
+   "chall_id": 4475,
+   "rival_ids": [
+    140
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "منصور"
+   ],
+   "S_chall": 2.308,
+   "W_peers": 2.034,
+   "correct": false
+  },
+  {
+   "case": 558,
+   "hub": "سالم بن أبي الجعد",
+   "hub_id": 8985,
+   "chall_id": 9545,
+   "rival_ids": [
+    2410
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "شرحبيل بن السمط"
+   ],
+   "S_chall": 4.0,
+   "W_peers": 2.554,
+   "correct": false
+  },
+  {
+   "case": 601,
+   "hub": "يحيى بن الحارث",
+   "hub_id": 4255,
+   "chall_id": 2348,
+   "rival_ids": [
+    4105
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "عمر بن عبد الواحد"
+   ],
+   "S_chall": 1.07,
+   "W_peers": 2.4,
+   "correct": true
+  },
+  {
+   "case": 614,
+   "hub": "محمد بن المنكدر",
+   "hub_id": 1870,
+   "chall_id": 1870,
+   "rival_ids": [
+    9222
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سعيد بن سلمة بن أبي الحسام"
+   ],
+   "S_chall": 1.098,
+   "W_peers": 1.168,
+   "correct": false
+  },
+  {
+   "case": 619,
+   "hub": "عبد الله بن عيسى",
+   "hub_id": 4090,
+   "chall_id": 4090,
+   "rival_ids": [
+    746
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سفيان الثوري"
+   ],
+   "S_chall": 1.75,
+   "W_peers": 3.085,
+   "correct": true
+  },
+  {
+   "case": 626,
+   "hub": "الأعمش",
+   "hub_id": 5652,
+   "chall_id": 3497,
+   "rival_ids": [
+    6180
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "جرير بن حازم"
+   ],
+   "S_chall": 1.876,
+   "W_peers": 1.897,
+   "correct": false
+  },
+  {
+   "case": 677,
+   "hub": "الحكم بن عتيبة",
+   "hub_id": 1333,
+   "chall_id": 2152,
+   "rival_ids": [
+    211
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "شعبة"
+   ],
+   "S_chall": 1.128,
+   "W_peers": 1.88,
+   "correct": true
+  },
+  {
+   "case": 679,
+   "hub": "مطرف بن عبد الله بن الشخير",
+   "hub_id": 3104,
+   "chall_id": 3540,
+   "rival_ids": [
+    2394
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "قتادة"
+   ],
+   "S_chall": 0.223,
+   "W_peers": 2.032,
+   "correct": true
+  },
+  {
+   "case": 685,
+   "hub": "قتادة",
+   "hub_id": 9069,
+   "chall_id": 170,
+   "rival_ids": [
+    2250,
+    216
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سعيد بن أبي عروبة",
+    "معمر"
+   ],
+   "S_chall": 2.151,
+   "W_peers": 3.905,
+   "correct": true
+  },
+  {
+   "case": 686,
+   "hub": "سعيد الجريري",
+   "hub_id": 5791,
+   "chall_id": 1362,
+   "rival_ids": [
+    3123,
+    1373
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "عبد الوارث",
+    "حماد بن سلمة"
+   ],
+   "S_chall": 1.897,
+   "W_peers": 5.737,
+   "correct": true
+  },
+  {
+   "case": 698,
+   "hub": "زيد بن أسلم",
+   "hub_id": 3298,
+   "chall_id": 69,
+   "rival_ids": [
+    746
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سفيان الثوري"
+   ],
+   "S_chall": 1.528,
+   "W_peers": 3.085,
+   "correct": true
+  },
+  {
+   "case": 709,
+   "hub": "عاصم بن أبي النجود",
+   "hub_id": 132,
+   "chall_id": 136,
+   "rival_ids": [
+    1685
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "شيبان"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 3.711,
+   "correct": true
+  },
+  {
+   "case": 824,
+   "hub": "الأوزاعي",
+   "hub_id": 5931,
+   "chall_id": 671,
+   "rival_ids": [
+    725
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "الوليد بن مسلم"
+   ],
+   "S_chall": 3.272,
+   "W_peers": 2.58,
+   "correct": false
+  },
+  {
+   "case": 843,
+   "hub": "الأعمش",
+   "hub_id": 5652,
+   "chall_id": 8873,
+   "rival_ids": [
+    746
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سفيان الثوري",
+    "أصحاب الأعمش"
+   ],
+   "S_chall": 1.658,
+   "W_peers": 3.421,
+   "correct": true
+  },
+  {
+   "case": 791,
+   "hub": "قتادة",
+   "hub_id": 2394,
+   "chall_id": 60,
+   "rival_ids": [
+    6022
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "الدستوائي"
+   ],
+   "S_chall": 1.936,
+   "W_peers": 4.087,
+   "correct": true
+  },
+  {
+   "case": 793,
+   "hub": "سليمان بن المغيرة",
+   "hub_id": 4510,
+   "chall_id": 125,
+   "rival_ids": [
+    2081
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سعيد بن سليمان"
+   ],
+   "S_chall": 1.541,
+   "W_peers": 1.978,
+   "correct": true
+  },
+  {
+   "case": 747,
+   "hub": "قتادة",
+   "hub_id": 2394,
+   "chall_id": 310,
+   "rival_ids": [
+    734
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "ابن أبي عروبة"
+   ],
+   "S_chall": 2.024,
+   "W_peers": 2.205,
+   "correct": true
+  },
+  {
+   "case": 944,
+   "hub": "أبي إسحاق",
+   "hub_id": 6522,
+   "chall_id": 8985,
+   "rival_ids": [
+    407,
+    848
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "إسرائيل",
+    "زهير"
+   ],
+   "S_chall": 1.54,
+   "W_peers": 5.39,
+   "correct": true
+  },
+  {
+   "case": 876,
+   "hub": "أبي إسحاق",
+   "hub_id": 286,
+   "chall_id": 162,
+   "rival_ids": [
+    211
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "شعبة"
+   ],
+   "S_chall": 1.956,
+   "W_peers": 1.88,
+   "correct": false
+  },
+  {
+   "case": 1118,
+   "hub": "حماد",
+   "hub_id": 5902,
+   "chall_id": 8665,
+   "rival_ids": [
+    746
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "الثوري"
+   ],
+   "S_chall": 1.699,
+   "W_peers": 3.085,
+   "correct": true
+  },
+  {
+   "case": 968,
+   "hub": "الزهري",
+   "hub_id": 9059,
+   "chall_id": 9585,
+   "rival_ids": [
+    238
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "عقيل"
+   ],
+   "S_chall": -0.504,
+   "W_peers": 1.837,
+   "correct": true
+  },
+  {
+   "case": 1205,
+   "hub": "الزهري",
+   "hub_id": 199,
+   "chall_id": 130,
+   "rival_ids": [
+    238
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "عقيل"
+   ],
+   "S_chall": 0.841,
+   "W_peers": 1.837,
+   "correct": true
+  },
+  {
+   "case": 1324,
+   "hub": "محمد بن الزبير",
+   "hub_id": 5277,
+   "chall_id": 6180,
+   "rival_ids": [
+    357,
+    746,
+    6647,
+    3123
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "يحيى بن أبي كثير",
+    "الثوري",
+    "أبو بكر النهشلي",
+    "عبد الوارث"
+   ],
+   "S_chall": 1.734,
+   "W_peers": 13.619,
+   "correct": true
+  },
+  {
+   "case": 1366,
+   "hub": "إسماعيل بن أمية",
+   "hub_id": 431,
+   "chall_id": 4605,
+   "rival_ids": [
+    432
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "بشر بن مفضل"
+   ],
+   "S_chall": -0.711,
+   "W_peers": 1.742,
+   "correct": true
+  },
+  {
+   "case": 1479,
+   "hub": "زيد بن أسلم",
+   "hub_id": 1916,
+   "chall_id": 2992,
+   "rival_ids": [
+    3148
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "هشام بن سعد"
+   ],
+   "S_chall": 1.8,
+   "W_peers": 8.214,
+   "correct": true
+  },
+  {
+   "case": 1448,
+   "hub": "الزهري",
+   "hub_id": 9059,
+   "chall_id": 9585,
+   "rival_ids": [
+    290
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "يونس"
+   ],
+   "S_chall": -0.504,
+   "W_peers": 1.52,
+   "correct": true
+  },
+  {
+   "case": 1445,
+   "hub": "قتادة",
+   "hub_id": 9069,
+   "chall_id": 6041,
+   "rival_ids": [
+    211
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "شعبة"
+   ],
+   "S_chall": 2.673,
+   "W_peers": 2.184,
+   "correct": false
+  },
+  {
+   "case": 1506,
+   "hub": "ميمون بن مهران",
+   "hub_id": 3535,
+   "chall_id": 2394,
+   "rival_ids": [
+    407
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "سعيد بن أبي عروبة",
+    "أبو عوانة"
+   ],
+   "S_chall": 1.541,
+   "W_peers": 7.102,
+   "correct": true
+  },
+  {
+   "case": 1375,
+   "hub": "منصور",
+   "hub_id": 140,
+   "chall_id": 4496,
+   "rival_ids": [
+    1295
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "الثقات"
+   ],
+   "S_chall": 1.597,
+   "W_peers": 1.125,
+   "correct": false
+  },
+  {
+   "case": 1720,
+   "hub": "الزهري",
+   "hub_id": 9440,
+   "chall_id": 3874,
+   "rival_ids": [
+    290
+   ],
+   "sig": {
+    "pi_scoped": true,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "يونس"
+   ],
+   "S_chall": 5.197,
+   "W_peers": 1.52,
+   "correct": false
+  },
+  {
+   "case": 1586,
+   "hub": "الزهري",
+   "hub_id": 6506,
+   "chall_id": 45,
+   "rival_ids": [
+    253,
+    216,
+    253
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "إبراهيم بن سعد",
+    "معمر",
+    "يونس بن يزيد"
+   ],
+   "S_chall": 1.73,
+   "W_peers": 9.977,
+   "correct": true
+  },
+  {
+   "case": 1595,
+   "hub": "الحسن بن صالح",
+   "hub_id": 1148,
+   "chall_id": 1688,
+   "rival_ids": [
+    1854
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "أبو غسان"
+   ],
+   "S_chall": 1.55,
+   "W_peers": 0.697,
+   "correct": false
+  },
+  {
+   "case": 1569,
+   "hub": "أبي جعفر",
+   "hub_id": 261,
+   "chall_id": 365,
+   "rival_ids": [
+    4476
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "الفضل بن دكين"
+   ],
+   "S_chall": 2.074,
+   "W_peers": 1.747,
+   "correct": false
+  },
+  {
+   "case": 1725,
+   "hub": "حريز",
+   "hub_id": 725,
+   "chall_id": 132,
+   "rival_ids": [
+    725
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "بقية"
+   ],
+   "S_chall": 1.379,
+   "W_peers": 2.673,
+   "correct": true
+  },
+  {
+   "case": 1938,
+   "hub": "حماد بن زيد",
+   "hub_id": 5379,
+   "chall_id": 6790,
+   "rival_ids": [
+    1383
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "بعض الثقات من أصحاب حماد"
+   ],
+   "S_chall": 1.599,
+   "W_peers": 1.62,
+   "correct": false
+  },
+  {
+   "case": 1950,
+   "hub": "حماد بن سلمة",
+   "hub_id": 1046,
+   "chall_id": 8723,
+   "rival_ids": [
+    3358,
+    2780
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "موسى بن إسماعيل",
+    "جماعة من أصحاب حماد"
+   ],
+   "S_chall": 1.321,
+   "W_peers": 10.087,
+   "correct": true
+  },
+  {
+   "case": 1833,
+   "hub": "حماد بن سلمة",
+   "hub_id": 1373,
+   "chall_id": 5788,
+   "rival_ids": [
+    168
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "عفان"
+   ],
+   "S_chall": 3.275,
+   "W_peers": 1.995,
+   "correct": false
+  },
+  {
+   "case": 1931,
+   "hub": "أبي إسحاق",
+   "hub_id": 286,
+   "chall_id": 216,
+   "rival_ids": [
+    746,
+    211,
+    406,
+    2780
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "الثوري",
+    "شعبة",
+    "إسرائيل",
+    "جماعة"
+   ],
+   "S_chall": 1.4,
+   "W_peers": 14.828,
+   "correct": true
+  },
+  {
+   "case": 1799,
+   "hub": "الثوري",
+   "hub_id": 8882,
+   "chall_id": 245,
+   "rival_ids": [
+    9188,
+    383
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "عبد الصمد بن حسان",
+    "قبيصة"
+   ],
+   "S_chall": 0.75,
+   "W_peers": 3.241,
+   "correct": true
+  },
+  {
+   "case": 1758,
+   "hub": "ابن جريج",
+   "hub_id": 4906,
+   "chall_id": 1274,
+   "rival_ids": [
+    2145
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "ابن المبارك"
+   ],
+   "S_chall": 1.766,
+   "W_peers": 1.062,
+   "correct": false
+  },
+  {
+   "case": 2026,
+   "hub": "أبي إسحاق",
+   "hub_id": 6522,
+   "chall_id": 133,
+   "rival_ids": [
+    211,
+    407,
+    2780
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "شعبة",
+    "إسرائيل",
+    "جماعة"
+   ],
+   "S_chall": 1.65,
+   "W_peers": 12.3,
+   "correct": true
+  },
+  {
+   "case": 2085,
+   "hub": "عبد الله بن سعيد بن أبي هند",
+   "hub_id": 2889,
+   "chall_id": 6124,
+   "rival_ids": [
+    4145
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "ابن ضمرة"
+   ],
+   "S_chall": 0.765,
+   "W_peers": 1.62,
+   "correct": true
+  },
+  {
+   "case": 2067,
+   "hub": "القاسم بن مالك المزني",
+   "hub_id": 4547,
+   "chall_id": 3771,
+   "rival_ids": [
+    3609
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "فروة بن أبي المغراء",
+    "ابن فضيل"
+   ],
+   "S_chall": 1.883,
+   "W_peers": 1.953,
+   "correct": false
+  },
+  {
+   "case": 2578,
+   "hub": "الزهري",
+   "hub_id": 199,
+   "chall_id": 178,
+   "rival_ids": [
+    290
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "يونس"
+   ],
+   "S_chall": 1.071,
+   "W_peers": 1.52,
+   "correct": true
+  },
+  {
+   "case": 2195,
+   "hub": "ابن إسحاق",
+   "hub_id": 3821,
+   "chall_id": 4910,
+   "rival_ids": [
+    3582
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "عبدة بن سليمان"
+   ],
+   "S_chall": 1.811,
+   "W_peers": 1.401,
+   "correct": false
+  },
+  {
+   "case": 2583,
+   "hub": "عبد الله بن دينار",
+   "hub_id": 2842,
+   "chall_id": 4927,
+   "rival_ids": [
+    292
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": false,
+    "delta": false
+   },
+   "rivals": [
+    "ابن الهاد"
+   ],
+   "S_chall": 1.158,
+   "W_peers": 2.133,
+   "correct": true
+  },
+  {
+   "case": 2287,
+   "hub": "الزهري",
+   "hub_id": 199,
+   "chall_id": 3823,
+   "rival_ids": [
+    216
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "معمر"
+   ],
+   "S_chall": 2.941,
+   "W_peers": 7.026,
+   "correct": true
+  },
+  {
+   "case": 2509,
+   "hub": "عبد الملك بن أبي سليمان",
+   "hub_id": 9089,
+   "chall_id": 134,
+   "rival_ids": [
+    6863,
+    45
+   ],
+   "sig": {
+    "pi_scoped": false,
+    "pi_global": true,
+    "delta": false
+   },
+   "rivals": [
+    "زهير",
+    "أسباط بن محمد"
+   ],
+   "S_chall": 1.625,
+   "W_peers": 3.37,
+   "correct": true
+  }
+ ]
+}

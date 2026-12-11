@@ -1,0 +1,45 @@
+{"case": 3103, "hub_name": "الزهري", "erring_name": "معمر", "correct_names": ["محمد بن عمرو بن حلحلة", "شعيب بن أبي حمزة", "النعمان بن راشد"], "verdict_quote": "وحديث علي بن الحسين أشبه"}
+{"case": 3107, "none": true, "why": "Isra'il's dissenting route expressly possibly also محفوظ; no named narrator clearly ruled against"}
+{"case": 3108, "none": true, "why": "answer truncated in the primary block before any verdict"}
+{"case": 3111, "hub_name": "أبي بكر بن عياش", "erring_name": "العطاردي", "correct_names": ["أبو كريب"], "verdict_quote": "إلا العطاردي، فإنه جعل اللفظين عن النبي ﷺ"}
+{"case": 3119, "hub_name": "الأعمش", "erring_name": "محمد بن فضيل", "correct_names": ["زائدة", "عبثر بن القاسم"], "verdict_quote": "فرواه محمد بن فضيل، عن الأعمش، عن أبي صالح، عن أبي هريرة، ووهم فيه"}
+{"case": 3126, "hub_name": "عيسى بن يونس", "erring_name": "أبو خيثمة مصعب بن سعيد", "correct_names": ["داود بن عمرو"], "verdict_quote": "فرواه أبو خيثمة مصعب بن سعيد، عن عيسى بن يونس، عن عبيد الله العمري، عن ابن أبي مليكة، عن عائشة، ووهم فيه"}
+{"case": 3134, "hub_name": "خالد الحذاء", "erring_name": "هشيم", "correct_names": ["ابن المبارك", "عباد بن العوام"], "verdict_quote": "والقول قول من قال: عن زينب"}
+{"case": 3135, "none": true, "why": "primary block gives no verdict; appended material belongs to other cases"}
+{"case": 3137, "none": true, "why": "no clear adjudication against a named narrator in the branch dispute"}
+{"case": 3144, "none": true, "why": "routes do not form a clean single-hub branch dispute; rejected route diverges at a different level"}
+{"case": 3145, "hub_name": "جعفر بن محمد", "erring_name": "سليمان بن بلال", "correct_names": ["مالك بن أنس"], "verdict_quote": "وخالفه مالك بن أنس رواه عن جعفر، عن أبيه مرسلا، والمرسل أشبه"}
+{"case": 3151, "none": true, "why": "competing isnads do not share a clean hub branch; no verdict against a named narrator"}
+{"case": 3163, "hub_name": "شعبة", "erring_name": "عيسى بن واقد", "correct_names": ["غندر", "معاذ بن معاذ"], "verdict_quote": "وخالفهما غندر ومعاذ بن معاذ، وغيرهما من أصحاب شعبة، رووه عن شعبة، عن عمرو بن دينار، عن جابر، وهو الصحيح"}
+{"case": 3166, "hub_name": "ابن علية", "erring_name": "سهل بن العباس الترمذي", "correct_names": ["أحمد بن حنبل"], "verdict_quote": "عن ابن علية، عن أيوب، عن (أبي الزبير، عن جابر، عن النبي ﷺ، ووهم فيه"}
+{"case": 3170, "hub_name": "الأعمش", "erring_name": "حبان بن علي", "correct_names": ["أبو معاوية الضرير", "داود الطائي"], "verdict_quote": "وخالفه أبو معاوية الضرير، وداود الطائي، وأصحاب الأعمش، فرووه عن الأعمش، عن أبي سفيان، عن جابر، وهو الصواب"}
+{"case": 3174, "none": true, "why": "the first narrator is expressly not ruled against; no accepted/rejected adjudication"}
+{"case": 3178, "hub_name": "الثوري", "erring_name": "أبو داود الحفري", "correct_names": ["وكيع", "ابن مهدي", "خلاد بن يحيى", "أبو حذيفة", "أبو نعيم الملائي"], "verdict_quote": "رووه، عن الثوري، عن ابن عقيل، عن جابر.\nوهو الصواب"}
+{"case": 3180, "none": true, "why": "accepted side not named (غيره)"}
+{"case": 3183, "hub_name": "سليمان التيمي", "erring_name": "أزهر السمان", "correct_names": ["عبثر", "معتمر", "أسباط بن محمد"], "verdict_quote": "ورواه أزهر السمان، عن سليمان التيمي، عن (أبي) الزبير، عن جابر، (، عن ابن عباس) ، عن النبي ﷺ.\nوالأول أصح"}
+{"case": 3184, "hub_name": "موسى بن عبيدة", "erring_name": "الدراوردي", "correct_names": ["وكيع"], "verdict_quote": "وخالفهم وكيع، وغيره، فرووه عن موسى بن عبيدة، عن إبراهيم بن محمد بن إبراهيم، عن أبيه، عن جابر، والصواب هذا"}
+{"case": 3187, "hub_name": "كثير بن زيد", "erring_name": "هشام بن عبيد الله الرازي", "correct_names": ["ابن أبي فديك", "سفيان بن حمزة"], "verdict_quote": "عن كثير بن زيد، عن الوليد بن رباح، عن أبي هريرة، عن جابر.\nوالأول أصح"}
+{"case": 3188, "none": true, "why": "erring narrator not named (وهم من قائله)"}
+{"case": 3189, "hub_name": "يحيى بن سعيد الأنصاري", "erring_name": "سليمان بن كثير", "correct_names": ["سويد بن عبد العزيز"], "verdict_quote": "ورواه سويد بن عبد العزيز، عن يحيى بن سعيد، عن حفص بن عبيد الله بن أنس، عن جابر، وهو الصواب"}
+{"case": 3191, "none": true, "why": "erring narrator not named (وهم من راويه)"}
+{"case": 3197, "none": true, "why": "no adjudication in the primary block"}
+{"case": 3199, "hub_name": "عمرو بن دينار", "erring_name": "محمد بن مسلم الطائفي", "correct_names": ["روح بن القاسم", "أبو الربيع السمان"], "verdict_quote": "وخالفه روح بن القاسم، وأبو الربيع السمان، روياه عن عمرو بن دينار، عن أبي بكر بن حفص، عن أبي هريرة وهو أصح"}
+{"case": 3200, "hub_name": "عمرو بن دينار", "erring_name": "قزعة بن سويد", "correct_names": ["ابن عيينة", "حاتم بن أبي صغيرة"], "verdict_quote": "وخالفه ابن عيينة، وحاتم بن أبي صغيرة، روياه عن عمرو، عن جابر، عن معاذ بن جبل، عن النبي ﷺ، وهو الصواب"}
+{"case": 3207, "hub_name": "أسيد بن أبي أسيد البراد", "erring_name": "الدراوردي", "correct_names": ["ابن أبي ذئب", "زهير بن محمد", "ابن جريج"], "verdict_quote": "وخالفهم الدراوردي، وسليمان بن بلال، روياه عن أسيد، عن عبد الله بن أبي قتادة، عن أبيه.\nوالذي قبله أصح"}
+{"case": 3225, "hub_name": "مالك بن أنس", "erring_name": "يحيى بن سلام", "correct_names": ["القعنبي", "معن"], "verdict_quote": "وخالفهم يحيى بن سلام رواه، عن مالك، بهذا الإسناد مرفوعا إلى النبي ﷺ"}
+{"case": 3229, "hub_name": "الأعمش", "erring_name": "النضر بن إسماعيل", "correct_names": ["زائدة بن قدامة", "الثوري", "علي بن مسهر", "أبو عوانة", "مالك بن سعير", "أبو معاوية"], "verdict_quote": "وخالفهم النضر بن إسماعيل رواه عن الأعمش، عن أبي صالح، عن أبي هريرة.\nوالصحيح حديث جابر"}
+{"case": 3236, "hub_name": "أبو نضرة", "erring_name": "أبو سفيان طريف بن شهاب", "correct_names": ["داود بن أبي هند", "الجريري"], "verdict_quote": "وخالفهم أبو سفيان، رواه عن أبي نضرة، عن الخدري.\nوالأول أصح"}
+{"case": 3241, "none": true, "why": "multiple sub-disputes; the verdict spans them and no single erring narrator is singled out"}
+{"case": 3257, "hub_name": "محمد بن إسحاق", "erring_name": "المثنى بن زرعة، أبو راشد", "correct_names": ["علي بن مسهر"], "verdict_quote": "وخالفه علي بن مسهر، رواه عن ابن إسحاق، عن الزهري، عن محمد بن جبير، عن أبيه، وهوالصواب"}
+{"case": 3262, "hub_name": "حصين بن عبد الرحمن", "erring_name": "أبو محصن حصين بن نمير", "correct_names": ["سليمان بن كثير", "هشيم", "خالد بن عبد الله", "أبو الأحوص", "سويد بن عبد العزيز بن مسلم"], "verdict_quote": "عن حصين، عن محمد بن طلحة بن زيد بن ركانة، عن جبير بن مطعم.\nوقولهم أشبه بالصواب"}
+{"case": 3271, "none": true, "why": "accepted side not named (غيره)"}
+{"case": 3272, "hub_name": "سماك بن حرب", "erring_name": "داود بن يزيد الأودي", "correct_names": ["إبراهيم بن طهمان"], "verdict_quote": "وخالفه إبراهيم بن طهمان، فرواه عن سماك بن حرب، عن أخيه محمد بن حرب، عن ابن جرير بن عبد الله، عن أبيه، وهو الصحيح"}
+{"case": 3273, "none": true, "why": "accepted side not individually named (أصحاب الأعمش collectively)"}
+{"case": 3281, "none": true, "why": "multi-level dispute; no single erring narrator singled out"}
+{"case": 3294, "hub_name": "الثوري", "erring_name": "محمد بن عبد الوهاب القناد", "correct_names": ["عبد الرحمن بن مهدي"], "verdict_quote": "وخالفه محمد بن عبد الوهاب القناد، رواه عن الثوري، عن بيان، عن قيس قال: حدثني من سمع النبي ﷺ، والمرسل أصح"}
+{"case": 3297, "hub_name": "إسماعيل بن أبي خالد", "erring_name": "أبومعاوية الضرير", "correct_names": ["أبو إسحاق الفزاري", "مروان بن معاوية", "معتمر بن سليمان"], "verdict_quote": "ورواه أبو إسحاق الفزاري، ومروان بن معاوية، ومعتمر بن سليمان، عن إسماعيل، عن قيس مرسلا، وهو الصواب"}
+{"case": 3299, "hub_name": "أبو حيان التيمي", "erring_name": "روح بن القاسم", "correct_names": ["يحيى القطان", "ابن نمير", "ابن أبي زائدة", "ابن علية"], "verdict_quote": "والأشبه بالصواب، عن أبي حيان ماقاله يحيى القطان، ومن تابعه، وهو الصحيح"}
+{"case": 3300, "hub_name": "ابن عيينة", "erring_name": "يحيى بن آدم", "correct_names": ["الحميدي"], "verdict_quote": "عن ابن عيينة، عن عمرو بن دينار، عن نافع بن جبير، عن جرير، ولا يصح: عن نافع بن جبير"}
+{"case": 3301, "none": true, "why": "primary discussion truncated before any verdict"}
+{"case": 3310, "hub_name": "أبو عمران الجوني", "erring_name": "همام بن يحيى", "correct_names": ["الحارث بن عبيد", "هارون بن موسى الأعور", "سهيل ابن أبي حزم القطعي", "الحجاج بن فرافصة", "سلام بن أبي مطيع"], "verdict_quote": "عن عمر، قوله.\nورفعه عن جندب صحيح"}
+{"case": 3319, "none": true, "why": "no verdict in the primary block"}

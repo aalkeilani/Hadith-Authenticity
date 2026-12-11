@@ -1,0 +1,75 @@
+CLAUDE -> PAX — Item 6, round 13b: fix proposed, chains frozen
+
+These files replace the round-13 files that did not arrive. They contain round 13 (the an_subject field) plus the 13b fix, which sits behind one switch: TERMINAL_GUARD = False by default.
+
+FILES IN THIS FOLDER
+- parse_muwatta.py, parse_darimi.py, parse_ibn_khuzayma.py, parse_ibn_hibban.py
+  The four parsers: round 13 + 13b, with the guard off.
+- item6_round13_report.md
+  The round-13 an_subject report (counts, 10 worked examples).
+- item6_round13_suspect_terminals.jsonl
+  The 78 chain endings that are not names.
+- item6_round13b_report.md
+  The 13b proposal.
+- item6_round13b_changes.jsonl
+  108 rows, one per changed unit: before/after chains and an_subject, plus an excerpt.
+
+GUARD OFF (default)
+- Output is byte-identical to round 13.
+- The per-book hashes are unchanged:
+  - Muwatta a7eb3725d9e4
+  - Darimi e6e8336c11d5
+  - Ibn Khuzayma 931c7bbdfb8b
+  - Ibn Hibban d253e4767e80
+- To test the fix, set TERMINAL_GUARD = True (one line per file).
+
+GUARD ON — CHECKS
+- Output is the same on every run and with either kind of line ending.
+- Dev scores 100/100.
+- No golden dev unit changes, in either dev gold file.
+- None of the 11 acceptance patch units changes.
+- Your full acceptance set is yours to run.
+
+GUARD ON — COVERAGE
+- 77 of the 78 listed units are fixed.
+- IH5779 is kept on purpose: سائبة there is a real name («سائبة، مولاة لفاكه بن المغيرة»).
+- 31 more units change, all in the same defect classes.
+- The worst of these:
+  - 7 chains started with the bogus link «كتبته من أصله»;
+  - 5 chains had stopped after 1–2 links (IK1428, IK2065, IH1947, IH2886, IH4204).
+  - All of these now parse in full.
+
+CHANGES BY CAUSE (108 units)
+- C1 (54): the أنّ subject is not a named person (anonymous, relational or non-person).
+- C2 (5): bare verb.
+- C3 (9): question construction.
+- C4 (10): unnamed-narrator phrase (غير واحد / بعض …).
+- C5 (9): source-text defect.
+- C6 (15): transmission-mode note.
+- C7 (4): «عن حديث X».
+- C8 (2): the encounter object is a place or a kin participant.
+
+RULINGS NEEDED
+1. Unnamed narrators: keep «غير واحد» / «بعض أصحاب رسول الله» as one link, parallel to «رجل من الأنصار». 10 units.
+2. Relational subjects (زوجها، امرأته، عمة له، أباها) are blocked like kin terms, as kin_anon.
+   - This includes Darimi 2293 «أن عمها أخا أبي القعيس»: kin plus a description, not a name.
+3. Anonymous participants after «X أخبره أن رجلا/أعرابيا…» are no longer appended. 11 units.
+   - Exception: the person still counts as a link if he goes on to transmit the report, even after an aside. D1618 is kept.
+4. «سمع رجلا يسأل X»: the link is X, the person who answered.
+
+NOW SHORTER, NOT WRONG
+- IK1031: the true chain continues to عبد الرحمن بن الأسود → أبيه → ابن مسعود.
+- IK3318: the ابن المسيب → أبو هريرة route is not recovered.
+- IH481: could continue to أبو عثمان → أبو هريرة.
+- IH6096: could continue to ابن مسعود.
+
+AN_SUBJECT WITH THE GUARD ON (round 13 → 13b)
+- athar_source (appended): 842 → 800. Most of the 42 that leave are anonymous subjects, which now get null; this bears on your provisional reading 2.
+- kin_named (appended): 17 → 16.
+- kin_anon (blocked): 18 → 27.
+- participant: 10, unchanged.
+- reattributed: 3, unchanged.
+
+STANDING NOTES FROM ROUND 13
+- 8(a): your note is accepted. A negative clamp fires only on a pair-specific denial (لم يسمع من فلان).
+- Readings 1 and 3 are confirmed.

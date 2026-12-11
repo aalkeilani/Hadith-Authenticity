@@ -1,0 +1,1 @@
+{"book": "ahmad", "units": 27028, "multi_chain_units": 133, "scored_units": 21999, "fused_p10": 0.11503407504680814, "fused_p50": 0.3598240194095206, "fused_p90": 0.6463846321761328, "strata": {"ziyadat_abd_allah": 7, "musnad_via_abdullah": 26883}, "section_clamps": 160, "seconds": 980.9}

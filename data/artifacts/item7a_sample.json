@@ -1,0 +1,1539 @@
+[
+ {
+  "book": "muwatta",
+  "num": "772",
+  "companion": 9032,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.3
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "363",
+  "companion": 6241,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.43
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "937",
+  "companion": 9148,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "abudawud",
+    "٣٠٧٣",
+    0.5,
+    1.0
+   ],
+   "my_anchor": [
+    9148,
+    "companion"
+   ],
+   "their_anchor": [
+    8828,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "1545",
+  "companion": 9106,
+  "class": "SHOULD_HAVE_JOINED",
+  "detail": {
+   "match": [
+    "ibn_hibban",
+    "4398",
+    0.71,
+    0.86
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "117",
+  "companion": 574,
+  "class": "WORDING",
+  "detail": {
+   "match": [
+    "muwatta",
+    "1245",
+    0.1,
+    0.56
+   ],
+   "jac_after_strip": 0.1
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "172",
+  "companion": 8790,
+  "class": "BLEED",
+  "detail": {
+   "match": [
+    "tirmidhi",
+    "٤٥٣",
+    0.27,
+    0.73
+   ],
+   "jac_after_strip": 0.27
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "1277",
+  "companion": 2998,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "nasai",
+    "٥١٢",
+    0.07,
+    0.83
+   ],
+   "my_anchor": [
+    2998,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    2726,
+    "companion"
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "226",
+  "companion": 2726,
+  "class": "SHOULD_HAVE_JOINED",
+  "detail": {
+   "match": [
+    "bukhari",
+    "٧١٩٦",
+    0.76,
+    1.0
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "869",
+  "companion": 574,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "abudawud",
+    "٢٤٠٥",
+    0.55,
+    1.0
+   ],
+   "my_anchor": [
+    574,
+    "companion"
+   ],
+   "their_anchor": [
+    1419,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "1386",
+  "companion": 7302,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "9998",
+    1.0,
+    1.0
+   ],
+   "my_anchor": [
+    7302,
+    "companion"
+   ],
+   "their_anchor": [
+    9128,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "140",
+  "companion": 7302,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "bukhari",
+    "٧٣٥١",
+    0.82,
+    0.93
+   ],
+   "my_anchor": [
+    7302,
+    "companion"
+   ],
+   "their_anchor": [
+    1702,
+    "companion"
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "1215",
+  "companion": 574,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.36
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "512",
+  "companion": 574,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.27
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "92",
+  "companion": 8408,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "24085",
+    0.57,
+    0.85
+   ],
+   "my_anchor": [
+    8408,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    9596,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "207",
+  "companion": 8870,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.45
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "1039",
+  "companion": 574,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "bukhari",
+    "٤٠٦٨",
+    0.18,
+    0.86
+   ],
+   "my_anchor": [
+    574,
+    "companion"
+   ],
+   "their_anchor": [
+    9437,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "999",
+  "companion": 3482,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "5428",
+    1.0,
+    1.0
+   ],
+   "my_anchor": [
+    3482,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    9098,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "166",
+  "companion": 3482,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "bukhari",
+    "٦٢٦٣",
+    0.53,
+    1.0
+   ],
+   "my_anchor": [
+    3482,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    9098,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "574",
+  "companion": 8870,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.5
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "218",
+  "companion": 7316,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "tirmidhi",
+    "٢٩٢٢",
+    0.24,
+    0.92
+   ],
+   "my_anchor": [
+    7316,
+    "companion"
+   ],
+   "their_anchor": [
+    990,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "1310",
+  "companion": 9186,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.62
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "1015",
+  "companion": 4558,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.35
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "144",
+  "companion": 574,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.68
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "1345",
+  "companion": 9186,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "4189",
+    0.55,
+    1.0
+   ],
+   "my_anchor": [
+    9186,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    9437,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "muwatta",
+  "num": "302",
+  "companion": 9197,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.56
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "1012",
+  "companion": 6286,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.48
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "2922",
+  "companion": 9152,
+  "class": "WORDING",
+  "detail": {
+   "match": [
+    "darimi",
+    "573",
+    0.26,
+    0.58
+   ],
+   "jac_after_strip": 0.26
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "2908",
+  "companion": 10308,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "7019",
+    0.35,
+    1.0
+   ],
+   "my_anchor": [
+    10308,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    8991,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "2699",
+  "companion": 652,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "18483",
+    0.45,
+    1.0
+   ],
+   "my_anchor": [
+    652,
+    "companion"
+   ],
+   "their_anchor": [
+    8826,
+    "companion"
+   ]
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "274",
+  "companion": 5563,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.54
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "2672",
+  "companion": 5247,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "14403",
+    0.34,
+    0.92
+   ],
+   "my_anchor": [
+    5247,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    6813,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "2710",
+  "companion": 10372,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.47
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "1829",
+  "companion": 9186,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "abudawud",
+    "١٧٣٧",
+    0.52,
+    0.92
+   ],
+   "my_anchor": [
+    9186,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    5837,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "222",
+  "companion": 8664,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.47
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "1003",
+  "companion": 8602,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "darimi",
+    "1121",
+    0.38,
+    0.75
+   ],
+   "my_anchor": [
+    8602,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    10544,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "206",
+  "companion": 9463,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.62
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "2581",
+  "companion": 2072,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.69
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "594",
+  "companion": 3598,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.42
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "1316",
+  "companion": 574,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "darimi",
+    "1315",
+    0.57,
+    0.8
+   ],
+   "my_anchor": [
+    574,
+    "companion"
+   ],
+   "their_anchor": [
+    10503,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "1935",
+  "companion": 6592,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.5
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "646",
+  "companion": 6033,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.69
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "2509",
+  "companion": 4072,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "21314",
+    0.74,
+    0.92
+   ],
+   "my_anchor": [
+    4072,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    3673,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "526",
+  "companion": 2429,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.47
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "2645",
+  "companion": 8913,
+  "class": "BLEED",
+  "detail": {
+   "match": [
+    "darimi",
+    "2646",
+    0.27,
+    0.8
+   ],
+   "jac_after_strip": 0.27
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "1407",
+  "companion": 844,
+  "class": "WORDING",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "2428",
+    0.32,
+    0.51
+   ],
+   "jac_after_strip": 0.32
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "2596",
+  "companion": 7302,
+  "class": "BLEED",
+  "detail": {
+   "match": [
+    "darimi",
+    "2161",
+    0.5,
+    0.78
+   ],
+   "jac_after_strip": 0.5
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "3153",
+  "companion": 529,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.5
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "810",
+  "companion": 6033,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.6
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "459",
+  "companion": 9106,
+  "class": "WORDING",
+  "detail": {
+   "match": [
+    "darimi",
+    "1156",
+    0.2,
+    0.42
+   ],
+   "jac_after_strip": 0.2
+  }
+ },
+ {
+  "book": "darimi",
+  "num": "2693",
+  "companion": 9106,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "2006",
+    0.58,
+    1.0
+   ],
+   "my_anchor": [
+    9106,
+    "companion"
+   ],
+   "their_anchor": [
+    9152,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "2771",
+  "companion": null,
+  "class": "BLEED",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "1207",
+    0.3,
+    0.78
+   ],
+   "jac_after_strip": 0.3
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "3107",
+  "companion": null,
+  "class": "SHOULD_HAVE_JOINED",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "45",
+    0.6,
+    0.75
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "933",
+  "companion": 4798,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "tirmidhi",
+    "٢٧٤",
+    0.29,
+    1.0
+   ],
+   "my_anchor": [
+    4798,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    6861,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "1832",
+  "companion": 4274,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.44
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "494",
+  "companion": null,
+  "class": "WORDING",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "4262",
+    0.37,
+    0.55
+   ],
+   "jac_after_strip": 0.37
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "2653",
+  "companion": null,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.67
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "3452",
+  "companion": 3704,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "nasai",
+    "٢٦١٨",
+    0.15,
+    0.8
+   ],
+   "my_anchor": [
+    3704,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    6869,
+    "companion"
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "324",
+  "companion": null,
+  "class": "SHOULD_HAVE_JOINED",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "45",
+    0.6,
+    0.75
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "2738",
+  "companion": 574,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "bukhari",
+    "٩١٥",
+    0.45,
+    0.83
+   ],
+   "my_anchor": [
+    574,
+    "companion"
+   ],
+   "their_anchor": [
+    1419,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "310",
+  "companion": null,
+  "class": "WORDING",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "266",
+    0.2,
+    0.48
+   ],
+   "jac_after_strip": 0.2
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "3004",
+  "companion": 3600,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.35
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "1023",
+  "companion": null,
+  "class": "WORDING",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "4059",
+    0.19,
+    0.55
+   ],
+   "jac_after_strip": 0.19
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "2415",
+  "companion": 1376,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "2414",
+    0.29,
+    1.0
+   ],
+   "my_anchor": [
+    1376,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    7302,
+    "companion"
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "3308",
+  "companion": 10503,
+  "class": "WORDING",
+  "detail": {
+   "match": [
+    "darimi",
+    "2207",
+    0.07,
+    0.64
+   ],
+   "jac_after_strip": 0.07
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "2582",
+  "companion": null,
+  "class": "SHOULD_HAVE_JOINED",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "1028",
+    0.59,
+    0.83
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "2095",
+  "companion": 8647,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "abudawud",
+    "١١٦٩",
+    0.72,
+    0.87
+   ],
+   "my_anchor": [
+    8647,
+    "companion"
+   ],
+   "their_anchor": [
+    9665,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "3761",
+  "companion": null,
+  "class": "SHOULD_HAVE_JOINED",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "3732",
+    0.75,
+    0.86
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "1557",
+  "companion": 6984,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.44
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "2275",
+  "companion": null,
+  "class": "WORDING",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "2265",
+    0.15,
+    0.4
+   ],
+   "jac_after_strip": 0.15
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "2841",
+  "companion": 9186,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.5
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "4458",
+  "companion": null,
+  "class": "WORDING",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "4446",
+    0.29,
+    0.55
+   ],
+   "jac_after_strip": 0.29
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "2216",
+  "companion": 9106,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.43
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "1785",
+  "companion": null,
+  "class": "SHOULD_HAVE_JOINED",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "96",
+    0.6,
+    0.75
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "1490",
+  "companion": 7286,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ibnmajah",
+    "١٢١٠",
+    0.68,
+    0.88
+   ],
+   "my_anchor": [
+    7286,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    11018,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_khuzayma",
+  "num": "1233",
+  "companion": null,
+  "class": "SHOULD_HAVE_JOINED",
+  "detail": {
+   "match": [
+    "ibn_khuzayma",
+    "45",
+    0.6,
+    0.75
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "7525",
+  "companion": 8784,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.44
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "1668",
+  "companion": 7302,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "9328",
+    0.26,
+    0.93
+   ],
+   "my_anchor": [
+    7302,
+    "companion"
+   ],
+   "their_anchor": [
+    2887,
+    "companion"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "6633",
+  "companion": 7302,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.6
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "7390",
+  "companion": 574,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.62
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "2271",
+  "companion": 4072,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ibn_hibban",
+    "2272",
+    0.33,
+    1.0
+   ],
+   "my_anchor": [
+    4072,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    4327,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "755",
+  "companion": 9569,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ibnmajah",
+    "٢١٨",
+    0.52,
+    0.71
+   ],
+   "my_anchor": [
+    9569,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    9437,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "5431",
+  "companion": 9325,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.45
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "2781",
+  "companion": null,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ibn_hibban",
+    "2780",
+    0.3,
+    0.89
+   ],
+   "my_anchor": [
+    null,
+    "none"
+   ],
+   "their_anchor": [
+    8790,
+    "companion"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "4935",
+  "companion": 5247,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "14778",
+    0.54,
+    1.0
+   ],
+   "my_anchor": [
+    5247,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    6813,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "4661",
+  "companion": 574,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "bukhari",
+    "٥٤٢٩",
+    0.6,
+    0.89
+   ],
+   "my_anchor": [
+    574,
+    "companion"
+   ],
+   "their_anchor": [
+    6241,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "3169",
+  "companion": 9037,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.52
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "6925",
+  "companion": 7286,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.62
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "4206",
+  "companion": 9256,
+  "class": "WORDING",
+  "detail": {
+   "match": [
+    "ibn_hibban",
+    "4207",
+    0.43,
+    0.65
+   ],
+   "jac_after_strip": 0.43
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "2676",
+  "companion": 7286,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ibnmajah",
+    "١٢١٠",
+    0.34,
+    0.71
+   ],
+   "my_anchor": [
+    7286,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    11018,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "5790",
+  "companion": 9784,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ibn_hibban",
+    "2309",
+    0.32,
+    0.78
+   ],
+   "my_anchor": [
+    9784,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    9106,
+    "companion"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "671",
+  "companion": 11018,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.65
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "1079",
+  "companion": 11018,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ibnmajah",
+    "٤١٠٥",
+    0.31,
+    0.95
+   ],
+   "my_anchor": [
+    11018,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    3240,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "4811",
+  "companion": 9186,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.42
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "3906",
+  "companion": 10503,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "bukhari",
+    "١٨٠٠",
+    0.23,
+    0.93
+   ],
+   "my_anchor": [
+    10503,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    9596,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "1520",
+  "companion": 6629,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ibn_hibban",
+    "6948",
+    0.33,
+    0.77
+   ],
+   "my_anchor": [
+    6629,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    7302,
+    "companion"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "7189",
+  "companion": 9325,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.31
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "3156",
+  "companion": 9128,
+  "class": "UNIQUE",
+  "detail": {
+   "best_cont": 0.64
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "1390",
+  "companion": 2590,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "tirmidhi",
+    "٢١٦٩",
+    0.24,
+    1.0
+   ],
+   "my_anchor": [
+    2590,
+    "tabii_or_later"
+   ],
+   "their_anchor": [
+    6106,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "4608",
+  "companion": 7302,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "bukhari",
+    "١٤٣٣",
+    0.43,
+    0.97
+   ],
+   "my_anchor": [
+    7302,
+    "companion"
+   ],
+   "their_anchor": [
+    1294,
+    "tabii_or_later"
+   ]
+  }
+ },
+ {
+  "book": "ibn_hibban",
+  "num": "3943",
+  "companion": 5404,
+  "class": "ANCHOR_MISS",
+  "detail": {
+   "match": [
+    "ahmad",
+    "4370",
+    0.25,
+    0.94
+   ],
+   "my_anchor": [
+    5404,
+    "companion"
+   ],
+   "their_anchor": [
+    51,
+    "tabii_or_later"
+   ]
+  }
+ }
+]

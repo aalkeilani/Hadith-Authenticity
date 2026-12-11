@@ -1,0 +1,13 @@
+installed muwatta units: 1893
+installed darimi units: 3565
+installed ibn_khuzayma units: 4559
+installed ibn_hibban units: 7301
+new_off muwatta units: 1893
+new_off darimi units: 3565
+new_off ibn_khuzayma units: 4559
+new_off ibn_hibban units: 7301
+TOTAL units compared: 17318 | chain diffs (guard off): 0 []
+an_subject units: 890 {('athar_source', True): 842, ('kin_named', True): 17, ('kin_anon', False): 18, ('reattributed', False): 3, ('participant', False): 10}
+golden_item6_dev.jsonl exact: 100 / 100 | diffs: []
+golden_item6_acceptance.jsonl exact: 93 / 100 | diffs: [('muwatta', 1148), ('ibn_khuzayma', 3368), ('ibn_hibban', 3943), ('ibn_hibban', 4235), ('ibn_hibban', 4381), ('ibn_hibban', 6717), ('ibn_hibban', 6863)]
+saved /tmp/r13_off.json

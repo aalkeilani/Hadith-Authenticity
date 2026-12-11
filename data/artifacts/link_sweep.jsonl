@@ -1,0 +1,7 @@
+{"entry": "3455", "row": 3010, "critic": "بشر بن السري", "teacher_name": null, "raw": "ابن أبي ذئب والماجشون عبد العزيز بن أبي سلمة لم يسمعا من الزهري", "confidence": "high", "source": "sweep_r8"}
+{"entry": "6817", "row": 6226, "critic": "يزيد بن هارون", "teacher_name": null, "raw": "أبو جناب الكلبي لم يسمع من عطاء والضحاك وابن بريدة؛ أخذ الحديث عن أصحابهم", "confidence": "medium", "source": "sweep_r8"}
+{"entry": "6849", "row": 6252, "critic": "إبراهيم بن موسى الفراء الرازي", "teacher_name": null, "raw": "إبراهيم بن موسى الرازي اختلف إلى يحيى بن الضريس سنتين وتعلم منه الحديث", "confidence": "high", "source": "sweep_r8"}
+{"entry": "6868", "row": 6265, "critic": "محمد بن إبراهيم البوشنجي", "teacher_name": null, "raw": "يحيى بن عبد الحميد الحماني ادعى أنه حدث عن أحمد بن حنبل", "confidence": "medium", "source": "sweep_r8"}
+{"entry": "2795", "row": 9002, "critic": "معاذ بن معاذ العنبري", "teacher_name": null, "raw": "Muadh b. Muadh conclusion on his audition from al-Zuhri (critic not in candidate list)", "confidence": "high", "source": "sweep_r8"}
+{"entry": "4009", "row": 9152, "critic": "خالد بن مهران الحذاء", "teacher_name": null, "raw": "fragment: Khalid al-Hadhdha' via Ahmad ibn Hanbal (كل ما...) — statement cut off", "confidence": "low", "source": "sweep_r8"}
+{"entry": "5534", "row": 9425, "critic": "أحمد بن حنبل", "teacher_name": null, "raw": "Ahmad doubts Hushaym heard the kaffara hadith from Ibn Shubruma; the question about Ibn Isa's wording is truncated into the next segment", "confidence": "medium", "source": "sweep_r8"}

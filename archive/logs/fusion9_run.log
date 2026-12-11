@@ -1,0 +1,6 @@
+bukhari    units   7320 | multi    24 | scored   6255 | fused p50 0.250 | median gain 0.0 | 297.8s
+muslim     units   5752 | multi   188 | scored   3955 | fused p50 0.444 | median gain 0.0 | 133.7s
+abudawud   units   5206 | multi     0 | scored   4364 | fused p50 0.214 | median gain 0.0 | 212.9s
+tirmidhi   units   4249 | multi     1 | scored   3848 | fused p50 0.197 | median gain 0.0 | 193.1s
+nasai      units   5718 | multi     3 | scored   4948 | fused p50 0.169 | median gain 0.0 | 272.5s
+ibnmajah   units   4324 | multi     0 | scored   3964 | fused p50 0.204 | median gain 0.0 | 214.5s

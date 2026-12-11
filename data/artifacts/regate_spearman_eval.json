@@ -1,0 +1,17 @@
+{
+ "frozen_ent15": [
+  1269,
+  0.602
+ ],
+ "frozen_ent18": [
+  1386,
+  0.697
+ ],
+ "frozen_ent20ovr": [
+  1391,
+  0.708
+ ],
+ "common_n": 1627,
+ "common_ent15": 0.555,
+ "common_ent20ovr": 0.581
+}

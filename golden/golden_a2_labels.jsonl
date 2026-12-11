@@ -1,0 +1,91 @@
+{"book": "muwatta", "seq": 25, "label": "MARFU_MURSAL", "note": "tabi'i terminal; content is the Prophet's written letter to Amr ibn Hazm"}
+{"book": "muwatta", "seq": 49, "label": "MARFU_MUSNAD", "note": "Mu'adh narrates the Prophet's wasiyya to him"}
+{"book": "muwatta", "seq": 59, "label": "UNRESOLVED", "note": "balagha; content is Luqman's advice — no Prophet, no Companion, no tabi'i speaker"}
+{"book": "muwatta", "seq": 107, "label": "MAWQUF", "note": "balagha; the word is Umar's own"}
+{"book": "muwatta", "seq": 268, "label": "MAWQUF", "note": "balagha; Aisha's own act/giving"}
+{"book": "muwatta", "seq": 401, "label": "MARFU_MURSAL", "note": "balagha; bare prescriptive formula, no contrary attribution (spec default)"}
+{"book": "muwatta", "seq": 414, "label": "MAWQUF", "note": "Nafi' transmits the scene; the fatwa is Ibn Umar's (matn attribution)"}
+{"book": "muwatta", "seq": 489, "label": "MARFU_HUKMAN", "note": "Anas: kunna nusalli al-asr in the Prophet's era (kunna naf'al pattern)"}
+{"book": "muwatta", "seq": 517, "label": "MAWQUF", "note": "balagha; Fadala ibn Ubayd's own fatwa"}
+{"book": "muwatta", "seq": 580, "label": "MAWQUF", "note": "al-Qasim (tabi'i) witnesses Aisha's own practice"}
+{"book": "muwatta", "seq": 738, "label": "MARFU_MUSNAD", "note": "Anas: anna Rasul Allah utiya bi-laban..."}
+{"book": "muwatta", "seq": 739, "label": "MARFU_MURSAL", "note": "balagha from Jabir with Prophetic attribution"}
+{"book": "muwatta", "seq": 763, "label": "MAQTU", "note": "effective terminal Ruzyaq ibn Hakim (tabi'i qadi), his own judicial act; parser terminal Misbah is a participant"}
+{"book": "muwatta", "seq": 898, "label": "MAWQUF", "note": "Umar's own ruling"}
+{"book": "muwatta", "seq": 999, "label": "MARFU_MUSNAD", "note": "Ibn Umar: ra'aytu Rasul Allah yushir..."}
+{"book": "muwatta", "seq": 1024, "label": "MARFU_MUSNAD", "note": "Aisha narrates the Prophet's sujud dua"}
+{"book": "muwatta", "seq": 1052, "label": "MARFU_MURSAL", "note": "Wahb ibn Kaysan (tabi'i) narrates a Prophetic scene directly"}
+{"book": "muwatta", "seq": 1065, "label": "MARFU_MURSAL", "note": "Yahya ibn Sa'id (tabi'i): kana Rasul Allah jalisan..."}
+{"book": "muwatta", "seq": 1084, "label": "MARFU_MUSNAD", "note": "effective terminal Sahl ibn Sa'd narrating a Prophetic ruling; parser terminal Uwaymir is the participant"}
+{"book": "muwatta", "seq": 1299, "label": "MARFU_MUSNAD", "note": "Abu Hurayra: anna Rasul Allah qal"}
+{"book": "muwatta", "seq": 1444, "label": "MARFU_MURSAL", "note": "Sa'id ibn al-Musayyab states the prohibition in passive form (nuhiya) — a tabi'i's mursal attribution"}
+{"book": "muwatta", "seq": 1516, "label": "MARFU_MURSAL", "note": "balagha: Ibn Mas'ud yuhaddith anna Rasul Allah qal"}
+{"book": "muwatta", "seq": 1696, "label": "MAWQUF", "note": "Sadaqa ibn Yasar transmits the scene; the fatwa is Ibn Umar's"}
+{"book": "muwatta", "seq": 1719, "label": "MAWQUF", "note": "Ibn Umar's own practice in Ramadan"}
+{"book": "muwatta", "seq": 1756, "label": "MARFU_MUSNAD", "note": "Aisha narrates the Farewell Hajj and the Prophet's words"}
+{"book": "darimi", "seq": 121, "label": "MAWQUF", "note": "Umar ibn al-Ashajj (tabi'i) transmits Umar's own saying"}
+{"book": "darimi", "seq": 911, "label": "MAQTU", "note": "Ata ibn Abi Rabah's own fatwa (editor calls it athar Ata)"}
+{"book": "darimi", "seq": 942, "label": "MAQTU", "note": "effective terminal Sa'id ibn al-Musayyab, his own fatwa (iddataha sana)"}
+{"book": "darimi", "seq": 948, "label": "MAQTU", "note": "al-Hasan al-Basri's own fatwa"}
+{"book": "darimi", "seq": 1076, "label": "MAWQUF", "note": "Masruq asks Aisha; her own fatwa"}
+{"book": "darimi", "seq": 1520, "label": "MARFU_MUSNAD", "note": "effective terminal Abu Hurayra (akhbarahuma); parser stopped at the sahiba appositive"}
+{"book": "darimi", "seq": 1751, "label": "MARFU_MUSNAD", "note": "Abu Umayya al-Damri meets the Prophet, who speaks"}
+{"book": "darimi", "seq": 1815, "label": "MARFU_MUSNAD", "note": "Abu Hurayra: anna al-Nabi qal"}
+{"book": "darimi", "seq": 1847, "label": "MARFU_MUSNAD", "note": "Ibn Umar: anna al-Nabi kana idha labba qal"}
+{"book": "darimi", "seq": 1974, "label": "MAWQUF", "note": "Ibn Umar is asked and answers (his fatwa)"}
+{"book": "darimi", "seq": 1995, "label": "MARFU_MUSNAD", "note": "Jabir: naharna... fa-qal Rasul Allah: ishtariku"}
+{"book": "darimi", "seq": 2037, "label": "MARFU_MUSNAD", "note": "Abu Waqid: qulna ya Rasul Allah... qal"}
+{"book": "darimi", "seq": 2253, "label": "MARFU_MUSNAD", "note": "Anas: qal Rasul Allah"}
+{"book": "darimi", "seq": 2547, "label": "MARFU_MUSNAD", "note": "Imran ibn Husayn narrates the al-Adba story, the Prophet speaking"}
+{"book": "darimi", "seq": 2654, "label": "MARFU_MUSNAD", "note": "Umm Mubashshir: dakhala alayya Rasul Allah..."}
+{"book": "darimi", "seq": 2839, "label": "MARFU_MUSNAD", "note": "Ibn Mughaffal: anna Rasul Allah qal"}
+{"book": "darimi", "seq": 2945, "label": "MAWQUF", "note": "Ibrahim al-Nakha'i reports the inheritance rulings of Ali, Zayd and Ibn Mas'ud (their own words)"}
+{"book": "darimi", "seq": 3125, "label": "MAWQUF", "note": "al-Qasim reports his grandfather Ibn Mas'ud's practice (witness/munqati' report of a Companion's act)"}
+{"book": "darimi", "seq": 3136, "label": "MAWQUF", "note": "al-Sha'bi reports Umar's word (la yarithu qatil)"}
+{"book": "darimi", "seq": 3364, "label": "MAWQUF", "note": "Ibn Mas'ud's own exhortation (ta'allamu hadha al-Qur'an)"}
+{"book": "darimi", "seq": 3387, "label": "MAWQUF", "note": "al-Harith narrates; the payload is Ali's own statement"}
+{"book": "darimi", "seq": 3473, "label": "MARFU_MUSNAD", "note": "Abu Hurayra: qal Rasul Allah"}
+{"book": "ibn_khuzayma", "seq": 16, "label": "MARFU_MUSNAD", "note": "Burayda (via abihi): anna al-Nabi kana yatawadda"}
+{"book": "ibn_khuzayma", "seq": 710, "label": "MARFU_MUSNAD", "note": "Anas: anna al-Nabi wa Aba Bakr wa Umar... kanu yastaftihun"}
+{"book": "ibn_khuzayma", "seq": 790, "label": "MARFU_MUSNAD", "note": "Abu Hurayra: qal Rasul Allah"}
+{"book": "ibn_khuzayma", "seq": 867, "label": "MARFU_MUSNAD", "note": "Uqba ibn Amir: qal lana Rasul Allah"}
+{"book": "ibn_khuzayma", "seq": 1237, "label": "MARFU_MUSNAD", "note": "Talha (via abihi): kunna nusalli... fa-sa'alna al-Nabi fa-qal"}
+{"book": "ibn_khuzayma", "seq": 1372, "label": "MARFU_MUSNAD", "note": "Ibn Umar: an Rasul Allah qal"}
+{"book": "ibn_khuzayma", "seq": 1404, "label": "MARFU_MUSNAD", "note": "Aisha describes the Prophet's Hajj"}
+{"book": "ibn_khuzayma", "seq": 1621, "label": "UNRESOLVED", "note": "editor-note-only unit (qal al-A'zami: isnaduhu sahih), no chain, no matn"}
+{"book": "ibn_khuzayma", "seq": 1753, "label": "UNRESOLVED", "note": "editor-note-only unit"}
+{"book": "ibn_khuzayma", "seq": 1833, "label": "MARFU_MUSNAD", "note": "Imran ibn Husayn: sa'altu al-Nabi fa-qal"}
+{"book": "ibn_khuzayma", "seq": 1885, "label": "MARFU_MUSNAD", "note": "Ali: an al-Nabi qal"}
+{"book": "ibn_khuzayma", "seq": 2311, "label": "MARFU_HUKMAN", "note": "al-Bara': kana yu'jibuna an nusalli mimma yali yamin Rasul Allah — Companions' practice oriented to the Prophet"}
+{"book": "ibn_khuzayma", "seq": 2329, "label": "MARFU_MUSNAD", "note": "Abu Hurayra: anna al-Nabi qal"}
+{"book": "ibn_khuzayma", "seq": 2341, "label": "UNRESOLVED", "note": "editor-note-only unit"}
+{"book": "ibn_khuzayma", "seq": 2513, "label": "UNRESOLVED", "note": "editor-note-only unit"}
+{"book": "ibn_khuzayma", "seq": 2960, "label": "UNRESOLVED", "note": "editor-note-only unit (al-Albani calls the absent hadith mawquf; the unit itself has nothing)"}
+{"book": "ibn_khuzayma", "seq": 3448, "label": "UNRESOLVED", "note": "editor-note-only unit"}
+{"book": "ibn_khuzayma", "seq": 3452, "label": "MARFU_MUSNAD", "note": "Attab ibn Asid: anna Rasul Allah qal"}
+{"book": "ibn_khuzayma", "seq": 3491, "label": "UNRESOLVED", "note": "editor-note-only unit"}
+{"book": "ibn_khuzayma", "seq": 3931, "label": "MARFU_MUSNAD", "note": "effective terminal Jabir ibn Abd Allah; parser stopped at Amr mawla al-Muttalib (dual-object akhbarahuma)"}
+{"book": "ibn_khuzayma", "seq": 4048, "label": "MARFU_MUSNAD", "note": "Ibn Umar: anna Nabi Allah kana idha taf..."}
+{"book": "ibn_khuzayma", "seq": 4468, "label": "UNRESOLVED", "note": "editor-note-only unit"}
+{"book": "ibn_hibban", "seq": 767, "label": "MARFU_MUSNAD", "note": "Ubayy ibn Ka'b (via abihi) narrates; the Prophet's instruction closes the jinn story"}
+{"book": "ibn_hibban", "seq": 1339, "label": "UNRESOLVED", "note": "chapter-heading fragment only, no hadith"}
+{"book": "ibn_hibban", "seq": 1351, "label": "MARFU_MUSNAD", "note": "Aisha narrates Umm Habiba's case and the Prophet's ruling; parser terminal Umm Habiba is the participant (Hibban-4235 pattern)"}
+{"book": "ibn_hibban", "seq": 2378, "label": "MARFU_MUSNAD", "note": "Talha (via abihi): kunna nusalli... fa-sa'alna al-Nabi"}
+{"book": "ibn_hibban", "seq": 2831, "label": "MARFU_MUSNAD", "note": "Jabir ibn Samura: kana Rasul Allah yaqra... (chain text garbled in the edition)"}
+{"book": "ibn_hibban", "seq": 2925, "label": "MARFU_MUSNAD", "note": "Abu Hurayra: qal Rasul Allah"}
+{"book": "ibn_hibban", "seq": 3000, "label": "MARFU_MUSNAD", "note": "Abu Hurayra terminal; body truncated in source at the formula opening"}
+{"book": "ibn_hibban", "seq": 3255, "label": "MARFU_MUSNAD", "note": "Jabir: qal Rasul Allah"}
+{"book": "ibn_hibban", "seq": 3280, "label": "UNRESOLVED", "note": "isnad fused into a chapter heading; no matn"}
+{"book": "ibn_hibban", "seq": 4690, "label": "MARFU_MUSNAD", "note": "effective terminal Ubada ibn al-Samit (qal Rasul Allah); parser stopped at Junada in the double-sami' chain"}
+{"book": "ibn_hibban", "seq": 4801, "label": "MARFU_MUSNAD", "note": "Abu Kabsha (Companion): yaqul an al-Nabi qal"}
+{"book": "ibn_hibban", "seq": 4932, "label": "MARFU_MUSNAD", "note": "Jabir narrates; Hatib's slave is a participant, the Prophet rules"}
+{"book": "ibn_hibban", "seq": 4986, "label": "MARFU_MUSNAD", "note": "Anas: qal Rasul Allah (chain conflated in the edition)"}
+{"book": "ibn_hibban", "seq": 5037, "label": "MARFU_MUSNAD", "note": "Abd al-Rahman ibn Uthman al-Taymi (Companion): anna Rasul Allah..."}
+{"book": "ibn_hibban", "seq": 5250, "label": "MARFU_MUSNAD", "note": "al-Sharid (Companion, via abihi); body truncated in source"}
+{"book": "ibn_hibban", "seq": 5494, "label": "MARFU_MUSNAD", "note": "Anas: aqq Rasul Allah an Hasan wa-Husayn"}
+{"book": "ibn_hibban", "seq": 6124, "label": "MARFU_MUSNAD", "note": "Ma'qil ibn Yasar: qal Rasul Allah"}
+{"book": "ibn_hibban", "seq": 6256, "label": "MARFU_MUSNAD", "note": "Imran ibn Husayn terminal; body truncated in source"}
+{"book": "ibn_hibban", "seq": 6358, "label": "UNRESOLVED", "note": "corrupted unit (dotted lacuna + heading), no readable chain or matn"}
+{"book": "ibn_hibban", "seq": 6760, "label": "MARFU_MUSNAD", "note": "Aisha asked about the Prophet's illness; she narrates his state and words"}
+{"book": "ibn_hibban", "seq": 7240, "label": "MAWQUF", "note": "Ibn Mas'ud's own word (laqad ra'aytuni sadis sitta) via his son and grandson"}
+{"book": "ibn_hibban", "seq": 7348, "label": "MARFU_MUSNAD", "note": "Abu Zayd ibn Akhtab (Companion): anna al-Nabi da'a lahu"}

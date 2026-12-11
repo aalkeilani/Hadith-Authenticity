@@ -1,0 +1,40 @@
+{"case": 482, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو حاتم", "preferred_student": "أبو إسحاق", "quote": "إنما هو: أبو إسحاق، عن البراء"}
+{"case": 485, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو زرعة", "preferred_student": "يحنس", "quote": "أشبه عندي: عن يحنس، وأخاف أن: عيسى إنما صحف فيه"}
+{"case": 486, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "both", "preferred_student": "عبيدالله بن عبد الله بن عمر", "quote": "إنما هو: عن حميد، عن عبيدالله بن عبد الله بن عمر"}
+{"case": 488, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "LINK_BREAK", "critic": "أبو حاتم", "preferred_student": null, "quote": "هذا دليل أن مكحول لم يلق عنبسة"}
+{"case": 489, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو حاتم", "preferred_student": null, "quote": "إنما يروي إسماعيل بن محمد، عن عمه، عن سعد: أنه كان يوتر بواحدة"}
+{"case": 490, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 491, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 492, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو حاتم", "preferred_student": "إبراهيم بن عبد الله بن حنين", "quote": "هذا خطأ بهذا الإسناد؛ والصحيح ما رواه الدراوردي"}
+{"case": 494, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 499, "usable": true, "mode": "A", "blamed_student_index": 0, "category": "MEMORY", "critic": "أبو حاتم", "preferred_student": null, "quote": "قلت لأبي: ممن الخطأ؟ قال: من موسى"}
+{"case": 500, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "أبو حاتم", "preferred_student": null, "quote": "هذا حديث باطل، وابن محرر ضعيف الحديث"}
+{"case": 501, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 503, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 504, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو حاتم", "preferred_student": "سعد بن سعيد", "quote": "هذا خطأ؛ إنما هو: عطاء، عن سعد بن سعيد، عن قيس بن قهد"}
+{"case": 506, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو زرعة", "preferred_student": "أسلم أبي عمران التجيبي", "quote": "قال أبو زرعة: حديث حيوة أصح"}
+{"case": 508, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 511, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو زرعة", "preferred_student": "عقبة ابن عامر", "quote": "هذا خطأ؛ إنما هو عن عقبة ابن عامر"}
+{"case": 512, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "LINK_BREAK", "critic": "أبو زرعة", "preferred_student": null, "quote": "الصحيح: عن ابن جريج، عن أبيه، عن ابن أبي مليكة، عن النبي (ص)، مرسل"}
+{"case": 513, "usable": true, "mode": "A", "blamed_student_index": 2, "category": "LINK_BREAK", "critic": "أبو زرعة", "preferred_student": null, "quote": "عن ابن جريج، عن عطاء: أن النبي (ص) مرسل"}
+{"case": 514, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو زرعة", "preferred_student": "سالم", "quote": "هذا يروى: مالك بن دينار، عن سالم"}
+{"case": 515, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "أبو حاتم", "preferred_student": null, "quote": "هذا حديث باطل، وزكريا ضعيف الحديث"}
+{"case": 520, "usable": true, "mode": "A", "blamed_student_index": 5, "category": "MEMORY", "critic": "أبو زرعة", "preferred_student": null, "quote": "وإنما هو: عمرو بن سليم ابن خلدة، عن أبي قتادة"}
+{"case": 521, "usable": true, "mode": "A", "blamed_student_index": 0, "category": "MEMORY", "critic": "أبو زرعة", "preferred_student": null, "quote": "هذا قول عروة، وليس بمرفوع"}
+{"case": 523, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو حاتم", "preferred_student": "زينب الثقفية", "quote": "هذا خطأ؛ إنما هو بسر بن سعيد، عن زينب الثقفية"}
+{"case": 524, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو زرعة", "preferred_student": "الفروي", "quote": "فقال أبو زرعة: الصحيح حديث الفروي"}
+{"case": 525, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو زرعة", "preferred_student": "جابر بن زيد", "quote": "وهو الصحيح، والوهم ينبغي أن يكون من زكريا"}
+{"case": 528, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو زرعة", "preferred_student": null, "quote": "هذا وهم؛ الحديث حديث ابن عمر، موقوف"}
+{"case": 529, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو زرعة", "preferred_student": "أبو صالح", "quote": "الحديث حديث حماد وزيد بن أبي أنيسة"}
+{"case": 531, "usable": true, "mode": "A", "blamed_student_index": null, "category": "MEMORY", "critic": "أبو زرعة", "preferred_student": null, "quote": "إنما هو: عفيف بن عمرو بن المسيب السهمي"}
+{"case": 540, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو حاتم", "preferred_student": "أبي موسى الحذاء", "quote": "إنما هو: حبيب، عن أبي موسى الحذاء، عن عبد الله بن عمرو"}
+{"case": 541, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 543, "usable": true, "mode": "A", "blamed_student_index": 3, "category": "LINK_BREAK", "critic": "أبو حاتم", "preferred_student": null, "quote": "إنما هو: سلمة، عمن حدثه، عن أبي أمامة، عن النبي (ص)"}
+{"case": 544, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "أبو حاتم", "preferred_student": null, "quote": "هذا حديث منكر، الحديث كله منكر"}
+{"case": 548, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "أبو حاتم", "preferred_student": null, "quote": "وهو ذا يتابعه محمد بن ثابت، ومحمد أيضا ليس بقوي؛ والصحيح موقوف"}
+{"case": 549, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو زرعة", "preferred_student": "أبو الوليد", "quote": "ما روي عن النبي (ص) بأن يبزق عن يساره أصح من هذا الذي ذكر"}
+{"case": 550, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 552, "usable": false, "mode": null, "blamed_student_index": null, "category": null, "critic": null, "preferred_student": null, "quote": null}
+{"case": 555, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو زرعة", "preferred_student": "منصور", "quote": "فقال أبو زرعة: الصحيح حديث منصور"}
+{"case": 557, "usable": true, "mode": "A", "blamed_student_index": 1, "category": "MEMORY", "critic": "أبو زرعة", "preferred_student": null, "quote": "هذا حديث منكر"}
+{"case": 558, "usable": true, "mode": "B", "blamed_student_index": null, "category": "DIVERGENCE", "critic": "أبو حاتم", "preferred_student": "شرحبيل بن السمط", "quote": "إنما هو: سالم بن أبي الجعد، عن شرحبيل بن السمط، عن كعب ابن مرة"}

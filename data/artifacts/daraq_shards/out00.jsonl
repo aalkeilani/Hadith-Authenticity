@@ -1,0 +1,45 @@
+{"case": 15, "hub_name": "ابن سيرين", "erring_name": "حسام بن مصك", "correct_names": ["أيوب السختياني", "هشام بن حسان", "أشعث بن سوار"], "verdict_quote": "وهم أثبت من حسام، والقول قولهم."}
+{"case": 35, "none": true, "why": "No ruling among the hub's students; al-Daraqutni only weakens the hub Abd al-Rahman ibn Ziyad and prefers a separate route via Umar."}
+{"case": 38, "none": true, "why": "Mawquf version ruled أصح but the marfu' side is reported only via قيل, so no named erring narrator."}
+{"case": 50, "none": true, "why": "No tarjih between the two students; the hub Abu Nusayr is declared weak and the hadith غير ثابت."}
+{"case": 53, "hub_name": "عبد الرحمن بن أبي بكر بن أبي مليكة", "erring_name": "آدم بن أبي إياس", "correct_names": ["المعافي بن عمران", "موسى بن داود"], "verdict_quote": "فرووه عن المليكي، عن محمد بن طلحة، عن أبيه مرسلا، عن أبي بكر.\nوهو المحفوظ."}
+{"case": 54, "hub_name": "هشام بن عروة", "erring_name": "محمد بن عبد الرحمن الطفاوي", "correct_names": ["جرير بن عبد الحميد", "أبو ضمرة", "شريك", "سفيان الثوري", "مالك بن سعير"], "verdict_quote": "ووهم فيه.\nوالقول قول جرير ومن تابعه."}
+{"case": 59, "none": true, "why": "Zayd ibn al-Hubab's lone wahm narrating from al-Thawri; no competing named students at a single hub."}
+{"case": 60, "none": true, "why": "Multi-level dispute (students of al-Qasim, then of Yahya, then of Abd al-Rahman); أصحها picks Malik's route but no single named narrator's route is rejected as error."}
+{"case": 62, "none": true, "why": "Ibn Uyayna's route is declared أصح while he is also said to have erred in one name inside it; winner also errs, no clean branch adjudication."}
+{"case": 80, "hub_name": "ابن جريج", "erring_name": "أبو بكر بن أبي سبرة", "correct_names": ["ابن وهب", "روح", "حجاج"], "verdict_quote": "وهو وهم والمحفوظ، عن ابن جريج، عن صديق بن موسى"}
+{"case": 81, "none": true, "why": "No verdict between Hammad ibn Zayd's and Malik's routes from Yahya ibn Sa'id; only Abu Khalifa's sub-version is called wahm."}
+{"case": 87, "none": true, "why": "Winning side is an unnamed group (أصحاب مالك وأصحاب نافع); no individually named correct-side narrators."}
+{"case": 95, "none": true, "why": "Two routes from Nafi' are stated with no verdict or tarjih."}
+{"case": 97, "none": true, "why": "No branch dispute; al-Daraqutni only notes Malik's Muwatta' route omits Ibn Umar."}
+{"case": 98, "none": true, "why": "The rejected Abda route is attributed via قيل (وهو وهم ممن قاله); the erring narrator is unnamed."}
+{"case": 101, "none": true, "why": "A single weak narrator (Abu Waqid) narrates it marfu'; no competing named students of a hub."}
+{"case": 107, "none": true, "why": "Ali ibn Sahl's wahm is noted, but no named correct-side students of Hanzala; the correct version is stated without named transmitters."}
+{"case": 109, "none": true, "why": "Dispute among al-Thawri's students over his wording, with no verdict given."}
+{"case": 112, "none": true, "why": "Multi-level dispute; the verdict (الصواب حديث أبي حيان) favors a different branch and does not cleanly reject one named student of a single hub."}
+{"case": 114, "none": true, "why": "Hadith declared غير ثابت with majhul narrators; Dirar's wahm is a name detail with no accepted side."}
+{"case": 121, "hub_name": "عمرو بن دينار", "erring_name": "حماد بن زيد", "correct_names": ["روح بن القاسم", "سفيان بن عيينة", "ورقاء بن عمر"], "verdict_quote": "وقول روح بن القاسم، وابن عيينة هو الصواب، لأنهما حافظان ثقتان."}
+{"case": 122, "hub_name": "ابن سيرين", "erring_name": "ابن عون", "correct_names": ["أيوب السختياني", "خالد الحذاء", "هشام بن حسان", "عاصم الأحول"], "verdict_quote": "ورواه ابن عون، عن ابن سيرين، عن عمر مرسلا.\nوحديث ابن عباس أصح."}
+{"case": 126, "hub_name": "إسماعيل بن أبي خالد", "erring_name": "مسروق بن المرزبان", "correct_names": ["علي بن مسهر", "شريك", "ابن فضيل", "أبو إسماعيل المؤدب"], "verdict_quote": "وقولهم عن إسماعيل، أصح من قول مسروق، عن ابن أبي زائدة."}
+{"case": 132, "none": true, "why": "Several divergent routes from al-Zuhri and a generic verdict (والمرسل أصح) that does not single out one erring side."}
+{"case": 133, "none": true, "why": "Both named routes (Ishaq al-Tabba' and Ibn Wahb) are declared wahm; the صواب is an unnamed mursal."}
+{"case": 137, "none": true, "why": "The muttasil version is ruled أصح but the accepted side is unnamed (أصحاب ابن الماجشون collectively)."}
+{"case": 138, "none": true, "why": "Competing routes from Hushaym are stated with no verdict or tarjih."}
+{"case": 140, "none": true, "why": "Several divergent routes and al-Daraqutni suspends judgment (والله أعلم بالصواب)."}
+{"case": 148, "none": true, "why": "The answer breaks off mid-discussion before any verdict is stated."}
+{"case": 150, "hub_name": "ابن سيرين", "erring_name": "هشيم", "correct_names": ["ابن عون", "هشام بن حسان"], "verdict_quote": "ورواه هشيم، عن ابن عون، ويونس، وهشام وأشعث، عن ابن سيرين مرسلا عن عمر.\nوالمتصل صحيح والله أعلم."}
+{"case": 159, "hub_name": "إسماعيل بن أبي خالد", "erring_name": "أبو أسامة", "correct_names": ["عبد الله بن المبارك", "محمد بن بشر العبدي"], "verdict_quote": "وقول ابن المبارك، ومحمد بن بشر، أولى بالصواب، والله أعلم."}
+{"case": 162, "hub_name": "الأسود", "erring_name": "إسماعيل بن عياش", "correct_names": ["إبراهيم النخعي"], "verdict_quote": "وخالفه إبراهيم النخعي، رواه عن الأسود، عن عمر، قوله غير مرفوع، وهو الصحيح."}
+{"case": 164, "none": true, "why": "Two routes from Malik (with and without عن أبيه) are stated with no verdict."}
+{"case": 166, "hub_name": "زيد بن أسلم", "erring_name": "خالد بن الحارث", "correct_names": ["حماد بن سلمة"], "verdict_quote": "وخالفه حماد بن سلمة، وغيره فرووه عن زيد بن أسلم مرسلا، عن عمر.\nوالأشبه قول من أرسله."}
+{"case": 167, "none": true, "why": "Both named routes are declared wahm (وكلاهما وهم); the correct route belongs to unnamed الحفاظ."}
+{"case": 172, "none": true, "why": "Both versions are declared غير ثابت; there is no accepted side."}
+{"case": 174, "hub_name": "الأعمش", "erring_name": "الحجاج بن أرطاة", "correct_names": ["شعبة", "زايدة", "أبو عوانة", "أبو معاوية", "علي بن مسهر"], "verdict_quote": "وقول شعبة ومن تابعه أصح."}
+{"case": 179, "hub_name": "داود بن أبي هند", "erring_name": "الهياج بن بسطام", "correct_names": ["يزيد بن زريع", "بشر بن المفضل"], "verdict_quote": "ووهم فيه.\nوالصحيح عن داود، عن أبي نضرة، عن أبي سعيد، عن عمر."}
+{"case": 180, "none": true, "why": "Multiple routes and sub-disputes around Amr ibn Shu'ayb; the verdict (وحديث عمر أصح) does not single out one erring narrator at one hub."}
+{"case": 187, "hub_name": "شعبة", "erring_name": "بقية", "correct_names": ["غندر", "عبيد بن سعيد القرشي", "عاصم بن علي", "أبو داود"], "verdict_quote": "فرووه عن شعبة، عن يزيد بن خمير، عن حبيب بن عبيد بهذا الإسناد، وهو الصواب."}
+{"case": 192, "hub_name": "يحيى بن سعيد", "erring_name": "يعلى بن عبيد", "correct_names": ["علي بن مسهر"], "verdict_quote": "وخالفه يعلى بن عبيد، ويزيد بن هارون فروياه عن يحيى، عن عمرو، عن إبراهيم بن أوس.\nوالأول أصح"}
+{"case": 197, "hub_name": "عمر بن ذر", "erring_name": "سعدان بن يحيى اللخمي", "correct_names": ["أبو نعيم", "الفريابي", "خالد بن مخلد", "أحمد بن أبي ظبية"], "verdict_quote": "ولم يذكر في الإسناد ذرا.\nوالقول الأول أصح."}
+{"case": 205, "none": true, "why": "No verdict between Ali ibn Mus'hir and Abu Usama at Zakariya's level; Zuhayr's parallel route is only tentatively preferred (يشبه أن يكون)."}
+{"case": 208, "hub_name": "جعفر بن محمد", "erring_name": "محمد بن إسحاق", "correct_names": ["الثوري", "ابن عيينة", "وهيب"], "verdict_quote": "ولم يذكروا بينهما جده علي بن الحسين، وقولهم هو المحفوظ."}
+{"case": 209, "none": true, "why": "The mahfuz from Ata' is an unnamed mursal; several divergent named routes with no accepted named side."}

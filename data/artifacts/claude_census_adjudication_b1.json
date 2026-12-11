@@ -1,0 +1,32 @@
+{
+ "_note": "Hand adjudication of NAMED_OTHER candidates (round 5). key = row|value|clause prefix (25 chars). verdict OWN overrides the automatic class; FOREIGN keeps it with the given mechanism.",
+ "OWN": {
+  "91|248": "place: بسر من رأى",
+  "216|244": "place: بسر من رأى",
+  "2741|267": "place: بسر من رأى",
+  "8658|250": "place: بسر من رأى",
+  "159|263": "subject's nisba (al-Sulami)",
+  "2741|257": "subject's nisba (al-Tarqufi)",
+  "3087|233": "subject is al-Asma'i",
+  "3033|224": "subject's kunya (Abu Salih, 'Abd al-Ghaffar ibn Dawud)",
+  "2923|73": "event with the subject (killed with Ibn al-Zubayr)",
+  "9506|73": "event with the subject (killed with Ibn al-Zubayr)",
+  "9288|35": "event day (Marj al-Suffar)",
+  "9798|88": "subject 'Uthman; clause gives age only",
+  "6962|[65, 86]": "demonstrative: مات هذا = the subject",
+  "4584|240": "regex straddle: Qutayba's own death (240) after مات الأعمش،"
+ },
+ "FOREIGN_MECH": {
+  "3019": "SLICER_BLEED+COMPARISON (entry 3468 holds entry 3469 Ibn 'Awn's death list)",
+  "3510": "SLICER_BLEED, old-set (adjacent entry 3486 Abu Salih's death in entry 3485)",
+  "5392": "SLICER_BLEED, old-set (adjacent entry 5848 al-Marrar's death in entry 5847)",
+  "9719": "COMPARISON (Ibn 'Awn's own entry lists the deaths of Ayyub, Mansur, Yunus)",
+  "4558": "KIN (father Muhammad ibn Abi Bakr's killing)"
+ },
+ "FOREIGN_CAND": {
+  "1592|271": "SLICER_BLEED, old-set: age-summed copy of entry 1707 Khalaf ibn Khalifa's death clause (181, aged 90)"
+ },
+ "FOREIGN_ROW": {
+  "3019": "SLICER_BLEED: member chunk (7,881 chars) is entry 3469 Ibn 'Awn's text; its header was not detected by the line-start screen"
+ }
+}

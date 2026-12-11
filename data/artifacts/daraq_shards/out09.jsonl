@@ -1,0 +1,45 @@
+{"case": 2233, "hub_name": "ابن عيينة", "erring_name": "سعيد بن منصور", "correct_names": ["الحميدي", "ابن المبارك", "قتيبة بن سعيد"], "verdict_quote": "رووه عن ابن عيينة، عن صفوان، عن عطاء مرسلا، وهو الصحيح"}
+{"case": 2237, "none": true, "why": "tentative verdict (يشبه أن يكون القول قول الليث); no narrator ruled erring"}
+{"case": 2242, "none": true, "why": "verdict concerns the correct form of Ibn Abi Sa'sa'a's name, not a branch rejection"}
+{"case": 2247, "none": true, "why": "preference stated but erring party ambiguous between خلف بن هشام and أحمد بن نجدة الهروي; no explicit وهم"}
+{"case": 2249, "hub_name": "الأعمش", "erring_name": "جرير بن عبد الحميد", "correct_names": ["أبو إسحاق الفزاري", "مندل بن علي", "عمار بن رزيق"], "verdict_quote": "فرووه عن الأعمش، عن سعد الطائي، عن عطية، عن أبي سعيد، وهو الصواب"}
+{"case": 2257, "none": true, "why": "attribution to Qaz'a rejected wholesale (لا يصح عن قزعة); no named erring narrator"}
+{"case": 2259, "hub_name": "جابر الجعفي", "erring_name": "أبو شيبة", "correct_names": ["الثوري"], "verdict_quote": "رواه عن جابر، عن محمد بن كعب القرظي، عن أبي سعيد، والقول قول الثوري"}
+{"case": 2276, "hub_name": "قتادة", "erring_name": "عبد الحميد بن الحسن الهلالي", "correct_names": ["شعبة", "هشام", "سعيد", "يزيد التستري"], "verdict_quote": "فرواه عن قتادة، عن أبي المليح الهذلي، عن أبيه، ووهم فيه"}
+{"case": 2277, "hub_name": "أبو بشر جعفر بن أبي وحشية", "erring_name": "الأعمش", "correct_names": ["شعبة", "هشيم"], "verdict_quote": "وخالفه شعبة، وهشيم، فروياه عن أبي بشر، عن أبي المتوكل، عن أبي سعيد، وهو الصحيح"}
+{"case": 2287, "hub_name": "سهيل بن أبي صالح", "erring_name": "عبيدة بن الأسود الهمداني الكوفي", "correct_names": ["شعبة", "زهير", "خالد الواسطي", "إسماعيل بن زكريا", "جرير", "أبو حمزة"], "verdict_quote": "فرواه عن سهيل، عن النعمان بن أبي عياش، عن أبي سعيد، ووهم فيه والأول أصح"}
+{"case": 2292, "hub_name": "أبي الخليل صالح بن أبي مريم", "erring_name": "عثمان البتي", "correct_names": ["قتادة"], "verdict_quote": "فرواه عن أبي الخليل، عن أبي سعيد، ولم يذكر أبا علقمة، وقول قتادة أصح"}
+{"case": 2294, "none": true, "why": "routes stated with no verdict"}
+{"case": 2298, "none": true, "why": "only أشبهها بالصواب (tentative) among three divergent routes"}
+{"case": 2299, "hub_name": "أنس بن سيرين", "erring_name": "ابن عون", "correct_names": ["شعبة", "أيوب السختياني", "خالد الحذاء"], "verdict_quote": "والقول قول شعبة ومن تابعه"}
+{"case": 2303, "none": true, "why": "والمرسل أصح but divergence runs through sub-routes below Waki'; erring party ambiguous"}
+{"case": 2307, "none": true, "why": "routes listed with a weakness note on Abu Dawud; no adjudication"}
+{"case": 2314, "hub_name": "مسعر", "erring_name": "ابن عيينة", "correct_names": ["أبو نعيم", "محمد بن بشر", "أبو أحمد الزبيري", "يعلى بن عبيد"], "verdict_quote": "وخالفهم ابن عيينة، فرواه عن مسعر، عن المختار بن فلفل، عن أنس، والأول أصح"}
+{"case": 2319, "hub_name": "ثابت", "erring_name": "مبارك بن فضالة", "correct_names": ["حماد بن سلمة"], "verdict_quote": "عن رجل من أصحاب النبي ﷺ.\nوالقول قول حماد."}
+{"case": 2320, "none": true, "why": "divergent route noted with والله أعلم only; no ruling"}
+{"case": 2323, "hub_name": "حماد بن سلمة", "erring_name": "روح بن عبادة", "correct_names": ["أبو سلمة التبوذكي", "حجاج بن منهال"], "verdict_quote": "فروياه عن حماد، عن ثابت، وحميد في آخرين عن الحسن البصري مرسلا، عن النبي ﷺ، وهو الصحيح، عن حماد"}
+{"case": 2328, "hub_name": "حماد بن سلمة", "erring_name": "أحمد بن أبي سليمان القواريري", "correct_names": ["عبد الأعلى بن حماد"], "verdict_quote": "فرواه أحمد بن أبي سليمان القواريري، وكان ضعيفا، عن حماد بن سلمة، عن ثابت، عن أنس، ووهم فيه"}
+{"case": 2330, "hub_name": "حماد بن سلمة", "erring_name": "مؤمل", "correct_names": ["حجاج"], "verdict_quote": "وخالفه حجاج؛ فرواه عن حماد، عن ثابت، وحميد، ويونس، عن الحسن، عن النبي ﷺ مرسلا، وهو الصواب"}
+{"case": 2333, "hub_name": "شعبة", "erring_name": "أبو بكر بن أبي شيبة", "correct_names": ["غندر", "معاذ بن معاذ", "أبو داود"], "verdict_quote": "والصواب ما رواه غندر، ومعاذ بن معاذ، وأبو داود، عن شعبة، عن سيار، أبي الحكم"}
+{"case": 2341, "hub_name": "ثابت", "erring_name": "ديلم بن غزوان", "correct_names": ["حماد بن سلمة"], "verdict_quote": "والصحيح: عن حماد بن سلمة، عن ثابت، عن كنانة بن نعيم، عن أبي برزة"}
+{"case": 2342, "none": true, "why": "routes stated without any verdict"}
+{"case": 2348, "hub_name": "حماد بن سلمة", "erring_name": "حرمي بن عمارة", "correct_names": ["وكيع", "أبو عمر الحوضي"], "verdict_quote": "وخالفهما وكيع، وأبو عمر الحوضي؛ فروياه عن حماد، عن ثمامة مرسلا، وهو الصحيح"}
+{"case": 2351, "none": true, "why": "both named routes ruled وهم (وكلاهما وهم); accepted version has no named transmitter"}
+{"case": 2357, "none": true, "why": "وهم present but erring party ambiguous among ابن وهب/ابن لهيعة/يحيى بن أيوب; final verdict only أشبهها بالصواب"}
+{"case": 2370, "hub_name": "حميد", "erring_name": "زهير بن معاوية", "correct_names": ["حماد بن زيد", "ابن عيينة", "هشيم", "يزيد بن زريع"], "verdict_quote": "والأول أصح؛ لأن حميدا سمعه من أنس"}
+{"case": 2374, "hub_name": "حميد", "erring_name": "مالك", "correct_names": ["إبراهيم بن حمزة", "يحيى بن سليمان بن نضلة", "إسماعيل بن جعفر", "بشر بن المفضل", "أبو خالد الأحمر", "معتمر بن سليمان"], "verdict_quote": "جعلوا آخر الحديث من قول أنس، وهو الصواب"}
+{"case": 2375, "none": true, "why": "single route ruled وهم with no competing named students"}
+{"case": 2378, "hub_name": "شعبة", "erring_name": "شبابة", "correct_names": ["خالد بن الحارث"], "verdict_quote": "وقال خالد بن الحارث: عن شعبة عن قتادة: سمعت أنسا، فأفسد قول من قال: عن الحسن، وخالد أحد الأثبات"}
+{"case": 2381, "none": true, "why": "only أشبه بالصواب (tentative)"}
+{"case": 2383, "none": true, "why": "both routes ruled وهم (ووهما فيه); المحفوظ version has no named transmitter"}
+{"case": 2388, "hub_name": "هشام بن حسان", "erring_name": "بقية", "correct_names": ["أبو شهاب الحناط"], "verdict_quote": "وخالفه أبو شهاب الحناط، فرواه عن (هشام) ، عن الحسن، عن بعض أصحاب النبي ﷺ، وهو الصواب"}
+{"case": 2392, "hub_name": "قتادة", "erring_name": "سعيد بن أبي عروبة", "correct_names": ["شعبة"], "verdict_quote": "وخالفه يزيد بن زريع، والبرساني، وغندر، رووه عن شعبة، عن قتادة، عن أنس، ليس فيه: الحسن، وهو الصواب"}
+{"case": 2396, "none": true, "why": "only أشبهها بالصواب (tentative) among three routes"}
+{"case": 2398, "none": true, "why": "dispute over the identity/nasab of Habib (ابن أبي ثابت vs أبو عميرة الإسكاف), not transmission branches"}
+{"case": 2402, "none": true, "why": "tentative verdict (ويشبه أن يكون القول قول أبي عوانة)"}
+{"case": 2405, "hub_name": "الأوزاعي", "erring_name": "محمد بن مصعب", "correct_names": ["الوليد بن مسلم", "بشر بن بكر", "محمد بن عيسى بن سميع"], "verdict_quote": "فرووه عن الأوزاعي، عن إسحاق بن عبد الله بن أبي طلحة، عن أنس، وهو الصحيح"}
+{"case": 2411, "hub_name": "عبد الرحمن بن يزيد بن جابر", "erring_name": "عمر بن عبد الواحد", "correct_names": ["ابن المبارك", "الوليد بن مزيد"], "verdict_quote": "وقول ابن المبارك والوليد بن مزيد هو الصواب"}
+{"case": 2414, "hub_name": "التيمي", "erring_name": "مندل", "correct_names": ["معتمر بن سليمان", "هشيم", "ابن المبارك", "ثابت بن يزيد"], "verdict_quote": "وخالفه معتمر بن سليمان، وهشيم، وابن المبارك، وثابت بن يزيد، فرووه عن التيمي، عن أبي مجلز مرسلا عن النبي ﷺ، وهو الصحيح"}
+{"case": 2417, "hub_name": "سليمان التيمي", "erring_name": "حماد بن سلمة", "correct_names": ["المعتمر", "بشر بن المفضل", "يزيد بن هارون"], "verdict_quote": "فرووه عن سليمان التيمي، عن أنس، عن بعض أصحاب النبي ﷺ، لم يسم، وهو المحفوظ"}
+{"case": 2419, "none": true, "why": "variation attributed to the hub's own uncertainty (يشبه أن يكون التيمي كان يشك في رفعه); no student ruled erring"}
+{"case": 2421, "hub_name": "الأعمش", "erring_name": "يوسف بن خالد السمتي", "correct_names": ["سعد بن الصلت"], "verdict_quote": "وخالفه سعد بن الصلت، رواه عن الأعمش، عن مسلم الأعور، عن أنس.\nوهو أصح"}

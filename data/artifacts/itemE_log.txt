@@ -1,0 +1,10 @@
+assembly (c): 13337945 | normalized: 13431859
+spans_c boundaries: 8180
+spans assigned (alignment, normalized prefix): 0/11047
+spans in normalized space: 9194/11047
+rows with lists: 9194 | teacher items: 96821 | student items: 172101
+Traceback (most recent call last):
+  File "/home/hatch/workspace/hadith-library/prototype/itemE_build.py", line 23, in <module>
+    o = json.loads(l); audit[o['row']] = o
+                             ~^^^^^^^
+KeyError: 'row'

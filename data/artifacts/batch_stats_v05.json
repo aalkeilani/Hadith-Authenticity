@@ -1,0 +1,80 @@
+{
+ "chunks": 7632,
+ "xref_stubs": 69,
+ "with_sections": 6650,
+ "tuples": 9850,
+ "bio_segments": 6641,
+ "death_extracted": 265,
+ "birth_extracted": 26,
+ "nonqal_tuples": 45,
+ "blacklist_filtered": 452,
+ "groups": 8677,
+ "comparatives": 95,
+ "superlatives": 61,
+ "sama_notes": 508,
+ "failures": 16966,
+ "entries_with_refs": 6347,
+ "refs_total": 38254,
+ "feeds": {
+  "GLOBAL_VERDICT": 8592,
+  "PEER_RANK": 44,
+  "DELTA_PAIR": 40,
+  "SHUDHUDH": 1
+ },
+ "scopes": {
+  "GLOBAL": 8505,
+  "TIME": 58,
+  "PAIR": 112,
+  "GLOBAL_EXCEPT_PAIR": 2
+ },
+ "top_failure_critics": [
+  [
+   "أبو حاتم",
+   735
+  ],
+  [
+   "يحيى بن معين",
+   638
+  ],
+  [
+   "البخاري",
+   551
+  ],
+  [
+   "أبو حاتم الرازي",
+   360
+  ],
+  [
+   "أبو أحمد بن عدي",
+   329
+  ],
+  [
+   "أحمد بن حنبل",
+   305
+  ],
+  [
+   "عبد الرحمن بن أبي حاتم",
+   228
+  ],
+  [
+   "أبو داود",
+   220
+  ],
+  [
+   "أبو زرعة",
+   206
+  ],
+  [
+   "علي بن المديني",
+   180
+  ],
+  [
+   "أبو عبيد الآجري",
+   173
+  ],
+  [
+   "أبي داود",
+   157
+  ]
+ ]
+}

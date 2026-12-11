@@ -1,0 +1,61 @@
+{
+ "rows_with_med": 2489,
+ "candidates": 3387,
+ "candidate_class": {
+  "OWN": 1746,
+  "OWN_NOCTX": 825,
+  "NAMED_OTHER": 25,
+  "TAQRIB": 596,
+  "BLEED": 190,
+  "DUPLICATE": 4,
+  "KIN": 1
+ },
+ "bleed_candidates_by_origin": {
+  "zone": 140,
+  "old": 50
+ },
+ "artifact_flags": {
+  "AGE_SUM": 28,
+  "OTHER_PARSE": 7,
+  "CALIPH_MAP": 23,
+  "ALT_SUM": 121,
+  "WORDFORM": 47,
+  "ELLIPTICAL": 12,
+  "REL_SUM": 9
+ },
+ "row_status": {
+  "ARTIFACT_ONLY": 85,
+  "CLEAN": 1621,
+  "UNVERIFIABLE_OLD_ONLY": 523,
+  "ARTIFACT_PRESENT_NO_EFFECT": 80,
+  "FOREIGN_SHIFTS_MED": 15,
+  "FOREIGN_ONLY": 106,
+  "ARTIFACT_SHIFTS_MED": 37,
+  "FOREIGN_PRESENT_NO_EFFECT": 22
+ },
+ "row_status_identity_ok": {
+  "CLEAN": 1459,
+  "UNVERIFIABLE_OLD_ONLY": 501,
+  "ARTIFACT_ONLY": 77,
+  "ARTIFACT_PRESENT_NO_EFFECT": 74,
+  "FOREIGN_ONLY": 91,
+  "ARTIFACT_SHIFTS_MED": 28,
+  "FOREIGN_SHIFTS_MED": 13,
+  "FOREIGN_PRESENT_NO_EFFECT": 19
+ },
+ "identity_uncertain_rows": 227,
+ "foreign_rows": 143,
+ "foreign_rows_by_mechanism": {
+  "COMPARISON": 17,
+  "SLICER_BLEED": 122,
+  "DUPLICATE_HARVEST": 3,
+  "EVENT_ABOUT_OTHER": 2,
+  "KIN": 1
+ },
+ "foreign_rows_identity_uncertain": 20,
+ "med_shift_when_foreign_removed": {
+  "gt2": 15,
+  "gt10": 11,
+  "gt25": 5
+ }
+}

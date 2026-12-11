@@ -1,0 +1,4 @@
+  File "/home/hatch/workspace/hadith-library/prototype/fit_pass1_ent19.py", line 20
+    rows = [json.loads(l) for l in open('tahdhib_merged_v49hs.jsonl', encoding='utf-8')  # B-dataset (purge applied); final re-gate run re-points this at the post-sweep file]
+           ^
+SyntaxError: '[' was never closed

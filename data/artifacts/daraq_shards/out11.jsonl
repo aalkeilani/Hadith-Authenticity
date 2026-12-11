@@ -1,0 +1,45 @@
+{"case": 2622, "hub_name": "ابن جريج", "erring_name": "محمد بن عمرو اليافعي", "correct_names": ["عبد الله بن سعيد بن صفوان الأموي", "حجاج بن محمد", "محمد بن بكر"], "verdict_quote": "وخالفهم محمد بن عمرو اليافعي، فرواه عن ابن جريج، عن أيوب، لم يذكر بينهما: معمرا.\nوالقول قول من ذكر فيه معمرا"}
+{"case": 2627, "hub_name": "أيوب", "erring_name": "الربيع بن بدر", "correct_names": ["حماد بن زيد"], "verdict_quote": "وخالفه حماد بن زيد، عن أيوب، قال: قرأت في كتاب أبي قلابة، لم يجاوز به.\nوهو أصح"}
+{"case": 2631, "none": true, "why": "only معاوية بن هشام's insertion of بكر ruled وهم; no verdict chooses between the أبو نعامة and أبو قلابة branches"}
+{"case": 2632, "hub_name": "أيوب السختياني", "erring_name": "الحسن بن أبي جعفر", "correct_names": ["عبد الوارث", "عبد الوهاب الثقفي", "الحارث بن عمير"], "verdict_quote": "وخالفه عبد الوارث، وعبد الوهاب الثقفي، والحارث بن عمير، فرووه عن أيوب، عن أبي قلابة مرسلا، وهو أصح"}
+{"case": 2638, "none": true, "why": "tentative name-correction (أحسب المسعودي لم يضبط اسمه) with no competing named students of a hub"}
+{"case": 2646, "hub_name": "معمر", "erring_name": "عبد الواحد بن زياد", "correct_names": ["عبد الأعلى بن عبد الأعلى", "عبد الرزاق"], "verdict_quote": "فرواه عن معمر، عن الزهري، عن سهل بن سعد، ووهم فيه.\nوالصواب قول من رواه عن الزهري، عن أبي أمامة بن سهل"}
+{"case": 2647, "none": true, "why": "single route ruled وهم; the الصواب version from ابن عيينة has no named transmitter"}
+{"case": 2648, "hub_name": "الزهري", "erring_name": "عبد العزيز بن حصين", "correct_names": ["معمر", "النعمان بن راشد", "محمد بن أبي حفصة", "إبراهيم بن إسماعيل بن مجمع"], "verdict_quote": "فرواه عبد العزيز بن حصين، عن الزهري، عن أبي أمامة بن سهل بن حنيف ولم يتابع عليه"}
+{"case": 2651, "none": true, "why": "accepted mursal version transmitted by unnamed غير ابن فضيل; only ابن فضيل named on the erring side"}
+{"case": 2660, "hub_name": "جرير بن عبد الحميد", "erring_name": "عمر بن هارون", "correct_names": ["ابن قدامة"], "verdict_quote": "ورواه عمر بن هارون، عن جرير، عن ثور، عن مكحول، وأسنده عن معاذ بن جبل، عن النبي ﷺ.\nوالمحفوظ أنه موقوف عن مكحول"}
+{"case": 2665, "none": true, "why": "المحفوظ version (عن أيمن عن أبي أمامة) is given without a clearly named transmitter; competing routes not cleanly adjudicated"}
+{"case": 2666, "none": true, "why": "dispute is a تصحيف of the shaykh's name (جابر بن كريب vs حاتم بن حريث), not a competing transmission branch"}
+{"case": 2671, "none": true, "why": "routes stated (including يزيد بن هارون's irsal) but no verdict adjudicating the branches in the case's discussion"}
+{"case": 2673, "none": true, "why": "both routes declared محفوظان; only a mild inclination (كأن القلب إلى قول ابن وهب أسكن), no rejection"}
+{"case": 2677, "none": true, "why": "the case's own discussion is missing/truncated (only the opening line); the rest is adjacent-case bleed"}
+{"case": 2680, "hub_name": "نافع", "erring_name": "أيوب", "correct_names": ["خالد بن الحارث", "عبد الرزاق"], "verdict_quote": "ورووه عن نافع، عن ابن عمر، عن النبي ﷺ، ووهم فيه في موضعين"}
+{"case": 2687, "none": true, "why": "dispute is only a wording variant (للرجل vs للراجل) between two groups of الثوري's students; no route ruled an error"}
+{"case": 2696, "none": true, "why": "رفع/وقف routes stated without a verdict adjudicating them"}
+{"case": 2700, "none": true, "why": "several divergent routes stated with no verdict choosing among them"}
+{"case": 2711, "none": true, "why": "عبد الله بن عون الخراز's route ruled وهم, but the accepted version (عن عبيد الله عن الزهري...) has no named transmitter; parallel مالك/فليح sub-disputes likewise anonymous"}
+{"case": 2725, "hub_name": "عبد العزيز بن أبي رواد", "erring_name": "إبراهيم بن عبد العزيز بن عبد الملك بن أبي محذورة", "correct_names": ["شعيب بن حرب"], "verdict_quote": "وخالفه شعيب بن حرب، رواه عن عبد العزيز بن أبي رواد، عن نافع، عن مؤذن عمر، أنه قال له ذلك، ولم يرفعه.\nوالمرسل أصح"}
+{"case": 2748, "none": true, "why": "accepted version transmitted by unnamed غيره; only أحمد بن مطهر's route named"}
+{"case": 2752, "none": true, "why": "إبراهيم بن أبي معاوية ruled وهم for saying ابن عباس, but the accepted version (أبو معاوية's mursal) has no named transmitter"}
+{"case": 2765, "none": true, "why": "المحفوظ form (عن عبد الكريم عن طاووس مرسلا) matches neither named route exactly and has no named transmitter"}
+{"case": 2766, "none": true, "why": "وصل/إرسال routes from عبد الوهاب الثقفي stated without a verdict"}
+{"case": 2774, "none": true, "why": "the عبد الله بن دينار version is corroborated by شعبة ومالك وغيرهما, but no explicit verdict term adjudicates سعيد بن يحيى اللخمي's عمرو بن دينار route"}
+{"case": 2776, "hub_name": "شعبة", "erring_name": "أبي زيد الهروي", "correct_names": ["معاذ بن معاذ", "غندر", "زيد بن الحباب"], "verdict_quote": "وكذلك قال معاذ بن معاذ، وغندر، وزيد بن الحباب، عن شعبة، وهو الصواب"}
+{"case": 2777, "none": true, "why": "the point is حماد بن زيد's non-hearing from عمرو (his route is مرسل); no named narrator ruled erring against a competing accepted branch"}
+{"case": 2781, "none": true, "why": "the وهم is a misattribution between two homonymous teachers (عمرو بن دينار قهرمان آل الزبير vs عمرو بن دينار أبو يحيى); branches do not share one hub"}
+{"case": 2782, "none": true, "why": "إبراهيم بن نصر الكندي ruled وهم, but the accepted version from الثوري (عن عبد الله بن دينار) has no named student transmitter"}
+{"case": 2783, "none": true, "why": "routes stated without a verdict"}
+{"case": 2784, "none": true, "why": "أبو هانئ إسماعيل بن خليفة ruled وهم, but the المحفوظ version from الثوري has no named transmitter"}
+{"case": 2785, "hub_name": "عمرو بن دينار", "erring_name": "محمد بن ذكوان", "correct_names": ["حماد بن زيد"], "verdict_quote": "ومحمد بن ذكوان لين الحديث، والصحيح حديث حماد بن زيد"}
+{"case": 2787, "hub_name": "مبارك بن فضالة", "erring_name": "هيثم بن جميل", "correct_names": ["هشيم"], "verdict_quote": "وخالفه هشيم وغيره، رووه عن مبارك، عن بكر مرسلا.\nوالمرسل أصح"}
+{"case": 2791, "hub_name": "وكيع", "erring_name": "أحمد بن أبي رجاء المصيصي", "correct_names": ["سريج بن يونس"], "verdict_quote": "وخالفه سريج بن يونس وغيره؛ رووه عن وكيع، عن همام، عن قتادة، عن أبي الصديق، وهو الصواب"}
+{"case": 2796, "hub_name": "عبد المجيد بن أبي رواد", "erring_name": "عبيد الله بن محمد الفزاري", "correct_names": ["سريج بن يونس"], "verdict_quote": "وخالفه سريج بن يونس، فرواه عنه، موقوفا.\nوالموقوف أصح"}
+{"case": 2800, "hub_name": "محمد بن سوقة", "erring_name": "أبو معاوية الضرير", "correct_names": ["الثوري"], "verdict_quote": "وخالفه الثوري وغيره، رووه، عن ابن سوقة، عن أبي بكر بن حفص مرسلا.\nوالمرسل هو المحفوظ"}
+{"case": 2805, "hub_name": "الليث بن سعد", "erring_name": "بقية بن الوليد", "correct_names": ["هاشم بن القاسم"], "verdict_quote": "والمحفوظ حديث الليث، عن يزيد بن أبي حبيب، عن ابن عمر، وهو مرسل"}
+{"case": 2821, "none": true, "why": "the rejected version (عن عبد الله بن عمرو) is attributed anonymously (قيل); no named erring narrator"}
+{"case": 2822, "hub_name": "أبو عامر العقدي", "erring_name": "عبد الله بن الهيثم العبدي", "correct_names": ["بندار"], "verdict_quote": "وكذلك رواه أبو حذيفة وغيره، عن الثوري، وهو الصواب"}
+{"case": 2823, "none": true, "why": "verdict is tentative and self-tensioned (رفعه محفوظ yet قول أبي عبيدة أشبه بالصواب); no clean rejection"}
+{"case": 2825, "none": true, "why": "two large groups' routes from أبو أسامة stated with no verdict adjudicating them"}
+{"case": 2833, "hub_name": "الثوري", "erring_name": "أحمد بن عبد الصمد بن علي النهرواني الأنصاري", "correct_names": ["أبو أحمد الزبيري", "عبد الرزاق", "أبو بكر بن أبي شيبة"], "verdict_quote": "عن وكيع، عن الثوري، عن فراس، عن الشعبي، عن زاذان، عن ابن عمر، ووهم في قوله: عن الشعبي"}
+{"case": 2835, "hub_name": "يونس بن عبيد", "erring_name": "بشر بن المفضل", "correct_names": ["حماد بن سلمة"], "verdict_quote": "وخالفه بشر بن المفضل، فرواه عن يونس، عن الحسن مرسلا.\nوقول حماد بن سلمة محفوظ عنه"}
+{"case": 2841, "hub_name": "الزهري", "erring_name": "الحجاج بن أرطاة", "correct_names": ["يونس بن يزيد"], "verdict_quote": "والصواب قول يونس بن يزيد"}

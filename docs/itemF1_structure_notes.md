@@ -1,0 +1,3 @@
+# F1 structural scan (2026-11-23, harakat-stripped counts)
+- Tayalisi (مسند أبي داود الطيالسي, al-Turki ed., catalog 1298, drive 19jOPee1uudgx9hVoTDrQHcZ-MdtYMT_i; local tayalisi_raw.txt, 2,548,866 bytes): 2,856 numbered starts; 2,307 open «حدثنا أبو داود» (Yunus ibn Habib recension frame — root-cut at Abu Dawud al-Tayalisi, the Muwatta pattern). Fully vocalized text; Shamela page markers + ⦗N⦘ folios.
+- Humaydi (مسند الحميدي, Hasan Salim Asad ed., catalog 3002, drive 1DV5ZUo9EQzYnJQfwt8uT7tlOpZiPjJBH; local humaydi_raw.txt, 1,213,826 bytes): 1,292 numbered starts; حدثنا dominant (1,382). No inline إسناده editor grades (0 matches).

@@ -1,0 +1,237 @@
+{
+ "entry": "2399",
+ "death": [
+  158,
+  169
+ ],
+ "birth": null,
+ "bio_segments": 1,
+ "header": " ٢٣٩٩ - خت مق ٤: سفيان بن حسين بن الحسن ، أبو محمد، ويقال: أبو الحسن، الواسطي، مولى عبد الله بن خازم السلمي، ويقال: مولى عبد الرحمن بن سمرة القرشي. ",
+ "teachers_n": 16,
+ "students_n": 12,
+ "raw_tuples": 15,
+ "pooled_groups": [
+  {
+   "critic": "أحمد بن حنبل",
+   "scope_kind": "PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "DELTA_PAIR",
+   "phrases": [
+    "ليس بذاك"
+   ],
+   "vias": [
+    "أبو بكر المروذي"
+   ],
+   "n_obs": 1
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "phrases": [
+    "ليس به بأس"
+   ],
+   "vias": [
+    "عباس الدوري"
+   ],
+   "n_obs": 1
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "PEER_RANK",
+   "phrases": [
+    "ليس من كبار أصحاب",
+    "من كبار أصحاب"
+   ],
+   "vias": [
+    "عباس الدوري"
+   ],
+   "n_obs": 1
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "GLOBAL_EXCEPT_PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "GLOBAL_VERDICT",
+   "phrases": [
+    "ثقة",
+    "لا يدفع"
+   ],
+   "vias": [
+    "أبو بكر بن أبي خيثمة"
+   ],
+   "n_obs": 1
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "DELTA_PAIR",
+   "phrases": [
+    "ليس بذاك"
+   ],
+   "vias": [
+    "أبو بكر بن أبي خيثمة"
+   ],
+   "n_obs": 1
+  },
+  {
+   "critic": "أحمد بن عبد الله العجلي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "phrases": [
+    "ثقة"
+   ],
+   "vias": [],
+   "n_obs": 1
+  },
+  {
+   "critic": "عثمان بن أبي شيبة",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "phrases": [
+    "ثقة",
+    "مضطرب"
+   ],
+   "vias": [],
+   "n_obs": 1
+  },
+  {
+   "critic": "محمد بن سعد",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "phrases": [
+    "ثقة",
+    "يخطئ"
+   ],
+   "vias": [],
+   "n_obs": 1
+  },
+  {
+   "critic": "يعقوب بن شيبة",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "phrases": [
+    "ثقة",
+    "صدوق"
+   ],
+   "vias": [],
+   "n_obs": 1
+  },
+  {
+   "critic": "النسائي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "phrases": [
+    "ليس به بأس"
+   ],
+   "vias": [],
+   "n_obs": 1
+  },
+  {
+   "critic": "النسائي",
+   "scope_kind": "PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "GLOBAL_VERDICT",
+   "phrases": [],
+   "vias": [],
+   "n_obs": 1
+  },
+  {
+   "critic": "أبو أحمد بن عدي",
+   "scope_kind": "GLOBAL_EXCEPT_PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "GLOBAL_VERDICT",
+   "phrases": [
+    "صالح الحديث"
+   ],
+   "vias": [],
+   "n_obs": 1
+  },
+  {
+   "critic": "أبو أحمد بن عدي",
+   "scope_kind": "PAIR",
+   "scope_teacher": "محمد بن مسلم بن شهاب الزهري",
+   "feeds": "SHUDHUDH",
+   "phrases": [
+    "خالف الناس"
+   ],
+   "vias": [],
+   "n_obs": 1
+  },
+  {
+   "critic": "عبد الرحمن بن يوسف بن خراش",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "feeds": "GLOBAL_VERDICT",
+   "phrases": [
+    "لين الحديث"
+   ],
+   "vias": [],
+   "n_obs": 1
+  }
+ ],
+ "comparatives": [],
+ "sama_notes": [
+  {
+   "critic": "يحيى بن معين",
+   "teacher": "محمد بن مسلم بن شهاب الزهري",
+   "raw": "إنما سمع منه بالموسم ."
+  }
+ ],
+ "cross_book_refs": [
+  {
+   "book": "الجرح والتعديل",
+   "ref_raw": "٤ / الترجمة ٩٧٤"
+  },
+  {
+   "book": "ميزان الاعتدال",
+   "ref_raw": "٢ / الترجمة ٣٣١١"
+  },
+  {
+   "book": "الكاشف",
+   "ref_raw": "١ / الترجمة ٢٠١٠"
+  },
+  {
+   "book": "تذهيب التهذيب",
+   "ref_raw": "٢ / الورقة ٣٢"
+  },
+  {
+   "book": "سير أعلام النبلاء",
+   "ref_raw": "٧ / ٣٠٢"
+  },
+  {
+   "book": "تاريخ بغداد",
+   "ref_raw": "٩ / ١٤٩"
+  },
+  {
+   "book": "ثقات ابن حبان",
+   "ref_raw": "١ / الورقة ١٦٥"
+  },
+  {
+   "book": "طبقات ابن سعد",
+   "ref_raw": "٧ / ٣٠٢"
+  },
+  {
+   "book": "المغني",
+   "ref_raw": "١ / الترجمة ٢٤٨٠"
+  },
+  {
+   "book": "خلاصة الخزرجي",
+   "ref_raw": "١ / الترجمة ٢٥٧٧"
+  },
+  {
+   "book": "إكمال مغلطاي",
+   "ref_raw": "٢ / الورقة ١٠٢"
+  }
+ ],
+ "failures": []
+}

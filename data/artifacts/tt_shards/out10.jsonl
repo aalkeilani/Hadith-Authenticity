@@ -1,0 +1,333 @@
+{"sid": 3330, "cls": "OTHER_NARRATOR"}
+{"sid": 3331, "cls": "OTHER_NARRATOR"}
+{"sid": 3332, "cls": "OTHER_NARRATOR"}
+{"sid": 3333, "cls": "OTHER_NARRATOR"}
+{"sid": 3334, "cls": "VERDICT", "critic": "ابن معين", "phrase": "ليس بشيء، ولا يكتب حديثه"}
+{"sid": 3335, "cls": "OTHER_NARRATOR"}
+{"sid": 3336, "cls": "VERDICT", "critic": "الدولابي", "phrase": "وكان ثقة"}
+{"sid": 3337, "cls": "VERDICT", "critic": "العجلي", "phrase": "وثقه"}
+{"sid": 3338, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3339, "cls": "NOISE"}
+{"sid": 3340, "cls": "NOISE"}
+{"sid": 3341, "cls": "NOISE"}
+{"sid": 3342, "cls": "OTHER_NARRATOR"}
+{"sid": 3343, "cls": "VERDICT", "critic": "أبو حاتم", "phrase": "ليس بالمشهور"}
+{"sid": 3344, "cls": "NOISE"}
+{"sid": 3345, "cls": "OTHER_NARRATOR"}
+{"sid": 3346, "cls": "VERDICT", "critic": "الساجي", "phrase": "منكر الحديث"}
+{"sid": 3347, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3348, "cls": "NOISE"}
+{"sid": 3349, "cls": "NOISE"}
+{"sid": 3350, "cls": "OTHER_NARRATOR"}
+{"sid": 3351, "cls": "OTHER_NARRATOR"}
+{"sid": 3352, "cls": "LINK"}
+{"sid": 3353, "cls": "OTHER_NARRATOR"}
+{"sid": 3354, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3355, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3356, "cls": "NOISE"}
+{"sid": 3357, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3358, "cls": "NOISE"}
+{"sid": 3359, "cls": "NOISE"}
+{"sid": 3360, "cls": "VERDICT", "critic": "يحيى بن معين", "phrase": "ثقة"}
+{"sid": 3361, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3362, "cls": "VERDICT", "critic": "مسلمة", "phrase": "وثقه"}
+{"sid": 3363, "cls": "OTHER_NARRATOR"}
+{"sid": 3364, "cls": "OTHER_NARRATOR"}
+{"sid": 3365, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3366, "cls": "NOISE"}
+{"sid": 3367, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3368, "cls": "OTHER_NARRATOR"}
+{"sid": 3369, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "يخطئ"}
+{"sid": 3370, "cls": "VERDICT", "critic": "الساجي", "phrase": "فيه ضعف"}
+{"sid": 3371, "cls": "VERDICT", "critic": "البخاري", "phrase": "ثقة"}
+{"sid": 3372, "cls": "VERDICT", "critic": "ابن حزم", "phrase": "لا يعرف من هو"}
+{"sid": 3373, "cls": "NOISE"}
+{"sid": 3374, "cls": "NOISE"}
+{"sid": 3375, "cls": "OTHER_NARRATOR"}
+{"sid": 3376, "cls": "NOISE"}
+{"sid": 3377, "cls": "OTHER_NARRATOR"}
+{"sid": 3378, "cls": "OTHER_NARRATOR"}
+{"sid": 3379, "cls": "OTHER_NARRATOR"}
+{"sid": 3380, "cls": "VERDICT", "critic": "العقيلي", "phrase": "في حديثه عن غير ابن جريج وهم"}
+{"sid": 3381, "cls": "OTHER_NARRATOR"}
+{"sid": 3382, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "لا يحتج بخبره"}
+{"sid": 3383, "cls": "NOISE"}
+{"sid": 3384, "cls": "VERDICT", "critic": "الحاكم أبو أحمد", "phrase": "حديثه ليس بالمستقيم"}
+{"sid": 3385, "cls": "VERDICT", "critic": "النسائي", "phrase": "ليس بشيء"}
+{"sid": 3386, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3387, "cls": "NOISE"}
+{"sid": 3388, "cls": "VERDICT", "critic": "ابن القطان", "phrase": "لا يعرف حاله"}
+{"sid": 3389, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3390, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "ربما أخطأ"}
+{"sid": 3391, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3392, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3393, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3394, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3395, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3396, "cls": "OTHER_NARRATOR"}
+{"sid": 3397, "cls": "OTHER_NARRATOR"}
+{"sid": 3398, "cls": "VERDICT", "critic": "العقيلي", "phrase": "لم يتابع عليه"}
+{"sid": 3399, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "لا أرى بحديثه بأسا"}
+{"sid": 3400, "cls": "NOISE"}
+{"sid": 3401, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "يخطئ"}
+{"sid": 3402, "cls": "VERDICT", "critic": "ابن سعد", "phrase": "ثقة قليل الحديث"}
+{"sid": 3403, "cls": "VERDICT", "critic": "عثمان بن أبي شيبة", "phrase": "أثنى عليه"}
+{"sid": 3404, "cls": "NOISE"}
+{"sid": 3405, "cls": "VERDICT", "critic": "أبو زرعة", "phrase": "ليس هو بأقوى ما يكون"}
+{"sid": 3406, "cls": "OTHER_NARRATOR"}
+{"sid": 3407, "cls": "NOISE"}
+{"sid": 3408, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "حديثه عن أنس، منكر"}
+{"sid": 3409, "cls": "VERDICT", "critic": "يعقوب بن سفيان", "phrase": "ثقة"}
+{"sid": 3410, "cls": "OTHER_NARRATOR"}
+{"sid": 3411, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3412, "cls": "OTHER_NARRATOR"}
+{"sid": 3413, "cls": "VERDICT", "critic": "ابن قانع", "phrase": "صالح"}
+{"sid": 3414, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3415, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3416, "cls": "OTHER_NARRATOR"}
+{"sid": 3417, "cls": "NOISE"}
+{"sid": 3418, "cls": "OTHER_NARRATOR"}
+{"sid": 3419, "cls": "OTHER_NARRATOR"}
+{"sid": 3420, "cls": "NOISE"}
+{"sid": 3421, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "لا تحل الرواية عنه"}
+{"sid": 3422, "cls": "VERDICT", "critic": "ابن عدي", "phrase": "ليس بالمعروف"}
+{"sid": 3423, "cls": "OTHER_NARRATOR"}
+{"sid": 3424, "cls": "VERDICT", "critic": "محمد", "phrase": "وكان ذا ثبت"}
+{"sid": 3425, "cls": "NOISE"}
+{"sid": 3426, "cls": "OTHER_NARRATOR"}
+{"sid": 3427, "cls": "NOISE"}
+{"sid": 3428, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3429, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3430, "cls": "NOISE"}
+{"sid": 3431, "cls": "NOISE"}
+{"sid": 3432, "cls": "OTHER_NARRATOR"}
+{"sid": 3433, "cls": "OTHER_NARRATOR"}
+{"sid": 3434, "cls": "VERDICT", "critic": "ابن سعد", "phrase": "ثقة صدوقا"}
+{"sid": 3435, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3436, "cls": "VERDICT", "critic": "أحمد", "phrase": "روى حديثا منكرا"}
+{"sid": 3437, "cls": "OTHER_NARRATOR"}
+{"sid": 3438, "cls": "VERDICT", "critic": "الخطيب", "phrase": "منكر جدا من حديثه"}
+{"sid": 3439, "cls": "NOISE"}
+{"sid": 3440, "cls": "VERDICT", "critic": "ابن القطان", "phrase": "لا يعرف حاله"}
+{"sid": 3441, "cls": "NOISE"}
+{"sid": 3442, "cls": "NOISE"}
+{"sid": 3443, "cls": "OTHER_NARRATOR"}
+{"sid": 3444, "cls": "VERDICT", "critic": "ابن المديني", "phrase": "مجهول"}
+{"sid": 3445, "cls": "VERDICT", "critic": "ابن حبان", "phrase": "كثير الخطأ، فاحش الوهم"}
+{"sid": 3446, "cls": "VERDICT", "critic": "أبو داود", "phrase": "معروف"}
+{"sid": 3447, "cls": "VERDICT", "critic": "أبو حاتم", "phrase": "ثقة"}
+{"sid": 3448, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3449, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3450, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3451, "cls": "NOISE"}
+{"sid": 3452, "cls": "VERDICT", "critic": "يعقوب بن سفيان", "phrase": "لا نعلم أحدا روى عن أبي الخطاب هذا"}
+{"sid": 3453, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3454, "cls": "NOISE"}
+{"sid": 3455, "cls": "LISTING"}
+{"sid": 3456, "cls": "VERDICT", "critic": "ابن القطان", "phrase": "لا يعرف"}
+{"sid": 3457, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3458, "cls": "VERDICT", "critic": "النسائي", "phrase": "ثقه"}
+{"sid": 3459, "cls": "NOISE"}
+{"sid": 3460, "cls": "NOISE"}
+{"sid": 3461, "cls": "NOISE"}
+{"sid": 3462, "cls": "OTHER_NARRATOR"}
+{"sid": 3463, "cls": "OTHER_NARRATOR"}
+{"sid": 3464, "cls": "NOISE"}
+{"sid": 3465, "cls": "NOISE"}
+{"sid": 3466, "cls": "VERDICT", "critic": "الذهبي", "phrase": "لا يعرف"}
+{"sid": 3467, "cls": "NOISE"}
+{"sid": 3468, "cls": "NOISE"}
+{"sid": 3469, "cls": "VERDICT", "critic": "الحاكم أبو أحمد", "phrase": "ليس حديثه بالقائم"}
+{"sid": 3470, "cls": "VERDICT", "critic": "مسلمة بن قاسم", "phrase": "وكان ثقة"}
+{"sid": 3471, "cls": "NOISE"}
+{"sid": 3472, "cls": "NOISE"}
+{"sid": 3473, "cls": "VERDICT", "critic": "موسى بن هارون", "phrase": "من الثقات"}
+{"sid": 3474, "cls": "OTHER_NARRATOR"}
+{"sid": 3475, "cls": "OTHER_NARRATOR"}
+{"sid": 3476, "cls": "VERDICT", "critic": "ابن خزيمة", "phrase": "لا أعرفه بعدالة ولا جرح"}
+{"sid": 3477, "cls": "NOISE"}
+{"sid": 3478, "cls": "NOISE"}
+{"sid": 3479, "cls": "OTHER_NARRATOR"}
+{"sid": 3480, "cls": "VERDICT", "critic": "أبو حاتم", "phrase": "ضعيف"}
+{"sid": 3481, "cls": "NOISE"}
+{"sid": 3482, "cls": "NOISE"}
+{"sid": 3483, "cls": "NOISE"}
+{"sid": 3484, "cls": "NOISE"}
+{"sid": 3485, "cls": "OTHER_NARRATOR"}
+{"sid": 3486, "cls": "NOISE"}
+{"sid": 3487, "cls": "OTHER_NARRATOR"}
+{"sid": 3488, "cls": "OTHER_NARRATOR"}
+{"sid": 3489, "cls": "OTHER_NARRATOR"}
+{"sid": 3490, "cls": "OTHER_NARRATOR"}
+{"sid": 3491, "cls": "NOISE"}
+{"sid": 3492, "cls": "OTHER_NARRATOR"}
+{"sid": 3493, "cls": "OTHER_NARRATOR"}
+{"sid": 3494, "cls": "OTHER_NARRATOR"}
+{"sid": 3495, "cls": "OTHER_NARRATOR"}
+{"sid": 3496, "cls": "OTHER_NARRATOR"}
+{"sid": 3497, "cls": "OTHER_NARRATOR"}
+{"sid": 3498, "cls": "OTHER_NARRATOR"}
+{"sid": 3499, "cls": "OTHER_NARRATOR"}
+{"sid": 3500, "cls": "OTHER_NARRATOR"}
+{"sid": 3501, "cls": "NOISE"}
+{"sid": 3502, "cls": "NOISE"}
+{"sid": 3503, "cls": "NOISE"}
+{"sid": 3504, "cls": "NOISE"}
+{"sid": 3505, "cls": "NOISE"}
+{"sid": 3506, "cls": "OTHER_NARRATOR"}
+{"sid": 3507, "cls": "OTHER_NARRATOR"}
+{"sid": 3508, "cls": "NOISE"}
+{"sid": 3509, "cls": "OTHER_NARRATOR"}
+{"sid": 3510, "cls": "OTHER_NARRATOR"}
+{"sid": 3511, "cls": "OTHER_NARRATOR"}
+{"sid": 3512, "cls": "OTHER_NARRATOR"}
+{"sid": 3513, "cls": "OTHER_NARRATOR"}
+{"sid": 3514, "cls": "OTHER_NARRATOR"}
+{"sid": 3515, "cls": "OTHER_NARRATOR"}
+{"sid": 3516, "cls": "OTHER_NARRATOR"}
+{"sid": 3517, "cls": "OTHER_NARRATOR"}
+{"sid": 3518, "cls": "OTHER_NARRATOR"}
+{"sid": 3519, "cls": "OTHER_NARRATOR"}
+{"sid": 3520, "cls": "NOISE"}
+{"sid": 3521, "cls": "OTHER_NARRATOR"}
+{"sid": 3522, "cls": "OTHER_NARRATOR"}
+{"sid": 3523, "cls": "NOISE"}
+{"sid": 3524, "cls": "OTHER_NARRATOR"}
+{"sid": 3525, "cls": "OTHER_NARRATOR"}
+{"sid": 3526, "cls": "OTHER_NARRATOR"}
+{"sid": 3527, "cls": "OTHER_NARRATOR"}
+{"sid": 3528, "cls": "OTHER_NARRATOR"}
+{"sid": 3529, "cls": "OTHER_NARRATOR"}
+{"sid": 3530, "cls": "NOISE"}
+{"sid": 3531, "cls": "OTHER_NARRATOR"}
+{"sid": 3532, "cls": "NOISE"}
+{"sid": 3533, "cls": "OTHER_NARRATOR"}
+{"sid": 3534, "cls": "OTHER_NARRATOR"}
+{"sid": 3535, "cls": "OTHER_NARRATOR"}
+{"sid": 3536, "cls": "NOISE"}
+{"sid": 3537, "cls": "OTHER_NARRATOR"}
+{"sid": 3538, "cls": "OTHER_NARRATOR"}
+{"sid": 3539, "cls": "NOISE"}
+{"sid": 3540, "cls": "NOISE"}
+{"sid": 3541, "cls": "OTHER_NARRATOR"}
+{"sid": 3542, "cls": "LINK"}
+{"sid": 3543, "cls": "OTHER_NARRATOR"}
+{"sid": 3544, "cls": "OTHER_NARRATOR"}
+{"sid": 3545, "cls": "OTHER_NARRATOR"}
+{"sid": 3546, "cls": "OTHER_NARRATOR"}
+{"sid": 3547, "cls": "OTHER_NARRATOR"}
+{"sid": 3548, "cls": "OTHER_NARRATOR"}
+{"sid": 3549, "cls": "OTHER_NARRATOR"}
+{"sid": 3550, "cls": "OTHER_NARRATOR"}
+{"sid": 3551, "cls": "OTHER_NARRATOR"}
+{"sid": 3552, "cls": "OTHER_NARRATOR"}
+{"sid": 3553, "cls": "OTHER_NARRATOR"}
+{"sid": 3554, "cls": "OTHER_NARRATOR"}
+{"sid": 3555, "cls": "OTHER_NARRATOR"}
+{"sid": 3556, "cls": "OTHER_NARRATOR"}
+{"sid": 3557, "cls": "OTHER_NARRATOR"}
+{"sid": 3558, "cls": "OTHER_NARRATOR"}
+{"sid": 3559, "cls": "OTHER_NARRATOR"}
+{"sid": 3560, "cls": "OTHER_NARRATOR"}
+{"sid": 3561, "cls": "OTHER_NARRATOR"}
+{"sid": 3562, "cls": "NOISE"}
+{"sid": 3563, "cls": "NOISE"}
+{"sid": 3564, "cls": "NOISE"}
+{"sid": 3565, "cls": "OTHER_NARRATOR"}
+{"sid": 3566, "cls": "OTHER_NARRATOR"}
+{"sid": 3567, "cls": "OTHER_NARRATOR"}
+{"sid": 3568, "cls": "OTHER_NARRATOR"}
+{"sid": 3569, "cls": "OTHER_NARRATOR"}
+{"sid": 3570, "cls": "OTHER_NARRATOR"}
+{"sid": 3571, "cls": "OTHER_NARRATOR"}
+{"sid": 3572, "cls": "LINK"}
+{"sid": 3573, "cls": "OTHER_NARRATOR"}
+{"sid": 3574, "cls": "OTHER_NARRATOR"}
+{"sid": 3575, "cls": "NOISE"}
+{"sid": 3576, "cls": "OTHER_NARRATOR"}
+{"sid": 3577, "cls": "OTHER_NARRATOR"}
+{"sid": 3578, "cls": "NOISE"}
+{"sid": 3579, "cls": "NOISE"}
+{"sid": 3580, "cls": "NOISE"}
+{"sid": 3581, "cls": "OTHER_NARRATOR"}
+{"sid": 3582, "cls": "OTHER_NARRATOR"}
+{"sid": 3583, "cls": "NOISE"}
+{"sid": 3584, "cls": "NOISE"}
+{"sid": 3585, "cls": "NOISE"}
+{"sid": 3586, "cls": "NOISE"}
+{"sid": 3587, "cls": "OTHER_NARRATOR"}
+{"sid": 3588, "cls": "OTHER_NARRATOR"}
+{"sid": 3589, "cls": "OTHER_NARRATOR"}
+{"sid": 3590, "cls": "OTHER_NARRATOR"}
+{"sid": 3591, "cls": "NOISE"}
+{"sid": 3592, "cls": "OTHER_NARRATOR"}
+{"sid": 3593, "cls": "OTHER_NARRATOR"}
+{"sid": 3594, "cls": "OTHER_NARRATOR"}
+{"sid": 3595, "cls": "OTHER_NARRATOR"}
+{"sid": 3596, "cls": "OTHER_NARRATOR"}
+{"sid": 3597, "cls": "NOISE"}
+{"sid": 3598, "cls": "NOISE"}
+{"sid": 3599, "cls": "OTHER_NARRATOR"}
+{"sid": 3600, "cls": "OTHER_NARRATOR"}
+{"sid": 3601, "cls": "OTHER_NARRATOR"}
+{"sid": 3602, "cls": "NOISE"}
+{"sid": 3603, "cls": "OTHER_NARRATOR"}
+{"sid": 3604, "cls": "OTHER_NARRATOR"}
+{"sid": 3605, "cls": "OTHER_NARRATOR"}
+{"sid": 3606, "cls": "OTHER_NARRATOR"}
+{"sid": 3607, "cls": "OTHER_NARRATOR"}
+{"sid": 3608, "cls": "NOISE"}
+{"sid": 3609, "cls": "OTHER_NARRATOR"}
+{"sid": 3610, "cls": "NOISE"}
+{"sid": 3611, "cls": "NOISE"}
+{"sid": 3612, "cls": "OTHER_NARRATOR"}
+{"sid": 3613, "cls": "OTHER_NARRATOR"}
+{"sid": 3614, "cls": "NOISE"}
+{"sid": 3615, "cls": "NOISE"}
+{"sid": 3616, "cls": "OTHER_NARRATOR"}
+{"sid": 3617, "cls": "OTHER_NARRATOR"}
+{"sid": 3618, "cls": "OTHER_NARRATOR"}
+{"sid": 3619, "cls": "OTHER_NARRATOR"}
+{"sid": 3620, "cls": "NOISE"}
+{"sid": 3621, "cls": "NOISE"}
+{"sid": 3622, "cls": "OTHER_NARRATOR"}
+{"sid": 3623, "cls": "OTHER_NARRATOR"}
+{"sid": 3624, "cls": "OTHER_NARRATOR"}
+{"sid": 3625, "cls": "OTHER_NARRATOR"}
+{"sid": 3626, "cls": "OTHER_NARRATOR"}
+{"sid": 3627, "cls": "OTHER_NARRATOR"}
+{"sid": 3628, "cls": "OTHER_NARRATOR"}
+{"sid": 3629, "cls": "OTHER_NARRATOR"}
+{"sid": 3630, "cls": "OTHER_NARRATOR"}
+{"sid": 3631, "cls": "NOISE"}
+{"sid": 3632, "cls": "OTHER_NARRATOR"}
+{"sid": 3633, "cls": "OTHER_NARRATOR"}
+{"sid": 3634, "cls": "OTHER_NARRATOR"}
+{"sid": 3635, "cls": "OTHER_NARRATOR"}
+{"sid": 3636, "cls": "OTHER_NARRATOR"}
+{"sid": 3637, "cls": "OTHER_NARRATOR"}
+{"sid": 3638, "cls": "NOISE"}
+{"sid": 3639, "cls": "NOISE"}
+{"sid": 3640, "cls": "OTHER_NARRATOR"}
+{"sid": 3641, "cls": "OTHER_NARRATOR"}
+{"sid": 3642, "cls": "LINK"}
+{"sid": 3643, "cls": "NOISE"}
+{"sid": 3644, "cls": "OTHER_NARRATOR"}
+{"sid": 3645, "cls": "OTHER_NARRATOR"}
+{"sid": 3646, "cls": "OTHER_NARRATOR"}
+{"sid": 3647, "cls": "OTHER_NARRATOR"}
+{"sid": 3648, "cls": "OTHER_NARRATOR"}
+{"sid": 3649, "cls": "OTHER_NARRATOR"}
+{"sid": 3650, "cls": "NOISE"}
+{"sid": 3651, "cls": "OTHER_NARRATOR"}
+{"sid": 3652, "cls": "OTHER_NARRATOR"}
+{"sid": 3653, "cls": "OTHER_NARRATOR"}
+{"sid": 3654, "cls": "OTHER_NARRATOR"}
+{"sid": 3655, "cls": "OTHER_NARRATOR"}
+{"sid": 3656, "cls": "OTHER_NARRATOR"}
+{"sid": 3657, "cls": "OTHER_NARRATOR"}
+{"sid": 3658, "cls": "OTHER_NARRATOR"}
+{"sid": 3659, "cls": "OTHER_NARRATOR"}
+{"sid": 3660, "cls": "OTHER_NARRATOR"}
+{"sid": 3661, "cls": "NOISE"}
+{"sid": 3662, "cls": "NOISE"}

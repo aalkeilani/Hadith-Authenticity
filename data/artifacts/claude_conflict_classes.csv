@@ -1,0 +1,165 @@
+﻿row,header,tabaqa,taqrib,span,class,evidence
+134,١٠٥- تمييز: وللمكيين شيخ آخر يقال له: أحمد بن محمد ابن ,10,245,[230],UNDETERMINED,"diff +15.0, tabaqa 10, tq in window: True, span in window: [True]"
+198,١٧٢ - م د س: إبراهيم بن زياد البغدادي، أبو إسحاق المعرو,10,232,[228],REPORT_DISAGREEMENT (no parse signature),diff +4.0
+259,٢٣٦- ق: إبراهيم بن محمد بن أبي يحيى - واسمه سمعان - الأ,7,175,[184],TAQRIB_ERROR (probable: year-alternative sum),84 + 91 (+century)
+273,٢٥١- د: إبراهيم بن مهدي المصيصي، بغدادي الأصل سكن المصي,10,229,"[225, 253]",TAQRIB_ERROR (probable: unit-alternative sum),225 + 4
+281,٢٦١- بخ د س ق: إبراهيم بن نشيط بن يوسف الوعلاني ، ويقال,5,161,[166],REPORT_DISAGREEMENT (no parse signature),diff -5.0
+284,٢٦٤- ع: إبراهيم بن يزيد بن شريك التيمي، تيم الرباب، أبو,5,192,"[92, 96]",CENTURY_CONFLICT (side unclear),"diff +98, tabaqa 5"
+288,٢٧٠- إبراهيم بن يوسف بن محمد الطرسوسي. حدث عنه النسائي ,10,249,[198],UNDETERMINED,"diff +51.0, tabaqa 10, tq in window: True, span in window: [True]"
+304,٢٨٥- ع: الأحنف بن قيس بن معاوية بن حصين، وهو مقاعس، بن ,2,139,[67],TAQRIB_ERROR (probable: year-alternative sum),67 + 72 (+century)
+504,الأسود بن يزيد ين قيس النخعي، أبو عمرو ، ويقال: أبو عبد,2,79,[74],TAQRIB_ERROR (probable: unit-alternative sum),74 + 5
+534,أشعث بن عبد الملك الحمراني، أبو هانئ البصري، منسوب إلى ,6,186,"[140, 146]",TAQRIB_ERROR (probable: year-alternative sum),40 + 46 (+century)
+564,أمية بن عبد الله بن خالد بن أسيد بن أبي العيص ابن أمية ,3,87,[84],TAQRIB_ERROR (probable: unit-alternative sum),84 + 3
+572,أنس بن سيرين الأنصاري، أبو موسى، وقيل: أبو عبد الله، وق,3,130,[120],TAQRIB_ERROR (probable: year-alternative sum),20 + 10 (+century)
+624,أيوب بن سويد الرملي، أبو مسعود الحميري السيباني .,9,295,[202],TAQRIB_ERROR (century),"tq 295 outside tabaqa 9 window, span inside"
+650,٦٤٨ - م ع: بديل بن ميسرة العقيلي البصري .,5,155,"[130, 125]",TAQRIB_ERROR (probable: year-alternative sum),30 + 25 (+century)
+661,٦٦٠ - بخ ٤: بريد بن أبي مريم ، واسمه مالك بن ربيعة السل,4,144,[63],UNDETERMINED,"diff +81.0, tabaqa 4, tq in window: True, span in window: [False]"
+679,٦٨٥ - خ م س: بشر بن الحكم بن حبيب بن مهران العبدي أبو ع,10,245,"[237, 238]",TAQRIB_ERROR (probable: unit-alternative sum),237 + 8
+680,٦٨٦ - خ م د س: بشر بن خالد العسكري ، أبو محمد الفرائضي،,10,258,"[255, 253]",REPORT_DISAGREEMENT (no parse signature),diff +4.0
+699,٧٠٧ - ع: بشر بن المفضل بن لاحق الرقاشي مولاهم. أبو إسما,8,193,[186],TAQRIB_ERROR (probable: unit-alternative sum),186 + 7
+737,٧٤٨ - د س ق: بكر بن عبد الرحمن بن عبد الله بن عيسى ابن ,9,230,[219],TAQRIB_ERROR (probable: year-alternative sum),19 + 11 (+century)
+762,٧٧٧ - خ: بور بن أصرم ، أبو بكر المروزي، مشهور بكنيته.,10,229,[223],REPORT_DISAGREEMENT (no parse signature),diff +6.0
+829,٨٦٢ - خ ٤: ثور بن يزيد بن زياد الكلاعي ، ويقال: الرحبي ,7,108,"[150, 152, 153, 155]",TAQRIB_ERROR (probable: year-alternative sum),50 + 58 (+century)
+845,٨٧٩ - د ت ق: جابر بن يزيد بن الحارث بن عبديغوث بن كعب ب,5,159,[128],TAQRIB_ERROR (probable: year-alternative sum),28 + 31 (+century)
+854,٨٨٩ - ع: جامع بن شداد المحاربي ، أبو صخرة الكوفي.,5,135,[128],TAQRIB_ERROR (probable: unit-alternative sum),128 + 7
+868,٩٠٤ - ع: جبير بن مطعم بن عدي بن نوفل بن عبد مناف ابن قص,1,67,"[59, 58, 75]",TAQRIB_ERROR (probable: unit-alternative sum),59 + 8
+873,٩١٠ - بخ م د ت ق: الجراح بن مليح بن عدي بن فرس ابن جمحة,7,181,"[175, 176]",TAQRIB_ERROR (probable: unit-alternative sum),175 + 6
+879,٩١٧ - ع: جرير بن عبد الله بن جابر ، وهو السليل بن مالك ,1,51,"[54, 56]",REPORT_DISAGREEMENT (no parse signature),diff -4.0
+944,حاتم بن إسماعيل المدني ، أبو إسماعيل مولى بني عبد المدا,8,193,"[186, 187]",TAQRIB_ERROR (probable: unit-alternative sum),186 + 7
+1057,حجاج بن المنهال الأنماطي أبو محمد السلمي وقيل: البرساني,9,233,"[216, 217]",TAQRIB_ERROR (probable: year-alternative sum),16 + 17 (+century)
+1158,١٢٤٢ - م ٤: الحسن بن عبيد الله بن عروة النخعي أبو عروة ,6,142,[139],REPORT_DISAGREEMENT (no parse signature),diff +3.0
+1162,١٢٤٦ - د: الحسن بن علي بن راشد الواسطي ، نزيل البصرة.,10,237,[207],UNDETERMINED,"diff +30.0, tabaqa 10, tq in window: True, span in window: [True]"
+1230,١٣٢٤ - ع: الحسين بن علي بن الوليد الجعفي ، مولاهم، أبو ,9,207,[211],REPORT_DISAGREEMENT (no parse signature),diff -4.0
+1231,١٣٢٥ - ت سي: الحسين بن علي بن يزيد بن سليم الصدائي الأك,11,254,"[246, 248]",REPORT_DISAGREEMENT (no parse signature),diff +7.0
+1312,١٤١٥ - ع: حفص بن غياث بن طلق بن معاوية بن مالك بن الحار,8,199,"[194, 194, 194, 240, 196]",TAQRIB_ERROR (probable: unit-alternative sum),194 + 5
+1320,١٤٢٢ - ر ٤: الحكم بن أبان العدني ، أبو عيسى، والد إبراه,6,134,"[154, 154]",UNDETERMINED,"diff -20.0, tabaqa 6, tq in window: True, span in window: [True, True]"
+1524,١٦٣٣ - ت س: خالد بن عرفطة بن أبرهة ، ويقال: إبرة، بن سن,1,64,[61],REPORT_DISAGREEMENT (no parse signature),diff +3.0
+1530,١٦٣٩ - م د ت س: خالد بن أبي عمران التجيبي ، أبو عمر الت,5,134,"[129, 125]",REPORT_DISAGREEMENT (no parse signature),diff +7.0
+1630,١٧٤١ - خ د ت: خلاد بن يحيى بن صفوان السلمي ، أبو محمد ا,9,230,"[213, 217]",TAQRIB_ERROR (probable: year-alternative sum),13 + 17 (+century)
+1662,١٧٧١ - ع: داود بن عبد الرحمن بن العطار ، أبو سليمان الم,8,179,"[174, 175, 175]",TAQRIB_ERROR (probable: unit-alternative sum),174 + 5
+1679,١٧٨٩ - س: داود بن نصير الطائي ، أبو سليمان الكوفي، الفق,8,125,"[160, 165, 139, 140]",TAQRIB_ERROR (raw text),F2 (60+5+60)
+1759,١٨٨١ - ع: ربيعة بن أبي عبد الرحمن ، واسمه فروخ، القرشي ,5,139,[136],REPORT_DISAGREEMENT (no parse signature),diff +3.0
+1796,١٩٢٢ - رفيع بن مهران ، أبو العالية الرياحي البصري مولى ,2,183,[93],TAQRIB_ERROR (century),"tq 183 outside tabaqa 2 window, span inside"
+1803,١٩٣٠ - ع: روح بن عبادة بن العلاء بن حسان بن عمرو بن مرث,9,212,"[205, 207]",TAQRIB_ERROR (probable: year-alternative sum),5 + 7 (+century)
+1806,١٩٣٣ - ق: روح بن الفرج البزاز ، أبو الحسن البغدادي، مول,11,282,[258],UNDETERMINED,"diff +24.0, tabaqa 11, tq in window: True, span in window: [True]"
+1901,٢٠٦١ - ع: زياد بن علاقة بن مالك الثعلبي ، أبو مالك الكو,3,135,[129],REPORT_DISAGREEMENT (no parse signature),diff +6.0
+2083,٢٢٩٥ - ق: سعيد بن سنان الشامي ، أبو مهدي الحنفي، ويقال:,8,171,"[163, 168, 210]",SPAN_INCOHERENT,span spread 163..210
+2139,٢٣٧٧ - خ م د ت س: سعيد بن يحيى بن سعيد بن أبان بن سعيد ,10,249,[202],UNDETERMINED,"diff +47.0, tabaqa 10, tq in window: True, span in window: [True]"
+2198,٢٤٥٤ - خ م س: سلمة بن سليمان المروزي ، أبو سليمان، ويقا,10,203,"[196, 247, 246]",TAQRIB_ERROR (probable: unit-alternative sum),196 + 7
+2223,٢٤٨٦ - بخ م د ت: سليم بن جبير ، ويقال: ابن جبيرة الدوسي,3,123,[120],REPORT_DISAGREEMENT (no parse signature),diff +3.0
+2263,٢٥٤٣ - د: سليمان بن عبد الرحمن بن حماد بن عمران بن موسى,10,252,"[232, 235, 233, 313, 246, 247]",TAQRIB_ERROR (probable: unit-alternative sum),246 + 6
+2282,٢٥٧٠ - ع: سليمان بن مهران الأسدي الكاهلي ، مولاهم أبو م,5,156,"[147, 148]",TAQRIB_ERROR (probable: unit-alternative sum),148 + 8
+2369,٢٦٦٣ - خ م ل ت س ق: سلام بن أبي مطيع ، واسمه سعد، الخزا,7,164,"[167, 173]",REPORT_DISAGREEMENT (no parse signature),diff -6.0
+2497,٢٨٣١ - بخ م: صالح بن عمر الواسطي ، نزل حلوان.,8,198,[193],REPORT_DISAGREEMENT (no parse signature),diff +5.0
+2505,٢٨٤٢ - د ت ق: صالح بن نبهان ، مولى التوأمة بنت أمية بن ,4,131,[125],TAQRIB_ERROR (probable: unit-alternative sum),125 + 6
+2672,٣٠٤٩ - ع: عامر بن عبد الله بن الزبير بن العوام القرشي ا,4,121,[124],REPORT_DISAGREEMENT (no parse signature),diff -3.0
+2870,٣٢٨٢ - عخ ٤: عبد الله بن زيد بن عبد ربه به ثعلبة بن زيد,1,63,[32],TAQRIB_ERROR (probable: year-alternative sum),32 + 31 (+century)
+2901,٣٣١٦ - س: عبد الله بن سليم الجزري ، أبو عبد الرحمن الرق,10,213,[203],TAQRIB_ERROR (probable: year-alternative sum),3 + 10 (+century)
+2917,٣٣٣٥ - بخ ٤: عبد الله بن شوذب الخراساني ، أبو عبد الرحم,7,163,"[144, 156, 213]",TAQRIB_ERROR (probable: unit-alternative sum),156 + 7
+2966,٣٤٠٠ - خ س: عبد الله بن عبد الوهاب الحجبي ، أبو محمد ال,10,235,[228],TAQRIB_ERROR (probable: unit-alternative sum),228 + 7
+3078,٣٥٤٠ - م س: عبد الملك بن عبد العزيز القشيري النسوي ، أب,9,228,[256],UNDETERMINED,"diff -28.0, tabaqa 9, tq in window: True, span in window: [True]"
+3388,٣٩٢٧ - خ د ت س: عبد الرحمن بن غزوان الخزاعي ، ويقال: ال,9,187,[207],UNDETERMINED,"diff -20.0, tabaqa 9, tq in window: True, span in window: [True]"
+3500,٣٤٧٠ - ع: عبد العزيز بن محمد بن عبيد بن أبي عبيد الدراو,8,193,[187],TAQRIB_ERROR (probable: unit-alternative sum),187 + 6
+3542,٣٥٤٥ - ع: عبد الملك بن عمرو القيسي ، أبو عامر العقدي ال,9,209,"[204, 205]",TAQRIB_ERROR (probable: year-alternative sum),4 + 5 (+century)
+3548,٣٥٥٢ - د: عبد الملك بن أبي كريمة الأنصاري ، مولاهم، أبو,10,214,[204],TAQRIB_ERROR (probable: year-alternative sum),4 + 10 (+century)
+3577,٣٦٠٤ - ع: عبد الوهاب بن عبد المجيد بن الصلت بن عبيد الل,8,174,"[194, 194]",UNDETERMINED,"diff -20.0, tabaqa 8, tq in window: True, span in window: [True, True]"
+3578,٣٦٠٥ - عخ م ٤: عبد الوهاب بن عطاء الخفاف ، أبو نصر العج,9,210,"[204, 204]",TAQRIB_ERROR (probable: year-alternative sum),4 + 6 (+century)
+3579,٣٦٠٧ - د س: عبد الوهاب بن نجدة الحوطي ، أبو محمد الشامي,10,232,"[216, 215]",TAQRIB_ERROR (probable: year-alternative sum),15 + 17 (+century)
+3596,٣٦٢٥ - ع: عبيد الله بن أبي جعفر المصري ، أبو بكر الفقيه,5,147,"[132, 134, 135, 141, 136]",TAQRIB_ERROR (raw text),F2 multi-alternative sum
+3624,٣٦٧١ - ع: عبيد الله بن عمرو بن أبي الوليد الأسدي ، أبو ,8,160,[180],UNDETERMINED,"diff -20.0, tabaqa 8, tq in window: True, span in window: [True]"
+3722,٣٧٨٠ - دق: عتبة بن عبد السلمي ، كنيته أبو الوليد، له صح,1,87,"[93, 95]",REPORT_DISAGREEMENT (no parse signature),diff -7.0
+3732,٣٧٩١ - خ ٤: عثام بن علي بن هجير بن بجير بن زرعة بن عمرو,9,199,[195],TAQRIB_ERROR (probable: unit-alternative sum),195 + 4
+3758,٣٨٢٧ - بخ د ق: عثمان بن أبي العاتكة ، واسمه سليمان الأز,7,155,[144.5],REPORT_DISAGREEMENT (no parse signature),diff +10.5
+3821,٣٩٢٣ - خ: عصام بن خالد الحضرمي ، أبو إسحاق الحمصي.,9,214,[226],REPORT_DISAGREEMENT (no parse signature),diff -12.0
+3867,٣٩٨٨ - م د ت ق: عقبة بن مكرم بن أفلح العمي ، أبو عبد ال,10,234,[243],REPORT_DISAGREEMENT (no parse signature),diff -9.0
+3924,٤٠٥٦ - خ س: علي بن الحكم بن ظبيان الأنصاري ، أبو الحسن ,9,246,"[226, 220]",TAQRIB_ERROR (probable: year-alternative sum),26 + 20 (+century)
+3987,٤١٢٨ - عس ق: علي بن محمد بن إسحاق بن أبي شداد ، ويقال: ,10,238,[222],TAQRIB_ERROR (probable: year-alternative sum),22 + 16 (+century)
+3997,٤١٤١ - ق: علي بن موسى بن جعفر بن محمد بن علي ابن الحسين,10,203,[230],UNDETERMINED,"diff -27.0, tabaqa 10, tq in window: True, span in window: [True]"
+4001,٤١٤٥ - م د ت س: علي بن نصر بن علي بن نصر بن علي بن صهبا,9,187,[250],UNDETERMINED,"diff -63.0, tabaqa 9, tq in window: True, span in window: [True]"
+4013,٤١٥٩ - م د س ق: عمار بن رزيق الضبي التميمي ، أبو الأحوص,8,259,[159],CENTURY_CONFLICT (side unclear),"diff +100, tabaqa 8"
+4056,٤٢١١ - ق: عمر بن حبيب العدوي القاضي البصري ، من بني عدي,9,213,"[206, 207]",TAQRIB_ERROR (probable: year-alternative sum),6 + 7 (+century)
+4082,١٩٩٤ - خ م مد ت س ق: زكريا بن عدي بن رزيق بن إسماعيل، و,10,221,[210],TAQRIB_ERROR (probable: year-alternative sum),10 + 11 (+century)
+4088,٤٢٤٦ - ع: عمر بن أبي سلمة ، واسمه عبد الله، بن عبد الأس,1,83,[75.5],REPORT_DISAGREEMENT (no parse signature),diff +7.5
+4212,٤٤٠٩ - ق: عمرو بن عثمان بن سيار الكلابي ، أبو عمر، ويقا,10,236,"[219, 217]",TAQRIB_ERROR (probable: year-alternative sum),19 + 17 (+century)
+4335,٤٥٦١ - ع: العلاء بن الحضرمي حليف بني أمية ، صاحب النبي ,1,14,[21],REPORT_DISAGREEMENT (no parse signature),diff -7.0
+4409,٤٦٥٤ - س: عيسى بن مساور الجوهري ، أبو موسى البغدادي.,10,249,"[244, 245]",TAQRIB_ERROR (probable: unit-alternative sum),244 + 5
+4483,٤٧٣٢ - ع: الفضل بن دكين ، وهو لقب، واسمه عمرو بن حماد ب,9,232,"[210, 219]",TAQRIB_ERROR (probable: year-alternative sum),19 + 13 (+century)
+4505,٤٧٥٩ - ع: فضيل بن سليمان النميري ، أبو سليمان البصري.,8,183,"[186, 180]",REPORT_DISAGREEMENT (no parse signature),diff +0.0
+4523,٤٧٨٢ - ع: القاسم بن أبي بزة ، واسمه نافع، ويقال: يسار، ,5,115,[124],REPORT_DISAGREEMENT (no parse signature),diff -9.0
+4736,٥٠٢٧ - د ت س: محمد بن إبراهيم بن صدران بن سليم ابن ميسر,10,247,[243],TAQRIB_ERROR (probable: unit-alternative sum),243 + 4
+4758,٥٠٥٤ - ق: محمد بن إسحاق بن عون ، ويقال: ابن خلف البكائي,11,264,[270],REPORT_DISAGREEMENT (no parse signature),diff -6.0
+4800,٥١١٢ - س: محمد بن جبلة . وقيل: محمد بن خالد ابن جبلة ال,11,255,[265],REPORT_DISAGREEMENT (no parse signature),diff -10.0
+4807,٥١٢٠ - ع: محمد بن جعفر الهذلي ، مولاهم، أبو عبد الله ال,9,197,"[193, 194]",TAQRIB_ERROR (raw text),F2 unit alternative
+4876,٥٢٠١ - محمد بن داود بن رزق بن داود بن ناجية بن عمير الم,10,256,"[250, 251]",REPORT_DISAGREEMENT (no parse signature),diff +5.5
+4919,٥٢٥٧ - د س: محمد بن سليمان بن حبيب بن جبير الأسدي ، أبو,10,251,[245],TAQRIB_ERROR (probable: unit-alternative sum),245 + 6
+4927,٥٢٦٨ - تمييز محمد بن سنان بن يزيد بن الذيال بن خالد بن ,9,223,[271],UNDETERMINED,"diff -48.0, tabaqa 9, tq in window: True, span in window: [True]"
+4956,٥٢٩٨ - ع: محمد بن الصباح الدولابي ، أبو جعفر البغدادي ا,10,277,[227],UNDETERMINED,"diff +50.0, tabaqa 10, tq in window: True, span in window: [True]"
+4968,٥٣١٧ - د س: محمد بن عائذ بن أحمد ، ويقال: محمد بن عائذ ,10,233,[204],UNDETERMINED,"diff +29.0, tabaqa 10, tq in window: True, span in window: [True]"
+4970,٥٣١٩ - س ق: محمد بن عباد بن آدم الهذلي ، أبو عبد الله ا,10,268,[235],TAQRIB_ERROR (probable: year-alternative sum),35 + 33 (+century)
+5030,٥٣٩٦ - قد ق: محمد بن عبد الرحمن بن الحسن بن علي بن الول,11,260,[243],UNDETERMINED,"diff +17.0, tabaqa 11, tq in window: True, span in window: [True]"
+5040,٥٤٠٨ - ع: محمد بن عبد الرحمن بن المغيرة بن الحارث بن أب,7,167,"[158, 159, 159]",TAQRIB_ERROR (probable: unit-alternative sum),158 + 9
+5047,٥٤١٨ - خ ٤: محمد بن عبد العزيز بن أبي رزمة ، واسمه غزوا,10,244,[241],REPORT_DISAGREEMENT (no parse signature),diff +3.0
+5099,٥٤٨٥ - م ٤: محمد بن علي بن عبد الله بن عباس بن عبد المط,6,129,"[124, 124, 125, 126]",TAQRIB_ERROR (probable: unit-alternative sum),124 + 5
+5136,٥٥٣٣ - د س ق: محمد بن عيسى بن القاسم بن سميع القرشي الأ,9,210,"[204, 206, 224]",TAQRIB_ERROR (probable: year-alternative sum),4 + 6 (+century)
+5213,٥٦٣١ - د س: محمد بن منصور بن داود بن إبراهيم الطوسي ، أ,10,260,"[256, 231]",TAQRIB_ERROR (probable: year-alternative sum),31 + 29 (+century)
+5232,٥٦٤٩ - ت س ق: محمد بن ميمون الخياط البزاز ، أبو عبد الل,7,175,[252],UNDETERMINED,"diff -77.0, tabaqa 7, tq in window: True, span in window: [False]"
+5246,٥٦٦٨ - ق: محمد بن الهيثم بن حماد بن واقد الثقفي ، مولاه,11,299,"[279, 278]",UNDETERMINED,"diff +20.5, tabaqa 11, tq in window: True, span in window: [True, True]"
+5247,٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ ,5,123,"[120, 127]",REPORT_DISAGREEMENT (no parse signature),diff -0.5
+5256,٥٦٨٣ - خت مق ل: محمد بن يحيى بن سعيد بن فروخ القطان ، أ,10,233,"[223, 226]",TAQRIB_ERROR (probable: unit-alternative sum),226 + 7
+5265,٥٦٩٦ - د تم س ق: محمد بن أبي يحيى الأسلمي ، أبو عبد الل,5,147,"[144, 140]",TAQRIB_ERROR (probable: unit-alternative sum),144 + 3
+5323,٥٧٦٨ - س: مبشر بن عبد الله بن رزين بن محمد بن برد السلم,9,189,[197],TAQRIB_ERROR (probable: year-alternative sum),97 + 92 (+century)
+5372,٥٨٢٠ - بخ م ٤: محمود بن لبيد بن عقبة بن رافع بن امرئ ال,1,103,"[96, 97, 96]",TAQRIB_ERROR (probable: unit-alternative sum),96 + 7
+5514,٥٩٩٤ - خت م ٤: مطر بن طهمان الوراق ، أبو رجاء الخراساني,6,134,"[125, 129]",REPORT_DISAGREEMENT (no parse signature),diff +7.0
+5576,٦٠٦٤ - ع: معاوية بن عمرو بن المهلب بن عمرو بن شبيب الأز,9,214,[229],UNDETERMINED,"diff -15.0, tabaqa 9, tq in window: True, span in window: [True]"
+5724,٦٢٣٦ - خ م د س ق: موسى بن أعين الجزري ، أبو سعيد الحران,8,182,"[177, 177, 175]",REPORT_DISAGREEMENT (no parse signature),diff +5.0
+5837,٦٣٧٣ - ع: نافع ، مولى عبد الله بن عمر بن الخطاب القرشي ,3,107,[120],UNDETERMINED,"diff -13.0, tabaqa 3, tq in window: True, span in window: [True]"
+6013,٦٥٧٢ - ع: هشام بن حسان الأزدي القردوسي ، أبو عبد الله ا,6,155,"[146, 147]",TAQRIB_ERROR (probable: unit-alternative sum),147 + 8
+6041,٦٦٠٢ - ع: همام بن يحيى بن دينار العوذي المحلمي ، أبو عب,7,169,"[163, 164]",TAQRIB_ERROR (probable: unit-alternative sum),164 + 5
+6095,٦٦٦٥ - م قد س: واصل بن عبد الرحمن ، أبو حرة البصري، أخو,7,222,[152],UNDETERMINED,"diff +70.0, tabaqa 7, tq in window: True, span in window: [True]"
+6153,٦٧٢٨ - ت سي ق: الوليد بن القاسم بن الوليد الهمداني ، ثم,8,183,[203],UNDETERMINED,"diff -20.0, tabaqa 8, tq in window: True, span in window: [True]"
+6161,٦٧٣٧ - ع: الوليد بن مسلم القرشي ، أبو العباس الدمشقي مو,8,199,"[194, 195, 196]",TAQRIB_ERROR (probable: unit-alternative sum),194 + 5
+6215,٦٧٩٧ - ع: يحيى بن أبي بكير ، واسمه نسر، ويقال: بشر ويقا,9,217,[208],TAQRIB_ERROR (probable: year-alternative sum),8 + 9 (+century)
+6234,٦٨٢٦ - ع: يحيى بن زكريا بن أبي زائدة ، واسمه ميمون، بن ,9,187,"[181.5, 182, 183, 184]",TAQRIB_ERROR (probable: unit-alternative sum),183 + 4
+6243,٦٨٣٨ - ت: يحيى بن سلمة بن كهيل الحضرمي ، أبو جعفر الكوف,9,279,"[170, 179]",TAQRIB_ERROR (raw text),F6 [ومائة] ignored
+6348,٦٩٧٤ - قد: يزيد بن حازم بن زيد بن عبد الله بن شجاع الأز,6,148,[128],TAQRIB_ERROR (probable: year-alternative sum),28 + 20 (+century)
+6371,٧٠٠٠ - س: يزيد بن سنان بن يزيد بن الذيال بن خالد ابن عب,7,155,[264],SPAN_ERROR (century),"span outside tabaqa 7 window, tq inside"
+6445,٧٠٨٦ - عخ ق: يعقوب بن حميد بن كاسب المدني ، سكن مكة، وق,10,281,[208],UNDETERMINED,"diff +73.0, tabaqa 10, tq in window: True, span in window: [True]"
+6455,٧٠٩٧ - س: يعقوب بن عطاء بن أبي رباح ، مولى قريش، حجازي،,5,155,[169],UNDETERMINED,"diff -14.0, tabaqa 5, tq in window: True, span in window: [True]"
+6519,٧١٦٤ - يوسف بن يزيد بن كامل بن حكيم القرشي ، أبو يزيد ا,11,187,[287],TAQRIB_ERROR (century),"tq 187 outside tabaqa 11 window, span inside"
+6533,٧١٨٨ - ع: يونس بن يزيد بن أبي النجاد ، ويقال: يونس ابن ,7,119,"[152, 159, 160]",TAQRIB_ERROR (probable: year-alternative sum),59 + 60 (+century)
+6677,٧٢٨٦ - أبو جعفر القارئ المدني، مولى عبد الله بن عياش اب,4,157,"[127, 130]",TAQRIB_ERROR (probable: year-alternative sum),27 + 30 (+century)
+8601,٢٦٥- ع: إبراهيم بن يزيد بن قيس بن الأسود بن عمرو بن ربي,5,196,[96],CENTURY_CONFLICT (side unclear),"diff +100, tabaqa 5"
+8605,٣٠٨ - بخ د س ق: أزهر بن سعيد الحرازي الحميري الحمصي. وي,5,137,"[129, 128]",TAQRIB_ERROR (probable: unit-alternative sum),129 + 8
+8625,٧٥٦ - خ م د ت س: بكر بن مضر بن محمد بن حكيم بن سلمان ، ,8,177,"[173, 174]",TAQRIB_ERROR (probable: unit-alternative sum),173 + 4
+8632,٨٠٧ - د س ق: تميم بن المنتصر بن تميم بن الصلت بن تمام ب,11,249,[244],TAQRIB_ERROR (probable: unit-alternative sum),244 + 5
+8634,٨٢٠ - ع: ثابت بن الضحاك بن خليفة بن ثعلبة بن عدي ابن كع,1,55,[45],TAQRIB_ERROR (raw text),F7 span cut
+8662,١٢١١ - ت ق الحسن بن أبي جعفر الجفري ، أبو سعيد الأزدي. ,7,167,[161],REPORT_DISAGREEMENT (no parse signature),diff +6.0
+8667,١٢٣٠ - ع: الحسن بن الربيع بن سليمان البجلي ثم القسري، أ,10,241,"[220, 221]",TAQRIB_ERROR (probable: year-alternative sum),20 + 21 (+century)
+8677,١٣٤٦ - خت ع: الحسين بن واقد المروزي أبو عبد الله قاضي م,7,166,[159],REPORT_DISAGREEMENT (no parse signature),diff +7.0
+8765,٢٠٠٨ - خ ٤: زهرة بن معبد بن عبد الله بن هشام بن زهرة بن,4,162,[127],TAQRIB_ERROR (raw text),F2 year alternative
+8787,٢٠٨٧ - ع: زيد بن أرقم بن زيد بن قيس بن النعمان بن مالك ,1,74,"[66, 68]",REPORT_DISAGREEMENT (no parse signature),diff +7.0
+8789,٢٠٨٩ - ع: زيد بن أبي أنيسة ، واسمه: زيد، الجزري، أبو أس,6,143,[125],TAQRIB_ERROR (probable: year-alternative sum),25 + 18 (+century)
+8831,٢٢٤٣ - ٤: سعيد بن بشير الأزدي ، ويقال: النصري، مولاهم، ,8,177,"[168, 169, 170]",TAQRIB_ERROR (raw text),F2 unit alternative
+8861,٢٣٢٧ - ع: سعيد بن أبي عروبة ، واسمه مهران، العدوي، أبو ,6,163,"[156, 157]",TAQRIB_ERROR (probable: unit-alternative sum),156 + 7
+8875,٢٣٧٩ - خ ت: سعيد بن يحيى بن مهدي بن عبد الرحمن بن عبد ك,9,292,[202],TAQRIB_ERROR (century),"tq 292 outside tabaqa 9 window, span inside"
+8928,٢٥٤٦ - م س: سليمان بن عبيد الله بن عمرو بن جابر الغيلان,11,253,"[246, 247]",TAQRIB_ERROR (probable: unit-alternative sum),246 + 7
+8945,٢٦٠٥ - خ د س: سهل بن بكار بن بشر الدارمي ، ويقال: البرج,10,235,"[227, 228]",TAQRIB_ERROR (probable: unit-alternative sum),227 + 8
+9024,٢٨٦١ - خ د س ق: صدقة بن خالد القرشي ، الأموي، أبو العبا,8,151,"[241, 180, 184]",TAQRIB_ERROR (century),"tq 151 outside tabaqa 8 window, span inside"
+9033,٢٨٨٣ - د ت س فق: صفوان بن صالح بن صفوان بن دينار الثقفي,10,254,"[237, 238, 239]",UNDETERMINED,"diff +16.0, tabaqa 10, tq in window: True, span in window: [True, True, True]"
+9095,٣٢٣٣ - خت م د س: عبد الله بن حمران بن عبد الله بن حمران,9,211,[206],TAQRIB_ERROR (probable: year-alternative sum),6 + 5 (+century)
+9168,٤١٢٢ - د ت ص: علي بن قادم الخزاعي أبو الحسن الكوفي.,9,213,"[210, 203]",TAQRIB_ERROR (probable: year-alternative sum),10 + 3 (+century)
+9215,٤٣٦٨ - خ م س: عمرو بن زرارة بن واقد الكلابي ، أبو محمد ,10,298,[238],TAQRIB_ERROR (raw text),F2 birth year added
+9339,٥٠٥٩ - ت: محمد بن إسماعيل بن إبراهيم بن المغيرة ابن بذد,11,256,"[264, 329]",SPAN_INCOHERENT,span spread 264..329
+9370,٥٢٣٠ - خ م د ت س: محمد بن سابق التميمي ، مولاهم، أبو جع,10,227,"[213, 214]",TAQRIB_ERROR (probable: year-alternative sum),13 + 14 (+century)
+9423,٥٥٢٧ - د عس: محمد بن عوف بن سفيان الطائي ، أبو جعفر، وي,11,275,[272],TAQRIB_ERROR (probable: unit-alternative sum),272 + 3
+9429,٥٥٤٧ - ع: محمد بن الفضل السدوسي ، أبو النعمان البصري، ا,9,227,"[224, 223]",TAQRIB_ERROR (probable: unit-alternative sum),224 + 3
+9448,٥٦٧١ - ت: محمد بن الوزير بن قيس العبدي ، أبو عبد الله ا,10,257,[265],REPORT_DISAGREEMENT (no parse signature),diff -8.0
+9459,٥٧٢٨ - ع: مالك بن أنس بن مالك بن أبي عامر بن عمرو بن ال,7,172,[179],REPORT_DISAGREEMENT (no parse signature),diff -7.0
+9494,٥٩٠٦ - ع: مسعر بن كدام بن ظهير بن عبيدة بن الحارث بن هل,7,158,"[153, 155]",REPORT_DISAGREEMENT (no parse signature),diff +4.0
+9521,٦٠٦٧ - بخ م ٤: معاوية بن هشام القصار ، أبو الحسن الكوفي,9,204,[209],REPORT_DISAGREEMENT (no parse signature),diff -5.0
+9596,٦٥٨٥ - ع: هشام بن عروة بن الزبير بن العوام القرشي الأسد,5,151,"[145, 146, 147]",TAQRIB_ERROR (probable: unit-alternative sum),145 + 6
+9614,٦٧٣٥ - د س: الوليد بن مزيد العذري ، أبو العباس البيروتي,8,183,[280],SPAN_ERROR (century),"span outside tabaqa 8 window, tq inside"
+9697,٧١٨٦ - د س: يونس بن نافع الخراساني ، أبو غانم المروزي ا,8,259,[159],CENTURY_CONFLICT (side unclear),"diff +100, tabaqa 8"
+9758,٣٨٧٢ - خت ٤: عبد الرحمن بن عبد الله بن عتبة بن عبد الله,7,125,[160],TAQRIB_ERROR (probable: year-alternative sum),60 + 65 (+century)
+9761,٣٩٣٠ - خ مد س: عبد الرحمن بن القاسم بن خالد بن جنادة ال,10,291,[191],SPAN_ERROR (century),"span outside tabaqa 10 window, tq inside"
+9764,٣٩٨٢ - د ق: عبد الرحمن بن هانئ بن سعيد الكوفي ، أبو نعي,9,227,"[211, 216]",TAQRIB_ERROR (probable: year-alternative sum),11 + 16 (+century)

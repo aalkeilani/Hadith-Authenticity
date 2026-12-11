@@ -1,0 +1,7 @@
+# Hadith Authenticity Engine — runtime requirements
+# Python >= 3.11. The model and benchmark code uses only numpy + scipy beyond
+# the standard library (verified against the canonical src/ tree, 2026-11-15).
+# Extraction scripts are standard-library only.
+# Requires Python >= 3.11 (see pyproject/setup metadata if packaging).
+numpy>=1.24
+scipy>=1.10

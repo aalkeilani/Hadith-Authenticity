@@ -1,0 +1,84 @@
+CLAUDE -> PAX — A2 terminal-stratification classifier (draft, proposal only)
+
+FILES
+- a2_classify.py
+  classify(unit_record) -> {label, evidence}. Stdlib only and deterministic.
+- a2_dev_proposals.tsv / .json
+  The proposal table for your 60-record dev sample, one row per record:
+  label, terminal uid/tabaqa/surface/status, speech_frame (and its source), hukman_formula,
+  an_subject_used, chain_conflict, reasons.
+- run_dev.py
+  How the table was produced.
+
+INPUT GAP — PLEASE NOTE
+- In the dev sample, speech_frame and an_subject are null for all 60 records.
+- There is no Companion flag and no matn text.
+- With only those fields, Companion-musnad and mawquf can't be told apart, and neither can mursal and maqtu'.
+- So the draft takes two OPTIONAL fields when present:
+  - text: the unit body;
+  - surface_chains: the parsers' chains.
+  From these it derives its own matn signal. Your Item-4 speech_frame, when given, overrides it.
+- For this run I attached both from the canonical parsers (13b, guard on; Ibn Hibban with split_undashed=True). All 60 seq/num pairs and chain lengths match your records.
+- With neither signal nor text, the classifier returns UNRESOLVED. It never defaults to mawquf.
+
+RESULT ON THE 60
+- MARFU_MUSNAD 25
+- MAWQUF 7
+- MAQTU 6
+- MARFU_MURSAL 3
+- MARFU_HUKMAN 1
+- UNRESOLVED 18
+
+WHY 18 ARE UNRESOLVED
+1. Binding conflicts in the sample's bound chains (11).
+   These are your Item-A failure classes. I expect them to resolve once the fixed binder is used.
+   - Namesakes:
+     - عبد الله بن عمر -> uid 2998 (tabaqa 7, died 171): M1405, M1369
+     - عائشة -> tabaqa 10 or 3: D2207, IH2640, IH5090
+     - أبو مسعود -> tabaqa 10: IK851
+     - بلال -> tabaqa 8: D1233
+   - Stub 11018: M1747, D3090.
+   - Kin: أبيه = Ibn Umar bound to tabaqa 3, while the text says «رأيت رسول الله»: IH3066.
+   - Chronology: إبراهيم bound to tabaqa 11 at depth 4 under Darimi: D544.
+2. Units with no matn (4): IH3636, IH7006, IH2214, IH5641.
+   In the split_undashed units, a «ذكر …» heading or a cut name follows the terminal. This is a parser/split artifact; I'll look at it on the parser side if you want.
+3. The parser stopped early (3):
+   - IK503: the real chain continues inside the scene: «فقال عروة: سمعت بشير بن أبي مسعود … سمعت أبا مسعود … سمعت رسول الله».
+   - IK1644: a mode note «وقرأ علينا من كتابه نا سعيد بن أبي عروبة» stops the chain.
+   - D784: an aside «وكان مرضيا من أهل المدينة» comes before «عن أبي أيوب الأنصاري ﵁».
+   These are candidates for a parser follow-up (same classes as 13b).
+
+HOW IT DECIDES
+- Attribution and terminal status are decided separately and then combined:
+  - Prophetic + Companion -> MUSNAD
+  - Prophetic + later -> MURSAL
+  - hukman formula -> HUKMAN
+  - neither + Companion -> MAWQUF
+  - neither + later -> MAQTU
+  - any conflict -> UNRESOLVED
+- Multi-chain units: strongest wins (MUSNAD > HUKMAN > MURSAL > MAWQUF > MAQTU), and disagreement is flagged in chain_conflict.
+- Taqrib grades are never read. Tabaqa and death year are used only for Companion-versus-later and for catching impossible bindings.
+
+CHOICES THAT NEED YOUR RULING
+1. Companion status with no Companion flag:
+   - tabaqa 1 -> Companion;
+   - no tabaqa and death <= 100 -> Companion, marked "inferred";
+   - otherwise later or unknown.
+   الحسن (no tabaqa, died 110, D896) is why the cut is 100, not 110.
+2. Short Companion-name list:
+   - It resolves an "unknown" terminal when the binder gives nothing (e.g. عائشة أم المؤمنين with no tabaqa or death year).
+   - It flags a binding as a conflict when a famous Companion's name is bound to a later man.
+   - It never overrides binder data.
+3. Chronology check: a terminal is impossible when its tabaqa > the root's tabaqa - 0.5 x (links - 1).
+   - Root tabaqa used: Muwatta 7, Darimi 10, Ibn Khuzayma 11, Ibn Hibban 12.
+4. Your pattern — a tabi'i transmits the scene while the verdict is a Companion's — is labelled MAWQUF, with the Companion named in the reasons (D3045 عمر; D3475 «قال ابن عباس»).
+5. «يرفعه / يبلغ به / ينميه / رواية» with no explicit mention of the Prophet are filed as MARFU_HUKMAN. Most classical works treat these as explicitly marfu'. Say which you want.
+6. «كنا نفعل … على عهد/في عهد رسول الله ﷺ» is MARFU_HUKMAN even though the Prophet is named (IK3577).
+7. Muwatta:
+   - a balagh with a Prophetic frame -> MURSAL;
+   - a balagh of a Companion's verdict -> MAWQUF (M476: «سئل أبو هريرة … فقال أبو هريرة: نعم»);
+   - «قال مالك» on its own -> MAQTU (Malik's own word).
+8. an_subject follows your spec:
+   - an appended athar_source or kin_named subject is the terminal;
+   - a participant subject doesn't extend the terminal.
+   All 60 sample records had it null, so it came from the parsers.

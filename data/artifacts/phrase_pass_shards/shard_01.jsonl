@@ -1,0 +1,170 @@
+{"phrase": "ذكره في الثقات", "count": 393, "example_entry": "301", "example_critic": ""}
+{"phrase": "ثقة", "count": 142, "example_entry": "172", "example_critic": "محمد بن سعد"}
+{"phrase": "ضعيف", "count": 47, "example_entry": "148", "example_critic": "أبو حاتم"}
+{"phrase": "ذكره ابن حبان في كتاب الثقات", "count": 36, "example_entry": "1442", "example_critic": "ابن حبان في كتاب الثقات"}
+{"phrase": "صدوق", "count": 29, "example_entry": "341", "example_critic": "أبو حاتم"}
+{"phrase": "ليس بشيء", "count": 28, "example_entry": "148", "example_critic": ""}
+{"phrase": "حجة", "count": 25, "example_entry": "174", "example_critic": ""}
+{"phrase": "شيخ", "count": 24, "example_entry": "222", "example_critic": ""}
+{"phrase": "ليس به بأس", "count": 22, "example_entry": "174", "example_critic": ""}
+{"phrase": "كذاب", "count": 20, "example_entry": "387", "example_critic": "يحيى بن معين"}
+{"phrase": "منكر الحديث", "count": 12, "example_entry": "1912", "example_critic": "الترمذي"}
+{"phrase": "صالح", "count": 12, "example_entry": "213", "example_critic": "يحيى بن معين"}
+{"phrase": "يكتب حديثه", "count": 11, "example_entry": "236", "example_critic": ""}
+{"phrase": "لا بأس به", "count": 11, "example_entry": "2017", "example_critic": ""}
+{"phrase": "ليس حديثه بشيء", "count": 8, "example_entry": "876", "example_critic": ""}
+{"phrase": "متروك", "count": 8, "example_entry": "1592", "example_critic": ""}
+{"phrase": "لا يكتب حديثه", "count": 7, "example_entry": "236", "example_critic": "يحيى بن معين"}
+{"phrase": "صالح الحديث", "count": 7, "example_entry": "1238", "example_critic": ""}
+{"phrase": "يخطئ", "count": 7, "example_entry": "3088", "example_critic": ""}
+{"phrase": "مضطرب", "count": 5, "example_entry": "3088", "example_critic": ""}
+{"phrase": "مجهول", "count": 5, "example_entry": "1410", "example_critic": "أبو حاتم"}
+{"phrase": "ليس بذاك", "count": 4, "example_entry": "367", "example_critic": ""}
+{"phrase": "وهو إلى الضعف أقرب منه إلى الصدق", "count": 4, "example_entry": "2575", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "وذكره ابن حبان في كتاب الثقات", "count": 4, "example_entry": "5272", "example_critic": "ابن حبان"}
+{"phrase": "كان يحيى بن سعيد لا يرضاه", "count": 3, "example_entry": "1865", "example_critic": "يحيى بن سعيد"}
+{"phrase": "ما بحديثه بأس", "count": 3, "example_entry": "2573", "example_critic": "أبو حاتم"}
+{"phrase": "عنده مناكير", "count": 3, "example_entry": "3656", "example_critic": "البخاري"}
+{"phrase": "ثقتان", "count": 3, "example_entry": "4054", "example_critic": "يحيى بن معين"}
+{"phrase": "تكلم فيه", "count": 2, "example_entry": "2434", "example_critic": ""}
+{"phrase": "ليس بقوي", "count": 2, "example_entry": "3054", "example_critic": ""}
+{"phrase": "ثقة ثبت", "count": 2, "example_entry": "3828", "example_critic": ""}
+{"phrase": "يتكلمون فيه", "count": 2, "example_entry": "4732", "example_critic": ""}
+{"phrase": "رافضي خبيث", "count": 2, "example_entry": "798", "example_critic": "يعقوب بن سفيان"}
+{"phrase": "مشهور", "count": 2, "example_entry": "1234", "example_critic": "يحيى بن معين"}
+{"phrase": "لا أرى برواياته بأسا", "count": 2, "example_entry": "1619", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "كان من معادن الصدق", "count": 2, "example_entry": "2019", "example_critic": "أحمد بن حنبل"}
+{"phrase": "لا يجوز الاحتجاج به", "count": 2, "example_entry": "2257", "example_critic": "ابن حبان"}
+{"phrase": "لا شيء", "count": 2, "example_entry": "2257", "example_critic": "أبو نعيم"}
+{"phrase": "ليس بمعروف", "count": 2, "example_entry": "2512", "example_critic": "يحيى بن معين"}
+{"phrase": "ما أقربهما", "count": 2, "example_entry": "2655", "example_critic": "يحيى بن معين"}
+{"phrase": "لم يكن بالحافظ", "count": 2, "example_entry": "3008", "example_critic": "يحيى بن سعيد القطان"}
+{"phrase": "لا، ولا كرامة", "count": 2, "example_entry": "3889", "example_critic": "يحيى بن معين"}
+{"phrase": "عامة ما يرويه غير محفوظ", "count": 2, "example_entry": "3761", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "ليس بالمتين عندهم", "count": 2, "example_entry": "4070", "example_critic": "الحاكم أبو أحمد"}
+{"phrase": "روى أحاديث منكرة", "count": 2, "example_entry": "4094", "example_critic": "علي بن المديني"}
+{"phrase": "كان يكذب", "count": 2, "example_entry": "4334", "example_critic": "أحمد بن حنبل"}
+{"phrase": "فضعفه جدا", "count": 2, "example_entry": "4903", "example_critic": "علي بن المديني"}
+{"phrase": "يعتبر به", "count": 2, "example_entry": "5484", "example_critic": "الدارقطني"}
+{"phrase": "مستقيم الحديث", "count": 1, "example_entry": "2543", "example_critic": ""}
+{"phrase": "ذاهب الحديث", "count": 1, "example_entry": "3045", "example_critic": ""}
+{"phrase": "ليس بالقوي", "count": 1, "example_entry": "3077", "example_critic": ""}
+{"phrase": "ربما أخطأ", "count": 1, "example_entry": "3813", "example_critic": ""}
+{"phrase": "لا يدفع", "count": 1, "example_entry": "4938", "example_critic": ""}
+{"phrase": "فيه نظر", "count": 1, "example_entry": "5570", "example_critic": ""}
+{"phrase": "سكتوا عنه", "count": 1, "example_entry": "6161", "example_critic": ""}
+{"phrase": "محله الصدق", "count": 1, "example_entry": "6268", "example_critic": ""}
+{"phrase": "كان يحدث بأحاديث عن أبيه ثم ترك أباه فجعله عن عمه", "count": 1, "example_entry": "149", "example_critic": "أبو زرعة"}
+{"phrase": "كان أحد أئمة الدنيا فقها وعلما وورعا وفضلا وديانة وخيرا", "count": 1, "example_entry": "169", "example_critic": "أبو حاتم بن حبان"}
+{"phrase": "كان أحد الثقات المأمونين", "count": 1, "example_entry": "169", "example_critic": "الحافظ أبو بكر الخطيب"}
+{"phrase": "كان أحد الثقات", "count": 1, "example_entry": "210", "example_critic": "علي بن المديني"}
+{"phrase": "وكان من الحفاظ المصنفين والمخرجين الثقات", "count": 1, "example_entry": "268", "example_critic": "الدارقطني"}
+{"phrase": "من ثقات المسلمين", "count": 1, "example_entry": "338", "example_critic": "يحيى بن معين"}
+{"phrase": "واقفي مشؤوم، إلا أنه صاحب حديث كيس", "count": 1, "example_entry": "338", "example_critic": "أحمد بن حنبل"}
+{"phrase": "لم أر أحدا من أصحابنا ترك أبا صالح مولى أم هانئ", "count": 1, "example_entry": "636", "example_critic": "يحيى بن سعيد القطان"}
+{"phrase": "كان ابن مهدي ترك حديث أبي صالح", "count": 1, "example_entry": "636", "example_critic": "عبد الرحمن بن مهدي"}
+{"phrase": "لم تكن له استقامة بعد النبي", "count": 1, "example_entry": "665", "example_critic": "الدارقطني"}
+{"phrase": "كان بسر بن أبي أرطاة رجل سوء", "count": 1, "example_entry": "665", "example_critic": "يحيى بن معين"}
+{"phrase": "وكان متقنا للحديث عجبا", "count": 1, "example_entry": "689", "example_critic": "أحمد بن حنبل"}
+{"phrase": "ثبت صالح", "count": 1, "example_entry": "689", "example_critic": "أبو حاتم"}
+{"phrase": "فإنه كان رجلا صالحا", "count": 1, "example_entry": "756", "example_critic": "أحمد بن حنبل"}
+{"phrase": "كان من الثقات، ممن يجمع حديثه", "count": 1, "example_entry": "775", "example_critic": "الحاكم أبو عبد الله"}
+{"phrase": "هو عالم جليل", "count": 1, "example_entry": "793", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "ذكره أبو حاتم بن حبان في كتاب الثقات", "count": 1, "example_entry": "793", "example_critic": "ابن حبان في كتاب الثقات"}
+{"phrase": "ولم ير به بأسا", "count": 1, "example_entry": "798", "example_critic": "أحمد"}
+{"phrase": "لا يحتج بحديثه", "count": 1, "example_entry": "798", "example_critic": "صالح بن محمد الحافظ"}
+{"phrase": "وهو عندي كان يكذب", "count": 1, "example_entry": "798", "example_critic": "أحمد بن حنبل"}
+{"phrase": "تغير قبل موته بسنة", "count": 1, "example_entry": "913", "example_critic": "أبو حاتم"}
+{"phrase": "عليك بجرير بن حازم فاسمع منه", "count": 1, "example_entry": "913", "example_critic": "شعبة"}
+{"phrase": "حديثه حديث أهل الصدق", "count": 1, "example_entry": "1185", "example_critic": "أحمد بن حنبل"}
+{"phrase": "مرسلات الحسن البصري التي رواها عنه الثقات. صحاح ما أقل ما يسقط منها", "count": 1, "example_entry": "1216", "example_critic": "علي بن المديني"}
+{"phrase": "وجدت له أصلا ثابتا، ما خلا أربعة أحاديث", "count": 1, "example_entry": "1216", "example_critic": "أبو زرعة"}
+{"phrase": "كان يحيى يحدث عنه، وما رأيت عبد الرحمن ذكره في حديث قط", "count": 1, "example_entry": "1229", "example_critic": "عمرو بن علي"}
+{"phrase": "ما أعرفه بطلب الحديث، ولا رأيته يطلب الحديث", "count": 1, "example_entry": "1250", "example_critic": "أحمد بن حنبل"}
+{"phrase": "فلم يكن لها أصل", "count": 1, "example_entry": "1252", "example_critic": "أحمد بن حنبل"}
+{"phrase": "فإنه يكذب", "count": 1, "example_entry": "1252", "example_critic": "شعبة"}
+{"phrase": "فبقولهما تركت حديثه", "count": 1, "example_entry": "1252", "example_critic": "ابن المبارك"}
+{"phrase": "ما به بأس", "count": 1, "example_entry": "1390", "example_critic": "أحمد بن حنبل"}
+{"phrase": "قد فرغ منه من دهر", "count": 1, "example_entry": "1390", "example_critic": "إبراهيم بن يعقوب الجوزجاني"}
+{"phrase": "يحدث عن سماك، وعلقمة بن مرثد، وقيس بن مسلم، وعاصم أحاديث بواطيل", "count": 1, "example_entry": "1390", "example_critic": "زكريا بن يحيى الساجي"}
+{"phrase": "أخذ مني حفص بن سليمان كتابا فلم يرده، وكان يأخذ كتب الناس فينسخها", "count": 1, "example_entry": "1390", "example_critic": "شعبة"}
+{"phrase": "ليس له حديث منكر المتن", "count": 1, "example_entry": "1411", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "إنما روى شيئا يسيرا", "count": 1, "example_entry": "1452", "example_critic": "يحيى بن سعيد القطان"}
+{"phrase": "أخاف النار", "count": 1, "example_entry": "1452", "example_critic": "شعبة"}
+{"phrase": "ليس بكثير الرواية", "count": 1, "example_entry": "1489", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "ووصفه بخير", "count": 1, "example_entry": "1531", "example_critic": "أحمد بن حنبل"}
+{"phrase": "قل من رأيت مثله", "count": 1, "example_entry": "1531", "example_critic": "ابن أبي شيبة"}
+{"phrase": "ليس هو بالقوي في الحديث", "count": 1, "example_entry": "1535", "example_critic": "أحمد بن حنبل"}
+{"phrase": "حميد بن قيس من الثقات", "count": 1, "example_entry": "1535", "example_critic": "أبو زرعة"}
+{"phrase": "وهو عندي لا بأس بحديثه", "count": 1, "example_entry": "1535", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "حنظلة بن أبي سفيان، وأخوه عمرو بن أبي سفيان: ثقتان", "count": 1, "example_entry": "1561", "example_critic": "يحيى بن معين"}
+{"phrase": "كان خالد بن عبد الله الواسطي، من أفاضل المسلمين", "count": 1, "example_entry": "1625", "example_critic": "أحمد بن حنبل"}
+{"phrase": "رجل سوء", "count": 1, "example_entry": "1627", "example_critic": "يحيى بن معين"}
+{"phrase": "ذكره ابن حبان كتاب الثقات", "count": 1, "example_entry": "1661", "example_critic": "ابن حبان"}
+{"phrase": "لم يرض أن يكذب على أبيه حتى كذب على أصحاب رسول الله", "count": 1, "example_entry": "1663", "example_critic": "يحيى بن معين"}
+{"phrase": "لان أعلم به بأسا", "count": 1, "example_entry": "1764", "example_critic": "أحمد بن حنبل"}
+{"phrase": "رأيته ولس بشيء", "count": 1, "example_entry": "1775", "example_critic": "أحمد بن حنبل"}
+{"phrase": "في حديثه بعض النكرة", "count": 1, "example_entry": "1775", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "يخطئ كثيرا", "count": 1, "example_entry": "1784", "example_critic": ""}
+{"phrase": "ليس له بخت", "count": 1, "example_entry": "1784", "example_critic": "يحيى بن معين"}
+{"phrase": "شبه لا شيء، كان لا يدري ما الحديث", "count": 1, "example_entry": "1784", "example_critic": "أحمد بن حنبل"}
+{"phrase": "ليس بالمتين، ذهب حديثه", "count": 1, "example_entry": "1817", "example_critic": "أبو حاتم"}
+{"phrase": "لا يسأل عن مثله", "count": 1, "example_entry": "1859", "example_critic": "يحيى بن معين"}
+{"phrase": "رجل صالح", "count": 1, "example_entry": "1865", "example_critic": "أبو حاتم"}
+{"phrase": "في حديثه مناكير", "count": 1, "example_entry": "1876", "example_critic": "أبو سعيد بن يونس"}
+{"phrase": "أحاديث مرفوعة منكرة", "count": 1, "example_entry": "1949", "example_critic": "أبو حاتم"}
+{"phrase": "لا أعرف خبره", "count": 1, "example_entry": "1949", "example_critic": "أبو داود"}
+{"phrase": "له أحاديث مناكير عن أنس وغيره", "count": 1, "example_entry": "1983", "example_critic": "الترمذي"}
+{"phrase": "ليس بالمشهور", "count": 1, "example_entry": "2004", "example_critic": "النسائي"}
+{"phrase": "لا أعرفه", "count": 1, "example_entry": "2018", "example_critic": "يحيى بن معين"}
+{"phrase": "اكتبوا عنه فإنه شعبة الصغير", "count": 1, "example_entry": "2025", "example_critic": "أحمد بن حنبل"}
+{"phrase": "كان رافضيا، يضع الحديث", "count": 1, "example_entry": "2070", "example_critic": "أبو حاتم بن حبان"}
+{"phrase": "عامة أحاديثه غير محفوظة", "count": 1, "example_entry": "2070", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "زياد بن ميناء مجهول لا أعرفه", "count": 1, "example_entry": "2071", "example_critic": "علي بن المديني"}
+{"phrase": "مقدار ما له لا يتابع عليه", "count": 1, "example_entry": "2083", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "صاحب حديث، كيسا", "count": 1, "example_entry": "2095", "example_critic": "أحمد بن حنبل"}
+{"phrase": "كان يقلب حديث الثوري", "count": 1, "example_entry": "2095", "example_critic": "يحيى بن معين"}
+{"phrase": "كان زيد بن حبان يشرب", "count": 1, "example_entry": "2096", "example_critic": "أحمد بن حنبل"}
+{"phrase": "ما أظن بن بأسا في الحديث", "count": 1, "example_entry": "2143", "example_critic": "أحمد بن حنبل"}
+{"phrase": "اكتب عنه", "count": 1, "example_entry": "2191", "example_critic": "أحمد بن حنبل"}
+{"phrase": "مؤدي", "count": 1, "example_entry": "2208", "example_critic": "أبو حاتم"}
+{"phrase": "لا أرى بحديثه بأسا", "count": 1, "example_entry": "2208", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "ما روى عن سنان بن سعد يشبه أحاديث الثقات", "count": 1, "example_entry": "2209", "example_critic": "أبو حاتم بن حبان"}
+{"phrase": "لم أكتب أحاديث سنان بن سعد", "count": 1, "example_entry": "2209", "example_critic": "أحمد بن حنبل"}
+{"phrase": "روى خمسة عشر حديثا منكرة كلها، ما أعرف منها واحدا", "count": 1, "example_entry": "2209", "example_critic": "أحمد بن حنبل"}
+{"phrase": "أحاديثه واهية", "count": 1, "example_entry": "2209", "example_critic": "إبراهيم بن يعقوب الجوزجاني"}
+{"phrase": "ليس هذه الأحاديث مما يجب أن يترك أصلا", "count": 1, "example_entry": "2209", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "كان حافظا", "count": 1, "example_entry": "2243", "example_critic": "سفيان بن عيينة"}
+{"phrase": "يوثقه", "count": 1, "example_entry": "2243", "example_critic": "دحيم"}
+{"phrase": "لا يتابع على حديثه", "count": 1, "example_entry": "2257", "example_critic": "أبو جعفر العقيلي"}
+{"phrase": "أخاف أن يكون الزنبري قد خلط على نفسه", "count": 1, "example_entry": "2264", "example_critic": "أحمد بن حنبل"}
+{"phrase": "يضعف سعيد بن زيد في الحديث جدا", "count": 1, "example_entry": "2276", "example_critic": "يحيى بن سعيد"}
+{"phrase": "كان سعدويه قبل أن يحدث أكيس منه حين حدث", "count": 1, "example_entry": "2291", "example_critic": "يحيى بن معين"}
+{"phrase": "كان صاحب تصحيف ما شئت", "count": 1, "example_entry": "2291", "example_critic": "أحمد بن حنبل"}
+{"phrase": "ليث به بأس", "count": 1, "example_entry": "2301", "example_critic": "يحيى بن معين"}
+{"phrase": "من أهل الفضل والصدق", "count": 1, "example_entry": "2361", "example_critic": "أحمد بن حنبل"}
+{"phrase": "لا يعتبر به", "count": 1, "example_entry": "2396", "example_critic": "الدارقطني"}
+{"phrase": "لا أعلم سفيان صحف في شيء قط إلا في اسم امرأة أبي عبيد", "count": 1, "example_entry": "2407", "example_critic": "علي بن المديني"}
+{"phrase": "مجمعا على أمانته بحيث يستغني عن تزكيته مع الإتقان والحفظ", "count": 1, "example_entry": "2407", "example_critic": "الحافظ أبو بكر الخطيب"}
+{"phrase": "حديثه ليس بالقائم", "count": 1, "example_entry": "2412", "example_critic": "الحاكم أبو أحمد"}
+{"phrase": "لم يكن في زمانه مثله", "count": 1, "example_entry": "2450", "example_critic": "أبو بكر بن خزيمة"}
+{"phrase": "سلمه بن كهيل متقن للحديث", "count": 1, "example_entry": "2467", "example_critic": "أحمد بن حنبل"}
+{"phrase": "وكان ركنا من الأركان", "count": 1, "example_entry": "2467", "example_critic": "سفيان"}
+{"phrase": "كان يحيى وعبد الرحمن لا يحدثان عن سفيان عن سلمة بن وردان", "count": 1, "example_entry": "2473", "example_critic": "يحيى بن سعيد"}
+{"phrase": "وفي متون بعض ما يرويه أشياء منكرة يخالف سائر الناس", "count": 1, "example_entry": "2473", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "أبو داود أحد الأئمة الدنيا فقها وعلما وحفظا ونسكا وورعا وإتقانا", "count": 1, "example_entry": "2492", "example_critic": "أبو حاتم بن حبان"}
+{"phrase": "أبو داود إمام أهل الحديث في عصره بلا مدافعة", "count": 1, "example_entry": "2492", "example_critic": "الحاكم أبو عبد الله"}
+{"phrase": "كان سليمان بن حرب يحدث بحديث ثم يحدث به كأنه ليس ذاك", "count": 1, "example_entry": "2502", "example_critic": "أبو داود"}
+{"phrase": "كان سليمان يروي الحديث على المعنى فتتغير ألفاظه في روايته", "count": 1, "example_entry": "2502", "example_critic": "الحافظ أبو بكر"}
+{"phrase": "فلم يكن يطعن عليه فيه", "count": 1, "example_entry": "2504", "example_critic": "الحافظ أبو بكر الخطيب"}
+{"phrase": "قل من رأيت في فضله", "count": 1, "example_entry": "2508", "example_critic": "أبو داود"}
+{"phrase": "يحسن الثناء على أبي الربيع الختلي", "count": 1, "example_entry": "2510", "example_critic": "أحمد بن حنبل"}
+{"phrase": "روى عنه أحاديث حسانا كأنها مستقيمة", "count": 1, "example_entry": "2512", "example_critic": "عثمان بن سعيد"}
+{"phrase": "حديث سليمان بن داود مجود الإسناد", "count": 1, "example_entry": "2512", "example_critic": "أبو أحمد بن عدي"}
+{"phrase": "اثنى على سليمان بن داود أبو زرعة، وأبو حاتم، وعثمان بن سعيد، وجماعة من الحفاظ", "count": 1, "example_entry": "2512", "example_critic": "أبو زرعة"}
+{"phrase": "الحجبي، ومسدد، وأبو الربيع الزهراني", "count": 1, "example_entry": "2513", "example_critic": "يحيى بن معين"}
+{"phrase": "كان التيمي عندنا من أهل الحديث", "count": 1, "example_entry": "2531", "example_critic": "يحيى بن سعيد"}
+{"phrase": "في كتاب الثقات", "count": 1, "example_entry": "2533", "example_critic": "أبو حاتم بن حبان"}
+{"phrase": "يعتبر حديثه إذا روى عن الثقات المشاهير، فأما إذا روى عن المجاهيل ففيها مناكير", "count": 1, "example_entry": "2544", "example_critic": "أبو حاتم بن حبان"}
+{"phrase": "ما أحسن حديثه عن البراء في الضحايا", "count": 1, "example_entry": "2545", "example_critic": "أحمد بن حنبل"}
+{"phrase": "موقعهم أحسن ظاهرا من أحاديثهم عن القاسم", "count": 1, "example_entry": "2545", "example_critic": "أبو زرعة الدمشقي"}

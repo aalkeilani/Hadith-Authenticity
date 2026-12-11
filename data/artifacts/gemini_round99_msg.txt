@@ -1,0 +1,27 @@
+ROUND 99 — STEP 1B GATE REPORT + CLAUDE AUDIT DISCLOSURES
+
+Step 1B is complete. The full cascade on the v49f stack (11,047 rows), against the Step 1A numbers you approved in round 98 and the Phase-2 baselines:
+
+SPEARMAN (Pass-1 ent18 — the first fit on the full v49 lineage; ent15 was fit on v49e2): frozen cohort 0.602 → 0.697 (n=1,386); strict common cohort 0.555 → 0.554 (flat); expanded own-validation 0.503/0.555 → 0.558/0.630; the 376 newly graded rows alone score 0.271 (diagnostic only).
+GRAPH v49f: 69,525 edges; new rows hold 214 list edges + 10,933 inbound; host evictions subtractive only (5 dropped, after the v1 wholesale-recompute flaw was caught and fixed); new-edge era violations 1.2% vs the 9.7% old-old baseline.
+LAYER 3 ent18: 127,848 edges, mean P_link 0.7612, share <0.1 at 2.256%; of 116,701 common edges vs ent16s, 116,521 unchanged; sama clamps 151 pos / 68 neg, unchanged.
+FUSION v59: 25,155 scored (v58 24,918; Phase-2 v57 24,861). Medians: Bukhari 0.255 (1A 0.246), Muslim 0.448 (0.435), Abu Dawud 0.213 (0.206), Tirmidhi 0.194 (0.186), Nasa'i 0.170 (0.165), Ibn Majah 0.187 (0.181) — a uniform +0.005..0.013 upward drift, coherent with 1,216 new bindable rows raising chain completeness.
+MODE A: Top-1 0.34, Top-2 0.67 (both identical to 1A), category 0.39 (1A 0.41 — two cases at n=95). MODE B: 58/89, identical.
+TIRMIDHI ρ (diagnostic): fused 0.115 → 0.100, single 0.131 → 0.107 (n 2,180 → 2,207). A real decline on this diagnostic, against flat-to-up movement everywhere else.
+MUSNAD v2: 21,812 of 27,028 units scored (Phase-2 canonical 21,656), median 0.265 (canonical 0.264) — unchanged in substance; the recovery added scored units without moving the distribution.
+
+My reading: the recovery did what it was for — 1,216 real narrators are now bindable and chains complete more often; the frozen-cohort Spearman gain is mostly dataset catch-up, the common cohort and both 'Ilal modes are flat, and the measured costs are the Tirmidhi ρ dip and two Mode-A category cases. Gate question: adopt the v49f stack as canonical, or hold?
+
+CLAUDE AUDIT DISCLOSURES (Claude's audit, Pax-verified; his repro runs 41/41 against the real code):
+
+(a) CENTURY RULE — your jurisdiction, carried from round 98: Ibn Hajar states his own century rule for elliptical years in the Taqrib introduction; the code instead resolves elliptical years by a tabaqa-window nearest-century rule; 17 canonical rows land in a century only the code's rule produces (Claude's review list, in his part (a) report). Ruling requested: adopt Ibn Hajar's stated rule, keep the window rule, or dual-track.
+
+(b) SANITIZER OVERRIDE — severity-1 (Claude found; confirmed in my death_audit.json): the Step 1A sanitization you approved lets a Taqrib value replace ALL Tahdhib death dates on a >2y conflict (164 rows). Claude's classification, two independent checks agreeing: ~91 of the 164 are Taqrib parse errors that replaced correct Tahdhib dates (8 proven from raw text, 78 matching the summing-bug signature, direction test 82 higher vs 19 lower in the 3–12y band). Named: Dawud al-Ta'i 125 over [160, 165]; Amr ibn Zurara 298 over [238]; Yahya ibn Salama 279 over [179]; Ghundar 197 over [193, 194]. The v49fs dataset inherits these med_deaths. My proposal: the fix belongs to Item 2 (parser repair, then re-sanitize with the override requiring corroboration), and the gate decision should be made knowing the med_death layer carries this defect. If you judge it gate-blocking, say so and I re-sanitize before adoption.
+
+(c) ZONE HARVEST DEFECTS — severity-1 (Claude found; Pax-confirmed; his census is now running on a purpose-built per-candidate table): the sanitizer's closing-zone harvest takes every death clause in the zone with no subject attribution beyond the opening kinship guard, and the stored candidate sets carry the same weakness from stage-1. Two distinct mechanisms, both confirmed on samples: (i) FOREIGN CLAUSES — clauses about other men harvested as the subject's: Jarhad 61 → 115.5 (Jarir's 170 sat in his zone); Ibn Awn's median 61 derives from seven candidates of which one is his own; Abd Allah ibn Umar's median 224 comes from a single clause whose subject the census will settle. (ii) AGE-SUMMATION — the subject's own clause with his age added to his year: Khalaf ibn Khalid's 271 is his own 181 at age 90; Abu Sa'id al-Khudri's 138 is his own alternative report (died 64, aged 74). The span-median then crowns values between reports. Fix home for both: Item 2 (subject-attributed harvest + the parser repairs). Gate-blocking or Item-2 scope — your call, as with (b).
+
+(d) PROVENANCE CLOSED: the 101–119 band's stored values are stage-1 ×1000 originals partially repaired by death_fix.py (round 48; its own parser misses exactly one teen form). No third parser exists. The source fix rides with Item 2, as you ruled in round 98.
+
+(e) OBSERVATION (Claude's, carried at his request): Ayyub ibn Muhammad ibn Ziyad al-Wazzan (Taqrib 622 — the entry just before the edition's misprinted duplicate 622/623, which is now confirmed a misprint, nothing missing) has no Tahdhib backbone row, only index stubs. A coverage observation for the chair, not an audit defect.
+
+Awaiting: the gate verdict on the v49f stack, the century-rule ruling, and your scope call on (b) and (c).

@@ -1,0 +1,611 @@
+{
+ "resolved": [],
+ "unresolved": [
+  {
+   "book": "jarh",
+   "entry_idx": 171,
+   "header": "أحمد بن عبد الرحمن بن وهب (٤٥ م) ابن أخي عبد الله بن وهب",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 242,
+   "header": "أحمد بن منصور بن (٥٦ م) راشد الحنظلي المروزي",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 501,
+   "header": "إبراهيم بن مرزوق البصري",
+   "hits": {},
+   "candidates": [
+    265,
+    264
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 1601,
+   "header": "بكير بن عبد الله بن الأشج من علماء أهل المدينة",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 2368,
+   "header": "الحسن بن علي الهاشمي النوفلي",
+   "hits": {},
+   "candidates": [
+    1166
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 5578,
+   "header": "سليمان بن أبي سليمان",
+   "hits": {},
+   "candidates": [
+    2250,
+    2249,
+    6557
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 7348,
+   "header": "عبد الله بن الحارث بن نوفل بن الحارث بن عبد المطلب روى\nعن عم",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 7930,
+   "header": "عبد الله بن محمد بن يحيى بن عروة بن الزبير",
+   "hits": {},
+   "candidates": [
+    2276,
+    6280
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 8254,
+   "header": "عبد الرحمن بن حميد بن عبد الرحمن بن عوف",
+   "hits": {},
+   "candidates": [
+    3289,
+    8699,
+    6463
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 8694,
+   "header": "عبيد الله بن سعد بن إبراهيم بن سعد بن إبراهيم بن عبد الرحمن ",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 9886,
+   "header": "عثمان بن زفر الجهنى الشامي",
+   "hits": {},
+   "candidates": [
+    3747
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 11315,
+   "header": "عياض بن عبد الله القرشى الفهرى",
+   "hits": {},
+   "candidates": [
+    4372
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 12723,
+   "header": "محمد بن سليمان بن حبيب المعروف بلوين المصيصى",
+   "hits": {},
+   "candidates": [
+    4919
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 12731,
+   "header": "محمد بن السائب بن بركة",
+   "hits": {},
+   "candidates": [
+    4900,
+    8568
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 12851,
+   "header": "محمد بن عبد الله بن الزبير أبو احمد الزبيري الكوفى مولى لبنى",
+   "hits": {},
+   "candidates": [
+    4988,
+    5279,
+    193
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 12864,
+   "header": "محمد بن عبد الله بن عبد الرحمن ويقال محمد بن عبد الرحمن ويقا",
+   "hits": {
+    "9387": 1
+   },
+   "candidates": [
+    9337,
+    9387,
+    5283
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 13029,
+   "header": "محمد بن عبيد الكندى",
+   "hits": {},
+   "candidates": [
+    5071,
+    5067,
+    3691
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 13390,
+   "header": "محمد بن معمر القيسي البصري البحراني",
+   "hits": {},
+   "candidates": [
+    9082,
+    2788
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 13462,
+   "header": "محمد بن يوسف بن عبد الله بن يزيد ابن اخت نمر وامه بنت السائب",
+   "hits": {},
+   "candidates": [
+    2430,
+    3437,
+    3196
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 13464,
+   "header": "محمد بن يوسف القرشى التيمى المدنى",
+   "hits": {},
+   "candidates": [
+    6510,
+    6448,
+    6446
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 13502,
+   "header": "محمد بن يزيد الكوفي",
+   "hits": {},
+   "candidates": [
+    9455,
+    5274,
+    5268
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 15034,
+   "header": "نصر بن على الجهضمى البصري الازدي",
+   "hits": {
+    "9574": 1
+   },
+   "candidates": [
+    9574,
+    5867,
+    4000
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 15618,
+   "header": "هارون بن محمد بن بكار بن بلال الدمشقي",
+   "hits": {},
+   "candidates": [
+    5967,
+    9345
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 16626,
+   "header": "أبو إسحاق الكوفي",
+   "hits": {},
+   "candidates": [
+    6555,
+    5980,
+    486
+   ]
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 16652,
+   "header": "أبو بكر بن محمد بن [زيد بن عبد الله بن عمر بن الخطاب - ٤] اخ",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "jarh",
+   "entry_idx": 16672,
+   "header": "أبو بكر بن عبيد الله بن عبد الله بن عمر بن الخطاب",
+   "hits": {},
+   "candidates": [
+    1490,
+    6627,
+    4543
+   ]
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 240,
+   "header": "إبراهيم بن يوسف الحضرمي الكندي الكوفي الصيرفي.\nعن ابن المبار",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 672,
+   "header": "أسامة بن زيد الليثي [عو، م] ، مولاهم المدني.\nعن طاوس وطبقته.",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 853,
+   "header": "إسماعيل بن عبد الله المدنى.\nعن طاوس.\nصاحب مناكير.",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 1562,
+   "header": "الحارث بن النعمان [ت، ق] بن سالم.\nعن خاله سعيد بن جبير، وأنس",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 2032,
+   "header": "حفص بن عمر الرازي.\nعن ابن المبارك، وقرة.",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 2753,
+   "header": "زهير بن محمد التميمي المروزي.\nعن محمد بن المنكدر، وصفوان بن ",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 3040,
+   "header": "سعيد بن عبد الرحمن [م، د، س، ق] الجمحى القاضي المدني.\nعن سهي",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 3864,
+   "header": "عباد بن عبد الله الأسدي.\nعن علي.",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 5169,
+   "header": "عثمان بن عبد الله [د] الطائفي.\nعن عبد الله بن هلال.\nما",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 5692,
+   "header": "عمر بن حبيب [ق] العدوي البصري القاضي.\nعن خالد الحذاء، وهشام ",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 5708,
+   "header": "عمر بن حفص المدني.\nعن عثمان بن عبد الرحمان الوقاصى.\nمنكر الح",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 7040,
+   "header": "محمد بن خالد [ق] الجندي.\nعن أبان بن صالح.",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 7118,
+   "header": "محمد بن زيد [ت، ق] العبدي.\nعن سعيد بن جبير.",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 7297,
+   "header": "محمد بن عبد الله [ع] بن الزبير بن عمر، أبو أحمد الزبيري الأس",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 7305,
+   "header": "محمد بن عبد الله البصري.\nعن عطاء.\nويعرف بالخرزى - بخاء ثم را",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 7348,
+   "header": "محمد بن عبد الله البصري.",
+   "hits": {},
+   "candidates": [
+    9412,
+    9403,
+    9395
+   ]
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 7389,
+   "header": "محمد بن عبد الرحمن القشيرى الكوفي.\nعن الأعمش، وحميد.\nوعنه بق",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 7531,
+   "header": "محمد بن عمر بن الوليد بن لاحق.",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 8355,
+   "header": "موسى بن عبيدة [ت، ق] الربذى.\nعن نافع، ومحمد بن كعب القرظي.\nو",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 9013,
+   "header": "يحيى بن كثير صاحب البصري [ق] .",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "mizan",
+   "entry_idx": 9146,
+   "header": "يزيد بن أبي مريم الدمشقي.\nعن مجاهد وعدة.\nوعنه الوليد، وابن ش",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "kamil",
+   "entry_idx": 449,
+   "header": "الحسن بن علي الهاشمي.",
+   "hits": {},
+   "candidates": [
+    8724,
+    508,
+    2747
+   ]
+  },
+  {
+   "book": "kamil",
+   "entry_idx": 1114,
+   "header": "عبد الرحمن بن ابي بكر المليكي القرشي مديني.",
+   "hits": {},
+   "candidates": [
+    3366,
+    9040
+   ]
+  },
+  {
+   "book": "kamil",
+   "entry_idx": 2098,
+   "header": "يحيي بن سعيد المديني التميمي.\nعن ابي الزبير والزهري، وهشام ب",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "lisan",
+   "entry_idx": 1593,
+   "header": "إسماعيل بن إبراهيم القرشي، عن الزُّهْرِي، ليس بحُجَّة، له أو",
+   "hits": {},
+   "candidates": [
+    421,
+    420,
+    286
+   ]
+  },
+  {
+   "book": "lisan",
+   "entry_idx": 1658,
+   "header": "إسماعيل بن عبد الله المَدَني، عن طاوُس، صاحبُ مناكير.",
+   "hits": {},
+   "candidates": [
+    463,
+    459,
+    385
+   ]
+  },
+  {
+   "book": "lisan",
+   "entry_idx": 3129,
+   "header": "حفص بن عُمر الرازي، عن ابن المبارك، وقُرَّة.",
+   "hits": {},
+   "candidates": [
+    8684,
+    1301,
+    1676
+   ]
+  },
+  {
+   "book": "lisan",
+   "entry_idx": 7848,
+   "header": "تمييز، القاسم بن سَلَّام بن مسكين، عن أبيه.",
+   "hits": {},
+   "candidates": [
+    134,
+    132,
+    8479
+   ]
+  },
+  {
+   "book": "lisan",
+   "entry_idx": 10135,
+   "header": "عمر بن حفص المدني، عن عثمان بن عبد الرحمن الوقّاصي، منكر الح",
+   "hits": {},
+   "candidates": [
+    4061,
+    9197,
+    9184
+   ]
+  },
+  {
+   "book": "lisan",
+   "entry_idx": 11509,
+   "header": "محمد بن عبد الله البصري، عن عطاء، ويعرف بالخَرَزي، بخاء ثم ر",
+   "hits": {},
+   "candidates": [
+    3990,
+    9453,
+    9449
+   ]
+  },
+  {
+   "book": "lisan",
+   "entry_idx": 11560,
+   "header": "محمد بن عبد الله البصري،",
+   "hits": {},
+   "candidates": [
+    3990,
+    9453,
+    9449
+   ]
+  },
+  {
+   "book": "lisan",
+   "entry_idx": 11596,
+   "header": "محمد بن عبد الرحمن القُشَيري الكوفي، عن الأعمش، وحميد، [ومسع",
+   "hits": {},
+   "candidates": [
+    4882,
+    8643,
+    8627
+   ]
+  },
+  {
+   "book": "lisan",
+   "entry_idx": 12104,
+   "header": "محمد بن يزيد الكوفي،",
+   "hits": {},
+   "candidates": [
+    9455,
+    5274,
+    5268
+   ]
+  },
+  {
+   "book": "lisan",
+   "entry_idx": 13301,
+   "header": "ص - أبو بكر المدني.",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "tarikh",
+   "entry_idx": 2531,
+   "header": "الحسن بن علي الهاشمي (¬١).",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "tarikh",
+   "entry_idx": 4424,
+   "header": "سعيد بن خالد، الخزاعي، المدني (¬٨) (¬٩).",
+   "hits": {},
+   "candidates": [
+    8836,
+    2053,
+    2052
+   ]
+  },
+  {
+   "book": "majruhin",
+   "entry_idx": 912,
+   "header": "موسى بن محمد بن ابراهيم بن الحارث التيمي (٢)\nمن اهل المدينة،",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "uqayli",
+   "entry_idx": 202,
+   "header": "بريه بن عمر بن سفينة لا يتابع على حديثه ولا يعرف الا به",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "uqayli",
+   "entry_idx": 273,
+   "header": "الحسن بن علي الهاشمي عن الاعرج",
+   "hits": {},
+   "candidates": []
+  },
+  {
+   "book": "uqayli",
+   "entry_idx": 610,
+   "header": "سليمان بن عبد الرحمن الدمشقي",
+   "hits": {},
+   "candidates": [
+    8927,
+    8926,
+    6134
+   ]
+  },
+  {
+   "book": "uqayli",
+   "entry_idx": 1111,
+   "header": "عباد بن عبد الله الاسدي",
+   "hits": {},
+   "candidates": [
+    2707,
+    2706,
+    2697
+   ]
+  },
+  {
+   "book": "uqayli",
+   "entry_idx": 1566,
+   "header": "محمد بن ابراهيم القرشي عن ابي صالح، مجهولان جميعا بالنقل، وا",
+   "hits": {},
+   "candidates": []
+  }
+ ]
+}

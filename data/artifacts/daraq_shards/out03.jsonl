@@ -1,0 +1,45 @@
+{"case": 641, "hub_name": "بكير بن الأشج", "erring_name": "ابن لهيعة", "correct_names": ["مفضل بن فضالة"], "verdict_quote": "وحديث مفضل بن فضالة أشبه بالصواب، والله أعلم."}
+{"case": 644, "hub_name": "حبيب بن أبي ثابت", "erring_name": "شعبة", "correct_names": ["الثوري", "مسعر"], "verdict_quote": "وخالفهم شعبة، رواه عن حبيب، فقال عن عبد الرحمن بن المستورد.\nووهم فيه، والصواب عن ابن المسور"}
+{"case": 646, "none": true, "why": "no clear verdict; ends with والله أعلم بالصواب, neither side accepted or branded in error"}
+{"case": 649, "hub_name": "الأعمش", "erring_name": "حفص بن غياث", "correct_names": ["أبو معاوية الضرير"], "verdict_quote": "ولم يتابع حفص على قوله، وقول أبي معاوية أشبه بالصواب"}
+{"case": 653, "none": true, "why": "wasl/irsal variants described with no verdict accepting one side or rejecting a named narrator"}
+{"case": 655, "hub_name": "إسرائيل", "erring_name": "يحيى بن أبي زائدة", "correct_names": ["أبو أحمد الزبيري"], "verdict_quote": "عن رجل حدثه، عن عمرو بن حريث، عن سعيد بن زيد.\nوهو أصح من الأول"}
+{"case": 660, "none": true, "why": "the case's own discussion breaks off before any ruling; the remainder treats a different hadith"}
+{"case": 666, "none": true, "why": "no side accepted; the narrator is declared unknown (والراوي له مجهول)"}
+{"case": 667, "hub_name": "عطاء بن السائب", "erring_name": "أبو حمزة", "correct_names": ["خالد الواسطي"], "verdict_quote": "وخالفه خالد الواسطي فرواه عن عطاء بن السائب عن محارب بن دثار، عن ابن سعيد بن زيد\nويشبه أن يكون قول خالد أصح"}
+{"case": 668, "none": true, "why": "preference only (وهو أحبها إلي); no error verdict against Mu'tamir, and Muslim narrated both versions"}
+{"case": 675, "hub_name": "عون بن عبد الله", "erring_name": "عمرو بن مرة", "correct_names": ["المسعودي"], "verdict_quote": "عن عبد الله ولم يذكر أبا فاختة.\nوقول المسعودي أصح"}
+{"case": 677, "hub_name": "عون بن عبد الله بن عتبة", "erring_name": "أبو جناب الكلبي", "correct_names": ["إسماعيل بن أبي خالد"], "verdict_quote": "والصحيح حديث إسماعيل، عن عون، عن ابن مسعود"}
+{"case": 733, "none": true, "why": "competing routes from Asim listed with no verdict (no أصح/صواب/وهم)"}
+{"case": 734, "none": true, "why": "competing routes from Asim listed with no verdict"}
+{"case": 735, "hub_name": "المسعودي", "erring_name": "قاسم بن يزيد الجرمي", "correct_names": ["أبو داود", "أبو النضر", "عفيف بن سالم"], "verdict_quote": "وخالفهم قاسم بن يزيد الجرمي، فرواه عن المسعودي، عن عاصم، عن أبي وائل.\nوحديث أبي نهشل أصح"}
+{"case": 743, "hub_name": "يحيى بن آدم", "erring_name": "عباس بن الحسين القنطري", "correct_names": ["أحمد بن حنبل"], "verdict_quote": "وخالفه أحمد بن حنبل، فرواه عن يحيى بن آدم بهذا الإسناد، وجعل مكان مغيرة منصورا، وهو الصواب"}
+{"case": 747, "hub_name": "الحكم", "erring_name": "أشعث بن سوار", "correct_names": ["شعبة", "مسعر", "محمد بن عبد الرحمن بن أبي ليلى"], "verdict_quote": "عن عبد الله، موقوفا.\nوالموقوف عن الحكم أصح"}
+{"case": 750, "hub_name": "ابن عيينة", "erring_name": "أبو معمر القطيعي", "correct_names": ["قتيبة", "إبراهيم بن محمد الشافعي", "عبد الجبار بن العلاء", "سعيد بن عبد الرحمن المخزومي", "عبد الله بن محمد الزهري"], "verdict_quote": "كلهم عن الأعمش، عن شقيق، عن عبد الله، وهو أشبه بالصواب"}
+{"case": 762, "hub_name": "إبراهيم", "erring_name": "أبو معشر", "correct_names": ["الأعمش", "المغيرة", "منصور", "حماد", "أبو حمزة"], "verdict_quote": "وخالفهم أبو معشر، فرواه عن إبراهيم، عن علقمة، وأسنده عن عثمان بن عفان.\nوقول الأعمش ومن تابعه أصح"}
+{"case": 764, "hub_name": "الأعمش", "erring_name": "يحيى بن عبد الملك بن أبي غنية", "correct_names": ["زياد بن أيوب"], "verdict_quote": "تفرد به يحيى بن عبد الملك بن أبي غنية، عن الأعمش، عن إبراهيم، ووهم فيه"}
+{"case": 769, "hub_name": "الأعمش", "erring_name": "القاسم بن مطيب", "correct_names": ["أبو معاوية", "وكيع", "ابن عيينة", "محمد بن عبيد"], "verdict_quote": "عن عبد الله أيضا، والموقوف أصح"}
+{"case": 770, "none": true, "why": "accepted side given only as أصحاب الأعمش (unnamed); both named routes set aside"}
+{"case": 771, "none": true, "why": "accepted mursal route is unnamed (ومنهم من أرسله); no single named erring narrator ruled against"}
+{"case": 774, "hub_name": "أبي إسحاق", "erring_name": "الثوري", "correct_names": ["زكريا"], "verdict_quote": "وخالفه زكريا؛\nفرواه عن أبي إسحاق، عن عبد الرحمن بن عوسجة، عن علقمة، عن عبد الله.\nوقول زكريا أصح"}
+{"case": 799, "none": true, "why": "routes diverge at two levels (via al-Hakam vs directly from Ibrahim) and are rejected jointly; no single hub/erring pair"}
+{"case": 802, "none": true, "why": "no side accepted; the disorder is attributed to the hub Ata b. al-Sa'ib's own late-life confusion (اختلاط)"}
+{"case": 803, "hub_name": "عمرو بن مرة", "erring_name": "مالك بن مغول", "correct_names": ["الثوري"], "verdict_quote": "وكلها وهم.\nوالصواب عن عمرو بن مرة، عن أبي جعفر عبد الله بن المسور مرسلا، عن النبي ﷺ"}
+{"case": 805, "none": true, "why": "the case's own block gives only one route; no adjudication (rest is another case's material)"}
+{"case": 815, "hub_name": "الحسن بن عبيد الله", "erring_name": "سفيان الثوري", "correct_names": ["زائدة", "ابن إدريس", "عبد الواحد بن زياد", "حفص بن غياث", "محمد بن فضيل"], "verdict_quote": "والصواب قول من قال: عن عبد الرحمن بن يزيد، عن عبد الله"}
+{"case": 816, "none": true, "why": "both versions declared correct (فصح القولان جميعا); Sufyan's suspected error is resolved, not adjudicated"}
+{"case": 822, "hub_name": "الركين بن الربيع", "erring_name": "شريك", "correct_names": ["زائدة", "أبي مالك", "قيس بن الربيع"], "verdict_quote": "ويشبه أن يكون القول قول زائدة لأنه من الأثبات"}
+{"case": 830, "hub_name": "أبو إسحاق السبيعي", "erring_name": "أبو طيبة الجرجاني", "correct_names": ["شريك"], "verdict_quote": "وقول شريك أصح، وذكر الحارث فيه وهم"}
+{"case": 835, "none": true, "why": "single route contrasted with an unnamed المحفوظ route; no competing named students of one hub"}
+{"case": 842, "none": true, "why": "three distinct erring routes (Ibn Mas'ud / Ibn Umar / Aisha endings) rejected for the mursal; no single principal erring narrator"}
+{"case": 853, "hub_name": "الثوري", "erring_name": "مؤمل", "correct_names": ["أبو بكر الحنفي", "علي بن قادم", "عباد بن موسى"], "verdict_quote": "ووهم في ذكر مسروق.\nوخالفه أبو بكر الحنفي، وعلي بن قادم، وعباد بن موسى، فرووه عن الثوري، عن علي بن بذيمة، عن أبي عبيدة"}
+{"case": 857, "none": true, "why": "erring narrator identifiable (Ishaq al-Azraq) but accepted side given only as أصحاب الثوري (unnamed)"}
+{"case": 858, "none": true, "why": "variants listed; المحفوظ refers to the matn wording, and no named narrator is ruled in error"}
+{"case": 859, "none": true, "why": "routes from Jabir al-Ju'fi listed with no verdict"}
+{"case": 863, "none": true, "why": "raf'/waqf dispute settled for mawquf (والصحيح موقوف) but the raising side has several routes and no named narrator is branded in error"}
+{"case": 868, "none": true, "why": "no named narrator ruled in error; the indefinite and mawquf versions are not rejected, the raf' is declared sound"}
+{"case": 869, "none": true, "why": "marfu'/mawquf preference only (والموقوف أصح); the raising route is not branded as a named narrator's error"}
+{"case": 870, "hub_name": "علقمة بن مرثد", "erring_name": "عبد الرحمن المسعودي", "correct_names": ["أبو خالد الدالاني يزيد بن عبد الرحمن", "الثوري", "مسعر بن كدام"], "verdict_quote": "عن ابن مسعود ووهم فيه، والصواب قول أبي خالد الدالاني ومن تابعه"}
+{"case": 879, "hub_name": "أبي إسحاق", "erring_name": "مسروق بن المرزبان", "correct_names": ["علي بن مسهر", "وكيع", "الثوري", "شعبة", "أبو الأحوص"], "verdict_quote": "فرووه عن الأعمش، عن أبي إسحاق موقوفا.\nوكذلك رواه الثوري، وشعبة، وأبو الأحوص، عن أبي إسحاق موقوفا.\nوهو الصواب"}
+{"case": 887, "none": true, "why": "accepted mursal side unnamed (وغيره يرسله); no explicit error verdict against Mu'ammal b. Ahab"}
+{"case": 888, "none": true, "why": "raf'/waqf variants listed with no verdict in the case's discussion"}

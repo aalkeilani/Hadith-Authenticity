@@ -1,0 +1,12 @@
+{
+ "n": 2240,
+ "shawahid_n": 476,
+ "rho_all_fused": 0.116,
+ "rho_shawahid_fused": 0.057,
+ "rho_singleroute_fused": 0.134,
+ "rho_S": 0.131,
+ "rho_S_norm": 0.145,
+ "clustered_n": 148,
+ "cluster_unit_rho": 0.169,
+ "cluster_mean_rho": 0.199
+}

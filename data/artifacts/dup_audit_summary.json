@@ -1,0 +1,9 @@
+{
+ "classes": {
+  "NONE": 1082,
+  "PROBABLE": 42,
+  "GATE_FAIL": 46,
+  "CONFIRMED": 2
+ },
+ "dup_groups": 138
+}

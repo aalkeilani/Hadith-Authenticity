@@ -1,0 +1,8 @@
+corpus chars: 13909611
+targets: 10440
+TOC keys: 6649
+  800/10440 {'toc_hit': 312, 'found': 199, 'accepted': 100, 'kept_old': 699}
+  2000/10440 {'toc_hit': 517, 'found': 280, 'accepted': 137, 'kept_old': 1861}
+  7400/10440 {'toc_hit': 1349, 'found': 571, 'accepted': 332, 'kept_old': 7065}
+  8600/10440 {'toc_hit': 1569, 'found': 719, 'accepted': 391, 'kept_old': 8205}
+DONE {'toc_hit': 2143, 'found': 935, 'accepted': 421, 'kept_old': 10014}

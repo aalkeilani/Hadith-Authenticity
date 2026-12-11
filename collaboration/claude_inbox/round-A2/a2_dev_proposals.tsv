@@ -1,0 +1,61 @@
+book	seq	num	label	terminal_surface	terminal_uid	terminal_tabaqa	terminal_status	speech_frame	speech_frame_source	hukman_formula	an_subject_used	chain_conflict	reasons
+muwatta	534	12	MAQTU	أبيه	9148	3	later	False	text		False		tabaqa 3
+muwatta	599	13	MARFU_MUSNAD	صفية بنت أبي عبيد	11042	1	companion	True	text		False		tabaqa 1
+muwatta	1408	60	MARFU_MURSAL	أبو بكر بن سليمان بن أبي حثمة	6615	3	later	True	text		False		tabaqa 3
+muwatta	1405	60	UNRESOLVED	عبد الله بن عمر	2998	7	conflict	False	text		True		tabaqa 7; surface name «عبد الله بن عمر» is a Companion; binding looks wrong
+muwatta	1648	114	MARFU_MUSNAD	أبو هريرة	7302		companion	True	text		False		no tabaqa, death 58 <= 100 (inferred)
+muwatta	1747	214	UNRESOLVED	بعض أهل العلم	11018	3	conflict	False	text		False		terminal bound to a known cross-reference stub (uid 11018)
+muwatta	1872	14	MARFU_MUSNAD	عائشة أم المؤمنين	8408		companion	True	text		False		no tabaqa, no death year; surface name «عائشة أم المؤمنين» is a Companion
+muwatta	384	8	MAQTU	القاسم بن محمد	4558	3	later	False	text		False		tabaqa 3
+muwatta	1340	52	MARFU_MURSAL	جده	8974	5	later	True	text		False		tabaqa 5
+muwatta	476	10	MAWQUF	مالك	574		unknown	False	text		False		no tabaqa, death 91 <= 100 (inferred); balagh: the bound uid is the root, not the source; the scene reports a Companion's verdict («ابو هريره»): mawquf on that Companion; balagh without a Prophetic frame: not mursal by construction
+muwatta	1369	55	UNRESOLVED	عبد الله بن عمر	2998	7	conflict	False	text		True		tabaqa 7; surface name «عبد الله بن عمر» is a Companion; binding looks wrong
+muwatta	304	6	MARFU_MUSNAD	أبو هريرة	7302		companion	True	text		False	MARFU_MUSNAD|UNRESOLVED	no tabaqa, death 58 <= 100 (inferred)
+muwatta	1790	14	MAQTU	مالك	574		author	False	text		False		statement of the book's root (مالك)
+muwatta	465	10	MARFU_MURSAL	أبيه	9148	3	later	True	text		False		tabaqa 3
+muwatta	1317	50	MAWQUF	عمر بن الخطاب	9186		companion	False	text		True		no tabaqa, no death year; surface name «عمر بن الخطاب» is a Companion
+darimi	3045	3039	MAWQUF	المعزلة بنت الحارث	9437	4	later	False	text		True		tabaqa 4; the scene reports a Companion's verdict («عمر»): mawquf on that Companion
+darimi	784	785	UNRESOLVED	عبد الرحمن بن سعاد	4428		unknown	True	text		False		no tabaqa, no death year
+darimi	544	543	UNRESOLVED	إبراهيم	8602	11	conflict	False	text		False		tabaqa 11; tabaqa 11 impossible at depth 4 (bound 8.5)
+darimi	294	294	MAQTU	معاوية بن قرة	5577	3	later	False	text		False		tabaqa 3
+darimi	2207	2209	UNRESOLVED	عائشة	10503	10	conflict	True	text		False		tabaqa 10; surface name «عائشة» is a Companion; binding looks wrong
+darimi	3509	3495	MAWQUF	فضالة بن عبيد	9287		companion	False	text		False	MAWQUF|UNRESOLVED	no tabaqa, death 60 <= 100 (inferred)
+darimi	896	897	MAQTU	الحسن	8664		later	False	text		False		no tabaqa, death 110 > 100
+darimi	3090	3083	UNRESOLVED	علي	11018	3	conflict	False	text		False		terminal bound to a known cross-reference stub (uid 11018)
+darimi	1233	1235	UNRESOLVED	بلال	8908	8	conflict	False	text		True		tabaqa 8; surface name «بلال» is a Companion; binding looks wrong
+darimi	123	123	MAWQUF	عمر بن الخطاب	9186		companion	False	text		False		no tabaqa, no death year; surface name «عمر بن الخطاب» is a Companion
+darimi	1796	1798	MARFU_MUSNAD	أبو هريرة	7302		companion	True	text		False		no tabaqa, death 58 <= 100 (inferred)
+darimi	528	527	MAQTU	سليمان بن المغيرة	2280	7	later	False	text		False		tabaqa 7
+darimi	3475	3462	MAWQUF	شهر بن حوشب	8997	3	later	False	text		False		tabaqa 3; the scene reports a Companion's verdict («ابن عباس»): mawquf on that Companion
+darimi	2839	2835	MARFU_MUSNAD	عبد الله بن مغفل	3122		companion	True	text		False		no tabaqa, death 59 <= 100 (inferred)
+darimi	2525	2525	MARFU_MUSNAD	عبادة بن الصامت	2726		companion	True	text		False		no tabaqa, death 47.75 <= 100 (inferred)
+ibn_khuzayma	83	61	MARFU_MUSNAD	حذيفة	1075		companion	True	text		False		no tabaqa, death 36 <= 100 (inferred)
+ibn_khuzayma	1730	1184	MARFU_MUSNAD	أبو هريرة	7302		companion	True	text		False		no tabaqa, death 58 <= 100 (inferred)
+ibn_khuzayma	893	620	MARFU_MUSNAD	أنس	574		companion	True	text		False		no tabaqa, death 91 <= 100 (inferred)
+ibn_khuzayma	503	352	UNRESOLVED	عمر بن عبد العزيز	9197	4	conflict	True	text		True		tabaqa 4; an audition of the Prophet in the text: the chain continues past the parsed terminal, or the binding is wrong
+ibn_khuzayma	1644	1127	UNRESOLVED	يحيى بن سعيد	9637	9	conflict	False	text		False		tabaqa 9; a transmission frame («نا») follows the parsed terminal: the chain continues
+ibn_khuzayma	2884	1939	MARFU_MUSNAD	ابن عباس	9106		companion	True	text		False		no tabaqa, death 68.5 <= 100 (inferred)
+ibn_khuzayma	2793	1878	MAWQUF	عبد الله بن بسر	2787		companion	False	text		False		no tabaqa, death 88 <= 100 (inferred)
+ibn_khuzayma	851	591	UNRESOLVED	أبو مسعود	9516	10	conflict	True	text		False		tabaqa 10; surface name «أبو مسعود» is a Companion; binding looks wrong
+ibn_khuzayma	1606	1103	MARFU_MUSNAD	ابن عباس	9106		companion	True	text		False		no tabaqa, death 68.5 <= 100 (inferred)
+ibn_khuzayma	2263	1531	MARFU_MUSNAD	أبو هريرة	7302		companion	True	text		False		no tabaqa, death 58 <= 100 (inferred)
+ibn_khuzayma	1459	1004	MARFU_MUSNAD	أبو سعيد الخدري	7286		companion	True	text		False		no tabaqa, no death year; surface name «أبو سعيد الخدري» is a Companion
+ibn_khuzayma	3148	2110	MARFU_MUSNAD	عبد الله بن عمرو بن العاص	9717		companion	True	text		False		no tabaqa, death 67.5 <= 100 (inferred)
+ibn_khuzayma	3577	2401	MARFU_HUKMAN	أسماء بنت أبي بكر	9099		companion	False	text	على عهد النبي	False		no tabaqa, death 72.5 <= 100 (inferred)
+ibn_khuzayma	3672	2461	MARFU_MUSNAD	أبو هريرة	7302		companion	True	text		False		no tabaqa, death 58 <= 100 (inferred)
+ibn_khuzayma	2747	1848	MARFU_MUSNAD	أبو هريرة	7302		companion	True	text		False		no tabaqa, death 58 <= 100 (inferred)
+ibn_hibban	5771	5606	MARFU_MUSNAD	علي	8647	1	companion	True	text		True		tabaqa 1
+ibn_hibban	3066	3047	UNRESOLVED	أبيه	8803	3	conflict	True	text		False		tabaqa 3; an audition of the Prophet in the text: the chain continues past the parsed terminal, or the binding is wrong
+ibn_hibban	7575	7394	MARFU_MUSNAD	أبو هريرة	7302		companion	True	text		False		no tabaqa, death 58 <= 100 (inferred)
+ibn_hibban	3636	3587	UNRESOLVED	مطرف	5198	7	conflict	True	text		False		tabaqa 7; a «ذكر …» heading follows the terminal: no matn in this unit
+ibn_hibban	5498	5319	MARFU_MUSNAD	ابن عباس	9106		companion	True	text		False		no tabaqa, death 68.5 <= 100 (inferred)
+ibn_hibban	2640	2633	UNRESOLVED	عائشة	10503	10	conflict	True	text		False		tabaqa 10; surface name «عائشة» is a Companion; binding looks wrong
+ibn_hibban	5641	5479	UNRESOLVED	محمد	9828		conflict	True	text		False		no tabaqa, death 241 > 100; terminal name cut off in the source («بن …»)
+ibn_hibban	1004	1015	MARFU_MUSNAD	أنس بن مالك	574		companion	True	text		False		no tabaqa, death 91 <= 100 (inferred)
+ibn_hibban	2916	2898	MARFU_MUSNAD	أنس بن مالك	574		companion	True	text		False		no tabaqa, death 91 <= 100 (inferred)
+ibn_hibban	7006	6830	UNRESOLVED	محمود بن لبيد	5372	1	conflict	False	text		False		tabaqa 1; a «ذكر …» heading follows the terminal: no matn in this unit
+ibn_hibban	5090	4943	UNRESOLVED	عائشة	9256	3	conflict	True	text		False		tabaqa 3; surface name «عائشة» is a Companion; binding looks wrong
+ibn_hibban	6831	6656	MARFU_MUSNAD	أبيه	868	1	companion	True	text		False		tabaqa 1
+ibn_hibban	5452	5267	MARFU_MUSNAD	ابن عباس	9106		companion	True	text		False		no tabaqa, death 68.5 <= 100 (inferred)
+ibn_hibban	2214	2218	UNRESOLVED	بندار	4780	10	conflict	False	text		False		tabaqa 10; a «ذكر …» heading follows the terminal: no matn in this unit
+ibn_hibban	5943	5773	MARFU_MUSNAD	المغيرة بن شعبة	9530	1	companion	True	text		False		tabaqa 1

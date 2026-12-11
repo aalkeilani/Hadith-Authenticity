@@ -1,0 +1,163 @@
+{
+ "entry": "٢٣٩٩",
+ "header": "٢٣٩٩ - خت مق ٤: سفيان بن حسين بن الحسن ، أبو محمد، ويقال: أبو الحسن، الواسطي، مولى عبد الله بن خازم السلمي، ويقال: مولى عبد الرحمن بن سمرة القرشي. ",
+ "teachers_n": 16,
+ "teachers": [
+  "إياس بن معاوية",
+  "وجعفر بن أبي وحشية",
+  "والحسن البصري",
+  "والحكم بن عتيبة",
+  "وحميد الطويل",
+  "وخالد بن دريك",
+  "وداود الوراق",
+  "وأبي ريحانة عبد الله بن مطر",
+  "وعبيد الله بن عمر",
+  "وعلي بن زيد بن جدعان",
+  "ومحمد بن سيرين",
+  "ومحمد بن مسلم بن شهاب الزهري",
+  "وهشام بن يوسف السلمي الحمصي",
+  "ويعلى بن مسلم",
+  "ويونس بن عبيد",
+  "وأبي عبيدة  يقال: إنه حميد الطويل"
+ ],
+ "students_n": 12,
+ "students": [
+  "إبراهيم بن صدقة",
+  "وحصين بن نميرد",
+  "وشعبة بن الحجاج",
+  "وعباد بن العوام",
+  "وعباد بن موسى العكلي",
+  "وعمر بن عبد الله بن رزين",
+  "وعمر بن علي المقدمي",
+  "ومبشر بن عبد الله بن رزين",
+  "ومحمد بن يزيد الواسطي",
+  "وهشيم بن بشير",
+  "ويزيد بن هارون",
+  "وأبو سفيان الحميري"
+ ],
+ "A_uv_rule": "+1 if listed above; -1 only from explicit negatives below; else 0 (neutral)",
+ "explicit_negative_links": [],
+ "raw_tuples": 10,
+ "pooled_groups": [
+  {
+   "critic": "أحمد بن حنبل",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "ليس بذاك"
+   ],
+   "vias": [
+    "أبو بكر المروذي"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "يحيى بن معين",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "من كبار أصحاب",
+    "ليس من كبار أصحاب",
+    "ليس به بأس"
+   ],
+   "vias": [
+    "عباس الدوري"
+   ],
+   "feeds": "PEER_RANK"
+  },
+  {
+   "critic": "يحيى",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "ثقة",
+    "ليس بذاك",
+    "لا يدفع"
+   ],
+   "vias": [
+    "أبو بكر بن أبي خيثمة"
+   ],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "أحمد بن عبد الله العجلي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "ثقة"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "عثمان بن أبي شيبة",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "ثقة",
+    "مضطرب"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "محمد بن سعد",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 2,
+   "phrases": [
+    "ثقة",
+    "يخطئ"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "يعقوب بن شيبة",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "ثقة",
+    "صدوق"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "النسائي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "ليس به بأس"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  },
+  {
+   "critic": "أبو أحمد بن عدي",
+   "scope_kind": "GLOBAL",
+   "scope_teacher": null,
+   "n_obs": 1,
+   "phrases": [
+    "صالح الحديث",
+    "لين الحديث"
+   ],
+   "vias": [],
+   "feeds": "GLOBAL_VERDICT"
+  }
+ ],
+ "failures": [
+  {
+   "seg": "وقال محمد بن سعد : كان مؤدبا مع المهدي، ومات بالري في خلافة المهدي . استشهد به البخاري في \"الصحيح\"، وروى له في القراءة خ",
+   "why": "no lexicon phrase matched",
+   "critic": "محمد بن سعد"
+  }
+ ]
+}

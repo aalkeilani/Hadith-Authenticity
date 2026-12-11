@@ -1,0 +1,45 @@
+{"case": 1315, "none": true, "why": "correct side unnamed (أصحاب الزهري)"}
+{"case": 1317, "hub_name": "الزهري", "erring_name": "عبد الرحمن بن إسحاق", "correct_names": ["مالك", "معمر"], "verdict_quote": "وخالفه مالك، ومعمر، وغيرهما فرووه، عن الزهري، عن عطاء بن يزيد، عن أبي سعيد وهو الصحيح"}
+{"case": 1333, "none": true, "why": "no single erring narrator designated; أصح is the mursal route amid multi-way isnad variation"}
+{"case": 1338, "none": true, "why": "no explicit verdict; raf'/waqf variants left unresolved"}
+{"case": 1339, "none": true, "why": "no verdict; competing routes only described as معروفان"}
+{"case": 1345, "hub_name": "هشيم", "erring_name": "لوين", "correct_names": ["سريج بن يونس"], "verdict_quote": "فرواه عن هشيم مرسلا، ولم يذكر فيه أبا هريرة.\nوهو أصح"}
+{"case": 1354, "hub_name": "محمد بن عمرو", "erring_name": "الفضل بن موسى", "correct_names": ["عيسى بن يونس", "يزيد بن هارون", "محمد بن عبيد", "المحاربي", "أسباط", "عبد الرحيم بن سليمان"], "verdict_quote": "فرجع الشيخ عن ذلك، وقال: المسند أصح، ولا نحكم للفضل بن موسى على هؤلاء"}
+{"case": 1358, "hub_name": "محمد بن عمرو", "erring_name": "أبو بكر بن عياش", "correct_names": ["خالد بن عبد الله", "المعتمر بن سليمان", "الداروردي"], "verdict_quote": "وأرسله خالد بن عبد الله، والمعتمر بن سليمان، والداروردي، عن محمد بن عمرو، عن أبي سلمة، عن النبي ﷺ مرسلا، وهو أصح"}
+{"case": 1360, "hub_name": "الزهري", "erring_name": "النعمان بن راشد", "correct_names": ["يونس بن يزيد", "عقيل بن خالد"], "verdict_quote": "والقول قول عقيل، ويونس"}
+{"case": 1366, "none": true, "why": "inserted-name dispute; opposing side unnamed and al-Nadr's version is the accepted one"}
+{"case": 1380, "hub_name": "يحيى بن أبي كثير", "erring_name": "أيوب بن عتبة", "correct_names": ["معمر بن راشد", "هشام الدستوائي", "علي بن المبارك"], "verdict_quote": "رووه، عن يحيى بن أبي كثير، عن ضمضم بن جوس، عن أبي هريرة، وهو الصواب"}
+{"case": 1399, "hub_name": "هشام بن حسان", "erring_name": "عبد الوهاب الثقفي", "correct_names": ["فضيل بن عياض"], "verdict_quote": "وخالفهم فضيل بن عياض، رواه عن هشام، عن محمد مرسلا، عن النبي ﷺ، والمحفوظ عن ابن سيرين"}
+{"case": 1406, "none": true, "why": "answer text is the following case's discussion (segmentation bleed); no adjudication of this case's route"}
+{"case": 1407, "hub_name": "ابن سيرين", "erring_name": "محمد بن عبد الله بن علاثة", "correct_names": ["فضيل بن عياض", "أيوب السختياني", "خالد الحذاء", "ابن عون"], "verdict_quote": "عن ابن سيرين مرسلا، ومن قال عن ابن عون متصلا، فقد وهم، والمرسل أصح"}
+{"case": 1410, "none": true, "why": "raf'/waqf dispute spanning two hubs; verdict not tied to one erring narrator"}
+{"case": 1422, "none": true, "why": "main discussion incomplete; no verdict in its own text"}
+{"case": 1427, "none": true, "why": "multiple variants; accepted side is the unnamed أصحاب الموطأ and sub-rulings conflict"}
+{"case": 1432, "hub_name": "سعيد المقبري", "erring_name": "الضحاك بن عثمان", "correct_names": ["الليث بن سعد"], "verdict_quote": "علمني مما أنت به عالم ... الحديث.\nوقول الليث أصح"}
+{"case": 1441, "hub_name": "محمد بن عجلان", "erring_name": "عبد العزيز بن مسلم القسملي", "correct_names": ["أبو خالد الأحمر"], "verdict_quote": "ورواه ابن عيينة، عن ابن عجلان مرسلا، لم يجاوز به ابن عجلان، وقول أبي خالد الأحمر أصحها"}
+{"case": 1448, "hub_name": "سعيد المقبري", "erring_name": "عبد العزيز بن عمران", "correct_names": ["عبيد الله، وعبد الله ابنا عمر", "عبد الحميد بن جعفر", "الليث بن سعد", "عمارة بن غزية"], "verdict_quote": "وكذلك روي عن محمد بن إسحاق، عن سعيد المقبري، والصواب عن سعيد، عن أبي هريرة"}
+{"case": 1455, "none": true, "why": "first dispute's correct side unnamed; second dispute's correct version combines elements of both rivals"}
+{"case": 1458, "hub_name": "الأعمش", "erring_name": "محمد بن عبيد الطنافسي", "correct_names": ["يعلى بن عبيد"], "verdict_quote": "كذلك رواه أصحاب الأعمش، عن أبي سفيان، عن جابر وهو الصحيح"}
+{"case": 1460, "none": true, "why": "no verdict; dispute over Harun's intermediary with no accepted side declared"}
+{"case": 1481, "hub_name": "الأعمش", "erring_name": "غندر", "correct_names": ["عمار بن رزيق", "زائدة", "ابن أبي عدي", "النضر بن شميل"], "verdict_quote": "وحديث الأعمش، عن أبي صالح، عن أبي هريرة صحيح عنه"}
+{"case": 1485, "none": true, "why": "two-narrator raf'/waqf dispute with hedged verdict (يشبه أن يكون)"}
+{"case": 1502, "none": true, "why": "correct side unnamed (أصحاب الموطأ)"}
+{"case": 1503, "none": true, "why": "both routes rejected (لا يصح واحد منهما); no accepted side"}
+{"case": 1509, "hub_name": "ليث بن أبي سليم", "erring_name": "عبثر", "correct_names": ["أبو حمزة السكري"], "verdict_quote": "فرفعه عبثر عن ليث، وأبو حمزة السكري لم يرفعه، وقال فيه رخص، وقول أبي حمزة أشبه"}
+{"case": 1510, "none": true, "why": "accepted mursal side unnamed (غيرهم)"}
+{"case": 1512, "none": true, "why": "wahm not pinned to one named narrator; both variants pass through Nasr ibn Hammad's students"}
+{"case": 1521, "hub_name": "أبي عثمان", "erring_name": "الحجاج بن أبي زينب", "correct_names": ["سليمان التيمي", "داود بن أبي هند", "عاصم"], "verdict_quote": "وخالفه سليمان التيمي، وداود بن أبي هند، وعاصم، وغيرهم رووه، عن أبي عثمان، عن سليمان وهو الصحيح"}
+{"case": 1529, "hub_name": "ثور بن يزيد", "erring_name": "عيسى بن يونس", "correct_names": ["منصور، بن زاذان"], "verdict_quote": "وخالفه عيسى بن يونس فرواه عن ثور، عن شرحبيل بن مسلم، عن أبي حي، عن أبي هريرة، ووهم في قوله: شرحبيل بن مسلم"}
+{"case": 1546, "none": true, "why": "correct side unnamed (أصحاب الموطأ)"}
+{"case": 1549, "none": true, "why": "no verdict; Abu Sa'id/Abu Hurayra doubt left unresolved"}
+{"case": 1580, "hub_name": "إسماعيل بن أبي خالد", "erring_name": "ابن عيينة", "correct_names": ["يحيى القطان", "مروان بن معاوية", "أبو حمزة السكري", "يحيى بن أبي غنية"], "verdict_quote": "رووه عن إسماعيل، عن قيس، عن أبي هريرة موقوفا وهو الصحيح"}
+{"case": 1583, "hub_name": "يحيى بن أبي كثير", "erring_name": "يزيد بن سنان", "correct_names": ["شيبان"], "verdict_quote": "وخالفه شيبان، رواه عن يحيى، عن محمد بن عبد الرحمن الزهري، عن عباد بن أوس، عن أبي هريرة، وهو الصواب"}
+{"case": 1586, "hub_name": "سعيد بن بشير", "erring_name": "الوليد بن مسلم", "correct_names": ["أبو الجماهر"], "verdict_quote": "وهو ثقة وهذا أصح من قول الوليد"}
+{"case": 1595, "hub_name": "إسماعيل بن عبيد الله بن أبي المهاجر", "erring_name": "الأوزاعي", "correct_names": ["محمد بن مهاجر", "عبد الرحمن بن يزيد بن جابر"], "verdict_quote": "قالت: حدثنا أبو هريرة في بيت أم الدرداء وهو الصواب"}
+{"case": 1604, "hub_name": "وكيع", "erring_name": "أبو بكر بن أبي شيبة", "correct_names": ["أبو هشام الرفاعي"], "verdict_quote": "ولم يتابع ابن أبي شيبة عليه، والمحفوظ الموقوف عن أبي هريرة"}
+{"case": 1605, "none": true, "why": "several divergent routes; referent of المرسل الصحيح ambiguous"}
+{"case": 1617, "none": true, "why": "no explicit verdict; mawquf side only corroborated"}
+{"case": 1622, "none": true, "why": "no verdict; Yazid ibn Harun is reported with both versions"}
+{"case": 1623, "hub_name": "منصور", "erring_name": "عمار بن رزيق", "correct_names": ["زائدة", "البكائي"], "verdict_quote": "والصحيح حديث زائدة، عن منصور"}
+{"case": 1648, "none": true, "why": "Abu Salama addition rejected but route only reported as قيل; no clean two-side adjudication"}
+{"case": 1650, "none": true, "why": "no verdict stated"}
