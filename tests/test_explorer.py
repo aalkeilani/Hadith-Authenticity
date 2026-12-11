@@ -1,0 +1,91 @@
+"""Smoke + integrity tests for the read-only Hadith Explorer.
+
+Run:  python -m unittest discover -s tests -v
+Stdlib only. Builds a fresh index into a temp dir from data/canonical.
+"""
+import json
+import sqlite3
+import sys
+import tempfile
+import threading
+import unittest
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "explorer"))
+import build_index  # noqa: E402
+
+
+class ExplorerTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.tmp = tempfile.TemporaryDirectory()
+        cls.db = Path(cls.tmp.name) / "t.db"
+        cls.stats = build_index.build(cls.db)
+        cls.con = sqlite3.connect(cls.db)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.con.close()
+        cls.tmp.cleanup()
+
+    def test_counts_match_canonical(self):
+        # 11,047 narrator rows; 60,842 scored units (README / Item D).
+        self.assertEqual(self.stats["narrators"], 11047)
+        scored = self.con.execute("SELECT COUNT(*) FROM units WHERE fused IS NOT NULL").fetchone()[0]
+        self.assertEqual(scored, 60842)
+
+    def test_sidecar_joins_are_clean(self):
+        self.assertEqual(self.stats["core_mismatch"], 0)
+        self.assertEqual(self.stats["core_joined"], 60842)
+        self.assertEqual(self.stats["interval_ambiguous"], 0)
+
+    def test_intervals_bracket_point_score_mostly(self):
+        # Joined MC intervals must sit around the point score they were
+        # drawn for; a wrong join (e.g. keyed on Muslim's repeating
+        # numbers) shows up as point scores far outside the band.
+        rows = self.con.execute(
+            "SELECT fused, s05, s95 FROM units WHERE s05 IS NOT NULL").fetchall()
+        far = [r for r in rows if r[0] < r[1] - 0.1 or r[0] > r[2] + 0.1]
+        self.assertLess(len(far) / len(rows), 0.01)
+
+    def test_posteriors_keyed_not_positional(self):
+        # Spot check: uid 3188 (al-Tinnisi) must carry its own posterior.
+        p = json.loads((ROOT / "data/canonical/fit_pass1_ent19_posteriors.json").read_text(encoding="utf-8"))
+        row = self.con.execute("SELECT entry, header, mem_mean FROM narrators WHERE uid=3188").fetchone()
+        match = [x for x in p if x["entry"] == row[0] and x["header"][:20] == row[1][:20]]
+        self.assertTrue(match)
+        self.assertAlmostEqual(match[0]["mem_mean"], row[2])
+
+    def test_chain_uids_resolve(self):
+        n = self.con.execute("SELECT COUNT(*) FROM narrators").fetchone()[0]
+        bad = self.con.execute("SELECT COUNT(*) FROM unit_narrators WHERE uid >= ? OR uid < 0", (n,)).fetchone()[0]
+        self.assertEqual(bad, 0)
+
+    def test_server_endpoints(self):
+        import serve
+        serve.DB_PATH = self.db
+        srv = serve.ThreadingHTTPServer(("127.0.0.1", 0), serve.Handler)
+        t = threading.Thread(target=srv.serve_forever, daemon=True)
+        t.start()
+        base = f"http://127.0.0.1:{srv.server_address[1]}"
+        try:
+            def get(p):
+                with urllib.request.urlopen(base + p) as r:
+                    return json.loads(r.read())
+            self.assertEqual(len(get("/api/overview")["books"]), 11)
+            u = get("/api/unit?book=muslim&num=2")
+            self.assertGreater(len(u["matches"]), 1)  # per-kitab numbering
+            self.assertEqual(get("/api/unit?book=bukhari&pos=0")["num_ascii"], "1")
+            self.assertIn("teachers", get("/api/narrator?uid=3188"))
+            self.assertTrue(get("/api/search?q=" + urllib.parse.quote("الزهري"))["results"])
+            with urllib.request.urlopen(base + "/") as r:
+                self.assertIn(b"Hadith Explorer", r.read())
+        finally:
+            srv.shutdown()
+
+
+if __name__ == "__main__":
+    unittest.main()

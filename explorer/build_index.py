@@ -1,0 +1,265 @@
+"""Build the read-only SQLite index used by the Hadith Explorer demo.
+
+Reads ONLY the frozen canonical stack (data/canonical/) plus the parsed unit
+texts (data/units/). It never writes to either: the explorer is a
+presentation layer, in keeping with the single-writer rule (Pax owns the
+canonical datasets).
+
+Usage:
+    python explorer/build_index.py            # writes explorer/explorer.db
+
+Stdlib only (sqlite3 + json). Typical runtime: under a minute.
+"""
+from __future__ import annotations
+
+import json
+import sqlite3
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CANON = ROOT / "data" / "canonical"
+UNITS = ROOT / "data" / "units"
+DEFAULT_DB = Path(__file__).resolve().parent / "explorer.db"
+
+AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+
+BOOK_LABELS = {
+    "bukhari": ("صحيح البخاري", "Sahih al-Bukhari"),
+    "muslim": ("صحيح مسلم", "Sahih Muslim"),
+    "abudawud": ("سنن أبي داود", "Sunan Abi Dawud"),
+    "tirmidhi": ("جامع الترمذي", "Jami' al-Tirmidhi"),
+    "nasai": ("سنن النسائي", "Sunan al-Nasa'i"),
+    "ibnmajah": ("سنن ابن ماجه", "Sunan Ibn Majah"),
+    "ahmad": ("مسند أحمد", "Musnad Ahmad"),
+    "muwatta": ("موطأ مالك", "Muwatta Malik"),
+    "darimi": ("سنن الدارمي", "Sunan al-Darimi"),
+    "ibn_khuzayma": ("صحيح ابن خزيمة", "Sahih Ibn Khuzayma"),
+    "ibn_hibban": ("صحيح ابن حبان", "Sahih Ibn Hibban"),
+}
+
+
+def norm_num(s) -> str:
+    """Printed hadith number -> ASCII digits string (display key only)."""
+    return str(s).translate(AR_DIGITS).strip()
+
+
+def read_jsonl(path: Path):
+    with path.open(encoding="utf-8") as fh:
+        for line in fh:
+            line = line.strip()
+            if line:
+                yield json.loads(line)
+
+
+SCHEMA = """
+CREATE TABLE meta (k TEXT PRIMARY KEY, v TEXT);
+CREATE TABLE books (book TEXT PRIMARY KEY, name_ar TEXT, name_en TEXT,
+    units INTEGER, scored_units INTEGER, p10 REAL, p50 REAL, p90 REAL, summary TEXT);
+CREATE TABLE narrators (uid INTEGER PRIMARY KEY, entry TEXT, header TEXT,
+    is_sahabi INTEGER, death INTEGER, death_candidates TEXT, teachers_n INTEGER,
+    students_n INTEGER, groups TEXT, comparatives TEXT, sama_notes TEXT,
+    cross_book_refs TEXT, canonical_usage TEXT, city_tags TEXT,
+    taqrib_grade TEXT, taqrib_tabaqa INTEGER,
+    hon_mean REAL, hon_sd REAL, mem_mean REAL, mem_sd REAL, n_obs INTEGER,
+    post_key_ambiguous INTEGER, n_units INTEGER DEFAULT 0);
+CREATE TABLE edges (student INTEGER, teacher INTEGER, prov TEXT);
+CREATE TABLE units (id INTEGER PRIMARY KEY, book TEXT, pos INTEGER, num TEXT, num_ascii TEXT,
+    seq INTEGER, fused REAL, best_single REAL, bottleneck INTEGER,
+    n_chains INTEGER, n_used INTEGER, chains TEXT, balagha INTEGER,
+    score_core REAL, post_horizon_hops INTEGER,
+    s05 REAL, s50 REAL, s95 REAL, section TEXT, body TEXT);
+CREATE TABLE unit_narrators (unit_id INTEGER, uid INTEGER);
+CREATE TABLE clusters (cluster INTEGER PRIMARY KEY, books TEXT, n_units INTEGER,
+    fused REAL, best_single REAL, bottleneck INTEGER, book_scores TEXT);
+"""
+
+INDEXES = """
+CREATE INDEX ix_units_book_num ON units(book, num_ascii);
+CREATE INDEX ix_units_book_pos ON units(book, pos);
+CREATE INDEX ix_edges_s ON edges(student);
+CREATE INDEX ix_edges_t ON edges(teacher);
+CREATE INDEX ix_un_uid ON unit_narrators(uid);
+CREATE INDEX ix_un_unit ON unit_narrators(unit_id);
+"""
+
+
+def jdump(x) -> str:
+    return json.dumps(x, ensure_ascii=False)
+
+
+def build(db_path: Path = DEFAULT_DB) -> dict:
+    t0 = time.time()
+    if db_path.exists():
+        db_path.unlink()
+    con = sqlite3.connect(db_path)
+    con.executescript(SCHEMA)
+    stats: dict = {}
+
+    # --- narrators: row index in tahdhib_merged == uid used by every chain ---
+    rows = list(read_jsonl(CANON / "tahdhib_merged_v49ks.jsonl"))
+    # Posteriors are a LIST keyed by entry|header[:20] -- never positional
+    # (ONBOARDING.md, round-76 lesson).
+    key_to_uids: dict[str, list[int]] = {}
+    for uid, r in enumerate(rows):
+        key_to_uids.setdefault(f"{r['entry']}|{r['header'][:20]}", []).append(uid)
+    post_by_uid: dict[int, dict] = {}
+    ambiguous: set[int] = set()
+    for p in json.loads((CANON / "fit_pass1_ent19_posteriors.json").read_text(encoding="utf-8")):
+        uids = key_to_uids.get(f"{p['entry']}|{p['header'][:20]}", [])
+        if len(uids) > 1:
+            # Key collides across rows: attach to each candidate, flag it.
+            # Exact-header tiebreak first (identity over metrics).
+            exact = [u for u in uids if rows[u]["header"] == p["header"]]
+            if len(exact) == 1:
+                uids = exact
+            else:
+                ambiguous.update(uids)
+        for u in uids:
+            post_by_uid[u] = p
+    stats["narrators"] = len(rows)
+    stats["posteriors_attached"] = len(post_by_uid)
+    stats["posterior_key_ambiguous_rows"] = len(ambiguous)
+
+    for uid, r in enumerate(rows):
+        p = post_by_uid.get(uid, {})
+        tq = r.get("taqrib") or {}
+        con.execute(
+            "INSERT INTO narrators VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,0)",
+            (
+                uid, r["entry"], r["header"], int(bool(r.get("is_sahabi"))),
+                r.get("med_death") or r.get("death"), jdump(r.get("death_candidates") or []),
+                r.get("teachers_n") or 0, r.get("students_n") or 0,
+                jdump(r.get("groups") or []), jdump(r.get("comparatives") or []),
+                jdump(r.get("sama_notes") or []), jdump(r.get("cross_book_refs") or []),
+                jdump(r.get("canonical_usage") or []), jdump(r.get("city_tags") or []),
+                tq.get("grade_raw"), tq.get("tabaqa"),
+                p.get("hon_mean"), p.get("hon_sd"), p.get("mem_mean"), p.get("mem_sd"),
+                p.get("n_obs"), int(uid in ambiguous),
+            ),
+        )
+
+    con.executemany(
+        "INSERT INTO edges VALUES (?,?,?)",
+        ((e["student"], e["teacher"], e.get("prov")) for e in read_jsonl(CANON / "graph_v49g2_edges.jsonl")),
+    )
+
+    # --- side columns: Item D (tahdhib-core) and Item G (MC intervals) ---
+    # (book, key) is NOT unique: Muslim restarts its numbering per kitab
+    # (4,147 repeated numbers). So:
+    #  - Item D rows are joined positionally over the book's scored units, and
+    #    each join is verified on (num, fused) before use;
+    #  - Item G rows are joined on (book, key, fused) -- exact float identity.
+    core_seq: dict[str, list[dict]] = {}
+    for c in read_jsonl(CANON / "tahdhib_core_columns.jsonl"):
+        core_seq.setdefault(c["book"], []).append(c)
+    intervals: dict[tuple, list[dict]] = {}
+    for c in read_jsonl(CANON / "report_layer_intervals.jsonl"):
+        intervals.setdefault((c["book"], c["key"], c["fused"]), []).append(c)
+    join = {"core_joined": 0, "core_mismatch": 0, "interval_joined": 0, "interval_ambiguous": 0}
+
+    # --- texts ---
+    texts: dict[tuple[str, str], tuple[str, str]] = {}
+    for u in read_jsonl(UNITS / "matn_units.jsonl"):
+        # matn_units.idx == position in the fused book list (verified: 0 num
+        # mismatches over 31,063 units); key on it, not on the printed number.
+        texts[(u["book"], f"idx:{u['idx']}")] = ("", u.get("matn") or "")
+    for b in ("muwatta", "darimi", "ibn_khuzayma", "ibn_hibban"):
+        f = UNITS / f"item6_units_{b}_prod.jsonl"
+        if f.exists():
+            for u in read_jsonl(f):
+                texts[(b, f"seq:{u['seq']}")] = (u.get("section") or "", u.get("body") or "")
+    musnad_seq = []
+    if (UNITS / "musnad_units.jsonl").exists():
+        musnad_seq = list(read_jsonl(UNITS / "musnad_units.jsonl"))
+
+    def add_units(book: str, units: list, summary: dict | None):
+        n = 0
+        core_iter = iter(core_seq.get(book, []))
+        for i, u in enumerate(units):
+            num = str(u.get("num"))
+            seq = u.get("seq")
+            key = (book, num)
+            if book in ("muwatta", "darimi", "ibn_khuzayma", "ibn_hibban"):
+                section, body = texts.get((book, f"seq:{seq}"), ("", ""))
+            elif book == "ahmad":
+                mu = musnad_seq[i] if i < len(musnad_seq) and str(musnad_seq[i].get("num")) == num else None
+                section, body = ((mu.get("section") or ""), (mu.get("body") or "")) if mu else ("", "")
+            else:
+                section, body = texts.get((book, f"idx:{i}"), ("", ""))
+            c = {}
+            if u.get("fused") is not None:
+                c = next(core_iter, {}) or {}
+                # Item D keys Six Books/Ahmad by printed num (str) but the
+                # Item-6 books by seq (int): accept either, verify fused.
+                if c and (c["key"] not in (num, seq) or c["fused"] != u["fused"]):
+                    join["core_mismatch"] += 1
+                    c = {}
+                elif c:
+                    join["core_joined"] += 1
+            iv = {}
+            cands = intervals.get((book, num, u.get("fused")), []) or (
+                intervals.get((book, str(seq), u.get("fused")), []) if seq is not None else [])
+            if len(cands) == 1:
+                iv = cands[0]
+                join["interval_joined"] += 1
+            elif len(cands) > 1:
+                join["interval_ambiguous"] += 1
+            chains = u.get("bound_chains") or []
+            cur = con.execute(
+                "INSERT INTO units (book,pos,num,num_ascii,seq,fused,best_single,bottleneck,n_chains,n_used,chains,"
+                "balagha,score_core,post_horizon_hops,s05,s50,s95,section,body) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                (
+                    book, i, num, norm_num(num), seq, u.get("fused"), u.get("best_single"), u.get("bottleneck"),
+                    u.get("n_chains"), u.get("n_used"), jdump(chains), int(bool(u.get("balagha"))),
+                    c.get("score_tahdhib_core"), c.get("n_post_horizon_hops"),
+                    iv.get("S_05"), iv.get("S_50"), iv.get("S_95"), section, body,
+                ),
+            )
+            uid_set = {x for ch in chains for x in ch if isinstance(x, int)}
+            con.executemany("INSERT INTO unit_narrators VALUES (?,?)", ((cur.lastrowid, x) for x in uid_set))
+            n += 1
+        s = summary or {}
+        ar, en = BOOK_LABELS.get(book, (book, book))
+        con.execute(
+            "INSERT INTO books VALUES (?,?,?,?,?,?,?,?,?)",
+            (book, ar, en, s.get("units", n), s.get("scored_units"), s.get("fused_p10"),
+             s.get("fused_p50"), s.get("fused_p90"), jdump(s)),
+        )
+        return n
+
+    for name in ("six_books_fused_v61.json", "item6_books_fused.json", "musnad_ahmad_scored_v4.json"):
+        d = json.loads((CANON / name).read_text(encoding="utf-8"))
+        sums = {s["book"]: s for s in d.get("summaries", [])}
+        for book, units in d["units"].items():
+            stats[f"units_{book}"] = add_units(book, units, sums.get(book))
+    stats.update(join)
+
+    for c in json.loads((CANON / "eleven_books_clusters_fused_stem6.json").read_text(encoding="utf-8"))["clusters"]:
+        con.execute(
+            "INSERT OR REPLACE INTO clusters VALUES (?,?,?,?,?,?,?)",
+            (c["cluster"], jdump(c.get("books")), c.get("n_units"), c.get("fused"),
+             c.get("best_single"), c.get("bottleneck"), jdump(c.get("book_scores") or {})),
+        )
+
+    con.executescript(INDEXES)
+    con.execute(
+        "UPDATE narrators SET n_units = (SELECT COUNT(*) FROM unit_narrators un WHERE un.uid = narrators.uid)"
+    )
+    stats["build_seconds"] = round(time.time() - t0, 1)
+    con.executemany("INSERT INTO meta VALUES (?,?)", [(k, str(v)) for k, v in stats.items()])
+    con.execute("INSERT INTO meta VALUES ('canonical_stack', ?)", (
+        "tahdhib_merged_v49ks + graph_v49g2 + fit_pass1_ent19 + six_books_fused_v61 + "
+        "item6_books_fused + musnad_ahmad_scored_v4 + eleven_books_clusters_fused_stem6 + "
+        "tahdhib_core_columns (Item D) + report_layer_intervals (Item G)",))
+    con.commit()
+    con.close()
+    return stats
+
+
+if __name__ == "__main__":
+    out = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_DB
+    for k, v in build(out).items():
+        print(f"{k}: {v}")
+    print(f"wrote {out}")

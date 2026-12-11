@@ -1,0 +1,239 @@
+"""Hadith Explorer — local demo server (stdlib only, read-only).
+
+    python explorer/serve.py [--port 8765] [--db explorer/explorer.db]
+
+Builds the index on first run if it is missing, then serves the UI at
+http://127.0.0.1:8765 . Nothing here writes to data/: the explorer only
+presents the frozen canonical stack.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sqlite3
+import sys
+import threading
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import parse_qs, urlparse
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+from build_index import DEFAULT_DB, build, norm_num  # noqa: E402
+
+STATIC = HERE / "static"
+_local = threading.local()
+DB_PATH = DEFAULT_DB
+
+
+def db() -> sqlite3.Connection:
+    con = getattr(_local, "con", None)
+    if con is None:
+        con = sqlite3.connect(f"file:{DB_PATH}?mode=ro", uri=True, check_same_thread=False)
+        con.row_factory = sqlite3.Row
+        _local.con = con
+    return con
+
+
+def rowdict(r) -> dict:
+    return {k: r[k] for k in r.keys()} if r is not None else None
+
+
+JSON_COLS = {"groups", "comparatives", "sama_notes", "cross_book_refs", "canonical_usage",
+             "city_tags", "death_candidates", "chains", "summary", "books", "book_scores"}
+
+
+def decode(d: dict | None) -> dict | None:
+    if d is None:
+        return None
+    for k in list(d):
+        if k in JSON_COLS and isinstance(d[k], str):
+            try:
+                d[k] = json.loads(d[k])
+            except ValueError:
+                pass
+    return d
+
+
+def short_name(header: str) -> str:
+    """Display name: header minus the leading entry number / sigla."""
+    h = header or ""
+    if ":" in h[:40]:
+        h = h.split(":", 1)[1]
+    return h.strip(" -،.")[:90]
+
+
+def narrator_brief(uid) -> dict | None:
+    if uid is None:
+        return None
+    r = db().execute(
+        "SELECT uid, header, death, is_sahabi, hon_mean, hon_sd, mem_mean, mem_sd, n_obs, "
+        "taqrib_grade, post_key_ambiguous, uid > 9830 AS synthesis FROM narrators WHERE uid=?", (uid,)
+    ).fetchone()
+    d = rowdict(r)
+    if d:
+        d["name"] = short_name(d["header"])
+    return d
+
+
+# ----------------------------------------------------------------- API ---
+
+def api_overview(_q):
+    con = db()
+    books = [decode(rowdict(r)) for r in con.execute("SELECT * FROM books")]
+    meta = {r["k"]: r["v"] for r in con.execute("SELECT * FROM meta")}
+    hist = {}
+    for b in books:
+        bins = [0] * 10
+        for (f,) in con.execute("SELECT fused FROM units WHERE book=? AND fused IS NOT NULL", (b["book"],)):
+            bins[min(int(f * 10), 9)] += 1
+        hist[b["book"]] = bins
+    return {"books": books, "meta": meta, "hist": hist}
+
+
+def api_unit(q):
+    """Look up by printed number (num) or by position in the book (pos).
+
+    Printed numbers are not unique (Muslim restarts per kitab), so a num
+    lookup returns the first match plus the list of all matches.
+    """
+    book = q.get("book", [""])[0]
+    con = db()
+    matches = []
+    if "pos" in q:
+        r = con.execute("SELECT * FROM units WHERE book=? AND pos=?", (book, int(q["pos"][0]))).fetchone()
+    else:
+        num = norm_num(q.get("num", [""])[0])
+        rows = con.execute("SELECT * FROM units WHERE book=? AND num_ascii=? ORDER BY pos", (book, num)).fetchall()
+        r = rows[0] if rows else None
+        if len(rows) > 1:
+            matches = [{"pos": x["pos"], "fused": x["fused"], "snippet": (x["body"] or "")[:80]} for x in rows]
+    if r is None:
+        return {"error": f"no unit {book} {q.get('num', q.get('pos', ['?']))[0]}"}
+    u = decode(rowdict(r))
+    u["matches"] = matches
+    u["book_size"] = con.execute("SELECT COUNT(*) FROM units WHERE book=?", (book,)).fetchone()[0]
+    u["chains_resolved"] = [[narrator_brief(x) if isinstance(x, int) else None for x in ch] for ch in u["chains"]]
+    u["bottleneck_narrator"] = narrator_brief(u["bottleneck"])
+    if u["fused"] is not None:
+        below = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused < ?", (book, u["fused"])).fetchone()[0]
+        total = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused IS NOT NULL", (book,)).fetchone()[0]
+        u["book_percentile"] = round(100 * below / max(total, 1), 1)
+    return u
+
+
+def api_narrator(q):
+    uid = int(q.get("uid", ["-1"])[0])
+    con = db()
+    n = decode(rowdict(con.execute("SELECT * FROM narrators WHERE uid=?", (uid,)).fetchone()))
+    if n is None:
+        return {"error": f"no narrator {uid}"}
+    n["name"] = short_name(n["header"])
+    n["synthesis"] = uid > 9830
+    n["teachers"] = [narrator_brief(r[0]) | {"prov": r[1]} for r in
+                     con.execute("SELECT teacher, prov FROM edges WHERE student=? LIMIT 200", (uid,))]
+    n["students"] = [narrator_brief(r[0]) | {"prov": r[1]} for r in
+                     con.execute("SELECT student, prov FROM edges WHERE teacher=? LIMIT 200", (uid,))]
+    n["units"] = [rowdict(r) for r in con.execute(
+        "SELECT u.book, u.num, u.pos, u.fused, u.bottleneck = ? AS is_bottleneck FROM unit_narrators un "
+        "JOIN units u ON u.id = un.unit_id WHERE un.uid=? ORDER BY u.bottleneck = ? DESC, u.fused LIMIT 60",
+        (uid, uid, uid))]
+    n["bottleneck_count"] = con.execute("SELECT COUNT(*) FROM units WHERE bottleneck=?", (uid,)).fetchone()[0]
+    return n
+
+
+def api_search(q):
+    term = q.get("q", [""])[0].strip()
+    if len(term) < 2:
+        return {"results": []}
+    # Display search only (substring is fine for a UI; NEVER for linking).
+    rows = db().execute(
+        "SELECT uid, header, death, n_units, mem_mean, hon_mean FROM narrators "
+        "WHERE header LIKE ? ORDER BY n_units DESC LIMIT 40", (f"%{term}%",)).fetchall()
+    return {"results": [rowdict(r) | {"name": short_name(r["header"])} for r in rows]}
+
+
+def api_text_search(q):
+    term = q.get("q", [""])[0].strip()
+    book = q.get("book", [""])[0]
+    if len(term) < 3:
+        return {"results": []}
+    sql = "SELECT book, num, pos, fused, substr(body, 1, 220) AS snippet FROM units WHERE body LIKE ?"
+    args = [f"%{term}%"]
+    if book:
+        sql += " AND book=?"
+        args.append(book)
+    rows = db().execute(sql + " LIMIT 50", args).fetchall()
+    return {"results": [rowdict(r) for r in rows]}
+
+
+def api_bottlenecks(q):
+    book = q.get("book", [""])[0]
+    sql = ("SELECT bottleneck AS uid, COUNT(*) AS n, AVG(fused) AS mean_fused FROM units "
+           "WHERE bottleneck IS NOT NULL {} GROUP BY bottleneck ORDER BY n DESC LIMIT 25")
+    rows = db().execute(sql.format("AND book=?" if book else ""), (book,) if book else ()).fetchall()
+    return {"results": [rowdict(r) | {"narrator": narrator_brief(r["uid"])} for r in rows]}
+
+
+ROUTES = {
+    "/api/overview": api_overview,
+    "/api/unit": api_unit,
+    "/api/narrator": api_narrator,
+    "/api/search": api_search,
+    "/api/text_search": api_text_search,
+    "/api/bottlenecks": api_bottlenecks,
+}
+
+CTYPES = {".html": "text/html; charset=utf-8", ".js": "application/javascript; charset=utf-8",
+          ".css": "text/css; charset=utf-8", ".svg": "image/svg+xml"}
+
+
+class Handler(BaseHTTPRequestHandler):
+    def log_message(self, fmt, *args):  # quieter console
+        pass
+
+    def _send(self, code, body: bytes, ctype: str):
+        self.send_response(code)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self):
+        url = urlparse(self.path)
+        if url.path in ROUTES:
+            try:
+                out = ROUTES[url.path](parse_qs(url.query))
+                code = 404 if isinstance(out, dict) and "error" in out else 200
+            except Exception as e:  # report, don't crash the demo
+                out, code = {"error": repr(e)}, 500
+            return self._send(code, json.dumps(out, ensure_ascii=False).encode(), "application/json; charset=utf-8")
+        rel = "index.html" if url.path in ("/", "") else url.path.lstrip("/")
+        f = (STATIC / rel).resolve()
+        if STATIC.resolve() not in f.parents or not f.is_file():
+            return self._send(404, b"not found", "text/plain")
+        return self._send(200, f.read_bytes(), CTYPES.get(f.suffix, "application/octet-stream"))
+
+
+def main():
+    global DB_PATH
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--port", type=int, default=8765)
+    ap.add_argument("--host", default="127.0.0.1")
+    ap.add_argument("--db", type=Path, default=DEFAULT_DB)
+    ap.add_argument("--rebuild", action="store_true", help="rebuild the index first")
+    a = ap.parse_args()
+    DB_PATH = a.db
+    if a.rebuild or not DB_PATH.exists():
+        print("building index from data/canonical ...")
+        build(DB_PATH)
+    srv = ThreadingHTTPServer((a.host, a.port), Handler)
+    print(f"Hadith Explorer running at http://{a.host}:{a.port}  (Ctrl+C to stop)")
+    try:
+        srv.serve_forever()
+    except KeyboardInterrupt:
+        pass
+
+
+if __name__ == "__main__":
+    main()

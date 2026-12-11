@@ -1,0 +1,114 @@
+# Hadith Explorer — the demo
+
+The Explorer is a local web app over the frozen canonical stack. It shows
+what the engine says about any hadith in the eleven scored books, and why.
+It is read-only: it never changes `data/`.
+
+**Latest demo:** v0 (2026-12-11). Each automated run adds a note under
+`automation/demos/` and updates the "What's new" section below.
+
+## What the end user gets
+
+A student or researcher picks a hadith, for example Bukhari 1 or Muslim 2.
+The Explorer then shows the following:
+
+- **Chain score.** The engine's probability that the isnad transmitted the
+  report faithfully, with its rank inside that book.
+- **Uncertainty.** A 90% Monte-Carlo band where Item G computed one. There
+  is also the "Tahdhib-core" score, which uses only well-evidenced
+  narrators.
+- **The isnad as a chain of people.** Each narrator card shows memory and
+  honesty posteriors (± uncertainty) and the death year. The weakest link
+  has a red outline. Dashed cards are names the binder could not resolve.
+- **Narrator pages.** These show the critics' actual words, the reading the
+  model gave each verdict, teachers and students from the graph, and every
+  hadith the narrator carries. Ibn Hajar's Taqrib grade appears for
+  comparison only, marked "held out", because the model never saw it.
+- **Weakest-links table.** This lists the narrators who limit the most
+  chains, which is where new biographical evidence would move the most
+  scores.
+- **Text search** across the matn of all eleven books.
+
+It deliberately shows **no ṣaḥīḥ/ḍaʿīf labels**. The scores are evidence
+estimates, not rulings.
+
+## Run it on your machine
+
+You need Python 3.11 or newer. You need no other packages: the app is
+stdlib only.
+
+**Option 1 — you already have the repo.** Run these commands:
+
+```bash
+git fetch origin claude/eloquent-fermi-z300ek
+```
+
+```bash
+git checkout claude/eloquent-fermi-z300ek
+```
+
+```bash
+python3 explorer/serve.py
+```
+
+On Windows, use `py explorer\serve.py` for the last step.
+
+**Option 2 — a light checkout (about 300 MB instead of 3 GB).** Run these
+commands:
+
+```bash
+git clone --filter=blob:none --sparse -b claude/eloquent-fermi-z300ek https://github.com/aalkeilani/Hadith-Authenticity.git hadith-demo
+```
+
+```bash
+cd hadith-demo
+```
+
+```bash
+git sparse-checkout set explorer tests automation docs data/canonical data/units
+```
+
+```bash
+python3 explorer/serve.py
+```
+
+The first start builds `explorer/explorer.db`, which takes about 5
+seconds. Then open **http://127.0.0.1:8765**. To pick up a newer demo, run
+`git pull`, then `python3 explorer/serve.py --rebuild`.
+
+To check that everything works, run `python3 -m unittest discover -s tests`.
+
+## Walkthrough (about 10 minutes)
+
+1. **Overview.** There are eleven book cards. Compare the score
+   distributions: Muslim's median sits highest (54%), and Ibn Hibban's sits
+   lowest (11%). That gap comes mostly from thin narrator evidence and
+   unbound links. It is not a verdict on the books.
+2. **Look up a hadith → Bukhari 1** («إنما الأعمال بالنيات»). Read the
+   score, then the chain from right to left: collector's shaykh to
+   Companion. Note the red weakest-link card. Compare the Tahdhib-core
+   score (41%) with the full score (19%): the gap is the cost of one thinly
+   documented narrator.
+   *Known data issue:* the matn text runs into the editor's introduction.
+   This is finding F-5 in `docs/IMPROVEMENT_PLAN.md`.
+3. **Look up Muslim 2.** The banner says 43 units share the printed number
+   2, because Muslim's numbering restarts per chapter. Use the position
+   links to step through them. This ambiguity was found while building the
+   demo (findings F-1 to F-3).
+4. **Click any narrator card.** Read the critics table. Each row is a
+   critic, their words, and how the model read them. Compare the memory
+   posterior with the held-out Taqrib grade.
+5. **Weakest links.** Note that strong narrators such as Qutayba ibn Saʿid
+   and al-Tinnisi top the list. That is suspicious: it suggests a
+   structural effect at the collector's-shaykh position. It is queued as
+   audit B4.
+6. **Narrators → search «الزهري»**, then **Text search → «بالنيات»**.
+7. **How to read this** explains every number on screen.
+
+## What's new
+
+- **v0 (2026-12-11):** first Explorer. It has hadith, narrator,
+  weakest-link and text-search views over 77,313 units and 11,047
+  narrators. Sidecar joins are verified: Item D 60,842/60,842 and Item G
+  7,251 interval rows with 0 ambiguous joins. Tests are in
+  `tests/test_explorer.py`.
