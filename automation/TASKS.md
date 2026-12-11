@@ -12,6 +12,29 @@ Ground rules: docs/IMPROVEMENT_PLAN.md §2 (never write data/, engine/,
 golden/, library/, results/, archive/; acceptance goldens and Taqrib/Tirmidhi
 grades never used for tuning; no sahih/da'if labels; tests green at the end).
 
+## Track K — Sahih al-Bukhari first (owner priority, 2026-12-11)
+
+Owner directive: fix Bukhari before any other book. Take tasks from this
+track before all others. Background: docs/proposals/bukhari_chain_diagnosis.md
+(Bukhari 1 bound 4 links of 6, two to the wrong person; 51% of Bukhari units
+carry at least one unbound, synthesis or unfitted link).
+Get the raw text without the 2.3 GB folder:
+`git show HEAD:data/artifacts/bukhari.txt > /tmp/bukhari.txt` (partial clone
+fetches just that blob). Outputs go to docs/proposals/bukhari/ and
+tools/bukhari/; nothing under data/ or golden/ changes.
+
+- [ ] K1a Draft Bukhari gold set, part 1: 60 units = hadith 1–20 plus 40 sampled with seed 2026 across the book. For each: printed num, gold chain names as written (collector's shaykh first), the Tahdhib row uid of each by exact header-core match (no substring), confidence and a note for any doubt. Split by seed into `bukhari_gold_dev.jsonl` (30) and `bukhari_gold_heldout.jsonl` (30). Mark the file DRAFT: it needs human verification by the owner or Pax. Also write `tools/bukhari/measure.py`: scores any chain file against the gold (name-extraction recall, per-link binding precision, whole-chain exact rate) and report canonical v61's numbers. — open
+- [ ] K1b Gold set part 2: 60 more units (seed 2027), same format and split; rerun measure.py on v61. — open
+- [ ] K2 Isnad extractor v2 for Bukhari in tools/bukhari/extract.py: every transmission formula (حدثنا/حدثني/أخبرنا/أخبرني/أنبأنا/سمعت/سمع/أنه سمع/يقول/عن/أن), trims honorifics and circumstance (﵁, «على المنبر»), ح route switches as parallel chains, stops at the Prophet. Follow the Item-6 parser conventions in collaboration/claude_inbox/round-13b. Tune on the dev gold ONLY; report held-out once at the end. Output the extraction for all Bukhari units plus counts. — open
+- [ ] K3 Binder pass for Bukhari in tools/bukhari/bind.py: exact header-core matching; nisba/kunya tokens (الحميدي) count; no match through «مولى X» or «ابن X» substrings; known synthesis duplicates mapped to backbone rows; graph teacher–student edges as tie-breakers. Reuse fusion_v49e11 rules where they apply (read engine/fusion_v49e11.py, do not edit it). Dev gold only for tuning; held-out reported. — open
+- [ ] K4 Bukhari text re-cut: remove editor front matter and page artifacts from unit bodies (Bukhari 1 shows the muqaddima). Count changed units; write candidate texts to docs/proposals/bukhari/. — open
+- [ ] K5 Candidate Bukhari rescore (sidecar): score the K2+K3 chains with the canonical posteriors and Layer-3 edges, reusing engine scoring code read-only. Write `docs/proposals/bukhari/bukhari_candidate_scores.json` with a diff report vs v61. It is NOT canonical: Pax adopts or rejects. — open
+- [ ] K6 Explorer: on every Bukhari hadith, show the canonical chain AND the candidate chain side by side, with the raw extracted name under each card and a chain-check flag (names in the text missing from the chain). Update both explorer/static and explorer/web, export and republish. — open
+- [ ] K7 Thin evidence for Bukhari's narrators: rank unfitted and synthesis rows by how many Bukhari chains use them; propose synthesis→backbone duplicate merges (round-112 rule) and list what verdict sources (al-Jarh wa al-Ta'dil, Mizan) would cover the top 100. Report only. — open
+
+Tracks A–D below wait until Track K is done, except quick fixes the
+explorer needs.
+
 ## Track A — Explorer
 
 - [x] A0 Explorer v0: index build, hadith/narrator/bottleneck/text views — done 2026-12-11

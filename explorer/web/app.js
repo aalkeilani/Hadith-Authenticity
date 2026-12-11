@@ -172,7 +172,7 @@ function bindHadith(book, u) {
   document.getElementById("prev").onclick = () => go(-1);
   document.getElementById("next").onclick = () => go(1);
   document.getElementById("book").onchange = () => { document.getElementById("num").value = ""; go(0); };
-  document.getElementById("num").onkeydown = (e) => e.key === "Enter" && go(0);
+  document.getElementById("num").onkeydown = (e) => { if (e.key === "Enter") go(0); };
 }
 
 let lastNarratorQuery = "", lastTextQuery = "", lastTextBook = "bukhari";
@@ -189,7 +189,7 @@ function viewNarrators() {
       ${res.slice(0, 60).map((uid) => { const n = narrator(uid); return `<tr><td dir="rtl"><a class="ar" href="#narrator-${uid}">${esc(n.name)}</a></td><td>${esc(n.death ?? "—")}</td><td>${n.n_units}</td><td>${num(n.mem_mean)}</td><td>${num(n.hon_mean)}</td></tr>`; }).join("")}</table>`;
   };
   document.getElementById("s").onclick = run;
-  document.getElementById("q").onkeydown = (e) => e.key === "Enter" && run();
+  document.getElementById("q").onkeydown = (e) => { if (e.key === "Enter") run(); };
   if (lastNarratorQuery) run();
 }
 
@@ -257,7 +257,7 @@ function viewText() {
     res.innerHTML = `<p class="muted">${out.length}${out.length >= 100 ? "+" : ""} match(es).</p><table><tr><th>Book</th><th>No.</th><th>Score</th><th>Text</th></tr>${out.map(([b, p]) => { const r = D.units[b][p]; return `<tr><td>${esc(bookName(b))}</td><td><a href="#hadith-${slug(b)}-p${p}">${esc(r[0])}</a></td><td>${pct(r[1])}</td><td dir="rtl" class="ar">${esc(D.texts[b][p][1].slice(0, 220))}…</td></tr>`; }).join("")}</table>`;
   };
   document.getElementById("s").onclick = run;
-  document.getElementById("q").onkeydown = (e) => e.key === "Enter" && run();
+  document.getElementById("q").onkeydown = (e) => { if (e.key === "Enter") run(); };
 }
 
 function viewAbout() {

@@ -113,7 +113,7 @@ async function viewHadith(book, n) {
   document.getElementById("go").onclick = () => go(0);
   document.getElementById("prev").onclick = () => go(-1);
   document.getElementById("next").onclick = () => go(1);
-  document.getElementById("num").onkeydown = (e) => e.key === "Enter" && go(0);
+  document.getElementById("num").onkeydown = (e) => { if (e.key === "Enter") go(0); };
 }
 
 async function viewNarrators(q) {
@@ -126,7 +126,7 @@ async function viewNarrators(q) {
       ${r.results.map((n) => `<tr><td dir="rtl"><a class="ar" href="#/narrator/${n.uid}">${esc(n.name)}</a></td><td>${esc(n.death ?? "—")}</td><td>${n.n_units}</td><td>${num(n.mem_mean)}</td><td>${num(n.hon_mean)}</td></tr>`).join("")}</table>`;
   };
   document.getElementById("s").onclick = run;
-  document.getElementById("q").onkeydown = (e) => e.key === "Enter" && run();
+  document.getElementById("q").onkeydown = (e) => { if (e.key === "Enter") run(); };
   if (q) run();
 }
 
@@ -177,7 +177,7 @@ async function viewText(q) {
     document.getElementById("res").innerHTML = `<table><tr><th>Book</th><th>No.</th><th>Score</th><th>Text</th></tr>${r.results.map((u) => `<tr><td>${esc(u.book)}</td><td><a href="#/hadith/${u.book}/@${u.pos}">${esc(u.num)}</a></td><td>${pct(u.fused)}</td><td dir="rtl" class="ar">${esc(u.snippet)}…</td></tr>`).join("")}</table>`;
   };
   document.getElementById("s").onclick = run;
-  document.getElementById("q").onkeydown = (e) => e.key === "Enter" && run();
+  document.getElementById("q").onkeydown = (e) => { if (e.key === "Enter") run(); };
   if (q) run();
 }
 
