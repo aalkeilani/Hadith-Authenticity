@@ -87,6 +87,50 @@ the same before and after the removal.
 The gold chains are DRAFT. They were written by Claude from the printed text
 and need a human check before they become a benchmark.
 
+## K5: candidate rescore (2026-12-17) — sidecar, NOT canonical
+
+`tools/bukhari/rescore.py` imports `engine/fusion_v49e11.py` read-only, the
+script that wrote v61. It runs the engine's `fuse_unit` on the candidate
+chains, with the same canonical inputs (ent19 posteriors, rank5b delta
+pairs, Layer-3 ent20h edges, graph_v49g2, the tadlis tiers and the stub
+audit). scipy is not installed here, so the script supplies the same logistic
+`expit`. Output: `bukhari_candidate_scores.json` (`report` + per-unit `fused`,
+`best_single`, `bottleneck`, and v61's values beside them).
+
+**Regression identity.** v61's own stored bound chains were re-fused. All 5,832
+scored units reproduce v61's `fused` exactly (0 mismatches). So any difference
+below comes from the chains, not the scorer.
+
+| | v61 | candidate |
+|---|---|---|
+| units scored | 5,832 | 6,842 |
+| fused p10 / p50 / p90 | 0.098 / 0.358 / 0.601 | 0.006 / 0.269 / 0.470 |
+
+5,545 units are scored by both, 1,297 by the candidate only, and 287 by v61 only.
+On units scored by both, the median change is −0.084: 906 units rose by more
+than 0.1 and 2,605 fell by more than 0.1. The weakest link (bottleneck) changed
+in 2,209 units.
+
+**Why the scores fall.** v61's chains are often shorter. It usually drops the
+Companion hop: Bukhari 2 stops at ʿUrwa and 21 at Qatāda. Each extra hop
+multiplies the score by a factor below 1. Grouping by the longest bound chain:
+
+| candidate vs v61 bound links | units | median change |
+|---|---|---|
+| longer | 3,969 | −0.136 |
+| same | 1,172 | +0.030 |
+| shorter | 404 | +0.156 |
+
+So, at equal length, the candidate scores are slightly higher. The fall shows
+that v61's Bukhari scores were inflated by incomplete chains. It is not a
+finding about the narrators. A second cause is narrators whose only row is
+thin. For example, 18 binds Abū Idrīs to kunya row 6780 and scores 0.004.
+That is the K7 question.
+
+On the 61 gold chains that the candidate binds exactly, the scores are what
+the engine gives a correct chain. They are the right baseline for Pax to compare
+against v61.
+
 ## K3b: binder v2.2 (2026-12-17)
 
 Tuned on dev + dev2 (60 chains) only. Held-out was scored after the main
