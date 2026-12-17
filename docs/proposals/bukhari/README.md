@@ -111,6 +111,35 @@ Companion written in the accusative («سمعت أنسًا», «أنه سمع أ
 «عن أبيه» after a story word. Seen in 139, 2293 and 2871. Fix this in a later
 binder pass, tuning on dev/dev2 only.
 
+### K1b part 2 (2026-12-17)
+
+Draws #31–60 were hand-read the same way (`tools/bukhari/gold_k1b_part2.py`,
+which rewrites both files with both parts). Gold set 2 now has 30 dev2 and
+30 held-out2 chains. Measured with `tools/bukhari/measure.py`:
+
+| set | version | link recall | link precision | exact chains |
+|---|---|---|---|---|
+| dev2 (30) | v61 | 0.486 | 0.590 | 0/30 |
+| dev2 (30) | v2.1 | 0.815 | 0.845 | 9/30 |
+| held-out2 (30) | v61 | 0.477 | 0.605 | 0/30 (1 unit missing in v61) |
+| held-out2 (30) | v2.1 | 0.848 | 0.866 | 10/30 |
+| dev_all (60) | v61 | 0.467 | 0.556 | 2/60 |
+| dev_all (60) | v2.1 | 0.869 | 0.888 | 29/60 |
+| held-out_all (60) | v61 | 0.462 | 0.591 | 0/60 |
+| held-out_all (60) | v2.1 | 0.844 | 0.849 | 23/60 |
+
+New dev2 error classes for the next binder pass (dev only):
+* «سفيان» after Muḥammad b. Kathīr is al-Thawrī (3598, 6973); v2.1 picks Ibn ʿUyayna.
+* «سعيد» after al-Layth is al-Maqburī (4234); v2.1 picks Ibn al-Musayyab.
+* «أبو حازم» is Salmān al-Ashjaʿī when the student is Muḥammad b. Juḥāda (2296).
+* A story clause inside the isnad («كنا مع مسروق ... فقال: سمعت عبد الله») breaks
+  the chain (5955). So does a long matn after al-Aswad (4581).
+
+More coverage gaps: Aḥmad b. Abī Rajāʾ al-Harawī has no row. Ismāʿīl b. Jaʿfar,
+Asmāʾ bt. Abī Bakr (backbone 8585) and al-Ashʿath b. Abī al-Shaʿthāʾ (529, no
+siglum) have only merged or siglum-less rows. Three shaykhs named without a full
+name (981, 3590, 1617) are None, and two (3384, 614) are medium-confidence readings.
+
 Coverage gaps found: Ḥumayd b. ʿAbd al-Raḥmān b. ʿAwf al-Zuhrī has no row.
 Ḥudhayfa b. al-Yamān's only row (1076) is his entry's tail merged with
 al-Bāriqī's header. Rāfiʿ b. Khadīj exists only in cross-reference fragments
