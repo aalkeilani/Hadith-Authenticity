@@ -12,6 +12,7 @@ HARAKAT = re.compile(r"[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]")
 def norm(s: str) -> str:
     s = HARAKAT.sub("", s or "")
     s = re.sub(r"[إأآٱ]", "ا", s).replace("ى", "ي").replace("ة", "ه")
+    s = s.replace("ئ", "ي").replace("ؤ", "و").replace("ء", "")
     s = re.sub(r"[^\u0621-\u064A\s]", " ", s)
     return re.sub(r"\s+", " ", s).strip()
 
