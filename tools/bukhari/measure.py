@@ -3,6 +3,8 @@
     python tools/bukhari/measure.py                      # canonical v61
     python tools/bukhari/measure.py --chains FILE.json   # {num: [[uid, ...], ...]}
     python tools/bukhari/measure.py --split heldout      # held-out half (report once)
+    splits: dev, heldout (part 1, seed 2026); dev2, heldout2 (part 2, seed 2027);
+            dev_all, heldout_all (both parts); all (part 1)
 
 Metrics (main chain = the bound chain sharing most uids with the gold):
   recall     gold narrators (with a row) found anywhere in the main chain
@@ -72,10 +74,11 @@ def score(chains: dict, gold: list, verbose=False):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--chains", help="JSON {num: [[uids]]}; default canonical v61")
-    ap.add_argument("--split", default="dev", choices=["dev", "heldout", "all"])
+    ap.add_argument("--split", default="dev", choices=["dev", "heldout", "all", "dev2", "heldout2", "dev_all", "heldout_all"])
     ap.add_argument("-v", action="store_true", help="list wrong chains")
     a = ap.parse_args()
-    gold = load_gold("dev") + load_gold("heldout") if a.split == "all" else load_gold(a.split)
+    combos = {"all": ["dev", "heldout"], "dev_all": ["dev", "dev2"], "heldout_all": ["heldout", "heldout2"]}
+    gold = [g for s in combos.get(a.split, [a.split]) for g in load_gold(s)]
     chains = json.loads(Path(a.chains).read_text(encoding="utf-8")) if a.chains else load_v61()
     print(json.dumps(score(chains, gold, a.v), ensure_ascii=False))
 

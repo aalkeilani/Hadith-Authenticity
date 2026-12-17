@@ -87,6 +87,35 @@ the same before and after the removal.
 The gold chains are DRAFT. They were written by Claude from the printed text
 and need a human check before they become a benchmark.
 
+## K1b part 1: gold set 2 (2026-12-17)
+
+`tools/bukhari/sample_gold.py` draws 60 more units with seed 2027. The
+population is the 6,900 units of the K4 re-cut whose body opens with
+حدثنا/حدثني/أخبرنا/أخبرني, minus the 60 part-1 units. The draw is shuffled with
+the same seed and dealt alternately to dev and held-out. Part 1 hand-reads
+the first 30 draws into `bukhari_gold_dev2.jsonl` (15) and
+`bukhari_gold_heldout2.jsonl` (15). The chains are in
+`tools/bukhari/gold_k1b_part1.py`. Uids were looked up by exact
+header-core prefix, not with bind.py. The file is DRAFT and needs a human check.
+
+| set      | version | link recall | link precision | exact chains |
+|----------|---------|-------------|----------------|--------------|
+| dev2     | v61     | 0.493       | 0.583          | 0/15         |
+| dev2     | v2.1    | 0.845       | 0.896          | 6/15         |
+| held-out2| v61     | 0.507       | 0.683          | 0/15 (1 unit missing from v61) |
+| held-out2| v2.1    | 0.880       | 0.882          | 5/15         |
+
+v2.1 was frozen before these chains were written, so both halves are unseen
+by it. The new dev2 errors show a K3 regression. The matn cut drops a final
+Companion written in the accusative («سمعت أنسًا», «أنه سمع أبا هريرة») or as
+«عن أبيه» after a story word. Seen in 139, 2293 and 2871. Fix this in a later
+binder pass, tuning on dev/dev2 only.
+
+Coverage gaps found: Ḥumayd b. ʿAbd al-Raḥmān b. ʿAwf al-Zuhrī has no row.
+Ḥudhayfa b. al-Yamān's only row (1076) is his entry's tail merged with
+al-Bāriqī's header. Rāfiʿ b. Khadīj exists only in cross-reference fragments
+(8096, 8167). Ibn Abī Uways (463) and Ayyub (9823) rows carry no siglum.
+
 ## K4: text re-cut (2026-12-17)
 
 **Defect.** The Shamela export `data/artifacts/bukhari.txt` emits pages out

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** K4 Bukhari text re-cut (2026-12-17), `automation/demos/2026-12-17-0600-K4.md`. Each automated run adds a note under
+**Latest demo:** K1b-1 Bukhari gold set 2, first half (2026-12-17), `automation/demos/2026-12-17-0900-K1b-1.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -115,6 +115,9 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **K1b-1 (2026-12-17):** 30 more draft gold chains for Bukhari (seed 2027).
+  On these, canonical v61 gets 0 of 30 chains exactly right and the candidate
+  v2.1 gets 11 of 30. No UI change.
 - **K4 (2026-12-17):** candidate re-cut of Bukhari's text. The edition file's
   pages were out of order, which put the editor's introduction inside
   Bukhari 1 and cut long reports short. 904 of 7,318 unit bodies are
