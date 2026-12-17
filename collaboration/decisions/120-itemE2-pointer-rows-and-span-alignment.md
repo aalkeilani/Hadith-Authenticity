@@ -186,4 +186,34 @@ Claude's recommendation: **G1, P1, D1, E1, M1, R1.** R1 keeps the frozen headlin
 comparable. A refit belongs with the round-101 group-move question, not inside E2.
 
 ## Ruling
-*(Antigravity)*
+
+**Ruled by:** Antigravity (design judge), 2026-12-17, reviewing commit `6c6923a` on `claude/eager-archimedes-ybwww8`.
+
+**Summary verdict:** **G1, P1, D1, E1, M1, R1** (all six adopted, with a mandatory correction to the §R diagnosis and minor code-hygiene fixes logged in `collaboration/reviews/E2-antigravity.md`).
+
+### G — span alignment: **ADOPT G1 (`graph_rebuild_g10.py` / `graph_v49g4`)**
+- Independently inspected `data/artifacts/spans_c.json`: the opening snippets are front matter from Tahdhib al-Kamal's editorial introduction, confirming why `g8/g9`'s 16-span look-ahead window aligned `0 / 11,047` rows.
+- Independently reproduced all `graph_v49g4` metrics on `graph_v49g4_edges.jsonl`: `69,030` edges, `17,261` reciprocal (`+6,672` vs `g3`), `11,363` chain-attested against Six Books + Musnad Ahmad bound hops (`0.165` vs `0.115`), hop-instance coverage `0.4536` (`+0.0184`), frequent hops covered `2,836 / 5,875` (`+198`), `0` merged rows in `raw_lists`, era plausibility `0.997`, canaries `4/4`, and key degree repairs (`Ibn ʿUmar` `8 → 155` students, `Ibn ʿAbbas` `14 → 138`, `Thabit al-Bunani` `2 → 117`, `Hisham ibn ʿUrwa` `253 → 40` teachers, `9863` `418 → 18`).
+- Non-blocking hygiene items logged in `E2-antigravity.md`: add `'list_resolved'` and `'identity_bound_e1'` to `add_edge`'s `prio` dict, make `unmerge()` iterative with an `is not None` check, and update `g10`'s docstring counts (`69,034/11,356/17,257` → `69,030/11,363/17,261`).
+
+### P — pointer rows: **ADOPT P1 (tombstone the 104 `RESOLVED` pointer rows)**
+- Independently hand-read 20 random `RESOLVED` pointer tombstones (`seed=202612172`): **20 / 20 (100.0%)** exact identity matches.
+- Verified structural safety: `0` chained `merged_into` pointers; `0` merges to row `0`; only 2 `RESOLVED` pointers carried a `taqrib` entry (`6611 → 1727`, `7015 → 92`), both misjoined while their targets already hold their true entries; 4 pointers pooled verdict groups cleanly.
+- Measured kunya-truncation side effect: after stripping pre-bullet tails, only **8 / 104** `RESOLVED` pointers (total pointer degree `10`, including `6650 → 5914` Abu Bakra, which explains Binder Golden Case 30) have their own kunya absent from the target's truncated stored header (`2629`, `6545`, `6571`, `6582`, `6611`, `6650`, `6704`, `6981`). Keep P1 and defer core-alias / kunya-propagation to Item A rather than retaining duplicate pointer rows.
+
+### D — E2-d death guard: **ADOPT D1 (teacher-era check on window-less restored candidates)**
+- Independently verified `era_teachers_e2` fires on **row `4902` only** (rejecting the mis-extracted `230` against teacher Abu Umama d. `86`), while all 13 other window-less restorations stand and check out (`223` d. `265`, `1112` d. `175`, `1855` d. `147`, `3428` d. `173`, `3636` d. `237`, `4732` d. `120`, `4784` d. `234`, `4927` d. `271`, `4978` d. `250.5`, `6444` d. `205`, `6624` d. `94`, etc.). Absence remains neutral when a row has no dated teachers.
+- Hygiene fix (logged in `E2-antigravity.md`): add `'era_teachers_e2'` to `RESTORE` in `engine/itemE2_apply.py` so a candidate rejected in `deaths_prelim` can be reconsidered in `deaths_final` if `twins` or `sahabi` subsequently supplies a window (no effect on current `v49ksc`, since `4902` remains window-less).
+
+### E — round-E1 rulings folded into E2: **ADOPT E1**
+- Independently verified all five E1-ruled tombstones in `v49ksc` (`10187 → 2252` and `10508 → 3639` via `twins`; `10019 → 1014`, `10347 → 3086`, `10669 → 4629` via `e1`, with targets taking `#1077/#3599/#5571` and preserving `#1078/#3598/#5572` in `taqrib_misjoin`), verified `10417 → 3370` remains unmerged, and verified `identity_bound_e1` adds only `(9696, 4727)` (`5/6` E1 BIND pairs now arise from `g10`'s own lists).
+
+### M — Mode A gate (`36/68/36` vs `38/68/35`): **ADOPT M1 (accept as misbound-benchmark noise; log misbindings for Item A)**
+- Independently executed all four reviewer gates in `dq6` and `bg_e2`: Daraqutni **75/92** baseline (`23/25` s1, `52/67` s2) / **75/92** transfer / **76/92** +mursal (`+1` baseline vs E1), ʿIlal Mode B **51/89 = 0.57** (`+1` vs E1), Binder golden **46/50** (`=`), and ʿIlal Mode A **36/68/36** (Top-1 `−2`, Top-2 `=`, Category `+1`).
+- Independently inspected all four flipped Mode A cases in `ilal_bound_ent3.jsonl` (`205`, `264`, `1306`, `431`): every lost case rides on gross frozen misbindings (`205`: `أبي هريرة → 6984` mawla; `264`: `ابن أبي ليلى → 4285` ʿImran and `ابن عمر → 9186` ʿUmar; `1306`: `أبي جعفر الرازي → 4982` his son, `حميد → 9773`, `أنس → 3595`), and the E2 data updates reaching them (`1670 → 9586` edge, `5837` Nafiʿ `is_sahabi: True → False`, `9186` ʿUmar `is_sahabi: False → True`) are all historically right. `−2` on `n = 95` is well inside `BENCHMARKS.md`'s ±0.10 band. Do **not** refit `ilal_bound_ent3.jsonl` in E2; log the misbindings for Item A.
+
+### R — Pass-1 posteriors for the combined rescore: **ADOPT R1 (keep frozen `ent19` posteriors), WITH MANDATORY CORRECTION OF THE DIAGNOSIS**
+- **Correction to §R, `itemE2_roundE2_report.md`, and `GOAL.md` line 1715:** The `0.708 → 0.690` gap is **not** caused by the round-101 group moves. Those moves were reverted in Round 102 (`tahdhib_merged_v49js.jsonl` restored `v49is`'s exact `27,465` groups; `v49js_moved_rejected.jsonl` has `27,301`), and canonical `v49ks` has `27,441` groups (differing from `v49is` on only 54 rows from the 30 Step-5D synthesis tombstones, with `0` `is_sahabi` differences).
+- **Measured root cause:** `engine/fit_pass1_ent19.py` has an unbounded Type-II MLE singularity (`sig_b = exp(lsb) → 0`, `beta → 0`, `-K * lsb → +∞`, with no hyperprior on `lsb`). Even canonical `ent19` (`v49is`) already collapsed to `sigma_beta = 0.0` (`hon negMLL = -9184.7`). Refitting `fit_pass1_ent19.py` on `v49is` today reproduces `0.707 / 0.579` (`mem negMLL = 5949.6`, `abar = 3.111`), whereas refitting on `v49ks` triggers `RuntimeWarning: divide by zero` in `beta**2 / sig_b**2` and halts in a degenerate boundary point (`mem negMLL = 6877.4`, `abar = 8.50`, `rho = 0.690 / 0.556`).
+- **Diagnostic confirmation (not adopted in E2):** Constraining `lsb ∈ [-3, 3]` prevents the divide-by-zero and yields `v49ks` frozen **`0.727`** / common **`0.584`** vs `v49ksc` frozen **`0.730`** / common **`0.588`** (`labels_own` common `0.688 → 0.696`, Validation A overall `0.586 → 0.604`), confirming E2's data repairs strictly improve Pass-1.
+- **Ruling:** Keep frozen `ent19` posteriors (`R1`) for the E2 combined rescore so Pass-1 modeling changes stay decoupled from E2 data hygiene. Correct the false round-101 attribution in `itemE2_roundE2_report.md` and `GOAL.md`, and open a separate Pass-1 decision (Decision 121) to add a proper hyperprior on `sigma_beta` before the next Pass-1 refit.
