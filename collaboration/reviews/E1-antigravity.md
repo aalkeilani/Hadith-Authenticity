@@ -78,3 +78,14 @@ Nothing in `data/canonical/` was modified by the commit. All code changes (`item
    - `data/artifacts/ilal_modeb_enriched_b2.jsonl` (33 lines)
    - `data/artifacts/ilal_modeb_enriched_b3.jsonl` (43 lines)
    (`ilal_score_b_ent26.py` globs `ilal_modeb_enriched_b*.jsonl` and silently skips them if absent, leaving only the 22 cases in the first file.) Measured above on both canonical and `g3 + v49ksb`: **`50/89 = 0.56`** (unchanged).
+
+---
+
+## 4. Addendum — Verification of `5da3cd6` (Rule-3 birth bound + review fixes)
+
+**Verdict: ACCEPT.**
+
+- **Rule-3 birth bound (`bs + 4 <= dt`):** Good catch. Checked all 13 `rule3_birth_bound` removals against `v49ksb` dates — every one is a pre-birth or infant-age impossibility (`age_at_teacher_death` in `[−8, +3]`, e.g. `ʿAbd Allah ibn Ahmad` b. 213 ← teachers d. 205–215; `Ibn Maʿin` b. 158 ← teachers d. 150–161; `Hammad ibn Zayd` b. 98 ← d. 94). The 4 additional removals vs the prior `g3` cut are the pre-birth/age-1 edges that unbounded rule 3 had just let in (`6161 al-Walid b. 119 → 2143/2283/1105`, `4949 Muhammad ibn Shuʿayb b. 116 → 2143 Saʿid ibn Yasar d. 117`), and the `+1` (`8218 → 3419`) is a clean tie-break unblock after rejecting `3529 Ibn Lahiʿa → 3419`. *(Mathematical note: with `bs + 4 <= dt` and `-5 <= ds - dt`, rule 3 is now strictly subsumed by rule 2 `bs + 4 <= dt <= ds + 5`, which is harmless and guarantees rule 3 can never bypass rule 2.)*
+- **Determinism & diff:** Re-ran `graph_rebuild_g9.py` in scratch under `PYTHONHASHSEED=1` and `2`: both produced byte-identical `graph_v49g3_edges.jsonl` with SHA-256 `DD8F7B9AF21D4D7EC5A153560FA0B3F06A80A67081202AB6B792AF94D7DB3FE7` (matching Claude's hash), **88,080 edges** (`+1 / −17` vs prior `g3`, `+71 / −396` vs canonical `g2`), era plausibility **31,395 / 31,478 = 0.997** (83 implausible vs 420 in `g2`), canaries 5/5. `graph_g2_to_g3_diff.jsonl` matches both added and removed sets 100%.
+- **Benchmarks on final `g3`:** Daraqutni **74/92** base (`22/25`, `52/67`) / **75/92** div / **76/92** +mursal and ʿIlal Mode B **50/89 = 0.56** — both independently re-run and identical to canonical.
+- **Review fixes:** `IN_GRAPH` filter in `itemE_bind_v2.py` and `'ام '` mapping in `itemE_tombstone_guard.py` verified clean in `5da3cd6`. Round E1 is ready to merge.
