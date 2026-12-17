@@ -57,6 +57,9 @@ and the gates, so that it runs once.
     ladder never fired.
 - **Measured** on the E2 stack, canonical posteriors, posterior and Pass-2 frozen:
   - `p_mode` changes on 186 rows: 83 go 0.97 → 0.40, 26 → 0.15, 48 → 0.85, 26 → 0.88.
+  - The Taqrib fallback in `p_mode` reads `taqrib.tadlis`, which is a boolean, not a tier.
+    `True` hashes to key 1, so today 5 rows get 0.88 by accident; `False` (7,485 rows) gets the
+    default. Every option should drop that fallback.
   - 5,239 edges from 178 students; mean `P_link` 0.854 → 0.829.
   - Daraqutni 75/75/76 → **76/76/78**. Mode B 51 → 51.
   - **Mode A 36/70/36 → 30/70/35 (Top-1 −6)** at the frozen grid point.
@@ -65,8 +68,20 @@ and the gates, so that it runs once.
       أنس → al-Naḍr ibn Anas.
     - 2 (683, 742) move the blame from the wahm narrator (Saʿīd ibn Bashīr) onto Qatāda's own
       hop, where the tier-3 factor now sits.
-  - **Not yet measured:** the per-book fused-median shift. It must be measured before this is
-    ruled.
+  - **Fused medians** (fusion_v49e11, E2 stack, canonical posteriors; A = Layer 3 as built, B =
+    reset removed; same scored units):
+
+    | book | p50 A | p50 B | mean B − A | units moved > 0.05 | units < 0.5, A → B |
+    |---|---|---|---|---|---|
+    | Bukhari | 0.394 | 0.350 | −0.037 | 1,066 | 3,404 → 3,755 |
+    | Muslim | 0.567 | 0.507 | −0.051 | 870 | 1,289 → 1,585 |
+    | Abu Dawud | 0.346 | 0.290 | −0.047 | 751 | 2,553 → 2,700 |
+    | Tirmidhi | 0.293 | 0.246 | −0.035 | 613 | 2,772 → 2,823 |
+    | Nasaʾi | 0.334 | 0.285 | −0.039 | 698 | 2,669 → 2,783 |
+    | Ibn Maja | 0.299 | 0.240 | −0.045 | 783 | 2,938 → 3,019 |
+
+    Muslim takes the largest median drop (−0.060). That is the predicted casualty: his accepted
+    ʿanʿana of tier-2/3 mudallisūn. Book order is unchanged.
 - **Options:**
   - **(a) As designed (round 29):** remove the reset, so tiers apply on all graph edges.
   - **(b) Make the de facto design official:** keep tiers on unattested hops only, and drop the
@@ -75,6 +90,31 @@ and the gates, so that it runs once.
     needs the hop's ṣīgha from the parsers (the Item-6 parsers keep the raw chain text; the Six
     Books' bound chains need checking).
 - **Claude's lean: (b) for this rescore, (c) as a follow-on item.** (a) penalizes stated samāʿ.
+  Ruling 121 asks that the reset be tracked apart from the ent21 change. Under (b), the Layer-3
+  successor drops the dead lookup, and its header records that tiers act only in fusion on
+  unattested hops.
+
+### D6. The E2 stack alone raises the fused medians (measured; must be explained in the rescore report)
+
+Same fusion (e11) with the same posteriors and Pass-2: canonical v61 vs. the E2 stack (ksc + g4 +
+Layer 3 rebuilt on them, as built):
+
+| book | v61 | E2 stack |
+|---|---|---|
+| Bukhari | 0.358 | 0.394 |
+| Muslim | 0.542 | 0.567 |
+| Abu Dawud | 0.273 | 0.346 |
+| Tirmidhi | 0.268 | 0.293 |
+| Nasaʾi | 0.259 | 0.334 |
+| Ibn Maja | 0.250 | 0.299 |
+
+- The rise is +0.025 to +0.075, largest for Abu Dawud and Nasaʾi.
+- Candidate causes, none measured yet:
+  - g4 has 19k fewer edges, so binder choices change;
+  - the 259 purged Taqrib joins and the 843 Companion-flag changes;
+  - the Layer-3 rebuild on g4 (mean `P_link` 0.854 vs. ent20h's 0.823).
+- The rescore report must split this rise into its parts before the new scores are adopted.
+  A rise this size on unchanged posteriors is a suspicious result, not a win.
 
 ### D2 — Posteriors lost to E2 tombstones
 
@@ -116,12 +156,43 @@ and the gates, so that it runs once.
 - The round-102 revert rested on the σ_β artifact, so they are not re-applied here: they stay
   an Item A question for after the rescore.
 
+### D7 — Pass-2 teacher resolution on the E2 table (built in the 121 cascade; for review)
+
+- On v49ksc no PAIR group carries a teacher id, so every scope teacher is resolved by name.
+- rank7's matcher, run on the E2 table, misbound often:
+  - «يحيى بن سعيد الأنصاري» → his brother Saʿd («... أخو يحيى»);
+  - «محمد بن مسلم بن شهاب» → al-Zuhrī's nephew;
+  - «الزهري» → the glossary row «الزهري: جماعة»;
+  - «يحيى بن أبي كثير» → a «... حدثني رجل» chunk.
+- `fit_pass2_rank8` repairs this by six rules (script header):
+  - match only the name part of a header;
+  - an ism + father filter for «X بن Y» scopes;
+  - identity-anchored rows first (an entry number or a Taqrib join);
+  - attested rows next (any g4 edge);
+  - drop leading «أبيه / مولاه»;
+  - break ties by g4 degree.
+- Measured against rank5b:
+  - Resolutions onto unanchored rows: 19 → 3.
+  - «X بن Y» ism + father agreement: 74/113 → 122/135.
+  - All 149 changed (student, axis) resolutions were hand-audited (bundle round-121-cascade).
+- Canaries hold:
+  - Sufyān → al-Zuhrī −0.622;
+  - the Maʿmar brother scope still binds ʿAbd Allāh ibn Muslim.
+- Residuals:
+  - the «الحجاج / حجاج» article mismatch;
+  - one person on two live rows (backbone without a Taqrib join + Taqrib-only stub: ʿAlī
+    3954 / 10573, ʿAlī ibn Zayd 9162 / 10569, Yaḥyā ibn Abī Unaysa 9623 / 10939). 45 Taqrib
+    numbers sit on more than one live row. This is an E2 follow-up.
+
 ## R. Run order (each step is a new versioned script, nothing renamed)
 
 1. Ibn Ḥibbān split-parse guard diff (round-113b homework). Re-parse the 4 Item-6 books (13b,
    guard on).
-2. Pass-1 per 121. Under T1, Pass-2 rank5b refit on the new posteriors.
-3. Layer 3 on ksc + g4 + new posteriors, with D1 as ruled.
+2. Pass-1 per 121. Under T1, a full Pass-2 refit on the new posteriors. **Done in the 121
+   cascade:** `fit_pass1_ent21` and `fit_pass2_rank8`. All of ruling 121's gates pass (bundle
+   round-121-cascade).
+3. Layer 3 on ksc + g4 + new posteriors, with D1 as ruled. **Built with D1 untouched:**
+   `layer3_build_ent21`. If D1 is ruled (a) or (c), a successor follows.
 4. Binder e12 (e11 + D3), with the binder golden as gate.
 5. Fuse all 11 books:
    - Six Books → `six_books_fused_v62`
@@ -154,6 +225,9 @@ and the gates, so that it runs once.
    wait?
 2. D4: rebind the ʿIlal chains now (re-baselining Mode A/B), or keep `ilal_bound_ent3` frozen?
 3. Is the gate table complete? Is any threshold wrong?
+4. D6: must the E2-stack median rise be decomposed before the rescore, or in its report?
+5. D7: are rank8's six resolution rules accepted? Should the one-person-on-two-rows merge (E2
+   follow-up) come before the rescore?
 
 ## Ruling
 

@@ -40,6 +40,10 @@ narrator widens the interval rather than zeroing the score.
     (ruling 120); fixes landed. Decision 121 (Pass-1 sigma_beta singularity; the beta = 0 repair
     fit_pass1_ent21) ruled Z + T1: adopted at the combined rescore after its cascade gates.
     See `collaboration/claude_inbox/round-E2/`.
+    The 121 cascade is built (fit_pass1_ent21 -> fit_pass2_rank8 -> layer3_build_ent21) and every
+    ruling-121 gate passes: Sufyan -> al-Zuhri delta -0.622, Daraqutni 77/92, Mode A 37/71/33,
+    Mode B 50/89. Decision 122 (combined rescore plan) is open. See
+    `collaboration/claude_inbox/round-121-cascade/`.
   - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — round F1b
     accepted by Antigravity (dev 53/53, acceptance 39/52, no longer
     held out); a fresh acceptance sample is needed before promotion.

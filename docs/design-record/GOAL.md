@@ -1752,3 +1752,19 @@ Impact measurement (e10 vs e11 rebind of all Item-6 chains: synthesis-terminal r
   - Critic offsets return only after critic-alias canonicalization («أبيه» is Aḥmad via his sons), two-sided source modelling, and a REML / multi-verdict CV selector.
   - Under Z, homonym-polluted thiqa groups now cost −2.5 to −3.1 z, so the Item A homonym cleanup is more urgent.
   - Corrections to round 121 above: the Muʿallā / 5395 moves were canonical → zero; 39 of the 188 runs (all σ_β ≥ 2, plus one free fold) hit maxiter.
+- **Round 121 cascade (Claude Code, 2026-12-17): ruling 121 implemented; every gate passes.** Bundle: collaboration/claude_inbox/round-121-cascade/.
+  - Built: `fit_pass1_ent21` (β and lsb removed; hon converged at abar 1.150, mem at 1.948; 0 floating-point errors), `fit_pass2_rank8` (a full Pass-2 refit) and `layer3_build_ent21` (ent20h logic on ksc + g4 + ent21 + rank8; 69,305 edges, mean P_link 0.854). All three rebuild byte-identically.
+  - Pass-2 teacher resolution, rebuilt for the E2 table:
+    - rank7's name matcher misbound on Taqrib-joined and glossary / chunk rows. Examples: «يحيى بن سعيد الأنصاري» bound to his brother Saʿd; «محمد بن مسلم بن شهاب» to al-Zuhrī's nephew.
+    - rank8 adds six rules: name-part matching, an ism + father filter, identity-anchored and attested rows first, leading «أبيه» dropped, ties broken by degree.
+    - Against rank5b: resolutions onto chunk rows 19 → 3; «X بن Y» ism + father agreement 74/113 → 122/135. All 149 changed resolutions were hand-audited (decision 122, D7).
+  - Gates:
+    - Sufyān ibn Ḥusayn → al-Zuhrī Δ_mem −0.622 ± 0.525 (canonical −0.641). Maʿmar → al-Zuhrī: none. The Qatāda BT table is frozen and holds.
+    - Validation B: 0.900 > 0.704.
+    - Daraqutni 77/77/78. Mode A 37/71/33 (pure-wahm Top-1 28/69, was 27). Mode B 50/89. Binder golden 46/50 (independent of the cascade).
+    - The cascade moves no Mode A case beyond the zero-posterior swap. Of the canonical → Z Top-1 flips, 4 of 5 ride on `ilal_bound_ent3` misbindings.
+    - Check only: frozen ρ 0.728, common 0.587.
+  - Residuals:
+    - One person on two live rows (backbone without a Taqrib join + Taqrib-only stub: ʿAlī 3954 / 10573, the stub flagged non-Companion). 45 Taqrib numbers sit on more than one live row.
+    - The «الحجاج / حجاج» article mismatch.
+  - Decision 122 extended: D1 measured (fused medians −0.035 to −0.060 per book; Muslim most), D6 (the E2 stack alone raises the medians by +0.025 to +0.075, to be explained), D7. Nothing canonical changed.
