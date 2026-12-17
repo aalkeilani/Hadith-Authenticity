@@ -51,8 +51,10 @@ FAMOUS = {
     "عمرو بن دينار": 9214, "يزيد بن هارون": 6423, "جرير": 8652,
     "حماد بن زيد": 1375, "حماد بن سلمه": 1376, "زيد بن اسلم": 8788,
     "سعيد بن المسيب": 8870, "ابن المسيب": 8870, "حميد": 1419,
+    "ام سلمه": 8477,
 }
 FAMOUS_W = 11
+BOOK_SIGLA = {"خ", "م", "د", "ت", "س", "ق", "ع", "٤", "4", "خت", "بخ", "تمييز"}
 
 
 class Index:
@@ -71,6 +73,12 @@ class Index:
         for k, uid in FAMOUS.items():
             self._put(k, uid, FAMOUS_W)
             self._put(_drop_al(k), uid, FAMOUS_W - 1)
+        self.lists = load_raw_lists()
+        # first words of name forms of real entries (rows with a book siglum);
+        # siglum-less rows include fragments such as «كان ثقه ...» (uid 116)
+        self.first_words = {k.split()[0] for k, us in self.forms.items()
+                            if any(BOOK_SIGLA & set(self.sig[u]) for u in us)}
+        self.first_words |= {k.split()[0] for k in FAMOUS}
         self.edges = set()
         self.deg = defaultdict(int)
         with open(CANON / "graph_v49g2_edges.jsonl", encoding="utf-8") as fh:
@@ -165,6 +173,44 @@ class Index:
         return p
 
 
+RAW_LISTS = ROOT / "data" / "artifacts" / "graph_g8_raw_lists.json"
+
+
+def load_raw_lists():
+    """Tahdhib «روى عن / روى عنه» name lists per row (graph_rebuild_g output).
+    Sparse checkout: `git show HEAD:data/artifacts/graph_g8_raw_lists.json > FILE`
+    and set RAW_LISTS. Missing file -> the list cue is simply off."""
+    import os
+    path = RAW_LISTS if RAW_LISTS.exists() else Path(os.environ.get("RAW_LISTS", "/tmp/graph_g8_raw_lists.json"))
+    if not path.exists():
+        print(f"warning: {path} not found; teacher/student list cue disabled", file=sys.stderr)
+        return {}
+    d = json.loads(path.read_text(encoding="utf-8"))
+    out = {}
+    for k, v in d.items():
+        out[int(k)] = {r: [" " + _list_norm(x) + " " for x in v.get(r, [])] for r in ("t", "s")}
+    return out
+
+
+def _list_norm(x):
+    x = norm(re.sub(r"^\s*[^:]{0,6}:", "", x))
+    return " ".join("ابو" if w == "ابي" else ("بن" if w == "ابن" and i > 0 else w) for i, w in enumerate(x.split()))
+
+
+def list_hit(items, mention):
+    """True when the mention names someone in a Tahdhib list, as whole words:
+    «عمرو بن دينار» in «عمرو بن دينار المكي»; «ابن عباس» in «عبد الله بن عباس»."""
+    if not items or not mention or mention.startswith("KIN"):
+        return False
+    m = _list_norm(mention)
+    if m.startswith("ابن "):
+        m = "بن " + m[4:]
+    needle = " " + m + " "
+    if m.startswith("بن "):
+        return any(needle in it for it in items)
+    return any(it.startswith(needle) or (len(m.split()) > 1 and needle in it) for it in items)
+
+
 def _drop_al(key):
     return key[2:] if key.startswith("ال") and " " not in key else key
 
@@ -190,7 +236,9 @@ def mention_keys(m):
     # trailing matn words glued to a name: try shorter prefixes, small penalty
     for k in range(len(w) - 1, 0, -1):
         if w[k - 1] not in CONNECT | {"عبد", "ابو", "ابي", "ام"}:
-            keys.append((" ".join(w[:k]), -1.0 * (len(w) - k)))
+            # cutting a nasab («علي بن حفص» -> «علي») is not dropping matn words
+            cut_nasab = -4.0 if w[k] in CONNECT else 0.0
+            keys.append((" ".join(w[:k]), -1.0 * (len(w) - k) + cut_nasab))
     # «الحميدي عبد الله بن الزبير»: nisba + name
     if w[0].startswith("ال") and len(w) > 1:
         keys.append((" ".join(w[1:]), 1.5))
@@ -245,6 +293,65 @@ def pos_prior(ix, uid, i, n):
     return p
 
 
+LIST_W = float(__import__('os').environ.get('LIST_W', 2.5))
+BUKHARI_SELF = {"البخاري", "خ"}
+
+
+def list_bonus(ix, uid, prv, nxt, i):
+    """Namesake cue: the row's own Tahdhib lists name the neighbours in this
+    isnad (its teacher list names the next mention, its student list the
+    previous one; for the first link, al-Bukhari himself)."""
+    L = ix.lists.get(uid)
+    if not L:
+        return 0.0
+    b = 0.0
+    if nxt and list_hit(L["t"], nxt):
+        b += LIST_W
+    if i == 0:
+        if any(it.strip() in BUKHARI_SELF or it.strip().startswith("البخاري ") for it in L["s"]):
+            b += LIST_W
+    elif prv and list_hit(L["s"], prv):
+        b += LIST_W
+    return b
+
+
+COMPANIONS = {3482, 9106, 9114, 7302, 8417, 9722}   # Ibn ʿUmar, Ibn ʿAbbās, Ibn Masʿūd, Abū Hurayra, ʿĀʾisha, Abū Mūsā
+
+
+def is_companion(ix, uid):
+    """Weak flag: is_sahabi is unreliable both ways (see README), so add the
+    Taqrib ṭabaqa 1 (a generation label, not a grade) and a short list."""
+    if uid is None:
+        return False
+    r = ix.rows[uid]
+    t = r.get("taqrib")
+    return bool(r.get("is_sahabi")) or uid in COMPANIONS or (isinstance(t, dict) and t.get("tabaqa") == 1)
+
+
+def is_full_name(ix, m):
+    """The whole mention (or it minus trailing nisbas) is a known name form."""
+    return any(ix.forms.get(k) for k, b in mention_keys(m) if b >= 0)
+
+
+def cut_matn(ix, mentions, out):
+    """Matn-junk cut (K3). Drop trailing links that are story words, not
+    narrators: a last mention whose first word starts no name form («كان»,
+    «قالوا يا», «اصحاب»), or one that only binds after cutting words
+    («الحارث بن هشام سال») and follows a Companion."""
+    while out and len(out) == len(mentions) and len(out) > 1:
+        m = mentions[len(out) - 1]
+        if m.startswith("KIN"):
+            break
+        junk = m.split()[0] not in ix.first_words
+        if not junk and not is_full_name(ix, m) and is_companion(ix, out[-2]):
+            junk = True
+        if not junk:
+            break
+        out.pop()
+        mentions = mentions[:-1]
+    return out
+
+
 def bind_route(ix, mentions):
     """Viterbi over candidate rows; edge (student=chain[i], teacher=chain[i+1])."""
     lattice = []
@@ -253,7 +360,14 @@ def bind_route(ix, mentions):
             lattice.append(("KIN", m))
             continue
         c = ix.candidates(m)
-        scored = sorted(((s + ix.prior(u) + pos_prior(ix, u, i, len(mentions)), u) for u, s in c.items()),
+        nxt = mentions[i + 1] if i + 1 < len(mentions) else None
+        prv = mentions[i - 1] if i > 0 else None
+        top = max(c.values(), default=0)
+        # the list cue only separates true namesakes: rows whose name match is
+        # as good as the best one (not «محمد بن الصلت» for «محمد بن مقاتل»)
+        scored = sorted(((s + ix.prior(u) + pos_prior(ix, u, i, len(mentions))
+                          + (list_bonus(ix, u, prv, nxt, i) if s >= top - 2.0 else 0.0), u)
+                         for u, s in c.items()),
                         reverse=True)[:30]
         lattice.append(scored)
     # resolve KIN after a provisional best path
@@ -292,7 +406,7 @@ def bind_route(ix, mentions):
     # drop trailing unbound mentions (matn fragments after the Companion)
     while out and out[-1] is None:
         out.pop()
-    return out
+    return cut_matn(ix, mentions, out)
 
 
 def main():

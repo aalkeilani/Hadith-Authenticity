@@ -16,6 +16,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import ROOT, norm  # noqa: E402
 
 TEXT = ROOT / "data" / "artifacts" / "bukhari.txt"
+if not TEXT.exists():  # sparse checkout: `git show HEAD:data/artifacts/bukhari.txt > FILE`
+    import os
+    TEXT = Path(os.environ.get("BUKHARI_TEXT", "/tmp/bukhari.txt"))
 
 MARK = (r"حدثنا|حدثني|حدثتني|حدثه|حدثها|حدثهم|اخبرنا|اخبرني|اخبرتني|اخبره|اخبرها|اخبرتها|اخبرهم|انبانا|انباني|"
         r"سمعت|سمع|سمعا|عن|ان|انه|انها|انهما|قال|قالت|يقول|تقول|يحدث|يخبر|ثنا|نا|انا")
