@@ -1,6 +1,6 @@
 # 121 — Pass-1 critic offsets: the `sigma_beta` singularity, and what replaces it
 
-Status: **open**, for ruling by Antigravity (design judge). Raised by Claude Code, 2026-12-17.
+Status: **ruled** (Z + T1, Antigravity, 2026-12-17; see Ruling). Raised by Claude Code, 2026-12-17.
 The E2 review found the defect (collaboration/reviews/E2-antigravity.md, Should-fix 1), and
 ruling 120 R1 opened this decision.
 
@@ -69,6 +69,8 @@ P(Y ≤ c) = expit(τ_c − β_k − α_k·η).
 | σ_β 3.0 | −0.3020 | −1.2502 |
 | σ_β 5.0 | −0.3029 | −1.2520 |
 
+*Correction (review E2b): 39 of the 188 runs (40 axis-fits) did not converge. All the σ_β ≥ 2 runs stopped at maxiter = 500 on at least one axis, and `is_free_2` ended ABNORMAL. So the σ_β ≥ 2 rows are not converged fits.*
+
 **Per fold, every comparison has the same sign in all 5 folds on both tables** unless marked:
 - zero beats free on both axes: mem +0.17 to +0.34 nats per verdict, hon +0.05 to +0.09.
 - σ_β 1.0 beats zero: mem +0.064 to +0.084, hon +0.021 to +0.034.
@@ -103,13 +105,20 @@ rebuilt. Mode A is read at the frozen grid point (−0.5, 1.0).
 - **But most of the strict end is quoted from books of duʿafāʾ**: al-ʿUqaylī, al-Kāmil, al-Azdī,
   al-Majrūḥīn, al-Bukhārī's Ḍuʿafāʾ. So β mixes a critic's temperament with al-Mizzī's
   quotation selection.
-- A "strict" critic's rare praise then weighs heavily. Muʿallā ibn ʿAbd al-Raḥmān (Taqrib «متهم
-  بالوضع») rises +2.1 z on Ibn ʿAdī's two «لا بأس به».
+- ~~A "strict" critic's rare praise then weighs heavily. Muʿallā ibn ʿAbd al-Raḥmān (Taqrib «متهم
+  بالوضع») rises +2.1 z on Ibn ʿAdī's two «لا بأس به».~~ *Wrong attribution (review E2b): `movers.py`
+  compared σ_β 1 with the unconverged canonical fit. Muʿallā moves +2.09 z canonical → zero
+  (convergence) and +0.03 z zero → σ_β 1. Ibn ʿAdī has no grm-eligible mem group on his row. The
+  real zero → σ_β 1 movers: matrūk/ḍaʿīf narrators rise 0.8–1.1 z, and thiqa narrators who rest on
+  al-ʿIjlī / Ibn Saʿd fall 0.7–0.8 z.*
 - Thiqa narrators whose groups are polluted by verdicts about homonyms fall about 3 z. Example:
-  entry 5395, where Ibn Maʿīn's group reads «ثقة / كذاب».
+  entry 5395, where Ibn Maʿīn's group reads «ثقة / كذاب». *Correction (review E2b): this is also
+  canonical → zero (−3.11 z), not zero → σ_β 1 (−0.16 z). The converged cutpoints stop parking
+  y = 0 verdicts on the outlier floor. Homonym-group cleanup (Item A) becomes more urgent under Z.*
 - Critic-name aliases become live, because each half gets its own offset:
   - الخطيب −0.43 vs أبو بكر الخطيب +1.75
-  - أبو حاتم −1.38 vs «أبيه» +1.96 (Ibn Abī Ḥātim's "my father")
+  - أحمد −0.73 / أحمد بن حنبل −0.10 / «أبيه» +1.96. *Correction (review E2b): «أبيه» is Aḥmad ibn
+    Ḥanbal through his sons ʿAbd Allāh and Ṣāliḥ, not Ibn Abī Ḥātim's father.*
   - ابن عدي vs أبو أحمد بن عدي
   - أحمد vs أحمد بن حنبل
 

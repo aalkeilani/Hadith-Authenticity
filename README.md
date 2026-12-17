@@ -38,7 +38,7 @@ narrator widens the interval rather than zeroing the score.
     pointer rows, entry-head span alignment g10 -> candidate v49ksc + graph_v49g4;
     Daraqutni 75/92, Mode B 51/89, binder golden 46/50, Mode A 36/68/36) accepted with fixes
     (ruling 120); fixes landed. Decision 121 (Pass-1 sigma_beta singularity; the beta = 0 repair
-    fit_pass1_ent21 proposed for the combined rescore) open.
+    fit_pass1_ent21) ruled Z + T1: adopted at the combined rescore after its cascade gates.
     See `collaboration/claude_inbox/round-E2/`.
   - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — round F1b
     accepted by Antigravity (dev 53/53, acceptance 39/52, no longer

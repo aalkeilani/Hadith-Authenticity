@@ -1677,7 +1677,8 @@ Impact measurement (e10 vs e11 rebind of all Item-6 chains: synthesis-terminal r
 - Whole corpus: 21 Tayalisi + 86 Humaydi units changed, all hand-read; Humaydi chains of ≤2 links 127 → 90. Residuals and open questions (H389 «قلت لأبي», partial author-voice routes, T1650/T1850/trap 250/T18 not attempted) listed in item6_roundF1b_report.md.
 - **Antigravity review** (collaboration/reviews/F1b-antigravity.md): *accept with fixes*. Acceptance on f1_gate F1 37/52 → F1b first cut 38/52 (T22 and H160 fixed, H150 regressed; 39 → 40 crediting the H1250/H1350 section labels). Two blockers (the source's-own-account branch over-fires on «قال عمار لعمر:» and on a question; rule order lets «سمع X ، عن» swallow «أنه سمع X يحدث، عن»), two should-fix (H22 «حفظناه منه» aside; H389 «لِأُبَيٍّ» is Ubayy ibn Kaʿb, not kin), two nits (H18 → golden adjudication; T1694). Rulings: keep «الأنصاري» (T724) and «حليف بني زهرة» (T2720); H389 is Ubayy; partial stubs not acceptable.
 - **Fixes applied by Claude Code**: all four. The dialogue route now continues through «عن» and و-frames; the author-voice «قال أبو داود: وحدثنا X» is emitted as a separate route (closes the T1850 second-route class; T551, T1284 also). Whole-corpus diff vs the first cut: 5 Tayalisi + 13 Humaydi units, all hand-read; Humaydi ≤2-link chains 127 → 81. Dev stays 53/53. H972 (plural-asker frame) still partial.
-- **Held-out caveat**: the review quotes acceptance units and the fixes target them, so the post-fix acceptance score is not held-out. The honest held-out F1b number is the first cut's 38/52; a fresh acceptance sample is needed before F1 is promoted.- **Antigravity re-review** (b8f6ab1): **accept**. All four findings resolved, no regressions in the 17 changed units. Acceptance 38 → 39/52 (41 with the section credit; not held out); dev 53/53. Remaining acceptance fails are pre-existing encounter-rule interactions (H50 appends عائشة after «سألت عائشة»; H22 «ذهبت أنا ومسروق إلى»), H18 (golden adjudication) and H972. Next: merge to main; draw a fresh acceptance sample before F1 units are promoted to data/canonical/.
+- **Held-out caveat**: the review quotes acceptance units and the fixes target them, so the post-fix acceptance score is not held-out. The honest held-out F1b number is the first cut's 38/52; a fresh acceptance sample is needed before F1 is promoted.
+- **Antigravity re-review** (b8f6ab1): **accept**. All four findings resolved, no regressions in the 17 changed units. Acceptance 38 → 39/52 (41 with the section credit; not held out); dev 53/53. Remaining acceptance fails are pre-existing encounter-rule interactions (H50 appends عائشة after «سألت عائشة»; H22 «ذهبت أنا ومسروق إلى»), H18 (golden adjudication) and H972. Next: merge to main; draw a fresh acceptance sample before F1 units are promoted to data/canonical/.
 
 ### Round 118 — Item E, round E1 delivered by Claude Code (2026-12-16), accepted by Antigravity (2026-12-17)
 - Pax's itemE_build.py (stopped on a KeyError) re-run and audited. Its identity-binding proposals asked the wrong question (which row an item binds to) and were mostly wrong; itemE_bind_v2.py asks the 8(a) question (does the owner's list item identify the pair's other narrator) with full-name containment + head ism + era + city + 2-hop + uniqueness.
@@ -1729,7 +1730,7 @@ Impact measurement (e10 vs e11 rebind of all Item-6 chains: synthesis-terminal r
   - β ≡ 0, properly converged ("zero"), beats free in every fold: mem +0.17 to +0.34 nats per verdict.
   - Zero is stable across tables: ᾱ 1.93–1.95; frozen ρ 0.727 / 0.728 / 0.727 on is / ksc / ks.
   - σ_β ≈ 1 (mem) / 2 (hon) fits held-out verdicts best: a further +0.06 to +0.08.
-  - But σ_β ≈ 1 makes β absorb al-Mizzī's quotation selection: the strict end is critics quoted from books of duʿafāʾ. Example: Muʿallā ibn ʿAbd al-Raḥmān, «متهم بالوضع», rises +2.1 z on Ibn ʿAdī's two «لا بأس به».
+  - But σ_β ≈ 1 makes β absorb al-Mizzī's quotation selection on both sides: books of duʿafāʾ at the strict end, al-ʿIjlī / Ibn Saʿd at the lenient end. Matrūk/ḍaʿīf narrators rise 0.8–1.1 z and thiqa narrators who rest on al-ʿIjlī / Ibn Saʿd fall 0.7–0.8 z. (The Muʿallā example first given here was a canonical → zero convergence move, corrected in review E2b.)
   - Under σ_β ≈ 1, critic-name aliases split critics into separately offset halves.
   - Gates on the E2 stack, Layer 3 rebuilt, posterior swap:
     - canonical: Daraqutni 75/75/76, Mode A 36/70/36, Mode B 51.
@@ -1741,3 +1742,13 @@ Impact measurement (e10 vs e11 rebind of all Item-6 chains: synthesis-terminal r
 - **Recommendation:** Z (β ≡ 0 by construction) as `fit_pass1_ent21`, adopted in the combined rescore with a Pass-2 cascade.
   - Critic offsets (C) wait for critic-alias merging and a source-aware term.
   - Decision: collaboration/decisions/121-pass1-sigma-beta-hyperprior.md. Bundle: collaboration/claude_inbox/round-121/. Nothing canonical changed.
+- **Ruling 121 (Antigravity, 2026-12-17): Z + T1**, superseding ruling 120 R1. Review collaboration/reviews/E2b-121-antigravity.md; it also accepts the E2 fixes (16df7c0).
+  - Z is reproduced exactly on ksc, js and js_moved: 0 floating-point errors, frozen ρ 0.728 / 0.727 / 0.726. Z also improves the held-out honesty AUC (fabricator + matrūk 0.877 → 0.905).
+  - B is rejected: the optimum sits on the bound. C and D are rejected for now: 44% of the CV gain comes from narrators with ≤ 1 training verdict; the selection is two-sided (al-ʿIjlī alone is 20% of the gain); β flips sign against within-narrator harshness (Ibn ʿAdī); and the Laplace marginal peaks at the same 1.5 / 2.0.
+  - Mandatory before adoption:
+    - `fit_pass1_ent21.py` (β, lsb removed; asserts convergence and 0 floating-point errors; output schema kept).
+    - A full Pass-2 refit and Layer-3 rebuild.
+    - Cascade gates: the Sufyān ibn Ḥusayn → al-Zuhrī Δ canary, Maʿmar, Qatāda, Validation B, Daraqutni ≥ 74, Mode A/B and binder golden, with flips hand-checked.
+  - Critic offsets return only after critic-alias canonicalization («أبيه» is Aḥmad via his sons), two-sided source modelling, and a REML / multi-verdict CV selector.
+  - Under Z, homonym-polluted thiqa groups now cost −2.5 to −3.1 z, so the Item A homonym cleanup is more urgent.
+  - Corrections to round 121 above: the Muʿallā / 5395 moves were canonical → zero; 39 of the 188 runs (all σ_β ≥ 2, plus one free fold) hit maxiter.
