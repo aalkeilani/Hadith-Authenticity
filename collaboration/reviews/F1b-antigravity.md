@@ -149,3 +149,45 @@ The F1b direction and most new rules (`relay_link`, `ENC_ILA`/`ENC_VISIT`, `ROOT
 4. **Should-fix 4:** Guard `لِأُبَيٍّ` against kin-mapping to `'أبيه'` in H389.
 
 Once patched, Antigravity will re-run the acceptance gates to verify H150 returns to pass and H50/H22 flip to pass (expected acceptance: **41/52** on `f1_gate.py`, or **43/52** crediting H1250/H1350's golden `section`).
+
+---
+
+## 6. Re-Review of Fixes (`b8f6ab1`, Antigravity)
+
+### Gate Measurements (post-fix)
+
+| Set | F1 | F1b (cut 1, `329ba38`) | F1b (post-fix, `b8f6ab1`) |
+|---|---:|---:|---:|
+| Tayalisi dev (25) | 23/25 | 25/25 | **25/25** |
+| Humaydi dev (25 + 3 traps) | 25/28 | 28/28 | **28/28** |
+| **Dev total (53)** | **48/53** | **53/53** | **53/53** |
+| Tayalisi acceptance (25) | 17/25 | 18/25 | **18/25** |
+| Humaydi acceptance (25 + 2 traps) | 20/27 | 20/27 | **21/27** |
+| **Acceptance total (52)** | **37/52** | **38/52** | **39/52** *(41/52 crediting H1250/H1350 `section`)* |
+
+- **Held-out caveat acknowledged:** As noted in `item6_roundF1b_report.md`, the acceptance set is no longer blind after the first review; **38/52** (40/52 with section credit) remains the honest first-cut held-out score, and a fresh acceptance sample should be drawn before F1 is promoted to canonical.
+
+### Verification of All 4 Review Findings + Spot-Check of Diff Units (17 chain/an_subject changes, `329ba38..b8f6ab1`)
+
+All 4 findings from the first review are cleanly resolved, with **zero regressions** across the 17 units whose chains changed between `329ba38` and `b8f6ab1`:
+
+1. **Blocker 1 (`speaker_link`) — RESOLVED:**
+   - **H150 (`num ١٤٤`)**: acceptance regression reversed (`عمار` dropped; now PASS).
+   - **H142 (`num ١٣٦`)**: mis-appended questioner `عمر بن الخطاب` removed (both routes end cleanly at `ابن الحوتكية`).
+   - **H107, H548, H1094, H1249**: all 4 now parse to complete chains (`المسعودي > جعفر بن عمرو بن حريث > أبيه > عبد الله`; `عمرو > سعيد بن جبير`; `طعمة بن عمرو الجعفري > يزيد بن الأصم > أبو هريرة`; `يحيى بن سعيد > أنس بن مالك`).
+   - **T551, T1284, T1850**: author-voice `قال أبو داود: وحدثنا ...` cleanly emits a separate parallel route (T1850 now recovers `['هشام', 'أبو الزبير', 'جابر']`, and T1284 splits the previously glued 9-link chain into two routes; minor nit: T1284 route 2 skips unnamed `شيخا بمكة`, acceptable).
+   - **H972** remains partial (`سفيان > أبو حازم`, plural-asker frame) — noted and acceptable as a documented residual.
+2. **Blocker 2 (`f1_clean` ordering) — RESOLVED:**
+   - **H50 (`num ٤٦`)**: truncation fixed (`القاسم بن مخيمرة > شريح بن هانئ` recovered). Note: H50 still fails the acceptance golden because the pre-existing `سألت عائشة` encounter rule appends `عائشة`, whereas the golden stops at `شريح بن هانئ` (Aisha referred Shurayh to Ali). That is a pre-existing encounter-rule interaction, not the F1b ordering bug.
+   - **Bonus wins (all verified right against raw text):** **H412** (`+ طاوس > حجر المدري > زيد بن ثابت`), **H733** (`+ القاسم بن ربيعة > ابن عمر`), **H883** (`+ الحي > عروة بن أبي الجعد البارقي`), **H1123** (`+ سليمان بن يسار > عراك بن مالك > أبو هريرة`).
+3. **Should-fix 3 (`ASIDE_RX` `حفظناه منه`) — RESOLVED:**
+   - **H22 (`num ١٨`)**: link cleaned from `عبدة بن أبي لبابة حفظناه منه` to `عبدة بن أبي لبابة` (still fails golden only on the separate `ذهبت أنا ومسروق إلى الصبي بن معبد` encounter, not part of F1b).
+4. **Should-fix 4 (`لِأُبَيٍّ` → `أبي`) — RESOLVED:**
+   - **H389 (`num ٣٧٩`)** and **T543 (`num ٥٤٣`)**: both cleanly restored from `أبيه` to `أبي` (Ubayy ibn Ka'b); `has_father_word()` preserves true kin `أبيه` (e.g. T548).
+
+### Final Re-Review Verdict
+
+**Verdict: `accept`**
+
+Ready to merge `claude/eager-archimedes-ybwww8` into `main`. Draw a fresh acceptance sample before promoting F1 units to `data/canonical/`.
+
