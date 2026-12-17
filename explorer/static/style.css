@@ -55,3 +55,5 @@ a { color: var(--accent); }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 @media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
 .explain li { margin-bottom: .35rem; }
+.node .raw { font-size: .8rem; color: var(--muted, #667); border-top: 1px dashed currentColor; margin-top: .2rem; padding-top: .15rem; }
+.two h4 { margin: .4rem 0; }

@@ -39,7 +39,7 @@ def rowdict(r) -> dict:
     return {k: r[k] for k in r.keys()} if r is not None else None
 
 
-JSON_COLS = {"groups", "comparatives", "sama_notes", "cross_book_refs", "canonical_usage",
+JSON_COLS = {"names", "chain_check", "groups", "comparatives", "sama_notes", "cross_book_refs", "canonical_usage",
              "city_tags", "death_candidates", "chains", "summary", "books", "book_scores"}
 
 
@@ -115,11 +115,30 @@ def api_unit(q):
     u["book_size"] = con.execute("SELECT COUNT(*) FROM units WHERE book=?", (book,)).fetchone()[0]
     u["chains_resolved"] = [[narrator_brief(x) if isinstance(x, int) else None for x in ch] for ch in u["chains"]]
     u["bottleneck_narrator"] = narrator_brief(u["bottleneck"])
+    u["candidate"] = candidate_for(book, u["num_ascii"], u["pos"])
     if u["fused"] is not None:
         below = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused < ?", (book, u["fused"])).fetchone()[0]
         total = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused IS NOT NULL", (book,)).fetchone()[0]
         u["book_percentile"] = round(100 * below / max(total, 1), 1)
     return u
+
+
+def candidate_for(book, num_ascii, pos):
+    """Track K candidate chain (proposal, not canonical), or None. A printed
+    number shared by several positions attaches to the first one only."""
+    con = db()
+    try:
+        r = con.execute("SELECT * FROM candidate WHERE book=? AND num_ascii=?", (book, num_ascii)).fetchone()
+    except sqlite3.OperationalError:   # index built before K6
+        return None
+    if r is None:
+        return None
+    first = con.execute("SELECT MIN(pos) FROM units WHERE book=? AND num_ascii=?", (book, num_ascii)).fetchone()[0]
+    if first != pos:
+        return None
+    c = decode(rowdict(r))
+    c["chains_resolved"] = [[narrator_brief(x) if isinstance(x, int) else None for x in ch] for ch in c["chains"]]
+    return c
 
 
 def api_narrator(q):

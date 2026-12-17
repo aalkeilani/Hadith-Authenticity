@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** K5 candidate Bukhari rescore (2026-12-17), `automation/demos/2026-12-17-1800-K5.md`. Each automated run adds a note under
+**Latest demo:** K6 canonical vs candidate Bukhari chains (2026-12-17), `automation/demos/2026-12-17-2100-K6.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -98,7 +98,12 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
    score (41%) with the full score (19%): the gap is the cost of one thinly
    documented narrator.
    *Known data issue:* the matn text runs into the editor's introduction.
-   This is finding F-5 in `docs/IMPROVEMENT_PLAN.md`.
+   This is finding F-5 in `docs/IMPROVEMENT_PLAN.md`. The K4 re-cut fixes it
+   in `docs/proposals/bukhari/` but is not displayed yet.
+   *Two readings:* below, the canonical chain (left) sits beside the Track K
+   candidate chain (right). The candidate is a proposal, not canonical. The
+   small line under each name is how the text spells it, and the chain-check
+   flag lists the names the canonical chain misses. Then open Bukhari 2.
 3. **Look up Muslim 2.** The banner says 43 units share the printed number
    2, because Muslim's numbering restarts per chapter. Use the position
    links to step through them. This ambiguity was found while building the
@@ -115,6 +120,10 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **K6 (2026-12-17):** every Bukhari hadith page shows the canonical chain and
+  the candidate chain side by side. Each card shows the name as read in the
+  text, and a chain-check flag lists the names the canonical chain misses.
+  Try Bukhari 2: v61 has Yaḥyā b. Saʿīd where the text says Mālik.
 - **K5 (2026-12-17):** engine scores for the candidate Bukhari chains, from the
   same code that produced v61 (it reproduces all 5,832 v61 scores exactly).
   6,842 units are scored instead of 5,832. Scores fall where v61 had dropped

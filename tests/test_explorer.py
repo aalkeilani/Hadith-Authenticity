@@ -83,6 +83,13 @@ class ExplorerTests(unittest.TestCase):
             self.assertTrue(get("/api/search?q=" + urllib.parse.quote("الزهري"))["results"])
             with urllib.request.urlopen(base + "/") as r:
                 self.assertIn(b"Hadith Explorer", r.read())
+            # Track K candidate chain: Bukhari only, beside the canonical one
+            if (ROOT / "docs/proposals/bukhari/bukhari_v2_chains.json").exists():
+                b2 = get("/api/unit?book=bukhari&num=2")
+                self.assertIsNotNone(b2["candidate"])
+                self.assertEqual(len(b2["candidate"]["chains"][0]), len(b2["candidate"]["names"][0]))
+                self.assertIn("missing_canon", b2["candidate"]["chain_check"])
+                self.assertIsNone(get("/api/unit?book=muslim&num=2")["candidate"])
         finally:
             srv.shutdown()
 

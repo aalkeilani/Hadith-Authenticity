@@ -27,6 +27,7 @@ from common import CANON, ROOT, load_rows, norm, parse_header  # noqa: E402
 import extract  # noqa: E402
 
 OUT = ROOT / "docs" / "proposals" / "bukhari" / "bukhari_v2_chains.json"
+NAMES = ROOT / "docs" / "proposals" / "bukhari" / "bukhari_v2_names.json"   # extracted name per link
 AR = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 SYNTH_FROM = 9831
 CONNECT = {"بن", "ابن", "بنت"}
@@ -438,16 +439,20 @@ def bind_route(ix, mentions):
 def main():
     ix = Index()
     units = extract.load_units()
-    res, n_routes = {}, 0
+    res, names, n_routes = {}, {}, 0
     for num, body in units:
         k = num.translate(AR)
         if k in res:
             continue
         routes = extract.routes_of(body)
         res[k] = [bind_route(ix, r) for r in routes]
+        # the extracted name behind each bound link (the cuts only trim the tail,
+        # so the first len(chain) mentions are aligned with the chain)
+        names[k] = [r[:len(c)] for r, c in zip(routes, res[k])]
         n_routes += len(routes)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(res, ensure_ascii=False), encoding="utf-8")
+    NAMES.write_text(json.dumps(names, ensure_ascii=False), encoding="utf-8")
     print(f"units {len(res)}, routes {n_routes}, wrote {OUT}")
 
 

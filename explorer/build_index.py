@@ -21,6 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CANON = ROOT / "data" / "canonical"
 UNITS = ROOT / "data" / "units"
+PROPOSALS = ROOT / "docs" / "proposals" / "bukhari"   # candidate (non-canonical) Bukhari chains
 DEFAULT_DB = Path(__file__).resolve().parent / "explorer.db"
 
 AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
@@ -71,6 +72,8 @@ CREATE TABLE units (id INTEGER PRIMARY KEY, book TEXT, pos INTEGER, num TEXT, nu
     score_core REAL, post_horizon_hops INTEGER,
     s05 REAL, s50 REAL, s95 REAL, section TEXT, body TEXT);
 CREATE TABLE unit_narrators (unit_id INTEGER, uid INTEGER);
+CREATE TABLE candidate (book TEXT, num_ascii TEXT, chains TEXT, names TEXT, fused REAL,
+    best_single REAL, bottleneck INTEGER, chain_check TEXT, PRIMARY KEY (book, num_ascii));
 CREATE TABLE clusters (cluster INTEGER PRIMARY KEY, books TEXT, n_units INTEGER,
     fused REAL, best_single REAL, bottleneck INTEGER, book_scores TEXT);
 """
@@ -87,6 +90,55 @@ CREATE INDEX ix_un_unit ON unit_narrators(unit_id);
 
 def jdump(x) -> str:
     return json.dumps(x, ensure_ascii=False)
+
+
+def chain_check(cand_chains, cand_names, canon_chains) -> dict:
+    """Compare the names the text gives with both chains.
+
+    The main candidate route is the one with most bound links; its extracted
+    names are aligned with its links. Reported:
+      text_names      names the extractor read in that route (after the matn cut)
+      missing_canon   names whose candidate row is in no canonical chain
+      unbound_cand    names the candidate binder could not resolve
+    """
+    if not cand_chains:
+        return {"text_names": 0, "missing_canon": [], "unbound_cand": []}
+    i = max(range(len(cand_chains)), key=lambda j: sum(x is not None for x in cand_chains[j]))
+    chain, names = cand_chains[i], (cand_names[i] if i < len(cand_names) else [])
+    canon = {x for ch in canon_chains for x in ch if isinstance(x, int)}
+    return {
+        "text_names": len(chain),
+        "missing_canon": [n for n, u in zip(names, chain) if u is not None and u not in canon],
+        "unbound_cand": [n for n, u in zip(names, chain) if u is None],
+    }
+
+
+def add_candidates(con) -> dict:
+    """Candidate Bukhari chains (Track K proposal) beside the canonical ones.
+
+    Read from docs/proposals/bukhari/; skipped quietly if the files are absent.
+    Keyed by printed number: Bukhari numbers are unique in the candidate file
+    (the K4 re-cut removed the duplicate bullets 28 and 62).
+    """
+    chains_f = PROPOSALS / "bukhari_v2_chains.json"
+    if not chains_f.exists():
+        return {"candidate_units": 0}
+    chains = json.loads(chains_f.read_text(encoding="utf-8"))
+    names_f, scores_f = PROPOSALS / "bukhari_v2_names.json", PROPOSALS / "bukhari_candidate_scores.json"
+    names = json.loads(names_f.read_text(encoding="utf-8")) if names_f.exists() else {}
+    scores = json.loads(scores_f.read_text(encoding="utf-8"))["units"] if scores_f.exists() else {}
+    canon = {}
+    for num, ch in con.execute("SELECT num_ascii, chains FROM units WHERE book='bukhari' ORDER BY pos"):
+        canon.setdefault(num, json.loads(ch))
+    n = 0
+    for num, cch in chains.items():
+        sc = scores.get(num, {})
+        nm = names.get(num, [])
+        con.execute("INSERT INTO candidate VALUES (?,?,?,?,?,?,?,?)", (
+            "bukhari", num, jdump(cch), jdump(nm), sc.get("fused"), sc.get("best_single"),
+            sc.get("bottleneck"), jdump(chain_check(cch, nm, canon.get(num, [])))))
+        n += 1
+    return {"candidate_units": n}
 
 
 def build(db_path: Path = DEFAULT_DB) -> dict:
@@ -243,6 +295,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
              c.get("best_single"), c.get("bottleneck"), jdump(c.get("book_scores") or {})),
         )
 
+    stats.update(add_candidates(con))
+
     con.executescript(INDEXES)
     con.execute(
         "UPDATE narrators SET n_units = (SELECT COUNT(*) FROM unit_narrators un WHERE un.uid = narrators.uid)"
@@ -252,7 +306,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
     con.execute("INSERT INTO meta VALUES ('canonical_stack', ?)", (
         "tahdhib_merged_v49ks + graph_v49g2 + fit_pass1_ent19 + six_books_fused_v61 + "
         "item6_books_fused + musnad_ahmad_scored_v4 + eleven_books_clusters_fused_stem6 + "
-        "tahdhib_core_columns (Item D) + report_layer_intervals (Item G)",))
+        "tahdhib_core_columns (Item D) + report_layer_intervals (Item G); "
+        "Bukhari candidate chains from docs/proposals/bukhari (NOT canonical)",))
     con.commit()
     con.close()
     return stats

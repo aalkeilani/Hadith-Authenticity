@@ -32,17 +32,40 @@ function scoreBar(u) {
     <div class="lbl" style="left:${100 * f}%">${pct(f)}</div></div>`;
 }
 
-function chainHtml(chain, bottleneck) {
+function chainHtml(chain, bottleneck, raw) {
+  const rawLine = (i) => (raw ? `<div class="raw ar" dir="rtl" title="name as read in the text">${esc(raw[i] || "—")}</div>` : "");
   const parts = chain.map((n, i) => {
-    if (!n) return `<div class="node unbound"><div class="nm">?</div><div class="meta">unbound link — name not resolved to a narrator</div></div>`;
+    if (!n) return `<div class="node unbound"><div class="nm">?</div>${rawLine(i)}<div class="meta">unbound link — name not resolved to a narrator</div></div>`;
     const bn = n.uid === bottleneck;
     return `<div class="node ${bn ? "bn" : ""}" onclick="location.hash='#/narrator/${n.uid}'">
-      <div class="nm ar" dir="rtl">${esc(n.name)}</div>
+      <div class="nm ar" dir="rtl">${esc(n.name)}</div>${rawLine(i)}
       <div class="meta">${bn ? "<b style='color:var(--low)'>weakest link</b><br>" : ""}
         memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>
         ${n.death ? "d. " + esc(n.death) + " AH" : ""} ${narratorBadges(n)}</div></div>`;
   });
   return `<div class="chain">${parts.join('<span class="arrow">←</span>')}</div>`;
+}
+
+// Track K: canonical chain beside the candidate chain (proposal, not canonical)
+const KIN_LABEL = { "KIN:father": "أبيه (his father)", "KIN:mother": "أمه (his mother)", "KIN:grandfather": "جده (his grandfather)",
+  "KIN:uncle": "عمه (his uncle)", "KIN:brother": "أخيه (his brother)", "KIN:aunt": "خالته (his aunt)" };
+const rawName = (s) => (s ? KIN_LABEL[s] || s : "");
+
+function compareHtml(u) {
+  const c = u.candidate, ck = c.chain_check || {};
+  const nameOf = {};
+  (c.chains || []).forEach((ch, i) => ch.forEach((x, j) => { if (x != null && !(x in nameOf)) nameOf[x] = (c.names[i] || [])[j]; }));
+  const canon = u.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((n) => (n ? rawName(nameOf[n.uid]) || "—" : "—")))}`).join("") || '<p class="muted">No chain bound.</p>';
+  const cand = c.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, c.bottleneck, (c.names[i] || []).map(rawName))}`).join("") || '<p class="muted">No chain extracted.</p>';
+  const flag = [];
+  if ((ck.missing_canon || []).length) flag.push(`<li><span class="badge bad">chain check</span> The text names ${ck.missing_canon.length} narrator(s) that the canonical chain does not carry (missing, or bound to someone else): <span class="ar" dir="rtl">${ck.missing_canon.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
+  if ((ck.unbound_cand || []).length) flag.push(`<li><span class="badge warn">unresolved</span> The candidate could not bind: <span class="ar" dir="rtl">${ck.unbound_cand.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
+  if (!flag.length) flag.push('<li><span class="badge">chain check</span> Every name the text gives is in the canonical chain.</li>');
+  return `<div class="card" style="margin:.6rem 0"><b>Two readings of this isnad.</b> Left: the canonical chain (v61). Right: the candidate chain from Track K
+    (a proposal for Pax to adopt or reject; not canonical). Under each card is the name as the extractor read it in the text.
+    <ul class="explain">${flag.join("")}<li>Candidate chain score (same scoring code as v61): <b>${pct(c.fused)}</b> vs canonical <b>${pct(u.fused)}</b>.
+    A complete chain has more hops than a cut one, so a lower score can mean a more complete chain.</li></ul></div>
+    <div class="two"><div><h4>Canonical chain (v61) · ${pct(u.fused)}</h4>${canon}</div><div><h4>Candidate chain (proposal) · ${pct(c.fused)}</h4>${cand}</div></div>`;
 }
 
 // ---------------------------------------------------------------- views
@@ -101,7 +124,7 @@ async function viewHadith(book, n) {
       </ul></div>
       <div><h3>Text ${u.section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(u.section)}</span>` : ""}</h3>
       <div class="text ar" dir="rtl">${esc(u.body || "(text not available for this unit)")}</div></div></div>
-      <h3>Isnad</h3>${chains || '<p class="muted">No chain bound.</p>'}`;
+      <h3>Isnad</h3>${u.candidate ? compareHtml(u) : (chains || '<p class="muted">No chain bound.</p>')}`;
   }
   $app.innerHTML = `<h2>Look up a hadith</h2>${form}${body}`;
   const go = (d) => {

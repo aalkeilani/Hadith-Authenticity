@@ -67,6 +67,15 @@ async function texts(book) {
   if (!D.texts[book]) D.texts[book] = await getJSON(`texts_${book}.json`);
   return D.texts[book];
 }
+async function candidate(book, pos, num) {
+  // Track K candidate chain: Bukhari only, attached to the first position of a printed number
+  if (book !== "bukhari") return null;
+  if (D.cand === undefined) { try { D.cand = await getJSON("cand_bukhari.json"); } catch (e) { D.cand = null; } }
+  const k = toAscii(num);
+  if (!D.cand || !D.cand[k] || (D.byNum[book][k] || [])[0] !== pos) return null;
+  const [chains, names, fused, bottleneck, check] = D.cand[k];
+  return { chains, names, fused, bottleneck, check };
+}
 async function verdicts(uid) { if (!D.verdicts) D.verdicts = await getJSON("verdicts.json"); return D.verdicts[uid] || []; }
 function inverted() {
   if (D.inv) return D.inv;
@@ -100,14 +109,34 @@ function scoreBar(u) {
   const band = u.s05 != null ? `<div class="band" style="left:${100 * u.s05}%;width:${100 * (u.s95 - u.s05)}%" title="90% Monte-Carlo interval"></div>` : "";
   return `<div class="scorebar">${band}<div class="pin" style="left:calc(${100 * u.fused}% - 2px)"></div><div class="lbl" style="left:${100 * u.fused}%">${pct(u.fused)}</div></div>`;
 }
-function chainHtml(chain, bn) {
-  return `<div class="chain">${chain.map((x) => {
-    if (x == null) return '<div class="node unbound"><div class="nm">?</div><div class="meta">unbound link: name not resolved to a narrator</div></div>';
+function chainHtml(chain, bn, raw) {
+  const rawLine = (i) => (raw ? `<div class="raw ar" dir="rtl" title="name as read in the text">${esc(raw[i] || "—")}</div>` : "");
+  return `<div class="chain">${chain.map((x, i) => {
+    if (x == null) return `<div class="node unbound"><div class="nm">?</div>${rawLine(i)}<div class="meta">unbound link: name not resolved to a narrator</div></div>`;
     const n = narrator(x), isBn = x === bn;
     return `<a class="node ${isBn ? "bn" : ""}" href="#narrator-${x}" style="text-decoration:none;color:inherit">
-      <div class="nm ar" dir="rtl">${esc(n.name)}</div>
+      <div class="nm ar" dir="rtl">${esc(n.name)}</div>${rawLine(i)}
       <div class="meta">${isBn ? "<b style='color:var(--low)'>weakest link</b><br>" : ""}memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>${n.death ? "d. " + esc(n.death) + " AH " : ""}${badges(n)}</div></a>`;
   }).join('<span class="arrow">←</span>')}</div>`;
+}
+// Track K: canonical chain beside the candidate chain (proposal, not canonical)
+const KIN_LABEL = { "KIN:father": "أبيه (his father)", "KIN:mother": "أمه (his mother)", "KIN:grandfather": "جده (his grandfather)",
+  "KIN:uncle": "عمه (his uncle)", "KIN:brother": "أخيه (his brother)", "KIN:aunt": "خالته (his aunt)" };
+const rawName = (s) => (s ? KIN_LABEL[s] || s : "");
+function compareHtml(u, c) {
+  const ck = c.check || {}, nameOf = {};
+  c.chains.forEach((ch, i) => ch.forEach((x, j) => { if (x != null && !(x in nameOf)) nameOf[x] = (c.names[i] || [])[j]; }));
+  const canon = u.chains.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((x) => (x != null ? rawName(nameOf[x]) || "—" : "—")))}`).join("") || '<p class="muted">No chain bound.</p>';
+  const cand = c.chains.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, c.bottleneck, (c.names[i] || []).map(rawName))}`).join("") || '<p class="muted">No chain extracted.</p>';
+  const flag = [];
+  if ((ck.missing_canon || []).length) flag.push(`<li><span class="badge bad">chain check</span> The text names ${ck.missing_canon.length} narrator(s) that the canonical chain does not carry (missing, or bound to someone else): <span class="ar" dir="rtl">${ck.missing_canon.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
+  if ((ck.unbound_cand || []).length) flag.push(`<li><span class="badge warn">unresolved</span> The candidate could not bind: <span class="ar" dir="rtl">${ck.unbound_cand.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
+  if (!flag.length) flag.push('<li><span class="badge">chain check</span> Every name the text gives is in the canonical chain.</li>');
+  return `<div class="card" style="margin:.6rem 0"><b>Two readings of this isnad.</b> Left: the canonical chain (v61). Right: the candidate chain from Track K
+    (a proposal for Pax to adopt or reject; not canonical). Under each card is the name as the extractor read it in the text.
+    <ul class="explain">${flag.join("")}<li>Candidate chain score (same scoring code as v61): <b>${pct(c.fused)}</b> vs canonical <b>${pct(u.fused)}</b>.
+    A complete chain has more hops than a cut one, so a lower score can mean a more complete chain.</li></ul></div>
+    <div class="two"><div><h4>Canonical chain (v61) · ${pct(u.fused)}</h4>${canon}</div><div><h4>Candidate chain (proposal) · ${pct(c.fused)}</h4>${cand}</div></div>`;
 }
 const bookOptions = (sel, all) => (all ? `<option value="">${all}</option>` : "") + D.books.map((b) => `<option value="${b.book}" ${b.book === sel ? "selected" : ""}>${esc(b.name_en)}</option>`).join("");
 
@@ -142,6 +171,7 @@ async function viewHadith(book, key) {
     <button id="go">Show</button><button class="ghost" id="prev">‹ prev</button><button class="ghost" id="next">next ›</button></div>`;
   if (!u) { $app.innerHTML = `<h2>Look up a hadith</h2>${form}<p class="muted">No unit numbered ${esc(key)} in ${esc(bookName(book))}. Numbering follows the printed edition; some numbers are absent.</p>`; bindHadith(book, null); return; }
   const [section, body] = (await texts(book))[pos] || ["", ""];
+  const cand = await candidate(book, pos, u.num);
   const bn = u.bottleneck != null ? narrator(u.bottleneck) : null;
   const dup = matches.length > 1 ? `<div class="card" style="margin:.8rem 0"><b>${matches.length} units carry the printed number ${esc(u.num)}</b> in this edition (numbering restarts per chapter). Showing position ${pos + 1}. Others: ${matches.map((m) => `<a href="#hadith-${slug(book)}-p${m}">#${m + 1}</a>`).join(" · ")}</div>` : "";
   $app.innerHTML = `<h2>Look up a hadith</h2>${form}
@@ -158,7 +188,7 @@ async function viewHadith(book, key) {
     </ul></div>
     <div><h3>Text ${section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(section)}</span>` : ""}</h3>
      <div class="text ar" dir="rtl">${esc(body || "(text not available for this unit)")}</div></div></div>
-   <h3>Isnad</h3>${u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to Companion (left)</div>${chainHtml(c, u.bottleneck)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
+   <h3>Isnad</h3>${cand ? compareHtml(u, cand) : u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to Companion (left)</div>${chainHtml(c, u.bottleneck)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
   bindHadith(book, u);
 }
 function bindHadith(book, u) {

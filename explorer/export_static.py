@@ -82,6 +82,16 @@ def main():
         flat += [s, t, provs.index(p)]
     sizes["edges.json"] = dump("edges.json", {"provs": provs, "flat": flat})
 
+    # cand_bukhari.json: {num: [chains, names, fused, bottleneck, chain_check]}
+    # Track K candidate chains (proposal, not canonical); loaded on demand.
+    try:
+        cand = {r[0]: [json.loads(r[1]), json.loads(r[2]), r4(r[3]), r[4], json.loads(r[5])] for r in con.execute(
+            "SELECT num_ascii, chains, names, fused, bottleneck, chain_check FROM candidate WHERE book='bukhari'")}
+    except sqlite3.OperationalError:
+        cand = {}
+    if cand:
+        sizes["cand_bukhari.json"] = dump("cand_bukhari.json", cand)
+
     con.close()
     total = sum(sizes.values())
     for k, v in sorted(sizes.items()):
