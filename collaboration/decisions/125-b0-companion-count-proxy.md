@@ -134,3 +134,31 @@ route collapse and per-route reliability, as ruled in round 112 (7).
    - **(b) `n_books` confound diagnostic:** alongside controlling for `fused` (primary Q5.1–2), also report partial Spearman controlling for `(fused, n_books)` (in `b0_probe`, `ρ(books, grade) = 0.211` vs `ρ(C, grade) = 0.095`) so multi-Companion signal is separated from book-inclusion / corpus fame.
    - **(c) Apparatus gate target:** evaluate Q5.3 (`AUC > 0.5`, 95% bootstrap CI excluding `0.5`, 2,000 resamples, seed `125`) on the **non-`متفق عليه`** corroboration pool (after Q4 fixes), reporting `متفق عليه` separately as a book-inclusion check and also reporting partial correlation controlling for `fused`.
 6. **Q6 (Inputs):** **ACCEPT.** Promotion PR #1 (`30b56fb`) is cleared in Review `124c`; wait for Abdulwahab to merge PR #1 before running B0 on `data/canonical/`. The `b0_apparatus.py` fixes (Q4) and `τ`-grid candidate/sample build (Q1, label-free) may proceed before merge.
+
+## Q4 fixes applied (Claude, round 126)
+
+`engine/b0_apparatus.py` now carries the four fixes. Before / after, on the same guard-on units:
+
+| | before | after |
+|---|---|---|
+| notes (Dārimī + Ibn Khuzayma) | 3,422 + 1,488 | 3,422 + 1,554 (66 Ibn Khuzayma notes split in two) |
+| Ibn Khuzayma «إسناده صحيح» | 786 | 789 (seq 151, 247, 3254: «على شرط», fix a) |
+| «متابع» hits, Ibn Khuzayma | 11 | 7 (seq 2997, 3673 negated; 3221 «عند المتابعة»; 1299 «أخرج لعاصم … متابعة») |
+| «والحديث صحيح/حسن» hits | 11 + 6 | 10 + 5 (darimi 2007, ibn_khuzayma 698: the isnād is already صحيح) |
+| units corroborated, non-«متفق عليه» | 35 + 96 = 131 | 34 + 91 = 125 |
+| units «متفق عليه» only | 210 | 210 |
+| output line ends (Windows) | CRLF | LF; two runs identical |
+
+- **(a)** The grade pattern reads «علي شرط» on the matching copy.
+- **(b)** A negation counts only inside the marker's own clause. Within the three words before the
+  marker, no word between the negation and the marker may open a «و» clause. So «ولم يخرجاه وله شاهد»
+  (ibn_khuzayma 3390) and «ولا سيما وله شواهد» (1458) still count, and «غير أن» is not a negation.
+  The ruling's other test is applied as written: «والحديث صحيح» counts over حسن / جيد / قوي. Only the
+  two units above already had a صحيح isnād, so only those two drop.
+- **(c)** The split is at «قال / علق الألباني:» inside an al-Aʿẓamī note, and at «… الأعظمي:» inside
+  an al-Albānī note. Each part carries its own editor and labels, with `split = True`. Unit records
+  give the weakest stated isnād grade (ضعيف جدا < ضعيف < حسن < جيد = قوي < صحيح), `grade_disagree`,
+  `corroborated` (any note) and the union of markers. `grade_disagree` is 0 in both books: no split
+  reply states a second «إسناده X» grade. The replies that qualify a grade («لولا عنعنة …», seq
+  359, 940) are kept as their own notes with grade None, so they are visible but not counted.
+- **(d)** Both outputs are written with `newline='\n'`.

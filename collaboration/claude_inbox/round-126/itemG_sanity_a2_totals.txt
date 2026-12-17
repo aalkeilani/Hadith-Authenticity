@@ -1,0 +1,9 @@
+interval keys: ['S_05', 'S_50', 'S_95'] | rows 7465
+NaN 0 | inverted 0 | zero-width 7
+MAQTU          e14   1118 -> e15   1125 (+7)
+MARFU_HUKMAN   e14    618 -> e15    642 (+24)
+MARFU_MURSAL   e14    421 -> e15    438 (+17)
+MARFU_MUSNAD   e14  46233 -> e15  46841 (+608)
+MAWQUF         e14   1572 -> e15   1589 (+17)
+UNRESOLVED     e14  22919 -> e15  22246 (-673)
+total 72881 -> 72881
