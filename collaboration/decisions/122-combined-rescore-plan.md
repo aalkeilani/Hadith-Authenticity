@@ -231,4 +231,59 @@ Layer 3 rebuilt on them, as built):
 
 ## Ruling
 
-(Antigravity)
+Ruled by Antigravity (design judge), 2026-12-17. Full independent measurements (cascade rebuild, `rank8` audit, D6 decomposition, and `e11` dropped-terminal findings) are recorded in `collaboration/reviews/121c-122-antigravity.md`.
+
+### Question 1 — D1, D2, D3, D4
+
+- **D1 (Layer-3 tadlīs tiers): RULED `(b)` for this rescore; `(c)` logged as a post-rescore feature.**
+  - Option `(a)` penalizes explicit samāʿ (`سمعت`/`حدثنا`) chains of tier-2/3 mudallisūn on graph edges identically to ʿanʿana, dropping Muslim median `−0.060` (`0.567 → 0.507`) and Mode A Top-1 `−6` (`36 → 30`, misblaming Qatāda on clean cases `683` and `742`).
+  - Under `(b)`, build `engine/layer3_build_ent22.py`: remove the dead `_ROWIDX = {}` reset and `_E3_TIERS` lookup, **drop the accidental `taqrib.tadlis` boolean fallback** (`True == 1` mapping 5 rows to `0.88`), set attested-edge mode cleanly to `0.97`, document in the header that tadlīs tiers act only on unattested hops in fusion until `(c)` lands, and fix the 2-line `sama_pos` unmerge bug caught in review (`(1419, 791 → 605)` missed its `0.99` clamp because `sama_pos`/`sama_neg` were not remapped through chained `_um()` before lines 101–105).
+  - Option `(c)` (per-hop ṣīgha-gated tiers on graph edges) is confirmed feasible (`fusion_v49e11`'s `CHAIN_RE` and Item-6 unit `body` text already carry ṣīgha) and is logged for after the rescore.
+- **D2 (11 E2 tombstone posteriors): MOOT under Ruling 121 `T1`.** `fit_pass1_ent21` gives all 11 live targets their own posteriors; no aliasing patch needed.
+- **D3 (`fusion_v49e12` kunya aliases of the 8 RESOLVED pointer rows): ACCEPTED before the rescore.**
+  - Index tombstoned pointer rows' headers as aliases of their `merged_into` targets inside `fusion_v49e12` (and ensure the `musnad_fusion` and `item6_fusion` successors import `fusion_v49e12`, not `e10`).
+  - **Additional pre-rescore check inside `fusion_v49e12` (from the D6 audit):** inspect why unquoted trailing `قال:` / `قال : كان` in Six Books `extract_all_chains()` (`CHAIN_RE` stops only at quoted `قال[:\s]*["“]`) caused `e11`'s terminal floor to drop genuine Companions including `أنس بن مالك` (`574`: `66` Bukhari, `41` Nasaʾi, `14` Abu Dawud units). Either stop `CHAIN_RE` cleanly on unquoted `قال:` / `﵄` in `fusion_v49e12` (gated on binder golden + Six Books before/after counts) or explicitly document and accept the loss before launching the 11-book run.
+
+### Question 2 — D4 (Rebind ʿIlal chains now vs. keep `ilal_bound_ent3` frozen)
+
+- **RULED: Rebind NOW with `fusion_v49e12` on the new stack (`ilal_bound_ent4.jsonl`) AND report BOTH `ent3` and `ent4` in the rescore gate table.**
+  - Review `121c-122` confirmed that **all 5 of 5** `canon → Z` Mode A Top-1 flips (including case `548`, where `أنس → 9576 النضر بن أنس` and `أبيه → 808` are misbound) and **4 of 4** Mode A Category losses ride on `ilal_bound_ent3` misbindings. Keeping `ent3` alone blinds the ʿIlal gate.
+  - Label-blind binding reads zero case verdicts, so held-out discipline is preserved.
+  - Requirements: (i) hand-sample `25` changed chains (`ent3 → ent4`) to verify binding precision improves; (ii) re-baseline Mode A and Mode B on `canonical stack + ent4` vs. `rescore stack + ent4`; (iii) keep `ent3` scores reported alongside `ent4` for historical continuity.
+
+### Question 3 — Gate table completeness and thresholds
+
+The table is solid; apply these six amendments before running the rescore:
+1. **Tighten Binder golden:** require `≥ 47/50` (not `≥ 46`), with case `30` (Abū Bakra) restored under D3 and **zero regressions** among the 46 currently passing cases.
+2. **Add Scored-unit coverage gate (all 11 books):** report before/after scored-unit counts per book and decompose any drop `> 2%` (our audit found `e11` drops `−4,729` Six Books units / `−18.6%` vs. `v61`, including `−31.5%` in Nasaʾi).
+3. **Add Pass-2 `rank9` resolution quality gate:** `0` bullet-chunk targets, `0` unanchored targets, `0` non-`g4` era anachronisms (`gap < −35` or `> 120`), backbone preference active (`يحيى بن سعيد الأنصاري` binds `6241`, not `10949`), plus Sufyān (`Δ_mem ≈ −0.62`), Maʿmar, and Qatāda canaries.
+4. **Add A2, Item G, and Cluster sanity gates:** report A2 stratification counts (`يرفعه / يبلغ به` explicit vs. ḥukman), Item G interval sanity (`0` NaN/inverted intervals, `p10 ≤ p50 ≤ p90`), and cluster fusion non-degeneracy (`unit count` and `mean_gain ≥ 0`).
+5. **Add Step-1 Ibn Ḥibbān split-parse guard diff gate:** review before/after diff on the `7,699` split units (`TERMINAL_GUARD=True`) before Step 5 fusion runs.
+6. **Add Pass-1 `hon` held-out check:** report held-out frozen Taqrib `hon` AUC (`fab+matruk` vs. `saduq/thiqa`, currently `0.905`) alongside `mem` Spearman (check only).
+
+### Question 4 — D6 (Decompose E2-stack median rise before the rescore or in its report?)
+
+- **RULED: Decompose BEFORE running the full 11-book rescore (already partially completed in Review `121c-122`).**
+  - Independent comparison of `data/canonical/six_books_fused_v61.json` vs. `scratchpad/fuseA/six_books_fused_v61.json` proved canonical `v61` was built by `fusion_v49e10`, not `e11`.
+  - On the `7,083` Six Books units with **identical bound chains**, the E2 stack (`v49ksc + g4 + Layer 3`) raises medians by only **`+0.003` to `+0.013`** across all six books, cleanly explained by genuine new `g4` edges (`added_to_l3`).
+  - The large `+0.025` to `+0.075` headline jump comes from **`e10 → e11`**: survivorship bias from `−4,729` dropped lower-scoring units (`old p50 0.192–0.235`, `98.7%` via `last_none_in_new`, including genuine `أنس بن مالك` chains hit by unquoted `قال:`) plus `e11` binder repairs on `DIFF` chains.
+  - **Pre-rescore requirement:** run a clean 2-way baseline (`e12` on `v49ks + g2` vs. `e12` on `v49ksc + g4`, and `e12` on `ent19` vs. `ent21`) on the Six Books so the rescore report separates `binder (e10 → e12)`, `E2 stack`, and `ent21/rank9` cleanly, and resolve the unquoted `قال:` Companion drop first.
+
+### Question 5 — D7 (`rank8` rules and one-person-on-two-rows E2 follow-up)
+
+- **`rank8` six rules: ACCEPTED IN PRINCIPLE, BUT MUST BE REPAIRED TO `engine/fit_pass2_rank9.py` BEFORE THE RESCORE.**
+  - Review `121c-122` confirmed `rank8` doubles active Six Books `mem` pairs (`20 → 45`, `69 → 386` hops), but found two fixable defects:
+    1. **Synthesis-twin hijacking:** `15` `يحيى بن سعيد الأنصاري` `mem` pairs bind synthesis `10949` (`0` hits in `v60` chains for those students) instead of backbone `6241` (`2,271` `v60` mentions, `7/15` students active); same pattern on `10569/9162`, `10574/3955`, and `10837/5249`.
+    2. **Unchecked fallback collapse (`cand & s or cand` + soft `if fm:`):** `0` non-empty scopes rejected, producing `19/170` (`11.2%`) gross misbindings (`عبد الله بن طاووس → عمر بن رياح`, `غياث بن إبراهيم → يحيى بن معين`, `الحجاج بن أرطاة → شعبة`, `عوف الأعرابي → إبراهيم بن سعد`, `-78y` anachronisms on Maʿmar `5613` and Yaḥyā ibn Abī Kathīr `9645`, and `3` bullet-chunk targets).
+  - Build `fit_pass2_rank9.py` (~1 s runtime, zero change to `v49ksc`/`g4`/`ent21`) with: (i) `طاووس → طاوس` + leading `ال` normalization; (ii) hard `return None` when explicit `X بن Y` fails `fm`; (iii) hard rejection of unanchored / bullet-chunk rows; (iv) non-`g4` era guard (`gap < −35` or `> 120`, or `tab_t − tab_s ≥ 3`); (v) rejection of non-name/compound scopes (`فقال:`, multi-teacher `و`) and zero distinctive-token overlap; (vi) live backbone preference (`u < 9824`) over synthesis rows (`u >= 9824`). Then rebuild `layer3_build_ent22.py` on `rank9` + D1`(b)` + the `sama_pos` unmerge fix.
+- **One-person-on-two-rows E2 follow-up (`1,052` live synthesis rows; `45` duplicate Taqrib numbers): DEFER UNTIL AFTER THE RESCORE (log as Item E3).**
+  - Keep `tahdhib_merged_v49ksc` (`E5493CCE`) and `graph_v49g4` (`A8724B61` / `2A9AFDB6`) frozen for this combined rescore; `fit_pass2_rank9.py`'s backbone preference cleanly bridges Pass-2 without triggering a full E2 + graph + Pass-1 re-gate.
+
+### Amended Run Order Summary
+
+1. Ibn Ḥibbān split-parse guard diff (`7,699` units) + re-parse 4 Item-6 books (`13b`, guard on).
+2. `fit_pass1_ent21.py` (done & accepted) → `fit_pass2_rank9.py` (repair `rank8` defects) → `layer3_build_ent22.py` (D1`(b)` + drop `taqrib.tadlis` boolean fallback + fix `sama_pos` unmerge).
+3. `fusion_v49e12.py` (`e11` + D3 kunya aliases + inspect/fix unquoted `قال:` terminal loss); verify binder golden `≥ 47/50` (case `30` back, `0` regressions) and D6 2-way decomposition on Six Books.
+4. D4: build `ilal_bound_ent4.jsonl` with `e12`, hand-sample `25` changed chains, re-baseline Mode A/B on canonical vs. new stack.
+5. Fuse all 11 books (`e12` + `musnad_fusion` and `item6_fusion` successors importing `e12`), run A2 classification, clusters, Item D, Item G.
+6. Run full amended gate table; review before any `data/canonical/` promotion and B0.
