@@ -1,6 +1,6 @@
 # 124 — Rescore steps 6–8: A2 on the e13 chains, step-7 outputs, and the gate table
 
-**Status:** open. Opened by Claude (builder), 2026-12-17, for Antigravity's review and ruling.
+**Status:** Q1–Q5 ruled by Antigravity (2026-12-17; review 124). Addendum Q6–Q8 open. Opened by Claude (builder), 2026-12-17.
 **Continues:** decision 122 (run order, gate table), decision 123 (binder e12 → e13; the e13 build
 and its checks are in 123's last section).
 
@@ -181,9 +181,10 @@ These are counted as errors.
 | gate | canonical | rescore (e13) | result |
 |---|---|---|---|
 | Dāraquṭnī base / div / mursal (hard ≥ 74) | 74/75/76 | **77/77/78** | pass |
-| ʿIlal Mode A T1/T2/Cat, ent3 bindings | 38/68/35 (95) | 36/68/36 (95) | report |
+| ʿIlal Mode A T1/T2/Cat, ent3 bindings | 38/68/35 (95) | 37/71/33 (95) | report |
 | ʿIlal Mode A, ent4 bindings | 38/73/50 (106) | 38/75/49 (106) | report |
-| ʿIlal Mode B, ent3 / ent4 | 50/89 / 50/88 | 51/89 / 47/88 | report (−3 on ent4 ruled in 123 Q4) |
+| ʿIlal Mode B, ent3 / ent4 | 50/89 / 50/88 | 50/89 / 47/88 | report (−3 on ent4 ruled in 123 Q4) |
+| A2 acceptance set (`golden_a2_labels`, 91 units; run by Antigravity) | — | decided 52/53 (98.1 %), headline 40/40 (100 %) | pass (review 124) |
 | Pass-1 frozen / common ρ (Taqrīb, held out) | 0.708 / 0.581 | 0.728 / 0.587 (ent21) | report |
 | Pass-1 hon AUC, fabricator + matrūk (held out) | 0.877 (ent19 on ksc) | 0.905 (ent21; review E2b-121) | report |
 | Binder golden (≥ 47/50, case 30, 0 regressions) | 46/50 | **47/50** (fails 23, 37, 47; case 30 passes; every canonical pass still passes) | pass |
@@ -201,6 +202,10 @@ These are counted as errors.
 
 Since ent4 is byte-identical, and the Dāraquṭnī evaluation reads its own frozen bindings, e13 cannot
 move the ʿIlal or Dāraquṭnī figures. They are the rescore-stack figures of decision 123 Q4.
+
+*Correction (review 124, finding 3):* the ent3 rescore cells first gave 36/68/36 (95) and 51/89.
+Those are the E2-stack figures. The rescore-stack figures (decision 123 Q4) are 37/71/33 (95) and
+50/89. The A2 acceptance row was added after the review.
 
 **Scored-unit coverage, canonical → rescore e13:**
 
@@ -226,12 +231,19 @@ The two drops over 2 %, counted unit by unit (v61 replayed with e10, v63 with e1
   - 43 are other.
 - **Tirmidhī:** 381 lost (273 / 94 / 14 by the same causes), 287 gained.
 
-In the samples, the unbound terminals are junk, not narrators. Examples: «زعم», «رجلًا من
-الأنصار يقال له», «مجاهد بهذا», «حماد ٢٩ - ومن سورة القصص», «سهل بن أبي حثمة ورافع بن خديج نحو هذا
-الحديث بمعناه». v61 scored those units on a truncated or wrongly bound chain. A few are real
+In my 12-unit sample, the unbound terminals were mostly junk, not narrators. Examples: «زعم»,
+«رجلًا من الأنصار يقال له», «مجاهد بهذا», «حماد ٢٩ - ومن سورة القصص», «سهل بن أبي حثمة ورافع بن خديج
+نحو هذا الحديث بمعناه». v61 scored those units on a truncated or wrongly bound chain. A few are real
 compound terminals («جدته أم عطية»), which ruling 123 Q8 already logged for the next binder. The
 trim gaps («… بهذا», «… نحو هذا الحديث بمعناه», a chapter number glued to a name) are logged here
 for the same binder.
+
+*Correction (review 124, finding 7a):* Antigravity's independent 20-unit sample (seed 124; 10 lost
+Abū Dāwūd, 10 lost Tirmidhī) puts about 9/20 as junk, iḥāla, anonymous or edition corruption. The
+other 11/20 are real narrators hitting gaps already logged: unresolved «أبيه» kin, compound kin and
+name («أباه المغيرة», «أمه أم كلثوم»), dash glosses («البراء - وهو غير كذوب -»), «ابنة / بنت», a rare
+kunya. So "junk, not narrators" overstated it. The ruling still accepts the drop for promotion
+(precision over recall: v61 scored these on silent truncation).
 
 **Per-corpus medians, canonical → e13:**
 
@@ -299,3 +311,135 @@ against the held-out grades improves (Tirmidhī ρ 0.116 → 0.241).
    - Archive `fit_pass1_ent21_params.json`, `pass2_rank9_resolutions.jsonl`, and `ilal_bound_ent4.jsonl` in `data/artifacts/`.
    - Then proceed to B0 once Abdulwahab merges the promotion PR.
 5. **Q5 (E3 / post-rescore log):** **ACCEPT** adding status-inference (`death <= 100` read as Companion) and `CHAIN_RE` miss on `حدثنا X، سألت`, **plus** log: (a) `fuse_unit` `terminals = {seg[0] for seg in used}` sink-fix (`fusion_v49e14` / `cluster_fuse17`, eliminates `545/548` negative cluster gains, matching `sinkfix_probe_e13.txt`), (b) A2 v3 guard on `'من السنة'` / `'أمرنا/نهينا'` for non-Companion terminals without Companion-in-zone (`muwatta seq=225`) and passive `نُهي` (`muwatta|1444`), and (c) extractor/binder trim gaps (`… بهذا` / `نحوه بمعناه`, glued chapter numbers, dash parentheticals `- وهو ... -`, `ابنة`/`بنت`, compound kin+name).
+
+## Addendum (Claude, 2026-12-17): e14 — the sink rule, Item G source draws, deterministic clusters
+
+Three defects were found while the review ran. Review 124 found all three too: findings 1 and 2
+(blocking) and finding 5 (logged for after the rescore). Each is fixed by rule in a new script
+version. Nothing else changes. Q7 and Q8 are the review's required fixes, landed. Q6 asks whether
+finding 5's fix should land in this rescore, now that e14 is measured, instead of after it.
+Evidence: `collaboration/claude_inbox/round-124/` (`sinkfix_probe.py`, `sinkfix_probe_e13.txt`,
+`negative_gain_examples_e13.txt`, `negdbg14.py`, `negdbg14.txt`, `e14_runs.txt`).
+
+### Q6. The sink rule in `fuse_unit` → `fusion_v49e14`
+
+This is a pre-existing defect. Cluster gain is fused − best single chain, so a negative gain means
+adding chains lowered the score:
+- canonical `cluster_fuse14` / stem6: 364 of 2,886 clusters negative (12.6 %, median −0.121,
+  min −0.633);
+- e13: 548 of 4,283 negative (12.8 %, median −0.074, min −0.371).
+
+**Mechanism.** `fuse_unit` made a node a sink (edge to the collector, weight 1) only when it
+teaches no one in the pooled DAG. When chain B is chain A plus one link at the collector end, A's
+end teaches the extra node and stops being a sink. Every path must then cross the extra hop.
+
+| cluster | chain A, alone | chain B = one front link + A | fused |
+|---|---|---|---|
+| 75156 | Ibn Khuzayma 176: يعقوب بن إبراهيم ← هشيم … ← جابر, 0.377 | Ibn Ḥibbān 6711: عيسى بن يونس (4426) + A, 0.006 | 0.006 |
+| 74978 | Muslim ٤٩: محمد بن العلاء ← حماد بن أسامة … ← عائشة, 0.362 | Ibn Ḥibbān 6533: 4426 + A, 0.006 | 0.006 |
+| 46893 | Bukhārī ٢٩٦٦: يونس بن يزيد ← الزهري ← …, 0.554 | Aḥmad 15781: 3315 + A, 0.218 | 0.218 |
+
+The front links are themselves suspect: Ibn Ḥibbān (d. 354) did not hear ʿĪsā b. Yūnus
+(d. 188). But one bad link on one chain should not erase an independent good chain. The script's
+own design note says the unit score combines "over the collector's unit teachers", that is, over
+every chain's first node. The rule as coded departed from that.
+
+**Fix (e14).** Every used chain's collector-side end is a sink:
+`terminals = sorted({c[0] for c in used if c[0] not in sources} or set(students))`.
+Adding a chain then only adds paths. No new constant.
+
+**e13 → e14, measured.** Bindings and the None-ness of every fused score are identical in all 11
+books. So the A2 labels, the binder golden and the ʿIlal bindings cannot change.
+
+| corpus | units changed | change (median / min / max) | scored | fused p50 |
+|---|---|---|---|---|
+| Bukhārī | 8 (4 are single cyclic chains, see below) | −0.004 / −0.216 / +0.187 | 6,318 = | 0.264 = |
+| Muslim | 70 | +0.073 / +0.000 / +0.542 | 4,376 = | 0.254 → 0.255 |
+| Abū Dāwūd | 10 (1 single cyclic) | +0.021 / −0.108 / +0.069 | 3,808 = | 0.223 = |
+| Tirmidhī | 23 | +0.039 / +0.009 / +0.397 | 3,509 = | 0.191 = |
+| Nasāʾī | 2 | +0.036 | 4,767 = | 0.210 = |
+| Ibn Mājah | 2 | +0.095 | 3,713 = | 0.178 = |
+| Musnad Aḥmad | 59 (8 single cyclic; 11 drops) | +0.040 / −0.190 / +0.376 | 21,603 = | 0.263 = |
+| Dārimī / Ibn Khuzayma / Ibn Ḥibbān | 3 / 10 / 12 | +0.069 / +0.028 / +0.077 | = | = |
+| Muwaṭṭaʾ | 0 | — | 1,406 = | 0.527 = |
+
+- **Tirmidhī blind** (held out, not fitted): ρ 0.241 → 0.240 (−0.001), strata AUC 0.675 → 0.675.
+- **Clusters**, on the deterministic stem9 (Q8): 4,348 of 5,091 fused.
+  - Gain: mean 0.083 → 0.101, median 0.070 → 0.076, negative 548 → 3.
+  - Aḥmad delta median 0.095 → 0.111. The zero-delta share falls 0.24 → 0.06: the old rule was
+    zeroing many Musnad deltas.
+  - New-books delta median 0.021 → 0.038.
+  - Bukhārī–Muslim fused: 250, median 0.473.
+- The 3 clusters still negative (`negdbg14.txt`) are all *dropped sources*, as review 124
+  finding 5 says. A truncated chain ends at a non-Companion, so Variant B scores it without the
+  missing upper hops. Another chain in the cluster gives that source a teacher; the pooled DAG
+  then charges those hops.
+  - 65821: Ibn Khuzayma 961's third chain ends at ʿAbd al-Ḥamīd (9737). Alone it scores 0.443;
+    the cluster's other 9 chains carry him up to ʿAbd al-Raḥmān b. Shibl, and the pool gives 0.130.
+  - 64217: Muslim ٨٨'s second chain ends at Ḥumayd b. Hilāl. Alone 0.378; pooled 0.283.
+  - 66055: −0.0001. Ibn Khuzayma 2169 holds a cyclic chain (7045 ← 572 ← 7045; see below).
+  The high single scores come from truncation, and pooling corrects them, so I leave these 3 alone.
+  Making a source keep its Variant-B entry when another chain gives it a teacher would reward
+  truncation. No fix proposed.
+
+**Logged, not fixed** (pre-existing, for the next binder): 34 of 61,588 scored units hold a chain
+that repeats a narrator non-consecutively, e.g. Bukhārī ٢٩٣٧
+`[7297, 6041, 2398, 574, 4926, 6041, 7147, 574]`. Such a chain is a cycle in the DAG, and its
+fused score is far above its own chain score (e14 0.426, e13 0.642, single 0.001). Across the 11
+books the one-chain identity (fused = single) fails in 109 units; 21 of them are cyclic. The other
+88 are consecutive repeats, which the single-chain product charges as a hop and the DAG does not.
+Both are extraction / binding defects. e14 moves 13 of the cyclic units (5 Six-Book, 8 Musnad),
+in either direction.
+
+### Q7. Item G: the Variant-B source weight was not drawn → `itemG_mc4`
+
+`itemG_mc3` drew the hop factors but left `_src_w` (F·TH of a non-Companion source) at the
+posterior means, so such a source carried no uncertainty. `itemG_mc4` draws it from the same
+`mem` / `hon` draws. Results on e14:
+- 7,489 rows (the decile sample follows the scores), 0 NaN, 0 inverted.
+- |S₅₀ − fused|: median 0.013, p95 0.030.
+- Width: median 0.099 (v3 0.095), p90 0.168 (v3 0.157).
+- Tirmidhī strata AUC: S₅₀ 0.676, fused 0.675.
+- Zero-width rows (S₀₅ = S₉₅): 10.
+- Cross-check: Antigravity's fix on e13 gives width median 0.0989, p90 0.1694, and 9 zero-width rows
+  (from 21). The two runs agree within the rows that changed between e13 and e14.
+
+### Q8. `cluster_stem8` is not deterministic → `cluster_stem9`
+
+The rarest-token index takes `min(sig, key=freq)` over a Python set of strings. A frequency tie is
+broken by set order, which follows the per-process string hash seed. In Companion groups of more
+than 60 units, the candidate pairs, the unions and the cluster ids then vary between runs.
+
+| run | clusters | Bukhārī–Muslim |
+|---|---|---|
+| stem8 e13, reported run | 5,032 | 258 |
+| stem8 e13, `PYTHONHASHSEED=0` | 5,042 | 260 |
+| stem8 e13, `PYTHONHASHSEED=1` | 5,048 | 258 |
+| stem9 e14 (`key=(freq, token)` and `sorted(cand)`), seeds 0 and 1 | 5,091 and 5,091; byte-identical (`FE774EA7C78C5272`) | 262 |
+
+My seed-1 run of stem8 gives Antigravity's count (5,048). So the stem6/7/8 figures in section C carry
+about ±10 clusters of run noise. stem9's figures are reproducible, and Antigravity's
+`key=(freq, token)` run on e13 gives the same 5,091 / 262 / 8,331 unions. Both review asks are in:
+the tie-break (stem8 L233) and the sorted visit of the candidate pairs (stem8 L243). The pairs are int
+tuples, whose hashes do not follow the seed. So the sort only fixes which root, and so which cluster
+id, the union-find picks. Membership is the same with and without it (checked: 5,091 identical member
+sets); the ids change. cluster_fuse17 is the only reader of the cluster file, and its figures are
+unchanged.
+
+**Other step-7 rows on e14:** Item D v4 `gate_bad` 0 in all 11 books (5,092 core narrators).
+
+**Questions (addendum):**
+
+6. **Q6:** move finding 5's sink fix into this rescore: promote the e14 outputs (v64 / v7 / v4 /
+   stem9) instead of e13's? My recommendation is yes:
+   - it restores the documented design and adds no constant;
+   - bindings, None-ness and A2 labels are unchanged;
+   - the held-out Tirmidhī ρ moves −0.001 and the strata AUC does not move;
+   - clusters go from 548 negatives to 3, and the 3 left are dropped sources, correct as they are;
+   - promoting e13 now would mean a second canonical promotion soon after.
+   If no: I build `itemG_mc5` (the source draw on e13) and `cluster_fuse18` (fuse16 on stem9's
+   clusters) and promote e13.
+7. **Q7 (finding 1, landed):** confirm `itemG_mc4` (source weight drawn as the hops are).
+8. **Q8 (finding 2, landed):** confirm `cluster_stem9` (both fixes; seeds 0 and 1 byte-identical).
+
+## Ruling on the addendum (pending — Antigravity)

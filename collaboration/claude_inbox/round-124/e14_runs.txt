@@ -1,0 +1,84 @@
+# e14 runs (decision 124 addendum). Rescore stack: ksc E5493CCE, g4 2A9AFDB6, ent21 60DD9394, rank9 0B4787F2, ent22 F417BD28.
+
+## Six Books fusion_v49e14 (per book)
+bukhari    units   7320 | multi   125 | scored   6318 | fused p50 0.264 | 314.5s | d12 {'dropped_short': 246, 'joined_by_name': 39, 'head_unjoined': 17, 'shares_terminal': 15} | e13 {'all_qala_cut': 0, 'gap_cap_break': 76}
+muslim     units   5752 | multi   874 | scored   4376 | fused p50 0.255 | 294.2s | d12 {'joined_by_name': 345, 'dropped_short': 586, 'head_unjoined': 503, 'shares_terminal': 128, 'joined_by_marker': 305, 'marker_tail_one_name': 182} | e13 {'all_qala_cut': 265, 'gap_cap_break': 114, 'marker_rejected': 2}
+abudawud   units   5206 | multi   206 | scored   3808 | fused p50 0.223 | 240.2s | d12 {'dropped_short': 267, 'head_unjoined': 138, 'joined_by_name': 68, 'joined_by_marker': 38, 'shares_terminal': 13} | e13 {'all_qala_cut': 0, 'gap_cap_break': 77}
+tirmidhi   units   4249 | multi   155 | scored   3509 | fused p50 0.191 | 202.1s | d12 {'joined_by_name': 56, 'dropped_short': 119, 'head_unjoined': 10, 'shares_terminal': 3} | e13 {'all_qala_cut': 0, 'gap_cap_break': 85}
+nasai      units   5718 | multi   298 | scored   4767 | fused p50 0.210 | 298.6s | d12 {'dropped_short': 116, 'head_unjoined': 10, 'joined_by_name': 12, 'shares_terminal': 7} | e13 {'all_qala_cut': 0, 'gap_cap_break': 41}
+ibnmajah   units   4324 | multi   135 | scored   3713 | fused p50 0.178 | 220.3s | d12 {'dropped_short': 107, 'head_unjoined': 93, 'joined_by_name': 41, 'joined_by_marker': 55, 'shares_terminal': 20, 'marker_tail_one_name': 1} | e13 {'all_qala_cut': 0, 'gap_cap_break': 35}
+
+## v63 -> v64
+bukhari   units 6947 | chains same True | None same True | changed 8 (single-chain 4) | median -0.004 | min -0.216 | max +0.187 | p50 0.2637 -> 0.2636
+muslim    units 5540 | chains same True | None same True | changed 70 (single-chain 0) | median +0.073 | min +0.000 | max +0.542 | p50 0.2541 -> 0.2550
+abudawud  units 5035 | chains same True | None same True | changed 10 (single-chain 1) | median +0.021 | min -0.108 | max +0.069 | p50 0.2230 -> 0.2230
+tirmidhi  units 4113 | chains same True | None same True | changed 23 (single-chain 0) | median +0.039 | min +0.009 | max +0.397 | p50 0.1908 -> 0.1908
+nasai     units 5608 | chains same True | None same True | changed 2 (single-chain 0) | median +0.036 | min +0.028 | max +0.044 | p50 0.2102 -> 0.2102
+ibnmajah  units 4296 | chains same True | None same True | changed 2 (single-chain 0) | median +0.095 | min +0.075 | max +0.114 | p50 0.1775 -> 0.1775
+total changed 115
+one-chain identity breaks by cause (e14 outputs): {'consecutive repeat': 88, 'cyclic': 21} 109
+musnad changed 59 | single-chain 8 | single cyclic 8 | drops 11
+
+## Musnad musnad_fusion10 / Item-6 item6_fusion4 summaries
+{"book": "ahmad", "units": 27028, "multi_chain_units": 836, "scored_units": 21603, "fused_p10": 0.10614536767951106, "fused_p50": 0.26322125929784157, "fused_p90": 0.45936249347561126, "strata": {"ziyadat_abd_allah": 7, "musnad_via_abdullah": 26883}, "section_clamps": 165, "seconds": 765.0}
+{"book": "muwatta", "units": 1893, "multi_chain_units": 36, "scored_units": 1406, "balagha_units": 190, "sludge_units": 1, "fused_p10": 0.2664691504799308, "fused_p50": 0.526521621699766, "fused_p90": 0.6646094238028549, "median_gain": 0.0, "seconds": 78.2}
+{"book": "darimi", "units": 3565, "multi_chain_units": 200, "scored_units": 3201, "balagha_units": 0, "sludge_units": 0, "fused_p10": 0.09516812312673295, "fused_p50": 0.24808969710398876, "fused_p90": 0.43977813412012257, "median_gain": 0.0, "seconds": 140.4}
+{"book": "ibn_khuzayma", "units": 4559, "multi_chain_units": 815, "scored_units": 2503, "balagha_units": 0, "sludge_units": 1, "fused_p10": 0.07876247917657901, "fused_p50": 0.21307209279465356, "fused_p90": 0.43706047026399375, "median_gain": 2.7755575615628914e-17, "seconds": 175.9}
+{"book": "ibn_hibban", "units": 7699, "multi_chain_units": 437, "scored_units": 6384, "balagha_units": 0, "sludge_units": 4, "fused_p10": 0.03496436183031855, "fused_p50": 0.11405429338964151, "fused_p90": 0.24911362927184333, "median_gain": 0.0, "seconds": 296.1}
+WROTE item6_books_fused_v4.json
+
+## Tirmidhi blind (tirmidhi_validate_v62) on v64
+{'fused_file': 'C:\\Users\\aalke\\AppData\\Local\\Temp\\claude\\s\\276866716673\\scratchpad\\fuseR15\\six_books_fused_v64.json', 'n': 2218, 'rho_fused': 0.2403025643401294, 'rho_single': 0.24054125638929702, 'rho_fused_triple4': 0.24355963591500454, 'auc_strata_fused': 0.675}
+
+## cluster_stem8 (e13) under two hash seeds, cluster_stem9 (e14; tie-break + sorted(cand)) under two hash seeds
+[sd8a]
+new unions: 8267
+clusters total 5042 | gaining ahmad 2484 | ahmad-only 1247 | ahmad units clustered 6510
+B&M (muttafaq) clusters: 260
+[sd8b]
+new unions: 8276
+clusters total 5048 | gaining ahmad 2493 | ahmad-only 1245 | ahmad units clustered 6514
+B&M (muttafaq) clusters: 258
+[sd9a]
+new unions: 8331
+clusters total 5091 | gaining ahmad 2484 | ahmad-only 1274 | ahmad units clustered 6566
+B&M (muttafaq) clusters: 262
+[sd9b]
+new unions: 8331
+clusters total 5091 | gaining ahmad 2484 | ahmad-only 1274 | ahmad units clustered 6566
+B&M (muttafaq) clusters: 262
+sd9a / sd9b eleven_books_clusters_stem9.json sha256: FE774EA7C78C5272 / FE774EA7C78C5272; member sets identical to the run without sorted(cand) (5,091)
+
+## cluster_fuse17 on stem9
+clusters fused: 4348 of 5091
+gate: gain = fused - best_single: n 4330 | mean 0.1008 | median 0.0755 | negative 3
+clusters with an Ahmad delta: 2117 | median delta 0.111 | mean 0.141 | zero-delta share 0.06 | delta>=0.05 share 0.76
+clusters with a new-books delta: 731 | median delta 0.038 | mean 0.069 | zero-delta share 0.16 | delta>=0.05 share 0.44
+muttafaq clusters: 250 | fused median 0.473
+
+## itemD_build4
+core narrators: 5092
+six bukhari units 6318 gate_bad 0 hops {1: 886, 0: 5269, 4: 12, 2: 134, 3: 17}
+six muslim units 4376 gate_bad 0 hops {3: 36, 0: 3052, 1: 1140, 2: 140, 4: 5, 5: 3}
+six abudawud units 3808 gate_bad 0 hops {0: 3041, 1: 693, 2: 57, 3: 13, 4: 2, 5: 2}
+six tirmidhi units 3509 gate_bad 0 hops {0: 3042, 1: 423, 3: 9, 2: 33, 4: 2}
+six nasai units 4767 gate_bad 0 hops {0: 4164, 1: 524, 2: 62, 3: 14, 4: 3}
+six ibnmajah units 3713 gate_bad 0 hops {2: 96, 0: 2705, 1: 880, 3: 26, 4: 5, 5: 1}
+ahmad ahmad units 21603 gate_bad 0 hops {0: 17896, 1: 3224, 3: 52, 2: 404, 4: 24, 5: 3}
+item6 muwatta units 1406 gate_bad 0 hops {0: 1405, 1: 1}
+item6 darimi units 3201 gate_bad 0 hops {0: 2623, 1: 454, 2: 92, 3: 24, 4: 8}
+item6 ibn_khuzayma units 2503 gate_bad 0 hops {0: 2206, 1: 263, 2: 27, 3: 7}
+item6 ibn_hibban units 6384 gate_bad 0 hops {1: 2042, 0: 3582, 2: 657, 5: 4, 3: 85, 4: 14}
+DONE
+
+## itemG_mc4 + itemG_calibrate4
+interval rows: 7489
+|S50 - fused|: median 0.013 p95 0.0299
+interval width: median 0.099 p90 0.168
+tirmidhi AUC fused: 0.675 | S_50: 0.676 (strong n=1512, weak n=332)
+weak units with S_95 below strong S_05 median: 125 / 332
+width by hops 0: median 0.104 n= 6154
+width by hops 1: median 0.078 n= 1137
+width by hops 2: median 0.055 n= 167
+width by hops 3: median 0.031 n= 31
+DONE

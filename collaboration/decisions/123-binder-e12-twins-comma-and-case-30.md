@@ -655,3 +655,11 @@ rescore ʿIlal and Dāraquṭnī gate figures (Q4 table above) carry over unchan
   «سمع أبا سعيد الخدري», «سمعت أنسا», «سمعت هشاما», «سمعت خلاسا»): 10 of 10 sampled are
   right. Losses (97) are page-gap bodies that e12 hopped across (5 of 6 sampled), and one wrong
   e12 binding (أبو رهم السمعي → عبيد بن أبي عبيد) that is now left unbound.
+- *Correction (review 124, finding 7b):* the Musnad row compares e13 with an e12 scratch run made
+  before D13 (20,892 scored, p50 0.281), not with the final e12 (21,573, p50 0.282; the table above).
+  So its +808 / −97, and the gain sample, mix D13's changes with e13's.
+  - Against the final e12, e13 scores 21,573 → 21,603: 81 gained, 51 lost, 141 with changed
+    chains.
+  - Identical chains: 14,783 units with all-Companion terminals (max |Δ| 0.000) and 6,598 others
+    (median Δ −0.053).
+  - The e13 figures themselves are unchanged.

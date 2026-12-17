@@ -21,6 +21,15 @@ the reviewer regenerates them as below.
 | `stem8.log`, `fuse16.log` | cluster build and cluster fusion on e13 |
 | `itemD.log`, `itemD_stats_v3.json` | Item D on e13 |
 | `itemG_calibrate3.log` | Item G interval calibration on e13 |
+| `negdbg.py`, `negative_gain_examples_e13.txt` | the worst negative-gain clusters on e13, chain by chain (addendum Q6) |
+| `negdbg14.py`, `negdbg14.txt` | the 3 clusters still negative on e14, chain by chain, with each chain left out (all dropped sources) |
+| `sinkfix_probe.py`, `sinkfix_probe_e13.txt` | the sink rule measured on e13's units and clusters before e14 was built |
+| `mk_e14.py`, `mk_succ_e14.py`, `mc4patch.py`, `stem9patch.py` | build e14 and its successors, the Item G source-draw fix and the stem9 tie-break (the `sorted(cand)` line of review 124 finding 2 was added to `engine/cluster_stem9.py` directly, after `stem9patch.py`) |
+| `e14_runs.txt` | all e14 run logs, e13 → e14 diffs, hash-seed runs of stem8 / stem9, Item D / G v4 |
+
+e14 (addendum, if Q6–Q8 are accepted) runs the same way, with `fusion_v49e14.py`,
+`musnad_fusion10.py`, `item6_fusion4.py`, `cluster_stem9.py`, `cluster_fuse17.py`,
+`itemD_build4.py`, `itemG_mc4.py` and `itemG_calibrate4.py` (outputs v64 / v7 / v4 / stem9 / v4).
 
 ## Reproduce (scratch directory, never `data/canonical/`)
 
@@ -46,3 +55,8 @@ Script hashes (sha256, first 12): e13 `2725EED12763`, musnad_fusion9 `8FEB85EEDC
 item6_fusion3 `5A8B09FD31CB`, a2_run2 `9CEE61CC73A3`, a2_classify2 `2E013FB7C58F` (header text updated after the runs; code as run `0434257F739E`),
 cluster_stem8 `87770A569DD0`, cluster_fuse16 `2685CC63321D`, itemD_build3 `564AAB75FFB5`,
 itemG_mc3 `016A76ACBCAF`, itemG_calibrate3 `D38DCF9C49A8`.
+
+e14 script hashes (sha256, first 12; each equals the copy that ran): fusion_v49e14 `314372180FF1`,
+musnad_fusion10 `5A7B4C1D41D3`, item6_fusion4 `576CDA0D51ED`, cluster_stem9 `EE20B394E5FC`,
+cluster_fuse17 `47425222B52D`, itemD_build4 `E9A44B613E24`, itemG_mc4 `B0158A3777BA`,
+itemG_calibrate4 `3FAE44E72A85`.
