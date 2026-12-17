@@ -1,0 +1,45 @@
+﻿== Claude's verdicts as recorded
+bin  pairs   n  Y  N  ?  PARSE TERM(Y) DUP  matcher prec (95% CI)   cross prec (95% CI)    prec w/o PARSE
+0.5  55614  40 12 28  0     9       1   0  0.300 (0.181, 0.454)   0.275 (0.161, 0.428)   0.387
+0.6  24105  40 17 23  0     9       2   0  0.425 (0.285, 0.578)   0.375 (0.242, 0.53)   0.548
+0.7  11318  40 29 11  0     6       3   0  0.725 (0.572, 0.839)   0.650 (0.495, 0.779)   0.853
+0.8   9415  40 31  9  0     7       7   0  0.775 (0.625, 0.877)   0.600 (0.446, 0.737)   0.939
+0.9   5626  40 23 17  0    14       6   0  0.575 (0.422, 0.715)   0.425 (0.285, 0.578)   0.885
+weighted over the bins >= tau (pair counts from b0_pairs2_counts.json):
+  tau 0.5: pairs 106078 | matcher 0.430 | cross-Companion 0.375 | PARSE share 0.219 | TERM among Y 0.130
+  tau 0.6: pairs  50464 | matcher 0.574 | cross-Companion 0.484 | PARSE share 0.213 | TERM among Y 0.157
+  tau 0.7: pairs  26359 | matcher 0.711 | cross-Companion 0.584 | PARSE share 0.202 | TERM among Y 0.178
+  tau 0.8: pairs  15041 | matcher 0.700 | cross-Companion 0.535 | PARSE share 0.240 | TERM among Y 0.237
+  tau 0.9: pairs   5626 | matcher 0.575 | cross-Companion 0.425 | PARSE share 0.350 | TERM among Y 0.261
+two-part bar: no grid tau reaches matcher precision 0.90 -> B0 pauses
+
+== after adjudicating 2 blind splits (b0_tau2_adjudication.txt)
+bin  pairs   n  Y  N  ?  PARSE TERM(Y) DUP  matcher prec (95% CI)   cross prec (95% CI)    prec w/o PARSE
+0.5  55614  40 13 27  0     9       1   0  0.325 (0.201, 0.48)   0.300 (0.181, 0.454)   0.419
+0.6  24105  40 17 23  0     9       2   0  0.425 (0.285, 0.578)   0.375 (0.242, 0.53)   0.548
+0.7  11318  40 30 10  0     6       3   0  0.750 (0.598, 0.858)   0.675 (0.52, 0.799)   0.882
+0.8   9415  40 31  9  0     7       7   0  0.775 (0.625, 0.877)   0.600 (0.446, 0.737)   0.939
+0.9   5626  40 23 17  0    14       6   0  0.575 (0.422, 0.715)   0.425 (0.285, 0.578)   0.885
+weighted over the bins >= tau (pair counts from b0_pairs2_counts.json):
+  tau 0.5: pairs 106078 | matcher 0.446 | cross-Companion 0.390 | PARSE share 0.219 | TERM among Y 0.125
+  tau 0.6: pairs  50464 | matcher 0.580 | cross-Companion 0.490 | PARSE share 0.213 | TERM among Y 0.155
+  tau 0.7: pairs  26359 | matcher 0.722 | cross-Companion 0.595 | PARSE share 0.202 | TERM among Y 0.176
+  tau 0.8: pairs  15041 | matcher 0.700 | cross-Companion 0.535 | PARSE share 0.240 | TERM among Y 0.237
+  tau 0.9: pairs   5626 | matcher 0.575 | cross-Companion 0.425 | PARSE share 0.350 | TERM among Y 0.261
+two-part bar: no grid tau reaches matcher precision 0.90 -> B0 pauses
+
+== blind agreement on 60 pairs (Antigravity vs Claude as recorded)
+  matcher (Y vs not): 51 / 60 agree, kappa 0.700
+  cross-Companion (Y without TERM vs not): 53 / 60 agree, kappa 0.769
+  PARSE flag: 55 / 60 agree, kappa 0.662
+  matcher splits (id: Claude | Antigravity):
+    29: N PARSE | Y 
+    36: N  | Y 
+    105: N  | Y 
+    121: N PARSE | Y 
+    160: N  | Y 
+    162: N PARSE | Y 
+    167: N  | Y 
+    196: N PARSE | Y TERM
+    197: N PARSE | Y TERM
+  cross-Companion-only splits:

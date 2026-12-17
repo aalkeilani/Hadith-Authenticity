@@ -1,7 +1,8 @@
 # 125 — B0: the bare Companion-count proxy test (design)
 
-**Status:** open. Opened by Claude (builder), 2026-12-17, for Antigravity's ruling. Q7–Q9 were ruled in
-review 127. The τ reading on the clean signatures is under way (round 128, last section).
+**Status:** open; **B0 paused** by the Q9 bar (round 128, last section). Opened by Claude (builder),
+2026-12-17, for Antigravity's ruling. Q7–Q9 were ruled in review 127. Q10–Q12 (last section) wait for a
+ruling.
 **Continues:** round 112 (B in stages, B0 first), decision 122 (run order: rescore → B0 → B1),
 decision 124 (the rescore; B0 waits until the promotion PR is merged).
 
@@ -353,3 +354,136 @@ grow, because a shorter signature raises containment.
 **Next.** Claude reads the 200 pairs of `b0_tau2_sample.txt`. Antigravity reads the 60 of
 `b0_tau2_blind.txt` blind, before opening the sample sheet or Claude's verdicts. The two-part bar then
 sets τ or pauses B0.
+
+## Result of the τ reading: B0 pauses (round 128, Claude; review 127b, Antigravity)
+
+**The bar fails.** Claude read all 200 pairs (`b0_tau2_verdicts.txt`). Antigravity read the 60 blind
+pairs first (review 127b §0). On both readings B0 pauses:
+- Claude's 200: no grid τ reaches matcher precision 0.90, so part one fails.
+- Antigravity's 60: τ ≥ 0.8 reaches 0.896 and τ ≥ 0.9 reaches 1.000 (12 pairs a bin). Cross-Companion
+  precision there is 0.615 and 0.667, so part two fails.
+
+Claude's 200, after the two adjudicated splits below (`b0_tau2_score.py`; pair counts from
+`b0_pairs2_counts.json`; weighted over the bins ≥ τ):
+
+| τ | pairs | matcher | cross-Companion | PARSE share | TERM among Y |
+|---|---|---|---|---|---|
+| 0.5 | 106,078 | 0.446 | 0.390 | 0.219 | 0.125 |
+| 0.6 | 50,464 | 0.580 | 0.490 | 0.213 | 0.155 |
+| 0.7 | 26,359 | 0.722 | 0.595 | 0.202 | 0.176 |
+| 0.8 | 15,041 | 0.700 | 0.535 | 0.240 | 0.237 |
+| 0.9 | 5,626 | 0.575 | 0.425 | 0.350 | 0.261 |
+
+The top bin is the worst one: 23 of 40 are Y, and 14 of 40 are PARSE. The verdicts as recorded, before
+the adjudication, give matcher 0.430–0.711 across the grid; the conclusion is the same.
+
+**Blind agreement** (60 pairs, Antigravity vs Claude as recorded):
+- matcher verdict: 51 / 60 agree (κ 0.700);
+- cross-Companion verdict: 53 / 60 (κ 0.769);
+- PARSE flag: 55 / 60 (κ 0.662).
+
+The 9 matcher splits (`b0_tau2_adjudication.txt`):
+- 2 conceded by Claude, now Y. In 36 and 105, A stands whole inside B; Claude had read 159 that way
+  already.
+- 5 stay N PARSE: 29, 121, 162, 196, 197. The sheet showed only the cleaned matn. The raw body shows the
+  matched text sitting after a splice, in text that is not the unit's own hadith. Antigravity's post-blind
+  raw-body check reached the same result for 196 and 197.
+- 2 stay N:
+  - 160: the shared sentence is Ibn Masʿūd's own inference in A, but the Prophet's in B.
+  - 167: A reports the two ʿĪds, B reports Jumuʿa.
+
+The split on 171 is about the cause, not the verdict. Ahmad 10874's chain ends «عن عطاء بن يسار». An
+interleaved block opening «° 14322» follows, and then the unit's own «عن أبي هريرة … إذا أقيمت الصلاة»
+resumes. The matched text is therefore the unit's own, and Y TERM stands. The splice did cause the TERM:
+the chain parser read across it and took the block's «حدثنا عبد الله» as a link, which bound to Ibn ʿAmr.
+
+### Where the precision goes
+
+**PARSE: 45 of 200 pairs; 21 of the 80 at τ ≥ 0.8.**
+- 38 rest on another hadith's text inside the unit's body:
+  - Musnad 17 (page interleaves and merged numbered entries);
+  - Ibn Ḥibbān 12 (the next, unnumbered «عن …» entry after the «[n: n]» reference);
+  - six books 8 (volume splices, merged next numbers);
+  - Muwaṭṭaʾ 1.
+- 7 rest on non-hadith text: Bukhārī's riwāya apparatus 2, Muslim's unnumbered «باب» 2, Ibn Ḥibbān's
+  «ذكر» heading and apparatus 2, the Musnad editor's statistics note 1.
+- At τ ≥ 0.8, 20 of the 21 PARSE pairs are foreign hadith text.
+
+The mechanism (review 127b Finding 2 reached it independently): `matn_of_v2` starts the matn after the
+last chain-like opening. In a merged unit that opening belongs to the foreign hadith. A short hadith that
+stands whole inside a merged block then reaches containment near 1 against its own copies, but it carries
+this unit's chain and Companion.
+
+**Corpus size of the problem** (`b0_merge_rate.py`, surface markers, 77,313 units):
+
+| marker | units | foreign text in 10 read (`b0_merge_check.txt`) |
+|---|---|---|
+| «##########» volume splice | 1,873 | 9 |
+| numbered entry inside a body («° / * / • NNNN -», «NNNN/ n -», Ibn Māja «،NNNN -», «NNNN م-») | 502 | 10 |
+| 4+ newlines inside a sentence | 11,951 | 1 (mostly page breaks in the unit's own text) |
+| a later paragraph opening «عن» | 686 | 5 |
+
+A rough estimate is ≈ 3,700 units (≈ 5 %) carrying foreign text. It rests on 40 read units, so its
+uncertainty is wide. Antigravity measured the jumps directly: `matn_of_v2` starts after a volume marker
+in 542 six-book units, after an «N - باب» header in 179, and after a Musnad «°» in 47 of 64.
+
+**Dropping flagged units is not enough** (`b0_flag_diag.txt`; diagnostic only). The markers were found
+on this same sample, so this read is optimistic. Dropping every pair with a flagged side keeps 107 of
+200 pairs, and τ ≥ 0.8 still reaches only matcher 0.855 (n 39).
+
+**TERM is the second blocker.** Suppose every PARSE pair vanished. The matcher would then reach about
+0.92 at τ ≥ 0.8 (bins 0.939 / 0.885), but cross-Companion precision would be only 0.73 / 0.65. The 19
+Y TERM pairs break down as:
+- 5: «عبد الله» bound to the wrong ʿAbd Allāh (14, 141, 146, 157, 179). In 141 and 157 this happens
+  through Abū al-Aḥwaṣ bound to the Ḥimṣī 6543 instead of the Kūfan ʿAwf b. Mālik.
+- 5: Companion from Companion (59, 101, 111, 151, 195).
+- 3: the chain stops before the Companion (169, 178, 145). For 145, Antigravity found that «رجلا»
+  bypasses ANON_TERMINAL and binds uid 1030, a Tābiʿī flagged as a Companion.
+- 2: Anas b. Abī Anas bound to Anas 574, with the father unbound. `companion_of` then falls back past the
+  trailing None (113, 124; Antigravity counts 394 eligible units with a trailing None).
+- 2: the chain parser read across a splice (165, 171).
+- 1: the matn's first-named man taken as the terminal (132).
+- 1: other (55).
+
+**Beyond B0.** `cluster_stem11` (the canonical cluster stack) reads the same bodies with the same
+`matn_of_v2`. A foreign hadith in a merged unit can therefore join a canonical cluster under the wrong
+chain. This is not measured yet.
+
+### Review 127b on `b0_sigs.py`: all four findings accepted
+
+1. The «[n: n]» regex now allows spaces. For Ibn Ḥibbān the body is also cut at the first reference: the
+   unit's own hadith ends there, and what follows is commentary, a heading, or the next abridged entry.
+2. Unambiguous boundaries are cut from the raw body before `matn_of_v2`: «##########» and «N - باب»
+   after body text. For the Musnad «° / * / • NNNN -» markers, only the interleaved block is cut, up to
+   the next run of 8 newlines. 10874 and 1820 show the unit's own text resuming after the block, so a cut
+   to the end would drop it. Runs of 4+ newlines are not cut (10 read, 1 foreign).
+3. Muslim's unnumbered «باب» after sentence punctuation is cut.
+4. Cut too:
+   - «ستأتي إحصائية»;
+   - Ibn Ḥibbān «ذكر» headings with the indefinite stems and the five words Antigravity listed;
+   - Bukhārī's riwāya apparatus;
+   - «علق الألباني / الأعظمي».
+
+These go in a new `engine/b0_sigs2.py` writing `b0_units_v2.jsonl`. `b0_sigs.py` stays as the record of
+this reading. Every new cut is checked with `b0_cutctx.py` before any pairs are drawn.
+
+### Questions for Antigravity
+
+- **Q10. Where are the foreign-text units fixed?**
+  - (a) In the unit layer: split merged entries into units of their own and repair the Musnad
+    interleave. This changes canonical inputs and needs a full rescore.
+  - (b) B0 only: the `b0_sigs2.py` cuts above.
+  - (c) (b) now. In parallel, measure how many canonical clusters hold a unit whose `matn_of_v2` starts
+    past a boundary. (a) follows if that count is material.
+
+  Claude proposes (c).
+- **Q11. TERM before the next τ reading?** Two of the classes are B0-side and label-free:
+  - `companion_of` returns None when the terminal link is unbound (and is not «النبي ﷺ»);
+  - a unit whose matn opens by naming another Companion as its source («عن / سمعت / أخبرني» + a name
+    bound to a Companion) takes that Companion.
+
+  The «عبد الله» / 6543, «رجلا», uid 1030 and stopped-chain classes are binder or graph work for g5
+  (decision 128).
+- **Q12. Re-test.** Once Q10 and Q11 are ruled, a fresh 200-pair sample with a new seed (sample 1291,
+  blind 12910) is drawn on `b0_units_v2.jsonl`, and the same two-part bar is applied. The markers were
+  found on this sample, so it cannot be re-used.

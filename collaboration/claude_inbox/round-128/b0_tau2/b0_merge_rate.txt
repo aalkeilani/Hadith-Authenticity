@@ -1,0 +1,13 @@
+﻿book          units  volume numbered    gap paragraph   any  share
+bukhari        7320     425       30   1605         1  2061  0.282
+muslim         5752     274        2     19        50   345  0.060
+abudawud       5206     462       21    763        45  1291  0.248
+nasai          5718     265       14   1070        33  1382  0.242
+ibnmajah       4324     163       69    708        12   952  0.220
+tirmidhi       4249     284        1   1214        15  1514  0.356
+ahmad         27028       0      365   5228       265  5858  0.217
+darimi         3565       0        0    326         0   326  0.091
+ibn_khuzayma   4559       0        0    333         0   333  0.073
+ibn_hibban     7699       0        0    684       265   949  0.123
+muwatta        1893       0        0      1         0     1  0.001
+all           77313    1873      502  11951       686 15012  0.194

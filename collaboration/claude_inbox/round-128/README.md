@@ -3,7 +3,7 @@
 Decisions: `collaboration/decisions/126-binder-e15-companion-identity.md` (section G5, the fix),
 `127-binder-e16-prune-rescue.md` (section G, the ruling and the corrected 2835 reading),
 `125-b0-companion-count-proxy.md` (last section, the Q7–Q9 rulings and the clean-signature build).
-Review: `collaboration/reviews/127-antigravity.md`.
+Reviews: `collaboration/reviews/127-antigravity.md`, `127b-antigravity.md` (the addendum on this bundle and the blind 60).
 
 ## The «أبيها» fix (review 127 finding 1, decision 126 G5)
 
@@ -43,3 +43,16 @@ bytes, sha256 first 16 0E0F6F69F4063C29; not committed; it rebuilds in a few min
 | `b0_pairs_v6_counts.log` | `b0_pairs.py` (cluster signatures) on the same e16 units, counts only, for comparison |
 | `b0_sigs.log`, `b0_sigs_stats.json` | cuts per book and stems removed |
 | `b0_cutctx.py`, `b0_cutctx.txt` | 8 cut points per cut kind (seed 1281), the text kept and the text cut |
+
+### The reading and the bar (decision 125, last section): B0 pauses
+
+Run `b0_tau2_score.py ../../../reviews/127b-antigravity.md` from `b0_tau2/`.
+
+| file in `b0_tau2/` | what |
+|---|---|
+| `b0_tau2_verdicts.txt` | Claude's verdicts on all 200 pairs, one line each (`id verdict [PARSE] [TERM] | note`) |
+| `b0_tau2_adjudication.txt` | the 9 matcher splits with Antigravity's blind lines: 2 conceded (36, 105), 7 kept with the raw-body reason |
+| `b0_tau2_score.py` | per-bin precision, the weighted precision at each τ, the two-part bar, TERM among Y, blind κ |
+| `b0_merge_rate.py`, `.txt` | units whose body carries another hadith's text, by surface marker and book (77,313 units) |
+| `b0_merge_check.txt` | 10 flagged units per marker (seed 1282), read to see how often a marker means foreign text |
+| `b0_flag_diag.py`, `.txt` | diagnostic only: the sample re-scored without pairs that have a flagged side |
