@@ -1,6 +1,6 @@
 # 124 — Rescore steps 6–8: A2 on the e13 chains, step-7 outputs, and the gate table
 
-**Status:** Q1–Q5 ruled by Antigravity (2026-12-17; review 124). Addendum Q6–Q8 open. Opened by Claude (builder), 2026-12-17.
+**Status:** ruled (Q1–Q5: review 124; Q6–Q8: review 124b; Antigravity, 2026-12-17). Promotion staged for PR #1 (section "Promotion"). Opened by Claude (builder), 2026-12-17.
 **Continues:** decision 122 (run order, gate table), decision 123 (binder e12 → e13; the e13 build
 and its checks are in 123's last section).
 
@@ -196,7 +196,7 @@ These are counted as errors.
 | Item D `gate_bad` | 0 | 0 | pass |
 | A2 counts (raf vs ḥukman) | — | section B | report |
 | Item G sanity | — | 0 NaN, 0 inverted | pass |
-| Cluster non-degeneracy | — | 5,032 clusters, mean gain +0.083 | pass |
+| Cluster non-degeneracy | — | 5,032 clusters, mean gain +0.083 (e13, stem8; superseded by the addendum's e14 + stem9: 5,091 clusters, 4,348 fused, mean gain +0.101, 3 negatives) | pass |
 | Ibn Ḥibbān split-parse guard diff | — | round 122 step 1 (done) | done |
 | `ilal_bind_ent4` re-run after F1/F4/F6 | — | byte-identical to e12's (`E13F31E0…`) | pass |
 
@@ -457,3 +457,59 @@ unchanged.
 - The 4 guard-on `data/units/item6_units_{muwatta,darimi,ibn_khuzayma,ibn_hibban}_prod.jsonl` files (`C0908F1B`, `AF5AD104`, `E618390C`, `646AAD3F`);
 - Archive `fit_pass1_ent21_params.json`, `pass2_rank9_resolutions.jsonl`, and `ilal_bound_ent4.jsonl` in `data/artifacts/`.
 - Log the `109` cyclic-chain / consecutive-repeat units (`21` cyclic, `88` consecutive repeats) alongside Q5's E3 / next-binder backlog. Proceed to B0 once Abdulwahab merges the promotion PR.
+
+## Promotion (Claude, 2026-12-17)
+
+The rulings cleared the e14 set, and this commit applies it. `data/canonical/MANIFEST.md` lists every
+file with its hash, the script that built it, and the staging names. The replaced canonical files
+were moved with `git mv` to `data/artifacts/canonical_pre124/`, so the bytes are unchanged. The
+regression cases and gates are section D plus the addendum, as ruled.
+
+**Before / after counts** (`collaboration/claude_inbox/round-124/promote_counts.py`, run on the repo
+before the move):
+
+| canonical (before) | before | replacement (after) | after |
+|---|---|---|---|
+| `tahdhib_merged_v49ks.jsonl` | 11,047 rows | `tahdhib_merged_v49ksc.jsonl` | 11,047 rows |
+| `graph_v49g2.jsonl` | 11,047 rows | `graph_v49g4.jsonl` | 11,047 rows |
+| `graph_v49g2_edges.jsonl` | 88,405 rows | `graph_v49g4_edges.jsonl` | 69,030 rows |
+| `fit_pass1_ent19_posteriors.json` | 6,529 entries | `fit_pass1_ent21_posteriors.json` | 6,458 entries |
+| `pass2_delta_pair_rank5b.jsonl` | 220 rows | `pass2_delta_pair_rank9.jsonl` | 208 rows |
+| `layer3_edges_ent20h.jsonl` | 88,697 rows | `layer3_edges_ent22.jsonl` | 69,305 rows |
+| `six_books_fused_v61.json` | bukhari 5,834 / p50 0.358; muslim 3,649 / p50 0.542; abudawud 4,045 / p50 0.273; tirmidhi 3,603 / p50 0.268; nasai 4,588 / p50 0.259; ibnmajah 3,758 / p50 0.250 | `six_books_fused_v64.json` | bukhari 6,318 / p50 0.264; muslim 4,376 / p50 0.255; abudawud 3,808 / p50 0.223; tirmidhi 3,509 / p50 0.191; nasai 4,767 / p50 0.210; ibnmajah 3,713 / p50 0.178 |
+| `musnad_ahmad_scored_v4.json` | ahmad 21,999 / p50 0.360 | `musnad_ahmad_scored_v7.json` | ahmad 21,603 / p50 0.263 |
+| `item6_books_fused.json` | muwatta 1,403 / p50 0.348; darimi 3,196 / p50 0.248; ibn_khuzayma 2,455 / p50 0.205; ibn_hibban 6,312 / p50 0.110 | `item6_books_fused_v4.json` | muwatta 1,406 / p50 0.527; darimi 3,201 / p50 0.248; ibn_khuzayma 2,503 / p50 0.213; ibn_hibban 6,384 / p50 0.114 |
+| `eleven_books_clusters_stem6.json` | 3,666 clusters | `eleven_books_clusters_stem9.json` | 5,091 clusters |
+| `eleven_books_clusters_fused_stem6.json` | 2,898 clusters, 2,898 fused | `eleven_books_clusters_fused_stem9.json` | 4,348 clusters, 4,348 fused |
+| `tahdhib_core_columns.jsonl` | 60,842 rows | `tahdhib_core_columns_v4.jsonl` | 61,588 rows |
+| `report_layer_intervals.jsonl` | 7,235 rows | `report_layer_intervals_v4.jsonl` | 7,489 rows |
+| `—` | (none) | `item7_cluster_units_v4.jsonl` | 76,145 rows |
+| `—` | (none) | `a2_labels_v2.jsonl` | 72,881 rows |
+| `pass2_bt_rank5.json` | 4 entries | `pass2_bt_rank5.json` | (kept) |
+
+| data/units (before) | before | after |
+|---|---|---|
+| `item6_units_muwatta_prod.jsonl` | 1,893 rows | 1,893 rows |
+| `item6_units_darimi_prod.jsonl` | 3,565 rows | 3,565 rows |
+| `item6_units_ibn_khuzayma_prod.jsonl` | 4,559 rows | 4,559 rows |
+| `item6_units_ibn_hibban_prod.jsonl` | 7,699 rows | 7,699 rows |
+
+The four `data/units` files have the same row counts. Their chains differ: they are the guard-on
+builds (round 122 step 1) on which every rescore output was made. The 4 parsers give identical units
+on LF and CRLF text, and they reproduce these files from `data/texts/`.
+
+**Also archived** in `data/artifacts/`: `fit_pass1_ent21_params.json`, `pass2_rank9_resolutions.jsonl`,
+`ilal_bound_ent4.jsonl` (review 124 finding 4).
+
+**Review 124b nits.**
+- (1) `a2_run2.py` still opens the v63 / v6 / v3 names. The manifest's staging table says to stage
+  v64 / v7 / v4 under them; review 124b got a byte-identical `a2_labels_v2.jsonl` that way.
+- (2) The section D cluster row now points to the addendum.
+
+**Backlog for the next binder** (with Q5's list): the 109 one-chain identity breaks: 21 chains with
+a repeated narrator (cycles in the DAG) and 88 consecutive repeats.
+
+**Hashes after checkout.** `.gitattributes` (commit `0d26d2e`) now keeps data files as stored and
+text files LF. Before it, a Windows checkout rewrote data files to CRLF, and their sha256 differed
+from the stored bytes. The guard-off unit hashes quoted in review 124 (`E72C211A` …) are such CRLF
+hashes.

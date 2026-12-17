@@ -1,0 +1,267 @@
+{"student_uid": 44, "axis": "hon", "scope": "عبد الله بن جعفر الرقي", "teacher_uid": 9091, "reason": "g4_teacher"}
+{"student_uid": 171, "axis": "hon", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 200, "axis": "hon", "scope": "محمد بن عبد الله بن مسلم بن شهاب ابن أخي الزهري", "teacher_uid": 5009, "reason": "g4_teacher"}
+{"student_uid": 259, "axis": "hon", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 446, "axis": "hon", "scope": "عامر الشعبي", "teacher_uid": 2667, "reason": "name_match"}
+{"student_uid": 457, "axis": "hon", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "name_match"}
+{"student_uid": 545, "axis": "hon", "scope": "خليفة بن حصين بن قيس بن عاصم المنقري", "teacher_uid": 1605, "reason": "name_match"}
+{"student_uid": 546, "axis": "hon", "scope": "خليفة بن حصين بن قيس بن عاصم المنقري", "teacher_uid": 1605, "reason": "name_match"}
+{"student_uid": 672, "axis": "hon", "scope": "فقال: عن أبيه", "teacher_uid": null, "reason": "non_name_scope"}
+{"student_uid": 760, "axis": "hon", "scope": "هارون بن موسى النحوي  وهمام بن يحيى", "teacher_uid": null, "reason": "multi_teacher_scope"}
+{"student_uid": 829, "axis": "hon", "scope": "خالد بن معدان", "teacher_uid": 1546, "reason": "g4_teacher"}
+{"student_uid": 1376, "axis": "hon", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 1836, "axis": "hon", "scope": "إبراهيم النخعي", "teacher_uid": 8601, "reason": "g4_teacher"}
+{"student_uid": 2091, "axis": "hon", "scope": "سعيد بن جبير", "teacher_uid": 8832, "reason": "name_match"}
+{"student_uid": 2207, "axis": "hon", "scope": "ابن إسحاق", "teacher_uid": 9338, "reason": "g4_teacher"}
+{"student_uid": 2250, "axis": "hon", "scope": "عامر الشعبي", "teacher_uid": 2667, "reason": "name_match"}
+{"student_uid": 2280, "axis": "hon", "scope": "حميد بن هلال", "teacher_uid": 1435, "reason": "name_match"}
+{"student_uid": 2369, "axis": "hon", "scope": "قتادة بن دعامة", "teacher_uid": 2398, "reason": "g4_teacher"}
+{"student_uid": 2393, "axis": "hon", "scope": "يحيى بن أبي أنيسة", "teacher_uid": 9623, "reason": "name_match"}
+{"student_uid": 2438, "axis": "hon", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 2575, "axis": "hon", "scope": "يحيى بن عيسى الرملي", "teacher_uid": 10962, "reason": "g4_teacher"}
+{"student_uid": 3164, "axis": "hon", "scope": "يحيى بن أزهر المصري", "teacher_uid": 6201, "reason": "g4_teacher"}
+{"student_uid": 3238, "axis": "hon", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 3300, "axis": "hon", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 3426, "axis": "hon", "scope": "حماد بن زيد", "teacher_uid": 1375, "reason": "g4_teacher"}
+{"student_uid": 3478, "axis": "hon", "scope": "عبد الله بن الوليد المزني", "teacher_uid": 3161, "reason": "g4_teacher"}
+{"student_uid": 3657, "axis": "hon", "scope": "الأوزاعي", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 3862, "axis": "hon", "scope": "عبد الرحمن بن عمرو الأوزاعي", "teacher_uid": 9760, "reason": "g4_teacher"}
+{"student_uid": 3886, "axis": "hon", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 3886, "axis": "hon", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 3886, "axis": "hon", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 4023, "axis": "hon", "scope": "يحيى بن عبيد الله التيمي", "teacher_uid": 6271, "reason": "g4_teacher"}
+{"student_uid": 4072, "axis": "hon", "scope": "عمر بن عبد العزيز", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 4119, "axis": "hon", "scope": "قزعة بن يحيى", "teacher_uid": 4608, "reason": "g4_teacher"}
+{"student_uid": 4163, "axis": "hon", "scope": "بكير بن عبد الله بن الأشج", "teacher_uid": 751, "reason": "g4_teacher"}
+{"student_uid": 4196, "axis": "hon", "scope": "سعيد ابن أبي سعيد المقبري", "teacher_uid": 2072, "reason": "g4_teacher"}
+{"student_uid": 4196, "axis": "hon", "scope": "أبيه شعيب بن محمد", "teacher_uid": 8991, "reason": "g4_teacher"}
+{"student_uid": 4196, "axis": "hon", "scope": "ك سالم مولى جده عبد الله بن عمرو", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 4256, "axis": "hon", "scope": "شعبة بن الحجاج", "teacher_uid": 2432, "reason": "g4_teacher"}
+{"student_uid": 4301, "axis": "hon", "scope": "الحجاج بن أرطاة", "teacher_uid": 9825, "reason": "name_match"}
+{"student_uid": 4420, "axis": "hon", "scope": "مولاه القاسم بن محمد بن أبي بكر الصديق", "teacher_uid": 4558, "reason": "g4_teacher"}
+{"student_uid": 4603, "axis": "hon", "scope": "الزهري", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 4664, "axis": "hon", "scope": "الحسن البصري", "teacher_uid": 8664, "reason": "g4_teacher"}
+{"student_uid": 4706, "axis": "hon", "scope": "علي بن أبي طالب", "teacher_uid": 3954, "reason": "name_match"}
+{"student_uid": 4819, "axis": "hon", "scope": "جابر بن سمرة", "teacher_uid": 834, "reason": "name_match"}
+{"student_uid": 4831, "axis": "hon", "scope": "محمد بن إسحاق بن يسار", "teacher_uid": 9338, "reason": "name_match"}
+{"student_uid": 4847, "axis": "hon", "scope": "أبي مطيع معاوية بن يحيى", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 4850, "axis": "hon", "scope": "يحيى بن يمان", "teacher_uid": 9659, "reason": "name_match"}
+{"student_uid": 4880, "axis": "hon", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 4880, "axis": "hon", "scope": "منصور بن المعتمر", "teacher_uid": 9541, "reason": "g4_teacher"}
+{"student_uid": 4892, "axis": "hon", "scope": "محمد بن عجلان", "teacher_uid": 5080, "reason": "name_match"}
+{"student_uid": 4937, "axis": "hon", "scope": "يحيى بن أبي إسحاق الحضرمي  وهو أصغر منه", "teacher_uid": 6205, "reason": "name_match"}
+{"student_uid": 4949, "axis": "hon", "scope": "محمد بن يزيد النصري", "teacher_uid": null, "reason": "nisba_unmatched"}
+{"student_uid": 4988, "axis": "hon", "scope": "يحيى بن أيوب البجلي", "teacher_uid": 9624, "reason": "g4_teacher"}
+{"student_uid": 5010, "axis": "hon", "scope": "أيوب صاحب مكحول", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 5055, "axis": "hon", "scope": "محمد بن الفضل السدوسي عارم", "teacher_uid": 9429, "reason": "g4_teacher"}
+{"student_uid": 5085, "axis": "hon", "scope": "يحيى بن عروة بن الزبير", "teacher_uid": 6280, "reason": "g4_teacher"}
+{"student_uid": 5108, "axis": "hon", "scope": "معمر بن راشد", "teacher_uid": 5613, "reason": "g4_teacher"}
+{"student_uid": 5145, "axis": "hon", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 5183, "axis": "hon", "scope": "محمد بن سعيد صاحب ابن عمر", "teacher_uid": null, "reason": "grandfather_unmatched"}
+{"student_uid": 5509, "axis": "hon", "scope": "يعلى بن أبي يحيى", "teacher_uid": 6481, "reason": "name_match"}
+{"student_uid": 5553, "axis": "hon", "scope": "أشعث بن عبد الملك  وبهز بن حكيم  وأبي يونس حاتم بن أبي صغيرة  وحماد بن سلمة  وحميد الطويل  وزهير بن معاوية", "teacher_uid": null, "reason": "multi_teacher_scope"}
+{"student_uid": 5613, "axis": "hon", "scope": "يحيى بن عبد الله بن بحير ابن ريسان", "teacher_uid": null, "reason": "grandfather_unmatched"}
+{"student_uid": 5692, "axis": "hon", "scope": "إبراهيم بن سعد", "teacher_uid": 200, "reason": "g4_teacher"}
+{"student_uid": 5750, "axis": "hon", "scope": "بقية بن الوليد", "teacher_uid": 728, "reason": "g4_teacher"}
+{"student_uid": 5817, "axis": "hon", "scope": "إبراهيم النخعي", "teacher_uid": 8601, "reason": "g4_teacher"}
+{"student_uid": 6040, "axis": "hon", "scope": "عبد الرحمن ابن البيلماني", "teacher_uid": 3263, "reason": "g4_teacher"}
+{"student_uid": 6076, "axis": "hon", "scope": "يحيى بن الحارث الذماري", "teacher_uid": 9628, "reason": "g4_teacher"}
+{"student_uid": 6078, "axis": "hon", "scope": "يحيى بن حمزة الحضرمي", "teacher_uid": 9632, "reason": "g4_teacher"}
+{"student_uid": 6159, "axis": "hon", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 6161, "axis": "hon", "scope": "الأوزاعي", "teacher_uid": 9760, "reason": "g4_teacher"}
+{"student_uid": 6265, "axis": "hon", "scope": "يحيى بن يمان", "teacher_uid": 9659, "reason": "g4_teacher"}
+{"student_uid": 6265, "axis": "hon", "scope": "يحيى بن يمان", "teacher_uid": 9659, "reason": "g4_teacher"}
+{"student_uid": 6265, "axis": "hon", "scope": "يحيى بن يمان", "teacher_uid": 9659, "reason": "g4_teacher"}
+{"student_uid": 6310, "axis": "hon", "scope": "يحيى بن صالح الوحاظي", "teacher_uid": 6249, "reason": "g4_teacher"}
+{"student_uid": 6313, "axis": "hon", "scope": "علي بن زيد بن جدعان", "teacher_uid": 9162, "reason": "backbone_preferred"}
+{"student_uid": 6379, "axis": "hon", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 6386, "axis": "hon", "scope": "بقية بن الوليد", "teacher_uid": null, "reason": "era_guard"}
+{"student_uid": 6475, "axis": "hon", "scope": "يحيى بن قمطة", "teacher_uid": null, "reason": "x_bin_y_no_match"}
+{"student_uid": 6533, "axis": "hon", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 6675, "axis": "hon", "scope": "يحيى البكاء", "teacher_uid": null, "reason": "ism_mismatch"}
+{"student_uid": 8831, "axis": "hon", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 8870, "axis": "hon", "scope": "عمر بن الخطاب", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 8910, "axis": "hon", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 8913, "axis": "hon", "scope": "شعبة بن الحجاج", "teacher_uid": 2432, "reason": "g4_teacher"}
+{"student_uid": 8964, "axis": "hon", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 8998, "axis": "hon", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 9020, "axis": "hon", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 9196, "axis": "hon", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 9354, "axis": "hon", "scope": "جابر بن سمرة", "teacher_uid": 834, "reason": "g4_teacher"}
+{"student_uid": 9358, "axis": "hon", "scope": "محمد بن زياد الجمحي", "teacher_uid": 4891, "reason": "g4_teacher"}
+{"student_uid": 9361, "axis": "hon", "scope": "محمد بن المعلى", "teacher_uid": 5204, "reason": "name_match"}
+{"student_uid": 9362, "axis": "hon", "scope": "سليمان الأعمش", "teacher_uid": 2282, "reason": "name_match"}
+{"student_uid": 9380, "axis": "hon", "scope": "يحيى بن أبي إسحاق الحضرمي  وهو أصغر منه", "teacher_uid": 6205, "reason": "name_match"}
+{"student_uid": 9459, "axis": "hon", "scope": "يحيى ابن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 9541, "axis": "hon", "scope": "إبراهيم النخعي", "teacher_uid": 8601, "reason": "g4_teacher"}
+{"student_uid": 9574, "axis": "hon", "scope": "نصر بن نجيح الباهلي", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 9645, "axis": "hon", "scope": "يحيى بن إسحاق بن أخي رافع بن خديج", "teacher_uid": 6204, "reason": "name_match"}
+{"student_uid": 9649, "axis": "hon", "scope": "يحيى بن زكريا بن أبي زائدة", "teacher_uid": 6234, "reason": "g4_teacher"}
+{"student_uid": 9668, "axis": "hon", "scope": "بقية بن الوليد", "teacher_uid": 728, "reason": "g4_teacher"}
+{"student_uid": 9737, "axis": "hon", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 9760, "axis": "hon", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "name_match"}
+{"student_uid": 171, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 200, "axis": "mem", "scope": "محمد بن عبد الله بن مسلم بن شهاب ابن أخي الزهري", "teacher_uid": 5009, "reason": "g4_teacher"}
+{"student_uid": 237, "axis": "mem", "scope": "خاله الحكم بن عتبة", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 259, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 280, "axis": "mem", "scope": "عبد الله بن طاووس", "teacher_uid": 2926, "reason": "g4_teacher"}
+{"student_uid": 446, "axis": "mem", "scope": "عامر الشعبي", "teacher_uid": 2667, "reason": "name_match"}
+{"student_uid": 457, "axis": "mem", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "name_match"}
+{"student_uid": 545, "axis": "mem", "scope": "خليفة بن حصين بن قيس بن عاصم المنقري", "teacher_uid": 1605, "reason": "name_match"}
+{"student_uid": 546, "axis": "mem", "scope": "خليفة بن حصين بن قيس بن عاصم المنقري", "teacher_uid": 1605, "reason": "name_match"}
+{"student_uid": 672, "axis": "mem", "scope": "فقال: عن أبيه", "teacher_uid": null, "reason": "non_name_scope"}
+{"student_uid": 760, "axis": "mem", "scope": "هارون بن موسى النحوي  وهمام بن يحيى", "teacher_uid": null, "reason": "multi_teacher_scope"}
+{"student_uid": 829, "axis": "mem", "scope": "خالد بن معدان", "teacher_uid": 1546, "reason": "g4_teacher"}
+{"student_uid": 874, "axis": "mem", "scope": "محمد بن الوليد الزبيدي", "teacher_uid": 5249, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 1376, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 1454, "axis": "mem", "scope": "أنس بن مالك", "teacher_uid": 574, "reason": "name_match"}
+{"student_uid": 1485, "axis": "mem", "scope": "غياث بن إبراهيم", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 1497, "axis": "mem", "scope": "حماد بن زيد", "teacher_uid": 1375, "reason": "g4_teacher"}
+{"student_uid": 1746, "axis": "mem", "scope": "يحيى بن حسان التنيسي", "teacher_uid": 6222, "reason": "g4_teacher"}
+{"student_uid": 1836, "axis": "mem", "scope": "إبراهيم النخعي", "teacher_uid": 8601, "reason": "g4_teacher"}
+{"student_uid": 1896, "axis": "mem", "scope": "ابن إسحاق", "teacher_uid": 9338, "reason": "g4_teacher"}
+{"student_uid": 2091, "axis": "mem", "scope": "سعيد بن جبير", "teacher_uid": 8832, "reason": "name_match"}
+{"student_uid": 2145, "axis": "mem", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 2156, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 2156, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 2207, "axis": "mem", "scope": "ابن إسحاق", "teacher_uid": 9338, "reason": "g4_teacher"}
+{"student_uid": 2248, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 2250, "axis": "mem", "scope": "عامر الشعبي", "teacher_uid": 2667, "reason": "name_match"}
+{"student_uid": 2280, "axis": "mem", "scope": "حميد بن هلال", "teacher_uid": 1435, "reason": "name_match"}
+{"student_uid": 2286, "axis": "mem", "scope": "همام بن الحارث", "teacher_uid": 6038, "reason": "name_match"}
+{"student_uid": 2369, "axis": "mem", "scope": "قتادة بن دعامة", "teacher_uid": 2398, "reason": "g4_teacher"}
+{"student_uid": 2393, "axis": "mem", "scope": "يحيى بن أبي أنيسة", "teacher_uid": 9623, "reason": "name_match"}
+{"student_uid": 2438, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 2479, "axis": "mem", "scope": "علي بن زيد بن جدعان", "teacher_uid": 9162, "reason": "backbone_preferred"}
+{"student_uid": 2504, "axis": "mem", "scope": "سهيل بن أبي صالح", "teacher_uid": 8954, "reason": "g4_teacher"}
+{"student_uid": 2575, "axis": "mem", "scope": "يحيى بن عيسى الرملي", "teacher_uid": 10962, "reason": "g4_teacher"}
+{"student_uid": 2962, "axis": "mem", "scope": "الزهري", "teacher_uid": 9437, "reason": "backbone_preferred"}
+{"student_uid": 3076, "axis": "mem", "scope": "عبد الرحمن بن عمرو الأوزاعي", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 3102, "axis": "mem", "scope": "عبد الله بن عمر بن الخطاب", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 3164, "axis": "mem", "scope": "يحيى بن أزهر المصري", "teacher_uid": 6201, "reason": "g4_teacher"}
+{"student_uid": 3238, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 3295, "axis": "mem", "scope": "عبد الله بن عمرو بن العاص", "teacher_uid": 9717, "reason": "g4_teacher"}
+{"student_uid": 3300, "axis": "mem", "scope": "أبيه زياد بن أنعم الإفريقي", "teacher_uid": 1878, "reason": "g4_teacher"}
+{"student_uid": 3300, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 3315, "axis": "mem", "scope": "عقيل بن خالد الأيلي", "teacher_uid": 3879, "reason": "name_match"}
+{"student_uid": 3426, "axis": "mem", "scope": "حماد بن زيد", "teacher_uid": 1375, "reason": "g4_teacher"}
+{"student_uid": 3437, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "name_match"}
+{"student_uid": 3478, "axis": "mem", "scope": "عبد الله بن الوليد المزني", "teacher_uid": 3161, "reason": "g4_teacher"}
+{"student_uid": 3478, "axis": "mem", "scope": "همام بن يحيى", "teacher_uid": 6041, "reason": "g4_teacher"}
+{"student_uid": 3491, "axis": "mem", "scope": "عبد الواحد البناني", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 3657, "axis": "mem", "scope": "الأوزاعي", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 3779, "axis": "mem", "scope": "يحيى بن عبيد", "teacher_uid": 6275, "reason": "name_match"}
+{"student_uid": 3862, "axis": "mem", "scope": "عبد الرحمن بن عمرو الأوزاعي", "teacher_uid": 9760, "reason": "g4_teacher"}
+{"student_uid": 3886, "axis": "mem", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 3886, "axis": "mem", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 3886, "axis": "mem", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 3886, "axis": "mem", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 4008, "axis": "mem", "scope": "القاسم أبي عبد الرحمن  عن أبي أمامة الباهلي نسخة كبيرة", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 4023, "axis": "mem", "scope": "يحيى بن عبيد الله التيمي", "teacher_uid": 6271, "reason": "g4_teacher"}
+{"student_uid": 4072, "axis": "mem", "scope": "عمر بن عبد العزيز", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 4073, "axis": "mem", "scope": "يحيى بن أبي كثير اليمامي", "teacher_uid": 9645, "reason": "name_match"}
+{"student_uid": 4073, "axis": "mem", "scope": "يحيى بن أبي كثير اليمامي", "teacher_uid": 9645, "reason": "name_match"}
+{"student_uid": 4096, "axis": "mem", "scope": "أنس بن مالك", "teacher_uid": 574, "reason": "g4_teacher"}
+{"student_uid": 4119, "axis": "mem", "scope": "قزعة بن يحيى", "teacher_uid": 4608, "reason": "g4_teacher"}
+{"student_uid": 4163, "axis": "mem", "scope": "قتادة بن دعامة", "teacher_uid": 2398, "reason": "g4_teacher"}
+{"student_uid": 4163, "axis": "mem", "scope": "بكير بن عبد الله بن الأشج", "teacher_uid": 751, "reason": "g4_teacher"}
+{"student_uid": 4196, "axis": "mem", "scope": "سعيد ابن أبي سعيد المقبري", "teacher_uid": 2072, "reason": "g4_teacher"}
+{"student_uid": 4196, "axis": "mem", "scope": "أبيه شعيب بن محمد", "teacher_uid": 8991, "reason": "g4_teacher"}
+{"student_uid": 4196, "axis": "mem", "scope": "ك سالم مولى جده عبد الله بن عمرو", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 4210, "axis": "mem", "scope": "الحسن البصري", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 4254, "axis": "mem", "scope": "عبد الرحمن بن عمرو الأوزاعي", "teacher_uid": 9760, "reason": "g4_teacher"}
+{"student_uid": 4256, "axis": "mem", "scope": "شعبة بن الحجاج", "teacher_uid": 2432, "reason": "g4_teacher"}
+{"student_uid": 4301, "axis": "mem", "scope": "الحجاج بن أرطاة", "teacher_uid": 9825, "reason": "name_match"}
+{"student_uid": 4420, "axis": "mem", "scope": "محمد بن كعب القرظي", "teacher_uid": 5164, "reason": "name_match"}
+{"student_uid": 4420, "axis": "mem", "scope": "مولاه القاسم بن محمد بن أبي بكر الصديق", "teacher_uid": 4558, "reason": "g4_teacher"}
+{"student_uid": 4466, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 4466, "axis": "mem", "scope": "علي بن طلحة", "teacher_uid": null, "reason": "x_bin_y_no_match"}
+{"student_uid": 4466, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 4466, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 4484, "axis": "mem", "scope": "الحسن البصري", "teacher_uid": 8664, "reason": "g4_teacher"}
+{"student_uid": 4603, "axis": "mem", "scope": "الزهري", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 4664, "axis": "mem", "scope": "الحسن البصري", "teacher_uid": 8664, "reason": "g4_teacher"}
+{"student_uid": 4685, "axis": "mem", "scope": "الأشعث بن قيس", "teacher_uid": 535, "reason": "name_match"}
+{"student_uid": 4703, "axis": "mem", "scope": "أبيه شهاب بن المجنون", "teacher_uid": 2466, "reason": "g4_teacher"}
+{"student_uid": 4706, "axis": "mem", "scope": "علي بن أبي طالب", "teacher_uid": 3954, "reason": "name_match"}
+{"student_uid": 4831, "axis": "mem", "scope": "محمد بن إسحاق بن يسار", "teacher_uid": 9338, "reason": "name_match"}
+{"student_uid": 4847, "axis": "mem", "scope": "أبي مطيع معاوية بن يحيى", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 4850, "axis": "mem", "scope": "يحيى بن يمان", "teacher_uid": 9659, "reason": "name_match"}
+{"student_uid": 4880, "axis": "mem", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 4880, "axis": "mem", "scope": "منصور بن المعتمر", "teacher_uid": 9541, "reason": "g4_teacher"}
+{"student_uid": 4937, "axis": "mem", "scope": "يحيى بن أبي إسحاق الحضرمي  وهو أصغر منه", "teacher_uid": 6205, "reason": "name_match"}
+{"student_uid": 4949, "axis": "mem", "scope": "محمد بن يزيد النصري", "teacher_uid": null, "reason": "nisba_unmatched"}
+{"student_uid": 4952, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 4988, "axis": "mem", "scope": "يحيى بن أيوب البجلي", "teacher_uid": 9624, "reason": "g4_teacher"}
+{"student_uid": 5010, "axis": "mem", "scope": "أيوب صاحب مكحول", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 5055, "axis": "mem", "scope": "محمد بن الفضل السدوسي عارم", "teacher_uid": 9429, "reason": "g4_teacher"}
+{"student_uid": 5085, "axis": "mem", "scope": "يحيى بن عروة بن الزبير", "teacher_uid": 6280, "reason": "g4_teacher"}
+{"student_uid": 5108, "axis": "mem", "scope": "معمر بن راشد", "teacher_uid": 5613, "reason": "g4_teacher"}
+{"student_uid": 5108, "axis": "mem", "scope": "عبد الجبار بن عمارة الأنصاري", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 5145, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 5183, "axis": "mem", "scope": "محمد بن سعيد صاحب ابن عمر", "teacher_uid": null, "reason": "grandfather_unmatched"}
+{"student_uid": 5197, "axis": "mem", "scope": "همام بن يحيى", "teacher_uid": 6041, "reason": "g4_teacher"}
+{"student_uid": 5197, "axis": "mem", "scope": "عبد الرحمن بن عمرو الأوزاعي", "teacher_uid": 9760, "reason": "g4_teacher"}
+{"student_uid": 5509, "axis": "mem", "scope": "يعلى بن أبي يحيى", "teacher_uid": 6481, "reason": "name_match"}
+{"student_uid": 5553, "axis": "mem", "scope": "أشعث بن عبد الملك  وبهز بن حكيم  وأبي يونس حاتم بن أبي صغيرة  وحماد بن سلمة  وحميد الطويل  وزهير بن معاوية", "teacher_uid": null, "reason": "multi_teacher_scope"}
+{"student_uid": 5613, "axis": "mem", "scope": "عبد الله بن مسلم بن شهاب أخي الزهري", "teacher_uid": 3099, "reason": "g4_teacher"}
+{"student_uid": 5613, "axis": "mem", "scope": "يحيى بن عبد الله بن بحير ابن ريسان", "teacher_uid": null, "reason": "grandfather_unmatched"}
+{"student_uid": 5692, "axis": "mem", "scope": "إبراهيم بن سعد", "teacher_uid": 200, "reason": "g4_teacher"}
+{"student_uid": 5750, "axis": "mem", "scope": "بقية بن الوليد", "teacher_uid": 728, "reason": "g4_teacher"}
+{"student_uid": 5817, "axis": "mem", "scope": "إبراهيم النخعي", "teacher_uid": 8601, "reason": "g4_teacher"}
+{"student_uid": 5941, "axis": "mem", "scope": "مقاتل بن حيان", "teacher_uid": 5656, "reason": "g4_teacher"}
+{"student_uid": 5941, "axis": "mem", "scope": "الزهري", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 6013, "axis": "mem", "scope": "الحسن", "teacher_uid": 9094, "reason": "g4_teacher"}
+{"student_uid": 6040, "axis": "mem", "scope": "عبد الرحمن ابن البيلماني", "teacher_uid": 3263, "reason": "g4_teacher"}
+{"student_uid": 6048, "axis": "mem", "scope": "عوف الأعرابي", "teacher_uid": 4325, "reason": "g4_teacher"}
+{"student_uid": 6070, "axis": "mem", "scope": "يحيى بن أبي إسحاق الحضرمي", "teacher_uid": 6205, "reason": "g4_teacher"}
+{"student_uid": 6076, "axis": "mem", "scope": "يحيى بن الحارث الذماري", "teacher_uid": 9628, "reason": "g4_teacher"}
+{"student_uid": 6078, "axis": "mem", "scope": "يحيى بن حمزة الحضرمي", "teacher_uid": 9632, "reason": "g4_teacher"}
+{"student_uid": 6159, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 6245, "axis": "mem", "scope": "عبيد الله ابن عبد الله بن عمر بن الخطاب", "teacher_uid": 3171, "reason": "name_match"}
+{"student_uid": 6265, "axis": "mem", "scope": "يحيى بن يمان", "teacher_uid": 9659, "reason": "g4_teacher"}
+{"student_uid": 6265, "axis": "mem", "scope": "يحيى بن يمان", "teacher_uid": 9659, "reason": "g4_teacher"}
+{"student_uid": 6265, "axis": "mem", "scope": "يحيى بن يمان", "teacher_uid": 9659, "reason": "g4_teacher"}
+{"student_uid": 6298, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 6333, "axis": "mem", "scope": "أنس بن مالك", "teacher_uid": 574, "reason": "g4_teacher"}
+{"student_uid": 6379, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 6386, "axis": "mem", "scope": "بقية بن الوليد", "teacher_uid": null, "reason": "era_guard"}
+{"student_uid": 6426, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 6474, "axis": "mem", "scope": "سفيان الثوري", "teacher_uid": 8880, "reason": "g4_teacher"}
+{"student_uid": 6475, "axis": "mem", "scope": "يحيى بن قمطة", "teacher_uid": null, "reason": "x_bin_y_no_match"}
+{"student_uid": 6533, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 6632, "axis": "mem", "scope": "سليمان الأعمش", "teacher_uid": 2282, "reason": "name_match"}
+{"student_uid": 6675, "axis": "mem", "scope": "يحيى البكاء", "teacher_uid": null, "reason": "ism_mismatch"}
+{"student_uid": 8651, "axis": "mem", "scope": "قتادة بن دعامة", "teacher_uid": 2398, "reason": "g4_teacher"}
+{"student_uid": 8677, "axis": "mem", "scope": "أيوب بن أبي تميمة السختياني", "teacher_uid": 9823, "reason": "g4_teacher"}
+{"student_uid": 8831, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 8870, "axis": "mem", "scope": "عمر بن الخطاب", "teacher_uid": null, "reason": "era_guard_best_match"}
+{"student_uid": 8910, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 8913, "axis": "mem", "scope": "شعبة بن الحجاج", "teacher_uid": 2432, "reason": "g4_teacher"}
+{"student_uid": 8936, "axis": "mem", "scope": "همام بن الحارث", "teacher_uid": 6038, "reason": "name_match"}
+{"student_uid": 8964, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 8973, "axis": "mem", "scope": "زيد بن ثابت", "teacher_uid": 8790, "reason": "name_match"}
+{"student_uid": 8998, "axis": "mem", "scope": "يحيى بن أبي كثير", "teacher_uid": 9645, "reason": "g4_teacher"}
+{"student_uid": 9002, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 9003, "axis": "mem", "scope": "علي بن زيد بن جدعان", "teacher_uid": 9162, "reason": "backbone_preferred"}
+{"student_uid": 9020, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 9182, "axis": "mem", "scope": "قتادة", "teacher_uid": 2398, "reason": "g4_teacher"}
+{"student_uid": 9196, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 9358, "axis": "mem", "scope": "محمد بن زياد الجمحي", "teacher_uid": 4891, "reason": "g4_teacher"}
+{"student_uid": 9361, "axis": "mem", "scope": "محمد بن المعلى", "teacher_uid": 5204, "reason": "name_match"}
+{"student_uid": 9362, "axis": "mem", "scope": "سليمان الأعمش", "teacher_uid": 2282, "reason": "name_match"}
+{"student_uid": 9380, "axis": "mem", "scope": "يحيى بن أبي إسحاق الحضرمي  وهو أصغر منه", "teacher_uid": 6205, "reason": "name_match"}
+{"student_uid": 9459, "axis": "mem", "scope": "عبد الله بن أبي بكر بن محمد بن عمرو بن حزم", "teacher_uid": 2796, "reason": "g4_teacher"}
+{"student_uid": 9459, "axis": "mem", "scope": "يحيى ابن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 9541, "axis": "mem", "scope": "إبراهيم النخعي", "teacher_uid": 8601, "reason": "g4_teacher"}
+{"student_uid": 9574, "axis": "mem", "scope": "نصر بن نجيح الباهلي", "teacher_uid": null, "reason": "no_candidate"}
+{"student_uid": 9638, "axis": "mem", "scope": "عبيد الله بن عمر العمري", "teacher_uid": 3623, "reason": "g4_teacher"}
+{"student_uid": 9645, "axis": "mem", "scope": "يحيى بن إسحاق بن أخي رافع بن خديج", "teacher_uid": 6204, "reason": "name_match"}
+{"student_uid": 9660, "axis": "mem", "scope": "قتادة بن دعامة", "teacher_uid": 2398, "reason": "g4_teacher"}
+{"student_uid": 9668, "axis": "mem", "scope": "بقية بن الوليد", "teacher_uid": 728, "reason": "g4_teacher"}
+{"student_uid": 9737, "axis": "mem", "scope": "يحيى بن سعيد الأنصاري", "teacher_uid": 6241, "reason": "synthesis_swapped_to_backbone_twin"}
+{"student_uid": 9760, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "name_match"}
+{"student_uid": 9765, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 9765, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 9765, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
+{"student_uid": 9775, "axis": "mem", "scope": "محمد بن مسلم بن شهاب الزهري", "teacher_uid": 9437, "reason": "g4_teacher"}
