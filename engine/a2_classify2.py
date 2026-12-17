@@ -95,6 +95,21 @@ round-116 verdict folded in:
     when the matn says «يحدث بهذا عن …»; a surface with «=» or a pronoun is not a name; a chain that
     opens and ends on the same name is misparsed; «عمرو جابرا» (two names run together) ends in a
     Companion; a descriptor mention («قدح النبي») does not end the Companion scan.
+  * Hand sample (seed 97, e12): Six-Book MURSAL 14/20, Musnad MURSAL 6/10, Item-6 MURSAL 9/10,
+    «كنا» HUKMAN 14/15, other HUKMAN 8/10, Six-Book MAWQUF 8/15, Musnad MAWQUF 3/10, Six-Book MAQTU
+    7/10, Musnad MAQTU 1/5, raf MUSNAD 5/5. Fixes (patch 20): «أخطأ / أصاب / خالف السنة» and «سنة
+    الـX أن» are «من السنة»; «الكتاب مرفوع» is a raf note; «أتانا / جاءنا / زارنا / أتاني / جاءني
+    رسول الله» is contact; «فذكر مثل / وذكر مثل» is iḥāla; a MAWQUF / MAQTU is UNRESOLVED when its
+    matn opens mid-report («ثم», «ولا», «فيـ…»), is a heading («باب»), a reference tail, a frame
+    lead or the compiler's own voice (fragment_note).
+  * Hand sample (seed 109, e13): Six-Book MURSAL 14/20, Musnad MURSAL 3/10, Item-6 MURSAL 9/10,
+    «كنا» HUKMAN 12/15, other HUKMAN 8/10, Six-Book MAWQUF 5/15, Musnad MAWQUF 6/10, Six-Book
+    MAQTU 2/10, Musnad MAQTU 1/5, raf MUSNAD 5/5. Fixes (patch 21, 21b): an unnamed Companion
+    before the Prophet («عن أصحاب النبي», «رجلا صحب النبي») withholds a MURSAL (UNNAMED_COMP);
+    «على عهد / في زمان النبي» after a non-Companion terminal counts only when a Companion is named,
+    or a named man is quoted (quoted_speaker), before it; bare «بمعنى» is iḥāla; «حتى» opens
+    mid-report. Patch 21 changes 6 of seed 109's 140 sampled units: 5 wrong labels become
+    UNRESOLVED; 1 right ḥukman, lost by 21, is restored by 21b.
 Unchanged: rulings 1-4 and 6-8 (already in the draft).
 Draft header follows.
 
@@ -157,7 +172,7 @@ DESCRIPTOR_HEADS = {norm(w) for w in (
 RAF_FORMULAS = [norm(w) for w in ('يرفعه', 'رفعه', 'يبلغ به', 'ينميه', 'ينمي به', 'رواية', 'يرويه', 'مرفوعا',
                                   'رفع الحديث')]   # v2: «لا أعلمه إلا رفع الحديث»
 HUKMAN_PATTERNS = [(name, re.compile(p)) for name, p in (
-    ('من السنة', r'(?:^| )(?:من السنه|السنه ان|سنه ان|السنه في|(?:ف|و)?قالوا السنه|(?:ف|و)?قال السنه|(?:ف|و)?قالت السنه)(?: |$)'),
+    ('من السنة', r'(?:^| )(?:من السنه|السنه ان|سنه ان|السنه في|(?:ف|و)?قالوا السنه|(?:ف|و)?قال السنه|(?:ف|و)?قالت السنه|(?:اخطا|اخطات|اخطاتم|اصاب|اصبت|خالف|خالفت|خالفتم) السنه|سنه ال\S+ ان)(?: |$)'),  # v2 patch20
     ('عمل الصحابة', r'^(?:\S+ ){0,2}(?:كان|وكان|ان) اصحاب (?:رسول الله|النبي)(?: |$)'),   # v2, Pax item 1
     ('معصية', r'(?:^| )(?:فقد )?عصي (?:الله ورسوله|ابا القاسم)(?: |$)'),                    # v2
     ('أمرنا/نهينا', r'(?:^| )(?:امرنا|نهينا|كنا نومر|كنا ننهي|امرن|نهين|رخص لنا|اوجب علينا)(?: |$)'),
@@ -245,7 +260,8 @@ CONTACT = re.compile(r'(?:^| )(?:سمعت|رايت|صليت مع|كنا مع|ك�
                      r'|حججنا مع|غزونا مع|اقبلنا مع|خرجنا مع|سافرنا مع|صلينا مع|صليت خلف|صلينا خلف'  # v2: first-person plural
                      r'|شهدت|شهدنا|خرج مع|غزا مع|حج مع|سافر مع|قدمت علي|قدمنا علي'  # v2: witness, own company
                      r'|كنا جلوسا عند|كنا جلوسا مع|كنا قعودا عند|كنا عند|كنت عند|جلسنا عند|جلست عند'
-                     r'|انه سال|انها سالت|انه اتي|انها اتت|انه سمع|انها سمعت)'
+                     r'|انه سال|انها سالت|انه اتي|انها اتت|انه سمع|انها سمعت'
+                     r'|اتانا|جاءنا|زارنا|اتاني|جاءني)'  # v2 patch20: first-person visit
                      r' (?:رسول الله|النبي|نبي الله)')
 KIN_TERMS = {'ابيه', 'جده', 'عمه', 'خاله', 'امه', 'جدته', 'ابي', 'ابيها', 'جدها', 'امها', 'عمها', 'خالها'}  # v2
 ZONE_TOKENS = 40          # attribution zone: the matn opening after the terminal's name
@@ -274,7 +290,7 @@ FIRST_PERSON = {'فقلت', 'قلت', 'فاتيته', 'اتيته', 'سالته'
 # v2: any mention of the Prophet, descriptors included («حجرة النبي», «نبيكم», «يا محمد», Jibrīl)
 PROPHET_MENTION = re.compile(r'(?:^| )(?:النبي|رسول الله|نبي الله|ﷺ|نبيكم|نبينا|نبيه|يا محمد|جبريل|و?رسوله'
                              r'|امتي)(?: |$)')    # «أمتي»: only the Prophet says «my community»
-RAF_NOTE = re.compile(r'(?:^| )(?:(?:وهو|هو) مرفوع|(?:(?!لم |ولم |لا |ما |فلم )\S+ )(?:يرفعه|رفعه|ينميه|مرفوعا|رفع الحديث))(?: |$)')
+RAF_NOTE = re.compile(r'(?:^| )(?:(?:وهو|هو|الكتاب) مرفوع|(?:(?!لم |ولم |لا |ما |فلم )\S+ )(?:يرفعه|رفعه|ينميه|مرفوعا|رفع الحديث))(?: |$)')
 WITH_HIM = re.compile(r'(?:^| )(?:وانا|انا|ونحن|نحن|كنت|كنا) معه(?: |$)')
 SOURCE_VERBS = {'يحدث', 'يحدثهما', 'يحدثه', 'يحدثنا', 'حدثني', 'حدثه', 'حدثنا', 'اخبرني', 'اخبره', 'يرويه',
                 'يرفعه', 'رفعه'}
@@ -432,8 +448,30 @@ def chain_continues(zone):
 
 IHALA = re.compile(r'(?:^| )(?:بهذا الاسناد|بهذا الحديث|باسناده|باسناد|بمثله|بمثل|مثله|بنحوه|نحوه|بمعناه'
                    r'|وساق الحديث|فذكر الحديث|وذكر الحديث|فذكر نحوه|فذكر مثله|فذكره|وساقه|وساقوا الحديث'
-                   r'|ساق الحديث|بمعني حديث|مثل حديث|نحو حديث|بمثل حديث|ذكر مثل|نحوا من حديث|فذكر معناه|معناه'
+                   r'|ساق الحديث|بمعني حديث|بمعني|مثل حديث|نحو حديث|بمثل حديث|ذكر مثل|فذكر مثل|وذكر مثل|نحوا من حديث|فذكر معناه|معناه'
                    r'|بنحو|نحوا)(?: |$)')
+
+
+REF_TAIL = re.compile(r'(?:^| )(?:مثل|نحو|بمثل|بنحو) (?:ذلك|هذا)(?: الحديث)?\s*$')   # v2 patch20
+FRAME_LEAD = re.compile(r'^(?:(?:انه|انها|ان) )?(?:(?:قال|قالت|يقول|تقول|فقال|فقالت)[:]? )?')
+FRAGMENT_OPEN = re.compile(r'^(?:ثم|وثم|ولا|حتي|ف[يتن]\S{3,})(?: |$)')   # patch21: «حتى»
+HEADING_OPEN = re.compile(r'^(?:كتاب \S+ )?باب(?: |$)')
+COMPILER_VOICE = re.compile(r'(?:^| )(?:و?سالت محمد بن اسماعيل|و?سالت محمدا|قال ابو عيسي|قال ابو داود'
+                            r'|قال ابو عبد الرحمن)(?: |$)')
+
+
+def fragment_note(zone, matn):
+    """v2 patch20: the text read as this unit's matn is not a whole report of the terminal's own."""
+    z = FRAME_LEAD.sub('', zone, count=1)
+    if REF_TAIL.search(matn) and len(matn.split()) <= 25:
+        return 'a short unit that ends on a reference («%s»): the text is defined elsewhere' % REF_TAIL.search(matn).group().strip()
+    if FRAGMENT_OPEN.match(z):
+        return 'the matn opens mid-report («%s»): a fragment of a longer narrative' % z.split()[0]
+    if HEADING_OPEN.match(z):
+        return 'a book / chapter heading follows the terminal: no matn of his'
+    if COMPILER_VOICE.search(' '.join(zone.split()[:OPENING + 4])):
+        return 'the compiler\'s own voice («%s»): a note, not a report' % COMPILER_VOICE.search(' '.join(zone.split()[:OPENING + 4])).group().strip()
+    return None
 
 
 def ihala(zone):
@@ -522,6 +560,25 @@ def named_person(tk):
     return None
 
 
+SPEECH_VERBS = {'فقال', 'قال', 'يقول', 'فقالت', 'قالت', 'تقول', 'فيقول'}
+
+
+def quoted_speaker(tk):
+    """v2 patch21b: a named man who speaks before the first Prophet mention («سألت رافع بن خديج …
+    فقال …»). Returns the name or None."""
+    end = first_prophet(tk)
+    for j in range(1, end if end is not None else len(tk)):
+        if tk[j] in SPEECH_VERBS:
+            who = named_person(tk[:j])
+            if who:
+                return who
+    return None
+
+
+UNNAMED_COMP = re.compile(r'(?:^| )(?:(?:اصحاب|صاحب|صحب|اصحابه) (?:النبي|رسول الله|نبي الله)'
+                          r'|(?:رجل|رجلا|رجال|بعض) من اصحاب)(?: |$)')   # v2 patch21
+
+
 def mursal_guard(zone, t, matn=''):
     """v2: a MURSAL claim needs the Successor to open with the Prophet. Returns a reason to
     withhold it, or None: the Prophet is named only after a scene (OPENING); a named man reports
@@ -535,6 +592,9 @@ def mursal_guard(zone, t, matn=''):
     who = named_person(tk[:fp])
     if who:
         return 'a named man («%s») reports before the Prophet: not the terminal\'s own mursal' % who
+    m = UNNAMED_COMP.search(' '.join(tk[:fp + 2]))
+    if m:   # v2 patch21
+        return 'an unnamed Companion («%s») stands before the Prophet: the chain is connected' % m.group().strip()
     if fp and tk[fp - 1] == 'ل':
         return 'the Prophet is mentioned in a phrase («ل %s»), not quoted' % tk[fp]
     if tk[:1] == ['يا'] or tk[:2] == ['قال', 'يا']:
@@ -860,6 +920,9 @@ def classify(unit):
             status, reasons = 'unknown', reasons + ['balagh: the bound uid is the root, not the source']
         if unit.get('balagha') and prophetic and status == 'unknown':
             status, reasons = 'later', reasons + ['balagh: the chain is cut before a Companion']
+        if huk == 'على عهد النبي' and status != 'companion' and not companion_before_prophet(zone) \
+                and not quoted_speaker(zone.split()):   # v2 patch21b
+            huk = None                   # v2 patch21: a Successor's «في زمان رسول الله» is his own account
         if huk in ('كنا نفعل', 'سبب النزول', 'عمل الصحابة') and status != 'companion':
             huk = None                   # a Successor's own «كنا» / tafsir: not a Companion's hukman
         lab = _chain_label(status, prophetic, huk)
@@ -880,6 +943,8 @@ def classify(unit):
             elif IHALA.search(matn):
                 lab, reasons = 'UNRESOLVED', reasons + ['an iḥāla («%s») in the matn: the text is defined elsewhere'
                                                         % IHALA.search(matn).group().strip()]
+            elif fragment_note(zone, matn):
+                lab, reasons = 'UNRESOLVED', reasons + [fragment_note(zone, matn)]   # v2 patch20
             elif lab == 'MAWQUF' and unvocalized_command(zone):
                 lab, reasons = 'UNRESOLVED', reasons + [unvocalized_command(zone)]
         verdict = scene_companion_verdict(zone) if text and not prophetic and not huk else None
