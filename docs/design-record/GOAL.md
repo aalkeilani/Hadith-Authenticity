@@ -1718,3 +1718,26 @@ Impact measurement (e10 vs e11 rebind of all Item-6 chains: synthesis-terminal r
   - Fixes landed: g10 `add_edge`/`unmerge` hygiene; `era_teachers_e2` in RESTORE; «•» chunks flag False (7634, 7835); the «روى له» cut of list-less openings (3259); SHORT cross-reference rescue with two true nisbas, and «عبد X» never a nisba (4618).
   - The fixed table differs from the reviewed one in 4 rows; the graph is byte-identical; the gates are unchanged.
   - Decision 121 is open: a hyperprior for Pass-1's `sigma_beta`.
+## Round 121 — Pass-1 `sigma_beta` singularity measured; options for ruling (2026-12-17, Claude Code)
+- **Defect.** In fit_pass1_ent19.py, `pen = −½Σβ²/σ_β² − K·lsb` is unbounded at β ≡ 0, the joint-mode funnel.
+  - σ_β collapses to ~1e-9 and every β_k to 0 in every fit. Round 93 had already noted σ_β on the 0 boundary.
+  - The −K·lsb term (about 8,000 nats) makes L-BFGS stop on relative reduction of f while the likelihood is unconverged.
+  - mem ᾱ lands wherever it stops: 3.11 (v49is), 3.50 (v49ksc), 8.50 (v49ks), 8.24 (v49js_moved_rejected).
+  - The canonical ent19 (frozen 0.708) is one such stopping point.
+- **Measured.** 188 fits of a measurement copy, with the model unchanged.
+  - Selector: 5-fold CV on the critics' own held-out verdicts. Taqrib and the gates are checks only.
+  - β ≡ 0, properly converged ("zero"), beats free in every fold: mem +0.17 to +0.34 nats per verdict.
+  - Zero is stable across tables: ᾱ 1.93–1.95; frozen ρ 0.727 / 0.728 / 0.727 on is / ksc / ks.
+  - σ_β ≈ 1 (mem) / 2 (hon) fits held-out verdicts best: a further +0.06 to +0.08.
+  - But σ_β ≈ 1 makes β absorb al-Mizzī's quotation selection: the strict end is critics quoted from books of duʿafāʾ. Example: Muʿallā ibn ʿAbd al-Raḥmān, «متهم بالوضع», rises +2.1 z on Ibn ʿAdī's two «لا بأس به».
+  - Under σ_β ≈ 1, critic-name aliases split critics into separately offset halves.
+  - Gates on the E2 stack, Layer 3 rebuilt, posterior swap:
+    - canonical: Daraqutni 75/75/76, Mode A 36/70/36, Mode B 51.
+    - zero: 77/77/78, 37/71/33, 50.
+    - σ_β 1: 77/77/79, 40/66/37, 52. The Mode A flips all ride on frozen ilal_bound_ent3 misbindings (6/6 hand-read).
+- **Round 101 re-read.** The round-101 group moves "failed" (0.708 → 0.692) on this artifact.
+  - Under zero, moved vs unmoved: 0.726 / 0.584 vs 0.727 / 0.585, so the moves are neutral.
+  - The measured negative behind ruling 102 Q1 is withdrawn. Its textual objections stand.
+- **Recommendation:** Z (β ≡ 0 by construction) as `fit_pass1_ent21`, adopted in the combined rescore with a Pass-2 cascade.
+  - Critic offsets (C) wait for critic-alias merging and a source-aware term.
+  - Decision: collaboration/decisions/121-pass1-sigma-beta-hyperprior.md. Bundle: collaboration/claude_inbox/round-121/. Nothing canonical changed.
