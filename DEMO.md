@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** K3 Bukhari binder v2.1 (2026-12-17), `automation/demos/2026-12-17-0345-K3.md`. Each automated run adds a note under
+**Latest demo:** K4 Bukhari text re-cut (2026-12-17), `automation/demos/2026-12-17-0600-K4.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -115,6 +115,11 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **K4 (2026-12-17):** candidate re-cut of Bukhari's text. The edition file's
+  pages were out of order, which put the editor's introduction inside
+  Bukhari 1 and cut long reports short. 904 of 7,318 unit bodies are
+  corrected in `docs/proposals/bukhari/bukhari_recut_units.jsonl`. The
+  canonical text in the Explorer is unchanged.
 - **K3 (2026-12-17):** candidate Bukhari chains v2.1 (proposal). Held-out
   link precision 0.832, exact chains 13/30, against 0.576 and 0/30 for canonical
   v61. No UI change yet; K6 shows them in the Explorer.

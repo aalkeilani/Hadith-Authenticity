@@ -36,14 +36,23 @@ def devoc(s):
     return "".join(ch for ch in unicodedata.normalize("NFKD", s) if not unicodedata.combining(ch))
 
 
-def load_units(path=TEXT):
-    """Same unit cut as engine/six_books.py (bullet numbering), so nums align."""
-    txt = Path(path).read_text(encoding="utf-8")
+def clean_body(txt):
     txt = re.sub(r"--- \[صفحة \d+\] ---", "\n", txt)
+    txt = re.sub(r"########## الجزء \d+ ##########", "\n", txt)
     txt = re.sub(r"\(¬\d+\)", " ", txt)
     txt = re.sub(r"\(\d+\)", " ", txt)
-    txt = devoc(txt)
-    parts = re.split(r"•\s*\[(\d+|[٠-٩]+)\]", txt)
+    return devoc(txt)
+
+
+def load_units(path=TEXT, recut=True):
+    """Same unit cut as engine/six_books.py (bullet numbering), so nums align.
+    recut=True first applies the K4 page re-cut (tools/bukhari/pages.py):
+    pages sorted per volume, the editor's front matter dropped."""
+    txt = Path(path).read_text(encoding="utf-8")
+    if recut:
+        import pages
+        txt, _ = pages.recut(txt)
+    parts = re.split(r"•\s*\[(\d+|[٠-٩]+)\]", clean_body(txt))
     return [(parts[i], parts[i + 1]) for i in range(1, len(parts) - 1, 2)]
 
 

@@ -87,6 +87,56 @@ the same before and after the removal.
 The gold chains are DRAFT. They were written by Claude from the printed text
 and need a human check before they become a benchmark.
 
+## K4: text re-cut (2026-12-17)
+
+**Defect.** The Shamela export `data/artifacts/bukhari.txt` emits pages out
+of order, in every volume. In volume 1 it also interleaves the editor's
+front matter (pages 2–178) with the hadith pages (179 onward). The
+engine's unit cut (`engine/six_books.py`, same bullet split) reads the file
+in emitted order. So a hadith that straddles a page break gets whatever page
+was emitted next:
+
+* **Bukhari 1** reads «… إلى دنيا يصيبها، أو» + the whole muqaddima page 27 +
+  «إلى امرأة ينكحها …» (finding F-5).
+* **Bukhari 3** loses pages 181–182, which are emitted after page 305 and end
+  up inside a hadith about 150 numbers later.
+* Long reports are cut to one page. For example, unit 2747 (the Ḥudaybiyya
+  report) had pages 566 and 576 only, and units 4128 and 3690 had one page
+  each. Their middle pages sat inside other units.
+* The editor's sample bullets «مثل: • [٢٨]» and «• [٦٢]» in the introduction
+  create duplicate unit numbers 28 and 62.
+
+**Fix (proposal).** `tools/bukhari/pages.py` gathers each volume's pages
+wherever the export put them, sorts them by page number, and drops pages
+below the volume's first hadith page. `extract.load_units()` now applies
+it by default (`recut=False` gives the old cut).
+
+**Counts** (`bukhari_recut_stats.json`). Of 7,318 units, 904 have a changed
+body: 382 gained their own missing pages, 578 lost foreign pages, and 9 lost
+text from the muqaddima. One unit (1571) changed in another way. 350 units are
+longer and 554 shorter. Characters in the changed units went from 839,955 to
+703,348. 152 front-matter pages were dropped (151 in volume 1, plus the
+«كتاب التفسير» opening page 5 of volume 6, which carries no hadith).
+Out-of-order pages per volume: 51, 15, then 1 in each of volumes 3–9. Duplicate
+bullet numbers went from 2 (28, 62) to 0.
+
+**Effect on chains.** 208 units' candidate chains changed, because their isnad
+crossed a misplaced page. Examples: in 29, «عطاء بن يسار عن ابن عباس» is
+restored; in 116, a page of the editor's preface had been read as five
+narrators. Gold scores are unchanged (dev 0.924 / 0.931 / 20; held-out
+0.840 / 0.832 / 13).
+
+Candidate texts: `bukhari_recut_units.jsonl`, changed units only, with old and
+new bodies (devocalised and normalised). Repro:
+
+    git show HEAD:data/artifacts/bukhari.txt > /tmp/bukhari.txt
+    BUKHARI_TEXT=/tmp/bukhari.txt python3 tools/bukhari/pages.py
+    BUKHARI_TEXT=/tmp/bukhari.txt python3 tools/bukhari/recut_report.py
+
+**For Pax.** `data/units/matn_units.jsonl` and every Bukhari matn derived
+from the emitted order carry this defect. The same Shamela export pattern
+may affect other books; that was not checked.
+
 ## Known remaining errors
 
 * Namesakes with no distinguishing words, still wrong on dev: «عمرو» after
