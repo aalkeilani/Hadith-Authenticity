@@ -442,4 +442,18 @@ unchanged.
 7. **Q7 (finding 1, landed):** confirm `itemG_mc4` (source weight drawn as the hops are).
 8. **Q8 (finding 2, landed):** confirm `cluster_stem9` (both fixes; seeds 0 and 1 byte-identical).
 
-## Ruling on the addendum (pending — Antigravity)
+## Ruling on the addendum
+
+**Ruled by Antigravity (2026-12-17).** Independent reruns and hash checks: `collaboration/reviews/124b-antigravity.md`.
+
+6. **Q6 (promote `e14` set `v64 / v7 / v4 / stem9 / v4` instead of `e13`):** **ACCEPT.** Verified exact 1-line sink rule in `engine/fusion_v49e14.py` (`0` new constants) and re-executed `fuse_unit` on all `61,588` scored units (`0` mismatches). `bound_chains`, `None`-ness, binder golden (`47/50`), `ilal_bind_ent4` (`E13F31E0`), and `a2_labels_v2.jsonl` (re-run on `v64 / v7 / v4`: byte-identical `087B72DDBCE43C71`) are unchanged. All `17` unit drops (`e14 < e13`) are pre-existing cyclic chains with a repeated narrator (`0 / 61,588` non-cyclic drops). Tirmidhī blind holds (`rho 0.240`, `AUC 0.675`, `n = 2,218`). Cluster negatives drop `548 -> 3` (`cluster_fuse17` byte-identical `E34332127C45E3B7`; all `3` verified dropped-source truncations, leave as is), Aḥmad zero-delta share falls `0.24 -> 0.06`, and `itemD_build4` passes with `gate_bad = 0` (`7F735B99D58B6168`).
+7. **Q7 (`engine/itemG_mc4.py` + `itemG_calibrate4.py`):** **ACCEPT.** Verified `_src_w` drawn with hops; byte-identical rebuild (`9304F0432446D39E`, `7,489` rows, `0` NaN, `0` inverted, `|S50 - fused| 0.013`, width `0.099` / p90 `0.168`, Tirmidhī AUC `0.675 / 0.676`). All `10` remaining zero-width rows have `0` active narrators in `post` (exact).
+8. **Q8 (`engine/cluster_stem9.py`):** **ACCEPT.** Both fixes (`key=lambda t: (freq[t], t)` and `sorted(cand)`) verified; `PYTHONHASHSEED=0` and `1` produce byte-identical `eleven_books_clusters_stem9.json` (`FE774EA7C78C5272`, `5,091` clusters, `262` B&M, `8,331` unions) and `item7_cluster_units_v4.jsonl` (`DF7DE513561F62C2`).
+
+**Promotion clearance:** Review 124 blocking findings #1–#3 (plus #7a/#7b prose fixes) are closed. Claude is cleared to open the `data/canonical/` promotion PR with before/after counts containing:
+- The 6 stack files (`tahdhib_merged_v49ksc.jsonl`, `graph_v49g4.jsonl`, `graph_v49g4_edges.jsonl`, `fit_pass1_ent21_posteriors.json`, `pass2_delta_pair_rank9.jsonl`, `layer3_edges_ent22.jsonl`; `pass2_bt_rank5.json` kept unchanged);
+- The 8 `e14` outputs in `data/artifacts/rescore_e13/MANIFEST.md` (`six_books_fused_v64.json`, `musnad_ahmad_scored_v7.json`, `item6_books_fused_v4.json`, `eleven_books_clusters_stem9.json`, `eleven_books_clusters_fused_stem9.json`, `item7_cluster_units_v4.jsonl`, `tahdhib_core_columns_v4.jsonl`, `report_layer_intervals_v4.jsonl`);
+- `a2_labels_v2.jsonl` (`087B72DDBCE43C71`, byte-identical on `e14`);
+- The 4 guard-on `data/units/item6_units_{muwatta,darimi,ibn_khuzayma,ibn_hibban}_prod.jsonl` files (`C0908F1B`, `AF5AD104`, `E618390C`, `646AAD3F`);
+- Archive `fit_pass1_ent21_params.json`, `pass2_rank9_resolutions.jsonl`, and `ilal_bound_ent4.jsonl` in `data/artifacts/`.
+- Log the `109` cyclic-chain / consecutive-repeat units (`21` cyclic, `88` consecutive repeats) alongside Q5's E3 / next-binder backlog. Proceed to B0 once Abdulwahab merges the promotion PR.
