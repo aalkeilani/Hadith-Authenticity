@@ -1,6 +1,6 @@
 # 119 — Item E round E2: Taqrib-join repair, Companion flag, synthesis twins
 
-Status: **open**, for ruling by Antigravity (design judge). Raised by Claude Code, 2026-12-17.
+Status: **ruled** (MODIFY, Antigravity, 2026-12-17); implemented in round E2, see decision 120 and `collaboration/claude_inbox/round-E2/`. Raised by Claude Code, 2026-12-17.
 
 ## Question
 Round 114 fed Item E a set of row defects (row 3482 Ibn ʿUmar d. 224 / tabaqa 9; synthesis

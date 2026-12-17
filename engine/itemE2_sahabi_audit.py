@@ -24,6 +24,12 @@ Rule v2 (Tahdhib text only; Taqrib is not an input):
      and «مرسل» does not follow within 40 characters;
  and no negative frame in the opening («ليست / ليس له صحبة», «لا صحبة له», «ولا يصح»,
  «أرسل عن النبي», «مرسل», «لم يدرك»).
+v2b (ruling 119, Antigravity; still Tahdhib text only): a formula is vetoed when its own
+clause names another person (وجده، وأبوه، وكان أبوه، وعمه، وخاله، وأخوه، وأمه، وجدته، رأى،
+مولى لـ، رجل من، نفر من); bare «أدرك النبي» dropped (Mukhadram); NEG adds «لم يره»,
+«لم يلقه», «لم تصح صحبته», «تابعي», and «لم يدرك» only when no «إلا» follows; the opening
+also stops at «عن:» and «•»; «•» index chunks are skipped; a TOC chunk under 200 characters
+with no «روى/روت» falls back to the assembly; «عن: (النبي» and «له ولأبيه صحبة» accepted.
 The Taqrib tabaqa of AGREE joins (itemE2_taqrib_audit verdict AGREE) is used only to
 MEASURE the rule (tabaqa 1 = Companion), never as an input; disagreements are read by hand.
 
@@ -44,28 +50,40 @@ def norm(s):
     s = re.sub('[أإآٱ]', 'ا', s).replace('ة', 'ه').replace('ى', 'ي')
     return re.sub(r'\s+', ' ', s).strip()
 
-POS = re.compile(r'(?<!\w)(له صحبه|لها صحبه|صحابي|صحابيه|ادرك النبي|شهد بدرا|من اصحاب النبي'
+POS = re.compile(r'(?<!\w)(له صحبه|لها صحبه|له،? ولابيه صحبه|صحابي|صحابيه|شهد بدرا|من اصحاب النبي'
                  r'|من اصحاب رسول الله|له رؤيه|لها رؤيه|عداده في الصحابه|عدادها في الصحابه'
                  r'|معدود في الصحابه|من الصحابه|في الصحابه|مشاهير الصحابه|مختلف في صحبته'
                  r'|اسلم (?:يوم|قبل|بعد|عام|مع|في|زمن|حين|قديما|وهاجر|وحسن)|هاجر (?:الي|مع|قبل|بعد|الهجرتين)'
                  r'|بايع (?:النبي|رسول الله|تحت)|بايعت (?:النبي|رسول الله)|خادم رسول الله|خادم النبي'
                  r'|خدم النبي|خدم رسول الله|صاحب رسول الله|صاحب النبي'
                  r'|وفد علي النبي|وفد علي رسول الله)(?!\w)')
-NEG = re.compile(r'(?<!\w)(ليست له صحبه|لا صحبه له|ليس له صحبه|لا تصح له صحبه|ولا يصح|ارسل عن النبي|مرسل|لم يدرك)')
+NEG = re.compile(r'(?<!\w)(ليست له صحبه|لا صحبه له|ليس له صحبه|لا تصح له صحبه|لم تصح صحبته|ولا يصح|ارسل عن النبي|مرسل'
+                 r'|و?لم يدرك(?![^.،]{0,30}الا)|و?لم يره|و?لم يلقه|تابعي(?!\w))')   # «مرسلا» still counts
+# v2b (i): a Companion formula said of an ancestor / relative / patron / someone seen, in the same clause
+VETO = re.compile(r'(?<!\w)(?:وجده|وابوه|وكان ابوه|وعمه|وعماه|وخاله|واخوه|وامه|وجدته|راي|رجل من|نفر من)(?!\w)|مولي ل|مولاه ل')
 TEACH = re.compile(r'روي عن|روى عن|روت عن')
 
+CUT = re.compile(r'روي عن|روى عن|روت عن|(?<!\w)عن\s*:|•')
 def opening(body):
     b = norm(body)
-    m = TEACH.search(b)
+    m = CUT.search(b, 1)
     return b[:m.start()] if m else b[:400]
 
-FROM_PROPHET = re.compile(r'(?:روي عن|روى عن|روت عن|(?<!\w)عن)\s*:\s*(?:النبي|رسول الله)')
+def pos_hit(op):
+    """First Companion formula whose own clause carries no ancestor/relative/other-person word."""
+    for m in POS.finditer(op):
+        k = max(op.rfind(d, 0, m.start()) for d in ('،', '.', ':', '؛', '('))
+        if not VETO.search(op[k + 1:m.start()]):
+            return m
+    return None
+
+FROM_PROPHET = re.compile(r'(?:روي عن|روى عن|روت عن|(?<!\w)عن)\s*:\s*\(?\s*(?:النبي|رسول الله)')
 def from_prophet(body):
-    b = norm(body)
+    b = norm(body).split('•')[0]
     m = FROM_PROPHET.search(b[:3000])
     if not m:
         return False
-    first = TEACH.search(b)
+    first = re.search(r'روي عن|روى عن|روت عن|(?<!\w)عن\s*:', b)   # any teacher marker, «عن:» included (row 7280)
     if first and m.start() > first.start() + 5:
         return False            # the Prophet is not the FIRST teacher
     return 'مرسل' not in b[m.end():m.end() + 40]
@@ -97,6 +115,9 @@ def load_entry_text(rows):
         cand = by_no.get(str(r.get('entry') or '-'), []) + by_no.get(printed_no(r.get('header')) or '-', [])
         for c in cand:
             if h[:20] in norm(c[2])[:400]:
+                nb = norm(c[2])
+                if len(nb) < 200 and not re.search(r'روي|روى|روت', nb):
+                    break           # v2b (iv): a truncated TOC chunk (Khabbab 1560): try the assembly
                 text[i] = c[2]; break
     # Fallback: the TOC chunker drops some entries (Ibn 'Umar's own entry is not a chunk) and
     # the recovered 9xxx rows come from the assembled text, so search the assembly (c) — the
@@ -120,7 +141,7 @@ def load_entry_text(rows):
 
 def flag(body):
     op = opening(body)
-    m, neg = POS.search(op), NEG.search(op)
+    m, neg = pos_hit(op), NEG.search(op)
     fp_ = from_prophet(body)
     new = (bool(m) or fp_) and not neg
     return new, (m.group(1) if m else ('FROM_PROPHET' if fp_ else None)), (neg.group(1) if neg else None), op
@@ -135,6 +156,8 @@ if __name__ == '__main__':
     n_backbone = sum(1 for i, r in enumerate(rows) if i <= 9830 and r.get('merged_into') is None)
     for i, body in sorted(text.items()):
         r = rows[i]
+        if body.lstrip().startswith('•'):
+            continue                # v2b (iii): a «•» glossary/index chunk, not the man's entry
         new, formula, neg, op = flag(body)
         old = bool(r.get('is_sahabi'))
         a = audit.get(i)

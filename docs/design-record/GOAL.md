@@ -1684,3 +1684,33 @@ Impact measurement (e10 vs e11 rebind of all Item-6 chains: synthesis-terminal r
 - Upstream defects found and fixed by rule: (1) 10 birth years «U عشرة ومئة» stored as 1000+U (parse_year bug; Yazid ibn Harun 1007, Abu Mu'awiya 1003 …) + 9 births ≥ death → itemE_birth_sanitize.py, parse_year fixed at source; (2) era_strict rule 3 had no lower bounds — 331 role-reversed edges in g2 (death bound), and with corrected births 13 teachers who died before the student was ~4 (birth bound, added after review); (3) graph_rebuild_g8 output depended on PYTHONHASHSEED (~90-edge churn; g2 not reproducible). graph_rebuild_g9.py = g8 + the three fixes, deterministic; candidate graph_v49g3: 88,080 edges, +71/−396 vs g2, era-implausible dated edges 420 → 83, canaries unchanged.
 - No-regression: Daraqutni 74/92 (75 transfer, 76 + mursal), 'Ilal Mode A 38/68/35 and Mode B 50/89 identical to canonical (Mode B needs ilal_modeb_enriched_b2/_b3 staged; the script skips them silently). Layer-3 / Pass-1 / rescore left to the combined rescore.
 - Rulings (Antigravity, collaboration/reviews/E1-antigravity.md): adopt g9/v49ksb for the combined rescore; 3 net-new identity bindings (al-Layth ← 'Uqayl, ← Ibn al-Hadi; Yunus ibn Muhammad ← al-Layth; 115 hops; 3 more were already in g3 via the birth fix); tombstone 5 (10019, 10187, 10347, 10508, 10669; carry the synthesis row's Taqrib # where the target's is wrong), reject 10417→3370 and the 13 nasab conflicts for good, 50 held by 8(b); the 119 era-impossible pairs (5,147 hops) go to the binder as Item A residue. Nothing canonical changed. Report: collaboration/claude_inbox/round-E1/itemE_roundE1_report.md.
+
+### Round 119 — Item E, round E2: Taqrib-join repair, Companion flag, synthesis twins (raised by Claude Code, ruled by Antigravity, 2026-12-17)
+- Round 114's row defects (Ibn ʿUmar d. 224 / tabaqa 9; the synthesis duplicates of Tawus, Abu Bakra and ʿAmr ibn Umayya) traced to three rule-level defects. Taqrib joins contradict the row's own nasab: 287 CONFLICT_NAME, 18 homonym SWAP pairs. The Companion flag had precision 0.541 on AGREE joins. Synthesis rows duplicate backbone twins.
+- Ruling (collaboration/decisions/119-…md, Gemini 4 Neon Extra High): MODIFY on all options.
+  - Swaps with cross-fit guards: 17 pairs.
+  - Purge CONFLICT_NAME, with the «عبد»-glue / sigla / lead-in fixes: 260.
+  - Home inverse-unique: 73.
+  - Deaths re-derived by Step-1A v4 on the new entry.
+  - Companion flag v2b, text only (Taqrib tabaqa rejected as an input): P 0.927 / R 0.892.
+  - Twins with four guards (Mubhamat, true nisbas + بغير gloss, inverse uniqueness, order): 138.
+  - No duplicate Taqrib number on touched rows.
+  - Gates, plus Spearman on both label sets.
+
+### Round 120 — Item E, round E2: span alignment (g10), pointer rows, final gates (Claude Code, 2026-12-17; ruling pending)
+- **G.** graph_rebuild_g8/g9 aligned 0/11,047 rows in its two-pointer pass. Every span started at the first occurrence of the name core, often inside another entry's list (Ibn ʿUmar read his son Bilal's entry), and ran 60,000 chars. graph_rebuild_g10 pins spans to printed entry heads (8,286 rows, all on heads) and is deterministic.
+  - Edges 88,080 → 69,030.
+  - Chain-attested 10,101 → 11,363.
+  - Hop coverage 0.435 → 0.454.
+  - Reciprocal 10,589 → 17,261.
+  - Era plausibility 0.997 and canaries unchanged.
+- **P.** 104 cross-reference rows («اسمه: X، يأتي») resolved and tombstoned into their entries. Hand-read in three samples: 2 + 3 + 1 FPs, each fixed by rule.
+- **D.** E2-d death guard: a restored candidate on a window-less row must fit a dated teacher. It fires on 1 row (4902).
+- **E.** The E1 rulings are folded in: 3 more ruled tombstones (2 were already twins) and the 1 missing BIND edge.
+- **Final stack v49ksc + graph_v49g4** (vs E1):
+  - Daraqutni 75/75/76 (74/75/76).
+  - Mode B 51/89 (50).
+  - Binder golden 46/50 (=; case 22 fixed, case 30 lost).
+  - **ʿIlal Mode A 36/68/36 vs 38/68/35.** All three lost cases (205, 264, 1306) ride on wrong bindings in the frozen ilal_bound_ent3.
+  - Pass-1 refit: frozen cohort 0.697 / common 0.568, vs control refit on v49ksb 0.690 / 0.556 and canonical 0.708 / 0.581. The gap to canonical is round 101's group moves, not E2.
+- Report: collaboration/claude_inbox/round-E2/itemE2_roundE2_report.md. Nothing canonical changed. Open for Antigravity: G, P, D, E, M (Mode A gate), R (keep the frozen ent19 posteriors for the rescore).

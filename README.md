@@ -34,6 +34,10 @@ narrator widens the interval rather than zeroing the score.
     round E1 delivered (birth-year and era-gate repairs, deterministic
     graph builder g9, candidate graph_v49g3; Daraqutni and Modes A/B
     unchanged); accepted by Antigravity, adoption at the combined rescore. See `collaboration/claude_inbox/round-E1/`.
+    Round E2 (decisions 119-120: Taqrib-join repair, Companion flag, synthesis twins,
+    pointer rows, entry-head span alignment g10 -> candidate v49ksc + graph_v49g4;
+    Daraqutni 75/92, Mode B 51/89, binder golden 46/50, Mode A 36/68/36) delivered, in review.
+    See `collaboration/claude_inbox/round-E2/`.
   - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — round F1b
     accepted by Antigravity (dev 53/53, acceptance 39/52, no longer
     held out); a fresh acceptance sample is needed before promotion.

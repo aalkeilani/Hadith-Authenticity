@@ -25,6 +25,14 @@ Synthesis -> backbone candidates: a backbone row whose header nasab agrees with 
 synthesis row's Taqrib nasab on >= 3 positions (or >= 2 positions plus a shared nisba
 token), with the uniqueness test: no second backbone row passes.
 
+Ruling 119 (Antigravity) fixes: leading «ابنة/بنت X» kept as the ism; nisbas exclude the
+nasab's own words; «بغير/بلا إضافة» glosses; standalone «عبد» not glued onto a nisba;
+Taqrib «[correction]» brackets; header lead-ins («ومن الأوهام:», «وأما:», «وممن …:»), glued
+«تمييز»/«بن», 3-4 letter sigla blocks, 2-letter isms; a cross-referenced header whose own
+entry follows the reference (XREF_AGREE); Taqrib Mubhamat never twin (SYN_MUBHAM); mubhamat
+index chunks out of the (ism, father) index; swaps need cross fits >= 2.5 and strict
+uniqueness in the bucket.
+
 Inputs (cwd): tahdhib_merged_v49ksb.jsonl, graph_v49g3_edges.jsonl.
 Outputs: itemE2_taqrib_audit.jsonl (one record per row with a Taqrib join or synthesis
 match) and a summary on stdout. stdlib only.
@@ -40,7 +48,7 @@ def norm(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 CONN = {'ابن', 'بن', 'بنت', 'ابنه'}
-GLOSS = re.compile(r'^(?:و?ب(?:فتح|ضم|كسر|سكون|التصغير|التشديد|تشديد|الفتح|الضم|الكسر|المهمل|المعجم|مهمل|معجم|نون|التحتاني|تحتاني|الموحد|موحد|المثلث|مثلث|المثنا|مثنا|الفاء|القاف|الزاي|الراء|الياء|اليا|الواو|التخفيف|تخفيف|الجيم|الحاء|الخاء|العين|الغين|الصاد|الضاد|الطاء|الظاء|اللام|الميم|الهاء|التاء|الثاء|الكاف|الشين|السين|الذال|الدال)\S*|مصغر\S*|مفتوح\S*|مكسور\S*|مضموم\S*|مهمل\S*|معجم\S*)$')
+GLOSS = re.compile(r'^(?:و?ب(?:فتح|ضم|كسر|سكون|التصغير|التشديد|تشديد|الفتح|الضم|الكسر|المهمل|المعجم|مهمل|معجم|نون|التحتاني|تحتاني|الموحد|موحد|المثلث|مثلث|المثنا|مثنا|الفاء|القاف|الزاي|الراء|الياء|اليا|الواو|التخفيف|تخفيف|الجيم|الحاء|الخاء|العين|الغين|الصاد|الضاد|الطاء|الظاء|اللام|الميم|الهاء|التاء|الثاء|الكاف|الشين|السين|الذال|الدال)\S*|مصغر\S*|مفتوح\S*|مكسور\S*|مضموم\S*|مهمل\S*|معجم\S*|بغير|بلا)$')
 KUN = {'ابو', 'ابي', 'ام', 'عبد'}
 
 def strip_gloss(toks):
@@ -54,8 +62,19 @@ def strip_gloss(toks):
             out.append(t)
     return out
 
+DIVINE_I = {'الاعلي', 'العلي', 'الغني', 'الباقي', 'الهادي', 'الولي', 'القوي', 'الباري', 'المعطي'}
+def _glue(t, nxt):
+    """May «t nxt» form one name unit? «عبد» is not glued onto a gloss («عبد بغير إضافة») or an
+    «ال…ي» nisba («عمران بن عبد المعافري»), except the divine names in -ي (عبد العلي, عبد الغني)."""
+    if t != 'عبد':
+        return True
+    if nxt in ('بغير', 'بلا', 'ابو', 'ابي', 'ام'):
+        return False
+    return not (nxt.startswith('ال') and nxt.endswith('ي') and nxt not in DIVINE_I)
 def nasab(toks):
     out, i, expect = [], 0, True
+    if len(toks) >= 2 and toks[0] in ('ابنه', 'بنت'):     # «ابنة زيد بن ثابت»: the daughter, not Zayd
+        out.append(toks[0] + ' ' + toks[1]); i, expect = 2, False
     while i < len(toks):
         t = toks[i]
         if t in CONN:
@@ -63,7 +82,7 @@ def nasab(toks):
         if not expect:
             break
         if ((t in KUN or (t == 'عبيد' and i + 1 < len(toks) and toks[i + 1] == 'الله'))
-                and i + 1 < len(toks) and toks[i + 1] not in CONN):
+                and i + 1 < len(toks) and toks[i + 1] not in CONN and _glue(t, toks[i + 1])):
             out.append(('ابي ' if t in ('ابو', 'ابي') else t + ' ') + toks[i + 1]); i += 2
         else:
             out.append(t); i += 1
@@ -72,7 +91,9 @@ def nasab(toks):
 
 # sigla tokens: 1-2 letters, or up to 4 glued letters when a colon follows («دعس:», «دسي:»);
 # never «أم» (a kunya, «أم عيسى»).
-SIGLA_TOK = (r'(?:(?!أم(?=[\s:：)]|$))(?:[خمدتسقعهأبجرلصكنفيزي٤]{1,4}(?=\s*[:：])|[خمدتسقعهأبجرلصكنفيز٤]{1,2})'
+SIGLA_TOK = (r'(?:(?!أم(?=[\s:：)]|$))(?:[خمدتسقعهأبجرلصكنفيزي٤]{1,4}(?=\s*[:：])'
+             r'|[خمدتسقعهأبجرلصكنفيزي٤]{3,4}(?=\s+[خمدتسقعهأبجرلصكنفيزي٤]{1,4}\s*[:：])'
+             r'|[خمدتسقعهأبجرلصكنفيز٤]{1,2})'
              r'|تمييز)')
 SIGLA_BLOCK = re.compile(r'^\s*\(?\s*(?:' + SIGLA_TOK + r'(?=[\s:：)]|$)\s*[:：)]?\s*)+')
 def header_toks(h):
@@ -82,21 +103,43 @@ def header_toks(h):
     «… يقال له:» lead-in; cuts at «روى/روي/روت/يروي عن», «عن:», and the first comma, period
     or bracket."""
     h = h or ''
+    m = re.match(r'^\s*وممن يسمى\s+([^:：]{3,40})[:：]\s*[\d٠-٩]*\s*[-–]?\s*$', h)
+    if m:                                         # «وممن يسمى هارون بن سعد: ٦٥١٣ -» — the name is in the lead-in
+        h = m.group(1)
+    h = re.sub(LEADIN, '', h)
     h = re.sub(r'^\s*باب [^\d٠-٩]{0,40}?(?=من اسمه|[\d٠-٩])', '', h)   # «باب الهاء من اسمه هارون ٦٥٠٥ - س:», «باب السين ٧٨٥٤ - د:»
     h = re.sub(r'^\s*من اسمه[^\d٠-٩•:]*?(?=[\d٠-٩•]|\s[-–]\s)\s*[-–•]?\s*', '', h)
     h = re.sub(r'^\s*روى له[^-–]{0,40}[-–]\s*', '', h)        # «روى له الجماعة. - بخ: أيوب …»
     h = re.sub(r'^\s*[•\-–]\s*', '', h)
     h = re.sub(r'^\s*[\d٠-٩]+\s*[-–]?\s*', '', h)
+    h = re.sub(r'^(\s*\(?)تمييز(?=[^\s:：)])', r'\1تمييز ', h)      # glued «تمييزحفص»
     h = SIGLA_BLOCK.sub('', h, count=1)
+    h = re.sub(LEADIN, '', h)                     # «٤١٧٣ - تمييز وأما: عمار …»
+    h = re.sub(r'^\s*[•\-–]\s*', '', h)
     m = re.search(r'يقال له\s*:', h[:60])
     if m and not re.search(r'(?<!\w)(?:بن|ابن)(?!\w)', h[:m.start()]):   # a lead-in, not an alias
         h = h[m.end():]
     h = re.split(r'روي عن|روى عن|روت عن|يروي عن|(?<!\w)عن\s*:', h)[0]
     h = re.split(r'[،,(\[.]', h)[0]
-    toks = norm(h).split()
-    while toks and ((len(toks[0]) <= 2 and toks[0] not in ('ام',)) or toks[0] == 'تمييز'):
+    hn = re.sub(r'(?<=[ء-ي]{3})بن(?=\s)', ' بن', norm(h))   # glued «عثمانبن»
+    toks = hn.split()
+    while toks and ((len(toks[0]) <= 2 and toks[0] not in ('ام',)
+                     and not (len(toks) > 1 and toks[1] in CONN))      # «حر بن مالك», «ذر بن عبد الله»
+                    or toks[0] == 'تمييز'):
         toks = toks[1:]
     return toks
+
+XREF = re.compile(r'(?:يأتي|ياتي|سيأتي|تقدم|تقدمت)[^.]{0,40}\.\s*(?=[\d٠-٩]*\s*[-–]?\s*(?:\(?\s*[^\s:：]{1,5}\s*\)?\s*){1,8}[:：])')
+def header_tail_toks(h):
+    """Name tokens of the entry that FOLLOWS a cross-reference prefix in the same header
+    («إياس بن ثعلبة … يأتي في الكنى. - د س: إياس بن الحارث …»), or None."""
+    m = XREF.search(h or '')
+    if not m:
+        return None
+    t = header_toks(h[m.end():])
+    return t or None
+
+LEADIN = re.compile(r'^\s*(?:ومن الأوهام|ومن الاوهام|وأما|واما|وممن [^:：]{0,70}?)\s*[:：]\s*')
 
 ALT = re.compile(r'(?<!\w)(?:ويقال|وقيل|يقال|وهو|هو)(?!\w)\s*:?\s*([^،.:]{3,60})')
 def header_alternates(h, H):
@@ -116,11 +159,31 @@ def header_alternates(h, H):
             out.append(alt)
     return out
 
-def taqrib_toks(name):
+def taqrib_toks(name, bracket_replaces=False):
+    """Taqrib name tokens, glosses removed. Editorial brackets normally INSERT text and are
+    read as plain text; with bracket_replaces a one-word bracket replaces the word before it
+    («عبيدة [عبيس]» -> عبيس), tried only when the plain reading conflicts."""
+    name = name or ''
+    if bracket_replaces:
+        name = re.sub(r'\S+\s*\[([^\]\[\s]{2,20})\]', r'\1', name)
     return strip_gloss(norm(name).split())
 
 def nisbas(toks):
-    return {t for t in toks if t.startswith('ال') and len(t) > 3 and t not in ('الله', 'الرحمن')}
+    """True nisbas / laqabs: «ال…» tokens that are NOT words of the nasab chain itself
+    («الحارث» in «نفيع بن الحارث», «الملك» in «عبد الملك» are names). Laqabs without -ي
+    (التمار, الأزرق, البزاز) stay: they discriminate homonyms."""
+    nw = {w for u in nasab(toks) for w in u.split()}
+    return {t for t in toks if t.startswith('ال') and len(t) > 3 and t not in ('الله', 'الرحمن') and t not in nw}
+
+MUBHAM_MARK = ('[]', 'حدثني فلان', 'عن امرا', 'عن رجل')
+def taqrib_mubham(tq):
+    """Taqrib Mubhamat entries (men 8503-8524, women >= 8787) name nobody: never a twin."""
+    try:
+        no = int(str(tq.get('no') or '').strip())
+    except ValueError:
+        no = None
+    nm = norm(tq.get('name') or '')
+    return (no is not None and (8503 <= no <= 8524 or no >= 8787)) or any(norm(m) in nm for m in MUBHAM_MARK if m != '[]') or '[]' in (tq.get('name') or '')
 
 def _key(x):
     """Comparison key for one nasab unit: no article, no trailing hamza/alif, no kunya word."""
@@ -163,8 +226,11 @@ if __name__ == '__main__':
     htoks = [header_toks(r.get('header')) for r in rows]
     hnas = [nasab(t) for t in htoks]
     idx = collections.defaultdict(list)          # (ism, father) -> backbone rows
+    def mubham_chunk(h):
+        h = h or ''
+        return h.lstrip().startswith('•') or (not re.match(r'\s*[\d٠-٩]', h) and re.search(r'(?<!\w)عن\s*[:：]', h[:80]))
     for i in range(BACKBONE + 1):
-        if rows[i].get('merged_into') is None and len(hnas[i]) >= 2:
+        if rows[i].get('merged_into') is None and len(hnas[i]) >= 2 and not mubham_chunk(rows[i].get('header')):
             idx[tuple(hnas[i][:2])].append(i)
     out, cnt = [], collections.Counter()
     for i, r in enumerate(rows):
@@ -174,7 +240,10 @@ if __name__ == '__main__':
         rec = {'row': i, 'degree': deg[i], 'header_nasab': hnas[i]}
         if tq and tq.get('name'):
             tt = taqrib_toks(tq['name']); T = nasab(tt)
-            if i > BACKBONE:
+            if i > BACKBONE and taqrib_mubham(tq):
+                rec.update(kind='synthesis', taqrib_no=tq.get('no'), taqrib_nasab=T, candidates=[])
+                v = 'SYN_MUBHAM'
+            elif i > BACKBONE:
                 # synthesis row: its header IS the Taqrib name; find the backbone twin
                 cands = []
                 for j in idx.get(tuple(T[:2]), []):
@@ -193,6 +262,14 @@ if __name__ == '__main__':
                 if v == 'CONFLICT' and any(compare(alt, T) == ('AGREE', 2) or compare(alt, T)[0] == 'AGREE'
                                            for alt in header_alternates(r.get('header'), hnas[i])):
                     v = 'ALT_AGREE'      # the Taqrib uses a name the header itself gives as an alternate
+                if v == 'CONFLICT' and '[' in tq['name']:
+                    vb, nb = compare(hnas[i], nasab(taqrib_toks(tq['name'], True)))
+                    if vb == 'AGREE':
+                        v, n = 'AGREE', nb  # the editor's bracketed correction is the row's name
+                if v == 'CONFLICT':
+                    tail = header_tail_toks(r.get('header'))
+                    if tail and compare(nasab(tail), T)[0] == 'AGREE':
+                        v = 'XREF_AGREE'  # the row's own entry follows a cross-reference to someone else
                 if v == 'CONFLICT':
                     v = 'CONFLICT_NAME' if n <= 1 else 'CONFLICT_DEEP'
                 rec.update(kind='join', taqrib_no=tq.get('no'), taqrib_nasab=T, taqrib_tabaqa=tq.get('tabaqa'),
@@ -226,7 +303,15 @@ if __name__ == '__main__':
         for a_ in range(len(js)):
             for b_ in range(a_ + 1, len(js)):
                 i, j = js[a_], js[b_]
-                if fit(i, ttoks[j]) > fit(i, ttoks[i]) and fit(j, ttoks[i]) > fit(j, ttoks[j]):
+                fij, fji = fit(i, ttoks[j]), fit(j, ttoks[i])
+                if not (fij > fit(i, ttoks[i]) and fji > fit(j, ttoks[j])):
+                    continue
+                # ruling 119: both cross fits >= 2.5, and each entry fits its new row strictly
+                # better than any other row of the bucket (no half-swaps inside cycles / chains)
+                others = [m for m in members if m not in (i, j)]
+                if (fij >= 2.5 and fji >= 2.5
+                        and all(fij > fit(m, ttoks[j]) for m in others)
+                        and all(fji > fit(m, ttoks[i]) for m in others)):
                     swaps.append((i, j))
     # a row in more than one candidate swap (8163 with 1426 and 8699) is ambiguous: no swap
     inv = collections.Counter(x for p in swaps for x in p)

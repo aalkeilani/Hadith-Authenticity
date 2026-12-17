@@ -1,0 +1,233 @@
+{
+ "daraqutni": {
+  "baseline": "75/92",
+  "frozen_transfer": "75/92",
+  "mursal_mu": "76/92",
+  "E1": "74/75/76"
+ },
+ "ilal_modeA_BEST": {
+  "E2": {
+   "scored": 95,
+   "top1": 36,
+   "top2": 68,
+   "cat_ok": 36,
+   "cat_n": 95,
+   "fired": 67,
+   "tier1": 3,
+   "flips_in": 8,
+   "flips_out": 2
+  },
+  "E1": "38/68/35",
+  "case_flips_E1_to_E2": [
+   {
+    "case": 205,
+    "E1_hit1": true,
+    "E2_hit1": false,
+    "target": 0,
+    "E2_top": 1
+   },
+   {
+    "case": 264,
+    "E1_hit1": true,
+    "E2_hit1": false,
+    "target": 0,
+    "E2_top": 1
+   },
+   {
+    "case": 431,
+    "E1_hit1": false,
+    "E2_hit1": true,
+    "target": 1,
+    "E2_top": 1
+   },
+   {
+    "case": 1306,
+    "E1_hit1": true,
+    "E2_hit1": false,
+    "target": 1,
+    "E2_top": 0
+   }
+  ],
+  "ablation_top1": {
+   "rows_E2+graph_E1": 37,
+   "rows_E1+graph_E2": 37,
+   "rows_ksb+graph_E2": 37
+  }
+ },
+ "ilal_modeB": {
+  "E2": "51/89",
+  "E1": "50/89"
+ },
+ "binder_golden": {
+  "E2": "46/50",
+  "E1": "46/50",
+  "canonical": "46/50",
+  "E2_fails": [
+   23,
+   30,
+   37,
+   47
+  ],
+  "E1_fails": [
+   22,
+   23,
+   37,
+   47
+  ]
+ },
+ "pass1_spearman": {
+  "frozen_cohort_and_common_expanded": {
+   "ent19_canonical|labels_own": {
+    "frozen": [
+     1391,
+     0.708
+    ],
+    "common_expanded": [
+     1763,
+     0.671
+    ]
+   },
+   "ent19_canonical|labels_frozen": {
+    "frozen": [
+     1391,
+     0.708
+    ],
+    "common_expanded": [
+     1627,
+     0.581
+    ]
+   },
+   "refit_ksb_control|labels_own": {
+    "frozen": [
+     1391,
+     0.69
+    ],
+    "common_expanded": [
+     1763,
+     0.652
+    ]
+   },
+   "refit_ksb_control|labels_frozen": {
+    "frozen": [
+     1391,
+     0.69
+    ],
+    "common_expanded": [
+     1627,
+     0.556
+    ]
+   },
+   "refit_ksc_E2|labels_own": {
+    "frozen": [
+     1427,
+     0.697
+    ],
+    "common_expanded": [
+     1807,
+     0.666
+    ]
+   },
+   "refit_ksc_E2|labels_frozen": {
+    "frozen": [
+     1391,
+     0.697
+    ],
+    "common_expanded": [
+     1625,
+     0.568
+    ]
+   }
+  },
+  "live_rows_both_label_sets": {
+   "fit_ksb|labels_ksb|own|n>=0": {
+    "rho": 0.55,
+    "n": 3875
+   },
+   "fit_ksb|labels_ksb|own|n>=3": {
+    "rho": 0.6,
+    "n": 1997
+   },
+   "fit_ksb|labels_ksb|common|n>=0": {
+    "rho": 0.56,
+    "n": 3803
+   },
+   "fit_ksb|labels_ksb|common|n>=3": {
+    "rho": 0.616,
+    "n": 1959
+   },
+   "fit_ksb|labels_ksc|own|n>=0": {
+    "rho": 0.558,
+    "n": 3936
+   },
+   "fit_ksb|labels_ksc|own|n>=3": {
+    "rho": 0.607,
+    "n": 2044
+   },
+   "fit_ksb|labels_ksc|common|n>=0": {
+    "rho": 0.568,
+    "n": 3864
+   },
+   "fit_ksb|labels_ksc|common|n>=3": {
+    "rho": 0.622,
+    "n": 2006
+   },
+   "fit_ksc|labels_ksb|own|n>=0": {
+    "rho": 0.57,
+    "n": 3803
+   },
+   "fit_ksc|labels_ksb|own|n>=3": {
+    "rho": 0.624,
+    "n": 1961
+   },
+   "fit_ksc|labels_ksb|common|n>=0": {
+    "rho": 0.57,
+    "n": 3803
+   },
+   "fit_ksc|labels_ksb|common|n>=3": {
+    "rho": 0.624,
+    "n": 1961
+   },
+   "fit_ksc|labels_ksc|own|n>=0": {
+    "rho": 0.572,
+    "n": 3871
+   },
+   "fit_ksc|labels_ksc|own|n>=3": {
+    "rho": 0.623,
+    "n": 2024
+   },
+   "fit_ksc|labels_ksc|common|n>=0": {
+    "rho": 0.575,
+    "n": 3864
+   },
+   "fit_ksc|labels_ksc|common|n>=3": {
+    "rho": 0.624,
+    "n": 2023
+   }
+  },
+  "note": "ent19_canonical = data/canonical posteriors (fit on v49is; harness check 0.708/0.581). refit_ksb_control = same fit code on v49ksb (E1 table). refit_ksc_E2 = same fit code on v49ksc. labels_own = Taqrib grades of the table the fit read; labels_frozen = ent19 canonical labels."
+ },
+ "graph_g4": {
+  "edges": 69030,
+  "chain_attested": 11363,
+  "attested_share": 0.165,
+  "hop_coverage": 0.4536,
+  "frequent_hops_covered": "2836/5875",
+  "era_plausibility": "30554/30636 = 0.997",
+  "canaries": "Malik-Zuhri reciprocal, Hisham-Urwa kin_resolved, Ibn Uyayna-Zuhri reciprocal, Shuba-Qatada reciprocal",
+  "determinism": "graph_v49g4_edges.jsonl and graph_v49g4.jsonl byte-identical under PYTHONHASHSEED 1 and 12345 (sha256 D49FE70E..., 4D728DFC...)",
+  "identity_bound_e1": 1
+ },
+ "graph_g3": {
+  "edges": 88080,
+  "chain_attested": 10101,
+  "attested_share": 0.115,
+  "hop_coverage": 0.4352,
+  "frequent_hops_covered": "2638/5875"
+ },
+ "contributing_regressions_graph": {
+  "Mamar->Zuhri edge": "g3 yes / g4 yes",
+  "Sufyan ibn Husayn->Zuhri edge": "g3 yes / g4 yes",
+  "Qatada students/teachers": "111/130 -> 109/125",
+  "Zuhri students": "142 -> 142"
+ }
+}
