@@ -78,3 +78,45 @@ to `tools/` under task K1.
 Bukhari scores in v61 should not be read as measurements of Bukhari's
 chains until extraction and binding are re-gated. This is a proposal for
 Pax. Nothing in `data/` has been changed.
+
+## Update 2026-12-17: measured against a 60-chain gold set
+
+The draft gold set is `docs/proposals/bukhari/bukhari_gold_{dev,heldout}.jsonl`:
+60 units (hadith 1–21 plus 40 sampled with seed 2026), split 30/30. It was
+transcribed from the edition text and bound by exact name and sigla. It is
+**DRAFT** until the owner or Pax verifies it.
+
+Run `python3 tools/bukhari/measure.py --split all` to reproduce these
+numbers for canonical v61:
+
+| Metric | Value |
+|---|---|
+| True narrators found in the stored chain (recall) | 44.7% |
+| Stored links that are the right narrator (precision) | 54.9% |
+| Chains exactly right | 2 / 60 |
+
+**The errors are systematic.** The most-used names in Bukhari bind to
+the wrong row. Counts are links in Bukhari v61 chains:
+
+- «شعبة» goes to Ibrāhīm ibn Ṭahmān (row 212, *ibn Shuʿba* in his nasab):
+  589 links. Shuʿba ibn al-Ḥajjāj (row 2432) gets 2.
+- «مالك» goes to Yaḥyā ibn Saʿīd al-Anṣārī (row 6241) and others. Mālik
+  ibn Anas (row 9459) gets 0.
+- «الليث» goes to his son Shuʿayb ibn al-Layth (row 8990): 363 links.
+  al-Layth's own row is 4727, headed «ليث بن سعد» without the article.
+- «شعيب» goes to ʿAmr ibn Shuʿayb (row 4196): 219 links.
+- «أبو اليمان» goes to Muʿallā ibn Rāshid (row 5607, sigla ت ق only): 253
+  links. Al-Ḥakam ibn Nāfiʿ is row 1342.
+- «الزهري» often goes to Abū Salama ibn ʿAbd al-Raḥmān al-Zuhrī (row 6869),
+  through the nisba.
+
+**Coverage gaps in the narrator table.** These Bukhari narrators have no
+row of their own:
+
+- ʿUbayd Allāh ibn ʿAbd Allāh ibn ʿUtba, one of the seven jurists of Medina.
+- Aḥmad ibn ʿAbd Allāh ibn Yūnus.
+- Ibrāhīm ibn Mūsā al-Farrāʾ.
+
+Others exist only as synthesis rows (Ibn Abī Awfā 10251, Mardawayh 9875)
+or as cross-reference rows (Abū Idrīs al-Khawlānī 6780). Some rows lack a
+parsed sigla (Ayyūb al-Sakhtiyānī 9823, Ibn ʿUlayya 423, al-Aswad 504).
