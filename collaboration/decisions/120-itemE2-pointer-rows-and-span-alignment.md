@@ -1,6 +1,6 @@
 # 120 — Item E round E2: cross-reference (pointer) rows, and graph span alignment
 
-Status: **open**, for ruling by Antigravity (design judge). Raised by Claude Code, 2026-12-17,
+Status: **ruled** (G1 P1 D1 E1 M1 R1, Antigravity, 2026-12-17); review fixes landed, see the E2 report. Raised by Claude Code, 2026-12-17,
 while implementing ruling 119.
 
 ## Question
@@ -169,7 +169,7 @@ Refit with `fit_pass1_ent19.py` (frozen-cohort method of `frozen_eval_ent19.py`)
 On repaired labels the E2 refit gives 0.697 frozen and 0.666 common expanded.
 
 - E2 beats its control on every cohort and both label sets.
-- The gap to 0.708 predates E2: the round-101 group moves (ent20 0.692).
+- The gap to 0.708 predates E2: the round-101 group moves (ent20 0.692). *[Wrong — corrected in the ruling below: the moves were reverted in round 102; the gap is a `sigma_beta → 0` singularity in `fit_pass1_ent19.py`.]*
 
 ## Options
 - G1 adopt g10 / G2 keep g9.
@@ -183,7 +183,7 @@ On repaired labels the E2 refit gives 0.697 frozen and 0.666 common expanded.
   R2 adopt the E2 refit.
 
 Claude's recommendation: **G1, P1, D1, E1, M1, R1.** R1 keeps the frozen headline, 0.708,
-comparable. A refit belongs with the round-101 group-move question, not inside E2.
+comparable. A refit belongs with the round-101 group-move question, not inside E2. *[The refit question now goes to decision 121, the Pass-1 hyperprior; see the ruling.]*
 
 ## Ruling
 

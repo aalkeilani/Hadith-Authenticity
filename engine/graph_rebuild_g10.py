@@ -15,7 +15,7 @@ E2 table as input:
         of a wrong one. A span ends at the next head that carries a number or was assigned to a
         row. Measured against chain co-transmission (six books + Musnad Ahmad bound hops):
         g3 88,080 edges / 10,101 chain-attested / hop coverage 0.435 / 2,638 of 5,875 frequent
-        hops; g4 (E2 table) 69,034 / 11,356 / 0.454 / 2,835; reciprocal edges 10,589 -> 17,257.
+        hops; g4 (E2 table) 69,030 / 11,363 / 0.454 / 2,836; reciprocal edges 10,589 -> 17,261.
   E1-bind  every verdict-BIND pair of itemE_bind_v2.jsonl (round E1, ruled by Antigravity) that the
         lists do not already give is added with provenance 'identity_bound_e1' (g4: 1 pair, 9696 -> 4727;
         the other 5 now come from the correctly placed lists).
@@ -73,8 +73,12 @@ def core(h):
 rows = [json.loads(l) for l in open('tahdhib_merged_v49ksc.jsonl', encoding='utf-8')]
 N = len(rows)
 cores = [core(r.get('header') or '') for r in rows]
-MERGED = {i: r['merged_into'] for i, r in enumerate(rows) if r.get('merged_into')}
-def unmerge(i): return MERGED.get(i, i)
+MERGED = {i: r['merged_into'] for i, r in enumerate(rows) if r.get('merged_into') is not None}
+def unmerge(i):
+    seen = set()
+    while i in MERGED and i not in seen:      # follow tombstone chains to the live row
+        seen.add(i); i = MERGED[i]
+    return i
 ERA_MU = {1: 60, 2: 95, 3: 105, 4: 115, 5: 125, 6: 135, 7: 155, 8: 165, 9: 180, 10: 200, 11: 225, 12: 250}
 def era_of(r):
     if r.get('med_death'): return r['med_death']
@@ -119,7 +123,6 @@ HEAD = re.compile(
     r'(?:(?<=\s)|^)(?:([0-9٠-٩]{1,5})\s*[-–]?\s*|[-–•]\s*)(' + SIGB + r'\s*[:：]\s*|\(?تمييز\)?\s*[:：]?\s*)'
     # B: «number -» after a sentence end or a colon; an optional sigla block closed by a dash or colon
     r'|(?:(?<=[.)\]؟:：\n])|(?<=[.)\]؟:：\n]\s)|^)\s*([0-9٠-٩]{1,5})\s*[-–]\s*((?:' + SIGB + r')\s*[-–:：]\s*|\(?تمييز\)?\s*[:：]?\s*)?', re.M)
-NUM_AR = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
 heads = []                                    # (match_start, (name starts), number or None)
 for m in HEAD.finditer(asm_n):
     if m.group(2) is not None:                    # form A: the name follows the sigla block
@@ -395,7 +398,8 @@ def cand_set(i, role, idx):
 edges = {}
 def add_edge(s, t, prov):
     if s == t: return
-    prio = {'reciprocal': 0, 'kin_resolved': 1, 'teachers_only': 2, 'students_only': 2, 'surgical_patch': 3, 'legacy_carry': 4}
+    prio = {'reciprocal': 0, 'kin_resolved': 1, 'teachers_only': 2, 'students_only': 2, 'list_resolved': 2,
+            'identity_bound_e1': 2, 'surgical_patch': 3, 'legacy_carry': 4}
     cur = edges.get((s, t))
     if cur is None or prio[prov] < prio[cur]: edges[(s, t)] = prov
 

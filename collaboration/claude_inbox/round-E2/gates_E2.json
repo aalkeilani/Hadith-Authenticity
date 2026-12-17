@@ -56,7 +56,8 @@
  },
  "ilal_modeB": {
   "E2": "51/89",
-  "E1": "50/89"
+  "E1": "50/89",
+  "rows_also_staged_as_v49is": "51/89 (ilal_score_b_ent26 reads tahdhib_merged_v49is.jsonl)"
  },
  "binder_golden": {
   "E2": "46/50",
@@ -204,7 +205,7 @@
     "n": 2023
    }
   },
-  "note": "ent19_canonical = data/canonical posteriors (fit on v49is; harness check 0.708/0.581). refit_ksb_control = same fit code on v49ksb (E1 table). refit_ksc_E2 = same fit code on v49ksc. labels_own = Taqrib grades of the table the fit read; labels_frozen = ent19 canonical labels."
+  "note": "ent19_canonical = data/canonical posteriors (fit on v49is; harness check 0.708/0.581). refit_ksb_control = same fit code on v49ksb (E1 table). refit_ksc_E2 = same fit code on v49ksc. labels_own = Taqrib grades of the table the fit read; labels_frozen = ent19 canonical labels. CORRECTION (review E2): the 0.708 -> 0.690 gap is a sigma_beta -> 0 Type-II MLE singularity in fit_pass1_ent19.py (degenerate optimum on v49ks: mem abar 8.50), not round-101 group moves (reverted in round 102). With lsb bounded to [-3, 3] (Antigravity diagnostic): v49ks 0.727 / 0.584, v49ksc 0.730 / 0.588. Ruled R1 (keep frozen ent19); hyperprior in decision 121."
  },
  "graph_g4": {
   "edges": 69030,
@@ -214,7 +215,7 @@
   "frequent_hops_covered": "2836/5875",
   "era_plausibility": "30554/30636 = 0.997",
   "canaries": "Malik-Zuhri reciprocal, Hisham-Urwa kin_resolved, Ibn Uyayna-Zuhri reciprocal, Shuba-Qatada reciprocal",
-  "determinism": "graph_v49g4_edges.jsonl and graph_v49g4.jsonl byte-identical under PYTHONHASHSEED 1 and 12345 (sha256 D49FE70E..., 4D728DFC...)",
+  "determinism": "graph_v49g4_edges.jsonl and graph_v49g4.jsonl byte-identical under PYTHONHASHSEED 1 and 12345 (sha256 A8724B61..., 2A9AFDB6...; reproduced independently by Antigravity, review E2)",
   "identity_bound_e1": 1
  },
  "graph_g3": {
@@ -229,5 +230,15 @@
   "Sufyan ibn Husayn->Zuhri edge": "g3 yes / g4 yes",
   "Qatada students/teachers": "111/130 -> 109/125",
   "Zuhri students": "142 -> 142"
+ },
+ "table_v49ksc": {
+  "sha256_prefix": "E5493CCE",
+  "after_review_fixes": "4 rows differ from the reviewed 7C4DFD54 table: 3259, 7634, 7835 is_sahabi True->False; 4618 keeps Taqrib #5559 (XREF_AGREE)"
+ },
+ "regate_after_review_fixes": {
+  "daraqutni": "75/75/76",
+  "modeA": "36/68/36",
+  "modeB": "51/89",
+  "binder_golden": "46/50 (fails 23, 30, 37, 47)"
  }
 }

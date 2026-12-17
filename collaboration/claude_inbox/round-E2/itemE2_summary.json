@@ -11,9 +11,9 @@
   "home_held_target_has_entry": 40,
   "homed": 73,
   "pointers": 104,
-  "purged": 260,
-  "sahabi_to_false": 607,
-  "sahabi_to_true": 235,
+  "purged": 259,
+  "sahabi_to_false": 609,
+  "sahabi_to_true": 234,
   "swap_pairs": 17,
   "twin_held_collision": 8,
   "twin_held_death_conflict": 10,
@@ -23,9 +23,9 @@
   "twins": 138
  },
  "edges_for_8b": "graph_v49g4pre_edges.jsonl",
- "purged_not_homed": 187,
+ "purged_not_homed": 186,
  "live_with_taqrib_before": 7508,
- "live_with_taqrib_after": 7318,
- "live_is_sahabi_after": 786,
+ "live_with_taqrib_after": 7319,
+ "live_is_sahabi_after": 783,
  "pre_existing_duplicate_taqrib_numbers_untouched": 45
 }

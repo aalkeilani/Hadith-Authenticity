@@ -27,17 +27,17 @@ python graph_rebuild_g10.py          # final graph_v49g4
 | Step | Rule (decision) | Rows |
 |---|---|---|
 | swap | mutual SWAP pairs, cross fit ≥ 2.5 both ways, unique in the bucket (119-1) | 17 pairs |
-| purge | CONFLICT_NAME joins → `taqrib` None, kept as `taqrib_misjoin` (119-2a) | 260 |
+| purge | CONFLICT_NAME joins → `taqrib` None, kept as `taqrib_misjoin` (119-2a) | 259 |
 | home | purged entry to its unique backbone home, inverse-unique (119-2b) | 73 (40 held: home has an entry) |
 | twins | SYN_UNIQUE synthesis row → backbone twin, four guards (119-5) | 138 (held: 8(b) 129, target has entry 118, death conflict 10, collision 8, home claim 1) |
 | e1 | round-E1 ruled tombstones not already made by `twins` | 3 (10019→1014, 10347→3086, 10669→4629; the other 2 were twins with the same targets) |
-| sahabi | v2b text rule (119-4) | 607 → False, 235 → True (live is_sahabi 786) |
+| sahabi | v2b text rule (119-4) | 609 → False, 234 → True (live is_sahabi 783) |
 | deaths | Step-1A v4 re-run on rows whose entry changed (119-3) + E2-d guard (120) | 75 prelim / 27 final |
 | pointers | resolvable cross-reference rows tombstoned into their entry (120-P) | 104 |
 
 Before/after:
 - Live rows: 11,010 → 10,765.
-- Live rows with a Taqrib entry: 7,508 → 7,318.
+- Live rows with a Taqrib entry: 7,508 → 7,319.
 - No row was edited by hand. The invariant holds: no live row whose entry E2 introduced or
   changed shares that Taqrib number with another live row.
 - The 45 pre-existing duplicate numbers among untouched joins are counted, not changed. They
@@ -47,13 +47,13 @@ Before/after:
 **Taqrib audit:**
 - AGREE 5,607
 - SHORT 333
-- CONFLICT_NAME 260 (287 before the ruling's guards; 27 rescued by the «عبد» glue, sigla and
-  lead-in fixes)
+- CONFLICT_NAME 259 (287 before the ruling's guards; 27 rescued by the «عبد» glue, sigla and
+  lead-in fixes, 1 more by review fix 5)
 - CONFLICT_DEEP 74
 - VARIANT 34
 - SWAP 34
 - ALT_AGREE 9
-- XREF_AGREE 6
+- XREF_AGREE 7
 - Synthesis rows: UNIQUE 404, NONE 671, MUBHAM 33, AMBIG 43
 
 No AGREE join became worse than in 09f4c98.
@@ -171,15 +171,62 @@ Live cohort, common to both refits, n ≥ 3:
 | repaired ksc labels | 0.622 | 0.624 |
 
 - The fit's own validation: control 0.569 / 0.633, E2 0.585 / 0.643.
-- E2 improves on its control everywhere.
-- The gap to 0.708 predates E2. It is the round-101 group moves (GOAL round 101: ent20 0.692,
-  "the entire cost sits in the group moves"). Those moves are in v49ks/ksb, while the frozen
-  posteriors were fit on v49is.
-- Decision 120 asks whether the combined rescore keeps the frozen ent19 posteriors or refits.
+- **Correction (review E2, Antigravity).** An earlier version of this report blamed the round-101
+  group moves for the gap to 0.708. That was wrong: the moves were reverted in round 102.
+  v49ks differs from v49is only by the 30 Step-5D synthesis tombstones (27,441 vs 27,465
+  groups).
+- **The cause** is a Type-II MLE singularity in `fit_pass1_ent19.py`. `sigma_beta = exp(lsb)`
+  has no hyperprior and collapses to 0.0 in every fit, the frozen ent19 included.
+  - On v49ks the optimizer hits a divide-by-zero and stops at a degenerate point: mem `abar`
+    8.50, against 3.11 on v49is and 3.50 on v49ksc.
+  - So the control row in the table above is degenerate, and the comparison with it is not
+    a measurement of E2.
+  - With `lsb` boxed to [−3, 3] (Antigravity's diagnostic, not adopted), the frozen cohort
+    and common expanded figures are 0.727 / 0.584 for v49ks and 0.730 / 0.588 for v49ksc.
+    Validation A overall goes 0.586 → 0.604.
+- Ruling 120 R1 keeps the frozen ent19 posteriors for the combined rescore. Decision 121 takes
+  up the Pass-1 hyperprior.
 - The Sufyan ibn Ḥusayn Δ ≈ −0.64 regression case is a Pass-2 delta. Pass-2 is frozen and was
   not refit in E2.
 
+## Review E2 fixes (Antigravity: accept with fixes; ruling 120 G1 P1 D1 E1 M1 R1)
+
+| # | Fix | Effect on the data |
+|---|---|---|
+| 1 | Pass-1 diagnosis corrected (§Gates, GOAL.md); decision 121 opened | none |
+| 2 | `graph_rebuild_g10`: `add_edge` priorities for `list_resolved` / `identity_bound_e1`; `MERGED` uses `is not None`; `unmerge` follows tombstone chains | none: graph byte-identical (A8724B61 / 2A9AFDB6) |
+| 3 | `itemE2_apply`: `era_teachers_e2` is in `RESTORE`, so an E2-d rejection is re-tested in the final pass | none |
+| 4 | `itemE2_sahabi_audit`: a «•» chunk emits False (`BULLET_CHUNK`) instead of being skipped. The opening's 400-character fallback for a list-less entry is cut at «روى له». It may only shorten that window: a first cut that let «روى له» *extend* it flipped 4 rows wrongly and was caught in the diff. | 7634, 7835, 3259 → not Companions |
+| 5 | `itemE2_taqrib_audit`: an XREF tail that matches only the ism (SHORT) counts when it shares **two** true nisbas. `nisbas()` no longer counts the token after «عبد». | 4618 keeps Taqrib #5559 |
+
+- **Fix 5 design.** The single-nisba version the review sketched also rescued two wrong joins:
+  - 6780 Abu al-Dahmaʾ al-ʿAdawi was joined to «أبو الدهماء البصري الصغير», tabaqa 8, through
+    the city nisba البصري alone.
+  - 7000 ʿAbd al-ʿAziz ibn ʿAbd al-Samad «shared» «العزيز» with «أبو عبد العزيز».
+
+  Both stay purged under the stricter rule.
+- **Whole-audit diff of fix 5.** Only 4618 changes verdict. One twin candidate (10539)
+  changes only its nisba-evidence list, with the same target.
+- **Nits.**
+  - Done: the g10 docstring counts, the duplicate `NUM_AR`, the stray tab in the apply
+    docstring, and the hashes in `gates_E2.json`.
+  - Left as they are, after review: the `SYN_MUBHAM` «[]» heuristic (4 harmless extra rows) and
+    the pointer-audit nisba union (22/22 verified).
+- **Result.** The fixed `v49ksc` (sha256 E5493CCE…) differs from the reviewed table in exactly
+  4 rows: 3259, 4618, 7634, 7835.
+- **Re-gated:** Daraqutni 75/75/76, Mode A 36/68/36, Mode B 51/89 (rows also staged as
+  `v49is`, which `ilal_score_b_ent26` reads), binder golden 46/50.
+
 ## Residuals (known, not fixed here)
+- **Kunya aliases.** 8 RESOLVED pointer rows carry a kunya that their target's stored header
+  lacks: 2629, 6545, 6571, 6582, 6611, 6650, 6704, 6981. 6650 → 5914, Abu Bakra, is binder
+  golden case 30. Ruling 120-P defers core-alias / kunya propagation to Item A.
+- **Homonym swap.** 3259 and 9748 hold each other's Taqrib entries (#3814 / #3815). The nasab
+  test cannot see this case: same ism and father. It joins the logged AGREE homonym misjoins.
+- **Lost posteriors.** Under R1, 96 of the 245 E2 tombstones had ent19 posteriors. For 11 of
+  them the target has no posterior of its own: 9877→8595, 9896→252, 10054→1204, 10082→1422,
+  10118→1671, 10140→1928, 10156→2061, 10307→9713, 10358→3136, 10526→3752, 10765→5032.
+  Carrying the key over is a question for the combined rescore.
 - Death candidates are mis-scoped on some rows (3832 reads ʿAtaʾ al-Khurasani's entry). This is
   a stage-1 extraction defect; E2 only re-applies the rules.
 - Pointer rows: BULLET_HOLD 67, NONE 51, AMBIG 6 and XREF_ENTRY 20 stay live.

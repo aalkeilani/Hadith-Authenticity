@@ -29,7 +29,7 @@ Order (ruling 119, option 5 guard 4): swap -> purge -> home -> deaths (prelimina
          neighbours, or >= 1 shared neighbour of degree < 20).
  e1      the 5 synthesis tombstones ruled in round E1 (10019->1014, 10187->2252, 10347->3086,
          10508->3639, 10669->4629) that the twin step did not already make; the target takes the
-         synthesis row's 	aqrib where its own number differs (the E1 ruling: 1014, 3086, 4629
+         synthesis row's `taqrib` where its own number differs (the E1 ruling: 1014, 3086, 4629
          hold a homonym's entry with the same ism and father).
  deaths  rows whose `taqrib` changed: Taqrib-caused rejections are restored (era_window_san,
          outside tabaqa window, taqrib_unconfirmed, taqrib_conflict; never
@@ -65,7 +65,8 @@ EDGES = (sys.argv[sys.argv.index('--edges') + 1] if '--edges' in sys.argv
 WINDOWS = {1: (1, 115), 2: (50, 125), 3: (75, 145), 4: (95, 165), 5: (115, 185),
            6: (135, 205), 7: (155, 225), 8: (175, 245), 9: (195, 265),
            10: (215, 285), 11: (235, 305), 12: (255, 330)}
-RESTORE = {'era_window_san', 'outside tabaqa window', 'taqrib_unconfirmed', 'taqrib_conflict', 'era_window_e2'}
+RESTORE = {'era_window_san', 'outside tabaqa window', 'taqrib_unconfirmed', 'taqrib_conflict', 'era_window_e2',
+           'era_teachers_e2'}   # E2-d rejections are re-tested in the final pass (review E2, fix 3)
 
 rows = [json.loads(l) for l in open('tahdhib_merged_v49ksb.jsonl', encoding='utf-8')]
 N = len(rows)

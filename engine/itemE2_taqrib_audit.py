@@ -29,7 +29,7 @@ Ruling 119 (Antigravity) fixes: leading «ابنة/بنت X» kept as the ism; n
 nasab's own words; «بغير/بلا إضافة» glosses; standalone «عبد» not glued onto a nisba;
 Taqrib «[correction]» brackets; header lead-ins («ومن الأوهام:», «وأما:», «وممن …:»), glued
 «تمييز»/«بن», 3-4 letter sigla blocks, 2-letter isms; a cross-referenced header whose own
-entry follows the reference (XREF_AGREE); Taqrib Mubhamat never twin (SYN_MUBHAM); mubhamat
+entry follows the reference (XREF_AGREE; a SHORT tail counts when it shares two true nisbas); Taqrib Mubhamat never twin (SYN_MUBHAM); mubhamat
 index chunks out of the (ism, father) index; swaps need cross fits >= 2.5 and strict
 uniqueness in the bucket.
 
@@ -173,7 +173,10 @@ def nisbas(toks):
     («الحارث» in «نفيع بن الحارث», «الملك» in «عبد الملك» are names). Laqabs without -ي
     (التمار, الأزرق, البزاز) stay: they discriminate homonyms."""
     nw = {w for u in nasab(toks) for w in u.split()}
-    return {t for t in toks if t.startswith('ال') and len(t) > 3 and t not in ('الله', 'الرحمن') and t not in nw}
+    # a token right after «عبد» is the theophoric half of a name («أبو عبد العزيز»), never a nisba
+    # (review E2: row 7000 'shared' «العزيز» with Taqrib «أبو عبد العزيز»)
+    return {t for k, t in enumerate(toks) if t.startswith('ال') and len(t) > 3 and t not in ('الله', 'الرحمن')
+            and t not in nw and not (k and toks[k - 1] == 'عبد')}
 
 MUBHAM_MARK = ('[]', 'حدثني فلان', 'عن امرا', 'عن رجل')
 def taqrib_mubham(tq):
@@ -268,7 +271,8 @@ if __name__ == '__main__':
                         v, n = 'AGREE', nb  # the editor's bracketed correction is the row's name
                 if v == 'CONFLICT':
                     tail = header_tail_toks(r.get('header'))
-                    if tail and compare(nasab(tail), T)[0] == 'AGREE':
+                    cv = compare(nasab(tail), T)[0] if tail else None
+                    if cv == 'AGREE' or (cv == 'SHORT' and len(nisbas(tail) & nisbas(tt)) >= 2):   # SHORT = ism only: needs 2 true nisbas (4618; not 6780)
                         v = 'XREF_AGREE'  # the row's own entry follows a cross-reference to someone else
                 if v == 'CONFLICT':
                     v = 'CONFLICT_NAME' if n <= 1 else 'CONFLICT_DEEP'

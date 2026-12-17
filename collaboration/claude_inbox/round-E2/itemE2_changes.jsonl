@@ -438,7 +438,6 @@
 {"row": 3244, "header": " ٣٧٥٠ - م د: عبد الرحمن بن آدم البصري ، المعروف بصاحب السقاية. مولى أم برثن، ويقال: برثم و", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 3246, "header": " ٣٧٥٢ - قد: عبد الرحمن بن أذينة . عن: ابن عمر (قد) ، حديث: إذا أراد الله أن يخلق النسمة أت", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 3247, "header": " ٣٧٥٣ - د: عبد الرحمن بن أزهر القرشي ، الزهري، أبو جبير المدني. ابن عم عبد الرحمن بن عوف، ", "changes": [{"step": "sahabi", "from": false, "to": true, "formula": "له صحبه", "neg": null}]}
-{"row": 3259, "header": " ٣٧٧٠ - د: عبد الرحمن بن أبي بكر ، حجازي: أمنا جابر بن عبد الله (د) في قميص ليس عليه رداء ", "changes": [{"step": "sahabi", "from": false, "to": true, "formula": "من الصحابه", "neg": null}]}
 {"row": 3260, "header": " ٣٧٧١ - ع: عبد الرحمن بن أبي بكرة ، واسمه: نفيع بن الحارث الثقفي، أبو بحر، ويقال: أبو حاتم", "changes": [{"step": "purge", "taqrib_no": "4021", "conflict_pos": 1}, {"step": "deaths_prelim", "med_from": 173, "med_to": null, "rule": "span_only", "window_tabaqa": null, "manual_override_r101": false}]}
 {"row": 3263, "header": " ٣٧٧٤ - ٤: عبد الرحمن ابن البيلماني ، والد محمد بن عبد الرحمن ابن البيلماني، مولى عمر بن ا", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 3265, "header": " ٣٧٧٦ - ق: عبد الرحمن بن ثابت بن الصامت الأنصاري ، المدني، والد عبد الله بن عبد الرحمن. ", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
@@ -632,7 +631,6 @@
 {"row": 4598, "header": " ٤٨٦٦ - م ٤: قرفة بن بهيس العدوي ، أبو الدهماء البصري. ", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 4613, "header": " ٤٨٨١ - م ٤: قطبة بن عبد العزيز بن سياه الأسدي الحماني الكوفي ، أخو يزيد بن عبد العزيز، وك", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 4615, "header": " ٤٨٨٤ - د س: قطن بن قبيصة بن المخارق الهلالي ، أبو سهلة البصري، وقد تقدم باقي نسبه في ترجم", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
-{"row": 4618, "header": "القعقاع بن اللجلاج، ويقال: حصين بن اللجلاج (س) ، ويقال غير ذلك. تقدم في باب الحاء. ٤٨٨٩ - ", "changes": [{"step": "purge", "taqrib_no": "5559", "conflict_pos": 0}]}
 {"row": 4623, "header": " ٤٨٩٣ - د: قيس بن ثابت بن قيس بن شماس الأنصاري الخزرجي المدني، والد عبد الخبير بن قيس (د) ", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 4624, "header": " ٤٨٩٥ - دسي: قيس بن الحارث ، ويقال: ابن حارثة الكندي، ويقال: المذحجي، ويقال: الغامدي، الأز", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 4625, "header": "٤٨٩٧ - د: قيس بن حبتر التميمي النهشلي ، ويقال: الأسدي، ويقال: الربعي الكوفي، سكن الجزيرة. ", "changes": [{"step": "purge", "taqrib_no": "5578", "conflict_pos": 1}]}
@@ -1096,6 +1094,7 @@
 {"row": 7620, "header": "الطوسي: جماعة، منهم: زياد بن أيوب الطوسي، وعلي بن مسلم الطوسي، ومحمد بن منصور الطوسي. • ال", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 7632, "header": "العطار: جماعة، منهم: داود بن عبد الرحمن العطار، ومرحوم بن عبد العزيز العطار، وآخرون. • الع", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 7633, "header": "العطاردي: جماعة، منهم: أبو رجاء العطاردي، وأبو الأشهب العطاردي، وأحمد بن عبد الجبار العطار", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
+{"row": 7634, "header": "• - العطار: جماعة، منهم: داود بن عبد الرحمن العطار، ومرحوم بن عبد العزيز العطار، وآخرون. •", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": "BULLET_CHUNK", "neg": null}]}
 {"row": 7635, "header": "العكلي: جماعة، منهم: زيد بن الحباب، وغيره. • العلقي: جندب بن عبد الله العلقي البجلي، له صح", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 7637, "header": "العمري: جماعة، منهم: عبيد الله بن عمر العمري، وأخوه عبد الله بن عمر، وآخرون. • العمي: جماع", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 7638, "header": "العمي: جماعة، منهم: زيد العمي، وعقبة بن مكرم العمي، وآخرون. • العنبري: جماعة، منهم: معاذ ب", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
@@ -1112,6 +1111,7 @@
 {"row": 7832, "header": "الأغطش: سعد بن عبد الله الشامي، ويقال: سعيد. • الأفرق، هو: أشعث بن سوار. • الأفطس، هو: سال", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 7833, "header": "الأفرق، هو: أشعث بن سوار. • الأفطس، هو: سالم بن عجلان الأفطس، وإبراهيم بن سليمان الأفطس. •", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 7834, "header": "الأفطس، هو: سالم بن عجلان الأفطس، وإبراهيم بن سليمان الأفطس. • الأفوة، هو: بشر بن السري ال", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
+{"row": 7835, "header": "• - الأعور: جماعة، منهم: الحارث الأعور، وهارون الأعور، وآخرون. • الأعين، هو: أبو بكر محمد ", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": "BULLET_CHUNK", "neg": null}]}
 {"row": 7836, "header": "الأقرع، هو: أبو محمد نافع بن عباس مولى أبي قتادة. • أكبر، هو: بشير الحارثي، له صحبة، قيل: ", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 7837, "header": "الأمين: رسول الله ﷺ، وأبو عبيدة بن الجراح. • أيسر: أبو ليلى الأنصاري والد عبد الرحمن بن أب", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}
 {"row": 7838, "header": "الباقر: أبو جعفر، محمد بن علي بن الحسين. • باني كعبة الرحمن: معروف بن مشكان. • ببه: عبد ال", "changes": [{"step": "sahabi", "from": true, "to": false, "formula": null, "neg": null}]}

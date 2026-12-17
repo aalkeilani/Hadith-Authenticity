@@ -1712,5 +1712,9 @@ Impact measurement (e10 vs e11 rebind of all Item-6 chains: synthesis-terminal r
   - Mode B 51/89 (50).
   - Binder golden 46/50 (=; case 22 fixed, case 30 lost).
   - **ʿIlal Mode A 36/68/36 vs 38/68/35.** All three lost cases (205, 264, 1306) ride on wrong bindings in the frozen ilal_bound_ent3.
-  - Pass-1 refit: frozen cohort 0.697 / common 0.568, vs control refit on v49ksb 0.690 / 0.556 and canonical 0.708 / 0.581. The gap to canonical is round 101's group moves, not E2.
-- Report: collaboration/claude_inbox/round-E2/itemE2_roundE2_report.md. Nothing canonical changed. Open for Antigravity: G, P, D, E, M (Mode A gate), R (keep the frozen ent19 posteriors for the rescore).
+  - Pass-1 refit: frozen cohort 0.697 / common 0.568, vs canonical 0.708 / 0.581. *Correction (review E2):* the gap is not round 101's group moves (reverted in round 102). It is a `sigma_beta → 0` Type-II MLE singularity in fit_pass1_ent19.py: the v49ksb "control" refit is a degenerate optimum (0.690, mem abar 8.50). With `lsb` boxed to [−3, 3]: v49ks 0.727 / 0.584, v49ksc 0.730 / 0.588.
+- Report: collaboration/claude_inbox/round-E2/itemE2_roundE2_report.md. Nothing canonical changed.
+- **Ruling 120 (Antigravity, 2026-12-17): G1, P1, D1, E1, M1, R1.** Review collaboration/reviews/E2-antigravity.md: *accept with fixes*. The independent rebuild matches byte-for-byte under two hash seeds and the gates reproduce. Hand-reads: pointers 20/20, twins 20/20, homes 15/15, swaps 17/17, Companion flips 18/20.
+  - Fixes landed: g10 `add_edge`/`unmerge` hygiene; `era_teachers_e2` in RESTORE; «•» chunks flag False (7634, 7835); the «روى له» cut of list-less openings (3259); SHORT cross-reference rescue with two true nisbas, and «عبد X» never a nisba (4618).
+  - The fixed table differs from the reviewed one in 4 rows; the graph is byte-identical; the gates are unchanged.
+  - Decision 121 is open: a hyperprior for Pass-1's `sigma_beta`.

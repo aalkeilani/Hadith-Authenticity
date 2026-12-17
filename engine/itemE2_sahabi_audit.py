@@ -30,6 +30,10 @@ clause names another person (وجده، وأبوه، وكان أبوه، وعم�
 «لم يلقه», «لم تصح صحبته», «تابعي», and «لم يدرك» only when no «إلا» follows; the opening
 also stops at «عن:» and «•»; «•» index chunks are skipped; a TOC chunk under 200 characters
 with no «روى/روت» falls back to the assembly; «عن: (النبي» and «له ولأبيه صحبة» accepted.
+Review E2 (Antigravity) fixes: a «•» index/glossary chunk now emits new = False (formula
+BULLET_CHUNK) instead of being skipped, so a stale flag cannot survive (7634, 7835); the
+opening also stops at «روى له» (a list-less entry otherwise read into the next note: 3259);
+the Prophet must be the FIRST teacher marker, «عن:» included (7280).
 The Taqrib tabaqa of AGREE joins (itemE2_taqrib_audit verdict AGREE) is used only to
 MEASURE the rule (tabaqa 1 = Companion), never as an input; disagreements are read by hand.
 
@@ -64,10 +68,15 @@ VETO = re.compile(r'(?<!\w)(?:وجده|وابوه|وكان ابوه|وعمه|و�
 TEACH = re.compile(r'روي عن|روى عن|روت عن')
 
 CUT = re.compile(r'روي عن|روى عن|روت عن|(?<!\w)عن\s*:|•')
+RAWA_LAHU = re.compile(r'روي له|روى له')
 def opening(body):
     b = norm(body)
     m = CUT.search(b, 1)
-    return b[:m.start()] if m else b[:400]
+    if m:
+        return b[:m.start()]
+    w = b[:400]                     # list-less entry: the 400-character fallback window,
+    m = RAWA_LAHU.search(w, 1)      # shortened (never lengthened) at «روى له» (3259; review E2)
+    return w[:m.start()] if m else w
 
 def pos_hit(op):
     """First Companion formula whose own clause carries no ancestor/relative/other-person word."""
@@ -156,9 +165,10 @@ if __name__ == '__main__':
     n_backbone = sum(1 for i, r in enumerate(rows) if i <= 9830 and r.get('merged_into') is None)
     for i, body in sorted(text.items()):
         r = rows[i]
-        if body.lstrip().startswith('•'):
-            continue                # v2b (iii): a «•» glossary/index chunk, not the man's entry
-        new, formula, neg, op = flag(body)
+        if body.lstrip().startswith('•'):   # v2b (iii): a «•» glossary/index chunk, not the man's entry:
+            new, formula, neg, op = False, 'BULLET_CHUNK', None, norm(body)[:220]   # flag False (review E2, fix 4)
+        else:
+            new, formula, neg, op = flag(body)
         old = bool(r.get('is_sahabi'))
         a = audit.get(i)
         tab = a.get('taqrib_tabaqa') if a and a.get('verdict') == 'AGREE' else None
