@@ -76,8 +76,29 @@ Two labels per unit:
   - Counts: Ibn Khuzayma «لغيره» 47, «له شاهد» 19; Dārimī «متفق عليه» 211, «بشواهده» 15.
 
 The isnād grade benchmarks the fused score. The corroboration flag is the direct B0 label: does C
-separate flagged from unflagged units? Its n is small (≈ 300) and will be reported with that caveat.
+separate flagged from unflagged units? Its n is small (≈ 340) and will be reported with that caveat.
 The notes are kept as their own column, never written into the unit `body`. No parser changes.
+
+*Built and measured (labels counted, nothing correlated):* `engine/b0_apparatus.py` reads the
+guard-on unit files. The notes already sit at the end of each unit's `body`, so alignment is by
+`seq`; no text offsets are needed. It is stdlib only, and two runs give the same output.
+
+| book | notes (units) | isnād grade: صحيح / قوي / جيد / حسن / ضعيف / ضعيف جدا / none | corroborated | markers |
+|---|---|---|---|---|
+| Dārimī | 3,422 (3,415) | 1,995 / 54 / 147 / 270 / 600 / 15 / 341 | 245 | متفق عليه 211, شواهد 16, بشواهده 15, والحديث صحيح 11, متابع 6, لغيره 3 |
+| Ibn Khuzayma | 1,488 (1,488): al-Aʿẓamī 927, al-Albānī 561 | 786 / 1 / 14 / 234 / 295 / 9 / 149 | 96 | لغيره 45, شواهد 22, له شاهد 19, متابع 11, والحديث صحيح 6, بشواهده 3 |
+
+- Every Ibn Khuzayma note's own number equals its unit's printed number (1,488 / 1,488). That is a
+  check only; the key is `seq`.
+- A seed-125 sample of 16 flagged notes: 16 / 16 really cite outside routes (e.g. «إسناده ضعيف ولكن
+  الحديث صحيح بشواهده», «إسناده حسن قال الألباني: صحيح لغيره»).
+- «none» means no explicit «إسناده X»: «مرسل رجاله ثقات», «حديث صحيح», quotations of al-Haythamī or
+  Ibn Ḥajar. These are left unlabelled, not guessed.
+- Caveat: Dārimī's flag is mostly «متفق عليه» (211 of 245). It marks a hadith that is also in both
+  Ṣaḥīḥs, which says more about the books than about the Companions. Report it apart from the
+  other markers.
+- About 28 Ibn Khuzayma notes that carry no editor name («١٠١ - أخرجه ابن حبان …») are not
+  extracted.
 
 **Q5. Pre-registered reading.** B0 shows signal only if all three hold:
 1. On Tirmidhī half B, non-gharīb grades: the partial Spearman of C with the grade, controlling for
