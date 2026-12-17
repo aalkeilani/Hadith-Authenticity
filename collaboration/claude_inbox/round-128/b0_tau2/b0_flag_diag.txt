@@ -5,20 +5,20 @@
    tau 0.7: n 120 PARSE 27 matcher 0.722 cross 0.595
    tau 0.8: n  80 PARSE 21 matcher 0.700 cross 0.535
    tau 0.9: n  40 PARSE 14 matcher 0.575 cross 0.425
-== drop volume + numbered: kept 190 / 200 pairs
-   tau 0.5: n 190 PARSE 40 matcher 0.446 cross 0.408
+== drop volume + numbered: kept 189 / 200 pairs
+   tau 0.5: n 189 PARSE 40 matcher 0.450 cross 0.413
    tau 0.6: n 152 PARSE 31 matcher 0.589 cross 0.510
    tau 0.7: n 115 PARSE 24 matcher 0.732 cross 0.606
    tau 0.8: n  76 PARSE 19 matcher 0.703 cross 0.542
    tau 0.9: n  36 PARSE 12 matcher 0.583 cross 0.444
-== drop volume + numbered + paragraph: kept 162 / 200 pairs
-   tau 0.5: n 162 PARSE 27 matcher 0.453 cross 0.411
+== drop volume + numbered + paragraph: kept 161 / 200 pairs
+   tau 0.5: n 161 PARSE 27 matcher 0.458 cross 0.416
    tau 0.6: n 129 PARSE 19 matcher 0.617 cross 0.529
    tau 0.7: n  99 PARSE 16 matcher 0.786 cross 0.647
    tau 0.8: n  63 PARSE 12 matcher 0.792 cross 0.611
    tau 0.9: n  29 PARSE  7 matcher 0.690 cross 0.552
-== drop all four: kept 107 / 200 pairs
-   tau 0.5: n 107 PARSE 10 matcher 0.512 cross 0.471
+== drop all four: kept 106 / 200 pairs
+   tau 0.5: n 106 PARSE 10 matcher 0.523 cross 0.482
    tau 0.6: n  87 PARSE  8 matcher 0.636 cross 0.550
    tau 0.7: n  65 PARSE  7 matcher 0.802 cross 0.679
    tau 0.8: n  39 PARSE  4 matcher 0.855 cross 0.697

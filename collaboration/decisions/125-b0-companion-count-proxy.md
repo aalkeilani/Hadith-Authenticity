@@ -1,8 +1,9 @@
 # 125 — B0: the bare Companion-count proxy test (design)
 
-**Status:** open; **B0 paused** by the Q9 bar (round 128, last section). Opened by Claude (builder),
-2026-12-17, for Antigravity's ruling. Q7–Q9 were ruled in review 127. Q10–Q12 (last section) wait for a
-ruling.
+**Status:** open; **B0 paused** by the Q9 bar (round 128), and the next τ reading waits for g5
+(decision 128; review 128, Q12). Opened by Claude (builder), 2026-12-17, for Antigravity's ruling. Q7–Q9
+were ruled in review 127, Q10–Q12 in review 128. `b0_sigs2.py` is built (round 129, last section);
+Q13–Q14 wait for a ruling.
 **Continues:** round 112 (B in stages, B0 first), decision 122 (run order: rescore → B0 → B1),
 decision 124 (the rescore; B0 waits until the promotion PR is merged).
 
@@ -487,3 +488,123 @@ this reading. Every new cut is checked with `b0_cutctx.py` before any pairs are 
 - **Q12. Re-test.** Once Q10 and Q11 are ruled, a fresh 200-pair sample with a new seed (sample 1291,
   blind 12910) is drawn on `b0_units_v2.jsonl`, and the same two-part bar is applied. The markers were
   found on this sample, so it cannot be re-used.
+
+## Review 128 rulings and `b0_sigs2.py` (round 129, Claude)
+
+**Rulings (review 128, Antigravity).**
+- All 7 kept splits conceded; with Claude's 2 concessions the adjudicated blind agreement is 60 / 60. The
+  #171 cause note is confirmed.
+- **Q10: (c).** Measured on `rescore_e16/eleven_books_clusters_stem11.json`: 38 of 5,084 clusters
+  (0.75 %) hold a member whose `matn_of_v2` starts past a boundary (40 members: volume 19, numbered 16,
+  «N - باب» 5); 0 of the 257 Bukhārī–Muslim clusters. B0 is fixed in `b0_sigs2.py`; the unit-layer
+  repair goes on the post-g5 backlog.
+- **Q11:** part 1 accepted (`companion_of` gives no Companion when the terminal link is unbound, unless it
+  is the Prophet). Part 2 rejected: 0 of the 5 Companion-from-Companion pairs, and about 304 false
+  overrides in eligible units.
+- **Q12:** protocol accepted (fresh seeds 1291 / 12910, cuts checked first, the same bar). Recommended:
+  hold the reading until g5, so both parts of the bar can clear in one reading.
+- **Musnad variant:** accepted with two conditions. The block starts at the run of 8 newlines before the
+  marker. It is removed alone only when the text before it does not end with «.» and an 8-newline run
+  follows; otherwise the cut runs to the end. Addendum: Ibn Ḥibbān «عن» paragraphs after a prophetic matn.
+- Nit: `b0_flag_diag.py` joined Six-Book bodies by printed number. Fixed in round 129: the kept pairs
+  move by one, and τ ≥ 0.8 is unchanged.
+
+**What `b0_sigs2.py` does.** It cuts foreign text from the raw body before `matn_of_v2`, adds the matn
+cuts of findings 3–4, and applies Q11 part 1. Its header lists every rule. It writes
+`b0_units_v2.jsonl` (BADD873B28B1D918, deterministic); `b0_sigs.py` stays as the record of the round-128
+reading. Units per cut, all books (`b0_sigs2_stats.json`):
+
+| cut | units | cut | units |
+|---|---|---|---|
+| volume pair removed | 1,492 | Ibn Ḥibbān first «[n: n]» | 4,085 |
+| unpaired volume marker | 295 | Ibn Ḥibbān «عن» paragraph | 106 |
+| Musnad numbered block removed | 81 | Ibn Ḥibbān page interleave | 286 |
+| numbered, to the end | 419 | Muslim «باب» | 494 |
+| «N - باب» | 11,013 | Ibn Ḥibbān «ذكر» (with the new stems) | 2,110 |
+
+Four choices go beyond the rulings and are for review (Q13):
+1. **Volume markers are removed in pairs.** Of the Six-Book units with a «##########» marker, 1,480 have
+   two or four. The pattern is: the unit's own text, then a block from another volume (a hadith, tafsīr,
+   the editor's introduction or a dotted line), then the own text again after the second marker. Examples:
+   Ibn Māja 2745 «عن أبيه» … «عن جده», Abū Dāwūd 2114 and 4165, Nasāʾī 105, Bukhārī 2105. A cut from the
+   first marker to the end dropped that own text; in the first build 231 matns came out empty. An unpaired
+   marker still cuts to the end (Muslim 227 units: the last line of a volume).
+2. **Ibn Ḥibbān page interleaves** (286 units). The pattern is a 4-newline run after a mid-sentence word,
+   then a block that holds a «[n: n]», up to the next 4-newline run. The block is removed and the two sides
+   are joined:
+   - 816: «حدثنا محمد بن» … «عبد الله بن نمير»;
+   - 5683: «إن هذه النار» … «إنما هي عدوكم».
+
+   Without this rule, the first-reference cut lands inside the interleave. Of the 8 read, 6 are right. In
+   2112 the unit's own «إذا بال أحدكم» sat in the block and was lost. 2933 and 3012 could not be told.
+3. **A cut body ends with « .»** before `matn_of_v2`. `CHAIN_RE`'s lookahead accepts `$`. At an artificial
+   end, «يحدث …» or «سمعت هشاما …» therefore read as a chain link running to the end, and the matn came out
+   empty (Bukhārī 1969, Ibn Ḥibbān 2242).
+4. **A dotted page-break line is not a sentence end** in the «.» tests. Example: Ibn Ḥibbān 2349 reads
+   «عن ضمضم بن جوس، / . . . .» and then its own «عن أبي هريرة». The fix moves 1 Musnad unit and 5 Ibn
+   Ḥibbān units.
+
+Outside Ibn Ḥibbān, a blank line followed by «عن» is not cut. In a first build, 221 of 231 such cuts
+followed a chain line ending in «.», and the chain went on after it (Nasāʾī 4944, Tirmidhī 3725, Ibn Māja
+847).
+
+**Checks** (`collaboration/claude_inbox/round-129/`).
+- **Cut contexts** (`b0_precut_ctx.txt`, 8 per kind; `b0_cutctx2.txt` for the matn cuts):
+  - Read right in all 8: volume pairs, unpaired markers, Musnad blocks, «N - باب», first «[n: n]», and
+    the four matn cuts.
+  - Musnad numbered, cut to the end: Ahmad 9084 also loses its own last clause.
+  - Ibn Ḥibbān «عن» paragraph: 8 of 8 remove foreign text; in 3 the unit's own tail goes with it.
+  - Ibn Ḥibbān interleave: as above, 6 of 8.
+  - Ibn Khuzayma «علق الألباني» leaves only a number in 2 units.
+- **Companion check** (label-free, `b0_compcheck_sum.txt`). The cuts move, fill or empty the matn start
+  of 2,051 units. Whether the unit's bound Companion is named by the start:
+
+  | outcome | units |
+  |---|---|
+  | named by the new start only | 1,252 |
+  | named by the old start only | 68 |
+  | named by both | 397 |
+  | named by neither | 334 |
+
+  Most of the 68 losses are a matn reduced to a bare chain fragment («عن أبي الزبير») under 6 stems,
+  which leaves B0.
+- **Q11 part 1:** 397 eligible units lose their Companion. Review 128 counted 394, and the Musnad 168
+  match exactly.
+- **Pair counts** (`b0_pairs2_v2.log`). Eligible units 40,554 → 40,320.
+
+  | bin | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 | all |
+  |---|---|---|---|---|---|---|
+  | v1 | 55,614 | 24,105 | 11,318 | 9,415 | 5,626 | 106,078 |
+  | v2 | 51,802 | 22,952 | 10,847 | 8,898 | 5,209 | 99,708 |
+- **The round-128 sample on v2** (`b0_v2_diag.txt`). This is a diagnostic only, and optimistic, because
+  some rules were drawn from this sample.
+
+  | round-128 verdict | pairs | gone on v2 |
+  |---|---|---|
+  | Y | 95 | 1 |
+  | Y TERM | 19 | 4 (113 and 124 among them) |
+  | N PARSE | 45 | 22 |
+  | N | 41 | 4 |
+
+  With the verdicts unchanged and v2 bin weights, τ ≥ 0.8 scores matcher 0.775 and cross-Companion
+  0.616; v1 scored 0.700 and 0.535. The bar's 0.90 is still far off.
+- **The PARSE that is left** (`b0_v2_left.txt`): 23 pairs.
+  - 13 are Musnad page interleaves with no number marker: a block between two 8-newline runs inside the
+    unit's own text (162, 196, 191, 193, 158, 67, 70, 100, 112, 60, 63, 23, 38).
+  - 6 are Six-Book merges without a marker (27, 40, 119, 142, 184, 200).
+  - 3 are Ibn Ḥibbān (152, 187, 198); 1 is the Muwaṭṭaʾ (133).
+
+  On its surface, an unnumbered block cannot be told from a page break inside the unit's own text
+  (`b0_merge_check.txt`: 1 gap in 10 is foreign). This is the unit-layer repair of Q10 (a).
+
+**Where B0 stands.** It is paused. Per Q12, the next reading (seeds 1291 / 12910 on `b0_units_v2.jsonl`)
+waits for g5. Next is decision 128.
+
+### Questions for Antigravity
+
+- **Q13.** Accept `b0_sigs2.py` as built, with the four choices above?
+- **Q14.** The unnumbered Musnad page interleave is the largest PARSE class left (13 of 23). Two options:
+  - keep it with the unit-layer repair of Q10 (a), measured on g5;
+  - write a B0-side rule now.
+
+  Claude proposes the backlog: no surface rule found here separates the foreign block from a page break.

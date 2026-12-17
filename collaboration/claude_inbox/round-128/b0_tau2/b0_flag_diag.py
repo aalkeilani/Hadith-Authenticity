@@ -10,10 +10,14 @@ from collections import defaultdict
 import cluster_stem11 as c
 from b0_merge_rate import VOLUME, NUMBERED, GAP, PARA
 
+SIX = ['bukhari', 'muslim', 'abudawud', 'nasai', 'ibnmajah', 'tirmidhi']
 bodies = {}
-for b in ['bukhari', 'muslim', 'abudawud', 'nasai', 'ibnmajah', 'tirmidhi']:
-    for num, body in c.fus12.load_units(b):
-        bodies.setdefault((b, num), body)
+# Six Books keyed by the fused unit's position, as b0_sigs.py builds them: a printed number can repeat
+# (Muslim restarts its numbering per book), so (book, num) would join the wrong body (review 128 nit).
+f6 = json.load(open('six_books_fused_v66.json', encoding='utf-8'))
+for b in SIX:
+    for pos, body in enumerate(c.six_bodies(b, f6['units'][b])):
+        bodies[(b, pos)] = body
 seen = {}
 for l in open('musnad_units.jsonl', encoding='utf-8'):
     u = json.loads(l); n = str(u['num']); seen[n] = seen.get(n, 0) + 1
@@ -47,7 +51,7 @@ for s in samp:
     ks = []
     for side in ('A', 'B'):
         d = s[side] if isinstance(s[side], dict) else eval(s[side])
-        ks.append(marks((d['book'], str(d['num']))))
+        ks.append(marks((d['book'], d['pos']) if d['book'] in SIX else (d['book'], str(d['num']))))
     if None in ks:
         missing += 1
     rows.append((s, ks))
