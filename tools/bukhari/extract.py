@@ -24,10 +24,10 @@ MARK = (r"حدثنا|حدثني|حدثتني|حدثه|حدثها|حدثهم|اخ
         r"سمعت|سمع|سمعا|عن|ان|انه|انها|انهما|قال|قالت|يقول|تقول|يحدث|يخبر|ثنا|نا|انا")
 MARK_RE = re.compile(rf"(?:^|\s)(?:و)?(?:{MARK})(?=\s|$)")
 STOP_RE = re.compile(r"(?:\s|^)(?:النبي|رسول الله|نبي الله)(?:\s|$)")
-KIN = {"ابيه": "KIN:father", "ابي": "KIN:father", "ابوه": "KIN:father", "جده": "KIN:grandfather",
+KIN = {"ابيه": "KIN:father", "ابي": "KIN:father", "ابوه": "KIN:father", "اباه": "KIN:father", "جده": "KIN:grandfather",
        "عمه": "KIN:uncle", "امه": "KIN:mother", "امي": "KIN:mother", "اخيه": "KIN:brother", "خالته": "KIN:aunt"}
 TRAIL = re.compile(r"\s(?:في|علي المنبر|وهو|وكان|وكانت|يوم|حين|زوج|قال|قالت|رضي|ام المومنين|مولي)\s.*$")
-NOT_NAME = {"رجل", "رجلا", "امراه", "بعض", "غير", "انه", "انها", "قوله", "ذلك", "هذا", "نحوه", "مثله", "به", "قال", "بهذا"}
+NOT_NAME = {"سمعته منه", "سمعته", "رجل", "رجلا", "امراه", "بعض", "غير", "انه", "انها", "قوله", "ذلك", "هذا", "نحوه", "مثله", "به", "قال", "بهذا"}
 FILLER = {"نحوه", "مثله", "بهذا", "بنحوه", "بمثله", "الحديث", "هذا"}
 PREFIXES = ("بن", "ابن", "ابو", "ابي", "ام", "بنت", "عبد")
 
@@ -68,7 +68,7 @@ def clean_name(seg):
     s = " ".join(words)
     if s in KIN:
         return KIN[s]
-    if s.startswith("ابي "):  # genitive kunya after عن: «عن أبي هريرة»
+    if s.startswith("ابي ") or s.startswith("ابا "):  # genitive/accusative kunya: «عن أبي هريرة», «سمع أبا هريرة»
         s = "ابو " + s[4:]
     if not s or s in NOT_NAME or len(s) < 2:
         return None

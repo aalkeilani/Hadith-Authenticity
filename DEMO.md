@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** K1b-2 Bukhari gold set 2 complete (2026-12-17), `automation/demos/2026-12-17-1200-K1b-2.md`. Each automated run adds a note under
+**Latest demo:** K3b Bukhari binder v2.2 (2026-12-17), `automation/demos/2026-12-17-1500-K3b.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -115,6 +115,10 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **K3b (2026-12-17):** candidate Bukhari chains v2.2. The Companion is kept
+  when named in the accusative, and the chain stops at the first story word.
+  Dev exact chains went from 29 to 37 of 60 and held-out from 23 to 24 of 60.
+  No UI change.
 - **K1b-2 (2026-12-17):** the draft Bukhari gold now has 120 chains (60 dev,
   60 held-out). On the 60 held-out chains, canonical v61 gets 0 exactly right
   and the candidate v2.1 gets 23. No UI change.

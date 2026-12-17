@@ -129,6 +129,8 @@ class Index:
         # kunyas anywhere near the head: «ابو محمد», «ابو اليمان»
         for m in re.finditer(r"\b(ابو|ام) (عبد \S+|\S+)", head):
             self._put(m.group(1) + " " + m.group(2), uid, 3)
+        for m in re.finditer(r"\bابو(ال\S+)", head):     # glued «ابوالتياح»
+            self._put("ابو " + m.group(1), uid, 3)
         for m in re.finditer(r"(?:المعروف|يعرف|لقبه|الملقب)\s+(?:ب)?(ابن \S+|\S+)", head):
             v = m.group(1)
             v = v[1:] if v.startswith("ب") and v[1:].startswith("ابن") else v
@@ -218,6 +220,8 @@ def _drop_al(key):
 def mention_keys(m):
     w = m.split()
     keys = [(m, 1.0)]
+    if w and len(w[0]) > 3 and w[0].endswith("ا"):   # accusative «سمعت انسا», «عديا»
+        keys.append((" ".join([w[0][:-1]] + w[1:]), 0.5))
     if len(w) == 1 and w[0].startswith("ال"):
         keys.append((w[0][2:], 0.0))         # الليث -> ليث
     # drop trailing nisba words: «يحيي بن سعيد الانصاري» -> «يحيي بن سعيد»
@@ -249,6 +253,9 @@ def kin_resolve(ix, prev_uid, kind):
     if prev_uid is None or kind != "KIN:father":
         return {}
     words = [("بن" if (w == "ابن" and i > 0) else w) for i, w in enumerate(ix.core[prev_uid].split())]
+    # compound ism «عبد الله بن ابي قتاده»: drop it so words[1] is the first «بن»
+    if len(words) > 3 and words[0] in ("عبد", "ابو", "ام") and words[2] == "بن":
+        words = [words[0] + "_" + words[1]] + words[2:]
     if len(words) >= 3 and words[1] == "بن":
         father = words[2:14]
         for n in range(len(father), 0, -1):          # longest nasab prefix that names a row
@@ -315,7 +322,7 @@ def list_bonus(ix, uid, prv, nxt, i):
     return b
 
 
-COMPANIONS = {3482, 9106, 9114, 7302, 8417, 9722}   # Ibn ʿUmar, Ibn ʿAbbās, Ibn Masʿūd, Abū Hurayra, ʿĀʾisha, Abū Mūsā
+COMPANIONS = {3482, 9106, 9114, 7302, 8417, 9722, 574}   # Ibn ʿUmar, Ibn ʿAbbās, Ibn Masʿūd, Abū Hurayra, ʿĀʾisha, Abū Mūsā, Anas
 
 
 def is_companion(ix, uid):
@@ -330,7 +337,15 @@ def is_companion(ix, uid):
 
 def is_full_name(ix, m):
     """The whole mention (or it minus trailing nisbas) is a known name form."""
-    return any(ix.forms.get(k) for k, b in mention_keys(m) if b >= 0)
+    w = m.split()
+    core = list(w)
+    while len(core) > 1 and core[-1].startswith("ال") and core[-2] not in CONNECT | {"عبد", "ابو", "ابي"}:
+        core.pop()
+    keys = {m, " ".join(core)}
+    if w and len(w[0]) > 3 and w[0].endswith("ا"):
+        keys.add(" ".join([w[0][:-1]] + w[1:]))
+    # «ابو بكر كتب له ...» is a kunya plus story words, not a full name
+    return any(ix.forms.get(k) for k in keys)
 
 
 def cut_matn(ix, mentions, out):
@@ -342,7 +357,7 @@ def cut_matn(ix, mentions, out):
         m = mentions[len(out) - 1]
         if m.startswith("KIN"):
             break
-        junk = m.split()[0] not in ix.first_words
+        junk = not starts_name(ix, m)
         if not junk and not is_full_name(ix, m) and is_companion(ix, out[-2]):
             junk = True
         if not junk:
@@ -352,8 +367,19 @@ def cut_matn(ix, mentions, out):
     return out
 
 
+def starts_name(ix, m):
+    w0 = m.split()[0]
+    return m.startswith("KIN") or w0 in ix.first_words or (w0.endswith("ا") and w0[:-1] in ix.first_words)
+
+
 def bind_route(ix, mentions):
     """Viterbi over candidate rows; edge (student=chain[i], teacher=chain[i+1])."""
+    # K3b: the isnad ends at the first story word («كنا», «لقد انزل ...»), not
+    # only when story words trail the chain
+    for i in range(2, len(mentions)):
+        if not starts_name(ix, mentions[i]):
+            mentions = mentions[:i + 1]     # keep it: cut_matn drops it and may drop more
+            break
     lattice = []
     for i, m in enumerate(mentions):
         if m.startswith("KIN:"):

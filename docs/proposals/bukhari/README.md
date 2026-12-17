@@ -87,6 +87,40 @@ the same before and after the removal.
 The gold chains are DRAFT. They were written by Claude from the printed text
 and need a human check before they become a benchmark.
 
+## K3b: binder v2.2 (2026-12-17)
+
+Tuned on dev + dev2 (60 chains) only. Held-out was scored after the main
+rules. It was scored again after two late rules (the «اباه» and «سمعته منه»
+entries below), which came from a whole-book spot-check, not from held-out.
+Both held-out scores were the same.
+
+| set | v2.1 recall / precision / exact | v2.2 |
+|---|---|---|
+| dev + dev2 (60) | 0.869 / 0.888 / 29 | 0.900 / 0.894 / 37 |
+| held-out + held-out2 (60) | 0.844 / 0.849 / 23 | 0.837 / 0.848 / 24 |
+| held-out (part 1, 30) | 0.840 / 0.832 / 13 | 0.827 / 0.832 / 13 |
+| held-out2 (30) | 0.848 / 0.866 / 10 | 0.848 / 0.865 / 11 |
+
+Rules:
+* **Accusative forms.** «سمع أبا هريرة» → «ابو هريرة» (extract.py). «سمعت أنسًا»
+  also tries «انس» (bind.py), and the matn cut no longer treats it as a story word.
+* **«اباه» = KIN:father.** «سمعته منه» is ignored instead of ending the chain.
+* **Kinship after a compound ism.** «عبد الله بن أبي قتادة، عن أبيه» now resolves
+  to Abū Qatāda. Before this, `kin_resolve` gave nothing for any «عبد X» / «أبو X»
+  narrator.
+* **The isnad ends at the first story word.** For example «كنا», «لقد انزل …»,
+  not only when such words trail the chain. A kunya followed by story words
+  («أبا بكر كتب له …») after a Companion is also cut.
+* **Glued kunyas** in headers are indexed («ابوالتياح» → «ابو التياح»).
+* **Anas b. Mālik (574)** is added to the Companion list, because his row has no siglum.
+
+Whole book: 1,445 units' chains changed. Links went from 38,489 to 36,757 and
+unbound links from 2,268 to 889. Most of the removed links are story words that
+used to be read as narrators. A random sample of 12 of the 652 units that lost a
+bound tail link was read by hand. Most cuts were right. Two real losses (1555,
+2594) led to the «اباه» and «سمعته منه» rules. One remains (5194, «تذاكرنا عند أبي
+الضحى» before the Companion), and 857 is a mawqūf report cut before Ibn ʿUmar.
+
 ## K1b part 1: gold set 2 (2026-12-17)
 
 `tools/bukhari/sample_gold.py` draws 60 more units with seed 2027. The
