@@ -22,7 +22,10 @@ glued to a name dropped when the chain resumes right after them (ASIDE_RX / RESU
 audition frames «أنه/أنهما سمع(ا) X», «سمعاه من X», «يحدث/تحدث/يخبر (به) عن»; «ثنى» = حدثني;
 the «سمعت X يسأل Y … فقال: سمعت Z» frame (X only asks; Y is the link); encounter frames
 «جلست/ذهبت إلى X» and «عدنا X»; a source's own first-person account opening the terminal's
-speech («يقول: قال عمر: حملت …»).  Measured in round-F1b/item6_roundF1b_report.md.
+speech («يقول: قال عمر: حملت …»).  Review fixes (Antigravity, collaboration/reviews/F1b-antigravity.md):
+the dialogue route continues through «عن» and و-frames, the author's own «قال أبو داود: وحدثنا X»
+is a separate route; «أنه سمع X» runs before the «سمع X ، عن» rewrite; «لِأُبَيٍّ» (shadda) is
+Ubayy, not kin.  Measured in round-F1b/item6_roundF1b_report.md.
 
 Contract: parse(text) -> list[dict] with keys book, seq, num, section, body, chains,
 balagha, an_subject (+ optional notes).  stdlib only, deterministic, CR/LF-invariant.
@@ -1712,7 +1715,7 @@ FRAME_ALT = r'(?:سمعت|حدثنا|حدثني|أخبرنا|أخبرني|ثنا
 
 # Round F1b. An aside starts with one of these remark openers, carries no frame, quotation or
 # mention of the Prophet, and is at most ~80 characters; RESUME_RX is the chain resuming after it.
-ASIDE_RX = (r'(?:وحفظته|وسمعته|وأثبته|وحدي|وكنا|وكان|وكانت|ويكنونه|ويكنى|يسمى|لا\s+نحتاج|كما\s+أقول|ما\s+لا\s+أحصي'
+ASIDE_RX = (r'(?:و?حفظ(?:ت|نا)ه|وسمعته|وأثبته|وحدي|وكنا|وكان|وكانت|ويكنونه|ويكنى|يسمى|لا\s+نحتاج|كما\s+أقول|ما\s+لا\s+أحصي'
             r'|كم\s+مرة|غير\s+مرة|مرارا|لم\s+نجده)(?![' + AR + r'])'
             r'(?:(?!حدثنا|حدثني|أخبرنا|أخبرني|ثنا|سمعت|رسول|النبي|يحدث|حدث|يروي|روى|رواه|ﷺ|[«»:])[^«»:ﷺ]){0,80}?')
 # a verb of telling right before «أنه سمع X» makes X someone else's source (an encounter scene)
@@ -1749,6 +1752,9 @@ def f1_clean(s):
     s = re.sub(r'(?<=' + L_ + r')\s+أو\s+(?:' + L_ + r'+\s+){0,3}?' + L_ + r'+(?=\s*(?:[،,]|قال|عن|-))', ' ', s)
     # a quotation mark opened before an audition frame or an أنّ clause hides the link
     s = re.sub(r'«\s*(?=(?:سمعت|سمع|سألت|حدثني|أخبرني|حدثنا|أخبرنا|أن|أنه|أنها)(?!' + L_ + r'))', ' ', s)
+    # «أنه سمع X يحدث» / «أنهما سمعا X يقول»: an audition frame after a link (F1b; must run before the «سمع X، عن» rewrite below, review F1b #2)
+    s = re.sub(r'(?<!' + L_ + r')(أنه|أنها|أنهما|أنهم)\s+(?:سمع|سمعت|سمعا|سمعوا|سمعتا)\s+(?:من\s+)?(?=' + L_ + ')',
+               _audition, s)
     # «أخبرني أبو إسحاق، سمع أبا الأحوص، عن عبد الله»: سمع X then عن continues the chain
     s = re.sub(r'(?<!' + L_ + r')سمع\s+((?:' + L_ + r'+\s+){0,4}?' + L_ + r'+)\s*[،,]\s*(?=عن\s)', r'عن \1 ، ', s)
     # Sufyan's asides inside the isnad
@@ -1764,15 +1770,13 @@ def f1_clean(s):
     # collector's remark about his shaykh is dropped when the chain resumes right after it.
     s = re.sub(r'(?<=' + L_ + r')\s*[،,]?\s+' + ASIDE_RX + r'(?=\s*[،,]?\s*(?:(?:قال|يقول)\s*:?\s*)?' + RESUME_RX + ')',
                ' ، ', s)
-    # «أنه سمع X يحدث» / «أنهما سمعا X يقول»: an audition frame after a link
-    s = re.sub(r'(?<!' + L_ + r')(أنه|أنها|أنهما|أنهم)\s+(?:سمع|سمعت|سمعا|سمعوا|سمعتا)\s+(?:من\s+)?(?=' + L_ + ')',
-               _audition, s)
     # «سمعت X يسأل Y (عن …؟) فقال: سمعت/أخبرني Z»: X only asks; Y answers with his own route
     s = ASK_RX.sub(lambda m: 'سمعت ' + m.group(1) + ' يقول: ', s)
     # «سمعاه من X» / «سمعوه من X» / «سمعه من X» = «عن X»
-    s = re.sub(r'(?<!' + L_ + r')(?:سمعه|سمعاه|سمعوه|سمعناه)\s+من\s+(?=' + L_ + ')', 'عن ', s)
+    s = re.sub(r'(?<!' + L_ + r')(?:سمعه|سمعاه|سمعوه|سمعناه)\s*من\s+(?=' + L_ + ')', 'عن ', s)
     # «يحدث، عن» / «يحدثه عن» / «تحدث عن» / «يخبر به عن» / «يخبر عن» = «يحدث عن»
-    s = re.sub(r'(?<!' + L_ + r')(?:يحدث|يحدثه|تحدث|تحدثه|يخبر|يخبره|تخبر)(?:\s+به)?\s*[،,]?\s+عن\s', 'يحدث عن ', s)
+    s = re.sub(r'\s+(?:و)?لم\s+يذكر\s+فيه\s+عن\s+', ' ، ولم يذكر فيه ', s)   # F1b: the omitted link is a note, not a hop
+    s = re.sub(r'(?<!' + L_ + r')(?:يحدث|يحدثه|تحدث|تحدثه|يخبر|يخبره|تخبر|يحدثون|يحدثان|يخبرون)(?:\s+به)?\s*[،,]?\s+عن\s', 'يحدث عن ', s)
     # inverted «قال X: (قال:) سمعت …» / «قال X، عن …» after a link: X is the next link
     def inv(m):
         nm = m.group(1)
@@ -1835,6 +1839,9 @@ def apply_doubts(chains, head):
 
 
 SPEAKER_FRAMES = {'ثنا', 'حدثنا', 'حدثني', 'اخبرنا', 'اخبرني', 'سمعت'}
+# F1b (review #1): «قال المسعودي: وحدثنا جعفر …» / «قال عمرو: عن سعيد …» continue the route
+ASK_OPEN = {'من', 'هل', 'ما', 'كيف', 'اين', 'متي', 'اما', 'الا'}   # a question opens the speech
+SPEAKER_FRAMES_F1B = SPEAKER_FRAMES | {'عن', 'وحدثنا', 'وحدثني', 'واخبرنا', 'واخبرني'}
 # the two collectors and their recension transmitters: «قال أبو داود: …» is the author's voice
 F1_AUTHORS = {' '.join(akey(x) for x in n.split()) for n in (
     'أبو داود', 'أبو داود الطيالسي', 'يونس', 'يونس بن حبيب', 'الحميدي', 'أبو بكر الحميدي',
@@ -1870,11 +1877,13 @@ def speaker_link(toks, chains, cfg):
         k0 = akey(w[0])
         if k0.startswith('ل') and k0 not in ('لبيد', 'لقمان', 'ليث', 'لوط'):
             continue                    # «قال لابن عباس»: the addressee, not a speaker
+        if F1_EXT and re.match('(?:حدث|اخبر|ثنا)', akey(w[0])):
+            continue                    # F1b: «قال حدثونا عن منصور» — an unnamed plural source, not a name
         nm = trim_terminal(finish_name(w, 'acc'))
         if not nm or any(nm == x or nm.split()[0] == x.split()[0] for c in chains for x in c):
             continue                    # «قال عمرو: …» = the wording of a narrator already in the chain
         j2 = skip_p(toks, je)
-        if akey(tok(toks, j2)) not in SPEAKER_FRAMES:
+        if akey(tok(toks, j2)) not in SPEAKER_FRAMES_F1B:
             # «قال لي الأعمش: ألا أحدثك حديثا جيدا؟ حدثني إبراهيم …»: the speaker's own frame a
             # few words on (no mention of the Prophet in between)
             for j3 in range(j2 + 1, min(len(toks), j2 + 12)):
@@ -1885,8 +1894,13 @@ def speaker_link(toks, chains, cfg):
                     if w3 and is_named(w3) and akey(w3[0]) not in SCAN_NOT_NAMES:
                         j2 = j3
                     break
-        if akey(tok(toks, j2)) in SPEAKER_FRAMES:
+        if akey(tok(toks, j2)) in SPEAKER_FRAMES_F1B:
             sub, _ = parse_isnad(toks, cfg, start=j2)
+            if sub and F1_EXT:
+                sub = [x for x in sub if not any(akey(y).startswith('لم ') or akey(y) == 'لم' for y in x)] or sub
+            if sub and F1_EXT and ' '.join(akey(x) for x in nm.split()) in F1_AUTHORS:
+                # F1b: «قال أبو داود: وحدثنا ابن فضالة …» — the author's own second route, not a link
+                return chains + [x for x in sub if x not in chains], nm
             if sub:
                 return [c + [nm] + x for c in chains for x in sub], nm
             continue
@@ -1896,7 +1910,11 @@ def speaker_link(toks, chains, cfg):
             return [c + [nm] for c in chains], nm
         # F1b: «يقول: قال عمر بن الخطاب: حملت على فرس … فسألت رسول الله ﷺ» — the source's own
         # first-person account opens the terminal's speech (the Prophet follows within 40 tokens)
-        if q <= start + 4 and tok(toks, je) == ':' and akey(tok(toks, q - 1)) != 'ثم' \
+        p1 = next((r for r in range(je + 1, min(len(toks), je + 41)) if is_prophet(toks, r)), None)
+        if q <= start + 4 and tok(toks, je) == ':' and akey(tok(toks, q - 1)) != 'ثم' and p1 is not None \
+                and not any(akey(x).startswith('ل') for x in w[1:]) \
+                and akey(tok(toks, je + 1)) not in ASK_OPEN \
+                and not any(toks[r] in ('؟', '?') for r in range(je + 1, p1)) \
                 and strip_h(tok(toks, n0)) != 'على' and ' '.join(akey(x) for x in nm.split()) not in F1_AUTHORS \
                 and any(is_prophet(toks, r) for r in range(je + 1, min(len(toks), je + 41))):
             return [c + [nm] for c in chains], nm
@@ -1977,6 +1995,23 @@ def relay_link(toks, chains, cfg):
     return chains, None
 
 
+UBAYY_RX = re.compile('أ\u064F?ب\u064E?ي[\u064B-\u0650\u0652]*\u0651')   # أُبَيٍّ: shadda on the ya
+# «my/his father» as a word of its own (not «ابن أبي X», the name of a narrator)
+_HK = '[\u064B-\u0650\u0652]*'                 # harakat without the shadda
+FATHER_RX = re.compile('(?<![\u0621-\u064A])أ' + _HK + 'ب' + _HK + '(?:ي' + _HK + '(?:ه' + _HK + ')?|ا' + _HK + 'ه' + _HK
+                       + '|و' + _HK + 'ه' + _HK + ')(?![\u064B-\u0652]*[\u0651\u0621-\u064A])')
+
+
+def has_father_word(head):
+    for m in FATHER_RX.finditer(head):
+        if re.search('[\u0621-\u064A][\u064B-\u0652]*$', head[:m.start()]):
+            continue                    # «لِأُبَيٍّ»: a prefixed word
+        prev = head[:m.start()].split()
+        if not prev or strip_h(prev[-1]).lstrip('و') not in ('بن', 'ابن'):
+            return True
+    return False
+
+
 def f1_parse(text, book, cfg, root_rx, root_names):
     units = mark_fragments(drop_empty_units(split_units(text)))
     res = []
@@ -2017,6 +2052,9 @@ def f1_parse(text, book, cfg, root_rx, root_names):
             chains = [c[1:] if akey(c[0]) in root_names else c for c in chains]
             chains = [c for c in chains if c]
         chains = apply_doubts(chains, head)
+        if UBAYY_RX.search(head) and not has_father_word(head):
+            # F1b (review #4): «لِأُبَيٍّ / أُبَيٌّ» is Ubayy (ibn Ka'b), not «my father»
+            chains = [[('أبي' if x == 'أبيه' and k == len(c) - 1 else x) for k, x in enumerate(c)] for c in chains]
         chains = [[f1_name(x) for x in c] for c in chains]
         chains = drop_junk(chains)
         if u.get('fragment_of') is not None and cut is None:
