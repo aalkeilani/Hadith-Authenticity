@@ -1,0 +1,7 @@
+﻿C0 {"n": 2240, "rho_fused": 0.11607441037938929, "rho_single": 0.13091830598543527, "rho_fused_triple4": 0.1187029778177714, "auc_strata_fused": 0.603}
+D10 {"n": 2154, "rho_fused": 0.1510074326533985, "rho_single": 0.15879013630733949, "rho_fused_triple4": 0.1578601897471092, "auc_strata_fused": 0.63}
+D1112 {"n": 2153, "rho_fused": 0.17528519043183216, "rho_single": 0.17651635580971126, "rho_fused_triple4": 0.18103386532367516, "auc_strata_fused": 0.638}
+D13 {"n": 2189, "rho_fused": 0.17272321325908016, "rho_single": 0.17592718827378034, "rho_fused_triple4": 0.17925274011188974, "auc_strata_fused": 0.634}
+E2 {"n": 2225, "rho_fused": 0.188403634809747, "rho_single": 0.18795037769204165, "rho_fused_triple4": 0.1996002185357746, "auc_strata_fused": 0.645}
+R {"n": 2225, "rho_fused": 0.22959157149011947, "rho_single": 0.23058065597842678, "rho_fused_triple4": 0.23253325892154247, "auc_strata_fused": 0.672}
+R_srcF {"n": 2225, "rho_fused": 0.23508935263911196, "rho_single": 0.2355923606946072, "rho_fused_triple4": 0.23932445423589746, "auc_strata_fused": 0.674}

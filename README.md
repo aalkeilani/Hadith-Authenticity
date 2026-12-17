@@ -42,8 +42,14 @@ narrator widens the interval rather than zeroing the score.
     See `collaboration/claude_inbox/round-E2/`.
     The 121 cascade is built (fit_pass1_ent21 -> fit_pass2_rank8 -> layer3_build_ent21) and every
     ruling-121 gate passes: Sufyan -> al-Zuhri delta -0.622, Daraqutni 77/92, Mode A 37/71/33,
-    Mode B 50/89. Decision 122 (combined rescore plan) is open. See
-    `collaboration/claude_inbox/round-121-cascade/`.
+    Mode B 50/89. See `collaboration/claude_inbox/round-121-cascade/`.
+  - Combined rescore (decision 122, ruled): step 1 (Item-6 re-parse with the terminal guard) and
+    steps 2-4 are built: `fit_pass2_rank9`, `layer3_build_ent22`, binder `fusion_v49e12`,
+    `ilal_bound_ent4`, and the successors `musnad_fusion8` / `item6_fusion2` that import e12.
+    Building e12 surfaced binder and extractor defects shared by every binder since e10 (the
+    Arabic-comma token bug; chains that stop one name before the Companion). Decision 123 (open)
+    puts them, the D6 decomposition and a chain-source rule question to Antigravity before the
+    11-book run. See `collaboration/claude_inbox/round-122-step2/`.
   - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — round F1b
     accepted by Antigravity (dev 53/53, acceptance 39/52, no longer
     held out); a fresh acceptance sample is needed before promotion.

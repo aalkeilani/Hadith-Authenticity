@@ -1768,3 +1768,30 @@ Impact measurement (e10 vs e11 rebind of all Item-6 chains: synthesis-terminal r
     - One person on two live rows (backbone without a Taqrib join + Taqrib-only stub: ʿAlī 3954 / 10573, the stub flagged non-Companion). 45 Taqrib numbers sit on more than one live row.
     - The «الحجاج / حجاج» article mismatch.
   - Decision 122 extended: D1 measured (fused medians −0.035 to −0.060 per book; Muslim most), D6 (the E2 stack alone raises the medians by +0.025 to +0.075, to be explained), D7. Nothing canonical changed.
+## Round 122 — The combined rescore: plan ruled; steps 1–4 built; decision 123 opened (2026-12-17)
+- **Decision 122 (Claude Code), ruled by Antigravity** (review collaboration/reviews/121c-122-antigravity.md):
+  - D1 (b): `layer3_build_ent22` without the boolean tadlīs fallback, with the `sama_pos` unmerge fix. Per-hop ṣīgha tiers (c) come after the rescore.
+  - D2 is moot under T1. D3 goes into e12, with a check of the unquoted «قال:» Companion loss.
+  - D4: rebind the ʿIlal chains now (`ilal_bound_ent4`) and report ent3 beside it.
+  - Gates amended: binder golden ≥ 47/50 with case 30 and 0 regressions; scored-unit coverage (decompose drops > 2 %); a rank9 resolution gate; A2 / Item G / cluster sanity; the Ibn Ḥibbān guard diff; the held-out hon AUC.
+  - D6 must be decomposed before the run. D7: rank8 is repaired as `fit_pass2_rank9`. E3 (one person on two rows) is deferred; ksc + g4 stay frozen.
+- **Step 1 (fbffe38):** Item-6 units re-parsed with the 13b terminal guard; `tirmidhi_validate_v62`.
+- **Steps 2–4 (Claude Code; bundle collaboration/claude_inbox/round-122-step2/):**
+  - `fit_pass2_rank9`: 208 records (hon 81, mem 127). Gate: 0 chunk, 0 unanchored and 0 non-g4 era targets. Yaḥyā b. Saʿīd binds 6241 (27 records), the synthesis row 10949 none. Sufyān b. Ḥusayn → al-Zuhrī Δ_mem −0.622 ± 0.525; Maʿmar none. Rebuilds byte-identically.
+  - `layer3_build_ent22`: 69,305 edges; 82 p_link changes against ent21 (the 5 boolean rows, the (1419, 605) clamp); mean P_link 0.854. Rebuilds byte-identically.
+  - `fusion_v49e12` = e11 + D3 + D8 + D9 + D10 + D11 + D12 + D13 (decision 123). D3 restores no golden case; case 30 needs D9, kin resolution through synthesis twins. D10 fixes the Arabic-comma token bug: a bare «الزهري» could not reach al-Zuhrī by name. D11–D13 rewrite chain extraction: 68 % of Six-Book first chains stopped one name before the Companion.
+  - Binder golden: E2 stack 47/50 (case 30 back, 0 regressions); canonical stack 46/50.
+  - `ilal_bound_ent4`: 269 cases, 177 fully bound. Hand sample: 84 % of changed bound positions right (ent3: 11 %).
+  - `graph_rebuild_g11` (E3-t) measured, not adopted: it does not restore case 30 and breaks the g4 freeze.
+  - D6 decomposed (decision 123): Six-Book scored units 25,477 (v61) → 26,230 on the rescore stack.
+    - e11's coverage loss is undone by D8.
+    - D10 doubles al-Zuhrī's bound occurrences.
+    - D11 + D12 lower the medians by 0.07–0.26. That is a correction: ≤ 2-node head chains had scored about 0.70 as infallible sources, and chains now reach the Companion, whose hop is charged (Companion-terminal share 0.19 → 0.60). Muslim's v61 lead over Bukhārī was mostly the head-chain artifact.
+    - The E2 stack adds +0.02 and the fit −0.007.
+    - Held-out Tirmidhī check (never fitted): ρ 0.116 → 0.230, strata AUC 0.603 → 0.672.
+  - The D6 work also exposed the chain-source rule: a non-Companion terminal enters `fuse_unit` as infallible (decision 123 Q6).
+  - Successors `musnad_fusion8` and `item6_fusion2` import e12. Scratch previews on the rescore stack:
+    - Musnad 21,573 scored (v4 21,999), p50 0.282 (0.360).
+    - Item-6 has no coverage drop. The Muwaṭṭaʾ median 0.348 → 0.532 is a repair: e10 bound the root «مالك» to Yaḥyā b. Saʿīd or Anas.
+  - Coverage drops over 2 %: Abū Dāwūd −6.1 % and Tirmidhī −2.4 %, decomposed (unresolved kin terminals, anonymous terminals, chains under 3 names).
+- **Decision 123 (open):** D9, D10, D8, ent4, g11, D11–D13, the chain-source rule (Q6) and the coverage drops (Q7), before the 11-book run. Nothing canonical changed.
