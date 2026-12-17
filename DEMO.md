@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** K6 canonical vs candidate Bukhari chains (2026-12-17), `automation/demos/2026-12-17-2100-K6.md`. Each automated run adds a note under
+**Latest demo:** K7 thin evidence behind Bukhari's chains (2026-12-17), `automation/demos/2026-12-18-0000-K7.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -120,6 +120,10 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **K7 (2026-12-17):** a report on the thin evidence behind Bukhari's chains.
+  Headline: Shuʿba b. al-Ḥajjāj, in 745 Bukhari chains, has no fitted
+  posterior. v61 hides this by binding «شعبة» to Ibrāhīm b. Ṭahmān.
+  See `docs/proposals/bukhari/thin_evidence.md`. No UI change.
 - **K6 (2026-12-17):** every Bukhari hadith page shows the canonical chain and
   the candidate chain side by side. Each card shows the name as read in the
   text, and a chain-check flag lists the names the canonical chain misses.
