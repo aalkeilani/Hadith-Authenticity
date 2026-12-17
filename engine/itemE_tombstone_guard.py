@@ -39,7 +39,7 @@ def nasab(core):
         if not expect:
             break
         if t in ('ابي', 'ابو', 'ام', 'عبد') and i + 1 < len(w):
-            out.append(('عبد ' if t == 'عبد' else 'ابي ') + w[i + 1]); i += 2
+            out.append(('ام ' if t == 'ام' else 'عبد ' if t == 'عبد' else 'ابي ') + w[i + 1]); i += 2
         else:
             out.append(t); i += 1
         expect = False

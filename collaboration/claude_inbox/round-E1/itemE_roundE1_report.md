@@ -38,7 +38,7 @@ rows failed the era gate led to two defects upstream of Item E:
 |---|---|---|
 | E1-a | `engine/itemE_birth_sanitize.py` (new) | R1: birth 1001–1009 → 111–119 (exact inverse of the parse bug, applied only below the row's death). R2: birth ≥ median death or > 400 → None (neutral; never invented). Writes `tahdhib_merged_v49ksb.jsonl` + `birth_sanitized` provenance per row. |
 | E1-a′ | `engine/extraction/stage1_extract.py` | `parse_year`: multiply only a unit < 10 by an un-conjoined hundred. «سبع عشرة ومئة» = 117, «ثلاث ومائة» = 103 (was None), «ثلاث مائة وعشرين» = 320. Re-extraction **not** run; the dataset is repaired by E1-a. |
-| E1-b | `engine/graph_rebuild_g9.py` (new = g8 + E1-a input + E1-b + E1-c) | `era_strict` rule 3 gets the same `−5 ≤ ds − dt` lower bound as rules 1 and 4. |
+| E1-b | `engine/graph_rebuild_g9.py` (new = g8 + E1-a input + E1-b + E1-c) | `era_strict` rule 3 (long-lived student, birth known) gets rule 2's bounds: `−5 ≤ ds − dt` and `bs + 4 ≤ dt`. (The second bound was added after review: with corrected births, rule 3 admitted teachers who died before the student's birth — al-Walid ibn Muslim b. 119 ← Sa'id ibn Yasar d. 117.) |
 | E1-c | same | Token pools ordered by (size, token). Equal candidate scores keep the int-set order (seed-independent). Ordering those by row id too was tried and **rejected**: it moved ~1,400 edges for no principled gain. |
 | — | `engine/itemE_bind_v2.py` (new) | Identity bindings under 8(a), asking the ruling's question (below). |
 | — | `engine/itemE_tombstone_guard.py` (new) | 8(b) neighbour guard + nasab and death consistency for the 69 held duplicates. |
@@ -58,20 +58,33 @@ its cause):
 | births only | — | +124 / −2 (94 of the +124 reversed) | worse |
 | rule-3 bound only | — | +4 / −331 (all 331 reversed) | — |
 | births + bound | — | +35 / −333 | — |
-| **g3 = g9 (births + bound + determinism)** | **88,096** | **vs g2 canonical: +74 / −383** | **90 / 31,495** (0.987 → 0.997) |
+| g3 first cut (reviewed) | 88,096 | vs g2: +74 / −383 | 90 / 31,495 |
+| **g3 final = g9 (births + both rule-3 bounds + determinism)** | **88,080** | **vs g2 canonical: +71 / −396** | **83 / 31,478** (0.987 → 0.997) |
 
-- g9 is byte-identical under `PYTHONHASHSEED` 1 and 2 (edges sha256 `C7FF7ECE…360BE`).
+- g9 is byte-identical under `PYTHONHASHSEED` 1 and 2 (final edges sha256 `DD8F7B9A…D7DB3FE7`;
+  the reviewed first cut was `C7FF7ECE…360BE`, reproduced by Antigravity).
+- Removals by cause (`graph_g2_to_g3_diff.jsonl`): 331 role reversals (rule-3 death bound),
+  13 teacher died before the student was ~4 (rule-3 birth bound: Hammad ibn Zayd b. 98 ←
+  al-'Ala' ibn Ziyad d. 94; Ibn Ma'in b. 158 ← Harb ibn Shaddad d. 161; 'Abd Allah ibn Ahmad
+  b. 213 ← teachers d. 205–215), 2 birth-fix rebinds, 50 seed churn/cascade. Additions: 27
+  birth-fix, 44 seed churn/cascade.
 - Canaries unchanged: Malik → al-Zuhri reciprocal, Hisham → 'Urwa kin, Ibn 'Uyayna → al-Zuhri
   reciprocal, Shu'ba → Qatada reciprocal; al-Zuhri students 141 → 142.
-- Added edges caused by births (31) are all era-plausible, e.g. Yazid ibn Harun gains
-  teachers he is known to have heard.
+- Edges added by the birth fix (27 in the final cut) are era-plausible by birth and death,
+  e.g. Yazid ibn Harun (b. 117) gains Humayd al-Tawil, Isma'il ibn Abi Khalid, Yahya ibn Sa'id
+  al-Ansari, al-Jurayri, 'Asim al-Ahwal, Ibn 'Alqama. One is doubtful on identity, not era:
+  3144 → 9437 Ibn Numayr ← al-Zuhri (58 chain hops) comes from g8's 5D list pass, whose
+  `name_matches` accepts any shared «عبد الله» pair; Ibn Numayr's own list has no al-Zuhri.
+  Pre-existing 5D looseness, logged for the binder/graph backlog, not changed here.
 - **Daraqutni frozen-92** (`daraqutni_eval_item5d.py`, graph and rows swapped, everything else
   canonical): 74/92 baseline, 75/92 transfer, 76/92 + mursal — **identical** to canonical (the
   canonical stack reproduced 74/75/76 in the same harness first).
 - **'Ilal Mode A** (`ilal_score_ent28.py`): 38/68/35 — identical, full grid log byte-identical.
-- **'Ilal Mode B: not re-run.** `ilal_score_b_ent26.py` with the bound files in the repo scores
-  22 cases (8/22), not the 89 of round 108; I could not identify that harness. Reviewer: please
-  name it or accept Mode B as unmeasured for this round.
+- **'Ilal Mode B** (`ilal_score_b_ent26.py`, `ILAL_BOUND=ilal_bound_ent3.jsonl`, with the three
+  `ilal_modeb_enriched*.jsonl` files staged — harness named by the reviewer; the script
+  silently skips the `_b2/_b3` files when absent): 50/89 canonical, 50/89 candidate.
+- All three re-run on the final g3: Daraqutni 74/75/76, Mode A 38/68/35 (grid log
+  byte-identical to canonical), Mode B 50/89.
 - **Not run:** Layer-3 rebuild, Pass-1 refit (Spearman), the six-books rescore. Those belong to
   the combined rescore that follows Item E (round-112 sequence A → A2 → E → one rescore).
 
@@ -84,15 +97,16 @@ passes the same tests.
 
 | Verdict | Pairs | Chain hops |
 |---|---|---|
-| BIND | 6 | 215 |
-| AMBIGUOUS | 1 | 11 (`عاصم الأحول`: also عاصم بن النضر الأحول) |
+| BIND (net new) | 3 | 115 |
+| IN_GRAPH (g3 already holds the edge) | 6 | 182 |
 | ERA | 39 | 827 |
-| NO_ITEM | 502 | 16,661 |
+| NO_ITEM | 500 | 16,590 |
 
-The 6 binds, all checked by hand and right: al-Layth ← 'Uqayl ibn Khalid; al-Layth ← Yazid
-ibn 'Abd Allah ibn al-Hadi; Yunus ibn Muhammad ← al-Layth; Yazid ibn Harun ← Muhammad ibn
-'Amr ibn 'Alqama, ← Sa'id al-Jurayri, ← Yahya ibn Sa'id al-Ansari (three of these need the
-birth fix).
+The 3 net-new binds (hand-checked; accepted by the reviewer): al-Layth ← 'Uqayl ibn Khalid
+(77 hops); al-Layth ← Yazid ibn 'Abd Allah ibn al-Hadi (24); Yunus ibn Muhammad ← al-Layth
+(14). The first cut reported 6 binds; the reviewer found 3 of them (Yazid ibn Harun ← Ibn
+'Alqama, al-Jurayri, Yahya al-Ansari) already in g3 — the birth fix created them — so the
+script now marks pairs g3 already holds as IN_GRAPH.
 
 **Finding: most of the 548 are not graph gaps.** 119 pairs (≈ 5,100 hops) are impossible by
 era — e.g. Sufyan ibn 'Uyayna d. 198 ← Abu Salama d. 94; Yahya ibn Sa'id al-Ansari ←
@@ -111,9 +125,24 @@ which is why `itemE_build.py` scored them 0 shared neighbours.)
 | Rejected — different person (nasab conflict) | **13**, e.g. 10123 رجاء بن أبي رجاء ≠ رجاء بن أبي سلمة (passes 8b!), 11001 أبو بكر بن عبيد الله ≠ أبو بكر بن سالم, 10480 ابن أبي نضرة ≠ ابن أبي بشير |
 | Held — fails 8(b) | 50 |
 
-Recommendation: drop the 13 from the PROBABLE list permanently (the audit paired them on an
-ism prefix only); adjudicate the 6 (10417 «بن كعب» vs target's «القرشي … ابن أبي لبيبة» is the
-one I am least sure of).
+Reviewer adjudication (against full headers and Taqrib): **accept 5** (10019, 10187, 10347,
+10508, 10669); **reject 10417 → 3370** — different person (Taqrib #3954 vs #3953, whose own
+synthesis twin is row 10416); **drop the 13** nasab conflicts from the PROBABLE list for good.
+When tombstoning, keep the synthesis row's Taqrib entry where the target carries a wrong one:
+1014 has #1078 (should be #1077 from 10019), 3086 has #3598 (#3599 from 10347), 4629 has
+#5572 (#5571 from 10669).
+
+## Review (Antigravity, `collaboration/reviews/E1-antigravity.md`) and what changed
+Verdict **ACCEPT**. Independently reproduced: births (19), g9 determinism and hash, the edge
+diff (100 % match), Daraqutni 74/75/76, Mode B 50/89. Rulings: (1) adopt E1-a/b/c for the
+combined rescore; (2) 3 net-new bindings, 5 tombstones, 13 rejections (above); (3) route the
+119 era-impossible pairs to the binder (Item A residue); (4) Mode B harness as above.
+Applied after the review: IN_GRAPH filter in `itemE_bind_v2.py`; `nasab()` maps «ام X» to
+«ام X» (was «ابي X»; no effect on the 69 rows); Mode B measured. Found by me while checking the
+reviewer's "31 birth-fix edges all era-plausible": rule 3 also lacked the birth bound → added
+(E1-b), g9 re-run (deterministic, −17/+1 edges vs the reviewed cut, all 17 removals checked),
+all three benchmarks re-run unchanged. Logged, not changed: births 1090 (332, undated) and 645
+(261, d. 267) — reviewer note; the 5D «عبد الله» looseness (3144 → 9437).
 
 ## Held-out discipline
 No golden or benchmark label was used to choose a rule. The benchmarks were run once each

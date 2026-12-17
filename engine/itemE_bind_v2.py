@@ -20,7 +20,8 @@ A pair (owner list item -> other) is proposed as BIND when all hold:
   3. city: the item's nisbas (if any) are among the other row's nisbas/city tags;
   4. 2-hop: owner and other share >= 1 graph neighbour in graph_v49g3;
   5. uniqueness: no other row passes 1-4 for the same item.
-Otherwise the pair gets a reason class (NO_ITEM, ERA, CITY, NO_2HOP, AMBIGUOUS).
+Otherwise the pair gets a reason class (NO_ITEM, ERA, CITY, NO_2HOP, AMBIGUOUS). A pair whose
+edge graph_v49g3 already holds is IN_GRAPH (the pair list was built against g2).
 
 Inputs (cwd): graph_rebuild_g9.py (head only: rows, lists, norm, era_strict with the E1 rule-3
 bound) and its inputs (tahdhib_merged_v49ksb.jsonl, asm_c.txt, spans_c.json), graph_v49g3_edges.jsonl,
@@ -39,8 +40,10 @@ N = len(rows)
 STOP = {'بن', 'ابن', 'ابو', 'ام', 'ال', 'بنت'}
 
 nb = collections.defaultdict(set)
+in_graph = set()
 for l in open('graph_v49g3_edges.jsonl', encoding='utf-8'):
     o = json.loads(l); nb[o['student']].add(o['teacher']); nb[o['teacher']].add(o['student'])
+    in_graph.add((o['student'], o['teacher']))
 
 NISBA = {'البصري', 'الكوفي', 'الشامي', 'المروزي', 'البغدادي', 'الدمشقي', 'الحمصي', 'الواسطي',
          'المدني', 'المكي', 'الخراساني', 'الاصبهاني', 'النيسابوري', 'الرازي', 'الحلبي', 'المصري',
@@ -136,6 +139,8 @@ for o in pairs:
     if best is None:
         best = {'verdict': 'NO_ITEM', 'via': None, 'owner': None, 'item': None, 'rivals': []}
     v = 'BIND' if best['verdict'] == 'OK' else best['verdict']
+    if (s, t) in in_graph:
+        v = 'IN_GRAPH'      # the pairs were listed against g2; g3 already holds this edge (review E1)
     cnt[v] += 1
     res.append({'student': s, 'teacher': t, 'hops': o['hops'], 'class': o['class'], 'verdict': v,
                 'via': best['via'], 'item': best['item'], 'rivals': best['rivals'],

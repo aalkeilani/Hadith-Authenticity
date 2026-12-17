@@ -4,9 +4,10 @@
   E1-a  input tahdhib_merged_v49ksb.jsonl = v49ks with births sanitized by
         itemE_birth_sanitize.py (10 «U عشرة ومئة» births 1001-1009 -> 111-119;
         9 births at/after death or > 400 -> None);
-  E1-b  era_strict rule 3 (long-lived student) gets the same lower bound as rules 1/4:
-        -5 <= ds - dt (it had none, so a student could "hear" a teacher who died up
-        to 80+ years after him: 331 role-reversed edges in g2);
+  E1-b  era_strict rule 3 (long-lived student, birth known) gets rule 2's bounds:
+        -5 <= ds - dt and bs + 4 <= dt. Unbounded it admitted 331 role-reversed edges in g2
+        (student dying decades before his teacher), and with corrected births it admitted
+        teachers who died before the student's birth (found in review E1);
   E1-c  deterministic token-pool order in candidates() (ties in pool size broken by the
         token). g8 output depended on PYTHONHASHSEED through the iteration order of a set of
         strings (~90 edges churn between runs). Equal candidate scores keep the int-set order,
@@ -243,7 +244,11 @@ def era_strict(owner_i, ci, role, relax=False):
     if ds and dt:
         if -5 <= ds - dt <= 60: return True
         if bs and bs + 4 <= dt <= ds + 5: return True
-        if ds - (bs or ds) >= 75 and -5 <= ds - dt <= 85: return True
+        # E1-b: rule 3 (long-lived student, birth known) must respect the same bounds as rule 2:
+        # the teacher died after the student was ~4 (bs + 4 <= dt) and not long after him
+        # (-5 <= ds - dt). Unbounded, it admitted role reversals and teachers who died before
+        # the student was born (al-Walid ibn Muslim b. 119 <- Sa'id ibn Yasar d. 117).
+        if bs and ds - bs >= 75 and bs + 4 <= dt and -5 <= ds - dt <= 85: return True
         if relax and bs is None and -5 <= ds - dt <= 85: return True
         return False
     eo, ec = ERAS[stu], ERAS[tea]

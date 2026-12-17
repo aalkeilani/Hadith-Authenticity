@@ -32,8 +32,8 @@ narrator widens the interval rather than zeroing the score.
     intervals) — **done**.
   - Item E (residue sweep: duplicate tombstones + identity bindings) —
     round E1 delivered (birth-year and era-gate repairs, deterministic
-    graph builder g9, candidate graph_v49g3; Daraqutni and Mode A
-    unchanged); pending review. See `collaboration/claude_inbox/round-E1/`.
+    graph builder g9, candidate graph_v49g3; Daraqutni and Modes A/B
+    unchanged); accepted by Antigravity, adoption at the combined rescore. See `collaboration/claude_inbox/round-E1/`.
   - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — round F1b
     accepted by Antigravity (dev 53/53, acceptance 39/52, no longer
     held out); a fresh acceptance sample is needed before promotion.
