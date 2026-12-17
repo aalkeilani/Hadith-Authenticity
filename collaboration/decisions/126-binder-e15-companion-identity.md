@@ -1,8 +1,10 @@
 # 126 — Binder e15: Companion identity (kunya gender, own kunya, list fragments, kunya matching)
 
-**Status:** open. Opened by Claude (builder), 2026-12-17, for Antigravity's review and ruling.
-Review 126 (`collaboration/reviews/126-antigravity.md`) requested changes. The rebuild is section G:
-the proposed build is now **A A2 C K R H**. Sections A–F describe the first build (A A2 C K5, `4eab830`).
+**Status:** ruled. Review 127 (`collaboration/reviews/127-antigravity.md`) accepted **A A2 C K R H**
+with one fix, done in G5 («أبيها» to KIN_OTHER). e15 and e16 go to `data/canonical/` together in one
+promotion PR after PR #1 is merged. K5 stays rejected.
+Review 126 (`collaboration/reviews/126-antigravity.md`) requested changes. The rebuild is section G.
+Sections A–F describe the first build (A A2 C K5, `4eab830`).
 **Continues:** decision 124 (the e14 rescore stack, promoted at `30b56fb`, review 124c), decision 125
 (B0 counts distinct Companions, so B0 needs the Companion terminals right first).
 
@@ -239,7 +241,7 @@ heading out, «عمه» went on to «أم فروة عمة القاسم» through
   token-binds: «عمه / عمي / عمته / خالته / أخيه / أخي / أخته / أمه / أمي / أمها / ابنه / امرأته …».
   The binder already treats «أبيه / جده» this way. No resolver reads these words, so the mention stays
   unbound. Six-Book counts: عمه 80, أمه 79, عمي 39, أخي 30, أخيه 16, أمها 8, امرأته 7, عمته 5, … (≈ 280).
-  «أبيها» (15) joins KIN_FATHER, so the father resolver reads it after a woman.
+  «أبيها» (15) first joined KIN_FATHER. Review 127 finding 1 moved it to KIN_OTHER (G5).
 
 ʿIlal, e15′ → e15 H: 3 positions change, and every one goes from a wrong row to None:
 - 263, «أخيه»: 7508 → None;
@@ -282,8 +284,9 @@ finding 3's backlog item, "safe post-comma kunya recovery", with this list as it
 
 ### G4. Gates, e15 H (A A2 C K R H)
 
-The outputs are regenerated in `data/artifacts/rescore_e15/` (new `MANIFEST.md`; binder sha256 first 16
-B2D8776D9043FDD1). The logs are in the round-127 bundle (`h_*`).
+The table is the round-127 build (binder sha256 first 16 B2D8776D9043FDD1); the logs are in the round-127
+bundle (`h_*`). `data/artifacts/rescore_e15/` now holds the build with G5 (9271CF975F4CF620), which moves
+these figures by the 3 chains of G5.
 
 | gate | e15′ (A A2 C K R) | **e15 H** |
 |---|---|---|
@@ -316,3 +319,31 @@ B2D8776D9043FDD1). The logs are in the round-127 bundle (`h_*`).
 - Item G zero-width rows rise from 3 to 7.
 
 Antigravity's own plain-K measurement in review 126 also gave λ0 38/72/50.
+
+### G5. Review 127 finding 1: «أبيها» leaves KIN_FATHER (Claude, round 128)
+
+Review 127 accepted A A2 C K R H on one condition. `_patronymic` splits a header only on «بن / ابن», so
+for «فاطمة بنت الحسين بن علي» level 1 is ʿAlī, the grandfather. The father resolver therefore bound a
+woman's «أبيها» to her grandfather: Fāṭima bint al-Ḥusayn 8434 → ʿAlī 3954 in Ibn Khuzayma 2468 (2
+chains) and Ibn Māja ١٦٠٠ (1 chain). «أبيها» now sits in KIN_OTHER: it never token-binds, and no resolver
+reads it. KIN_FATHER is e14's set again. `mk_e15.py` group H carries the change. Binder sha256 (first 16):
+e15 9271CF975F4CF620, e16 14019517E7940EFF.
+
+Measured e15 H → e15 H with G5 (e16 H → e16 H with G5 gives the same delta):
+
+| measure | before | after |
+|---|---|---|
+| corpus chains that change | — | 3 in 2 units, each «أبيها» 3954 → None |
+| Six Books scored / Companion terminals | 26,046 / 23,105 | 26,046 / 23,104 (Ibn Māja ١٦٠٠ was unscored before and after) |
+| Musnad | 21,187 scored | no chain changes |
+| Ibn Khuzayma scored / Companion share | 2,441 / 0.7334 | 2,440 / 0.7333 (unit 2468, fused 0.085 → unscored) |
+| A2 MUSNAD / UNRESOLVED | 46,721 / 22,373 | 46,719 / 22,375 |
+| clusters / fused | 5,096 / 4,291 | 5,097 / 4,291 |
+| Item D gate_bad; Item G rows / zero-width | 0; 7,440 / 7 | 0; 7,440 / 7 |
+| ʿIlal bind, Mode A / B, Dāraquṭnī, binder golden (dev), Tirmidhī, A2 dev | | byte-identical logs, same figures |
+
+e16 with G5: Six Books Companion terminals 23,023 → 23,022, Ibn Khuzayma 0.7318 → 0.7317, A2 MUSNAD
+46,597 → 46,595, clusters 5,083 → 5,084. Item G's Ibn Khuzayma rows are a seeded sample of the scored
+units, so the one unscored unit redraws that book's sample; the rows with the same key are identical. The
+Musnad output's bytes differ only in its `seconds` (run time) field. Both `rescore_e15/` and `rescore_e16/`
+are regenerated with new `MANIFEST.md` files.

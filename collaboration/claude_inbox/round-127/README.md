@@ -43,3 +43,4 @@ The e15 successors' headers now name the H rules (`round-126/mk_succ_e15.py` re-
 | `ilal_modes_variants.txt`, `tirmidhi_blind_variants.txt` | ʿIlal / Dāraquṭnī and Tirmidhī lines of every variant (pre-H builds) |
 | `h_*.txt` | the H builds (A A2 C K R H, and tie on it): gates, groups, downstream |
 | `b0_tau/` | the τ-grid reading of decision 125: sample, blind sheet, Claude's verdicts, scorer, matn-noise counts |
+| `g5_probe_mawla.md`, `g5probe_mawla_count.py` / `.txt`, `g5probe_mawla_edges.py` / `.txt` | read-only probe for decision 127 ask 2: g4's list parser leaves «مولاه» items unbound (Ibn ʿUmar 3482 → Nāfiʿ 5837 missing); counts and edge check for the candidate g5 rule |

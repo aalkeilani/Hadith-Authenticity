@@ -171,7 +171,8 @@ v49e15 (decision 126) = v49e14 + Companion-identity rules of the binder. No new 
   «فصل» is a FRAGMENT: 22 rows (the prologue, the nisba / laqab / mubham lists), none an entry, 7 with
   is_sahabi. A bare «عمه / عمي / أخيه / أخي / أمه / عمته / خالته / ابنه / امرأته …» (one word, or one word
   and a speech verb) never token-binds, as «أبيه / جده» never did; no resolver reads it, so it stays
-  unbound. «أبيها» joins KIN_FATHER. The R stub cut took «عمه» from the stub 7603 «السعدي. عن: أبيه أو
+  unbound; «أبيها» too (review 127 finding 1: the father resolver skips «بنت»). The R stub cut took
+  «عمه» from the stub 7603 «السعدي. عن: أبيه أو
   عمه» to the heading 7362 «فصل فيمن اشتهر بالنسبة إلى أبيه أو جده أو أمه أو عمه …» (flagged is_sahabi),
   and, with the heading out, to «أم فروة عمة القاسم» by the «ة / ه» fold.
 Output: six_books_fused_v65.json.
@@ -617,12 +618,14 @@ ANON_TERMINAL = {'رجل', 'امراه', 'نسوه', 'مصدق', 'اعرابي',
 # (and whose own father matches u's grandfather, when present);
 # secondary = unique corpus-wide exact 2-generation match with era gap
 # 15-60 years and a shared nisba token. Otherwise abstain (None).
-KIN_FATHER = {'ابي', 'ابيه', 'اباه', 'ابيها'}   # v49e15 H: «عن أبيها» after a woman
+KIN_FATHER = {'ابي', 'ابيه', 'اباه'}
 # v49e15 H: other bare relational references (uncle, aunt, brother, sister, mother, son, daughter, spouse)
-# never token-bind either; no resolver reads them, so they stay unbound
+# never token-bind either; no resolver reads them, so they stay unbound. «أبيها» is here, not in
+# KIN_FATHER (review 127 finding 1): _patronymic skips «بنت», so the father resolver would give a
+# woman's grandfather (8434 Fāṭima bint al-Ḥusayn -> ʿAlī 3954)
 KIN_OTHER = {'عمه', 'عمي', 'عمها', 'عمته', 'عمتي', 'عمتها', 'خاله', 'خالي', 'خالها', 'خالته', 'خالتي', 'خالتها',
              'اخيه', 'اخي', 'اخيها', 'اخته', 'اختي', 'اختها', 'امه', 'امي', 'امها', 'ابنه', 'ابنها', 'ابنته',
-             'ابنتها', 'زوجها', 'زوجته', 'امراته'}
+             'ابنتها', 'زوجها', 'زوجته', 'امراته', 'ابيها'}
 def _other_kin(name):
     t = norm(name).strip(' ،.').split()
     return (len(t) == 1 or (len(t) == 2 and t[1] in ('قال', 'يقول', 'حدثنا', 'اخبرنا'))) and t[0] in KIN_OTHER

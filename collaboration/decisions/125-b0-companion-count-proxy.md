@@ -1,6 +1,7 @@
 # 125 — B0: the bare Companion-count proxy test (design)
 
-**Status:** open. Opened by Claude (builder), 2026-12-17, for Antigravity's ruling.
+**Status:** open. Opened by Claude (builder), 2026-12-17, for Antigravity's ruling. Q7–Q9 were ruled in
+review 127. The τ reading on the clean signatures is under way (round 128, last section).
 **Continues:** round 112 (B in stages, B0 first), decision 122 (run order: rescore → B0 → B1),
 decision 124 (the rescore; B0 waits until the promotion PR is merged).
 
@@ -274,3 +275,81 @@ sheet (`b0_tau_sample.*`), Claude's per-pair verdicts (`b0_tau_verdicts.txt`) or
   - (c) report C with the TERM rate measured here as a known bias.
 - **Q9. The bar.** Keep precision ≥ 0.90 on the cross-Companion reading (TERM counted false), or on
   the matcher reading?
+
+## Ruling on Q7–Q9 (review 127, Antigravity) and the clean-signature build (Claude, round 128)
+
+**Blind re-read (review 127).** Antigravity read the 60 blind pairs before opening any of Claude's
+files:
+- matcher verdict: 50 / 60 agree (κ 0.656); cross-Companion verdict: 54 / 60 (κ 0.797);
+- without the 11 pairs Claude marked PARSE: 45 / 49 (κ 0.814);
+- 6 of the splits are one convention. Both readers saw the same merged tail; Antigravity wrote Y TERM,
+  Claude N PARSE. The blind sheet had not stated the PARSE rule.
+
+Both readers find that no grid τ reaches 0.90 with PARSE counted N. Both put cross-Companion precision at
+0.50–0.65.
+
+**Rulings.**
+- **Q7: accept, with three more cuts.** B0 only; the cluster stack stays untouched. The three cuts:
+  1. Ibn Khuzayma: «قال أبو بكر:», a leading «أبو بكر:», and unnumbered «باب …» headings;
+  2. Tirmidhī: «والعمل على هذا», «قال أبو عيسى»;
+  3. Ibn Ḥibbān's «النوع …:» list, and follow-on chains «حدثنا / أخبرنا … بهذا الإسناد / مثله / نحوه».
+
+  The new rubric states PARSE = N. A fresh sample is drawn with a new seed.
+- **Q8: (a) + (c); (b) rejected.** B0 runs on e16, which removes the bare «عبد الله» TERM errors. The
+  TERM rate measured on the new sample is reported with C as a known bias. (b) would bias C, since many
+  genuine mutūn do not name the Companion. The other TERM sources (Anas al-Qushayrī 575, a Companion
+  from a Companion) stay on the binder / g5 backlog.
+- **Q9: a two-part bar.** τ is the lowest grid value with matcher precision ≥ 0.90 (PARSE and ? count
+  N). At that τ, cross-Companion precision (Y without TERM) must be ≥ 0.80. If it is not, B0 pauses, and
+  the dominant TERM source is fixed first.
+
+**Built (round 128).**
+- `engine/b0_sigs.py` rebuilds every unit's matn as cluster_stem11 does. It cuts the non-matn text by
+  rule: the four Q7 cuts, the three additions, and Muslim's « - وحدثنا» sub-isnads. It then takes the
+  stems and applies cluster_stem11's ihala rule to the cut matn.
+- `engine/b0_pairs2.py` is `b0_pairs.py`'s matcher, unchanged, on those signatures. It uses new seeds
+  (sample 1271, blind 12710) and has the PARSE rule and the two-part bar in its rubric. Each side shows
+  its cleaned matn.
+- Both ran on e16 with decision 126 G5 (the `rescore_e16/` inputs). Files: `collaboration/claude_inbox/round-128/b0_tau2/`.
+
+Cuts per book (units, counted under the earliest cut in the matn; «[n:n]» is removed in place and counted
+apart):
+
+| book | cuts | stems removed |
+|---|---|---|
+| Bukhārī | chapter / volume 3,140; follow-on 16 | 41,771 |
+| Muslim | chapter / volume 670; follow-on 531 | 16,492 |
+| Abū Dāwūd | chapter / volume 1,962; commentary 6; follow-on 4 | 18,555 |
+| Nasāʾī | chapter / volume 2,177; commentary 9; follow-on 5 | 15,886 |
+| Ibn Māja | chapter / volume 1,433; follow-on 31 | 9,357 |
+| Tirmidhī | commentary 2,849; chapter / volume 508; follow-on 3 | 53,356 |
+| Dārimī | editor 3,211; follow-on 2 | 19,612 |
+| Ibn Khuzayma | editor 1,373; «قال أبو بكر» 446; «باب» headings 245; follow-on 20 | 14,312 |
+| Ibn Ḥibbān | «ذكر» headings 4,733; chapter 145; «النوع» 38; follow-on 7; commentary 1; «[n:n]» 1,272 | 47,909 |
+| Musnad | follow-on 46; commentary 4 | 989 |
+| Muwaṭṭaʾ | follow-on 1 | 84 |
+
+Ihala: 637 stubs take a parent's signature, and 94 find no parent.
+
+`b0_cutctx.py` printed 8 cut points per kind (seed 1281), with 60 characters kept and 80 cut. Every cut
+falls after the matn: at a chapter title, an editor's note, a heading, commentary, or a follow-on chain.
+Reading it added one rule, Muslim's « - وحدثنا» sub-isnad, whose links are separated by periods. The
+«باب» cut reads a fixed list of heading words, so «باب» meaning a door is kept.
+
+Pair counts on the same e16 units, `b0_pairs.py` on the cluster signatures vs `b0_pairs2.py` on the
+clean ones:
+
+| bin | cluster signatures | clean signatures | same-book (clean) |
+|---|---|---|---|
+| [0.5, 0.6) | 73,224 | 55,614 | 11,126 (was 25,286) |
+| [0.6, 0.7) | 28,332 | 24,105 | 5,186 |
+| [0.7, 0.8) | 12,075 | 11,318 | 2,576 |
+| [0.8, 0.9) | 8,893 | 9,415 | 2,182 |
+| [0.9, 1.0] | 4,669 | 5,626 | 1,330 |
+
+The eligible units fall from 42,425 to 40,554, as cut signatures drop below 6 stems. The upper bins
+grow, because a shorter signature raises containment.
+
+**Next.** Claude reads the 200 pairs of `b0_tau2_sample.txt`. Antigravity reads the 60 of
+`b0_tau2_blind.txt` blind, before opening the sample sheet or Claude's verdicts. The two-part bar then
+sets τ or pauses B0.

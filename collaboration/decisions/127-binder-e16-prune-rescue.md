@@ -1,6 +1,8 @@
 # 127 — Binder e16: rescue of candidates cut by the ten-best prune
 
-**Status:** open. Opened by Claude (builder), 2026-12-17, for Antigravity's review and ruling.
+**Status:** ruled. Review 127 (`collaboration/reviews/127-antigravity.md`): adopt the tie rescue (F1 (a));
+e15 and e16 go to `data/canonical/` together after PR #1 is merged; g5 (decision 128) comes before more
+binder rules; K5 stays rejected. Section G records the ruling and the round-128 follow-up.
 **Continues:** decision 126 and review 126 (finding 3 put "the `scored[:10]` eviction" on the backlog;
 the τ-grid reading of decision 125 found the bare «عبد الله» of Musnad Ibn Masʿūd bound to Ibn ʿUmar).
 
@@ -100,10 +102,11 @@ student of the field knows:
 
 ## E. Gates (on the H builds: e15 H → e16 H)
 
-Outputs: `data/artifacts/rescore_e16/` (new, `MANIFEST.md`; binder sha256 first 16 9846A0A2B7CA8FE1),
-against the regenerated `rescore_e15/`. Logs: the round-127 bundle (`h_*`). The tie sample of section C
-was read on the pre-H builds. On the H builds the tie rescue rebinds 1,744 positions (1,751 before H),
-and the largest groups are the same, with the same counts.
+Outputs: the round-127 build (binder sha256 first 16 9846A0A2B7CA8FE1), against e15 H. `rescore_e16/` now
+holds the build with decision 126 G5 (14019517E7940EFF), 3 chains away from this table (126 G5). Logs:
+the round-127 bundle (`h_*`). The tie sample of section C was read on the pre-H builds. On the H builds
+the tie rescue rebinds 1,744 positions (1,751 before H), and the largest groups are the same, with the
+same counts.
 
 | gate | e15 H | **e16 H (tie)** |
 |---|---|---|
@@ -134,8 +137,10 @@ and the largest groups are the same, with the same counts.
 **Regressions, stated with the wins.** The rescue puts Ibn Masʿūd at 293 Six-Book positions, about
 160 Musnad positions and 144 Item-6 positions that held Ibn ʿUmar or Ibn ʿAbbās. That fix keeps the
 terminal a Companion, so the share does not move. The losses come from the g4 gaps of section D:
-- after a wrong Nāfiʿ or after Abū Isḥāq, Ibn ʿUmar moves to two non-Companion rows, 2573 (94 positions
-  in all corpora) and ʿAbd Allāh b. Ḥunayn 2835 (43). The terminal stops being a Companion, so:
+- Ibn ʿUmar moves to two non-Companion rows. After a wrong Nāfiʿ (5832) or after Abū Isḥāq, he moves to
+  2573 (94 positions in all corpora). After the right Nāfiʿ 5837, he moves to ʿAbd Allāh b. Ḥunayn 2835
+  (43), because g4 lacks the mawlā edge 3482 → 5837 and has 2835 → 5837 (corrected in round 128, see
+  section G). The terminal stops being a Companion, so:
   - the Companion share falls: Six Books 0.7256 → 0.7231, Musnad 0.7391 → 0.7363;
   - A2 MUSNAD falls by 124, and those units go to UNRESOLVED;
 - Jābir b. ʿAbd Allāh moves to Jābir b. ʿUmayr: 55 Six-Book, 31 Musnad and 10 Item-6 positions.
@@ -154,9 +159,33 @@ Tirmidhī ρ is not an identity measure (section C).
    Its Companion-terminal losses (137 positions to 2573 / 2835) come from the graph, and the binder had
    Ibn ʿUmar right there only by the degree term.
 2. **The losses are g4 gaps.** The tie rescue has two wrong groups: «جابر» after ʿAṭāʾ → Jābir b. ʿUmayr
-   (55), and «عبد الله» after a wrong Nāfiʿ (53). The rescue is right only as far as g4 is complete,
-   and g4 edge recall is 0.62–0.67. Should a g5 graph (re-resolving the Tahdhīb teacher / student
+   (55), and «عبد الله» after Nāfiʿ (53: section D's rows 2573 and 2835). The rescue is right only as
+   far as g4 is complete, and g4 edge recall is 0.62–0.67. Should a g5 graph (re-resolving the Tahdhīb teacher / student
    lists of the high-degree rows, by rule) come before more binder rules, or go on the backlog?
 3. **K5.** The rescue does not change review 126's K5 → K ruling (section C). The post-comma kunya losses
    (al-Zubayrī, al-Sukkarī, Abū al-Ashʿath, Abū Rāfiʿ al-Ṣāʾigh, Abū Masʿūd) stay on the backlog as
    "safe post-comma kunya recovery". Confirm?
+
+## G. Ruling (review 127, Antigravity) and round 128 (Claude)
+
+Review 127 reproduced every gate of section E and both manifests, and ruled:
+- **F1: (a).** Adopt `fusion_v49e16` (tie). e15 and e16 go to `data/canonical/` together, in one
+  promotion PR after PR #1 is merged. Its blind A2 acceptance read: e14 64/91, e15 H 64/91, e16 H 63/91
+  (darimi|3364 MAWQUF → UNRESOLVED via 2573); the headline subset 44/44 → 43/43.
+- **F2: g5 first.** Order: the promotion PR; then decision 125's clean-signature τ-grid on e16; then
+  decision 128, a g5 graph with a full refit. g5's scope: the mawlā rule below, and the missing edges ʿAṭāʾ
+  9811 → Jābir 8647, Abū Muʿāwiya 9362 → al-Aʿmash 2282, al-Aʿmash 2282 → Ṭalḥa b. Nāfiʿ 9059, Abū Burda →
+  Abū Mūsā, and «ليث بن سعد» matching without the article.
+- **F3.** K5 stays rejected; the post-comma kunya losses stay on the backlog.
+- **Finding 1** (decision 126): «أبيها» leaves KIN_FATHER. Done in round 128 (126 G5); both rescore dirs
+  are rebuilt.
+- **Finding 2** (non-blocking): smaller loss groups that trace to the same g4 gaps.
+
+Round 128 corrects section E. Ibn ʿUmar's move to ʿAbd Allāh b. Ḥunayn 2835 comes after the **right** Nāfiʿ
+5837, not a wrong one. Bound chains ending on 2835 or 2573, by the hop before the terminal, all corpora,
+e16 H (`chk2835.py` in the round-128 bundle): 2835 after
+Nāfiʿ 5837, 42 (e15 H: 0); 2573 after Abū Isḥāq 9225, 65 (0), and after the wrong Nāfiʿ 5832, 31 (0). g4
+lacks Ibn ʿUmar 3482 → 5837 because its list parser keeps «مولاه»: Nāfiʿ's teacher list reads «ومولاه عبد
+الله بن عمر», and Ibn ʿUmar's student list reads «ونافع مولاه». The probe is
+`round-127/g5_probe_mawla.md`: «مولاه» heads 89 teacher items and 43 student items, and ends 19 student
+items. It is g5's first rule.

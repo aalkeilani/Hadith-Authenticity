@@ -5,7 +5,7 @@ round 127): A A2 C K R H. The first build (round 126, commit 4eab830) was A A2 C
 rejected K5.
 R : review 126 findings 2 and 3 («آل» / «بني» in KUNYA_NOT_OWN; header core / full end at «. عن:»).
 H : round 127: «فصل» heading rows are FRAGMENT; bare relational words («عمه», «أخيه», «أمه» …) never
-     token-bind; «أبيها» joins KIN_FATHER.
+     token-bind; «أبيها» stays unbound too (review 127 finding 1).
 A  : kunya gender rule («أم X» binds only a woman's row; «أبو X» never does).
 A2 : own-kunya test reads the token before the kunya without punctuation and treats relational words
      («مولى», «زوج», «أخت», «امرأة», «عن:» …) as not-own; header core / full also end at «روت عن».
@@ -109,7 +109,8 @@ DOC = {
        "  «فصل» is a FRAGMENT: 22 rows (the prologue, the nisba / laqab / mubham lists), none an entry, 7 with\n"
        "  is_sahabi. A bare «عمه / عمي / أخيه / أخي / أمه / عمته / خالته / ابنه / امرأته …» (one word, or one word\n"
        "  and a speech verb) never token-binds, as «أبيه / جده» never did; no resolver reads it, so it stays\n"
-       "  unbound. «أبيها» joins KIN_FATHER. The R stub cut took «عمه» from the stub 7603 «السعدي. عن: أبيه أو\n"
+       "  unbound; «أبيها» too (review 127 finding 1: the father resolver skips «بنت»). The R stub cut took\n"
+       "  «عمه» from the stub 7603 «السعدي. عن: أبيه أو\n"
        "  عمه» to the heading 7362 «فصل فيمن اشتهر بالنسبة إلى أبيه أو جده أو أمه أو عمه …» (flagged is_sahabi),\n"
        "  and, with the heading out, to «أم فروة عمة القاسم» by the «ة / ه» fold.\n"),
 }
@@ -431,12 +432,14 @@ if 'H' in GROUPS:
          "            if _FRAG_RE.search(_raw_name(r.get('header'))) or _PTR_RE.search(_raw_name(r.get('header')))\n"
          "            or _raw_name(r.get('header')).startswith('فصل ')}   # v49e15 H: a «فصل» heading is no entry\n"),
         ("KIN_FATHER = {'ابي', 'ابيه', 'اباه'}\n",
-         "KIN_FATHER = {'ابي', 'ابيه', 'اباه', 'ابيها'}   # v49e15 H: «عن أبيها» after a woman\n"
+         "KIN_FATHER = {'ابي', 'ابيه', 'اباه'}\n"
          "# v49e15 H: other bare relational references (uncle, aunt, brother, sister, mother, son, daughter, spouse)\n"
-         "# never token-bind either; no resolver reads them, so they stay unbound\n"
+         "# never token-bind either; no resolver reads them, so they stay unbound. «أبيها» is here, not in\n"
+         "# KIN_FATHER (review 127 finding 1): _patronymic skips «بنت», so the father resolver would give a\n"
+         "# woman's grandfather (8434 Fāṭima bint al-Ḥusayn -> ʿAlī 3954)\n"
          "KIN_OTHER = {'عمه', 'عمي', 'عمها', 'عمته', 'عمتي', 'عمتها', 'خاله', 'خالي', 'خالها', 'خالته', 'خالتي', 'خالتها',\n"
          "             'اخيه', 'اخي', 'اخيها', 'اخته', 'اختي', 'اختها', 'امه', 'امي', 'امها', 'ابنه', 'ابنها', 'ابنته',\n"
-         "             'ابنتها', 'زوجها', 'زوجته', 'امراته'}\n"
+         "             'ابنتها', 'زوجها', 'زوجته', 'امراته', 'ابيها'}\n"
          "def _other_kin(name):\n"
          "    t = norm(name).strip(' ،.').split()\n"
          "    return (len(t) == 1 or (len(t) == 2 and t[1] in ('قال', 'يقول', 'حدثنا', 'اخبرنا'))) and t[0] in KIN_OTHER\n"),

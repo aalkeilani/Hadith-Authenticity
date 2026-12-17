@@ -1,0 +1,5 @@
+﻿  six_books_fu ibnmajah ١٦٠٠: fused None -> None
+six_books_fused_v65.json | units differing 1 | hop changes {(3954, None): 1} | {'A scored': 26046, 'A chains': 34756, 'A companion': 23105, 'B scored': 26046, 'B chains': 34756, 'B companion': 23104}
+musnad_ahmad_scored_v8.json | units differing 0 | hop changes {} | {'A scored': 21187, 'B scored': 21187, 'A chains': 26886, 'A companion': 17797, 'B chains': 26886, 'B companion': 17797}
+  item6_books_ ibn_khuzayma 2468: fused 0.0850033556255475 -> None
+item6_books_fused_v5.json | units differing 1 | hop changes {(3954, None): 2} | {'A scored': 13275, 'A chains': 18189, 'A companion': 11512, 'B scored': 13274, 'B chains': 18189, 'B companion': 11510}
