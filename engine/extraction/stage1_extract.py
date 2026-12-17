@@ -623,17 +623,23 @@ def parse_year(text):
     m = re.search(r'[٠-٩0-9]{2,3}', text)
     if m:
         return int(m.group(0).translate(AR2EN))
-    toks = []
+    toks, conj = [], []
     for raw in re.split(r'\s+', text):
         w = raw
+        c = False
         if len(w) > 2 and w[0] in 'وبفل' and (w[1:] in HUNDREDS or w[1:] in TENS or w[1:] in UNITS):
+            c = w[0] == 'و'
             w = w[1:]
         toks.append(w)
+        conj.append(c)
     total, parts = 0, 0
     i = 0
     while i < len(toks):
         w = toks[i]
-        if w in UNITS and i + 1 < len(toks) and toks[i + 1] in ('مائة', 'مئة'):
+        # «ثلاث مئة» = 300, but «سبع عشرة ومئة» = 117 and «ثلاث ومئة» = 103: multiply only a
+        # unit below ten followed by an un-conjoined hundred (Item E, R1)
+        if w in UNITS and UNITS[w] < 10 and i + 1 < len(toks) and toks[i + 1] in ('مائة', 'مئة') \
+                and not conj[i + 1]:
             total += UNITS[w] * 100; parts += 1; i += 2; continue
         if w in HUNDREDS:
             total += HUNDREDS[w]; parts += 1
