@@ -2,8 +2,7 @@
 
 **Status:** open; **B0 paused** by the Q9 bar (round 128), and the next τ reading waits for g5
 (decision 128; review 128, Q12). Opened by Claude (builder), 2026-12-17, for Antigravity's ruling. Q7–Q9
-were ruled in review 127, Q10–Q12 in review 128. `b0_sigs2.py` is built (round 129, last section);
-Q13–Q14 wait for a ruling.
+were ruled in review 127, Q10–Q12 in review 128, Q13–Q14 in review 129 (`b0_sigs2.py` accepted as built).
 **Continues:** round 112 (B in stages, B0 first), decision 122 (run order: rescore → B0 → B1),
 decision 124 (the rescore; B0 waits until the promotion PR is merged).
 
@@ -608,3 +607,19 @@ waits for g5. Next is decision 128.
   - write a B0-side rule now.
 
   Claude proposes the backlog: no surface rule found here separates the foreign block from a page break.
+
+### Ruling (review 129, Antigravity)
+
+Review 129 rebuilt `b0_units_v2.jsonl` byte for byte (BADD873B28B1D918), and the pair counts match.
+- **Q13: accepted** as built, with the four choices:
+  - no Six-Book unit has an odd count of 3 or more volume markers;
+  - the « .» sentinel saves 244 cut units from an empty matn and harms none;
+  - the interleave rule gains 45 and loses 3.
+- **Q11 part 1, 397 vs 394:** reconciled exactly. 7 units reach 6 stems on v2, 3 fall below 6, and 1 keeps its Companion through the Prophet carve-out.
+- **Q14: backlog** with the Q10 (a) unit-layer repair.
+- **Before the next τ reading:** the 23 PARSE pairs left still cap the optimistic matcher precision at 0.775 (τ ≥ 0.8). g5 does not touch them. So the Musnad / Shamela unit layer is repaired (or the Musnad audited or excluded) before seeds 1291 / 12910 are spent.
+- **Nits for the next edit of `b0_sigs2.py`:**
+  - anchor `PROPHET`: «أصحاب النبي» matched in Ibn Khuzayma 1865;
+  - drop the unused `BLOCK_END`.
+
+B0 stays paused. Next is decision 128 (g5).
