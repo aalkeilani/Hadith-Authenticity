@@ -8,8 +8,9 @@ IN6 = [('six_books_fused_v64.json', 'six_books_fused_v65.json'),
 E15 = [('fusion_v49e14.py', 'fusion_v49e15.py')]
 G = ('the Companion-identity rules of decision 126: kunya gender («أم سلمة» no longer binds Abū Salama),\n'
      'own kunya, list-fragment and kunya-pointer rows read for the man they name («أبي سعيد الخدري» no\n'
-     'longer binds the fragment 7286), and a kunya matches only a kunya («أبي صالح» binds Dhakwān, not\n'
-     'Abū Ṣāliḥ al-Ashʿarī or Ṣāliḥ b. Abī Ṣāliḥ)')
+     'longer binds the fragment 7286), a kunya matches only a kunya («أبي صالح» binds Dhakwān, not\n'
+     'Abū Ṣāliḥ al-Ashʿarī or Ṣāliḥ b. Abī Ṣāliḥ), and, after review 126, «فصل» headings and bare\n'
+     'relational words («عن عمه») never bind)')
 JOBS = [
     ('musnad_fusion10.py', 'musnad_fusion11.py',
      'musnad_fusion11 (decision 126): musnad_fusion10 on fusion_v49e15, i.e. with ' + G + '.\n'

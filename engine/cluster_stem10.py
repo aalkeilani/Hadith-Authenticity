@@ -1,8 +1,9 @@
 """cluster_stem10 (decision 126): cluster_stem9 on the e15 outputs (six_books_fused_v65,
 musnad_ahmad_scored_v8, item6_books_fused_v5), replaying fusion_v49e15 (the Companion-identity rules of decision 126: kunya gender («أم سلمة» no longer binds Abū Salama),
 own kunya, list-fragment and kunya-pointer rows read for the man they name («أبي سعيد الخدري» no
-longer binds the fragment 7286), and a kunya matches only a kunya («أبي صالح» binds Dhakwān, not
-Abū Ṣāliḥ al-Ashʿarī or Ṣāliḥ b. Abī Ṣāliḥ)).
+longer binds the fragment 7286), a kunya matches only a kunya («أبي صالح» binds Dhakwān, not
+Abū Ṣāliḥ al-Ashʿarī or Ṣāliḥ b. Abī Ṣāliḥ), and, after review 126, «فصل» headings and bare
+relational words («عن عمه») never bind)).
 Method unchanged. Outputs: eleven_books_clusters_stem10.json, item7_cluster_units_v5.jsonl.
 cluster_stem9 header:
 

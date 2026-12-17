@@ -162,3 +162,115 @@ route collapse and per-route reliability, as ruled in round 112 (7).
   reply states a second «إسناده X» grade. The replies that qualify a grade («لولا عنعنة …», seq
   359, 940) are kept as their own notes with grade None, so they are visible but not counted.
 - **(d)** Both outputs are written with `newline='\n'`.
+
+## τ-grid reading (Claude, rounds 126–127; ruling Q1 (b))
+
+**Built:** `engine/b0_pairs.py`. It is stdlib only and deterministic. It ran on the e15 cluster units
+(`item7_cluster_units_v5.jsonl`) of the **first** e15 build (A A2 C K5, `4eab830`). Review 126 later
+replaced K5 with K (decision 126 section G). The sample and its reading stay as drawn: the matn
+signatures do not depend on the binder, and only the Companion terminals, which decide condition (i),
+move. The script applies the ruling's three conditions:
+- (i) both Companions are flagged (`is_sahabi`) and they differ;
+- (ii) candidates come from exact prefix filtering at the lowest grid τ;
+- (iii) min(|A|, |B|) ≥ 6 and |A ∩ B| ≥ 4.
+
+Prefix stems with df > 400 are not probed (the ruling's bounded-df option). Nothing was fitted. No grade,
+no وفي الباب pointer and no apparatus label was read.
+
+| containment bin | pairs (df ≤ 400 probe) | pairs (exact, no df bound) | recall of the bound |
+|---|---|---|---|
+| [0.5, 0.6) | 74,295 | 213,342 | 0.35 |
+| [0.6, 0.7) | 28,724 | 53,754 | 0.53 |
+| [0.7, 0.8) | 12,345 | 15,491 | 0.80 |
+| [0.8, 0.9) | 8,963 | 9,948 | 0.90 |
+| [0.9, 1.0] | 4,769 | 4,795 | 0.995 |
+
+There are 42,621 eligible units: a flagged Companion and ≥ 6 stems. 24,293 units end on an unflagged
+narrator, and 3,398 have no bound terminal.
+
+**Reading.** The sample is 40 pairs per bin, drawn with seed 125 (200 pairs in all; sheet
+`b0_tau_sample.txt`). The τ-grid files are in `collaboration/claude_inbox/round-127/b0_tau/`. The rubric was fixed in the sheet before any pair was read: Y = the same
+saying or event, N = different hadiths, ? counts as N. Claude added two flags while reading. Neither
+changes Y / N:
+- **TERM:** both units really come from one Companion, and a terminal binding error makes the pair
+  look cross-Companion. A TERM pair is a true match but adds no second Companion to C.
+- **PARSE:** the overlap comes from text that is not the unit's matn: a merged tail of the next
+  hadith, a heading, a chapter title, or an editor's note.
+
+| bin | Y / 40 | 95 % CI | TERM | PARSE | Y without TERM |
+|---|---|---|---|---|---|
+| [0.5, 0.6) | 14 | 0.22–0.51 | 1 | 3 | 13 |
+| [0.6, 0.7) | 18 | 0.31–0.60 | 1 | 8 | 17 |
+| [0.7, 0.8) | 27 | 0.52–0.80 | 5 | 3 | 22 |
+| [0.8, 0.9) | 31 | 0.63–0.88 | 4 | 4 | 27 |
+| [0.9, 1.0] | 34 | 0.71–0.93 | 10 | 5 | 24 |
+
+Precision at τ, weighted by each bin's pair count over the bins ≥ τ:
+
+| τ | pairs | matcher precision | cross-Companion precision (TERM counted false) |
+|---|---|---|---|
+| 0.5 | 129,096 | 0.451 | 0.403 |
+| 0.6 | 54,801 | 0.589 | 0.509 |
+| 0.7 | 26,077 | 0.741 | 0.602 |
+| 0.8 | 13,732 | 0.801 | 0.649 |
+| 0.9 | 4,769 | 0.850 | 0.600 |
+
+**No grid τ reaches 0.90**, so the rule of ruling Q1 sets no τ. Raising τ does not reach it either: at
+containment = 1.0 the sample gives 25 / 29.
+
+Two error sources remain at every τ:
+1. **Non-matn text in the signatures (PARSE).** cluster_stem's `matn_of_v2` keeps everything after
+   the chain. Measured over all 76,145 matns (`b0_matn_noise.py`, label-free):
+   - Dārimī editor notes, in 0.90 of its matns; Ibn Khuzayma's al-Aʿẓamī / al-Albānī notes, 0.30;
+   - Ibn Ḥibbān «ذكر …» headings, 0.63;
+   - Tirmidhī commentary («هذا حديث …», «وفي الباب عن …»), 0.70;
+   - «N - باب» chapter titles, 0.09–0.43 in the Six Books;
+   - volume markers, 0.03–0.08.
+
+   Merged tails of the next hadith (Musnad, Ibn Ḥibbān) are not counted by these patterns. In the
+   sample they come from unit-boundary errors.
+2. **Terminal binding errors (TERM).** 21 of the 200 pairs are TERM, 10 of them among the 40 in the
+   top bin. The terminal errors that recur in the sample, TERM or not:
+   - the bare «عبد الله» of Musnad Ibn Masʿūd bound to Ibn ʿUmar 3482 or to ʿAbd Allāh b. ʿAmr 9717:
+     #33, 107, 131, 156, 171, 176, 181. The cause is the binder's ten-best prune: Ibn Masʿūd ranks 11th
+     among the 616 «عبد الله» rows. Decision 127 (e16) rescues him; see the TERM re-check below;
+   - Anas b. Mālik bound to Anas al-Qushayrī 575: #182, 197, 200;
+   - a link narrator bound as the terminal: ʿAmr b. Ḥurayth for Abū Hurayra and for Abū Bakr (#8, 169);
+     Abū Rāfiʿ al-Ṣāʾigh bound to the Companion Abū Rāfiʿ (#44);
+   - a Companion who narrates from another Companion: Ibn ʿAbbās ʿan ʿUmar, Ibn ʿUmar ʿan ʿĀmir b.
+     Rabīʿa, Ibn ʿAbbās ʿan al-Ṣaʿb (#114, 151, 164).
+
+**TERM re-check (round 127).** `term_check.py` reads each TERM pair's two units in the cluster units of a
+later build, matched on (book, pos), and prints each side's Companion. It reads no label.
+- On e15 H (decision 126 G), all 21 pairs keep both Companions: the K5 → K change touches no TERM pair.
+- On e16 H (decision 127), 3 of the 21 end on one Companion, so they leave C: #107, 131, 176, the bare
+  «عبد الله» now bound to Ibn Masʿūd.
+- Also on e16 H, #156's A side moves to Ibn Masʿūd, but its B side ends on the unflagged row 7039.
+- #178's A side moves from Ibn ʿAbbās to the non-Companion 2573: wrong → wrong, and the unit leaves C's
+  eligible set.
+
+The other TERM sources (Anas al-Qushayrī, link narrators, a Companion from a Companion) are untouched.
+
+**Blind re-read.** `b0_tau_blind.txt` holds 12 pairs per bin, shuffled with seed 1250, without the bin,
+the containment or Claude's verdicts. The pair ids are the sample's, and this section names some of them.
+So the blind reader writes a verdict for every pair before opening this section's lists, the sample
+sheet (`b0_tau_sample.*`), Claude's per-pair verdicts (`b0_tau_verdicts.txt`) or the TERM re-check
+(`term_check_*.txt`).
+
+**Questions for the ruling (B0 cannot run as ruled):**
+- **Q7. Signature hygiene by rule.** Before the stems are taken, cut from each matn:
+  - the editor apparatus (from «[تعليق المحقق]», «قال الأعظمي:», «قال الألباني:» to the end);
+  - Tirmidhī's commentary (from the first «هذا حديث» / «وفي الباب عن» after the matn);
+  - Ibn Ḥibbān's «ذكر …» headings and «[n:n]» references;
+  - «N - باب …» chapter titles and «#####» volume markers to the end.
+
+  Then rebuild the signatures for B0 only, so the cluster stack is untouched, and read a fresh sample
+  with a new seed. Merged tails need the parsers and stay out of scope.
+- **Q8. TERM.** C counts distinct Companion uids, so a binding error inflates it. Options:
+  - (a) wait for the binder fixes: «عبد الله» is decision 127; «أنس» (Anas al-Qushayrī 575) stays on the
+    backlog;
+  - (b) count a second Companion only when the matn itself names a Companion different from the first
+    unit's (label-free, but low recall);
+  - (c) report C with the TERM rate measured here as a known bias.
+- **Q9. The bar.** Keep precision ≥ 0.90 on the cross-Companion reading (TERM counted false), or on
+  the matcher reading?

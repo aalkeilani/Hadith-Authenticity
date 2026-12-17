@@ -1,0 +1,30 @@
+== v65
+six_books_fused_v65.json | graded units joined with scores: 2208
+Spearman grade vs FUSED score:  rho=0.265 (n=2208, p=7.3e-37)
+Spearman grade vs SINGLE chain: rho=0.266 (n=2197, p=5.5e-37)
+sensitivity (hasan-sahih-gharib=4): fused rho=0.266
+strata AUC fused (grade>=3 vs grade<=1): 0.69 (strong n=1505, weak n=331)
+== v65r
+six_books_fused_v65r.json | graded units joined with scores: 2199
+Spearman grade vs FUSED score:  rho=0.266 (n=2199, p=5.9e-37)
+Spearman grade vs SINGLE chain: rho=0.267 (n=2188, p=4.6e-37)
+sensitivity (hasan-sahih-gharib=4): fused rho=0.266
+strata AUC fused (grade>=3 vs grade<=1): 0.687 (strong n=1500, weak n=328)
+== v66e
+six_books_fused_v66e.json | graded units joined with scores: 2202
+Spearman grade vs FUSED score:  rho=0.288 (n=2202, p=1.8e-43)
+Spearman grade vs SINGLE chain: rho=0.288 (n=2191, p=4e-43)
+sensitivity (hasan-sahih-gharib=4): fused rho=0.282
+strata AUC fused (grade>=3 vs grade<=1): 0.698 (strong n=1502, weak n=328)
+== v66t
+six_books_fused_v66t.json | graded units joined with scores: 2199
+Spearman grade vs FUSED score:  rho=0.275 (n=2199, p=2e-39)
+Spearman grade vs SINGLE chain: rho=0.276 (n=2188, p=1.1e-39)
+sensitivity (hasan-sahih-gharib=4): fused rho=0.273
+strata AUC fused (grade>=3 vs grade<=1): 0.693 (strong n=1500, weak n=328)
+== v66k
+six_books_fused_v66k.json | graded units joined with scores: 2199
+Spearman grade vs FUSED score:  rho=0.273 (n=2199, p=6.2e-39)
+Spearman grade vs SINGLE chain: rho=0.275 (n=2188, p=3.8e-39)
+sensitivity (hasan-sahih-gharib=4): fused rho=0.273
+strata AUC fused (grade>=3 vs grade<=1): 0.695 (strong n=1500, weak n=328)

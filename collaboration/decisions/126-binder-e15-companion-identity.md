@@ -1,6 +1,8 @@
 # 126 — Binder e15: Companion identity (kunya gender, own kunya, list fragments, kunya matching)
 
 **Status:** open. Opened by Claude (builder), 2026-12-17, for Antigravity's review and ruling.
+Review 126 (`collaboration/reviews/126-antigravity.md`) requested changes. The rebuild is section G:
+the proposed build is now **A A2 C K R H**. Sections A–F describe the first build (A A2 C K5, `4eab830`).
 **Continues:** decision 124 (the e14 rescore stack, promoted at `30b56fb`, review 124c), decision 125
 (B0 counts distinct Companions, so B0 needs the Companion terminals right first).
 
@@ -205,3 +207,112 @@ Barza 5894*, Abū al-Aḥwaṣ Sallām 8958, Abū Nuʿaym al-Faḍl b. Dukayn 44
 3. Accept the remaining errors of section D (terminal «أبي موسى», «أبو أسامة») as backlog? The first
    needs the g4 kin edge Abū Burda → Abū Mūsā, not a binder rule.
 4. Promotion of the e15 stack: after PR #1 is merged, in its own PR with before/after counts?
+
+## G. Rebuild after review 126 (Claude, round 127)
+
+Review 126 ruled: plain K for K5 (finding 1), «آل» / «بني» in KUNYA_NOT_OWN (finding 2), header core /
+full ending at Tahdhīb's stub form «<name>. عن: <teacher>» (finding 3), and asked for the gates again.
+The rebuild is `mk_e15.py … A A2 C K R H`: R holds findings 2 and 3. **H** is new. The rebuild found it,
+and it needs the review's ruling (G2).
+
+### G1. Review findings
+
+| finding | done | measured |
+|---|---|---|
+| 1, K5 → K | `mk_e15.py` group K | see G3 for the identity sample. Abū Muʿāwiya 9362 regains 186 positions from Hushaym, and Abū Bishr 9981 regains 61 from 6601. ʿIlal case 52 is back on Abū Rajāʾ 8892. Plain K loses the post-comma kunyas (G3) |
+| 2, «آل» / «بني» | group R | Sulaymān b. Mūsā al-Ashdaq 8934 loses «أبي سفيان» after al-Aʿmash (67 positions), but it goes to Ṭarīf b. Shihāb Abū Sufyān 2598: wrong → wrong. The man is Ṭalḥa b. Nāfiʿ 9059. Finding 4 is on the backlog: g4 has no al-Aʿmash 2282 → 9059 edge |
+| 3, «. عن:» cut | group R | 552 stub rows. 6820 «أبو زرعة. عن: أبي إدريس الخولاني» loses 51 positions, which go to None. Abū Idrīs's own kunya follows his first comma, so plain K finds no row (a wrong link → no link). The stub 8200 «عامر الشعبي. عن: …» gives 29 positions to al-Shaʿbī 2667 and 15 to his pointer 7080 |
+| 4, 5 | backlog | unchanged: F4 → [9456, 6123, 845]; F5, 65 post-period kunyas |
+| 6, doc | round-126 README | `a2_classify3` / `a2_run3` are now stated as logic changes |
+| 7 | noted | no change |
+
+### G2. H: headings and bare relational words (new; for ruling)
+
+The R stub cut moved bare «عمه». Before the cut, «عمه» bound the stub 7603 «السعدي. عن: أبيه أو عمه»;
+after it, the heading 7362 «فصل فيمن اشتهر بالنسبة إلى أبيه أو جده أو أمه أو عمه …», which carries
+`is_sahabi`. That move gave 47 Six-Book, 41 Musnad and 22 Item-6 false Companion terminals. With the
+heading out, «عمه» went on to «أم فروة عمة القاسم» through the «ة / ه» fold. Two rules, no constant:
+- **Headings.** A row whose header opens with «فصل» is a FRAGMENT. There are 22 such rows: the
+  prologue, and the nisba, laqab and mubham lists. None is an entry, and 7 carry `is_sahabi`. None
+  aliases. FRAGMENT grows from 133 to 155.
+- **Bare relational words.** A mention that is one relational word, or one plus a speech verb, never
+  token-binds: «عمه / عمي / عمته / خالته / أخيه / أخي / أخته / أمه / أمي / أمها / ابنه / امرأته …».
+  The binder already treats «أبيه / جده» this way. No resolver reads these words, so the mention stays
+  unbound. Six-Book counts: عمه 80, أمه 79, عمي 39, أخي 30, أخيه 16, أمها 8, امرأته 7, عمته 5, … (≈ 280).
+  «أبيها» (15) joins KIN_FATHER, so the father resolver reads it after a woman.
+
+ʿIlal, e15′ → e15 H: 3 positions change, and every one goes from a wrong row to None:
+- 263, «أخيه»: 7508 → None;
+- 468, «خاله»: 8144 «… رأيت في كتاب خالي» → None;
+- 2096, «عمه»: the heading 7362* → None. This case loses its full binding, and Mode A scores 103 cases.
+
+Six Books, e15′ → e15 H: 324 positions rebind. The largest groups:
+- «أمه» → None: 60 were the female Companion Ama bint Khālid 8324*, 11 al-Zuhrī;
+- «عمه» → None: 43 were the heading 7362*, 34 ʿUmar b. ʿAbd al-ʿAzīz;
+- «عمي» → None: 33 were Abū Muʿāwiya;
+- «أخي | سليمان» → Sulaymān b. Bilāl 8908 (was al-Aʿmash): Ismāʿīl b. Abī Uways «عن أخي».
+
+A uniform sample of 30 (seed 1274, `h_sample_e15r_e15h_verdicts.txt`) gives 30 right: 4 go to the man,
+26 go from a wrong row to None, and none is lost. The cost:
+- a chain with an unbound hop is not scored, so 207 units lose their score (scored 26,253 → 26,046);
+- Companion terminals fall from 23,177 to 23,105 (the false 8324* and 7362*); the share is 0.7254 → 0.7256;
+- Tirmidhī (blind): ρ 0.266 → 0.264, AUC 0.687 → 0.686.
+
+A resolver for «عمه / أمه / أخيه», reading the relative from the narrator's own entry, joins the backlog.
+
+### G3. The K5 → K trade, read on identity
+
+The ruling weighed K5's regressions against the gates. Here a uniform random sample of the rebound
+positions, read one by one, adds the identity view. The sample is 40 of 2,157 positions, first build →
+e15′ (A A2 C K R), seed 1272 (`sample_K5_e15r_verdicts.txt` in the round-127 bundle):
+- **15 N** (e15′ right): 8 go to the man, and 7 go from a wrong stub to None;
+- **11 O** (K5 right);
+- **14 W** (both builds wrong).
+
+Seven of the 11 O are a man whose kunya follows his first comma, which plain K no longer matches:
+- Abū Ḥamza al-Sukkarī 9442 → Sawwār b. Dāwūd 2344 (32 positions);
+- Abū Aḥmad al-Zubayrī 4988 → ʿAlī b. Thābit 9156 (38);
+- Abū Rāfiʿ al-Ṣāʾigh 9589 → the Companion 6787* (40);
+- Abū Masʿūd ʿUqba b. ʿAmr 9150* → 7215 (45);
+- Abū Kāmil al-Jaḥdarī 4504, Abū al-Ashʿath Aḥmad b. al-Miqdām 139, Abū Nuʿaym al-Faḍl b. Dukayn 4483.
+
+The K5 base was also measured under the e16 rescue (decision 127, K5 + R + tie against tie: 6 N, 19
+O). It loses Abū Muʿāwiya again (187 positions), so plain K stays. The post-comma kunya losses join
+finding 3's backlog item, "safe post-comma kunya recovery", with this list as its test set.
+
+### G4. Gates, e15 H (A A2 C K R H)
+
+The outputs are regenerated in `data/artifacts/rescore_e15/` (new `MANIFEST.md`; binder sha256 first 16
+B2D8776D9043FDD1). The logs are in the round-127 bundle (`h_*`).
+
+| gate | e15′ (A A2 C K R) | **e15 H** |
+|---|---|---|
+| binder golden (dev) | 47/50 (fails 23, 37, 47) | 47/50 (same) |
+| ʿIlal fully bound / hops attested | 170 / 477 of 776 | 169 / 477 of 773 |
+| ʿIlal Mode A frozen (n) | 40/73/50 (104) | 40/73/50 (103) |
+| Mode A λ = 0 | 39/73/50 | 38/72/50 |
+| Mode A grid best | 42/77/50 (τ 1.0, λ 0.5) | 42/77/50 (τ 1.0, λ 1.0) |
+| Mode B / Dāraquṭnī | 47/88 / 77/77/78 | 47/88 / 77/77/78 |
+| Tirmidhī (blind) ρ / AUC | 0.266 / 0.687 | 0.264 / 0.686 |
+| Six Books scored / Companion share | 26,253 / 0.7254 | 26,046 / 0.7256 |
+| Musnad scored / share / p50 | 21,374 / 0.7390 / 0.2792 | 21,187 / 0.7391 / 0.2804 |
+| Item-6 scored: Muwaṭṭaʾ, Dārimī, Ibn Khuzayma, Ibn Ḥibbān | 1,399 / 3,183 / 2,475 / 6,326 | 1,386 / 3,160 / 2,441 / 6,288 |
+| Item-6 Companion share (same order) | 0.4952 / 0.5640 / 0.7330 / 0.7262 | 0.4943 / 0.5636 / 0.7334 / 0.7261 |
+| A2 v3: MUSNAD / UNRESOLVED | 46,864 / 22,222 | 46,721 / 22,373 |
+| A2 v3: MAQTU / ḤUKMAN / MURSAL / MAWQUF | 1,129 / 638 / 436 / 1,592 | 1,129 / 638 / 434 / 1,586 |
+| A2 dev (60 units) exact / decided-correct | 50 / 46 of 47 | 50 / 46 of 47 |
+| clusters (stem10) / fused (fuse18) | 5,093 / 4,308 | 5,096 / 4,291 |
+| fuse18 gain mean / negative | 0.1026 / 3 | 0.1022 / 3 |
+| Item D gate_bad | 0 everywhere | 0 everywhere |
+| Item G rows / NaN / inverted / zero-width | 7,465 / 0 / 0 / 3 | 7,440 / 0 / 0 / 7 |
+| Item G \|S50 − fused\| median, p95; width median, p90 | 0.0140, 0.0301; 0.104, 0.171 | 0.0142, 0.0303; 0.105, 0.170 |
+
+**Regressions, stated with the wins.**
+- H unbinds hops that were bound to a wrong row, so chains with those hops lose their score: 207 Six-Book
+  units, 187 Musnad units and 108 Item-6 units.
+- A2 MUSNAD falls by 143: those units now end UNRESOLVED instead of on a wrong terminal.
+- ʿIlal case 2096 leaves Mode A, which goes from 104 to 103 cases. λ = 0 drops one hit (39 → 38). The
+  frozen setting and the grid best are unchanged.
+- Item G zero-width rows rise from 3 to 7.
+
+Antigravity's own plain-K measurement in review 126 also gave λ0 38/72/50.

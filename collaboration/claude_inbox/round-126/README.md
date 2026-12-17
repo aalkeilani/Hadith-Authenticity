@@ -9,13 +9,20 @@ Outputs (not canonical, not committed): `data/artifacts/rescore_e15/` with its `
 exactly once:
 
 ```
-python mk_e15.py <dir>/fusion_v49e15.py six_books_fused_v65.json A A2 C K5
+python mk_e15.py <dir>/fusion_v49e15.py six_books_fused_v65.json A A2 C K R H
 ```
 
-Rule groups K, K2, K3, K4 and B are the measured alternatives of decision 126 section C.
-`mk_succ_e15.py` writes the successors into `engine/`. They are e14's successors with new file names
-and a header: `musnad_fusion11`, `item6_fusion5`, `cluster_stem10`, `cluster_fuse18`, `itemD_build5`,
-`itemG_mc5` and `itemG_calibrate5`. `mk_a2v3.py` wrote `a2_classify3` / `a2_run3`.
+This is the build after review 126 (decision 126 section G): K for K5 (finding 1), R for findings 2
+and 3, and H, found in the rebuild (round 127). The first build of this round, commit `4eab830`, was
+`A A2 C K5`. Rule groups K2, K3, K4, K5 and B are the measured alternatives of decision 126 section C.
+`mk_succ_e15.py` writes the successors into `engine/`. Seven of them are e14's successors with new file
+names and a header only: `musnad_fusion11`, `item6_fusion5`, `cluster_stem10`, `cluster_fuse18`,
+`itemD_build5`, `itemG_mc5` and `itemG_calibrate5`. `mk_a2v3.py` wrote the other two, which also change
+logic (review 126 finding 6):
+- `a2_classify3` lands review 124 finding 6: the ḥukman formulas «على عهد النبي», «من السنة» and
+  «أمرنا / نهينا» need a Companion terminal (7 code lines, no new constant; 5 units move on the e14
+  chains);
+- `a2_run3` reads the classifier and its outputs from `A2_CLASSIFIER`, `A2_OUT` and `A2_STATS`.
 
 To run, stage the e14 canonical inputs under their old names (`data/canonical/MANIFEST.md`) in a
 scratch dir. Copy the book texts, `tadlis_tiers_e4_flat.json` and `itemA_stub_audit.json` there, then:

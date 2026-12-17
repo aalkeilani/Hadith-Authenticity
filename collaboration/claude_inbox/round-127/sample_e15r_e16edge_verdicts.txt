@@ -1,0 +1,46 @@
+Adjudication: e15' (A A2 C K R) -> e16 edge variant, Six Books, uniform random sample of 40 of 4,950
+position rebinds (group_ctx.py, seed 1271; items and contexts in grp_e15r_e16edge.txt). Claude, round 127.
+N = the new row is the man (or old wrong -> None); O = the old row was the man; W = both wrong.
+
+#01 W  «محمد -» after al-Haytham b. Marwān: neither Ibn Wahb nor ʿAbd Allāh b. Yūsuf is a Muḥammad
+#02 W  «عمر بن علي المقدمي | الحجاج | مكحول»: al-Ḥajjāj b. Arṭāt; Shuʿba and al-Walīd b. Jamīl both wrong
+#03 O  «عبد العزيز بن عبد الله | الليث»: al-Uwaysī 9768, not ʿAbd al-ʿAzīz b. Abān
+#04 N  «شقيق | عبد الله»: Ibn Masʿūd
+#05 O  «هشام بن عمار | عبد الملك بن محمد الصنعاني»: al-Ḥimyarī al-Barsamī 3091, not al-Walīd b. Muslim
+#06 O  «أبي | محمد بن إسحاق | عبد السلام»: Ibn Isḥāq 9338, not al-Musayyabī 9337
+#07 N  «صدقة بن خالد | ابن جابر»: ʿAbd al-Raḥmān b. Yazīd b. Jābir 3443
+#08 W  «مالك بن الحارث»: neither Hishām b. Ḥassān nor ʿAbd Allāh b. Mālik b. al-Ḥārith
+#09 N  «قيس | أبو مسعود»: ʿUqba b. ʿAmr 9150*
+#10 W  «سفيان أخو قبيصة»: Sufyān b. ʿUqba; old Ibrāhīm b. ʿUyayna, new Qabīṣa himself
+#11 W  «ابن أبي عمر»: Muḥammad b. Yaḥyā al-ʿAdanī 5262; old ʿUmar b. al-Khaṭṭāb, new 10313
+#12 N  «محمد بن عبد الله بن نمير»: 5014
+#13 O  «أبا الهيثم | أبا سعيد»: Abū Saʿīd al-Khudrī 8826*, not al-Ḥasan
+#14 N  «محمد بن يزيد وإسحاق بن يوسف»: Isḥāq b. Yūsuf is one of the two named; Muḥammad b. Yūsuf is not
+#15 O  «حفص بن عمر | شعبة | جعفر بن أبي وحشية»: Shuʿba b. al-Ḥajjāj, not Shuʿba b. Dīnār
+#16 O  «سليمان بن عبيد الله الرقي»: 8929, not ʿAbd Allāh b. Jaʿfar al-Raqqī
+#17 N  «الأنصاري | معن» (Tirmidhī): Isḥāq b. Mūsā al-Anṣārī 390
+#18 O  «محمد بن إسحاق | الزهري»: al-Zuhrī 9437, not ʿAbd al-Raḥmān b. Ḥumayd
+#19 N  «شقيق | أبي مسعود»: ʿUqba b. ʿAmr
+#20 N  «علقمة | عبد الله»: Ibn Masʿūd
+#21 W  Bukhārī «أحمد | ابن وهب»: Aḥmad b. Ṣāliḥ / b. ʿĪsā; neither Ibn Ḥanbal nor Aḥmad b. Saʿīd al-Hamdānī
+#22 N  «أبي إسحاق | عاصم | علي»: ʿĀṣim b. Ḍamra 2644
+#23 W  «عبد الله بن عمر العمري»: neither ʿUbayd Allāh nor Mālik
+#24 O  «نافع | عبد الله»: Ibn ʿUmar, not ʿAbd Allāh b. Ḥunayn
+#25 N  «ابن أبي عدي»: Muḥammad b. Ibrāhīm b. Abī ʿAdī 9331
+#26 N  «عبد الله بن مرة | الحارث»: al-Ḥārith al-Aʿwar (Taqrīb row 10007)
+#27 N  «ابن أبي جعفر | محمد بن عبد الرحمن | سليمان بن يسار»: Abū al-Aswad 9404
+#28 W  «أحمد بن محمد المروزي»: Ibn Shabbuya; neither Ibn Ḥanbal nor Rajāʾ b. al-Murajjā
+#29 N  «المحاربي | ... نهشل | الضحاك»: Nahshal b. Saʿīd 9590
+#30 N  «سليمان التيمي | أبي عثمان»: Abū ʿUthmān al-Nahdī 9763
+#31 N  «الأسود | عبد الله»: Ibn Masʿūd
+#32 N  «ابن أبي عدي»: 9331
+#33 O  «الليث | ابن شهاب»: al-Zuhrī, not Ṭarīf b. Shihāb
+#34 N  «عبد الرحمن بن عبد الله - وهو ابن سعد»: al-Dashtakī 3339
+#35 W  «أبي المبارك»: the kunā row; neither 3404 nor Nūḥ b. Abī Maryam
+#36 O  «الليث | عبد الرحمن بن خالد بن مسافر»: the man (Taqrīb row 10389), not al-Layth
+#37 W  «عبد بن حميد»: neither Muḥammad b. Ḥumayd nor Ibn Ḥanbal
+#38 N  «قيس - هو ابن سعد»: Qays b. Saʿd al-Makkī 9312
+#39 O  «عمرو | ابن عمر»: Ibn ʿUmar, not the stub 8275
+#40 N  «عبد العزيز (وهو ابن المختار)»: 3501
+
+Tally: N 19, O 11, W 10. Precision of the change among decided items: 19 / 30 = 0.63.

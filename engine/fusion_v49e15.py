@@ -155,14 +155,25 @@ v49e15 (decision 126) = v49e14 + Companion-identity rules of the binder. No new 
   388. The kunya-first fragment 6851 «أبو صالح السمان (ع) ، وغيره» names Dhakwān 1702; read for him
   with his own degree it carries «أبي صالح» to him (6912 keeps 2 links); scored with the fragment's
   empty degree it did not (6912 kept 432).
-- A kunya matches a kunya. For a mention headed by «أبو / أبي / أبا / أم X», the subset bonus (+0.5)
-  needs the row's name sentence (its header to the first full stop) to carry «أبو X» as the man's own
-  kunya (not after KUNYA_NOT_OWN), with the mention's other words in that sentence. The head bonus (+0.6)
-  needs the row's core (its name before the first comma, after the number, the sigla and a label such
-  as «عارم:») to open with it. Through e14 the name-token match dropped the kunya head and read only the
-  core, so «أبي صالح» was a subset of «صالح بن أبي صالح السمان» (row 9014, Dhakwān's son) and «أبي ذر»
-  of «عمر بن ذر», by the father's name; a man whose kunya follows the first comma («زيد بن أسلم …،
-  أبو أسامة») matched only when his nasab happened to carry the same word («حماد بن أسامة»).
+- A kunya matches a kunya. For a mention headed by «أبو / أبي / أبا / أم X», the subset bonus (+0.5) needs
+  the row's core (its name before the first comma, after the number, the sigla and a label such as
+  «عارم:») to carry «أبو X» as its own kunya (not after KUNYA_NOT_OWN), and the head bonus (+0.6) needs
+  the core to open with it. Through e14 the name-token
+  match dropped the kunya head, so «أبي صالح» aligned with «صالح بن أبي صالح السمان» (row 9014, the son of
+  Abū Ṣāliḥ Dhakwān) and «أبي ذر» was a subset of «عمر بن ذر». Rows whose name is the kunya (Abū Dharr,
+  Abū Hurayra) keep both bonuses.
+- Review 126 findings 2 and 3. KUNYA_NOT_OWN also holds «آل» (normalized «ال») and «بني»: 12 rows read
+  «مولى آل أبي X» / «من آل أبي X» and 2 «من بني أبي X», and the patron's kunya is not the man's own (Sulaymān
+  b. Mūsā al-Ashdaq 8934, «مولى آل أبي سفيان»). header_core / header_full also end at Tahdhīb's stub form
+  «<name>. عن: <teacher>» (552 rows), so a stub's teacher list is not part of its name: 6820 «أبو زرعة. عن:
+  أبي إدريس الخولاني» no longer carries Abū Idrīs al-Khawlānī's kunya.
+- Headings and bare relational words (round 127, found in the R rebuild). A row whose header opens with
+  «فصل» is a FRAGMENT: 22 rows (the prologue, the nisba / laqab / mubham lists), none an entry, 7 with
+  is_sahabi. A bare «عمه / عمي / أخيه / أخي / أمه / عمته / خالته / ابنه / امرأته …» (one word, or one word
+  and a speech verb) never token-binds, as «أبيه / جده» never did; no resolver reads it, so it stays
+  unbound. «أبيها» joins KIN_FATHER. The R stub cut took «عمه» from the stub 7603 «السعدي. عن: أبيه أو
+  عمه» to the heading 7362 «فصل فيمن اشتهر بالنسبة إلى أبيه أو جده أو أمه أو عمه …» (flagged is_sahabi),
+  and, with the heading out, to «أم فروة عمة القاسم» by the «ة / ه» fold.
 Output: six_books_fused_v65.json.
 """
 import json, re, sys, time, unicodedata
@@ -475,12 +486,13 @@ CD = re.compile(r'^[خمدتسقعهأبج\s]+[:：]')
 NUM = re.compile(r'^[\d\s٠-٩\-–:،.]*')
 def header_core(h):
     h = CD.sub('', NUM.sub('', norm(h))).strip()
-    h = re.split(r'يروي عن|روي عن|روى عن|روت عن', h)[0]  # stub headers embed (v49e15 A2: «روت عن»)
+    h = re.split(r'\.\s*عن\s*:|يروي عن|روي عن|روى عن|روت عن', h)[0]  # stub headers embed (v49e15 A2: «روت عن»;
+    # review 126 F3: the stub form «<name>. عن: <teacher>»)
     # 'narrates from: <names>' — those names are not the entry's own
     return re.split(r'[،(]', h)[0].strip()
 def header_full(h):
     h = CD.sub('', NUM.sub('', norm(h))).strip()
-    h = re.split(r'يروي عن|روي عن|روى عن|روت عن', h)[0]  # v49e15 A2
+    h = re.split(r'\.\s*عن\s*:|يروي عن|روي عن|روى عن|روت عن', h)[0]  # v49e15 A2; review 126 F3
     return re.sub(r'\s*،\s*', ' ، ', h)  # v49e12 D10: «الزهري، أبو بكر» -> «الزهري ، أبو بكر»
 cores = [header_core(r.get('header') or '') for r in rows]
 fulls = [header_full(r.get('header') or '') for r in rows]
@@ -527,7 +539,8 @@ _PTR_RE = re.compile(r'^(?:أبو|أم) .{0,120}?مشهور (?:باسمه وكن
 def _raw_name(h):
     return re.sub(r'[\u064b-\u0652\u0670]', '', _name_part(h or ''))
 FRAGMENT = {i for i, r in enumerate(rows)
-            if _FRAG_RE.search(_raw_name(r.get('header'))) or _PTR_RE.search(_raw_name(r.get('header')))}
+            if _FRAG_RE.search(_raw_name(r.get('header'))) or _PTR_RE.search(_raw_name(r.get('header')))
+            or _raw_name(r.get('header')).startswith('فصل ')}   # v49e15 H: a «فصل» heading is no entry
 def _alias_name(h):
     """The man a fragment / pointer row names, for carrying its graph edges to his own row:
     «أبي سعيد الخدري (ر م ٤) ، وغيره …» -> «أبو سعيد الخدري»; «أبو موسى محمد بن المثنى العنزي …،
@@ -604,7 +617,15 @@ ANON_TERMINAL = {'رجل', 'امراه', 'نسوه', 'مصدق', 'اعرابي',
 # (and whose own father matches u's grandfather, when present);
 # secondary = unique corpus-wide exact 2-generation match with era gap
 # 15-60 years and a shared nisba token. Otherwise abstain (None).
-KIN_FATHER = {'ابي', 'ابيه', 'اباه'}
+KIN_FATHER = {'ابي', 'ابيه', 'اباه', 'ابيها'}   # v49e15 H: «عن أبيها» after a woman
+# v49e15 H: other bare relational references (uncle, aunt, brother, sister, mother, son, daughter, spouse)
+# never token-bind either; no resolver reads them, so they stay unbound
+KIN_OTHER = {'عمه', 'عمي', 'عمها', 'عمته', 'عمتي', 'عمتها', 'خاله', 'خالي', 'خالها', 'خالته', 'خالتي', 'خالتها',
+             'اخيه', 'اخي', 'اخيها', 'اخته', 'اختي', 'اختها', 'امه', 'امي', 'امها', 'ابنه', 'ابنها', 'ابنته',
+             'ابنتها', 'زوجها', 'زوجته', 'امراته'}
+def _other_kin(name):
+    t = norm(name).strip(' ،.').split()
+    return (len(t) == 1 or (len(t) == 2 and t[1] in ('قال', 'يقول', 'حدثنا', 'اخبرنا'))) and t[0] in KIN_OTHER
 KIN_GRAND = {'جدي', 'جده', 'جدته', 'جدها'}
 KIN_ALL = KIN_FATHER | KIN_GRAND
 def _pure_kin(name):
@@ -790,7 +811,8 @@ KUNYA_NOT_OWN = {'بن', 'ابن', 'بنت', 'هو', 'هي', 'عن', 'قال', '
                  'خال', 'خاله', 'والد', 'والده', 'ختن', 'حليف', 'غلام', 'سريه', 'حاجب', 'وعنه', 'وعنها', 'روي',
                  'اسم', 'واسم',   # «واسم أبي صالح ذكوان»: the father's kunya
                  'ولد', 'وقال', 'قالت', 'وقالت',   # «من ولد أبي موسى», «وقال أبو موسى»
-                 'عنه', 'عنها', 'تحت'}   # «روى عنه: أبو بكر بن أبي شيبة»: a student; «وكانت تحت أبي سعيد»
+                 'عنه', 'عنها', 'تحت',   # «روى عنه: أبو بكر بن أبي شيبة»: a student; «وكانت تحت أبي سعيد»
+                 'ال', 'بني'}   # review 126 F2: «مولى آل أبي سفيان», «من بني أبي الحرام»
 def _not_own(p):
     """p, the word before a kunya, makes it someone else's (also with the conjunction: «وجد أبي بكر»;
     not «وهو / وهي», which name the man himself: «أسعد وهو أبو أمامة بن سهل»)."""
@@ -807,7 +829,7 @@ def _bind_dp(mentions, ban=frozenset()):
         if _is_last and set(_fn) & ANON_TERMINAL and len(_fn) <= 3:
             cand_lists.append([])  # anonymous terminal: must stay unbound
             continue
-        if _pure_kin(name) is not None:
+        if _pure_kin(name) is not None or _other_kin(name):  # v49e15 H
             cand_lists.append([])  # kin references never token-bind;
             continue               # the resolver below decides them
         toks = {_acc_fold(t) for t in norm(name).split()} - STOP  # v49e12 D13
@@ -840,8 +862,7 @@ def _bind_dp(mentions, ban=frozenset()):
                 # no substantive namesake competes and context agrees
             _prose = any(t in {'قال', 'قيل', 'يقال', 'كان', 'وهو', 'وهي', 'سمعت', 'قرية', 'عن', 'ترجمة', 'ترجمه'} for t in cores[ci].split()[:10])
             _subset_ok = False
-            _ckown = None  # v49e15 K5: where the row's core carries the mention's kunya as its own
-            _zown = None   # v49e15 K5: where the row's name sentence carries it as the man's own
+            _ckown = None  # v49e15 K: where the row's core carries the mention's kunya as its own
             if _khead is not None:
                 _cr = cores[ci].split()  # the head test's prefix strip: sigla, numbers, labels «عارم:»
                 while _cr and (_cr[0] in _SIGLA or any(ch in '٠١٢٣٤٥٦٧٨٩' for ch in _cr[0])
@@ -853,14 +874,8 @@ def _bind_dp(mentions, ban=frozenset()):
                     if _cr[_k] + ' ' + _cr[_k + 1] in _kf2 and (_k == 0 or not _not_own(_cr[_k - 1])):
                         _ckown = _k
                         break
-                _zn = _zone(ci)
-                for _k in range(len(_zn) - 1):
-                    if _zn[_k] + ' ' + _zn[_k + 1] in _kf2 and (_k == 0 or not _not_own(_zn[_k - 1])):
-                        _zown = _k
-                        break
-            if (len(core_toks[ci]) <= 12 or not _prose) and (
-                    (_khead is None and (toks <= core_toks[ci] or ct <= toks))
-                    or (_zown is not None and (toks <= set(_zn) or ct <= toks))):  # v49e15 K5
+            if (toks <= core_toks[ci] or ct <= toks) and (len(core_toks[ci]) <= 12 or not _prose) \
+                    and (_khead is None or _ckown is not None):  # v49e15 K: a kunya matches a kunya
                 _subset_ok = True
                 s += 0.5  # subset bonus for name-length cores, and for
                 # long cores that are pure nasab (a famous man's long
@@ -925,7 +940,7 @@ def _bind_dp(mentions, ban=frozenset()):
             # should START with the mention's first token, in order.
             _head_ok = False
             _mt2 = [t for t in _fn if t not in STOP]  # v49e13 F4
-            if _mt2 and norm(name).split()[:1] != ['ابا'] and (_khead is None or _ckown == 0):  # v49e13 F4; v49e15 K5
+            if _mt2 and norm(name).split()[:1] != ['ابا'] and (_khead is None or _ckown == 0):  # v49e13 F4; v49e15 K
                 _ct2 = [t for t in cores[ci].split() if t not in STOP]
                 while _ct2 and (_ct2[0] in _SIGLA or any(ch in '٠١٢٣٤٥٦٧٨٩' for ch in _ct2[0])
                                 or _ct2[0].isdigit() or _ct2[0].endswith(':') or len(_ct2[0]) == 1):

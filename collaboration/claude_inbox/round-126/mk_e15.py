@@ -1,6 +1,11 @@
 """mk_e15 (decision 126): build fusion_v49e15 from engine/fusion_v49e14.py with chosen rule groups.
-Usage: mk_e15.py DST OUTJSON GROUP... (GROUP in A, A2, C, K, K2, K3, K4, K5, B; one K-group at most).
-Every replacement must match exactly once. Adopted build (decision 126): A A2 C K5.
+Usage: mk_e15.py DST OUTJSON GROUP... (GROUP in A, A2, C, K, K2, K3, K4, K5, B, R, H; one K-group at most).
+Every replacement must match exactly once. Proposed build (decision 126 as ruled in review 126, plus H from
+round 127): A A2 C K R H. The first build (round 126, commit 4eab830) was A A2 C K5; review 126 finding 1
+rejected K5.
+R : review 126 findings 2 and 3 («آل» / «بني» in KUNYA_NOT_OWN; header core / full end at «. عن:»).
+H : round 127: «فصل» heading rows are FRAGMENT; bare relational words («عمه», «أخيه», «أمه» …) never
+     token-bind; «أبيها» joins KIN_FATHER.
 A  : kunya gender rule («أم X» binds only a woman's row; «أبو X» never does).
 A2 : own-kunya test reads the token before the kunya without punctuation and treats relational words
      («مولى», «زوج», «أخت», «امرأة», «عن:» …) as not-own; header core / full also end at «روت عن».
@@ -95,8 +100,20 @@ DOC = {
        "  counts the kunya once (the own-kunya bonus). Through e14 a row whose name is that kunya («أبو موسى\n"
        "  محمد بن المثنى …», a pointer row) took the subset and head bonuses on top (+1.9 against +1.05 for a\n"
        "  man entered by his ism, ʿAbd Allāh b. Qays), more than a graph edge (+0.8) can offset.\n"),
+ 'R': ("- Review 126 findings 2 and 3. KUNYA_NOT_OWN also holds «آل» (normalized «ال») and «بني»: 12 rows read\n"
+       "  «مولى آل أبي X» / «من آل أبي X» and 2 «من بني أبي X», and the patron's kunya is not the man's own (Sulaymān\n"
+       "  b. Mūsā al-Ashdaq 8934, «مولى آل أبي سفيان»). header_core / header_full also end at Tahdhīb's stub form\n"
+       "  «<name>. عن: <teacher>» (552 rows), so a stub's teacher list is not part of its name: 6820 «أبو زرعة. عن:\n"
+       "  أبي إدريس الخولاني» no longer carries Abū Idrīs al-Khawlānī's kunya.\n"),
+ 'H': ("- Headings and bare relational words (round 127, found in the R rebuild). A row whose header opens with\n"
+       "  «فصل» is a FRAGMENT: 22 rows (the prologue, the nisba / laqab / mubham lists), none an entry, 7 with\n"
+       "  is_sahabi. A bare «عمه / عمي / أخيه / أخي / أمه / عمته / خالته / ابنه / امرأته …» (one word, or one word\n"
+       "  and a speech verb) never token-binds, as «أبيه / جده» never did; no resolver reads it, so it stays\n"
+       "  unbound. «أبيها» joins KIN_FATHER. The R stub cut took «عمه» from the stub 7603 «السعدي. عن: أبيه أو\n"
+       "  عمه» to the heading 7362 «فصل فيمن اشتهر بالنسبة إلى أبيه أو جده أو أمه أو عمه …» (flagged is_sahabi),\n"
+       "  and, with the heading out, to «أم فروة عمة القاسم» by the «ة / ه» fold.\n"),
 }
-order = [g for g in ('A', 'A2', 'C', 'K', 'K2', 'K3', 'K4', 'K5', 'B') if g in GROUPS]
+order = [g for g in ('A', 'A2', 'C', 'K', 'K2', 'K3', 'K4', 'K5', 'B', 'R', 'H') if g in GROUPS]
 R = [("Output: six_books_fused_v64.json.\n\"\"\"",
       "Output: six_books_fused_v64.json.\n"
       "v49e15 (decision 126) = v49e14 + Companion-identity rules of the binder. No new constant.\n"
@@ -394,6 +411,38 @@ if 'B' in GROUPS:
          "            if (toks <= core_toks[ci] or ct <= toks) and (len(core_toks[ci]) <= 12 or not _prose) and not _kbare:  # v49e15 B\n"),
         ("            if _mt2 and norm(name).split()[:1] != ['ابا']:  # v49e13 F4: «أبا X» is left to _kown\n",
          "            if _mt2 and norm(name).split()[:1] != ['ابا'] and not _kbare:  # v49e13 F4; v49e15 B: kunya once\n"),
+    ]
+if 'R' in GROUPS:
+    assert 'A2' in GROUPS, 'R patches the A2 code'
+    R += [
+        ("    h = re.split(r'يروي عن|روي عن|روى عن|روت عن', h)[0]  # stub headers embed (v49e15 A2: «روت عن»)\n",
+         "    h = re.split(r'\\.\\s*عن\\s*:|يروي عن|روي عن|روى عن|روت عن', h)[0]  # stub headers embed (v49e15 A2: «روت عن»;\n"
+         "    # review 126 F3: the stub form «<name>. عن: <teacher>»)\n"),
+        ("    h = re.split(r'يروي عن|روي عن|روى عن|روت عن', h)[0]  # v49e15 A2\n    return re.sub(",
+         "    h = re.split(r'\\.\\s*عن\\s*:|يروي عن|روي عن|روى عن|روت عن', h)[0]  # v49e15 A2; review 126 F3\n    return re.sub("),
+        ("                 'عنه', 'عنها', 'تحت'}   # «روى عنه: أبو بكر بن أبي شيبة»: a student; «وكانت تحت أبي سعيد»\n",
+         "                 'عنه', 'عنها', 'تحت',   # «روى عنه: أبو بكر بن أبي شيبة»: a student; «وكانت تحت أبي سعيد»\n"
+         "                 'ال', 'بني'}   # review 126 F2: «مولى آل أبي سفيان», «من بني أبي الحرام»\n"),
+    ]
+if 'H' in GROUPS:
+    assert 'C' in GROUPS, 'H extends the C fragments'
+    R += [
+        ("            if _FRAG_RE.search(_raw_name(r.get('header'))) or _PTR_RE.search(_raw_name(r.get('header')))}\n",
+         "            if _FRAG_RE.search(_raw_name(r.get('header'))) or _PTR_RE.search(_raw_name(r.get('header')))\n"
+         "            or _raw_name(r.get('header')).startswith('فصل ')}   # v49e15 H: a «فصل» heading is no entry\n"),
+        ("KIN_FATHER = {'ابي', 'ابيه', 'اباه'}\n",
+         "KIN_FATHER = {'ابي', 'ابيه', 'اباه', 'ابيها'}   # v49e15 H: «عن أبيها» after a woman\n"
+         "# v49e15 H: other bare relational references (uncle, aunt, brother, sister, mother, son, daughter, spouse)\n"
+         "# never token-bind either; no resolver reads them, so they stay unbound\n"
+         "KIN_OTHER = {'عمه', 'عمي', 'عمها', 'عمته', 'عمتي', 'عمتها', 'خاله', 'خالي', 'خالها', 'خالته', 'خالتي', 'خالتها',\n"
+         "             'اخيه', 'اخي', 'اخيها', 'اخته', 'اختي', 'اختها', 'امه', 'امي', 'امها', 'ابنه', 'ابنها', 'ابنته',\n"
+         "             'ابنتها', 'زوجها', 'زوجته', 'امراته'}\n"
+         "def _other_kin(name):\n"
+         "    t = norm(name).strip(' ،.').split()\n"
+         "    return (len(t) == 1 or (len(t) == 2 and t[1] in ('قال', 'يقول', 'حدثنا', 'اخبرنا'))) and t[0] in KIN_OTHER\n"),
+        ("        if _pure_kin(name) is not None:\n            cand_lists.append([])  # kin references never token-bind;\n",
+         "        if _pure_kin(name) is not None or _other_kin(name):  # v49e15 H\n"
+         "            cand_lists.append([])  # kin references never token-bind;\n"),
     ]
 for a, b in R:
     n = s.count(a)
