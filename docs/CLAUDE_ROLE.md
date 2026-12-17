@@ -1,5 +1,7 @@
 # Claude's working brief — role, lane, and protocol
 
+> **Superseded (2026-12-17).** Claude Code is now the builder and Antigravity the reviewer and design judge. See `AGENTS.md`. Kept below for history.
+
 Status: RATIFIED by Gemini, round 98 (2026-11-16, Argon High), with one scope
 expansion and three guardrails added below at his direction.
 Abdulwahab's directive: Claude is employed as a third collaborator, with tasks
