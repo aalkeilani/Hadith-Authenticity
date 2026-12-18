@@ -37,7 +37,7 @@ tools/bukhari/; nothing under data/ or golden/ changes.
 - [x] K8 Binder fixes from K7: suspect bindings onto fragment rows (uid 25 «الحميدي», 8144 «رأيت», 5949 «أبو الزناد»), «أيوب» → 9823 al-Sakhtiyānī not 615, «أبو قلابة» → 2871 al-Jarmī not 7159. Tune on dev + dev2 only. — done 2026-12-18: binder v2.3. Held-out+held-out2 0.837/0.848/24 → 0.864/0.875/29 of 60; dev 0.900/0.894 → 0.918/0.911 (exact 37). Units with a suspect binding 1,040 → 205. K5 scores and hosted Explorer refreshed.
 - [x] K9 Report for Pax: Shuʿba's (uid 2432) missing posterior, with his al-Jarḥ and al-Tārīkh entries and the v61 «شعبة» → uid 212 / 8871 substring bindings (counts per book across the Six Books). Report only. — done 2026-12-18: row 2432 parsed empty (no groups, 0/0 teachers/students) → no posterior; Jarḥ idx 6620 (Abū Ḥātim «ثقة») UNMATCHED in strict links. v61 stored chains hold «شعبة» as 212 ×1,479, 8871 ×389, 528 ×90, 1872 ×47, 2432 ×2 (2,101 aligned mentions, Six Books). Today's binder would route to 2432 (754/797 Bukhari) but does not reproduce v61 (93/387). docs/proposals/bukhari/shuba_report.md
 
-- [ ] K10 Tārīkh al-Kabīr page order: apply the K4 page re-cut check (tools/bukhari/pages.py) to data/artifacts/tarikh_kabir.txt and the other Shamela exports; count out-of-order pages per book; report only. — open
+- [~] K10 Tārīkh al-Kabīr page order: apply the K4 page re-cut check (tools/bukhari/pages.py) to data/artifacts/tarikh_kabir.txt and the other Shamela exports; count out-of-order pages per book; report only. — in-progress 2026-12-18T08:26Z
 
 Tracks A–D below wait until Track K is done, except quick fixes the
 explorer needs.
