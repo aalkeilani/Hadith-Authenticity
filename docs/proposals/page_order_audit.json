@@ -1,0 +1,933 @@
+{
+ "bukhari": {
+  "total": {
+   "volumes": 9,
+   "pages": 4719,
+   "descents": 170,
+   "displaced": 694,
+   "duplicates": 0,
+   "bad_transitions": 1037,
+   "volume_label_switches": 844,
+   "distinct_volume_labels": 9
+  },
+  "volumes": {
+   "1": {
+    "pages": 696,
+    "descents": 148,
+    "displaced": 156,
+    "duplicates": 0,
+    "bad_transitions": 321
+   },
+   "2": {
+    "pages": 488,
+    "descents": 15,
+    "displaced": 22,
+    "duplicates": 0,
+    "bad_transitions": 61
+   },
+   "3": {
+    "pages": 566,
+    "descents": 1,
+    "displaced": 61,
+    "duplicates": 0,
+    "bad_transitions": 86
+   },
+   "4": {
+    "pages": 540,
+    "descents": 1,
+    "displaced": 66,
+    "duplicates": 0,
+    "bad_transitions": 89
+   },
+   "5": {
+    "pages": 478,
+    "descents": 1,
+    "displaced": 78,
+    "duplicates": 0,
+    "bad_transitions": 95
+   },
+   "6": {
+    "pages": 569,
+    "descents": 1,
+    "displaced": 176,
+    "duplicates": 0,
+    "bad_transitions": 187
+   },
+   "7": {
+    "pages": 486,
+    "descents": 1,
+    "displaced": 44,
+    "duplicates": 0,
+    "bad_transitions": 60
+   },
+   "8": {
+    "pages": 475,
+    "descents": 1,
+    "displaced": 37,
+    "duplicates": 0,
+    "bad_transitions": 58
+   },
+   "9": {
+    "pages": 421,
+    "descents": 1,
+    "displaced": 54,
+    "duplicates": 0,
+    "bad_transitions": 80
+   }
+  }
+ },
+ "muslim": {
+  "total": {
+   "volumes": 4,
+   "pages": 2200,
+   "descents": 183,
+   "displaced": 145,
+   "duplicates": 822,
+   "bad_transitions": 679,
+   "volume_label_switches": 318,
+   "distinct_volume_labels": 4
+  },
+  "volumes": {
+   "1": {
+    "pages": 550,
+    "descents": 106,
+    "displaced": 37,
+    "duplicates": 167,
+    "bad_transitions": 224
+   },
+   "2": {
+    "pages": 551,
+    "descents": 29,
+    "displaced": 49,
+    "duplicates": 113,
+    "bad_transitions": 110
+   },
+   "3": {
+    "pages": 521,
+    "descents": 31,
+    "displaced": 30,
+    "duplicates": 180,
+    "bad_transitions": 163
+   },
+   "4": {
+    "pages": 578,
+    "descents": 17,
+    "displaced": 29,
+    "duplicates": 362,
+    "bad_transitions": 182
+   }
+  }
+ },
+ "abudawud": {
+  "total": {
+   "volumes": 8,
+   "pages": 4305,
+   "descents": 331,
+   "displaced": 610,
+   "duplicates": 125,
+   "bad_transitions": 1462,
+   "volume_label_switches": 720,
+   "distinct_volume_labels": 7
+  },
+  "volumes": {
+   "1": {
+    "pages": 491,
+    "descents": 129,
+    "displaced": 41,
+    "duplicates": 125,
+    "bad_transitions": 285
+   },
+   "2": {
+    "pages": 651,
+    "descents": 56,
+    "displaced": 58,
+    "duplicates": 0,
+    "bad_transitions": 164
+   },
+   "3": {
+    "pages": 618,
+    "descents": 53,
+    "displaced": 99,
+    "duplicates": 0,
+    "bad_transitions": 210
+   },
+   "4": {
+    "pages": 694,
+    "descents": 60,
+    "displaced": 121,
+    "duplicates": 0,
+    "bad_transitions": 266
+   },
+   "5": {
+    "pages": 657,
+    "descents": 24,
+    "displaced": 100,
+    "duplicates": 0,
+    "bad_transitions": 199
+   },
+   "6": {
+    "pages": 648,
+    "descents": 8,
+    "displaced": 131,
+    "duplicates": 0,
+    "bad_transitions": 226
+   },
+   "7": {
+    "pages": 545,
+    "descents": 1,
+    "displaced": 60,
+    "duplicates": 0,
+    "bad_transitions": 112
+   },
+   "None": {
+    "pages": 1,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   }
+  }
+ },
+ "tirmidhi": {
+  "total": {
+   "volumes": 7,
+   "pages": 3291,
+   "descents": 418,
+   "displaced": 374,
+   "duplicates": 190,
+   "bad_transitions": 1184,
+   "volume_label_switches": 229,
+   "distinct_volume_labels": 6
+  },
+  "volumes": {
+   "1": {
+    "pages": 493,
+    "descents": 242,
+    "displaced": 121,
+    "duplicates": 190,
+    "bad_transitions": 556
+   },
+   "2": {
+    "pages": 603,
+    "descents": 67,
+    "displaced": 78,
+    "duplicates": 0,
+    "bad_transitions": 210
+   },
+   "3": {
+    "pages": 604,
+    "descents": 50,
+    "displaced": 50,
+    "duplicates": 0,
+    "bad_transitions": 150
+   },
+   "4": {
+    "pages": 610,
+    "descents": 38,
+    "displaced": 44,
+    "duplicates": 0,
+    "bad_transitions": 113
+   },
+   "5": {
+    "pages": 547,
+    "descents": 20,
+    "displaced": 55,
+    "duplicates": 0,
+    "bad_transitions": 109
+   },
+   "6": {
+    "pages": 433,
+    "descents": 1,
+    "displaced": 26,
+    "duplicates": 0,
+    "bad_transitions": 46
+   },
+   "None": {
+    "pages": 1,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   }
+  }
+ },
+ "nasai": {
+  "total": {
+   "volumes": 9,
+   "pages": 3924,
+   "descents": 141,
+   "displaced": 245,
+   "duplicates": 108,
+   "bad_transitions": 655,
+   "volume_label_switches": 373,
+   "distinct_volume_labels": 8
+  },
+  "volumes": {
+   "1": {
+    "pages": 433,
+    "descents": 105,
+    "displaced": 28,
+    "duplicates": 108,
+    "bad_transitions": 229
+   },
+   "2": {
+    "pages": 421,
+    "descents": 19,
+    "displaced": 25,
+    "duplicates": 0,
+    "bad_transitions": 65
+   },
+   "3": {
+    "pages": 430,
+    "descents": 12,
+    "displaced": 25,
+    "duplicates": 0,
+    "bad_transitions": 60
+   },
+   "4": {
+    "pages": 368,
+    "descents": 1,
+    "displaced": 16,
+    "duplicates": 0,
+    "bad_transitions": 31
+   },
+   "5": {
+    "pages": 489,
+    "descents": 1,
+    "displaced": 36,
+    "duplicates": 0,
+    "bad_transitions": 69
+   },
+   "6": {
+    "pages": 534,
+    "descents": 1,
+    "displaced": 54,
+    "duplicates": 0,
+    "bad_transitions": 100
+   },
+   "7": {
+    "pages": 628,
+    "descents": 1,
+    "displaced": 42,
+    "duplicates": 0,
+    "bad_transitions": 67
+   },
+   "8": {
+    "pages": 620,
+    "descents": 1,
+    "displaced": 19,
+    "duplicates": 0,
+    "bad_transitions": 34
+   },
+   "None": {
+    "pages": 1,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   }
+  }
+ },
+ "ibnmajah": {
+  "total": {
+   "volumes": 6,
+   "pages": 2966,
+   "descents": 97,
+   "displaced": 174,
+   "duplicates": 55,
+   "bad_transitions": 464,
+   "volume_label_switches": 246,
+   "distinct_volume_labels": 5
+  },
+  "volumes": {
+   "1": {
+    "pages": 513,
+    "descents": 54,
+    "displaced": 18,
+    "duplicates": 55,
+    "bad_transitions": 123
+   },
+   "2": {
+    "pages": 657,
+    "descents": 28,
+    "displaced": 37,
+    "duplicates": 0,
+    "bad_transitions": 102
+   },
+   "3": {
+    "pages": 689,
+    "descents": 13,
+    "displaced": 49,
+    "duplicates": 0,
+    "bad_transitions": 118
+   },
+   "4": {
+    "pages": 718,
+    "descents": 1,
+    "displaced": 31,
+    "duplicates": 0,
+    "bad_transitions": 59
+   },
+   "5": {
+    "pages": 388,
+    "descents": 1,
+    "displaced": 39,
+    "duplicates": 0,
+    "bad_transitions": 62
+   },
+   "None": {
+    "pages": 1,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   }
+  }
+ },
+ "tarikh_kabir": {
+  "total": {
+   "volumes": 11,
+   "pages": 6576,
+   "descents": 212,
+   "displaced": 600,
+   "duplicates": 0,
+   "bad_transitions": 1200,
+   "volume_label_switches": 989,
+   "distinct_volume_labels": 11
+  },
+  "volumes": {
+   "1": {
+    "pages": 759,
+    "descents": 149,
+    "displaced": 157,
+    "duplicates": 0,
+    "bad_transitions": 336
+   },
+   "2": {
+    "pages": 728,
+    "descents": 55,
+    "displaced": 94,
+    "duplicates": 0,
+    "bad_transitions": 220
+   },
+   "3": {
+    "pages": 602,
+    "descents": 1,
+    "displaced": 45,
+    "duplicates": 0,
+    "bad_transitions": 87
+   },
+   "4": {
+    "pages": 600,
+    "descents": 1,
+    "displaced": 41,
+    "duplicates": 0,
+    "bad_transitions": 79
+   },
+   "5": {
+    "pages": 653,
+    "descents": 1,
+    "displaced": 63,
+    "duplicates": 0,
+    "bad_transitions": 115
+   },
+   "6": {
+    "pages": 618,
+    "descents": 1,
+    "displaced": 42,
+    "duplicates": 0,
+    "bad_transitions": 63
+   },
+   "7": {
+    "pages": 641,
+    "descents": 1,
+    "displaced": 27,
+    "duplicates": 0,
+    "bad_transitions": 51
+   },
+   "8": {
+    "pages": 528,
+    "descents": 1,
+    "displaced": 42,
+    "duplicates": 0,
+    "bad_transitions": 80
+   },
+   "9": {
+    "pages": 590,
+    "descents": 1,
+    "displaced": 44,
+    "duplicates": 0,
+    "bad_transitions": 85
+   },
+   "10": {
+    "pages": 563,
+    "descents": 1,
+    "displaced": 45,
+    "duplicates": 0,
+    "bad_transitions": 81
+   },
+   "11": {
+    "pages": 294,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 3
+   }
+  }
+ },
+ "jarh_wa_tadil": {
+  "total": {
+   "volumes": 9,
+   "pages": 4187,
+   "descents": 1,
+   "displaced": 0,
+   "duplicates": 27,
+   "bad_transitions": 1,
+   "volume_label_switches": 8,
+   "distinct_volume_labels": 9
+  },
+  "volumes": {
+   "1": {
+    "pages": 375,
+    "descents": 1,
+    "displaced": 0,
+    "duplicates": 27,
+    "bad_transitions": 1
+   },
+   "2": {
+    "pages": 552,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   },
+   "3": {
+    "pages": 625,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   },
+   "4": {
+    "pages": 503,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   },
+   "5": {
+    "pages": 413,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   },
+   "6": {
+    "pages": 413,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   },
+   "7": {
+    "pages": 327,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   },
+   "8": {
+    "pages": 512,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   },
+   "9": {
+    "pages": 467,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   }
+  }
+ },
+ "kamil": {
+  "total": {
+   "volumes": 9,
+   "pages": 4518,
+   "descents": 0,
+   "displaced": 0,
+   "duplicates": 0,
+   "bad_transitions": 48,
+   "volume_label_switches": 8,
+   "distinct_volume_labels": 9
+  },
+  "volumes": {
+   "1": {
+    "pages": 483,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 2
+   },
+   "2": {
+    "pages": 523,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 10
+   },
+   "3": {
+    "pages": 578,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 6
+   },
+   "4": {
+    "pages": 542,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 6
+   },
+   "5": {
+    "pages": 550,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 8
+   },
+   "6": {
+    "pages": 543,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 2
+   },
+   "7": {
+    "pages": 561,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 8
+   },
+   "8": {
+    "pages": 530,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 6
+   },
+   "9": {
+    "pages": 208,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   }
+  }
+ },
+ "mizan": {
+  "total": {
+   "volumes": 4,
+   "pages": 2645,
+   "descents": 0,
+   "displaced": 0,
+   "duplicates": 0,
+   "bad_transitions": 0,
+   "volume_label_switches": 3,
+   "distinct_volume_labels": 4
+  },
+  "volumes": {
+   "1": {
+    "pages": 669,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   },
+   "2": {
+    "pages": 683,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   },
+   "3": {
+    "pages": 679,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   },
+   "4": {
+    "pages": 614,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 0
+   }
+  }
+ },
+ "lisan": {
+  "total": {
+   "volumes": 10,
+   "pages": 5296,
+   "descents": 177,
+   "displaced": 875,
+   "duplicates": 0,
+   "bad_transitions": 1188,
+   "volume_label_switches": 1232,
+   "distinct_volume_labels": 10
+  },
+  "volumes": {
+   "1": {
+    "pages": 699,
+    "descents": 144,
+    "displaced": 151,
+    "duplicates": 0,
+    "bad_transitions": 316
+   },
+   "2": {
+    "pages": 569,
+    "descents": 25,
+    "displaced": 64,
+    "duplicates": 0,
+    "bad_transitions": 118
+   },
+   "3": {
+    "pages": 566,
+    "descents": 2,
+    "displaced": 79,
+    "duplicates": 0,
+    "bad_transitions": 115
+   },
+   "4": {
+    "pages": 590,
+    "descents": 1,
+    "displaced": 81,
+    "duplicates": 0,
+    "bad_transitions": 118
+   },
+   "5": {
+    "pages": 570,
+    "descents": 1,
+    "displaced": 82,
+    "duplicates": 0,
+    "bad_transitions": 111
+   },
+   "6": {
+    "pages": 585,
+    "descents": 1,
+    "displaced": 76,
+    "duplicates": 0,
+    "bad_transitions": 123
+   },
+   "7": {
+    "pages": 604,
+    "descents": 1,
+    "displaced": 88,
+    "duplicates": 0,
+    "bad_transitions": 118
+   },
+   "8": {
+    "pages": 578,
+    "descents": 1,
+    "displaced": 77,
+    "duplicates": 0,
+    "bad_transitions": 123
+   },
+   "9": {
+    "pages": 504,
+    "descents": 1,
+    "displaced": 177,
+    "duplicates": 0,
+    "bad_transitions": 45
+   },
+   "10": {
+    "pages": 31,
+    "descents": 0,
+    "displaced": 0,
+    "duplicates": 0,
+    "bad_transitions": 1
+   }
+  }
+ },
+ "kashif": {
+  "total": {
+   "volumes": 2,
+   "pages": 1216,
+   "descents": 37,
+   "displaced": 55,
+   "duplicates": 1,
+   "bad_transitions": 110,
+   "volume_label_switches": 19,
+   "distinct_volume_labels": 2
+  },
+  "volumes": {
+   "1": {
+    "pages": 687,
+    "descents": 36,
+    "displaced": 36,
+    "duplicates": 1,
+    "bad_transitions": 85
+   },
+   "2": {
+    "pages": 529,
+    "descents": 1,
+    "displaced": 19,
+    "duplicates": 0,
+    "bad_transitions": 25
+   }
+  }
+ },
+ "majruhin": {
+  "total": {
+   "volumes": 2,
+   "pages": 1000,
+   "descents": 173,
+   "displaced": 190,
+   "duplicates": 1,
+   "bad_transitions": 436,
+   "volume_label_switches": 25,
+   "distinct_volume_labels": 2
+  },
+  "volumes": {
+   "1": {
+    "pages": 507,
+    "descents": 117,
+    "displaced": 122,
+    "duplicates": 1,
+    "bad_transitions": 269
+   },
+   "2": {
+    "pages": 493,
+    "descents": 56,
+    "displaced": 68,
+    "duplicates": 0,
+    "bad_transitions": 167
+   }
+  }
+ },
+ "uqayli": {
+  "total": {
+   "volumes": 4,
+   "pages": 1505,
+   "descents": 253,
+   "displaced": 159,
+   "duplicates": 1383,
+   "bad_transitions": 838,
+   "volume_label_switches": 1790,
+   "distinct_volume_labels": 4
+  },
+  "volumes": {
+   "1": {
+    "pages": 309,
+    "descents": 234,
+    "displaced": 61,
+    "duplicates": 413,
+    "bad_transitions": 505
+   },
+   "2": {
+    "pages": 336,
+    "descents": 17,
+    "displaced": 19,
+    "duplicates": 299,
+    "bad_transitions": 91
+   },
+   "3": {
+    "pages": 451,
+    "descents": 1,
+    "displaced": 44,
+    "duplicates": 352,
+    "bad_transitions": 123
+   },
+   "4": {
+    "pages": 409,
+    "descents": 1,
+    "displaced": 35,
+    "duplicates": 319,
+    "bad_transitions": 119
+   }
+  }
+ },
+ "ilal_ibn_abi_hatim": {
+  "total": {
+   "volumes": 6,
+   "pages": 4011,
+   "descents": 171,
+   "displaced": 1160,
+   "duplicates": 0,
+   "bad_transitions": 2003,
+   "volume_label_switches": 1857,
+   "distinct_volume_labels": 6
+  },
+  "volumes": {
+   "1": {
+    "pages": 632,
+    "descents": 161,
+    "displaced": 161,
+    "duplicates": 0,
+    "bad_transitions": 404
+   },
+   "2": {
+    "pages": 618,
+    "descents": 6,
+    "displaced": 183,
+    "duplicates": 0,
+    "bad_transitions": 298
+   },
+   "3": {
+    "pages": 710,
+    "descents": 1,
+    "displaced": 201,
+    "duplicates": 0,
+    "bad_transitions": 323
+   },
+   "4": {
+    "pages": 715,
+    "descents": 1,
+    "displaced": 224,
+    "duplicates": 0,
+    "bad_transitions": 364
+   },
+   "5": {
+    "pages": 682,
+    "descents": 1,
+    "displaced": 224,
+    "duplicates": 0,
+    "bad_transitions": 336
+   },
+   "6": {
+    "pages": 654,
+    "descents": 1,
+    "displaced": 167,
+    "duplicates": 0,
+    "bad_transitions": 278
+   }
+  }
+ },
+ "ilal_tirmidhi_kabir": {
+  "total": {
+   "volumes": 1,
+   "pages": 329,
+   "descents": 279,
+   "displaced": 2,
+   "duplicates": 462,
+   "bad_transitions": 582,
+   "volume_label_switches": 0,
+   "distinct_volume_labels": 0
+  },
+  "volumes": {
+   "None": {
+    "pages": 329,
+    "descents": 279,
+    "displaced": 2,
+    "duplicates": 462,
+    "bad_transitions": 582
+   }
+  }
+ }
+}
