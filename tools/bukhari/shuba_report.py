@@ -1,9 +1,8 @@
 """K9: where does v61 send the word «شعبة»? (report only, read-only)
 
-Replays v61's own extraction and binding (engine/fusion_v49e11.py imported
-read-only, as in rescore.py) over the Six Books' texts, and counts, for every
-mention whose name is Shuʿba («شعبه», «شعبه بن الحجاج», ...), the row it was
-bound to. The replay is checked against the stored v61 bound_chains.
+Reuses v61's extractor (engine/fusion_v49e11.py imported read-only, as in
+rescore.py) over the Six Books' texts and reads, at each mention whose name is
+Shuʿba («شعبه», «شعبه بن الحجاج», ...), the row v61's STORED chain holds there.
 
     WORK=/tmp/k5 python3 tools/bukhari/shuba_report.py
 WORK holds the canonical inputs listed in rescore.py plus <book>.txt for the
@@ -27,57 +26,57 @@ IS_SHUBA = re.compile(r"^(?:و)?شعبه(?: بن الحجاج.*)?$")
 
 
 def main():
+    """v61's stored bound_chains are the evidence. The engine's binder replayed
+    today does not reproduce them (Bukhari: 93 of 387 units identical in the
+    first 400), so only its extractor is reused: a «شعبة» mention is read off
+    the stored chain when the unit's first extracted chain and its first stored
+    chain have the same length (positional alignment)."""
     work = os.environ.get("WORK", "/tmp/k5")
     mod = rescore.load_engine(work)
     v61 = json.loads((ROOT / "data" / "canonical" / "six_books_fused_v61.json").read_text(encoding="utf-8"))
     cwd = os.getcwd()
     os.chdir(work)
+    report = {}
     try:
-        report = {}
         for book in mod.BOOKS:
-            units = mod.load_units(book)
-            stored = v61["units"][book]
-            to = Counter()
-            units_by = defaultdict(set)
-            same = checked = 0
-            for pos, (num, body) in enumerate(units):
+            stored = {}
+            for u in v61["units"][book]:
+                stored.setdefault(u["num"], u)
+            to, units_by = Counter(), defaultdict(set)
+            aligned = mentions_total = units_seen = 0
+            for num, body in mod.load_units(book):
+                if num not in stored or not stored[num].get("bound_chains"):
+                    continue
                 chains = mod.extract_all_chains(body)
                 if not chains:
                     continue
-                bound = [mod.bind_chain(m) for m in chains]
-                # replay check on positionally aligned stored units
-                if pos < len(stored) and str(stored[pos]["num"]) == str(num):
-                    checked += 1
-                    uniq, seen = [], set()
-                    for b in bound:
-                        k = tuple(-1 if x is None else x for x in b)
-                        if k not in seen:
-                            seen.add(k)
-                            uniq.append(b)
-                    same += uniq == stored[pos].get("bound_chains")
-                for m, b in zip(chains, bound):
-                    for name, uid in zip(m, b):
-                        if IS_SHUBA.match(mod.norm(name).strip()):
-                            to[uid] += 1
-                            units_by[uid].add(pos)
+                units_seen += 1
+                m, b = chains[0], stored[num]["bound_chains"][0]
+                hits = [i for i, x in enumerate(m) if IS_SHUBA.match(mod.norm(x).strip())]
+                mentions_total += len(hits)
+                if len(m) != len(b):
+                    continue
+                aligned += 1
+                for i in hits:
+                    to[b[i]] += 1
+                    units_by[b[i]].add(num)
             report[book] = {
-                "shuba_mentions": sum(to.values()),
-                "bound_to": {str(k): v for k, v in to.most_common(8)},
-                "units_by_target": {str(k): len(v) for k, v in sorted(units_by.items(), key=lambda kv: -len(kv[1]))[:8]},
+                "units_with_stored_chain": units_seen, "units_aligned": aligned,
+                "shuba_mentions_first_chain": mentions_total,
+                "shuba_mentions_aligned": sum(to.values()),
+                "stored_as": {str(k): v for k, v in to.most_common(8)},
                 "to_shuba_2432": to.get(SHUBA, 0),
-                "replay_check": {"units_compared": checked, "identical_bound_chains": same},
             }
             print(book, json.dumps(report[book], ensure_ascii=False))
     finally:
         os.chdir(cwd)
     names = {}
-    rows = mod.rows
     for b in report.values():
-        for k in b["bound_to"]:
+        for k in b["stored_as"]:
             if k != "None":
-                names[k] = (rows[int(k)].get("header") or "").strip()[:80]
-    OUT.write_text(json.dumps({"status": "REPORT - read-only replay of v61 binding", "books": report,
-                               "row_headers": names}, ensure_ascii=False, indent=1), encoding="utf-8")
+                names[k] = (mod.rows[int(k)].get("header") or "").strip()[:80]
+    OUT.write_text(json.dumps({"status": "REPORT - v61 stored chains read at extracted «شعبة» positions",
+                               "books": report, "row_headers": names}, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":

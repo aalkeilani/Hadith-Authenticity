@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** K8 Bukhari binder v2.3 (2026-12-18), `automation/demos/2026-12-18-0300-K8.md`. Each automated run adds a note under
+**Latest demo:** K9 Shuʿba report for Pax (2026-12-18), `automation/demos/2026-12-18-0600-K9.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -120,6 +120,10 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **K9 (2026-12-18):** report for Pax on Shuʿba b. al-Ḥajjāj. His Tahdhib row
+  parsed empty, and his al-Jarḥ verdict («ثقة») was never linked. Across the
+  Six Books, v61 stores «شعبة» as other men whose nasab contains «بن شعبة»:
+  1,479 times as Ibrāhīm b. Ṭahmān and only twice as Shuʿba.
 - **K8 (2026-12-18):** candidate Bukhari chains v2.3. «أيوب», «أبو قلابة»,
   «أبو الزناد», «الحميدي» and «أنس» now bind to the right narrators. Held-out
   exact chains rose from 24 to 29 of 60. The comparison panel shows the new chains.
