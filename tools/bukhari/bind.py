@@ -53,8 +53,12 @@ FAMOUS = {
     "حماد بن زيد": 1375, "حماد بن سلمه": 1376, "زيد بن اسلم": 8788,
     "سعيد بن المسيب": 8870, "ابن المسيب": 8870, "حميد": 1419,
     "ام سلمه": 8477,
+    # K8: conventional Bukhari resolutions found by K7 (rows lacking the short form)
+    "ابو الزناد": 2847, "ابو قلابه": 2871, "الحميدي": 2863, "ايوب": 9823,
+    "ابو بكره": 5914, "انس بن مالك": 574, "انس": 574,
 }
 FAMOUS_W = 11
+NAME_AREA_STOP = {"روي", "روى", "يروي", "عن", "له", "وعنه", "حدث", "قال", "وقال", "في", "فيما"}
 BOOK_SIGLA = {"خ", "م", "د", "ت", "س", "ق", "ع", "٤", "4", "خت", "بخ", "تمييز"}
 
 
@@ -126,7 +130,15 @@ class Index:
         ism = " ".join(nas[: 2 if nas[0] in ("ابو", "ام", "عبد") else 1])
         for a in anc[1:3]:
             self._put(ism + " بن " + a, uid, 4)
-        head = " ".join(words[:30])
+        # K8: kunya / laqab / nisba scans stay inside the row's own name area,
+        # cut at the first «روى / عن / له ...» (not «روى حديثه أبو الزناد» in uid 5949,
+        # not «... الحميدي» inside front-matter row 25)
+        area = []
+        for w in words[:30]:
+            if w in NAME_AREA_STOP:
+                break
+            area.append(w)
+        head = " ".join(area)
         # kunyas anywhere near the head: «ابو محمد», «ابو اليمان»
         for m in re.finditer(r"\b(ابو|ام) (عبد \S+|\S+)", head):
             self._put(m.group(1) + " " + m.group(2), uid, 3)
@@ -136,7 +148,7 @@ class Index:
             v = m.group(1)
             v = v[1:] if v.startswith("ب") and v[1:].startswith("ابن") else v
             self._put(v, uid, 5)
-        for w in words[: 45]:
+        for w in area:
             if w.startswith("ال") and len(w) >= 5 and w not in STOPWORDS:
                 self._put(w, uid, 2)
 

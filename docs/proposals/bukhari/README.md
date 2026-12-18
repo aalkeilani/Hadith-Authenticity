@@ -87,6 +87,37 @@ the same before and after the removal.
 The gold chains are DRAFT. They were written by Claude from the printed text
 and need a human check before they become a benchmark.
 
+## K8: binder v2.3 (2026-12-18)
+
+The binder fixes found by K7, tuned on dev + dev2 only. Held-out was scored once
+at the end.
+
+| set | v2.2 recall / precision / exact | v2.3 |
+|---|---|---|
+| dev + dev2 (60) | 0.900 / 0.894 / 37 | 0.918 / 0.911 / 37 |
+| held-out + held-out2 (60) | 0.837 / 0.848 / 24 | 0.864 / 0.875 / 29 |
+| held-out (part 1, 30) | 0.827 / 0.832 / 13 | 0.860 / 0.866 / 16 |
+| held-out2 (30) | 0.848 / 0.865 / 11 | 0.868 / 0.885 / 13 |
+
+Rules:
+* **Name area.** The kunya, laqab and nisba scans in the row index stop at the
+  row's name area, which ends at the first «روى / عن / له / في …». So «روى حديثه
+  أبو الزناد» no longer names uid 5949, and «الحميدي» inside front-matter row 25
+  no longer names it.
+* **Conventional resolutions (`FAMOUS`).** «أبو الزناد» → 2847, «أبو قلابة» → 2871
+  al-Jarmī, «الحميدي» → 2863, «أيوب» → 9823 al-Sakhtiyānī, «أبو بكرة» → 5914, and
+  «أنس» / «أنس بن مالك» → 574. Several of these rows carry no siglum, so the
+  Bukhari-siglum prior could not pick them.
+* **«رأيت» is not a name.**
+
+Whole-book use of the K7 problem rows (units, v2.2 → v2.3): 25: 72 → 0;
+5949: 145 → 0; 615: 159 → 0; 7159: 40 → 0; 6649: 35 → 0; 575: 31 → 1; 8144: 54 → 5.
+Units with a suspect binding: 1,040 → 205. 591 units' chains changed.
+
+The K5 scores were recomputed for v2.3. The regression check is still 5,832 of
+5,832. 6,855 units are scored; p50 is 0.279; the same-length median change is +0.034.
+The K7 report (`thin_evidence.md` / `.json`) is left as written, for v2.2.
+
 ## K5: candidate rescore (2026-12-17) — sidecar, NOT canonical
 
 `tools/bukhari/rescore.py` imports `engine/fusion_v49e11.py` read-only, the

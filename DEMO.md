@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** K7 thin evidence behind Bukhari's chains (2026-12-17), `automation/demos/2026-12-18-0000-K7.md`. Each automated run adds a note under
+**Latest demo:** K8 Bukhari binder v2.3 (2026-12-18), `automation/demos/2026-12-18-0300-K8.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -120,6 +120,9 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **K8 (2026-12-18):** candidate Bukhari chains v2.3. «أيوب», «أبو قلابة»,
+  «أبو الزناد», «الحميدي» and «أنس» now bind to the right narrators. Held-out
+  exact chains rose from 24 to 29 of 60. The comparison panel shows the new chains.
 - **K7 (2026-12-17):** a report on the thin evidence behind Bukhari's chains.
   Headline: Shuʿba b. al-Ḥajjāj, in 745 Bukhari chains, has no fitted
   posterior. v61 hides this by binding «شعبة» to Ibrāhīm b. Ṭahmān.
