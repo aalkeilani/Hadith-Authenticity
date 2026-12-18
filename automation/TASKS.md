@@ -35,7 +35,7 @@ tools/bukhari/; nothing under data/ or golden/ changes.
 - [x] K7 Thin evidence for Bukhari's narrators: rank unfitted and synthesis rows by how many Bukhari chains use them; propose synthesis→backbone duplicate merges (round-112 rule) and list what verdict sources (al-Jarh wa al-Ta'dil, Mizan) would cover the top 100. Report only. — done 2026-12-17: Shuʿba (uid 2432, 745 Bukhari units) has NO fitted posterior (v61 hides it by binding «شعبة» to Ibrāhīm b. Ṭahmān, 589 units). 319 thin rows used; 43 suspect bindings (binder errors) separated; 4 merge proposals; top 100: 73 have an entry in Jarḥ/Tārīkh/Mīzān/Kāmil/Lisān. docs/proposals/bukhari/thin_evidence.md
 
 - [x] K8 Binder fixes from K7: suspect bindings onto fragment rows (uid 25 «الحميدي», 8144 «رأيت», 5949 «أبو الزناد»), «أيوب» → 9823 al-Sakhtiyānī not 615, «أبو قلابة» → 2871 al-Jarmī not 7159. Tune on dev + dev2 only. — done 2026-12-18: binder v2.3. Held-out+held-out2 0.837/0.848/24 → 0.864/0.875/29 of 60; dev 0.900/0.894 → 0.918/0.911 (exact 37). Units with a suspect binding 1,040 → 205. K5 scores and hosted Explorer refreshed.
-- [ ] K9 Report for Pax: Shuʿba's (uid 2432) missing posterior, with his al-Jarḥ and al-Tārīkh entries and the v61 «شعبة» → uid 212 / 8871 substring bindings (counts per book across the Six Books). Report only. — open
+- [~] K9 Report for Pax: Shuʿba's (uid 2432) missing posterior, with his al-Jarḥ and al-Tārīkh entries and the v61 «شعبة» → uid 212 / 8871 substring bindings (counts per book across the Six Books). Report only. — in-progress 2026-12-18T05:26Z
 
 Tracks A–D below wait until Track K is done, except quick fixes the
 explorer needs.
