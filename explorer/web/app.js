@@ -76,6 +76,16 @@ async function candidate(book, pos, num) {
   const [chains, names, fused, bottleneck, check] = D.cand[k];
   return { chains, names, fused, bottleneck, check };
 }
+async function clusterOf(book, pos) {
+  if (D.cl === undefined) { try { D.cl = await getJSON("clusters.json"); } catch (e) { D.cl = null; } }
+  if (!D.cl) return null;
+  const hit = D.cl.u[book + ":" + pos];
+  if (!hit) return null;
+  if (!hit[1]) return { ambiguous: true };
+  const [cluster, fused, best_single, bottleneck, book_scores, n_units, ms] = D.cl.c[hit[0]];
+  const members = ms.map(([b, num, status, p]) => ({ book: b, num, status, pos: p, fused: p != null && D.units[b] && D.units[b][p] ? D.units[b][p][1] : null, is_self: b === book && p === pos }));
+  return { cluster, fused, best_single, bottleneck, book_scores, n_units, members, books: [...new Set(ms.map((m) => m[0]))] };
+}
 async function layer3() {
   if (D.l3 === undefined) {
     D.l3 = new Map();
@@ -137,6 +147,28 @@ function chainHtml(chain, bn, raw) {
       <div class="nm ar" dir="rtl">${esc(n.name)}</div>${rawLine(i)}
       <div class="meta">${isBn ? "<b style='color:var(--low)'>weakest link</b><br>" : ""}memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>${n.death ? "d. " + esc(n.death) + " AH " : ""}${badges(n)}</div></a>`;
   }).join('<span class="arrow">←</span>')}</div>`;
+}
+// A2: corroboration panel (matn cluster across the eleven books)
+const BOOK_EN = { bukhari: "Bukhari", muslim: "Muslim", abudawud: "Abu Dawud", tirmidhi: "Tirmidhi", nasai: "Nasa'i", ibnmajah: "Ibn Majah",
+  ahmad: "Ahmad", muwatta: "Muwatta", darimi: "Darimi", ibn_khuzayma: "Ibn Khuzayma", ibn_hibban: "Ibn Hibban" };
+function clusterHtml(c, link) {
+  if (!c) return "";
+  if (c.ambiguous) return `<div class="card corro"><b>Corroboration.</b> <span class="muted">This printed number is listed in a matn cluster, but it repeats in this book, so which unit belongs to the cluster cannot be told. Not shown.</span></div>`;
+  const bs = c.book_scores || {};
+  const sib = (c.members || []).map((m) => {
+    const lbl = `${BOOK_EN[m.book] || m.book} ${esc(m.num)}`;
+    if (m.is_self) return `<li><b>${lbl}</b> (this unit) · ${pct(m.fused)}</li>`;
+    if (m.pos == null) return `<li class="muted">${lbl} · not found in the index</li>`;
+    return `<li><a href="${link(m.book, m.pos)}">${lbl}</a> · ${pct(m.fused)}${m.status === "ambiguous" ? ' <span class="badge warn" title="The printed number repeats in this book; this may be the wrong unit of that number">ambiguous</span>' : ""}</li>`;
+  }).join("");
+  const scored = c.fused != null;
+  return `<div class="card corro"><b>Corroboration: the same report in ${(c.books || []).length} book(s)</b>
+    <span class="muted">(matn cluster ${esc(c.cluster)}, ${c.n_units || (c.members || []).length} units)</span>
+    ${scored ? `<div>Cluster score <b>${pct(c.fused)}</b> vs best single book <b>${pct(c.best_single)}</b>
+      ${c.fused > c.best_single + 1e-9 ? `<span class="muted">: independent routes lift it by ${(100 * (c.fused - c.best_single)).toFixed(1)} points</span>` : ""}</div>
+      <div class="muted">Per book: ${Object.entries(bs).map(([b, v]) => `${BOOK_EN[b] || b} ${pct(v)}`).join(" · ")}</div>` : '<div class="muted">This cluster has no fused score.</div>'}
+    <ul class="sibs">${sib}</ul>
+    <div class="muted">Clusters group units whose matn and Companion match (stem6). Shared narrators are counted once, so a common link caps the cluster score.</div></div>`;
 }
 // A1: per-hop link panel (student ← teacher), Layer-3 parameters + graph provenance
 function hopTable(chain) {
@@ -209,6 +241,7 @@ async function viewHadith(book, key) {
   const [section, body] = (await texts(book))[pos] || ["", ""];
   const cand = await candidate(book, pos, u.num);
   await layer3();
+  const clu = await clusterOf(book, pos);
   const bn = u.bottleneck != null ? narrator(u.bottleneck) : null;
   const dup = matches.length > 1 ? `<div class="card" style="margin:.8rem 0"><b>${matches.length} units carry the printed number ${esc(u.num)}</b> in this edition (numbering restarts per chapter). Showing position ${pos + 1}. Others: ${matches.map((m) => `<a href="#hadith-${slug(book)}-p${m}">#${m + 1}</a>`).join(" · ")}</div>` : "";
   $app.innerHTML = `<h2>Look up a hadith</h2>${form}
@@ -225,6 +258,7 @@ async function viewHadith(book, key) {
     </ul></div>
     <div><h3>Text ${section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(section)}</span>` : ""}</h3>
      <div class="text ar" dir="rtl">${esc(body || "(text not available for this unit)")}</div></div></div>
+   ${clusterHtml(clu, (b, p) => `#hadith-${slug(b)}-p${p}`)}
    <h3>Isnad</h3>${cand ? compareHtml(u, cand) : u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to Companion (left)</div>${chainHtml(c, u.bottleneck)}${hopTable(c)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
   bindHadith(book, u);
 }

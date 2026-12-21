@@ -61,3 +61,6 @@ a { color: var(--accent); }
 .hops summary { cursor: pointer; color: var(--muted); }
 .hops table { width: 100%; margin-top: .3rem; }
 .hops tr.noedge td { background: color-mix(in srgb, var(--low, #b4532a) 10%, transparent); }
+.corro { margin: .8rem 0; }
+.corro .sibs { columns: 2; margin: .4rem 0; }
+@media (max-width: 760px) { .corro .sibs { columns: 1; } }

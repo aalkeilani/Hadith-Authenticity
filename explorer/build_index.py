@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import json
 import sqlite3
+from collections import Counter
 import sys
 import time
 from pathlib import Path
@@ -75,6 +76,7 @@ CREATE TABLE units (id INTEGER PRIMARY KEY, book TEXT, pos INTEGER, num TEXT, nu
 CREATE TABLE unit_narrators (unit_id INTEGER, uid INTEGER);
 CREATE TABLE candidate (book TEXT, num_ascii TEXT, chains TEXT, names TEXT, fused REAL,
     best_single REAL, bottleneck INTEGER, chain_check TEXT, PRIMARY KEY (book, num_ascii));
+CREATE TABLE cluster_members (cluster INTEGER, unit_id INTEGER, book TEXT, num TEXT, status TEXT);
 CREATE TABLE clusters (cluster INTEGER PRIMARY KEY, books TEXT, n_units INTEGER,
     fused REAL, best_single REAL, bottleneck INTEGER, book_scores TEXT);
 """
@@ -88,11 +90,74 @@ CREATE INDEX ix_edges_st ON edges(student, teacher);
 CREATE INDEX ix_layer3_st ON layer3(student, teacher);
 CREATE INDEX ix_un_uid ON unit_narrators(uid);
 CREATE INDEX ix_un_unit ON unit_narrators(unit_id);
+CREATE INDEX ix_cm_unit ON cluster_members(unit_id);
+CREATE INDEX ix_cm_cluster ON cluster_members(cluster);
 """
 
 
 def jdump(x) -> str:
     return json.dumps(x, ensure_ascii=False)
+
+
+ITEM6_BOOKS = ("muwatta", "darimi", "ibn_khuzayma", "ibn_hibban")
+
+
+def add_cluster_members(con) -> dict:
+    """A2: which units share a report (matn cluster, stem6).
+
+    eleven_books_clusters_stem6.json lists each cluster's members as
+    (book, num, companion); the cluster id is the union-find root, an index
+    into the unit list that data/units/item7_cluster_units.jsonl preserves.
+    item7 rows map to explorer units by (verified 2026-12-21):
+      Six Books   the k-th item7 row of a book = explorer position k
+                  (num and fused agree on all 31,063 units);
+      Item-6      item7 num = explorer seq;
+      Ahmad       item7 num = explorer num (unique in Ahmad).
+    A member whose (book, num, companion) matches several item7 rows (mostly
+    Muslim, whose numbers restart per kitab) is stored once per candidate unit
+    with status 'ambiguous'; it is never silently resolved.
+    """
+    f_members = CANON / "eleven_books_clusters_stem6.json"
+    f_item7 = UNITS / "item7_cluster_units.jsonl"
+    if not (f_members.exists() and f_item7.exists()):
+        return {"cluster_members": 0}
+    item7 = list(read_jsonl(f_item7))
+    pos_of = {}
+    for (book,) in con.execute("SELECT DISTINCT book FROM units"):
+        rows = con.execute("SELECT id, pos, num, seq FROM units WHERE book=? ORDER BY pos", (book,)).fetchall()
+        pos_of[book] = {"pos": {r[1]: r[0] for r in rows}, "seq": {str(r[3]): r[0] for r in rows if r[3] is not None},
+                        "num": {str(r[2]): r[0] for r in rows}}
+    unit_of, k_in_book = [], {}
+    for x in item7:
+        b = x["book"]
+        k = k_in_book.get(b, 0)
+        k_in_book[b] = k + 1
+        if b in ITEM6_BOOKS:
+            unit_of.append(pos_of.get(b, {}).get("seq", {}).get(str(x["num"])))
+        elif b == "ahmad":
+            unit_of.append(pos_of.get(b, {}).get("num", {}).get(str(x["num"])))
+        else:
+            unit_of.append(pos_of.get(b, {}).get("pos", {}).get(k))
+    by_key = {}
+    for i, x in enumerate(item7):
+        by_key.setdefault((x["book"], str(x["num"]), x["companion"]), []).append(i)
+    n = Counter()
+    for c in json.loads(f_members.read_text(encoding="utf-8"))["clusters"]:
+        cid = int(c["cluster"])
+        for m in c["members"]:
+            hits = by_key.get((m["book"], str(m["num"]), m["companion"]), [])
+            if cid < len(item7) and cid in hits:      # the root is itself a member: exact
+                hits_status = [(cid, "exact")] if len(hits) > 1 and item7[cid]["book"] == m["book"] else None
+            else:
+                hits_status = None
+            if hits_status is None:
+                status = "unique" if len(hits) == 1 else ("missing" if not hits else "ambiguous")
+                hits_status = [(h, status) for h in hits] or [(None, "missing")]
+            for h, st in hits_status:
+                con.execute("INSERT INTO cluster_members VALUES (?,?,?,?,?)",
+                            (cid, unit_of[h] if h is not None else None, m["book"], str(m["num"]), st))
+                n[st] += 1
+    return {f"cluster_members_{k}": v for k, v in n.items()}
 
 
 def chain_check(cand_chains, cand_names, canon_chains) -> dict:
@@ -307,6 +372,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         )
 
     stats.update(add_candidates(con))
+
+    stats.update(add_cluster_members(con))
 
     con.executescript(INDEXES)
     con.execute(

@@ -85,6 +85,29 @@ function hopTable(hops, chain) {
     <p class="muted">P_link, fidelity and honesty are the engine's Layer-3 edge parameters (ent20h). Where there is no Layer-3 edge, the engine scores the hop from an era gate and tadlis tier instead.</p></details>`;
 }
 
+// A2: corroboration panel (matn cluster across the eleven books)
+const BOOK_EN = { bukhari: "Bukhari", muslim: "Muslim", abudawud: "Abu Dawud", tirmidhi: "Tirmidhi", nasai: "Nasa'i", ibnmajah: "Ibn Majah",
+  ahmad: "Ahmad", muwatta: "Muwatta", darimi: "Darimi", ibn_khuzayma: "Ibn Khuzayma", ibn_hibban: "Ibn Hibban" };
+function clusterHtml(c, link) {
+  if (!c) return "";
+  if (c.ambiguous) return `<div class="card corro"><b>Corroboration.</b> <span class="muted">This printed number is listed in a matn cluster, but it repeats in this book, so which unit belongs to the cluster cannot be told. Not shown.</span></div>`;
+  const bs = c.book_scores || {};
+  const sib = (c.members || []).map((m) => {
+    const lbl = `${BOOK_EN[m.book] || m.book} ${esc(m.num)}`;
+    if (m.is_self) return `<li><b>${lbl}</b> (this unit) · ${pct(m.fused)}</li>`;
+    if (m.pos == null) return `<li class="muted">${lbl} · not found in the index</li>`;
+    return `<li><a href="${link(m.book, m.pos)}">${lbl}</a> · ${pct(m.fused)}${m.status === "ambiguous" ? ' <span class="badge warn" title="The printed number repeats in this book; this may be the wrong unit of that number">ambiguous</span>' : ""}</li>`;
+  }).join("");
+  const scored = c.fused != null;
+  return `<div class="card corro"><b>Corroboration: the same report in ${(c.books || []).length} book(s)</b>
+    <span class="muted">(matn cluster ${esc(c.cluster)}, ${c.n_units || (c.members || []).length} units)</span>
+    ${scored ? `<div>Cluster score <b>${pct(c.fused)}</b> vs best single book <b>${pct(c.best_single)}</b>
+      ${c.fused > c.best_single + 1e-9 ? `<span class="muted">: independent routes lift it by ${(100 * (c.fused - c.best_single)).toFixed(1)} points</span>` : ""}</div>
+      <div class="muted">Per book: ${Object.entries(bs).map(([b, v]) => `${BOOK_EN[b] || b} ${pct(v)}`).join(" · ")}</div>` : '<div class="muted">This cluster has no fused score.</div>'}
+    <ul class="sibs">${sib}</ul>
+    <div class="muted">Clusters group units whose matn and Companion match (stem6). Shared narrators are counted once, so a common link caps the cluster score.</div></div>`;
+}
+
 // ---------------------------------------------------------------- views
 async function viewOverview() {
   const o = await api("/api/overview");
@@ -141,6 +164,7 @@ async function viewHadith(book, n) {
       </ul></div>
       <div><h3>Text ${u.section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(u.section)}</span>` : ""}</h3>
       <div class="text ar" dir="rtl">${esc(u.body || "(text not available for this unit)")}</div></div></div>
+      ${clusterHtml(u.cluster, (b, p) => `#/hadith/${b}/@${p}`)}
       <h3>Isnad</h3>${u.candidate ? compareHtml(u) : (chains || '<p class="muted">No chain bound.</p>')}`;
   }
   $app.innerHTML = `<h2>Look up a hadith</h2>${form}${body}`;

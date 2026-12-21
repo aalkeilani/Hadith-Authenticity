@@ -115,6 +115,7 @@ def api_unit(q):
     u["book_size"] = con.execute("SELECT COUNT(*) FROM units WHERE book=?", (book,)).fetchone()[0]
     u["chains_resolved"] = [[narrator_brief(x) if isinstance(x, int) else None for x in ch] for ch in u["chains"]]
     u["hops"] = [hops_of(ch) for ch in u["chains"]]
+    u["cluster"] = cluster_for(u["id"])
     u["bottleneck_narrator"] = narrator_brief(u["bottleneck"])
     u["candidate"] = candidate_for(book, u["num_ascii"], u["pos"])
     if u["fused"] is not None:
@@ -122,6 +123,25 @@ def api_unit(q):
         total = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused IS NOT NULL", (book,)).fetchone()[0]
         u["book_percentile"] = round(100 * below / max(total, 1), 1)
     return u
+
+
+def cluster_for(unit_id):
+    """A2: the matn cluster this unit belongs to (stem6), with its siblings."""
+    con = db()
+    try:
+        rows = con.execute("SELECT cluster, status FROM cluster_members WHERE unit_id=?", (unit_id,)).fetchall()
+    except sqlite3.OperationalError:   # index built before A2
+        return None
+    sure = [r[0] for r in rows if r[1] in ("unique", "exact")]
+    if not sure:
+        return {"ambiguous": [r[0] for r in rows]} if rows else None
+    cid = sure[0]
+    c = decode(rowdict(con.execute("SELECT * FROM clusters WHERE cluster=?", (cid,)).fetchone())) or {"cluster": cid}
+    c["members"] = [rowdict(r) for r in con.execute(
+        "SELECT cm.book, cm.num, cm.status, u.pos, u.fused, u.id = ? AS is_self FROM cluster_members cm "
+        "LEFT JOIN units u ON u.id = cm.unit_id WHERE cm.cluster=? ORDER BY cm.book, u.pos", (unit_id, cid))]
+    c["bottleneck_narrator"] = narrator_brief(c.get("bottleneck"))
+    return c
 
 
 def hops_of(chain):

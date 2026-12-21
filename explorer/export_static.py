@@ -110,6 +110,33 @@ def main():
     except sqlite3.OperationalError:
         pass
 
+    # clusters.json (A2): {"c": [[cluster, fused, best_single, bottleneck, book_scores,
+    #   n_units, [[book, num, status, pos], ...]], ...], "u": {"book:pos": [ci, sure]}}
+    try:
+        cl, uix = [], {}
+        meta_c = {r[0]: r[1:] for r in con.execute(
+            "SELECT cluster, fused, best_single, bottleneck, book_scores, n_units FROM clusters")}
+        members = {}
+        for cid, book, num_, status, pos in con.execute(
+                "SELECT cm.cluster, cm.book, cm.num, cm.status, u.pos FROM cluster_members cm "
+                "LEFT JOIN units u ON u.id = cm.unit_id ORDER BY cm.cluster, cm.book, u.pos"):
+            members.setdefault(cid, []).append([book, num_, status, pos])
+        for cid, ms in members.items():
+            f, bsingle, bn, bs, n_u = meta_c.get(cid, (None, None, None, "{}", None))
+            ci = len(cl)
+            cl.append([cid, r4(f), r4(bsingle), bn, {k: r4(v) for k, v in json.loads(bs or "{}").items()},
+                       n_u or len(ms), ms])
+            for book, _n, status, pos in ms:
+                if pos is None:
+                    continue
+                key = f"{book}:{pos}"
+                sure = status in ("unique", "exact")
+                if sure or key not in uix:
+                    uix[key] = [ci, 1 if sure else 0]
+        sizes["clusters.json"] = dump("clusters.json", {"c": cl, "u": uix})
+    except sqlite3.OperationalError:
+        pass
+
     con.close()
     total = sum(sizes.values())
     for k, v in sorted(sizes.items()):
