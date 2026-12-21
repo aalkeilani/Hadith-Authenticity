@@ -181,7 +181,8 @@ async function viewHadith(book, n) {
 }
 
 async function viewNarrators(q) {
-  $app.innerHTML = `<h2>Narrators</h2><div class="row"><input id="q" size="30" dir="rtl" placeholder="اكتب اسمًا، مثل: الزهري" value="${esc(q || "")}"><button id="s">Search</button></div><div id="res"></div>`;
+  $app.innerHTML = `<h2>Narrators</h2><div class="row"><input id="q" size="30" dir="rtl" placeholder="اكتب اسمًا، مثل: الزهري" value="${esc(q || "")}"><button id="s">Search</button></div>
+    <p class="muted">Matches ignore harakat and alef / ya / ta-marbuta spelling differences.</p><div id="res"></div>`;
   const run = async () => {
     const v = document.getElementById("q").value.trim();
     if (v) history.replaceState(null, "", `#/narrators/${encodeURIComponent(v)}`);
@@ -234,7 +235,7 @@ async function viewText(q) {
   if (!BOOKS.length) BOOKS = (await api("/api/overview")).books;
   $app.innerHTML = `<h2>Search the texts</h2><div class="row"><input id="q" size="34" dir="rtl" placeholder="كلمة من المتن، مثل: بالنيات" value="${esc(q || "")}">
     <select id="b"><option value="">all books</option>${BOOKS.map((b) => `<option value="${b.book}">${esc(b.name_en)}</option>`).join("")}</select><button id="s">Search</button></div>
-    <p class="muted">Exact substring match. Six-Books texts are undiacritised; the Item-6 books keep their harakat, so search those without vowels may miss.</p><div id="res"></div>`;
+    <p class="muted">Substring match that ignores harakat, tatweel and alef / ya / ta-marbuta spelling differences, in every book.</p><div id="res"></div>`;
   const run = async () => {
     const v = document.getElementById("q").value.trim();
     const r = await api(`/api/text_search?q=${encodeURIComponent(v)}&book=${document.getElementById("b").value}`);

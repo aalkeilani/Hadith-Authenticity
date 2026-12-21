@@ -83,6 +83,10 @@ class ExplorerTests(unittest.TestCase):
             self.assertTrue(get("/api/search?q=" + urllib.parse.quote("الزهري"))["results"])
             with urllib.request.urlopen(base + "/") as r:
                 self.assertIn(b"Hadith Explorer", r.read())
+            # A3: search ignores harakat, hamza seats and ta marbuta on both sides
+            hits = get("/api/text_search?q=" + urllib.parse.quote("إنما الأعمال بالنيات") + "&book=bukhari")["results"]
+            self.assertTrue(any(r["num"] == "١" for r in hits))
+            self.assertTrue(get("/api/search?q=" + urllib.parse.quote("إِبْرَاهِيم بن سعد"))["results"])
             # A2 corroboration: Bukhari 2 and Nasa'i 934 share matn cluster 21979
             c = get("/api/unit?book=bukhari&num=2")["cluster"]
             self.assertEqual(c["cluster"], 21979)

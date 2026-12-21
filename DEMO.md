@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A2 corroboration panel (2026-12-21), `automation/demos/2026-12-21-1800-A2.md`. Each automated run adds a note under
+**Latest demo:** A3 Arabic-normalised search (2026-12-21), `automation/demos/2026-12-21-2100-A3.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -126,6 +126,9 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **A3 (2026-12-21):** the local server's narrator and text search now ignore
+  harakat, tatweel and alef / ya / ta-marbuta spelling, as the hosted copy
+  already did. «الصلاة» now finds 4,823 units instead of 106.
 - **A2 (2026-12-21):** a «Corroboration» card on every hadith whose report also
   appears elsewhere. It shows the books, per-book scores, the cluster score
   against the best single book, and links to the sibling units.

@@ -19,7 +19,7 @@ from urllib.parse import parse_qs, urlparse
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from build_index import DEFAULT_DB, build, norm_num  # noqa: E402
+from build_index import DEFAULT_DB, ar_norm, build, norm_num  # noqa: E402
 
 STATIC = HERE / "static"
 _local = threading.local()
@@ -212,7 +212,7 @@ def api_search(q):
     # Display search only (substring is fine for a UI; NEVER for linking).
     rows = db().execute(
         "SELECT uid, header, death, n_units, mem_mean, hon_mean FROM narrators "
-        "WHERE header LIKE ? ORDER BY n_units DESC LIMIT 40", (f"%{term}%",)).fetchall()
+        "WHERE header_norm LIKE ? ORDER BY n_units DESC LIMIT 40", (f"%{ar_norm(term)}%",)).fetchall()
     return {"results": [rowdict(r) | {"name": short_name(r["header"])} for r in rows]}
 
 
@@ -221,8 +221,9 @@ def api_text_search(q):
     book = q.get("book", [""])[0]
     if len(term) < 3:
         return {"results": []}
-    sql = "SELECT book, num, pos, fused, substr(body, 1, 220) AS snippet FROM units WHERE body LIKE ?"
-    args = [f"%{term}%"]
+    # A3: both sides normalised (harakat, tatweel, alef / ya / ta marbuta)
+    sql = "SELECT book, num, pos, fused, substr(body, 1, 220) AS snippet FROM units WHERE body_norm LIKE ?"
+    args = [f"%{ar_norm(term)}%"]
     if book:
         sql += " AND book=?"
         args.append(book)

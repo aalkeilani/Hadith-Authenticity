@@ -13,6 +13,7 @@ Stdlib only (sqlite3 + json). Typical runtime: under a minute.
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 from collections import Counter
 import sys
@@ -26,6 +27,16 @@ PROPOSALS = ROOT / "docs" / "proposals" / "bukhari"   # candidate (non-canonical
 DEFAULT_DB = Path(__file__).resolve().parent / "explorer.db"
 
 AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+
+# A3: search normalisation, identical to the browser build's `norm` in
+# explorer/web/app.js: drop harakat and tatweel, unify alef / ya / ta marbuta.
+HARAKAT = re.compile("[\u064B-\u0670\u06D6-\u06ED\u0640]")
+AR_FOLD = str.maketrans({"إ": "ا", "أ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ة": "ه", "ؤ": "و", "ئ": "ي"})
+
+
+def ar_norm(s) -> str:
+    """Normalised form for search only (never for linking narrators)."""
+    return HARAKAT.sub("", str(s or "")).translate(AR_FOLD)
 
 BOOK_LABELS = {
     "bukhari": ("صحيح البخاري", "Sahih al-Bukhari"),
@@ -65,14 +76,14 @@ CREATE TABLE narrators (uid INTEGER PRIMARY KEY, entry TEXT, header TEXT,
     cross_book_refs TEXT, canonical_usage TEXT, city_tags TEXT,
     taqrib_grade TEXT, taqrib_tabaqa INTEGER,
     hon_mean REAL, hon_sd REAL, mem_mean REAL, mem_sd REAL, n_obs INTEGER,
-    post_key_ambiguous INTEGER, n_units INTEGER DEFAULT 0);
+    post_key_ambiguous INTEGER, n_units INTEGER DEFAULT 0, header_norm TEXT);
 CREATE TABLE edges (student INTEGER, teacher INTEGER, prov TEXT);
 CREATE TABLE layer3 (student INTEGER, teacher INTEGER, p_link REAL, hop_fidelity REAL, honesty REAL);
 CREATE TABLE units (id INTEGER PRIMARY KEY, book TEXT, pos INTEGER, num TEXT, num_ascii TEXT,
     seq INTEGER, fused REAL, best_single REAL, bottleneck INTEGER,
     n_chains INTEGER, n_used INTEGER, chains TEXT, balagha INTEGER,
     score_core REAL, post_horizon_hops INTEGER,
-    s05 REAL, s50 REAL, s95 REAL, section TEXT, body TEXT);
+    s05 REAL, s50 REAL, s95 REAL, section TEXT, body TEXT, body_norm TEXT);
 CREATE TABLE unit_narrators (unit_id INTEGER, uid INTEGER);
 CREATE TABLE candidate (book TEXT, num_ascii TEXT, chains TEXT, names TEXT, fused REAL,
     best_single REAL, bottleneck INTEGER, chain_check TEXT, PRIMARY KEY (book, num_ascii));
@@ -246,7 +257,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         p = post_by_uid.get(uid, {})
         tq = r.get("taqrib") or {}
         con.execute(
-            "INSERT INTO narrators VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,0)",
+            "INSERT INTO narrators VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,0,?)",
             (
                 uid, r["entry"], r["header"], int(bool(r.get("is_sahabi"))),
                 r.get("med_death") or r.get("death"), jdump(r.get("death_candidates") or []),
@@ -256,7 +267,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
                 jdump(r.get("canonical_usage") or []), jdump(r.get("city_tags") or []),
                 tq.get("grade_raw"), tq.get("tabaqa"),
                 p.get("hon_mean"), p.get("hon_sd"), p.get("mem_mean"), p.get("mem_sd"),
-                p.get("n_obs"), int(uid in ambiguous),
+                p.get("n_obs"), int(uid in ambiguous), ar_norm(r["header"]),
             ),
         )
 
@@ -337,12 +348,12 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
             chains = u.get("bound_chains") or []
             cur = con.execute(
                 "INSERT INTO units (book,pos,num,num_ascii,seq,fused,best_single,bottleneck,n_chains,n_used,chains,"
-                "balagha,score_core,post_horizon_hops,s05,s50,s95,section,body) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                "balagha,score_core,post_horizon_hops,s05,s50,s95,section,body,body_norm) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (
                     book, i, num, norm_num(num), seq, u.get("fused"), u.get("best_single"), u.get("bottleneck"),
                     u.get("n_chains"), u.get("n_used"), jdump(chains), int(bool(u.get("balagha"))),
                     c.get("score_tahdhib_core"), c.get("n_post_horizon_hops"),
-                    iv.get("S_05"), iv.get("S_50"), iv.get("S_95"), section, body,
+                    iv.get("S_05"), iv.get("S_50"), iv.get("S_95"), section, body, ar_norm(body),
                 ),
             )
             uid_set = {x for ch in chains for x in ch if isinstance(x, int)}
