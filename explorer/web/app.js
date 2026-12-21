@@ -148,6 +148,45 @@ function chainHtml(chain, bn, raw) {
       <div class="meta">${isBn ? "<b style='color:var(--low)'>weakest link</b><br>" : ""}memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>${n.death ? "d. " + esc(n.death) + " AH " : ""}${badges(n)}</div></a>`;
   }).join('<span class="arrow">←</span>')}</div>`;
 }
+// A4: narrator ego-network (teachers right, students left), plain SVG, no libraries.
+// Labels use direction="rtl", under which text-anchor "end" is the left edge.
+// Node fill = memory posterior (latent scale −3…+3; grey = no posterior). Edge colour = graph provenance.
+const PROV_COL = { reciprocal: "#2f7d4f", teachers_only: "#3b6fb6", students_only: "#8a5cb8", legacy_carry: "#9a8f80",
+  kin_resolved: "#c07a1a", list_resolved: "#1f8f9a", surgical_patch: "#c0392b" };
+function memColour(m) {
+  if (m == null) return "#b9b9b9";
+  const t = Math.max(0, Math.min(1, (m + 3) / 6));            // 0 = weak … 1 = strong
+  const a = [190, 83, 42], b = [214, 170, 60], c = [47, 125, 79];  // red → amber → green
+  const mix = (p, q, u) => p.map((x, i) => Math.round(x + (q[i] - x) * u));
+  const [r, g, bb] = t < 0.5 ? mix(a, b, t * 2) : mix(b, c, (t - 0.5) * 2);
+  return `rgb(${r},${g},${bb})`;
+}
+function egoSvg(center, teachers, students, href, cap = 24) {
+  const pick = (xs) => xs.slice().sort((x, y) => (y.n || 0) - (x.n || 0)).slice(0, cap);
+  const T = pick(teachers), S = pick(students);
+  const rowH = 22, W = 900, top = 30, rows = Math.max(T.length, S.length, 1);
+  const H = top + rows * rowH + 20, cx = W / 2, cy = top + (rows * rowH) / 2;
+  const xT = W - 250, xS = 250;                                   // RTL: teachers right, students left
+  const yAt = (i, n) => top + (rows - n) * rowH / 2 + i * rowH + rowH / 2;
+  const short = (s) => esc(String(s || "").split(/[،,(]/)[0].split(" ").slice(0, 5).join(" ")).slice(0, 34);
+  const edge = (x, y, p) => `<path d="M${cx},${cy} C${(cx + x) / 2},${cy} ${(cx + x) / 2},${y} ${x},${y}" fill="none" stroke="${PROV_COL[p] || "#999"}" stroke-width="1.4" opacity=".75"><title>${esc(p || "")}</title></path>`;
+  const node = (d, x, y, side) => `<a href="${href(d.uid)}"><circle cx="${x}" cy="${y}" r="6" fill="${memColour(d.mem)}" stroke="#555" stroke-width=".6"><title>${esc(d.name)} · memory ${d.mem == null ? "—" : d.mem.toFixed(2)} · ${esc(d.prov || "")}</title></circle>
+    <text x="${side === "T" ? x + 10 : x - 10}" y="${y + 4}" font-size="12" text-anchor="${side === "T" ? "end" : "start"}" direction="rtl" class="ar" fill="currentColor">${short(d.name)}</text></a>`;
+  const parts = [];
+  T.forEach((d, i) => parts.push(edge(xT, yAt(i, T.length), d.prov)));
+  S.forEach((d, i) => parts.push(edge(xS, yAt(i, S.length), d.prov)));
+  T.forEach((d, i) => parts.push(node(d, xT, yAt(i, T.length), "T")));
+  S.forEach((d, i) => parts.push(node(d, xS, yAt(i, S.length), "S")));
+  const legend = Object.entries(PROV_COL).map(([k, v]) => `<span style="white-space:nowrap"><i style="display:inline-block;width:14px;height:3px;background:${v};vertical-align:middle"></i> ${k}</span>`).join(" · ");
+  return `<div class="ego"><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="teacher and student network">
+    <text x="${xT}" y="16" font-size="12" fill="currentColor" opacity=".7">teachers (${teachers.length}${teachers.length > T.length ? `, ${T.length} most-used shown` : ""})</text>
+    <text x="${xS}" y="16" font-size="12" text-anchor="end" fill="currentColor" opacity=".7">students (${students.length}${students.length > S.length ? `, ${S.length} most-used shown` : ""})</text>
+    ${parts.join("")}
+    <circle cx="${cx}" cy="${cy}" r="11" fill="${memColour(center.mem)}" stroke="#222" stroke-width="1.2"><title>${esc(center.name)}</title></circle>
+    <text x="${cx}" y="${cy - 16}" font-size="13" font-weight="700" text-anchor="middle" direction="rtl" class="ar" fill="currentColor">${short(center.name)}</text></svg>
+    <div class="muted" style="font-size:.8rem">Node colour: memory posterior (red weak → green strong; grey = no posterior). Edge colour: graph provenance — ${legend}. Most-used = appears in most chains.</div></div>`;
+}
+
 // A2: corroboration panel (matn cluster across the eleven books)
 const BOOK_EN = { bukhari: "Bukhari", muslim: "Muslim", abudawud: "Abu Dawud", tirmidhi: "Tirmidhi", nasai: "Nasa'i", ibnmajah: "Ibn Majah",
   ahmad: "Ahmad", muwatta: "Muwatta", darimi: "Darimi", ibn_khuzayma: "Ibn Khuzayma", ibn_hibban: "Ibn Hibban" };
@@ -316,6 +355,10 @@ async function viewNarrator(uid) {
     <h3>What the critics said (the verdicts the model was fitted on)</h3>
     ${vs.length ? `<div class="scroll"><table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${vs.map((g) => `<tr><td dir="rtl" class="ar">${esc(g[0])}</td><td dir="rtl" class="ar">${esc(g[1].join("، "))}</td><td>${esc(g[2].join(", "))}</td><td>${esc(g[3])}${g[4] ? " / " + esc(g[4]) : ""}</td></tr>`).join("")}</table></div>`
       : '<p class="muted">No extracted verdicts. This narrator\'s score rests on priors, which is why the uncertainty is wide.</p>'}
+    <h3>Network</h3>${egoSvg({ name: n.name, mem: n.mem_mean },
+      T.map(([u, p]) => { const x = narrator(u); return { uid: u, name: x.name, mem: x.mem_mean, prov: p, n: x.n_units }; }),
+      S.map(([u, p]) => { const x = narrator(u); return { uid: u, name: x.name, mem: x.mem_mean, prov: p, n: x.n_units }; }),
+      (u) => `#narrator-${u}`)}
     <div class="two"><div><h3>Teachers (${T.length})</h3><div dir="rtl">${people(T)}</div></div>
     <div><h3>Students (${S.length})</h3><div dir="rtl">${people(S)}</div></div></div>
     <h3>Hadiths whose chains include this narrator (${units.length.toLocaleString()})</h3>

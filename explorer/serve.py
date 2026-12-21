@@ -68,7 +68,7 @@ def narrator_brief(uid) -> dict | None:
         return None
     r = db().execute(
         "SELECT uid, header, death, is_sahabi, hon_mean, hon_sd, mem_mean, mem_sd, n_obs, "
-        "taqrib_grade, post_key_ambiguous, uid > 9830 AS synthesis FROM narrators WHERE uid=?", (uid,)
+        "taqrib_grade, post_key_ambiguous, uid > 9830 AS synthesis, n_units FROM narrators WHERE uid=?", (uid,)
     ).fetchone()
     d = rowdict(r)
     if d:
@@ -194,9 +194,9 @@ def api_narrator(q):
     n["name"] = short_name(n["header"])
     n["synthesis"] = uid > 9830
     n["teachers"] = [narrator_brief(r[0]) | {"prov": r[1]} for r in
-                     con.execute("SELECT teacher, prov FROM edges WHERE student=? LIMIT 200", (uid,))]
+                     con.execute("SELECT teacher, prov FROM edges WHERE student=? LIMIT 400", (uid,))]
     n["students"] = [narrator_brief(r[0]) | {"prov": r[1]} for r in
-                     con.execute("SELECT student, prov FROM edges WHERE teacher=? LIMIT 200", (uid,))]
+                     con.execute("SELECT student, prov FROM edges WHERE teacher=? LIMIT 400", (uid,))]
     n["units"] = [rowdict(r) for r in con.execute(
         "SELECT u.book, u.num, u.pos, u.fused, u.bottleneck = ? AS is_bottleneck FROM unit_narrators un "
         "JOIN units u ON u.id = un.unit_id WHERE un.uid=? ORDER BY u.bottleneck = ? DESC, u.fused LIMIT 60",

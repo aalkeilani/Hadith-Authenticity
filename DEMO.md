@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A3 Arabic-normalised search (2026-12-21), `automation/demos/2026-12-21-2100-A3.md`. Each automated run adds a note under
+**Latest demo:** A4 narrator network (2026-12-21), `automation/demos/2026-12-22-0000-A4.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -114,7 +114,8 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
    2, because Muslim's numbering restarts per chapter. Use the position
    links to step through them. This ambiguity was found while building the
    demo (findings F-1 to F-3).
-4. **Click any narrator card.** Read the critics table. Each row is a
+4. **Click any narrator card.** Look at the «Network»: teachers on the right,
+   students on the left, coloured by memory posterior. Then read the critics table. Each row is a
    critic, their words, and how the model read them. Compare the memory
    posterior with the held-out Taqrib grade.
 5. **Weakest links.** Note that strong narrators such as Qutayba ibn Saʿid
@@ -126,6 +127,9 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **A4 (2026-12-21):** every narrator page draws a «Network» of teachers and
+  students, coloured by memory posterior and edge provenance. Click a node to
+  move to that narrator.
 - **A3 (2026-12-21):** the local server's narrator and text search now ignore
   harakat, tatweel and alef / ya / ta-marbuta spelling, as the hosted copy
   already did. «الصلاة» now finds 4,823 units instead of 106.
