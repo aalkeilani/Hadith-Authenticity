@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** K10 page-order audit of the Shamela texts (2026-12-18), `automation/demos/2026-12-18-0900-K10.md`. Each automated run adds a note under
+**Latest demo:** A1 per-hop link panel (2026-12-21), `automation/demos/2026-12-21-1500-A1.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -104,6 +104,9 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
    candidate chain (right). The candidate is a proposal, not canonical. The
    small line under each name is how the text spells it, and the chain-check
    flag lists the names the canonical chain misses. Then open Bukhari 2.
+   *Links:* open «Links» under a chain to see each hop's engine parameters. A
+   highlighted row has no teacher–student edge in the graph, so the engine
+   falls back to an era-gate estimate (Bukhari 2: ʿUrwa ← ʿĀʾisha).
 3. **Look up Muslim 2.** The banner says 43 units share the printed number
    2, because Muslim's numbering restarts per chapter. Use the position
    links to step through them. This ambiguity was found while building the
@@ -120,6 +123,10 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **A1 (2026-12-21):** under every chain, a «Links» table gives each hop's
+  P_link, fidelity and honesty, plus where the teacher–student edge comes from.
+  Hops with no graph edge are highlighted. Only 15,107 of 59,821 distinct chain
+  hops have one.
 - **K10 (2026-12-18):** the page-order defect that broke Bukhari 1 is in 10 of
   the 16 source texts, including four more of the Six Books and al-Tārīkh
   al-Kabīr. al-Jarḥ wa al-Taʿdīl, al-Kāmil and Mīzān are clean.

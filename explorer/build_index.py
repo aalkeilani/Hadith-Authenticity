@@ -66,6 +66,7 @@ CREATE TABLE narrators (uid INTEGER PRIMARY KEY, entry TEXT, header TEXT,
     hon_mean REAL, hon_sd REAL, mem_mean REAL, mem_sd REAL, n_obs INTEGER,
     post_key_ambiguous INTEGER, n_units INTEGER DEFAULT 0);
 CREATE TABLE edges (student INTEGER, teacher INTEGER, prov TEXT);
+CREATE TABLE layer3 (student INTEGER, teacher INTEGER, p_link REAL, hop_fidelity REAL, honesty REAL);
 CREATE TABLE units (id INTEGER PRIMARY KEY, book TEXT, pos INTEGER, num TEXT, num_ascii TEXT,
     seq INTEGER, fused REAL, best_single REAL, bottleneck INTEGER,
     n_chains INTEGER, n_used INTEGER, chains TEXT, balagha INTEGER,
@@ -83,6 +84,8 @@ CREATE INDEX ix_units_book_num ON units(book, num_ascii);
 CREATE INDEX ix_units_book_pos ON units(book, pos);
 CREATE INDEX ix_edges_s ON edges(student);
 CREATE INDEX ix_edges_t ON edges(teacher);
+CREATE INDEX ix_edges_st ON edges(student, teacher);
+CREATE INDEX ix_layer3_st ON layer3(student, teacher);
 CREATE INDEX ix_un_uid ON unit_narrators(uid);
 CREATE INDEX ix_un_unit ON unit_narrators(unit_id);
 """
@@ -197,6 +200,14 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         ((e["student"], e["teacher"], e.get("prov")) for e in read_jsonl(CANON / "graph_v49g2_edges.jsonl")),
     )
 
+    # --- Layer-3 per-hop link parameters (A1 hop panel) ---
+    con.executemany(
+        "INSERT INTO layer3 VALUES (?,?,?,?,?)",
+        ((e["student_uid"], e["teacher_uid"], e.get("p_link"), e.get("hop_fidelity"), e.get("honesty"))
+         for e in read_jsonl(CANON / "layer3_edges_ent20h.jsonl")),
+    )
+    stats["layer3_edges"] = con.execute("SELECT COUNT(*) FROM layer3").fetchone()[0]
+
     # --- side columns: Item D (tahdhib-core) and Item G (MC intervals) ---
     # (book, key) is NOT unique: Muslim restarts its numbering per kitab
     # (4,147 repeated numbers). So:
@@ -306,7 +317,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
     con.execute("INSERT INTO meta VALUES ('canonical_stack', ?)", (
         "tahdhib_merged_v49ks + graph_v49g2 + fit_pass1_ent19 + six_books_fused_v61 + "
         "item6_books_fused + musnad_ahmad_scored_v4 + eleven_books_clusters_fused_stem6 + "
-        "tahdhib_core_columns (Item D) + report_layer_intervals (Item G); "
+        "tahdhib_core_columns (Item D) + report_layer_intervals (Item G) + layer3_edges_ent20h; "
         "Bukhari candidate chains from docs/proposals/bukhari (NOT canonical)",))
     con.commit()
     con.close()

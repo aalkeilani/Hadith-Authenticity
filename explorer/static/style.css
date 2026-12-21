@@ -57,3 +57,7 @@ a { color: var(--accent); }
 .explain li { margin-bottom: .35rem; }
 .node .raw { font-size: .8rem; color: var(--muted, #667); border-top: 1px dashed currentColor; margin-top: .2rem; padding-top: .15rem; }
 .two h4 { margin: .4rem 0; }
+.hops { margin: -.4rem 0 1rem; font-size: .85rem; }
+.hops summary { cursor: pointer; color: var(--muted); }
+.hops table { width: 100%; margin-top: .3rem; }
+.hops tr.noedge td { background: color-mix(in srgb, var(--low, #b4532a) 10%, transparent); }

@@ -76,6 +76,25 @@ async function candidate(book, pos, num) {
   const [chains, names, fused, bottleneck, check] = D.cand[k];
   return { chains, names, fused, bottleneck, check };
 }
+async function layer3() {
+  if (D.l3 === undefined) {
+    D.l3 = new Map();
+    try { const f = await getJSON("hops_l3.json"); for (let i = 0; i < f.length; i += 5) D.l3.set(f[i] + "," + f[i + 1], [f[i + 2], f[i + 3], f[i + 4]].map((x) => (x == null ? null : x / 1e4))); } catch (e) { /* older export */ }
+  }
+  return D.l3;
+}
+function hopsOf(chain) {
+  // A1: hop i is student = chain[i] <- teacher = chain[i+1] (collector's shaykh first)
+  const out = [];
+  for (let i = 0; i + 1 < chain.length; i++) {
+    const s = chain[i], t = chain[i + 1];
+    if (s == null || t == null) { out.push({ unbound: true }); continue; }
+    const l = D.l3.get(s + "," + t);
+    const prov = (D.teachers.get(s) || []).filter(([tt]) => tt === t).map(([, p]) => p);
+    out.push({ p_link: l ? l[0] : null, hop_fidelity: l ? l[1] : null, honesty: l ? l[2] : null, graph_prov: prov });
+  }
+  return out;
+}
 async function verdicts(uid) { if (!D.verdicts) D.verdicts = await getJSON("verdicts.json"); return D.verdicts[uid] || []; }
 function inverted() {
   if (D.inv) return D.inv;
@@ -119,6 +138,23 @@ function chainHtml(chain, bn, raw) {
       <div class="meta">${isBn ? "<b style='color:var(--low)'>weakest link</b><br>" : ""}memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>${n.death ? "d. " + esc(n.death) + " AH " : ""}${badges(n)}</div></a>`;
   }).join('<span class="arrow">←</span>')}</div>`;
 }
+// A1: per-hop link panel (student ← teacher), Layer-3 parameters + graph provenance
+function hopTable(chain) {
+  if (!D.l3 || chain.length < 2) return "";
+  const hops = hopsOf(chain);
+  const nm = (i) => (chain[i] != null ? esc(narrator(chain[i]).name).slice(0, 38) : "?");
+  const missing = hops.filter((h) => !h.unbound && !h.graph_prov.length).length;
+  const rows = hops.map((h, i) => {
+    if (h.unbound) return `<tr class="muted"><td class="ar" dir="rtl">${nm(i)} ← ${nm(i + 1)}</td><td colspan="4">unbound link: no hop parameters</td></tr>`;
+    const noEdge = !h.graph_prov.length;
+    return `<tr class="${noEdge ? "noedge" : ""}"><td class="ar" dir="rtl">${nm(i)} ← ${nm(i + 1)}</td>
+      <td>${h.p_link != null ? num(h.p_link, 3) : '<span class="muted">—</span>'}</td><td>${h.hop_fidelity != null ? num(h.hop_fidelity, 3) : "—"}</td><td>${h.honesty != null ? num(h.honesty, 3) : "—"}</td>
+      <td>${noEdge ? '<span class="badge warn" title="No teacher–student edge in the graph: the engine falls back to an era-gate estimate of the link">no graph edge</span>' : esc(h.graph_prov.join(", "))}</td></tr>`;
+  }).join("");
+  return `<details class="hops"><summary>Links: ${hops.length} hop(s)${missing ? `, <b>${missing} without a graph edge</b>` : ", all with a graph edge"}</summary>
+    <table><tr><th>student ← teacher</th><th title="probability the student really heard this teacher">P_link</th><th title="hop fidelity">fidelity</th><th>honesty</th><th>graph edge provenance</th></tr>${rows}</table>
+    <p class="muted">P_link, fidelity and honesty are the engine's Layer-3 edge parameters (ent20h). Where there is no Layer-3 edge, the engine scores the hop from an era gate and tadlis tier instead.</p></details>`;
+}
 // Track K: canonical chain beside the candidate chain (proposal, not canonical)
 const KIN_LABEL = { "KIN:father": "أبيه (his father)", "KIN:mother": "أمه (his mother)", "KIN:grandfather": "جده (his grandfather)",
   "KIN:uncle": "عمه (his uncle)", "KIN:brother": "أخيه (his brother)", "KIN:aunt": "خالته (his aunt)" };
@@ -126,8 +162,8 @@ const rawName = (s) => (s ? KIN_LABEL[s] || s : "");
 function compareHtml(u, c) {
   const ck = c.check || {}, nameOf = {};
   c.chains.forEach((ch, i) => ch.forEach((x, j) => { if (x != null && !(x in nameOf)) nameOf[x] = (c.names[i] || [])[j]; }));
-  const canon = u.chains.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((x) => (x != null ? rawName(nameOf[x]) || "—" : "—")))}`).join("") || '<p class="muted">No chain bound.</p>';
-  const cand = c.chains.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, c.bottleneck, (c.names[i] || []).map(rawName))}`).join("") || '<p class="muted">No chain extracted.</p>';
+  const canon = u.chains.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((x) => (x != null ? rawName(nameOf[x]) || "—" : "—")))}${hopTable(ch)}`).join("") || '<p class="muted">No chain bound.</p>';
+  const cand = c.chains.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, c.bottleneck, (c.names[i] || []).map(rawName))}${hopTable(ch)}`).join("") || '<p class="muted">No chain extracted.</p>';
   const flag = [];
   if ((ck.missing_canon || []).length) flag.push(`<li><span class="badge bad">chain check</span> The text names ${ck.missing_canon.length} narrator(s) that the canonical chain does not carry (missing, or bound to someone else): <span class="ar" dir="rtl">${ck.missing_canon.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
   if ((ck.unbound_cand || []).length) flag.push(`<li><span class="badge warn">unresolved</span> The candidate could not bind: <span class="ar" dir="rtl">${ck.unbound_cand.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
@@ -172,6 +208,7 @@ async function viewHadith(book, key) {
   if (!u) { $app.innerHTML = `<h2>Look up a hadith</h2>${form}<p class="muted">No unit numbered ${esc(key)} in ${esc(bookName(book))}. Numbering follows the printed edition; some numbers are absent.</p>`; bindHadith(book, null); return; }
   const [section, body] = (await texts(book))[pos] || ["", ""];
   const cand = await candidate(book, pos, u.num);
+  await layer3();
   const bn = u.bottleneck != null ? narrator(u.bottleneck) : null;
   const dup = matches.length > 1 ? `<div class="card" style="margin:.8rem 0"><b>${matches.length} units carry the printed number ${esc(u.num)}</b> in this edition (numbering restarts per chapter). Showing position ${pos + 1}. Others: ${matches.map((m) => `<a href="#hadith-${slug(book)}-p${m}">#${m + 1}</a>`).join(" · ")}</div>` : "";
   $app.innerHTML = `<h2>Look up a hadith</h2>${form}
@@ -188,7 +225,7 @@ async function viewHadith(book, key) {
     </ul></div>
     <div><h3>Text ${section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(section)}</span>` : ""}</h3>
      <div class="text ar" dir="rtl">${esc(body || "(text not available for this unit)")}</div></div></div>
-   <h3>Isnad</h3>${cand ? compareHtml(u, cand) : u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to Companion (left)</div>${chainHtml(c, u.bottleneck)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
+   <h3>Isnad</h3>${cand ? compareHtml(u, cand) : u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to Companion (left)</div>${chainHtml(c, u.bottleneck)}${hopTable(c)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
   bindHadith(book, u);
 }
 function bindHadith(book, u) {

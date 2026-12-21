@@ -55,8 +55,8 @@ function compareHtml(u) {
   const c = u.candidate, ck = c.chain_check || {};
   const nameOf = {};
   (c.chains || []).forEach((ch, i) => ch.forEach((x, j) => { if (x != null && !(x in nameOf)) nameOf[x] = (c.names[i] || [])[j]; }));
-  const canon = u.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((n) => (n ? rawName(nameOf[n.uid]) || "—" : "—")))}`).join("") || '<p class="muted">No chain bound.</p>';
-  const cand = c.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, c.bottleneck, (c.names[i] || []).map(rawName))}`).join("") || '<p class="muted">No chain extracted.</p>';
+  const canon = u.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((n) => (n ? rawName(nameOf[n.uid]) || "—" : "—")))}${hopTable((u.hops || [])[i], ch)}`).join("") || '<p class="muted">No chain bound.</p>';
+  const cand = c.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, c.bottleneck, (c.names[i] || []).map(rawName))}${hopTable((c.hops || [])[i], ch)}`).join("") || '<p class="muted">No chain extracted.</p>';
   const flag = [];
   if ((ck.missing_canon || []).length) flag.push(`<li><span class="badge bad">chain check</span> The text names ${ck.missing_canon.length} narrator(s) that the canonical chain does not carry (missing, or bound to someone else): <span class="ar" dir="rtl">${ck.missing_canon.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
   if ((ck.unbound_cand || []).length) flag.push(`<li><span class="badge warn">unresolved</span> The candidate could not bind: <span class="ar" dir="rtl">${ck.unbound_cand.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
@@ -66,6 +66,23 @@ function compareHtml(u) {
     <ul class="explain">${flag.join("")}<li>Candidate chain score (same scoring code as v61): <b>${pct(c.fused)}</b> vs canonical <b>${pct(u.fused)}</b>.
     A complete chain has more hops than a cut one, so a lower score can mean a more complete chain.</li></ul></div>
     <div class="two"><div><h4>Canonical chain (v61) · ${pct(u.fused)}</h4>${canon}</div><div><h4>Candidate chain (proposal) · ${pct(c.fused)}</h4>${cand}</div></div>`;
+}
+
+// A1: per-hop link panel (student ← teacher), Layer-3 parameters + graph provenance
+function hopTable(hops, chain) {
+  if (!hops || !hops.length) return "";
+  const nm = (i) => (chain[i] ? esc(chain[i].name).slice(0, 38) : "?");
+  const missing = hops.filter((h) => !h.unbound && !(h.graph_prov || []).length).length;
+  const rows = hops.map((h, i) => {
+    if (h.unbound) return `<tr class="muted"><td class="ar" dir="rtl">${nm(i)} ← ${nm(i + 1)}</td><td colspan="4">unbound link: no hop parameters</td></tr>`;
+    const noEdge = !(h.graph_prov || []).length;
+    return `<tr class="${noEdge ? "noedge" : ""}"><td class="ar" dir="rtl">${nm(i)} ← ${nm(i + 1)}</td>
+      <td>${h.p_link != null ? num(h.p_link, 3) : '<span class="muted">—</span>'}</td><td>${h.hop_fidelity != null ? num(h.hop_fidelity, 3) : "—"}</td><td>${h.honesty != null ? num(h.honesty, 3) : "—"}</td>
+      <td>${noEdge ? '<span class="badge warn" title="No teacher–student edge in the graph: the engine falls back to an era-gate estimate of the link">no graph edge</span>' : esc(h.graph_prov.join(", "))}</td></tr>`;
+  }).join("");
+  return `<details class="hops"><summary>Links: ${hops.length} hop(s)${missing ? `, <b>${missing} without a graph edge</b>` : ", all with a graph edge"}</summary>
+    <table><tr><th>student ← teacher</th><th title="probability the student really heard this teacher">P_link</th><th title="hop fidelity">fidelity</th><th>honesty</th><th>graph edge provenance</th></tr>${rows}</table>
+    <p class="muted">P_link, fidelity and honesty are the engine's Layer-3 edge parameters (ent20h). Where there is no Layer-3 edge, the engine scores the hop from an era gate and tadlis tier instead.</p></details>`;
 }
 
 // ---------------------------------------------------------------- views
@@ -108,7 +125,7 @@ async function viewHadith(book, n) {
   let body;
   if (u.error) body = `<p class="muted">${esc(u.error)} — numbering follows the printed edition; some numbers are absent.</p>`;
   else {
-    const chains = u.chains_resolved.map((c, i) => `<div class="muted">Chain ${i + 1}${u.chains_resolved.length > 1 ? "" : ""} (collector's shaykh → Companion)</div>${chainHtml(c, u.bottleneck)}`).join("");
+    const chains = u.chains_resolved.map((c, i) => `<div class="muted">Chain ${i + 1}${u.chains_resolved.length > 1 ? "" : ""} (collector's shaykh → Companion)</div>${chainHtml(c, u.bottleneck)}${hopTable((u.hops || [])[i], c)}`).join("");
     const bn = u.bottleneck_narrator;
     const dup = u.matches && u.matches.length > 1 ? `<div class="card" style="margin:.8rem 0"><b>${u.matches.length} units carry the printed number ${esc(u.num)}</b> in this edition (numbering restarts per chapter). Showing position ${u.pos + 1}. Others:
       ${u.matches.map((m) => `<a href="#/hadith/${book}/@${m.pos}">#${m.pos + 1}</a>`).join(" · ")}</div>` : "";

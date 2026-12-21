@@ -114,6 +114,7 @@ def api_unit(q):
     u["matches"] = matches
     u["book_size"] = con.execute("SELECT COUNT(*) FROM units WHERE book=?", (book,)).fetchone()[0]
     u["chains_resolved"] = [[narrator_brief(x) if isinstance(x, int) else None for x in ch] for ch in u["chains"]]
+    u["hops"] = [hops_of(ch) for ch in u["chains"]]
     u["bottleneck_narrator"] = narrator_brief(u["bottleneck"])
     u["candidate"] = candidate_for(book, u["num_ascii"], u["pos"])
     if u["fused"] is not None:
@@ -121,6 +122,28 @@ def api_unit(q):
         total = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused IS NOT NULL", (book,)).fetchone()[0]
         u["book_percentile"] = round(100 * below / max(total, 1), 1)
     return u
+
+
+def hops_of(chain):
+    """A1: per-hop link panel. chain is collector's shaykh first, so hop i is
+    student = chain[i] <- teacher = chain[i+1]. Layer-3 gives the engine's
+    p_link / hop fidelity / honesty; the graph gives the edge provenance."""
+    con = db()
+    out = []
+    for s, t in zip(chain, chain[1:]):
+        if not isinstance(s, int) or not isinstance(t, int):
+            out.append({"student": s, "teacher": t, "unbound": True})
+            continue
+        try:
+            l3 = con.execute("SELECT p_link, hop_fidelity, honesty FROM layer3 WHERE student=? AND teacher=?",
+                             (s, t)).fetchone()
+        except sqlite3.OperationalError:   # index built before A1
+            l3 = None
+        prov = [r[0] for r in con.execute("SELECT prov FROM edges WHERE student=? AND teacher=?", (s, t))]
+        out.append({"student": s, "teacher": t, "p_link": l3[0] if l3 else None,
+                    "hop_fidelity": l3[1] if l3 else None, "honesty": l3[2] if l3 else None,
+                    "graph_prov": prov})
+    return out
 
 
 def candidate_for(book, num_ascii, pos):
@@ -138,6 +161,7 @@ def candidate_for(book, num_ascii, pos):
         return None
     c = decode(rowdict(r))
     c["chains_resolved"] = [[narrator_brief(x) if isinstance(x, int) else None for x in ch] for ch in c["chains"]]
+    c["hops"] = [hops_of(ch) for ch in c["chains"]]
     return c
 
 

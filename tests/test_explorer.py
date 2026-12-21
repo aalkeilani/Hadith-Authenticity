@@ -83,6 +83,10 @@ class ExplorerTests(unittest.TestCase):
             self.assertTrue(get("/api/search?q=" + urllib.parse.quote("الزهري"))["results"])
             with urllib.request.urlopen(base + "/") as r:
                 self.assertIn(b"Hadith Explorer", r.read())
+            # A1 hop panel: one hop per adjacent pair of every chain
+            m2 = get("/api/unit?book=muslim&num=2")
+            for ch, hops in zip(m2["chains"], m2["hops"]):
+                self.assertEqual(len(hops), max(len(ch) - 1, 0))
             # Track K candidate chain: Bukhari only, beside the canonical one
             if (ROOT / "docs/proposals/bukhari/bukhari_v2_chains.json").exists():
                 b2 = get("/api/unit?book=bukhari&num=2")

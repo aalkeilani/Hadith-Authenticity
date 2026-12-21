@@ -45,7 +45,7 @@ explorer needs.
 ## Track A — Explorer
 
 - [x] A0 Explorer v0: index build, hadith/narrator/bottleneck/text views — done 2026-12-11
-- [~] A1 Per-hop link panel: for each hop of a chain show P_link and provenance from `layer3_edges_ent20h.jsonl` and the graph edge `prov`; highlight hops with no graph edge. — in-progress 2026-12-21T14:27Z
+- [x] A1 Per-hop link panel: for each hop of a chain show P_link and provenance from `layer3_edges_ent20h.jsonl` and the graph edge `prov`; highlight hops with no graph edge. — done 2026-12-21: collapsible «Links» table under every chain (canonical and candidate): P_link, fidelity, honesty (Layer-3 ent20h) and graph provenance per hop; no-graph-edge hops highlighted. Of 59,821 distinct chain hops, 15,107 have a Layer-3 edge. Static + web; hosted copy v5.
 - [ ] A2 Corroboration panel: from `eleven_books_clusters_fused_stem6.json` show the cluster a unit belongs to (books, per-book scores, fused cluster score vs best single) with links to sibling units. First establish how cluster ids map to units (check `data/units/item7_cluster_units.jsonl`). — open
 - [ ] A3 Arabic normalisation for search: strip harakat/tatweel, unify alef/ya/ta-marbuta in a normalised column; narrator and text search use it. — open
 - [ ] A4 Narrator ego-network SVG (teachers/students, edge provenance colours, node colour = memory posterior). No external JS libraries. — open

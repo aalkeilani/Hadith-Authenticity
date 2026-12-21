@@ -92,6 +92,24 @@ def main():
     if cand:
         sizes["cand_bukhari.json"] = dump("cand_bukhari.json", cand)
 
+    # hops_l3.json: Layer-3 parameters for the hops that occur in some chain
+    # (canonical or candidate), flat [student, teacher, p_link*1e4, fidelity*1e4, honesty*1e4, ...]
+    try:
+        used = set()
+        for tbl in ("units", "candidate"):
+            for (ch,) in con.execute(f"SELECT chains FROM {tbl}"):
+                for chain in json.loads(ch):
+                    for a, b in zip(chain, chain[1:]):
+                        if isinstance(a, int) and isinstance(b, int):
+                            used.add((a, b))
+        flat = []
+        for s_, t_, p_, f_, h_ in con.execute("SELECT student, teacher, p_link, hop_fidelity, honesty FROM layer3"):
+            if (s_, t_) in used:
+                flat += [s_, t_] + [None if x is None else round(x * 1e4) for x in (p_, f_, h_)]
+        sizes["hops_l3.json"] = dump("hops_l3.json", flat)
+    except sqlite3.OperationalError:
+        pass
+
     con.close()
     total = sum(sizes.values())
     for k, v in sorted(sizes.items()):
