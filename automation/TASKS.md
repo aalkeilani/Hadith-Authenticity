@@ -56,7 +56,7 @@ explorer needs.
 
 ## Track B — Data-integrity audits (proposal reports → docs/proposals/)
 
-- [~] B1 Key-uniqueness audit (findings F-1…F-4): counts per book and per artifact, the recommended unique key (book, position) and a migration note for Pax. — in-progress 2026-12-22T14:27Z
+- [x] B1 Key-uniqueness audit (findings F-1…F-4): counts per book and per artifact, the recommended unique key (book, position) and a migration note for Pax. — done 2026-12-22: 7 of 11 books repeat printed numbers (Muslim 4,494 of 4,638 units; Ibn Khuzayma 2,983; Muwaṭṭaʾ 1,753); three key conventions; Item D matches by position 60,842/60,842; cluster members cannot be keyed (Muslim 684 of 710); posteriors: 79 multi-row keys, 4 rows ambiguous; Tahdhib `entry` empty on 3,278 rows. Recommended (book, pos) and uid; 5-step migration note. docs/proposals/key_uniqueness_audit.md
 - [ ] B2 Matn-bleed audit (F-5): find units whose matn includes editor front-matter or runs past the next unit; counts per book, examples, repro script in tools/. — open
 - [ ] B3 Front-matter rows (F-6): list non-narrator rows in tahdhib_merged_v49ks; count chain bindings to them in all fused files. — open
 - [ ] B4 Bottleneck position study (F-7): distribution of bottleneck chain position; position-0 rate vs posterior; is it structural? Report only, no rescoring. — open

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A8 Arabic interface toggle (2026-12-22), `automation/demos/2026-12-22-1200-A8.md`. Each automated run adds a note under
+**Latest demo:** B1 key-uniqueness audit (2026-12-22), `automation/demos/2026-12-22-1500-B1.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -132,6 +132,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B1 (2026-12-22):** a report on unit and narrator keys. Printed numbers
+  repeat in 7 of the 11 books, so the report recommends (book, position) as
+  the unit key. See `docs/proposals/key_uniqueness_audit.md`.
 - **A8 (2026-12-22):** an «العربية» button in the header switches the interface
   to Arabic with a right-to-left layout. Long explanatory paragraphs are still
   in English.

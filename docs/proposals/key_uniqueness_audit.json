@@ -1,0 +1,1275 @@
+{
+ "units": {
+  "bukhari": {
+   "artifact": "six_books_fused_v61.json",
+   "fields": [
+    "best_single",
+    "bottleneck",
+    "fused",
+    "n_chains",
+    "n_used",
+    "num"
+   ],
+   "num_type": {
+    "str": 7064
+   },
+   "by_num": {
+    "rows": 7064,
+    "distinct": 7062,
+    "duplicate_keys": 2,
+    "rows_under_a_duplicate_key": 4,
+    "max_multiplicity": 2
+   },
+   "scored": 5834,
+   "by_num_and_fused_scored": {
+    "rows": 5834,
+    "distinct": 5832,
+    "duplicate_keys": 2,
+    "rows_under_a_duplicate_key": 4,
+    "max_multiplicity": 2
+   }
+  },
+  "muslim": {
+   "artifact": "six_books_fused_v61.json",
+   "fields": [
+    "best_single",
+    "bottleneck",
+    "fused",
+    "n_chains",
+    "n_used",
+    "num"
+   ],
+   "num_type": {
+    "str": 4638
+   },
+   "by_num": {
+    "rows": 4638,
+    "distinct": 491,
+    "duplicate_keys": 347,
+    "rows_under_a_duplicate_key": 4494,
+    "max_multiplicity": 48
+   },
+   "scored": 3649,
+   "by_num_and_fused_scored": {
+    "rows": 3649,
+    "distinct": 3617,
+    "duplicate_keys": 28,
+    "rows_under_a_duplicate_key": 60,
+    "max_multiplicity": 5
+   }
+  },
+  "abudawud": {
+   "artifact": "six_books_fused_v61.json",
+   "fields": [
+    "best_single",
+    "bottleneck",
+    "fused",
+    "n_chains",
+    "n_used",
+    "num"
+   ],
+   "num_type": {
+    "str": 5131
+   },
+   "by_num": {
+    "rows": 5131,
+    "distinct": 5110,
+    "duplicate_keys": 21,
+    "rows_under_a_duplicate_key": 42,
+    "max_multiplicity": 2
+   },
+   "scored": 4045,
+   "by_num_and_fused_scored": {
+    "rows": 4045,
+    "distinct": 4045,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   }
+  },
+  "tirmidhi": {
+   "artifact": "six_books_fused_v61.json",
+   "fields": [
+    "best_single",
+    "bottleneck",
+    "fused",
+    "n_chains",
+    "n_used",
+    "num"
+   ],
+   "num_type": {
+    "str": 4216
+   },
+   "by_num": {
+    "rows": 4216,
+    "distinct": 4216,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   },
+   "scored": 3603,
+   "by_num_and_fused_scored": {
+    "rows": 3603,
+    "distinct": 3603,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   }
+  },
+  "nasai": {
+   "artifact": "six_books_fused_v61.json",
+   "fields": [
+    "best_single",
+    "bottleneck",
+    "fused",
+    "n_chains",
+    "n_used",
+    "num"
+   ],
+   "num_type": {
+    "str": 5702
+   },
+   "by_num": {
+    "rows": 5702,
+    "distinct": 5700,
+    "duplicate_keys": 1,
+    "rows_under_a_duplicate_key": 3,
+    "max_multiplicity": 3
+   },
+   "scored": 4588,
+   "by_num_and_fused_scored": {
+    "rows": 4588,
+    "distinct": 4588,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   }
+  },
+  "ibnmajah": {
+   "artifact": "six_books_fused_v61.json",
+   "fields": [
+    "best_single",
+    "bottleneck",
+    "fused",
+    "n_chains",
+    "n_used",
+    "num"
+   ],
+   "num_type": {
+    "str": 4312
+   },
+   "by_num": {
+    "rows": 4312,
+    "distinct": 4308,
+    "duplicate_keys": 4,
+    "rows_under_a_duplicate_key": 8,
+    "max_multiplicity": 2
+   },
+   "scored": 3758,
+   "by_num_and_fused_scored": {
+    "rows": 3758,
+    "distinct": 3758,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   }
+  },
+  "muwatta": {
+   "artifact": "item6_books_fused.json",
+   "fields": [
+    "balagha",
+    "best_single",
+    "bottleneck",
+    "fused",
+    "n_chains",
+    "n_used",
+    "num",
+    "seq"
+   ],
+   "num_type": {
+    "str": 1893
+   },
+   "by_num": {
+    "rows": 1893,
+    "distinct": 255,
+    "duplicate_keys": 115,
+    "rows_under_a_duplicate_key": 1753,
+    "max_multiplicity": 62
+   },
+   "seq_type": {
+    "int": 1893
+   },
+   "by_seq": {
+    "rows": 1893,
+    "distinct": 1893,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   },
+   "scored": 1403,
+   "by_num_and_fused_scored": {
+    "rows": 1403,
+    "distinct": 1200,
+    "duplicate_keys": 122,
+    "rows_under_a_duplicate_key": 325,
+    "max_multiplicity": 7
+   }
+  },
+  "darimi": {
+   "artifact": "item6_books_fused.json",
+   "fields": [
+    "balagha",
+    "best_single",
+    "bottleneck",
+    "fused",
+    "n_chains",
+    "n_used",
+    "num",
+    "seq"
+   ],
+   "num_type": {
+    "str": 3565
+   },
+   "by_num": {
+    "rows": 3565,
+    "distinct": 3535,
+    "duplicate_keys": 30,
+    "rows_under_a_duplicate_key": 60,
+    "max_multiplicity": 2
+   },
+   "seq_type": {
+    "int": 3565
+   },
+   "by_seq": {
+    "rows": 3565,
+    "distinct": 3565,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   },
+   "scored": 3196,
+   "by_num_and_fused_scored": {
+    "rows": 3196,
+    "distinct": 3196,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   }
+  },
+  "ibn_khuzayma": {
+   "artifact": "item6_books_fused.json",
+   "fields": [
+    "balagha",
+    "fused",
+    "num",
+    "seq"
+   ],
+   "num_type": {
+    "str": 4559
+   },
+   "by_num": {
+    "rows": 4559,
+    "distinct": 3067,
+    "duplicate_keys": 1491,
+    "rows_under_a_duplicate_key": 2983,
+    "max_multiplicity": 3
+   },
+   "seq_type": {
+    "int": 4559
+   },
+   "by_seq": {
+    "rows": 4559,
+    "distinct": 4559,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   },
+   "scored": 2455,
+   "by_num_and_fused_scored": {
+    "rows": 2455,
+    "distinct": 2455,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   }
+  },
+  "ibn_hibban": {
+   "artifact": "item6_books_fused.json",
+   "fields": [
+    "balagha",
+    "fused",
+    "num",
+    "seq"
+   ],
+   "num_type": {
+    "str": 7699
+   },
+   "by_num": {
+    "rows": 7699,
+    "distinct": 7374,
+    "duplicate_keys": 65,
+    "rows_under_a_duplicate_key": 390,
+    "max_multiplicity": 27
+   },
+   "seq_type": {
+    "int": 7699
+   },
+   "by_seq": {
+    "rows": 7699,
+    "distinct": 7699,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   },
+   "scored": 6312,
+   "by_num_and_fused_scored": {
+    "rows": 6312,
+    "distinct": 6305,
+    "duplicate_keys": 7,
+    "rows_under_a_duplicate_key": 14,
+    "max_multiplicity": 2
+   }
+  },
+  "ahmad": {
+   "artifact": "musnad_ahmad_scored_v4.json",
+   "fields": [
+    "fused",
+    "num",
+    "stratum"
+   ],
+   "num_type": {
+    "str": 27028
+   },
+   "by_num": {
+    "rows": 27028,
+    "distinct": 27028,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   },
+   "scored": 21999,
+   "by_num_and_fused_scored": {
+    "rows": 21999,
+    "distinct": 21999,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   }
+  }
+ },
+ "sidecars": {
+  "tahdhib_core_columns.jsonl (Item D)": {
+   "bukhari": {
+    "rows": 5834,
+    "key_type": {
+     "str": 5834
+    },
+    "by_key": {
+     "rows": 5834,
+     "distinct": 5832,
+     "duplicate_keys": 2,
+     "rows_under_a_duplicate_key": 4,
+     "max_multiplicity": 2
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 4,
+    "positional_vs_scored_units": 5834,
+    "joinable_on_key_and_fused": 5834,
+    "ambiguous_on_key_and_fused": 4
+   },
+   "muslim": {
+    "rows": 3649,
+    "key_type": {
+     "str": 3649
+    },
+    "by_key": {
+     "rows": 3649,
+     "distinct": 458,
+     "duplicate_keys": 325,
+     "rows_under_a_duplicate_key": 3516,
+     "max_multiplicity": 39
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 3535,
+    "positional_vs_scored_units": 3649,
+    "joinable_on_key_and_fused": 3649,
+    "ambiguous_on_key_and_fused": 60
+   },
+   "abudawud": {
+    "rows": 4045,
+    "key_type": {
+     "str": 4045
+    },
+    "by_key": {
+     "rows": 4045,
+     "distinct": 4032,
+     "duplicate_keys": 13,
+     "rows_under_a_duplicate_key": 26,
+     "max_multiplicity": 2
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 33,
+    "positional_vs_scored_units": 4045,
+    "joinable_on_key_and_fused": 4045,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "tirmidhi": {
+    "rows": 3603,
+    "key_type": {
+     "str": 3603
+    },
+    "by_key": {
+     "rows": 3603,
+     "distinct": 3603,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "positional_vs_scored_units": 3603,
+    "joinable_on_key_and_fused": 3603,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "nasai": {
+    "rows": 4588,
+    "key_type": {
+     "str": 4588
+    },
+    "by_key": {
+     "rows": 4588,
+     "distinct": 4586,
+     "duplicate_keys": 1,
+     "rows_under_a_duplicate_key": 3,
+     "max_multiplicity": 3
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 3,
+    "positional_vs_scored_units": 4588,
+    "joinable_on_key_and_fused": 4588,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ibnmajah": {
+    "rows": 3758,
+    "key_type": {
+     "str": 3758
+    },
+    "by_key": {
+     "rows": 3758,
+     "distinct": 3755,
+     "duplicate_keys": 3,
+     "rows_under_a_duplicate_key": 6,
+     "max_multiplicity": 2
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 7,
+    "positional_vs_scored_units": 3758,
+    "joinable_on_key_and_fused": 3758,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ahmad": {
+    "rows": 21999,
+    "key_type": {
+     "str": 21999
+    },
+    "by_key": {
+     "rows": 21999,
+     "distinct": 21999,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "positional_vs_scored_units": 21999,
+    "joinable_on_key_and_fused": 21999,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "muwatta": {
+    "rows": 1403,
+    "key_type": {
+     "int": 1403
+    },
+    "by_key": {
+     "rows": 1403,
+     "distinct": 1403,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "positional_vs_scored_units": 1403,
+    "joinable_on_key_and_fused": 1403,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "darimi": {
+    "rows": 3196,
+    "key_type": {
+     "int": 3196
+    },
+    "by_key": {
+     "rows": 3196,
+     "distinct": 3196,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "positional_vs_scored_units": 3196,
+    "joinable_on_key_and_fused": 3196,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ibn_khuzayma": {
+    "rows": 2455,
+    "key_type": {
+     "int": 2455
+    },
+    "by_key": {
+     "rows": 2455,
+     "distinct": 2455,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "positional_vs_scored_units": 2455,
+    "joinable_on_key_and_fused": 2455,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ibn_hibban": {
+    "rows": 6312,
+    "key_type": {
+     "int": 6312
+    },
+    "by_key": {
+     "rows": 6312,
+     "distinct": 6312,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "positional_vs_scored_units": 6312,
+    "joinable_on_key_and_fused": 6312,
+    "ambiguous_on_key_and_fused": 0
+   }
+  },
+  "report_layer_intervals.jsonl (Item G)": {
+   "bukhari": {
+    "rows": 500,
+    "key_type": {
+     "str": 500
+    },
+    "by_key": {
+     "rows": 500,
+     "distinct": 500,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 500,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "muslim": {
+    "rows": 227,
+    "key_type": {
+     "str": 227
+    },
+    "by_key": {
+     "rows": 227,
+     "distinct": 227,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 214,
+    "joinable_on_key_and_fused": 227,
+    "ambiguous_on_key_and_fused": 2
+   },
+   "abudawud": {
+    "rows": 500,
+    "key_type": {
+     "str": 500
+    },
+    "by_key": {
+     "rows": 500,
+     "distinct": 500,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 4,
+    "joinable_on_key_and_fused": 500,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "tirmidhi": {
+    "rows": 2508,
+    "key_type": {
+     "str": 2508
+    },
+    "by_key": {
+     "rows": 2508,
+     "distinct": 2508,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 2508,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "nasai": {
+    "rows": 500,
+    "key_type": {
+     "str": 500
+    },
+    "by_key": {
+     "rows": 500,
+     "distinct": 500,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 500,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ibnmajah": {
+    "rows": 500,
+    "key_type": {
+     "str": 500
+    },
+    "by_key": {
+     "rows": 500,
+     "distinct": 500,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 3,
+    "joinable_on_key_and_fused": 500,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ahmad": {
+    "rows": 500,
+    "key_type": {
+     "str": 500
+    },
+    "by_key": {
+     "rows": 500,
+     "distinct": 500,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 500,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "muwatta": {
+    "rows": 500,
+    "key_type": {
+     "str": 500
+    },
+    "by_key": {
+     "rows": 500,
+     "distinct": 500,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 500,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "darimi": {
+    "rows": 500,
+    "key_type": {
+     "str": 500
+    },
+    "by_key": {
+     "rows": 500,
+     "distinct": 500,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 500,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ibn_khuzayma": {
+    "rows": 500,
+    "key_type": {
+     "str": 500
+    },
+    "by_key": {
+     "rows": 500,
+     "distinct": 500,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 500,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ibn_hibban": {
+    "rows": 500,
+    "key_type": {
+     "str": 500
+    },
+    "by_key": {
+     "rows": 500,
+     "distinct": 500,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 500,
+    "ambiguous_on_key_and_fused": 0
+   }
+  },
+  "matn_units.jsonl": {
+   "bukhari": {
+    "rows": 7064,
+    "key_type": {
+     "str": 7064
+    },
+    "by_key": {
+     "rows": 7064,
+     "distinct": 7062,
+     "duplicate_keys": 2,
+     "rows_under_a_duplicate_key": 4,
+     "max_multiplicity": 2
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 4,
+    "idx_is_position": 7064
+   },
+   "muslim": {
+    "rows": 4638,
+    "key_type": {
+     "str": 4638
+    },
+    "by_key": {
+     "rows": 4638,
+     "distinct": 491,
+     "duplicate_keys": 347,
+     "rows_under_a_duplicate_key": 4494,
+     "max_multiplicity": 48
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 4494,
+    "idx_is_position": 4638
+   },
+   "abudawud": {
+    "rows": 5131,
+    "key_type": {
+     "str": 5131
+    },
+    "by_key": {
+     "rows": 5131,
+     "distinct": 5110,
+     "duplicate_keys": 21,
+     "rows_under_a_duplicate_key": 42,
+     "max_multiplicity": 2
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 42,
+    "idx_is_position": 5131
+   },
+   "tirmidhi": {
+    "rows": 4216,
+    "key_type": {
+     "str": 4216
+    },
+    "by_key": {
+     "rows": 4216,
+     "distinct": 4216,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "idx_is_position": 4216
+   },
+   "nasai": {
+    "rows": 5702,
+    "key_type": {
+     "str": 5702
+    },
+    "by_key": {
+     "rows": 5702,
+     "distinct": 5700,
+     "duplicate_keys": 1,
+     "rows_under_a_duplicate_key": 3,
+     "max_multiplicity": 3
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 3,
+    "idx_is_position": 5702
+   },
+   "ibnmajah": {
+    "rows": 4312,
+    "key_type": {
+     "str": 4312
+    },
+    "by_key": {
+     "rows": 4312,
+     "distinct": 4308,
+     "duplicate_keys": 4,
+     "rows_under_a_duplicate_key": 8,
+     "max_multiplicity": 2
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 8,
+    "idx_is_position": 4312
+   }
+  },
+  "item7_cluster_units.jsonl": {
+   "bukhari": {
+    "rows": 7064,
+    "key_type": {
+     "str": 7064
+    },
+    "by_key": {
+     "rows": 7064,
+     "distinct": 7062,
+     "duplicate_keys": 2,
+     "rows_under_a_duplicate_key": 4,
+     "max_multiplicity": 2
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 4,
+    "joinable_on_key_and_fused": 5834,
+    "ambiguous_on_key_and_fused": 4
+   },
+   "muslim": {
+    "rows": 4638,
+    "key_type": {
+     "str": 4638
+    },
+    "by_key": {
+     "rows": 4638,
+     "distinct": 491,
+     "duplicate_keys": 347,
+     "rows_under_a_duplicate_key": 4494,
+     "max_multiplicity": 48
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 4494,
+    "joinable_on_key_and_fused": 3649,
+    "ambiguous_on_key_and_fused": 60
+   },
+   "abudawud": {
+    "rows": 5131,
+    "key_type": {
+     "str": 5131
+    },
+    "by_key": {
+     "rows": 5131,
+     "distinct": 5110,
+     "duplicate_keys": 21,
+     "rows_under_a_duplicate_key": 42,
+     "max_multiplicity": 2
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 42,
+    "joinable_on_key_and_fused": 4045,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "tirmidhi": {
+    "rows": 4216,
+    "key_type": {
+     "str": 4216
+    },
+    "by_key": {
+     "rows": 4216,
+     "distinct": 4216,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 3603,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "nasai": {
+    "rows": 5702,
+    "key_type": {
+     "str": 5702
+    },
+    "by_key": {
+     "rows": 5702,
+     "distinct": 5700,
+     "duplicate_keys": 1,
+     "rows_under_a_duplicate_key": 3,
+     "max_multiplicity": 3
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 3,
+    "joinable_on_key_and_fused": 4588,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ibnmajah": {
+    "rows": 4312,
+    "key_type": {
+     "str": 4312
+    },
+    "by_key": {
+     "rows": 4312,
+     "distinct": 4308,
+     "duplicate_keys": 4,
+     "rows_under_a_duplicate_key": 8,
+     "max_multiplicity": 2
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 8,
+    "joinable_on_key_and_fused": 3758,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ahmad": {
+    "rows": 26890,
+    "key_type": {
+     "str": 26890
+    },
+    "by_key": {
+     "rows": 26890,
+     "distinct": 26890,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 21999,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "muwatta": {
+    "rows": 1893,
+    "key_type": {
+     "str": 1893
+    },
+    "by_key": {
+     "rows": 1893,
+     "distinct": 1893,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 1403,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "darimi": {
+    "rows": 3565,
+    "key_type": {
+     "str": 3565
+    },
+    "by_key": {
+     "rows": 3565,
+     "distinct": 3565,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 3196,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ibn_khuzayma": {
+    "rows": 4559,
+    "key_type": {
+     "str": 4559
+    },
+    "by_key": {
+     "rows": 4559,
+     "distinct": 4559,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 2455,
+    "ambiguous_on_key_and_fused": 0
+   },
+   "ibn_hibban": {
+    "rows": 7699,
+    "key_type": {
+     "str": 7699
+    },
+    "by_key": {
+     "rows": 7699,
+     "distinct": 7699,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0,
+    "joinable_on_key_and_fused": 6312,
+    "ambiguous_on_key_and_fused": 0
+   }
+  },
+  "eleven_books_clusters_stem6.json members": {
+   "bukhari": {
+    "rows": 743,
+    "key_type": {
+     "str": 743
+    },
+    "by_key": {
+     "rows": 743,
+     "distinct": 742,
+     "duplicate_keys": 1,
+     "rows_under_a_duplicate_key": 2,
+     "max_multiplicity": 2
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 2
+   },
+   "nasai": {
+    "rows": 848,
+    "key_type": {
+     "str": 848
+    },
+    "by_key": {
+     "rows": 848,
+     "distinct": 848,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0
+   },
+   "tirmidhi": {
+    "rows": 239,
+    "key_type": {
+     "str": 239
+    },
+    "by_key": {
+     "rows": 239,
+     "distinct": 239,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0
+   },
+   "ahmad": {
+    "rows": 4317,
+    "key_type": {
+     "str": 4317
+    },
+    "by_key": {
+     "rows": 4317,
+     "distinct": 4317,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 0
+   },
+   "darimi": {
+    "rows": 166,
+    "key_type": {
+     "str": 166
+    },
+    "by_key": {
+     "rows": 166,
+     "distinct": 166,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0
+   },
+   "abudawud": {
+    "rows": 486,
+    "key_type": {
+     "str": 486
+    },
+    "by_key": {
+     "rows": 486,
+     "distinct": 486,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 2
+   },
+   "ibnmajah": {
+    "rows": 605,
+    "key_type": {
+     "str": 605
+    },
+    "by_key": {
+     "rows": 605,
+     "distinct": 604,
+     "duplicate_keys": 1,
+     "rows_under_a_duplicate_key": 2,
+     "max_multiplicity": 2
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 2
+   },
+   "muwatta": {
+    "rows": 85,
+    "key_type": {
+     "str": 85
+    },
+    "by_key": {
+     "rows": 85,
+     "distinct": 85,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0
+   },
+   "ibn_khuzayma": {
+    "rows": 226,
+    "key_type": {
+     "str": 226
+    },
+    "by_key": {
+     "rows": 226,
+     "distinct": 226,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0
+   },
+   "muslim": {
+    "rows": 710,
+    "key_type": {
+     "str": 710
+    },
+    "by_key": {
+     "rows": 710,
+     "distinct": 184,
+     "duplicate_keys": 125,
+     "rows_under_a_duplicate_key": 651,
+     "max_multiplicity": 28
+    },
+    "key_is": "num",
+    "rows_whose_key_is_ambiguous_in_fused": 684
+   },
+   "ibn_hibban": {
+    "rows": 109,
+    "key_type": {
+     "str": 109
+    },
+    "by_key": {
+     "rows": 109,
+     "distinct": 109,
+     "duplicate_keys": 0,
+     "rows_under_a_duplicate_key": 0,
+     "max_multiplicity": 1
+    },
+    "key_is": "seq",
+    "rows_whose_key_is_ambiguous_in_fused": 0
+   }
+  }
+ },
+ "narrators": {
+  "tahdhib_merged_v49ks.jsonl": {
+   "rows": 11047,
+   "note": "uid = row index (used by every chain, edge and Layer-3 row)",
+   "by_entry": {
+    "rows": 11047,
+    "distinct": 7195,
+    "duplicate_keys": 564,
+    "rows_under_a_duplicate_key": 4416,
+    "max_multiplicity": 3278
+   },
+   "empty_entry": 3278,
+   "by_entry_and_header20": {
+    "rows": 11047,
+    "distinct": 10787,
+    "duplicate_keys": 128,
+    "rows_under_a_duplicate_key": 388,
+    "max_multiplicity": 19
+   },
+   "by_entry_and_full_header": {
+    "rows": 11047,
+    "distinct": 11004,
+    "duplicate_keys": 28,
+    "rows_under_a_duplicate_key": 71,
+    "max_multiplicity": 6
+   }
+  },
+  "fit_pass1_ent19_posteriors.json": {
+   "rows": 6529,
+   "key": "entry|header[:20] (a list, never positional)",
+   "by_key": {
+    "rows": 6529,
+    "distinct": 6529,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   },
+   "posteriors_matching_no_row": 0,
+   "posteriors_whose_key_hits_several_rows": 79,
+   "tahdhib_rows_left_ambiguous_after_exact_header": 4,
+   "ambiguous_row_uids": [
+    94,
+    95,
+    525,
+    526
+   ]
+  },
+  "graph_v49g2_edges.jsonl": {
+   "key": "(student, teacher) row indices",
+   "by_pair": {
+    "rows": 88405,
+    "distinct": 88405,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   },
+   "uids_out_of_range": 0
+  },
+  "layer3_edges_ent20h.jsonl": {
+   "key": "(student_uid, teacher_uid) row indices",
+   "by_pair": {
+    "rows": 88697,
+    "distinct": 88697,
+    "duplicate_keys": 0,
+    "rows_under_a_duplicate_key": 0,
+    "max_multiplicity": 1
+   },
+   "uids_out_of_range": 0
+  }
+ }
+}
