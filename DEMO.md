@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A4 narrator network (2026-12-21), `automation/demos/2026-12-22-0000-A4.md`. Each automated run adds a note under
+**Latest demo:** A5 calibration & benchmark view (2026-12-22), `automation/demos/2026-12-22-0300-A5.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -123,10 +123,16 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
    structural effect at the collector's-shaykh position. It is queued as
    audit B4.
 6. **Narrators → search «الزهري»**, then **Text search → «بالنيات»**.
-7. **How to read this** explains every number on screen.
+7. **Calibration** shows two checks. First, how wide the score intervals are
+   per book. Second, whether the engine's memory posterior falls as Ibn Ḥajar's
+   Taqrīb rank falls (held out: never used to fit the model).
+8. **How to read this** explains every number on screen.
 
 ## What's new
 
+- **A5 (2026-12-22):** a «Calibration» page. It shows how wide each book's score
+  intervals are, and how the engine's memory posterior lines up with Ibn
+  Ḥajar's Taqrīb ranks (held out, display only).
 - **A4 (2026-12-21):** every narrator page draws a «Network» of teachers and
   students, coloured by memory posterior and edge provenance. Click a node to
   move to that narrator.

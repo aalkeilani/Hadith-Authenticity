@@ -21,6 +21,7 @@ import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 CANON = ROOT / "data" / "canonical"
 UNITS = ROOT / "data" / "units"
 PROPOSALS = ROOT / "docs" / "proposals" / "bukhari"   # candidate (non-canonical) Bukhari chains
@@ -390,6 +391,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
     con.execute(
         "UPDATE narrators SET n_units = (SELECT COUNT(*) FROM unit_narrators un WHERE un.uid = narrators.uid)"
     )
+    from calibration import summarise   # A5 (display only; Taqrib held out)
+    stats["calibration"] = json.dumps(summarise(con), ensure_ascii=False)
     stats["build_seconds"] = round(time.time() - t0, 1)
     con.executemany("INSERT INTO meta VALUES (?,?)", [(k, str(v)) for k, v in stats.items()])
     con.execute("INSERT INTO meta VALUES ('canonical_stack', ?)", (

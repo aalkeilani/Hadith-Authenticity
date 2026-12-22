@@ -83,6 +83,10 @@ class ExplorerTests(unittest.TestCase):
             self.assertTrue(get("/api/search?q=" + urllib.parse.quote("الزهري"))["results"])
             with urllib.request.urlopen(base + "/") as r:
                 self.assertIn(b"Hadith Explorer", r.read())
+            # A5: calibration summary present; Taqrib shown as a held-out check only
+            cal = json.loads(get("/api/overview")["meta"]["calibration"])
+            self.assertTrue(cal["intervals"])
+            self.assertLess(cal["taqrib"]["spearman_rank_vs_memory"], 0)
             # A3: search ignores harakat, hamza seats and ta marbuta on both sides
             hits = get("/api/text_search?q=" + urllib.parse.quote("إنما الأعمال بالنيات") + "&book=bukhari")["results"]
             self.assertTrue(any(r["num"] == "١" for r in hits))

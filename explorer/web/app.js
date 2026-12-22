@@ -148,6 +148,29 @@ function chainHtml(chain, bn, raw) {
       <div class="meta">${isBn ? "<b style='color:var(--low)'>weakest link</b><br>" : ""}memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>${n.death ? "d. " + esc(n.death) + " AH " : ""}${badges(n)}</div></a>`;
   }).join('<span class="arrow">←</span>')}</div>`;
 }
+// A5: calibration & benchmark view (display only; the Taqrib grade is held out)
+function calibrationHtml(cal) {
+  if (!cal) return '<p class="muted">Rebuild the index to see this page (explorer/build_index.py).</p>';
+  const iv = cal.intervals.slice().sort((a, b) => b.width_p50 - a.width_p50);
+  const mx = Math.max(...iv.map((r) => r.width_p90 || 0), 0.01);
+  const bar = (r) => `<span class="ivbar"><i style="left:${100 * r.width_p10 / mx}%;width:${100 * (r.width_p90 - r.width_p10) / mx}%"></i><b style="left:${100 * r.width_p50 / mx}%"></b></span>`;
+  const t = cal.taqrib, W = 520, x = (m) => 20 + ((Math.max(-3, Math.min(3, m)) + 3) / 6) * (W - 40);
+  const box = (r) => r.p50 == null ? "" : `<svg viewBox="0 0 ${W} 22" width="${W}" style="max-width:100%"><line x1="${x(r.p10)}" x2="${x(r.p90)}" y1="11" y2="11" stroke="currentColor" opacity=".45"/>
+    <rect x="${x(r.p25)}" y="4" width="${Math.max(1, x(r.p75) - x(r.p25))}" height="14" fill="var(--accent, #2f7d4f)" opacity=".35"/><line x1="${x(r.p50)}" x2="${x(r.p50)}" y1="2" y2="20" stroke="currentColor" stroke-width="2"/>
+    <line x1="${x(0)}" x2="${x(0)}" y1="0" y2="22" stroke="currentColor" opacity=".2" stroke-dasharray="2 2"/></svg>`;
+  return `<h2>Calibration &amp; benchmark</h2>
+  <h3>How wide are the score intervals? (Item G)</h3>
+  <p class="muted">For a stratified sample of units, the engine re-scored each chain 200 times, drawing every narrator's parameters from their posteriors. The 90% band (S_05 to S_95) shows how much the score depends on uncertain narrator evidence. Wide bands mean thin or conflicting biographies.</p>
+  <div class="tblwrap"><table><tr><th>Book</th><th>units</th><th>median width</th><th>p10 – p90 (dot = median)</th><th>median |S_50 − score|</th></tr>
+  ${iv.map((r) => `<tr><td>${esc(bookName(r.book))}</td><td>${r.n}</td><td>${num(r.width_p50, 3)}</td><td>${bar(r)} <span class="muted">${num(r.width_p10, 3)} – ${num(r.width_p90, 3)}</span></td><td>${num(r.median_abs_s50_minus_fused, 3)}</td></tr>`).join("")}</table></div>
+  <h3>Memory posterior vs Ibn Ḥajar's Taqrīb grade <span class="badge" title="Held-out benchmark: never used to fit the model">held out</span></h3>
+  <p class="muted">The Taqrīb grade was <b>never used to fit the model</b>, so it is an independent check. Each row groups narrators by Ibn Ḥajar's rank and shows the spread of the engine's memory (ḍabṭ) posterior: whiskers p10–p90, box p25–p75, line = median, dashed line = 0 on the latent scale (−3…+3). If the engine agrees with Ibn Ḥajar, the boxes move left down the table.</p>
+  <div class="tblwrap"><table><tr><th>Taqrīb rank</th><th>graded</th><th>with posterior</th><th>median</th><th>memory posterior (−3 … +3)</th></tr>
+  ${t.ranks.map((r) => `<tr><td dir="rtl" class="ar">${r.rank}. ${esc(r.label)}</td><td>${r.n_graded}</td><td>${r.n_posterior}</td><td>${num(r.p50)}</td><td>${box(r)}</td></tr>`).join("")}</table></div>
+  <p>Spearman correlation between rank (2 = strongest … 12 = weakest) and memory posterior: <b>${num(t.spearman_rank_vs_memory, 3)}</b> over ${t.pairs.toLocaleString()} narrators. Negative means agreement.</p>
+  <p class="muted">This is every graded narrator with a posterior, not the frozen benchmark cohort (results/frozen_cohort_keys.json) behind the project's 0.708 headline. The two numbers are not comparable (re-measuring the headline is task C4). ${t.unranked} of ${t.graded.toLocaleString()} grade phrases fit no rank and are left out. Companions (rank 1) are shown but not in the correlation. These are narrator grades, not hadith grades: no ṣaḥīḥ/ḍaʿīf label is implied.</p>`;
+}
+
 // A4: narrator ego-network (teachers right, students left), plain SVG, no libraries.
 // Labels use direction="rtl", under which text-anchor "end" is the left edge.
 // Node fill = memory posterior (latent scale −3…+3; grey = no posterior). Edge colour = graph provenance.
@@ -429,6 +452,7 @@ function route() {
   if (h === "weak") return viewWeak("");
   if (h === "text") return viewText();
   if (h === "about") return viewAbout();
+  if (h === "calibration") { let cal = null; try { cal = JSON.parse(D.meta.calibration); } catch (e) { cal = null; } $app.innerHTML = calibrationHtml(cal); return; }
   return viewOverview();
 }
 
