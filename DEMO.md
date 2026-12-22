@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B2 matn-bleed audit of the Six Books (2026-12-22), `automation/demos/2026-12-22-1800-B2.md`. Each automated run adds a note under
+**Latest demo:** B3 non-narrator rows audit (2026-12-22), `automation/demos/2026-12-22-2100-B3.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -132,6 +132,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B3 (2026-12-22):** 947 rows of the narrator table are not narrators (alias
+  lists, cross-references, front matter), and 915 units bind to one. See
+  `docs/proposals/front_matter_rows_audit.md`.
 - **B2 (2026-12-22):** 18% of the Six Books' unit texts hold text that is not
   theirs, or lack text that is, because the source pages are out of order.
   A page re-cut fixes it. See `docs/proposals/matn_bleed_audit.md`.
