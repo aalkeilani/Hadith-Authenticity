@@ -44,23 +44,66 @@ def has_bullet(text):
     return text.count("• [") > len(EXAMPLE_RE.findall(text))
 
 
+ISNAD_WORDS = re.compile(r"حدثنا|حدثني|اخبرنا|اخبرني|انبانا|سمعت")
+UNIT_MARK = re.compile(r"(?m)^\s*[٠-٩\d]+\s*-\s+\(?[٠-٩\d]*\)?\s*و?(?:حدثنا|حدثني|اخبرنا|اخبرني|انبانا)|•\s*\[")
+_COMBINING = re.compile("[\u064B-\u0652\u0670\u0640]")
+
+
+def hadith_likeness(text):
+    """How much a page chunk reads like hadith text: unit markers count most,
+    then transmission formulas per 1,000 characters."""
+    t = _COMBINING.sub("", text)
+    t = t.replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
+    return 5 * len(UNIT_MARK.findall(t)) + 1000 * len(ISNAD_WORDS.findall(t)) / max(len(t), 200)
+
+
+def has_unit(text):
+    t = _COMBINING.sub("", text).replace("أ", "ا").replace("إ", "ا").replace("آ", "ا")
+    return bool(UNIT_MARK.search(t))
+
+
 def recut(txt):
-    """-> (new text, stats). Per volume: gather every page wherever the export
-    put it, sort by page number, and drop pages numbered below the volume's
-    first hadith page (title pages, the editor's muqaddima)."""
+    """-> (new text, stats). Per volume:
+      1. merge back-to-back repeats of one page marker (one page, several chunks);
+      2. where a page number recurs non-adjacently, two page streams share the
+         numbering (an editor's introduction paginated from 1 beside the hadith
+         pages): keep the chunk that reads most like hadith, plus any other
+         chunk that starts a hadith unit; drop the rest;
+      3. sort the pages by number;
+      4. drop pages numbered below the first page carrying a hadith bullet
+         «• [n]» (Bukhari's front matter; other books have no bullets).
+    """
     pages = split_pages(txt)
-    vols = {}
+    vols, last = {}, None
     for juz, page, text in pages:
         if juz is None or page is None:
-            continue                       # file header; text right after a volume marker is blank
-        vols.setdefault(juz, {})[page] = text
+            last = None                    # file header; text right after a volume marker is blank
+            continue
+        chunks = vols.setdefault(juz, {}).setdefault(page, [])
+        if last == (juz, page) and chunks:
+            chunks[-1] += "\n" + text      # same page emitted again at once: one page
+        else:
+            chunks.append(text)
+        last = (juz, page)
     parts, stats = [], {}
     for juz in sorted(vols):
-        pg = vols[juz]
+        dropped_dup = 0
+        pg = {}
+        for p, chunks in vols[juz].items():
+            if len(chunks) > 1:
+                best = max(range(len(chunks)), key=lambda i: hadith_likeness(chunks[i]))
+                # never drop a chunk that itself starts a hadith unit (Muslim's
+                # repeated page numbers are real hadith pages): keep those too
+                keep = [c for i, c in enumerate(chunks) if i == best or has_unit(c)]
+                dropped_dup += len(chunks) - len(keep)
+                pg[p] = "\n".join(keep)
+            else:
+                pg[p] = chunks[0]
         floor = min((p for p, t in pg.items() if has_bullet(t)), default=0)
         kept = sorted(p for p in pg if p >= floor)
         order = [p for juz2, p, _ in pages if juz2 == juz and p is not None and p >= floor]
         stats[juz] = {"pages": len(pg), "dropped_front": len(pg) - len(kept), "floor": floor,
+                      "dropped_second_stream_chunks": dropped_dup,
                       "out_of_order": sum(1 for a, b in zip(order, order[1:]) if b < a)}
         parts.append(f"\n########## الجزء {juz} ##########\n")
         for p in kept:

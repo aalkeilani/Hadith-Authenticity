@@ -1,0 +1,368 @@
+{
+ "bukhari": {
+  "units_emitted_order": 7320,
+  "units_after_recut": 7318,
+  "same_number_sequence": false,
+  "units_only_in_emitted_order": 2,
+  "units_only_after_recut": 0,
+  "units_compared": 7318,
+  "units_changed_by_page_order": 904,
+  "changed_pct": 12.4,
+  "longer_after_recut": 350,
+  "shorter_after_recut": 554,
+  "front_matter_units_emitted_order": 8,
+  "front_matter_units_after_recut": 0,
+  "trailing_heading_units_emitted_order": 2457,
+  "trailing_heading_units_after_recut": 2457,
+  "pages_out_of_order": 73,
+  "front_pages_dropped": 153,
+  "second_stream_chunks_dropped": 0,
+  "largest_changes": [
+   {
+    "num": "2747",
+    "occurrence": 0,
+    "old_len": 2063,
+    "new_len": 9931,
+    "old_tail": "تهم انهم لم يقروا انه نبي الله ولم يقروا بـ بسم الله الرحمن الرحيم وحالوا بينهم وبين البيت",
+    "new_tail": "تهم انهم لم يقروا انه نبي الله ولم يقروا بـ بسم الله الرحمن الرحيم وحالوا بينهم وبين البيت"
+   },
+   {
+    "num": "4128",
+    "occurrence": 0,
+    "old_len": 606,
+    "new_len": 8120,
+    "old_tail": "بين ازواجه فايهن خرج سهمها خرج بها رسول الله صلي الله عليه وسلم معه قالت عايشه فاقرع بيننا",
+    "new_tail": " ليقول سبحان الله فوالذي نفسي بيده ما كشفت من كنف انثي قط قالت ثم قتل بعد ذلك في سبيل الله"
+   },
+   {
+    "num": "4731",
+    "occurrence": 0,
+    "old_len": 701,
+    "new_len": 7716,
+    "old_tail": " والاخره لمسكم فيما افضتم فيه عذاب عظيم وقال مجاهد تلقونه يرويه بعضكم عن بعض تفيضون تقولون",
+    "new_tail": " والاخره لمسكم فيما افضتم فيه عذاب عظيم وقال مجاهد تلقونه يرويه بعضكم عن بعض تفيضون تقولون"
+   },
+   {
+    "num": "4400",
+    "occurrence": 0,
+    "old_len": 1470,
+    "new_len": 8303,
+    "old_tail": " القيد قال ابو عبد الله لا تكون الاغلال الا في الاعناق نزول النبي صلي الله عليه وسلم الحجر",
+    "new_tail": "فه ايانا وارجاوه امرنا عمن حلف له واعتذر اليه فقبل منه نزول النبي صلي الله عليه وسلم الحجر"
+   },
+   {
+    "num": "2678",
+    "occurrence": 0,
+    "old_len": 1294,
+    "new_len": 6807,
+    "old_tail": " عليه وسلم فيعطيك سلبه ابوسا كانه يتهمني قال عريفي انه رجل صالح قال كذاك اذهب وعلينا نفقته",
+    "new_tail": "اني عمر قال عسي الغوير ابوسا كانه يتهمني قال عريفي انه رجل صالح قال كذاك اذهب وعلينا نفقته"
+   }
+  ]
+ },
+ "muslim": {
+  "units_emitted_order": 5752,
+  "units_after_recut": 5751,
+  "same_number_sequence": false,
+  "units_only_in_emitted_order": 1,
+  "units_only_after_recut": 0,
+  "units_compared": 5751,
+  "units_changed_by_page_order": 2620,
+  "changed_pct": 45.6,
+  "longer_after_recut": 1278,
+  "shorter_after_recut": 1340,
+  "front_matter_units_emitted_order": 0,
+  "front_matter_units_after_recut": 0,
+  "trailing_heading_units_emitted_order": 1332,
+  "trailing_heading_units_after_recut": 1311,
+  "pages_out_of_order": 183,
+  "front_pages_dropped": 0,
+  "second_stream_chunks_dropped": 386,
+  "largest_changes": [
+   {
+    "num": "7",
+    "occurrence": 0,
+    "old_len": 1711,
+    "new_len": 18242,
+    "old_tail": "عاف المجهوله وقذفهم بها الي العوام الذين لا يعرفون عيوبها خف علي قلوبنا اجابتك الي ما سالت",
+    "new_tail": "يا ثم قال لي يا عمر اتدري من السايل قلت الله ورسوله اعلم قال فانه جبريل اتاكم يعلمكم دينكم"
+   },
+   {
+    "num": "53",
+    "occurrence": 27,
+    "old_len": 263,
+    "new_len": 9233,
+    "old_tail": "ان طالت بك مده ان تري قوما في ايديهم مثل اذناب البقر يغدون في غضب الله ويروحون في سخط الله",
+    "new_tail": " خلفنا تخلفنا عن الغزو وانما هو تخليفه ايانا وارجاوه امرنا عمن حلف له واعتذر اليه فقبل منه"
+   },
+   {
+    "num": "53",
+    "occurrence": 25,
+    "old_len": 9233,
+    "new_len": 343,
+    "old_tail": " خلفنا تخلفنا عن الغزو وانما هو تخليفه ايانا وارجاوه امرنا عمن حلف له واعتذر اليه فقبل منه",
+    "new_tail": "مي لا بارك الله فيها فقال لا تسبي الحمي فانها تذهب خطايا بني ادم كما يذهب الكير خبث الحديد"
+   },
+   {
+    "num": "56",
+    "occurrence": 26,
+    "old_len": 337,
+    "new_len": 7960,
+    "old_tail": "كافر فيطعم بحسنات ما عمل بها لله في الدنيا حتي اذا افضي الي الاخره لم يكن له حسنه يجزي بها",
+    "new_tail": "يمن هلك قال الزهري فهذا ما انتهي الينا من امر هولاء الرهط وقال في حديث يونس احتملته الحميه"
+   },
+   {
+    "num": "1",
+    "occurrence": 0,
+    "old_len": 1865,
+    "new_len": 9319,
+    "old_tail": " شهر ربيع الاول عام هـ الموافق من شهر نوفمبر عام م خادم الكتاب والسنه محمد فواد عبد الباقي",
+    "new_tail": " عن حبيب عن ميمون بن ابي شبيب عن المغيره بن شعبه قالا قال رسول الله صلي الله عليه وسلم ذلك"
+   }
+  ]
+ },
+ "abudawud": {
+  "units_emitted_order": 5206,
+  "units_after_recut": 5206,
+  "same_number_sequence": false,
+  "units_only_in_emitted_order": 0,
+  "units_only_after_recut": 0,
+  "units_compared": 5206,
+  "units_changed_by_page_order": 903,
+  "changed_pct": 17.3,
+  "longer_after_recut": 394,
+  "shorter_after_recut": 509,
+  "front_matter_units_emitted_order": 0,
+  "front_matter_units_after_recut": 0,
+  "trailing_heading_units_emitted_order": 1829,
+  "trailing_heading_units_after_recut": 1828,
+  "pages_out_of_order": 331,
+  "front_pages_dropped": 0,
+  "second_stream_chunks_dropped": 129,
+  "largest_changes": [
+   {
+    "num": "1905",
+    "occurrence": 0,
+    "old_len": 1134,
+    "new_len": 7027,
+    "old_tail": "م كيف اصنع فقال اغتسلي واستذفري بثوب واحرمي فصلي رسول الله صلي الله عليه وسلم في المسجد ثم",
+    "new_tail": "ل انزعوا بني عبد المطلب فلولا ان يغلبكم الناس علي سقايتكم لنزعت معكم فناولوه دلوا فشرب منه"
+   },
+   {
+    "num": "115",
+    "occurrence": 0,
+    "old_len": 3748,
+    "new_len": 270,
+    "old_tail": "جهه ثلاثا وغسل ذراعيه ثلاثا ومسح براسه واحده ثم قال هكذا توضا رسول الله صلي الله عليه وسلم",
+    "new_tail": "جهه ثلاثا وغسل ذراعيه ثلاثا ومسح براسه واحده ثم قال هكذا توضا رسول الله صلي الله عليه وسلم"
+   },
+   {
+    "num": "106",
+    "occurrence": 0,
+    "old_len": 3566,
+    "new_len": 536,
+    "old_tail": "هذا ثم قال من توضا مثل وضويي هذا ثم صلي ركعتين لا يحدث فيهما نفسه غفر الله ما تقدم من ذنبه",
+    "new_tail": "هذا ثم قال من توضا مثل وضويي هذا ثم صلي ركعتين لا يحدث فيهما نفسه غفر الله ما تقدم من ذنبه"
+   },
+   {
+    "num": "11",
+    "occurrence": 0,
+    "old_len": 3065,
+    "new_len": 342,
+    "old_tail": "لي انما نهي عن ذلك في الفضاء فاذا كان بينك وبين القبله شيء يسترك فلا باس باب الرخصه في ذلك",
+    "new_tail": "لي انما نهي عن ذلك في الفضاء فاذا كان بينك وبين القبله شيء يسترك فلا باس باب الرخصه في ذلك"
+   },
+   {
+    "num": "88",
+    "occurrence": 0,
+    "old_len": 3126,
+    "new_len": 534,
+    "old_tail": "عروه عن ابيه عن رجل حدثه عن عبد الله بن ارقم والاكثر الذين رووه عن هشام قالوا كما قال زهير",
+    "new_tail": "عروه عن ابيه عن رجل حدثه عن عبد الله بن ارقم والاكثر الذين رووه عن هشام قالوا كما قال زهير"
+   }
+  ]
+ },
+ "tirmidhi": {
+  "units_emitted_order": 4249,
+  "units_after_recut": 4249,
+  "same_number_sequence": true,
+  "units_only_in_emitted_order": 0,
+  "units_only_after_recut": 0,
+  "units_compared": 4249,
+  "units_changed_by_page_order": 736,
+  "changed_pct": 17.3,
+  "longer_after_recut": 274,
+  "shorter_after_recut": 462,
+  "front_matter_units_emitted_order": 0,
+  "front_matter_units_after_recut": 0,
+  "trailing_heading_units_emitted_order": 2121,
+  "trailing_heading_units_after_recut": 2122,
+  "pages_out_of_order": 418,
+  "front_pages_dropped": 0,
+  "second_stream_chunks_dropped": 192,
+  "largest_changes": [
+   {
+    "num": "17",
+    "occurrence": 0,
+    "old_len": 1636,
+    "new_len": 5805,
+    "old_tail": " من قسم الحسان هذا صحيح تاره وهذا ضعيف تاره بحسب ما يظهر له من ذلك باب كراهيه ما يستنجي به",
+    "new_tail": "مره قال سالت ابا عبيده بن عبد الله هل تذكر من عبد الله شييا قال لا باب كراهيه ما يستنجي به"
+   },
+   {
+    "num": "3454",
+    "occurrence": 0,
+    "old_len": 571,
+    "new_len": 4270,
+    "old_tail": "ه بن وقاص الليثي وعبيد الله بن عبد الله عن عايشه هذا الحديث اطول من حديث هشام بن عروه واتم",
+    "new_tail": "ه بن وقاص الليثي وعبيد الله بن عبد الله عن عايشه هذا الحديث اطول من حديث هشام بن عروه واتم"
+   },
+   {
+    "num": "3606",
+    "occurrence": 0,
+    "old_len": 507,
+    "new_len": 3764,
+    "old_tail": " تتوبا الي الله فقد هذا حديث حسن صحيح غريب قد روي من غير وجه عن ابن عباس ومن سوره ن والقلم",
+    "new_tail": "ا ولم يبعثني متعنتا هذا حديث حسن صحيح غريب قد روي من غير وجه عن ابن عباس ومن سوره ن والقلم"
+   },
+   {
+    "num": "11",
+    "occurrence": 0,
+    "old_len": 3232,
+    "new_len": 305,
+    "old_tail": " عليه وسلم علي حاجته مستقبل الشام مستدبر الكعبه هذا حديث حسن صحيح باب النهي عن البول قايما",
+    "new_tail": " عليه وسلم علي حاجته مستقبل الشام مستدبر الكعبه هذا حديث حسن صحيح باب النهي عن البول قايما"
+   },
+   {
+    "num": "2390",
+    "occurrence": 0,
+    "old_len": 571,
+    "new_len": 3296,
+    "old_tail": "ديث غريب حسن صحيح لا نعرفه الا من حديث عبد الرحمن بن يزيد بن جابر باب ما جاء في صفه الدجال",
+    "new_tail": "ديث غريب حسن صحيح لا نعرفه الا من حديث عبد الرحمن بن يزيد بن جابر باب ما جاء في صفه الدجال"
+   }
+  ]
+ },
+ "nasai": {
+  "units_emitted_order": 5718,
+  "units_after_recut": 5718,
+  "same_number_sequence": true,
+  "units_only_in_emitted_order": 0,
+  "units_only_after_recut": 0,
+  "units_compared": 5718,
+  "units_changed_by_page_order": 463,
+  "changed_pct": 8.1,
+  "longer_after_recut": 188,
+  "shorter_after_recut": 275,
+  "front_matter_units_emitted_order": 1,
+  "front_matter_units_after_recut": 0,
+  "trailing_heading_units_emitted_order": 2252,
+  "trailing_heading_units_after_recut": 2252,
+  "pages_out_of_order": 141,
+  "front_pages_dropped": 0,
+  "second_stream_chunks_dropped": 107,
+  "largest_changes": [
+   {
+    "num": "66",
+    "occurrence": 0,
+    "old_len": 4657,
+    "new_len": 350,
+    "old_tail": " لا اعلم احدا تابع علي بن مسهر علي قوله فليرقه باب تعفير الاناء الذي ولغ فيه الكلب بالتراب",
+    "new_tail": " لا اعلم احدا تابع علي بن مسهر علي قوله فليرقه باب تعفير الاناء الذي ولغ فيه الكلب بالتراب"
+   },
+   {
+    "num": "3938",
+    "occurrence": 0,
+    "old_len": 189,
+    "new_len": 4260,
+    "old_tail": "كاتب احدهما قال جايز اذا كانا متفاوضين يقضي احدهما عن الاخر كتاب عشره النساء باب حب النساء",
+    "new_tail": "لا سبيل لي ولا لاحد عليك الا الولاء فانه لي ولعصبتي من بعدي كتاب عشره النساء باب حب النساء"
+   },
+   {
+    "num": "50",
+    "occurrence": 0,
+    "old_len": 4038,
+    "new_len": 217,
+    "old_tail": "الله عليه وسلم في عن ابي هريره ان النبي صلي الله عليه وسلم توضا فلما استنجي دلك يده بالارض",
+    "new_tail": "رعه الجزء المقدمه عن ابي هريره ان النبي صلي الله عليه وسلم توضا فلما استنجي دلك يده بالارض"
+   },
+   {
+    "num": "55",
+    "occurrence": 0,
+    "old_len": 4002,
+    "new_len": 256,
+    "old_tail": "بالصواب الناس فقال رسول الله صلي الله عليه وسلم اتركوه فتركوه حتي بال ثم امر بدلو فصب عليه",
+    "new_tail": "المقدمه الناس فقال رسول الله صلي الله عليه وسلم اتركوه فتركوه حتي بال ثم امر بدلو فصب عليه"
+   },
+   {
+    "num": "28",
+    "occurrence": 0,
+    "old_len": 3705,
+    "new_len": 284,
+    "old_tail": "فظ ابن حجر قال سليمان في حديثه ومسح علي خفيه ولم يذكر منصور المسح باب البول في البيت جالسا",
+    "new_tail": "زء المقدمه قال سليمان في حديثه ومسح علي خفيه ولم يذكر منصور المسح باب البول في البيت جالسا"
+   }
+  ]
+ },
+ "ibnmajah": {
+  "units_emitted_order": 4324,
+  "units_after_recut": 4324,
+  "same_number_sequence": false,
+  "units_only_in_emitted_order": 0,
+  "units_only_after_recut": 0,
+  "units_compared": 4324,
+  "units_changed_by_page_order": 275,
+  "changed_pct": 6.4,
+  "longer_after_recut": 111,
+  "shorter_after_recut": 164,
+  "front_matter_units_emitted_order": 0,
+  "front_matter_units_after_recut": 0,
+  "trailing_heading_units_emitted_order": 1504,
+  "trailing_heading_units_after_recut": 1504,
+  "pages_out_of_order": 97,
+  "front_pages_dropped": 0,
+  "second_stream_chunks_dropped": 56,
+  "largest_changes": [
+   {
+    "num": "3074",
+    "occurrence": 0,
+    "old_len": 535,
+    "new_len": 6165,
+    "old_tail": "ي المشجب فصلي بنا فقلت اخبرنا عن حجه رسول الله صلي الله عليه وسلم فقال بيده فعقد تسعا وقال",
+    "new_tail": "ال انزعوا بني عبد المطلب لولا ان يغلبكم الناس علي سقايتكم لنزعت معكم فناولوه دلوا فشرب منه"
+   },
+   {
+    "num": "4077",
+    "occurrence": 0,
+    "old_len": 817,
+    "new_len": 5031,
+    "old_tail": "ت عبد الرحمن المحاربي يقول ينبغي ان يدفع هذا الحديث الي المودب حتي يعلمه الصبيان في الكتاب",
+    "new_tail": "ت عبد الرحمن المحاربي يقول ينبغي ان يدفع هذا الحديث الي المودب حتي يعلمه الصبيان في الكتاب"
+   },
+   {
+    "num": "2174",
+    "occurrence": 0,
+    "old_len": 3910,
+    "new_len": 176,
+    "old_tail": "الله وان لكم عليهن ان لا يوطين فرشكم احدا تكرهونه فان فعلن ذلك باب النهي ان يبيع حاضر لباد",
+    "new_tail": "ن سعيد عن ابي هريره عن النبي صلي الله عليه وسلم قال لا تناجشوا باب النهي ان يبيع حاضر لباد"
+   },
+   {
+    "num": "33",
+    "occurrence": 0,
+    "old_len": 2678,
+    "new_len": 191,
+    "old_tail": " ابي عن جابر قال قال رسول الله صلي الله عليه وسلم من كذب علي متعمدا فليتبوا مقعده من النار",
+    "new_tail": "قدمه عن جابر قال قال رسول الله صلي الله عليه وسلم من كذب علي متعمدا فليتبوا مقعده من النار"
+   },
+   {
+    "num": "2834",
+    "occurrence": 0,
+    "old_len": 2520,
+    "new_len": 170,
+    "old_tail": "ون الفرس بالدريهمات قالوا يا رسول الله وما يرخص الفرس قال لا تركب لحرب باب المبارزه والسلب",
+    "new_tail": " ميمون عن عكرمه عن ابن عباس ان النبي صلي الله عليه وسلم قال الحرب خدعه باب المبارزه والسلب"
+   }
+  ]
+ }
+}

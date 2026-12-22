@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B1 key-uniqueness audit (2026-12-22), `automation/demos/2026-12-22-1500-B1.md`. Each automated run adds a note under
+**Latest demo:** B2 matn-bleed audit of the Six Books (2026-12-22), `automation/demos/2026-12-22-1800-B2.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -132,6 +132,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B2 (2026-12-22):** 18% of the Six Books' unit texts hold text that is not
+  theirs, or lack text that is, because the source pages are out of order.
+  A page re-cut fixes it. See `docs/proposals/matn_bleed_audit.md`.
 - **B1 (2026-12-22):** a report on unit and narrator keys. Printed numbers
   repeat in 7 of the 11 books, so the report recommends (book, position) as
   the unit key. See `docs/proposals/key_uniqueness_audit.md`.
