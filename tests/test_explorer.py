@@ -116,5 +116,19 @@ class ExplorerTests(unittest.TestCase):
             srv.shutdown()
 
 
+class TestLauncher(unittest.TestCase):
+    def test_launchers_present(self):
+        # A7: both launchers ship; the shell one parses and prints its help
+        import shutil
+        import subprocess
+        sh, ps = ROOT / "run_demo.sh", ROOT / "run_demo.ps1"
+        self.assertTrue(sh.exists() and ps.exists())
+        self.assertIn("-Rebuild", ps.read_text(encoding="utf-8"))
+        if shutil.which("bash"):
+            r = subprocess.run(["bash", str(sh), "--help"], capture_output=True, text=True)
+            self.assertEqual(r.returncode, 0)
+            self.assertIn("--rebuild", r.stdout)
+
+
 if __name__ == "__main__":
     unittest.main()

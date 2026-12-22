@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A6 evidence card export (2026-12-22), `automation/demos/2026-12-22-0600-A6.md`. Each automated run adds a note under
+**Latest demo:** A7 one-command launch (2026-12-22), `automation/demos/2026-12-22-0900-A7.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -45,24 +45,27 @@ links, for example `#hadith-muslim-2`, `#narrator-3188` and `#weak`.
 You need Python 3.11 or newer. You need no other packages: the app is
 stdlib only.
 
-**Option 1 — you already have the repo.** Run these commands:
+**One command.** From the repo folder:
 
 ```bash
-git fetch origin claude/eloquent-fermi-z300ek
+./run_demo.sh
 ```
 
-```bash
-git checkout claude/eloquent-fermi-z300ek
+On Windows (PowerShell):
+
+```powershell
+.\run_demo.ps1
 ```
 
-```bash
-python3 explorer/serve.py
-```
+The launcher checks for Python 3.9 or newer, adds any missing folders to a
+sparse checkout, builds the index when it is missing or out of date (about
+10 seconds), starts the server on port 8765 (or the next free port) and opens
+the browser. Options: `--rebuild`, `--port N`, `--no-browser`, `--check`
+(PowerShell: `-Rebuild`, `-Port N`, `-NoBrowser`, `-Check`).
 
-On Windows, use `py explorer\serve.py` for the last step.
-
-**Option 2 — a light checkout (about 300 MB instead of 3 GB).** Run these
-commands:
+**No copy of the repo yet? Take a light checkout.** It downloads about 36 MB
+and uses about 470 MB on disk (320 MB of files plus the 150 MB index built
+locally), instead of 3 GB:
 
 ```bash
 git clone --filter=blob:none --sparse -b claude/eloquent-fermi-z300ek https://github.com/aalkeilani/Hadith-Authenticity.git hadith-demo
@@ -73,18 +76,17 @@ cd hadith-demo
 ```
 
 ```bash
-git sparse-checkout set explorer tests automation docs data/canonical data/units
+./run_demo.sh
 ```
 
-```bash
-python3 explorer/serve.py
-```
+**Already have the repo?** Run `git fetch origin claude/eloquent-fermi-z300ek`,
+then `git checkout claude/eloquent-fermi-z300ek`, then `./run_demo.sh`.
 
-The first start builds `explorer/explorer.db`, which takes about 5
-seconds. Then open **http://127.0.0.1:8765**. To pick up a newer demo, run
-`git pull`, then `python3 explorer/serve.py --rebuild`.
+**Without the launcher:** `python3 explorer/serve.py` (Windows:
+`py explorer\serve.py`), then open **http://127.0.0.1:8765**. To pick up a
+newer demo, run `git pull`, then `./run_demo.sh --rebuild`.
 
-To check that everything works, run `python3 -m unittest discover -s tests`.
+To check that everything works, run `./run_demo.sh --check`.
 
 ## Walkthrough (about 10 minutes)
 
@@ -130,6 +132,8 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **A7 (2026-12-22):** `./run_demo.sh` (or `.\run_demo.ps1` on Windows) starts
+  the demo in one command. A light checkout downloads about 36 MB.
 - **A6 (2026-12-22):** every hadith page has an «Evidence card» bar: copy a
   permanent link, or download the full evidence as JSON or Markdown (score,
   interval, chains, each narrator's critics' words).
