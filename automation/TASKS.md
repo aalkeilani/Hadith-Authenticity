@@ -56,7 +56,7 @@ explorer needs.
 
 ## Track B — Data-integrity audits (proposal reports → docs/proposals/)
 
-- [ ] B1 Key-uniqueness audit (findings F-1…F-4): counts per book and per artifact, the recommended unique key (book, position) and a migration note for Pax. — open
+- [~] B1 Key-uniqueness audit (findings F-1…F-4): counts per book and per artifact, the recommended unique key (book, position) and a migration note for Pax. — in-progress 2026-12-22T14:27Z
 - [ ] B2 Matn-bleed audit (F-5): find units whose matn includes editor front-matter or runs past the next unit; counts per book, examples, repro script in tools/. — open
 - [ ] B3 Front-matter rows (F-6): list non-narrator rows in tahdhib_merged_v49ks; count chain bindings to them in all fused files. — open
 - [ ] B4 Bottleneck position study (F-7): distribution of bottleneck chain position; position-0 rate vs posterior; is it structural? Report only, no rescoring. — open
