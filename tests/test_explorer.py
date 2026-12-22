@@ -116,6 +116,20 @@ class ExplorerTests(unittest.TestCase):
             srv.shutdown()
 
 
+class TestArabicUi(unittest.TestCase):
+    def test_toggle_shipped_in_both_builds(self):
+        # A8: the language toggle and the same translation table ship in both builds
+        tables = []
+        for build in ("static", "web"):
+            html = (ROOT / "explorer" / build / "index.html").read_text(encoding="utf-8")
+            js = (ROOT / "explorer" / build / "app.js").read_text(encoding="utf-8")
+            self.assertIn('id="lang"', html)
+            self.assertIn("function translateDom", js)
+            a, b = js.index("const AR_UI = {"), js.index("let UI_LANG")
+            tables.append(js[a:b])
+        self.assertEqual(tables[0], tables[1])
+
+
 class TestLauncher(unittest.TestCase):
     def test_launchers_present(self):
         # A7: both launchers ship; the shell one parses and prints its help

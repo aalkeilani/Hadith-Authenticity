@@ -82,3 +82,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .tblwrap { overflow-x: auto; max-width: 100%; }
 .cardbar { margin: .4rem 0; font-size: .85rem; gap: .4rem; }
 .cardbar button { padding: .15rem .6rem; }
+#lang { margin-inline-start: auto; padding: .2rem .7rem; font-size: .85rem; }
+html[dir=rtl] .scorebar, html[dir=rtl] .hist, html[dir=rtl] .hist-axis, html[dir=rtl] .ivbar, html[dir=rtl] .mini,
+html[dir=rtl] .prog, html[dir=rtl] .ego svg, html[dir=rtl] .hops svg { direction: ltr; }
+html[dir=rtl] body { font-family: "Amiri", "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif; }
+html[dir=rtl] .node .meta { direction: rtl; text-align: right; }
+html[dir=rtl] th, html[dir=rtl] td { text-align: right; }

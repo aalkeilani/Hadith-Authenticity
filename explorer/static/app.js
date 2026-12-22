@@ -415,3 +415,123 @@ route();
 fetch("/api/overview").then((r) => r.json()).then((o) => {
   document.getElementById("foot").textContent = `Index built from data/canonical in ${o.meta.build_seconds}s · read-only presentation layer`;
 });
+
+// A8: Arabic UI toggle. A translation layer over the rendered page: exact
+// labels (AR_UI) and a few patterns for sentences with numbers (AR_RX). Text
+// that is already Arabic data (.ar, [dir=rtl]) is never touched. Anything not
+// listed stays in English. The choice is remembered per browser.
+const AR_UI = {
+  "Overview": "نظرة عامة", "Look up a hadith": "ابحث عن حديث", "Narrators": "الرواة",
+  "Weakest links": "أضعف الحلقات", "Text search": "بحث في المتون", "Calibration": "المعايرة", "How to read this": "كيف تقرأ هذا",
+  "Research instrument, not a ruling. Each score is the engine's estimate that the chain transmitted the report faithfully, under the stated model. It is": "أداة بحثية وليست حكمًا. كل درجة هي تقدير المحرّك لاحتمال أن السند نقل الخبر بأمانة وفق النموذج المعلن. وهي",
+  "not": "ليست", "a ṣaḥīḥ/ḍaʿīf grade.": "حكمًا بالصحة أو الضعف.",
+  "Eleven books, one probabilistic lens": "أحد عشر كتابًا بعدسة احتمالية واحدة", "Units indexed": "الوحدات المفهرسة",
+  "Units with a chain score": "وحدات لها درجة سند", "Narrators (Tahdhib backbone + syntheses)": "الرواة (تهذيب الكمال + صفوف مركّبة)",
+  "Narrators with fitted posteriors": "رواة لهم تقدير محسوب", "Per book — distribution of chain scores (0 → 1)": "لكل كتاب: توزيع درجات الأسانيد (0 → 1)",
+  "Per book: distribution of chain scores (0 to 1)": "لكل كتاب: توزيع درجات الأسانيد (0 إلى 1)",
+  "open first hadith": "افتح أول حديث", "weakest links": "أضعف الحلقات", "median": "الوسيط",
+  "Show": "اعرض", "‹ prev": "‹ السابق", "next ›": "التالي ›", "Search": "ابحث", "Text": "النص", "Isnad": "الإسناد",
+  "Evidence card:": "بطاقة الأدلة:", "Copy permalink": "انسخ الرابط الدائم", "Download JSON": "تنزيل JSON", "Download Markdown": "تنزيل Markdown",
+  "Link copied.": "تم نسخ الرابط.", "JSON card downloaded.": "تم تنزيل بطاقة JSON.", "Markdown card downloaded.": "تم تنزيل بطاقة Markdown.",
+  "weakest link": "أضعف حلقة", "memory": "الضبط", "honesty": "العدالة", "no posterior": "لا تقدير", "unfitted": "غير مقدَّر",
+  "Companion": "صحابي", "synthesis row": "صف مركّب", "ambiguous posterior key": "مفتاح تقدير ملتبس", "held out": "محجوب عن التدريب",
+  "unbound link — name not resolved to a narrator": "حلقة غير مربوطة: لم يُعرَّف الاسم براوٍ", "unbound link: name not resolved to a narrator": "حلقة غير مربوطة: لم يُعرَّف الاسم براوٍ",
+  "No chain bound.": "لا سند مربوط.", "Two readings of this isnad.": "قراءتان لهذا الإسناد.", "chain check": "فحص السند", "unresolved": "غير محلول",
+  "Every name the text gives is in the canonical chain.": "كل اسم في النص موجود في السند المعتمد.",
+  "student ← teacher": "التلميذ ← الشيخ", "fidelity": "الأمانة", "graph edge provenance": "مصدر رابطة الشبكة", "no graph edge": "لا رابطة في الشبكة",
+  "Name": "الاسم", "Died (AH)": "الوفاة (هـ)", "Units in chains": "وحدات في الأسانيد", "In chains": "في الأسانيد",
+  "Memory (ḍabṭ) posterior": "تقدير الضبط", "Honesty (ʿadāla) posterior": "تقدير العدالة", "Critic observations": "أقوال النقاد المرصودة",
+  "Weakest link in": "أضعف حلقة في", "units": "وحدة", "Death (AH)": "الوفاة (هـ)", "Ibn Ḥajar's Taqrīb grade": "مرتبة ابن حجر في التقريب",
+  "What the critics said (verdict groups the model was fitted on)": "ما قاله النقاد (الأقوال التي بُني عليها النموذج)",
+  "What the critics said (the verdicts the model was fitted on)": "ما قاله النقاد (الأقوال التي بُني عليها النموذج)",
+  "Critic": "الناقد", "Words": "الألفاظ", "Reading": "القراءة", "Scope": "النطاق", "Network": "الشبكة",
+  "Hadiths whose chains include this narrator": "أحاديث في أسانيدها هذا الراوي", "Book": "الكتاب", "No.": "الرقم", "Score": "الدرجة",
+  "none in graph": "لا أحد في الشبكة", "Narrator": "الراوي", "Units where weakest": "وحدات هو أضعفها", "Mean score of those units": "متوسط درجة تلك الوحدات", "obs": "أقوال",
+  "All eleven books": "الكتب الأحد عشر كلها", "all books": "كل الكتب", "Search the texts": "ابحث في المتون",
+  "Narrators who most often limit a chain's score. These are where better biographical evidence would move the most scores.": "الرواة الذين يحدّون درجة السند أكثر من غيرهم. تحسين الأدلة في تراجمهم يغيّر أكبر عدد من الدرجات.",
+  "Calibration & benchmark": "المعايرة والمقارنة المرجعية", "How wide are the score intervals? (Item G)": "ما اتساع نطاقات الدرجات؟ (البند G)",
+  "median width": "الوسيط", "p10 – p90 (dot = median)": "p10 – p90 (العلامة = الوسيط)", "median |S_50 − score|": "وسيط |S_50 − الدرجة|",
+  "Memory posterior vs Ibn Ḥajar's Taqrīb grade": "تقدير الضبط مقابل مرتبة ابن حجر في التقريب", "Taqrīb rank": "مرتبة التقريب", "graded": "لهم مرتبة",
+  "with posterior": "لهم تقدير", "memory posterior (−3 … +3)": "تقدير الضبط (−3 … +3)",
+  "Sahih al-Bukhari": "صحيح البخاري", "Sahih Muslim": "صحيح مسلم", "Sunan Abi Dawud": "سنن أبي داود", "Jami' al-Tirmidhi": "جامع الترمذي",
+  "Sunan al-Nasa'i": "سنن النسائي", "Sunan Ibn Majah": "سنن ابن ماجه", "Musnad Ahmad": "مسند أحمد", "Muwatta Malik": "موطأ مالك",
+  "Sunan al-Darimi": "سنن الدارمي", "Sahih Ibn Khuzayma": "صحيح ابن خزيمة", "Sahih Ibn Hibban": "صحيح ابن حبان",
+  "Bukhari": "البخاري", "Muslim": "مسلم", "Abu Dawud": "أبو داود", "Tirmidhi": "الترمذي", "Nasa'i": "النسائي", "Ibn Majah": "ابن ماجه",
+  "Ahmad": "أحمد", "Muwatta": "الموطأ", "Darimi": "الدارمي", "Ibn Khuzayma": "ابن خزيمة", "Ibn Hibban": "ابن حبان",
+  "(this unit)": "(هذه الوحدة)", "ambiguous": "ملتبس", "This cluster has no fused score.": "ليس لهذه المجموعة درجة مدمجة.",
+  "Corroboration.": "المتابعات والشواهد.", "English": "English", "العربية": "العربية",
+  "Weakest link:": "أضعف حلقة:", "vs canonical": "مقابل المعتمد", "Candidate chain score (same scoring code as v61):": "درجة السند المقترح (بنفس شيفرة حساب v61):",
+  ". A complete chain has more hops than a cut one, so a lower score can mean a more complete chain.": ". السند التام أكثر حلقاتٍ من المبتور، فقد تدلّ الدرجة الأدنى على سند أتمّ.",
+  "Left: the canonical chain (v61). Right: the candidate chain from Track K (a proposal for Pax to adopt or reject; not canonical). Under each card is the name as the extractor read it in the text.": "على اليمين: السند المعتمد (v61). على اليسار: السند المقترح من المسار K (اقتراح لم يُعتمد بعد). تحت كل بطاقة الاسم كما قرأه المستخرِج في النص.",
+  "Clusters group units whose matn and Companion match (stem6). Shared narrators are counted once, so a common link caps the cluster score.": "تجمع المجموعات الوحدات المتفقة في المتن والصحابي (stem6). الرواة المشتركون يُحسبون مرة واحدة، فالمدار المشترك يحدّ درجة المجموعة.",
+  "The candidate could not bind:": "لم يستطع السند المقترح ربط:", "Balagha (no connected chain stated).": "بلاغ (لا سند متصل مذكور).", "Balagha: no connected chain stated.": "بلاغ (لا سند متصل مذكور).",
+};
+const AR_RX = [
+  [/^Chain score: (.+)$/, "درجة السند: $1"],
+  [/^\(higher than ([\d.]+)% of this book\)$/, "(أعلى من $1٪ من هذا الكتاب)"],
+  [/^(\d+) chain\(s\) found, (\d+) used in the fusion\.?$/, "وُجد $1 طريق، واستُعمل $2 في الدمج."],
+  [/^Chain (\d+).*$/, "الطريق $1 (من شيخ المصنِّف إلى الصحابي)"], [/^Route (\d+)$/, "الطريق $1"],
+  [/^Teachers \((\d+)\)$/, "الشيوخ ($1)"], [/^Students \((\d+)\)$/, "التلاميذ ($1)"],
+  [/^d\. ([\d.]+) AH$/, "ت $1 هـ"],
+  [/^Links: (\d+) hop\(s\), all with a graph edge$/, "الروابط: $1 حلقة، كلها لها رابطة في الشبكة"], [/^Links: (\d+) hop\(s\),?$/, "الروابط: $1 حلقة،"],
+  [/^(\d+) without a graph edge$/, "$1 بلا رابطة في الشبكة"],
+  [/^Printed no\. (\S+) · position (\d+) of (\d+)$/, "الرقم المطبوع $1 · الموضع $2 من $3"],
+  [/^(.+) · printed no\. (\S+) · position (\d+) of (\d+)$/, "$1 · الرقم المطبوع $2 · الموضع $3 من $4"],
+  [/^Canonical chain \(v61\) · (.+)$/, "السند المعتمد (v61) · $1"], [/^Candidate chain \(proposal\) · (.+)$/, "السند المقترح · $1"],
+  [/^Corroboration: the same report in (\d+) book\(s\)$/, "متابعات وشواهد: الخبر نفسه في $1 كتاب"],
+  [/^Cluster score$/, "درجة المجموعة"], [/^vs best single book$/, "مقابل أفضل كتاب منفرد"],
+  [/^Hadiths whose chains include this narrator \(([\d,]+)\)$/, "أحاديث في أسانيدها هذا الراوي ($1)"],
+  [/^([\d,]+) \/ ([\d,]+) scored$/, "$1 / $2 لها درجة"],
+  [/^No Monte-Carlo interval.*$/, "لم يُحسب نطاق مونت كارلو لهذه الوحدة بعد (البند G يغطي عيّنة طبقية)."],
+  [/^Tahdhib-core score \([^)]*\): ([\d.]+%)(.*)$/, "درجة تهذيب الكمال (الرواة الموثَّقة أدلتهم فقط): $1"],
+  [/^(?:—|,)? ?the narrator whose reliability most limits this chain\.$/, "، وهو الراوي الذي تحدّ موثوقيته هذا السند أكثر من غيره."],
+  [/^\(matn cluster (\d+), (\d+) units\)$/, "(مجموعة المتن $1، $2 وحدة)"],
+  [/^: independent routes lift it by ([\d.]+) points$/, ": الطرق المستقلة ترفعها بمقدار $1 نقطة"],
+  [/^\(this unit\) · (.+)$/, "(هذه الوحدة) · $1"], [/^Per book: (.+)$/, "لكل كتاب: $1"],
+  [/^The text names (\d+) narrator\(s\) that the canonical chain does not carry \(missing, or bound to someone else\):$/, "في النص $1 راوٍ لا يحمله السند المعتمد (ناقص، أو مربوط بغيره):"],
+  [/^90% interval from narrator-parameter uncertainty: (.+)$/, "نطاق 90٪ من عدم اليقين في معاملات الرواة: $1"],
+  [/^median (.+) · p10 (.+) · p90 (.+)$/, "الوسيط $1 · p10 $2 · p90 $3"],
+];
+let UI_LANG = "en";
+try { UI_LANG = localStorage.getItem("he-lang") === "ar" ? "ar" : "en"; } catch (e) { /* storage blocked: stay in English */ }
+function trText(s) {
+  const t = s.replace(/\s+/g, " ").trim();
+  if (!t) return null;
+  if (Object.prototype.hasOwnProperty.call(AR_UI, t)) return s.replace(s.trim(), AR_UI[t]);
+  const keep = (out) => s.replace(s.trim(), out);          // keep the node's own leading/trailing spaces
+  for (const [rx, rep] of AR_RX) if (rx.test(t)) return keep(bookNamesAr(t.replace(rx, rep)));
+  const m = t.match(/^([A-Z][A-Za-z' ]+?) (\S+)$/);          // «Bukhari ٥٢٨» in the corroboration card
+  if (m && BOOK_SHORT.includes(m[1]) && !/[A-Za-z]/.test(m[2])) return keep(AR_UI[m[1]] + " " + m[2]);
+  return null;
+}
+const BOOK_SHORT = ["Bukhari", "Muslim", "Abu Dawud", "Tirmidhi", "Nasa'i", "Ibn Majah", "Ahmad", "Muwatta", "Darimi", "Ibn Khuzayma", "Ibn Hibban"];
+function bookNamesAr(x) { return BOOK_SHORT.reduce((a, b) => a.split(b + " ").join(AR_UI[b] + " "), x); }
+function translateDom(root) {
+  if (UI_LANG !== "ar" || !root) return;
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode: (n) => {
+      const pe = n.parentElement;
+      if (!pe || pe.closest(".ar, script, style, svg, .raw")) return NodeFilter.FILTER_REJECT;
+      // Arabic data cells are left alone, except the UI badges inside them
+      if (pe.closest("[dir=rtl]:not(html)") && !pe.closest(".badge")) return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT;
+    } });
+  const todo = [];
+  while (w.nextNode()) { const r = trText(w.currentNode.nodeValue); if (r != null) todo.push([w.currentNode, r]); }
+  todo.forEach(([n, r]) => { n.nodeValue = r; });
+  if (root.querySelectorAll) root.querySelectorAll("option").forEach((o) => { const r = trText(o.textContent); if (r != null) o.textContent = r; });
+}
+function initLang() {
+  const btn = document.getElementById("lang");
+  if (btn) {
+    btn.textContent = UI_LANG === "ar" ? "English" : "العربية";
+    btn.onclick = () => { try { localStorage.setItem("he-lang", UI_LANG === "ar" ? "en" : "ar"); } catch (e) { /* ignore */ } location.reload(); };
+  }
+  if (UI_LANG !== "ar") return;
+  document.documentElement.lang = "ar"; document.documentElement.dir = "rtl";
+  translateDom(document.querySelector("header")); translateDom(document.querySelector(".disclaimer"));
+  const app = document.getElementById("app");
+  new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => translateDom(n.nodeType === 1 ? n : n.parentElement)))).observe(app, { childList: true, subtree: true });
+  translateDom(app);
+}
+initLang();

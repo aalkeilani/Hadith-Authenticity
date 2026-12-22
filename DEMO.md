@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A7 one-command launch (2026-12-22), `automation/demos/2026-12-22-0900-A7.md`. Each automated run adds a note under
+**Latest demo:** A8 Arabic interface toggle (2026-12-22), `automation/demos/2026-12-22-1200-A8.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -132,6 +132,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A8 (2026-12-22):** an «العربية» button in the header switches the interface
+  to Arabic with a right-to-left layout. Long explanatory paragraphs are still
+  in English.
 - **A7 (2026-12-22):** `./run_demo.sh` (or `.\run_demo.ps1` on Windows) starts
   the demo in one command. A light checkout downloads about 36 MB.
 - **A6 (2026-12-22):** every hadith page has an «Evidence card» bar: copy a
