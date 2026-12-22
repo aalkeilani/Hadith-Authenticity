@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A5 calibration & benchmark view (2026-12-22), `automation/demos/2026-12-22-0300-A5.md`. Each automated run adds a note under
+**Latest demo:** A6 evidence card export (2026-12-22), `automation/demos/2026-12-22-0600-A6.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -130,6 +130,9 @@ To check that everything works, run `python3 -m unittest discover -s tests`.
 
 ## What's new
 
+- **A6 (2026-12-22):** every hadith page has an «Evidence card» bar: copy a
+  permanent link, or download the full evidence as JSON or Markdown (score,
+  interval, chains, each narrator's critics' words).
 - **A5 (2026-12-22):** a «Calibration» page. It shows how wide each book's score
   intervals are, and how the engine's memory posterior lines up with Ibn
   Ḥajar's Taqrīb ranks (held out, display only).

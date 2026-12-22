@@ -185,6 +185,63 @@ def candidate_for(book, num_ascii, pos):
     return c
 
 
+CARD_NOTE = ("Research instrument, not a ruling. The score is the engine's estimate that the chain "
+             "transmitted the report faithfully under the stated model. It is not a sahih/da'if grade.")
+
+
+def card_narrator(uid):
+    """Narrator as shown on an evidence card: identity, posteriors, critics' words."""
+    if not isinstance(uid, int):
+        return None
+    r = db().execute("SELECT uid, header, death, is_sahabi, hon_mean, hon_sd, mem_mean, mem_sd, n_obs, groups "
+                     "FROM narrators WHERE uid=?", (uid,)).fetchone()
+    if r is None:
+        return None
+    return {"uid": r["uid"], "name": short_name(r["header"]), "death_ah": r["death"], "companion": bool(r["is_sahabi"]),
+            "synthesis_row": uid > 9830, "memory": [r["mem_mean"], r["mem_sd"]], "honesty": [r["hon_mean"], r["hon_sd"]],
+            "critic_observations": r["n_obs"] or 0,
+            "verdicts": [{"critic": g.get("critic"), "words": g.get("phrases") or [], "reading": g.get("semantics") or [],
+                          "scope": g.get("scope_kind")} for g in json.loads(r["groups"] or "[]")]}
+
+
+def api_card(q):
+    """A6: self-contained evidence card for one unit (JSON; the page renders Markdown from it)."""
+    u = api_unit(q)
+    if "error" in u:
+        return u
+    con = db()
+    b = con.execute("SELECT name_ar, name_en FROM books WHERE book=?", (u["book"],)).fetchone()
+    meta = {r["k"]: r["v"] for r in con.execute("SELECT * FROM meta WHERE k='canonical_stack'")}
+    card = {
+        "schema": "hadith-explorer-card/1", "note": CARD_NOTE, "canonical_stack": meta.get("canonical_stack"),
+        "book": u["book"], "book_name": b["name_en"] if b else u["book"], "book_name_ar": b["name_ar"] if b else "",
+        "printed_number": u["num"], "position": u["pos"], "permalink": f"#/hadith/{u['book']}/@{u['pos']}",
+        "score": {"fused": u["fused"], "best_single_route": u["best_single"], "chains_found": u["n_chains"],
+                  "chains_used": u["n_used"], "percentile_in_book": u.get("book_percentile")},
+        "interval_90": {"s05": u["s05"], "s50": u["s50"], "s95": u["s95"]} if u["s05"] is not None else None,
+        "tahdhib_core": {"score": u["score_core"], "post_horizon_hops": u["post_horizon_hops"]}
+        if u["score_core"] is not None else None,
+        "weakest_link": card_narrator(u["bottleneck"]),
+        "chains": [[card_narrator(x) for x in ch] for ch in u["chains"]],
+        "hops": u.get("hops"),
+        "text": {"section": u["section"], "body": u["body"]},
+    }
+    cl = u.get("cluster")
+    if cl and not cl.get("ambiguous"):
+        card["corroboration"] = {"cluster": cl["cluster"], "cluster_score": cl.get("fused"),
+                                 "best_single_book": cl.get("best_single"),
+                                 "members": [{"book": m["book"], "printed_number": m["num"], "score": m["fused"],
+                                              "status": m["status"]} for m in cl["members"]]}
+    c = u.get("candidate")
+    if c:
+        card["candidate_chain_proposal"] = {
+            "status": "Track K proposal, not canonical", "score": c["fused"], "chain_check": c["chain_check"],
+            "chains": [[{"uid": x, "name": (n or {}).get("name"), "text_name": nm}
+                        for x, n, nm in zip(ch, res, names + [None] * len(ch))]
+                       for ch, res, names in zip(c["chains"], c["chains_resolved"], c["names"])]}
+    return card
+
+
 def api_narrator(q):
     uid = int(q.get("uid", ["-1"])[0])
     con = db()
@@ -246,6 +303,7 @@ ROUTES = {
     "/api/search": api_search,
     "/api/text_search": api_text_search,
     "/api/bottlenecks": api_bottlenecks,
+    "/api/card": api_card,
 }
 
 CTYPES = {".html": "text/html; charset=utf-8", ".js": "application/javascript; charset=utf-8",

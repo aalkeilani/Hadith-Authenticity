@@ -80,3 +80,5 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .ivbar i { position: absolute; top: 2px; height: 6px; background: var(--accent, #2f7d4f); opacity: .5; border-radius: 3px; }
 .ivbar b { position: absolute; top: 0; width: 3px; height: 10px; margin-left: -1px; background: currentColor; }
 .tblwrap { overflow-x: auto; max-width: 100%; }
+.cardbar { margin: .4rem 0; font-size: .85rem; gap: .4rem; }
+.cardbar button { padding: .15rem .6rem; }

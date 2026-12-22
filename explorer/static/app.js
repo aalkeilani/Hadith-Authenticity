@@ -170,6 +170,68 @@ function calibrationHtml(cal) {
   <p class="muted">This is every graded narrator with a posterior, not the frozen benchmark cohort (results/frozen_cohort_keys.json) behind the project's 0.708 headline. The two numbers are not comparable (re-measuring the headline is task C4). ${t.unranked} of ${t.graded.toLocaleString()} grade phrases fit no rank and are left out. Companions (rank 1) are shown but not in the correlation. These are narrator grades, not hadith grades: no ṣaḥīḥ/ḍaʿīf label is implied.</p>`;
 }
 
+// A6: evidence card export (JSON + Markdown download, permalink). The card is
+// self-contained: score, interval, chains with each narrator's critics' words.
+function cardMarkdown(c) {
+  const p = (x) => (x == null ? "—" : (100 * x).toFixed(1) + "%");
+  const f = (x) => (x == null ? "—" : Number(x).toFixed(2));
+  const L = [];
+  L.push(`# ${c.book_name} ${c.printed_number} — evidence card`, "");
+  L.push(`> ${c.note}`, "");
+  L.push(`- **Book:** ${c.book_name} (${c.book_name_ar}), printed no. ${c.printed_number}, position ${c.position + 1}`);
+  L.push(`- **Chain score:** ${p(c.score.fused)}${c.score.percentile_in_book != null ? ` (higher than ${c.score.percentile_in_book}% of this book)` : ""}`);
+  L.push(`- **Routes:** ${c.score.chains_found ?? 0} found, ${c.score.chains_used ?? 0} used; best single route ${p(c.score.best_single_route)}`);
+  L.push(`- **90% interval:** ${c.interval_90 ? `${p(c.interval_90.s05)} – ${p(c.interval_90.s95)}` : "not computed for this unit"}`);
+  if (c.tahdhib_core) L.push(`- **Tahdhib-core score:** ${p(c.tahdhib_core.score)}${c.tahdhib_core.post_horizon_hops ? ` (after trimming ${c.tahdhib_core.post_horizon_hops} post-horizon hop(s))` : ""}`);
+  if (c.weakest_link) L.push(`- **Weakest link:** ${c.weakest_link.name} (uid ${c.weakest_link.uid})`);
+  if (c.corroboration) L.push(`- **Corroboration:** cluster ${c.corroboration.cluster}, cluster score ${p(c.corroboration.cluster_score)} vs best single book ${p(c.corroboration.best_single_book)}; ${c.corroboration.members.map((m) => `${m.book} ${m.printed_number}`).join(", ")}`);
+  L.push(`- **Permalink:** ${c.permalink}`, "");
+  if (c.text && c.text.body) L.push("## Text", "", c.text.section ? `*${c.text.section}*` : "", c.text.body, "");
+  (c.chains || []).forEach((ch, i) => {
+    L.push(`## Chain ${i + 1} (collector's shaykh first)`, "");
+    ch.forEach((n, j) => {
+      if (!n) { L.push(`${j + 1}. *(unbound link: name not resolved to a narrator)*`); return; }
+      const tags = [n.companion ? "Companion" : "", n.synthesis_row ? "synthesis row" : "", n.memory[0] == null && !n.companion ? "unfitted" : ""].filter(Boolean).join(", ");
+      L.push(`${j + 1}. **${n.name}** (uid ${n.uid}${n.death_ah ? `, d. ${n.death_ah} AH` : ""}${tags ? `; ${tags}` : ""})`);
+      L.push(`   - memory ${f(n.memory[0])} ± ${f(n.memory[1])}, honesty ${f(n.honesty[0])} ± ${f(n.honesty[1])}, ${n.critic_observations} critic observation(s)`);
+      (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}`));
+      if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
+    });
+    L.push("");
+  });
+  if (c.candidate_chain_proposal) {
+    const k = c.candidate_chain_proposal;
+    L.push("## Candidate chain (Track K proposal, not canonical)", "", `Score with the same code: ${p(k.score)}.`, "");
+    (k.chains || []).forEach((ch, i) => L.push(`${i + 1}. ` + ch.map((x) => (x.uid == null ? `? («${x.text_name || ""}»)` : `${x.name} [«${x.text_name || ""}»]`)).join(" ← ")));
+    const miss = (k.chain_check || {}).missing_canon || [];
+    if (miss.length) L.push("", `Names in the text that the canonical chain does not carry: ${miss.join("، ")}`);
+    L.push("");
+  }
+  L.push("---", `Source: ${c.canonical_stack || "frozen canonical stack"}. Schema ${c.schema}.`);
+  return L.filter((x) => x !== undefined).join("\n");
+}
+function downloadText(name, text, mime) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type: mime + ";charset=utf-8" }));
+  a.download = name; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+}
+const CARD_BAR = `<div class="row cardbar"><span class="muted">Evidence card:</span>
+  <button class="ghost" id="card-link" title="Copy a permanent link to this exact unit">Copy permalink</button>
+  <button class="ghost" id="card-json">Download JSON</button><button class="ghost" id="card-md">Download Markdown</button>
+  <span class="muted" id="card-msg"></span></div>`;
+function bindCard(getCard, permalink, slugName) {
+  const msg = (t) => { const m = document.getElementById("card-msg"); if (m) m.textContent = t; };
+  const el = (id) => document.getElementById(id);
+  if (!el("card-link")) return;
+  el("card-link").onclick = async () => {
+    const url = location.href.split("#")[0] + permalink;
+    try { await navigator.clipboard.writeText(url); msg("Link copied."); } catch (e) { msg(url); }
+  };
+  el("card-json").onclick = async () => { const c = await getCard(); downloadText(`${slugName}.json`, JSON.stringify(c, null, 1), "application/json"); msg("JSON card downloaded."); };
+  el("card-md").onclick = async () => { const c = await getCard(); downloadText(`${slugName}.md`, cardMarkdown(c), "text/markdown"); msg("Markdown card downloaded."); };
+}
+
 // ---------------------------------------------------------------- views
 async function viewOverview() {
   const o = await api("/api/overview");
@@ -214,7 +276,7 @@ async function viewHadith(book, n) {
     const bn = u.bottleneck_narrator;
     const dup = u.matches && u.matches.length > 1 ? `<div class="card" style="margin:.8rem 0"><b>${u.matches.length} units carry the printed number ${esc(u.num)}</b> in this edition (numbering restarts per chapter). Showing position ${u.pos + 1}. Others:
       ${u.matches.map((m) => `<a href="#/hadith/${book}/@${m.pos}">#${m.pos + 1}</a>`).join(" · ")}</div>` : "";
-    body = `<div class="muted">Printed no. ${esc(u.num)} · position ${u.pos + 1} of ${u.book_size}</div>${dup}<div class="two"><div>
+    body = `<div class="muted">Printed no. ${esc(u.num)} · position ${u.pos + 1} of ${u.book_size}</div>${CARD_BAR}${dup}<div class="two"><div>
       <h3>Chain score: ${pct(u.fused)} ${u.book_percentile != null ? `<span class="muted" style="font-size:.85rem">(higher than ${u.book_percentile}% of this book)</span>` : ""}</h3>
       ${scoreBar(u)}
       <ul class="explain">
@@ -236,6 +298,7 @@ async function viewHadith(book, n) {
     const v = document.getElementById("num").value.trim() || "1";
     location.hash = `#/hadith/${b}/${encodeURIComponent(v)}`;
   };
+  if (!u.error) bindCard(() => api(`/api/card?book=${book}&pos=${u.pos}`), `#/hadith/${book}/@${u.pos}`, `${book}-${u.pos + 1}`);
   document.getElementById("go").onclick = () => go(0);
   document.getElementById("prev").onclick = () => go(-1);
   document.getElementById("next").onclick = () => go(1);

@@ -148,6 +148,93 @@ function chainHtml(chain, bn, raw) {
       <div class="meta">${isBn ? "<b style='color:var(--low)'>weakest link</b><br>" : ""}memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>${n.death ? "d. " + esc(n.death) + " AH " : ""}${badges(n)}</div></a>`;
   }).join('<span class="arrow">←</span>')}</div>`;
 }
+// A6: evidence card export (JSON + Markdown download, permalink). The card is
+// self-contained: score, interval, chains with each narrator's critics' words.
+function cardMarkdown(c) {
+  const p = (x) => (x == null ? "—" : (100 * x).toFixed(1) + "%");
+  const f = (x) => (x == null ? "—" : Number(x).toFixed(2));
+  const L = [];
+  L.push(`# ${c.book_name} ${c.printed_number} — evidence card`, "");
+  L.push(`> ${c.note}`, "");
+  L.push(`- **Book:** ${c.book_name} (${c.book_name_ar}), printed no. ${c.printed_number}, position ${c.position + 1}`);
+  L.push(`- **Chain score:** ${p(c.score.fused)}${c.score.percentile_in_book != null ? ` (higher than ${c.score.percentile_in_book}% of this book)` : ""}`);
+  L.push(`- **Routes:** ${c.score.chains_found ?? 0} found, ${c.score.chains_used ?? 0} used; best single route ${p(c.score.best_single_route)}`);
+  L.push(`- **90% interval:** ${c.interval_90 ? `${p(c.interval_90.s05)} – ${p(c.interval_90.s95)}` : "not computed for this unit"}`);
+  if (c.tahdhib_core) L.push(`- **Tahdhib-core score:** ${p(c.tahdhib_core.score)}${c.tahdhib_core.post_horizon_hops ? ` (after trimming ${c.tahdhib_core.post_horizon_hops} post-horizon hop(s))` : ""}`);
+  if (c.weakest_link) L.push(`- **Weakest link:** ${c.weakest_link.name} (uid ${c.weakest_link.uid})`);
+  if (c.corroboration) L.push(`- **Corroboration:** cluster ${c.corroboration.cluster}, cluster score ${p(c.corroboration.cluster_score)} vs best single book ${p(c.corroboration.best_single_book)}; ${c.corroboration.members.map((m) => `${m.book} ${m.printed_number}`).join(", ")}`);
+  L.push(`- **Permalink:** ${c.permalink}`, "");
+  if (c.text && c.text.body) L.push("## Text", "", c.text.section ? `*${c.text.section}*` : "", c.text.body, "");
+  (c.chains || []).forEach((ch, i) => {
+    L.push(`## Chain ${i + 1} (collector's shaykh first)`, "");
+    ch.forEach((n, j) => {
+      if (!n) { L.push(`${j + 1}. *(unbound link: name not resolved to a narrator)*`); return; }
+      const tags = [n.companion ? "Companion" : "", n.synthesis_row ? "synthesis row" : "", n.memory[0] == null && !n.companion ? "unfitted" : ""].filter(Boolean).join(", ");
+      L.push(`${j + 1}. **${n.name}** (uid ${n.uid}${n.death_ah ? `, d. ${n.death_ah} AH` : ""}${tags ? `; ${tags}` : ""})`);
+      L.push(`   - memory ${f(n.memory[0])} ± ${f(n.memory[1])}, honesty ${f(n.honesty[0])} ± ${f(n.honesty[1])}, ${n.critic_observations} critic observation(s)`);
+      (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}`));
+      if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
+    });
+    L.push("");
+  });
+  if (c.candidate_chain_proposal) {
+    const k = c.candidate_chain_proposal;
+    L.push("## Candidate chain (Track K proposal, not canonical)", "", `Score with the same code: ${p(k.score)}.`, "");
+    (k.chains || []).forEach((ch, i) => L.push(`${i + 1}. ` + ch.map((x) => (x.uid == null ? `? («${x.text_name || ""}»)` : `${x.name} [«${x.text_name || ""}»]`)).join(" ← ")));
+    const miss = (k.chain_check || {}).missing_canon || [];
+    if (miss.length) L.push("", `Names in the text that the canonical chain does not carry: ${miss.join("، ")}`);
+    L.push("");
+  }
+  L.push("---", `Source: ${c.canonical_stack || "frozen canonical stack"}. Schema ${c.schema}.`);
+  return L.filter((x) => x !== undefined).join("\n");
+}
+function downloadText(name, text, mime) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type: mime + ";charset=utf-8" }));
+  a.download = name; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+}
+const CARD_BAR = `<div class="row cardbar"><span class="muted">Evidence card:</span>
+  <button class="ghost" id="card-link" title="Copy a permanent link to this exact unit">Copy permalink</button>
+  <button class="ghost" id="card-json">Download JSON</button><button class="ghost" id="card-md">Download Markdown</button>
+  <span class="muted" id="card-msg"></span></div>`;
+function bindCard(getCard, permalink, slugName) {
+  const msg = (t) => { const m = document.getElementById("card-msg"); if (m) m.textContent = t; };
+  const el = (id) => document.getElementById(id);
+  if (!el("card-link")) return;
+  el("card-link").onclick = async () => {
+    const url = location.href.split("#")[0] + permalink;
+    try { await navigator.clipboard.writeText(url); msg("Link copied."); } catch (e) { msg(url); }
+  };
+  el("card-json").onclick = async () => { const c = await getCard(); downloadText(`${slugName}.json`, JSON.stringify(c, null, 1), "application/json"); msg("JSON card downloaded."); };
+  el("card-md").onclick = async () => { const c = await getCard(); downloadText(`${slugName}.md`, cardMarkdown(c), "text/markdown"); msg("Markdown card downloaded."); };
+}
+const CARD_NOTE = "Research instrument, not a ruling. The score is the engine's estimate that the chain transmitted the report faithfully under the stated model. It is not a sahih/da'if grade.";
+async function cardNarrator(uid) {
+  if (uid == null) return null;
+  const n = narrator(uid); if (!n) return null;
+  const vs = await verdicts(uid);
+  return { uid, name: n.name, death_ah: n.death, companion: !!n.is_sahabi, synthesis_row: uid > 9830, memory: [n.mem_mean, n.mem_sd], honesty: [n.hon_mean, n.hon_sd],
+    critic_observations: n.n_obs || 0, verdicts: vs.map((g) => ({ critic: g[0], words: g[1], reading: g[2], scope: g[3] })) };
+}
+async function buildCard(book, pos) {
+  const u = unit(book, pos); const [section, body] = (await texts(book))[pos] || ["", ""];
+  const b = D.books.find((x) => x.book === book) || {};
+  await layer3();
+  const card = { schema: "hadith-explorer-card/1", note: CARD_NOTE, canonical_stack: D.meta.canonical_stack, book, book_name: b.name_en || book, book_name_ar: b.name_ar || "",
+    printed_number: u.num, position: pos, permalink: `#hadith-${slug(book)}-p${pos}`,
+    score: { fused: u.fused, best_single_route: u.best_single, chains_found: u.n_chains, chains_used: u.n_used, percentile_in_book: u.percentile != null ? +u.percentile : null },
+    interval_90: u.s05 != null ? { s05: u.s05, s50: null, s95: u.s95 } : null,
+    tahdhib_core: u.score_core != null ? { score: u.score_core, post_horizon_hops: u.hops } : null,
+    weakest_link: await cardNarrator(u.bottleneck), chains: [], hops: u.chains.map((ch) => hopsOf(ch)), text: { section, body } };
+  for (const ch of u.chains) { const row = []; for (const x of ch) row.push(await cardNarrator(x)); card.chains.push(row); }
+  const cl = await clusterOf(book, pos);
+  if (cl && !cl.ambiguous) card.corroboration = { cluster: cl.cluster, cluster_score: cl.fused, best_single_book: cl.best_single, members: cl.members.map((m) => ({ book: m.book, printed_number: m.num, score: m.fused, status: m.status })) };
+  const c = await candidate(book, pos, u.num);
+  if (c) card.candidate_chain_proposal = { status: "Track K proposal, not canonical", score: c.fused, chain_check: c.check,
+    chains: c.chains.map((ch, i) => ch.map((x, j) => ({ uid: x, name: x != null ? narrator(x).name : null, text_name: (c.names[i] || [])[j] ?? null }))) };
+  return card;
+}
 // A5: calibration & benchmark view (display only; the Taqrib grade is held out)
 function calibrationHtml(cal) {
   if (!cal) return '<p class="muted">Rebuild the index to see this page (explorer/build_index.py).</p>';
@@ -307,7 +394,7 @@ async function viewHadith(book, key) {
   const bn = u.bottleneck != null ? narrator(u.bottleneck) : null;
   const dup = matches.length > 1 ? `<div class="card" style="margin:.8rem 0"><b>${matches.length} units carry the printed number ${esc(u.num)}</b> in this edition (numbering restarts per chapter). Showing position ${pos + 1}. Others: ${matches.map((m) => `<a href="#hadith-${slug(book)}-p${m}">#${m + 1}</a>`).join(" · ")}</div>` : "";
   $app.innerHTML = `<h2>Look up a hadith</h2>${form}
-   <div class="muted" style="margin-top:.4rem">${esc(bookName(book))} · printed no. ${esc(u.num)} · position ${pos + 1} of ${u.size}</div>${dup}
+   <div class="muted" style="margin-top:.4rem">${esc(bookName(book))} · printed no. ${esc(u.num)} · position ${pos + 1} of ${u.size}</div>${CARD_BAR}${dup}
    <div class="two"><div>
     <h3>Chain score: ${pct(u.fused)} ${u.percentile != null ? `<span class="muted" style="font-size:.85rem">(higher than ${u.percentile}% of this book)</span>` : ""}</h3>
     ${scoreBar(u)}
@@ -323,6 +410,7 @@ async function viewHadith(book, key) {
    ${clusterHtml(clu, (b, p) => `#hadith-${slug(b)}-p${p}`)}
    <h3>Isnad</h3>${cand ? compareHtml(u, cand) : u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to Companion (left)</div>${chainHtml(c, u.bottleneck)}${hopTable(c)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
   bindHadith(book, u);
+  bindCard(() => buildCard(book, pos), `#hadith-${slug(book)}-p${pos}`, `${slug(book)}-${pos + 1}`);
 }
 function bindHadith(book, u) {
   const go = (d) => {

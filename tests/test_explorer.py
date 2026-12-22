@@ -83,6 +83,12 @@ class ExplorerTests(unittest.TestCase):
             self.assertTrue(get("/api/search?q=" + urllib.parse.quote("الزهري"))["results"])
             with urllib.request.urlopen(base + "/") as r:
                 self.assertIn(b"Hadith Explorer", r.read())
+            # A6: evidence card is self-contained (score, chains with critics' words, text)
+            card = get("/api/card?book=bukhari&num=2")
+            self.assertEqual(card["schema"], "hadith-explorer-card/1")
+            self.assertEqual(card["permalink"], "#/hadith/bukhari/@1")
+            self.assertTrue(card["chains"][0][0]["verdicts"])
+            self.assertIn("not a sahih", card["note"])
             # A5: calibration summary present; Taqrib shown as a held-out check only
             cal = json.loads(get("/api/overview")["meta"]["calibration"])
             self.assertTrue(cal["intervals"])
