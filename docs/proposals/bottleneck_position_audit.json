@@ -1,0 +1,520 @@
+{
+ "books": {
+  "bukhari": {
+   "scored": 5834,
+   "single_chain": 5777,
+   "single_bn_at_0": 5688,
+   "multi": 57,
+   "multi_bn_at_0_of_some_chain": 47,
+   "bn_not_in_chain": 0,
+   "weak_hop_pos": {
+    "0": 2470,
+    "1": 1597,
+    "2": 990,
+    "3": 523,
+    "4": 147,
+    "5": 29,
+    "6": 21
+   },
+   "chain_len": {
+    "2": 505,
+    "3": 1431,
+    "4": 2159,
+    "5": 1142,
+    "6": 306,
+    "7": 101,
+    "8": 133
+   }
+  },
+  "muslim": {
+   "scored": 3649,
+   "single_chain": 3470,
+   "single_bn_at_0": 3426,
+   "multi": 179,
+   "multi_bn_at_0_of_some_chain": 157,
+   "bn_not_in_chain": 0,
+   "weak_hop_pos": {
+    "0": 2300,
+    "1": 770,
+    "2": 300,
+    "3": 74,
+    "4": 18,
+    "5": 3,
+    "6": 5
+   },
+   "chain_len": {
+    "2": 1386,
+    "3": 1216,
+    "4": 584,
+    "5": 180,
+    "6": 60,
+    "7": 19,
+    "8": 25
+   }
+  },
+  "abudawud": {
+   "scored": 4045,
+   "single_chain": 3987,
+   "single_bn_at_0": 3943,
+   "multi": 58,
+   "multi_bn_at_0_of_some_chain": 45,
+   "bn_not_in_chain": 0,
+   "weak_hop_pos": {
+    "0": 1524,
+    "1": 1078,
+    "2": 787,
+    "3": 419,
+    "4": 131,
+    "5": 33,
+    "6": 15
+   },
+   "chain_len": {
+    "2": 297,
+    "3": 742,
+    "4": 1366,
+    "5": 1007,
+    "6": 361,
+    "7": 120,
+    "8": 94
+   }
+  },
+  "tirmidhi": {
+   "scored": 3603,
+   "single_chain": 3559,
+   "single_bn_at_0": 3481,
+   "multi": 44,
+   "multi_bn_at_0_of_some_chain": 26,
+   "bn_not_in_chain": 0,
+   "weak_hop_pos": {
+    "0": 979,
+    "1": 900,
+    "2": 841,
+    "3": 541,
+    "4": 196,
+    "5": 51,
+    "6": 51
+   },
+   "chain_len": {
+    "2": 167,
+    "3": 462,
+    "4": 1140,
+    "5": 1018,
+    "6": 450,
+    "7": 135,
+    "8": 187
+   }
+  },
+  "nasai": {
+   "scored": 4588,
+   "single_chain": 4335,
+   "single_bn_at_0": 4303,
+   "multi": 253,
+   "multi_bn_at_0_of_some_chain": 97,
+   "bn_not_in_chain": 0,
+   "weak_hop_pos": {
+    "0": 1129,
+    "1": 1208,
+    "2": 954,
+    "3": 690,
+    "4": 285,
+    "5": 59,
+    "6": 10
+   },
+   "chain_len": {
+    "2": 124,
+    "3": 513,
+    "4": 1288,
+    "5": 1348,
+    "6": 767,
+    "7": 203,
+    "8": 92
+   }
+  },
+  "ibnmajah": {
+   "scored": 3758,
+   "single_chain": 3743,
+   "single_bn_at_0": 3701,
+   "multi": 15,
+   "multi_bn_at_0_of_some_chain": 7,
+   "bn_not_in_chain": 0,
+   "weak_hop_pos": {
+    "0": 1141,
+    "1": 1126,
+    "2": 853,
+    "3": 442,
+    "4": 125,
+    "5": 28,
+    "6": 28
+   },
+   "chain_len": {
+    "2": 94,
+    "3": 595,
+    "4": 1375,
+    "5": 1127,
+    "6": 373,
+    "7": 82,
+    "8": 97
+   }
+  },
+  "muwatta": {
+   "scored": 1403,
+   "single_chain": 1364,
+   "single_bn_at_0": 1360,
+   "multi": 39,
+   "multi_bn_at_0_of_some_chain": 30,
+   "bn_not_in_chain": 0,
+   "weak_hop_pos": {
+    "0": 749,
+    "1": 394,
+    "2": 199,
+    "3": 20,
+    "4": 2
+   },
+   "chain_len": {
+    "2": 244,
+    "3": 643,
+    "4": 417,
+    "5": 55,
+    "6": 5
+   }
+  },
+  "darimi": {
+   "scored": 3196,
+   "single_chain": 3001,
+   "single_bn_at_0": 2997,
+   "multi": 195,
+   "multi_bn_at_0_of_some_chain": 171,
+   "bn_not_in_chain": 0,
+   "weak_hop_pos": {
+    "0": 959,
+    "1": 718,
+    "2": 731,
+    "3": 442,
+    "4": 130,
+    "5": 19,
+    "6": 2
+   },
+   "chain_len": {
+    "2": 77,
+    "3": 362,
+    "4": 1057,
+    "5": 1033,
+    "6": 378,
+    "7": 87,
+    "8": 7
+   }
+  },
+  "ibn_khuzayma": {
+   "scored": 2455,
+   "single_chain": 1688,
+   "single_bn_at_0": 1685,
+   "multi": 767,
+   "multi_bn_at_0_of_some_chain": 682,
+   "bn_not_in_chain": 0,
+   "weak_hop_pos": {
+    "0": 372,
+    "1": 434,
+    "2": 263,
+    "3": 403,
+    "4": 177,
+    "5": 35,
+    "6": 4
+   },
+   "chain_len": {
+    "2": 37,
+    "3": 80,
+    "4": 174,
+    "5": 714,
+    "6": 514,
+    "7": 148,
+    "8": 21
+   }
+  },
+  "ibn_hibban": {
+   "scored": 6312,
+   "single_chain": 5896,
+   "single_bn_at_0": 5884,
+   "multi": 416,
+   "multi_bn_at_0_of_some_chain": 321,
+   "bn_not_in_chain": 0,
+   "weak_hop_pos": {
+    "0": 2681,
+    "1": 965,
+    "2": 625,
+    "3": 626,
+    "4": 663,
+    "5": 276,
+    "6": 60
+   },
+   "chain_len": {
+    "2": 287,
+    "3": 73,
+    "4": 250,
+    "5": 966,
+    "6": 2384,
+    "7": 1489,
+    "8": 447
+   }
+  },
+  "ahmad": {
+   "scored": 21999,
+   "single_chain": 21883,
+   "single_bn_at_0": 21760,
+   "multi": 116,
+   "multi_bn_at_0_of_some_chain": 90,
+   "bn_not_in_chain": 0,
+   "weak_hop_pos": {
+    "0": 8698,
+    "1": 6848,
+    "2": 4556,
+    "3": 1421,
+    "4": 272,
+    "5": 51,
+    "6": 37
+   },
+   "chain_len": {
+    "2": 2691,
+    "3": 6843,
+    "4": 7934,
+    "5": 3235,
+    "6": 818,
+    "7": 196,
+    "8": 166
+   }
+  }
+ },
+ "single_chain_units": 58703,
+ "single_chain_bottleneck_position": {
+  "0": 58228,
+  "1": 130,
+  "2": 117,
+  "3": 100,
+  "4": 70,
+  "5": 28,
+  "6": 30
+ },
+ "single_chain_weakest_hop_position": {
+  "0": 23002,
+  "1": 16038,
+  "2": 11099,
+  "3": 5601,
+  "4": 2146,
+  "5": 584,
+  "6": 233
+ },
+ "weakest_hop_student_equals_engine_bottleneck": 23095,
+ "top_engine_bottlenecks_single_chain": [
+  {
+   "uid": 4584,
+   "units": 1585,
+   "header": "٤٨٥٢ - ع: قتيبة بن سعيد بن جميل بن طريف بن عبد الله الثقفي، أبو رجاء ا",
+   "as_engine_bottleneck": 1585,
+   "as_weakest_hop": 516
+  },
+  {
+   "uid": 9818,
+   "units": 1501,
+   "header": "٣٩٦٤ - ع: عفان بن مسلم بن عبد الله الصفار ، أبو عثمان البصري مولى عزرة",
+   "as_engine_bottleneck": 1501,
+   "as_weakest_hop": 515
+  },
+  {
+   "uid": 6123,
+   "units": 1492,
+   "header": "٦٦٩٥ - ع: وكيع بن الجراح بن مليح الرؤاسي ، أبو سفيان الكوفي، من قيس عي",
+   "as_engine_bottleneck": 1492,
+   "as_weakest_hop": 576
+  },
+  {
+   "uid": 6241,
+   "units": 1490,
+   "header": "٦٨٣٦ - ع: يحيى بن سعيد بن قيس بن عمرو بن سهل ابن ثعلبة بن الحارث بن زي",
+   "as_engine_bottleneck": 1490,
+   "as_weakest_hop": 1056
+  },
+  {
+   "uid": 3463,
+   "units": 1268,
+   "header": "٣٤١٥ - ع: عبد الرزاق بن همام بن نافع الحميري ، مولاهم، اليماني، أبو بك",
+   "as_engine_bottleneck": 1268,
+   "as_weakest_hop": 769
+  },
+  {
+   "uid": 4780,
+   "units": 1064,
+   "header": "٥٠٨٦ - ع: محمد بن بشار بن عثمان بن داود بن كيسان العبدي ، أبو بكر البص",
+   "as_engine_bottleneck": 1064,
+   "as_weakest_hop": 205
+  },
+  {
+   "uid": 6423,
+   "units": 899,
+   "header": "٧٠١٦ - ع: يزيد بن هارون بن زاذي ، ويقال: ابن زاذان، بن ثابت السلمي، أب",
+   "as_engine_bottleneck": 899,
+   "as_weakest_hop": 290
+  },
+  {
+   "uid": 8883,
+   "units": 785,
+   "header": "٢٤١٣ - ع: سفيان بن عيينة بن أبي عمران ، واسمه: ميمون الهلالي، أبو محمد",
+   "as_engine_bottleneck": 785,
+   "as_weakest_hop": 1643
+  },
+  {
+   "uid": 4757,
+   "units": 739,
+   "header": "٥٠٥٣ - م ٤: محمد بن إسحاق بن جعفر ، ويقال: محمد بن إسحاق بن محمد، أبو ",
+   "as_engine_bottleneck": 739,
+   "as_weakest_hop": 67
+  },
+  {
+   "uid": 3426,
+   "units": 683,
+   "header": "٣٩٦٩ - ع: عبد الرحمن بن مهدي بن حسان بن عبد الرحمن العنبري ، وقيل: الأ",
+   "as_engine_bottleneck": 683,
+   "as_weakest_hop": 60
+  },
+  {
+   "uid": 9492,
+   "units": 678,
+   "header": "٥٨٩٩ - خ د ت س: مسدد بن مسرهد ، بن مسربل الأسدي، أبو الحسن البصري.",
+   "as_engine_bottleneck": 678,
+   "as_weakest_hop": 147
+  },
+  {
+   "uid": 4283,
+   "units": 654,
+   "header": "٤٤٩٨ - ٤: عمران بن عيينة بن أبي عمران الهلالي ، أبو الحسن الكوفي، أخو ",
+   "as_engine_bottleneck": 654,
+   "as_weakest_hop": 315
+  },
+  {
+   "uid": 10499,
+   "units": 574,
+   "header": "عبيد الله ابن عبد الكريم ابن يزيد ابن فروخ أبو زرعة الرازي",
+   "as_engine_bottleneck": 574,
+   "as_weakest_hop": 224
+  },
+  {
+   "uid": 3537,
+   "units": 550,
+   "header": "٣٥٢٦ - خ م د س ق: عبد الله بن محمد بن إبراهيم بن عثمان بن خواستي العبس",
+   "as_engine_bottleneck": 550,
+   "as_weakest_hop": 84
+  },
+  {
+   "uid": 1803,
+   "units": 527,
+   "header": "١٩٣٠ - ع: روح بن عبادة بن العلاء بن حسان بن عمرو بن مرثد القيسي ، من ب",
+   "as_engine_bottleneck": 527,
+   "as_weakest_hop": 299
+  }
+ ],
+ "top_weakest_hop_students_single_chain": [
+  {
+   "uid": 8883,
+   "units": 1643,
+   "header": "٢٤١٣ - ع: سفيان بن عيينة بن أبي عمران ، واسمه: ميمون الهلالي، أبو محمد",
+   "as_engine_bottleneck": 785,
+   "as_weakest_hop": 1643
+  },
+  {
+   "uid": 6241,
+   "units": 1056,
+   "header": "٦٨٣٦ - ع: يحيى بن سعيد بن قيس بن عمرو بن سهل ابن ثعلبة بن الحارث بن زي",
+   "as_engine_bottleneck": 1490,
+   "as_weakest_hop": 1056
+  },
+  {
+   "uid": 9437,
+   "units": 858,
+   "header": "٥٦٠٦ - ع: محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن",
+   "as_engine_bottleneck": 284,
+   "as_weakest_hop": 858
+  },
+  {
+   "uid": 3463,
+   "units": 769,
+   "header": "٣٤١٥ - ع: عبد الرزاق بن همام بن نافع الحميري ، مولاهم، اليماني، أبو بك",
+   "as_engine_bottleneck": 1268,
+   "as_weakest_hop": 769
+  },
+  {
+   "uid": 2398,
+   "units": 742,
+   "header": "٤٨٤٨ - ع: قتادة بن دعامة بن قتادة بن عزيز بن عمرو ابن ربيعة بن عمرو بن",
+   "as_engine_bottleneck": 59,
+   "as_weakest_hop": 742
+  },
+  {
+   "uid": 2573,
+   "units": 634,
+   "header": "٣٦٧٦ - د: عبد الله ، أبو موسى الهمداني.",
+   "as_engine_bottleneck": 402,
+   "as_weakest_hop": 634
+  },
+  {
+   "uid": 10338,
+   "units": 617,
+   "header": "عبد الله ابن محمد ابن أبي شيبة إبراهيم ابن عثمان الواسطي الأصل أبو بكر",
+   "as_engine_bottleneck": 475,
+   "as_weakest_hop": 617
+  },
+  {
+   "uid": 6123,
+   "units": 576,
+   "header": "٦٦٩٥ - ع: وكيع بن الجراح بن مليح الرؤاسي ، أبو سفيان الكوفي، من قيس عي",
+   "as_engine_bottleneck": 1492,
+   "as_weakest_hop": 576
+  },
+  {
+   "uid": 7105,
+   "units": 554,
+   "header": "أبو معاوية الضرير (ت) ، وغيره. روى له الترمذي، وابن ماجه. وقد تقدم في ",
+   "as_engine_bottleneck": 509,
+   "as_weakest_hop": 554
+  },
+  {
+   "uid": 1376,
+   "units": 542,
+   "header": "١٤٨٢ - خت م ٤: حماد بن سلمة بن دينار البصري ، أبو سلمة بن أبي صخرة مول",
+   "as_engine_bottleneck": 299,
+   "as_weakest_hop": 542
+  },
+  {
+   "uid": 9148,
+   "units": 531,
+   "header": "٣٩٠٥ - ع: عروة بن الزبير بن العوام بن خويلد بن أسد بن عبد العزى بن قصي",
+   "as_engine_bottleneck": 10,
+   "as_weakest_hop": 531
+  },
+  {
+   "uid": 6542,
+   "units": 520,
+   "header": "أبو إسحاق السبيعي (بخ م ٤) ، وغيره. روى له البخاري في الأدب، والباقون.",
+   "as_engine_bottleneck": 3,
+   "as_weakest_hop": 520
+  },
+  {
+   "uid": 4584,
+   "units": 516,
+   "header": "٤٨٥٢ - ع: قتيبة بن سعيد بن جميل بن طريف بن عبد الله الثقفي، أبو رجاء ا",
+   "as_engine_bottleneck": 1585,
+   "as_weakest_hop": 516
+  },
+  {
+   "uid": 407,
+   "units": 515,
+   "header": "٤٠٢- ع: إسرائيل بن يونس بن أبي إسحاق الهمداني السبيعي، أبو يوسف الكوفي",
+   "as_engine_bottleneck": 380,
+   "as_weakest_hop": 515
+  },
+  {
+   "uid": 9818,
+   "units": 515,
+   "header": "٣٩٦٤ - ع: عفان بن مسلم بن عبد الله الصفار ، أبو عثمان البصري مولى عزرة",
+   "as_engine_bottleneck": 1501,
+   "as_weakest_hop": 515
+  }
+ ]
+}

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B3 non-narrator rows audit (2026-12-22), `automation/demos/2026-12-22-2100-B3.md`. Each automated run adds a note under
+**Latest demo:** B4 bottleneck position study (2026-12-22), `automation/demos/2026-12-23-0000-B4.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -120,10 +120,11 @@ To check that everything works, run `./run_demo.sh --check`.
    students on the left, coloured by memory posterior. Then read the critics table. Each row is a
    critic, their words, and how the model read them. Compare the memory
    posterior with the held-out Taqrib grade.
-5. **Weakest links.** Note that strong narrators such as Qutayba ibn Saʿid
-   and al-Tinnisi top the list. That is suspicious: it suggests a
-   structural effect at the collector's-shaykh position. It is queued as
-   audit B4.
+5. **Weakest links.** Strong narrators such as Qutayba ibn Saʿid top this
+   list. Audit B4 explains why: the engine's "bottleneck" is the lowest
+   cumulative point of a chain, which is the collector's shaykh by
+   construction. Read the list as "most-used first links", not as weak
+   narrators. A relabel is queued (A9).
 6. **Narrators → search «الزهري»**, then **Text search → «بالنيات»**.
 7. **Calibration** shows two checks. First, how wide the score intervals are
    per book. Second, whether the engine's memory posterior falls as Ibn Ḥajar's
@@ -132,6 +133,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B4 (2026-12-22):** the «weakest link» shown for a chain is the collector's
+  shaykh in 99% of single chains, by construction. It is not a finding about
+  that narrator. See `docs/proposals/bottleneck_position_audit.md`.
 - **B3 (2026-12-22):** 947 rows of the narrator table are not narrators (alias
   lists, cross-references, front matter), and 915 units bind to one. See
   `docs/proposals/front_matter_rows_audit.md`.
