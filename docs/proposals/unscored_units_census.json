@@ -1,0 +1,1026 @@
+{
+ "rule": "(collector first, Companion last, None =\na name the binder could not bind) is USED when:\n  * it has at least 2 names;\n  * its bound names form a clean Companion-side suffix (no None after the\n    first bound name);\n  * that suffix is at least half of the chain;\n  * the suffix has at least 2 distinct narrators.",
+ "reasons": {
+  "balagha": "flagged balagha (a report with no chain, «بلغني»); not scored by design",
+  "sludge": "flagged sludge (text that is not a hadith unit)",
+  "continuation": "flagged continuation (Musnad Ahmad: continues the previous unit)",
+  "no_chain": "no chain stored for the unit",
+  "one_name": "chain has a single name",
+  "companion_end_unbound": "the last name (Companion end) is unbound, so there is no bound suffix",
+  "gap_inside": "an unbound name sits between bound names",
+  "suffix_under_half": "bound suffix is clean but shorter than half the chain",
+  "degenerate": "bound suffix names one narrator only",
+  "mixed": "several chains, failing for different reasons",
+  "rule_passes": "a chain passes the rule above, yet fused is None (unexplained here)"
+ },
+ "units": 75807,
+ "unscored": 14965,
+ "by_reason": {
+  "companion_end_unbound": 6420,
+  "gap_inside": 4743,
+  "no_chain": 2855,
+  "one_name": 284,
+  "degenerate": 281,
+  "balagha": 190,
+  "continuation": 138,
+  "suffix_under_half": 37,
+  "mixed": 11,
+  "sludge": 6
+ },
+ "single_chain_units_blocked_by_exactly_one_unbound_name": 9647,
+ "scored_units_that_fail_the_restated_rule": 0,
+ "bukhari_candidate_comparison": {
+  "candidate_units": 7318,
+  "candidate_unscored": 463,
+  "candidate_reasons": {
+   "gap_inside": 358,
+   "one_name": 68,
+   "companion_end_unbound": 14,
+   "degenerate": 13,
+   "no_chain": 5,
+   "mixed": 4,
+   "suffix_under_half": 1
+  },
+  "canonical_unscored": 1230,
+  "of_which_scored_by_candidate": 1132,
+  "scored_by_candidate_by_canonical_reason": {
+   "companion_end_unbound": 882,
+   "gap_inside": 240,
+   "degenerate": 8,
+   "suffix_under_half": 1,
+   "mixed": 1
+  }
+ },
+ "books": {
+  "bukhari": {
+   "units": 7064,
+   "unscored": 1230,
+   "share": 0.1741,
+   "reasons": {
+    "companion_end_unbound": 931,
+    "gap_inside": 286,
+    "degenerate": 11,
+    "suffix_under_half": 1,
+    "mixed": 1
+   },
+   "single_chain_binding_failures_by_unbound_names": {
+    "1": 1096,
+    "2": 105,
+    "3": 11
+   },
+   "one_unbound_name_where": {
+    "Companion end": 828,
+    "middle": 268
+   }
+  },
+  "muslim": {
+   "units": 4638,
+   "unscored": 989,
+   "share": 0.2132,
+   "reasons": {
+    "companion_end_unbound": 564,
+    "gap_inside": 235,
+    "degenerate": 153,
+    "suffix_under_half": 29,
+    "mixed": 8
+   },
+   "single_chain_binding_failures_by_unbound_names": {
+    "1": 615,
+    "2": 168,
+    "3": 17,
+    "4": 3
+   },
+   "one_unbound_name_where": {
+    "Companion end": 416,
+    "middle": 199
+   }
+  },
+  "abudawud": {
+   "units": 5131,
+   "unscored": 1086,
+   "share": 0.2117,
+   "reasons": {
+    "gap_inside": 579,
+    "companion_end_unbound": 499,
+    "degenerate": 5,
+    "mixed": 2,
+    "suffix_under_half": 1
+   },
+   "single_chain_binding_failures_by_unbound_names": {
+    "1": 925,
+    "2": 118,
+    "3": 21,
+    "4": 3
+   },
+   "one_unbound_name_where": {
+    "middle": 509,
+    "Companion end": 416
+   }
+  },
+  "tirmidhi": {
+   "units": 4216,
+   "unscored": 613,
+   "share": 0.1454,
+   "reasons": {
+    "companion_end_unbound": 352,
+    "gap_inside": 259,
+    "degenerate": 2
+   },
+   "single_chain_binding_failures_by_unbound_names": {
+    "1": 542,
+    "2": 53,
+    "3": 3,
+    "4": 2
+   },
+   "one_unbound_name_where": {
+    "Companion end": 315,
+    "middle": 227
+   }
+  },
+  "nasai": {
+   "units": 5702,
+   "unscored": 1114,
+   "share": 0.1954,
+   "reasons": {
+    "companion_end_unbound": 687,
+    "gap_inside": 427
+   },
+   "single_chain_binding_failures_by_unbound_names": {
+    "1": 947,
+    "2": 104,
+    "3": 5,
+    "4": 1
+   },
+   "one_unbound_name_where": {
+    "Companion end": 566,
+    "middle": 381
+   }
+  },
+  "ibnmajah": {
+   "units": 4312,
+   "unscored": 554,
+   "share": 0.1285,
+   "reasons": {
+    "companion_end_unbound": 328,
+    "gap_inside": 226
+   },
+   "single_chain_binding_failures_by_unbound_names": {
+    "1": 499,
+    "2": 51,
+    "3": 1,
+    "4": 1
+   },
+   "one_unbound_name_where": {
+    "Companion end": 289,
+    "middle": 210
+   }
+  },
+  "muwatta": {
+   "units": 1893,
+   "unscored": 490,
+   "share": 0.2588,
+   "reasons": {
+    "balagha": 190,
+    "one_name": 92,
+    "no_chain": 64,
+    "companion_end_unbound": 57,
+    "gap_inside": 48,
+    "degenerate": 38,
+    "sludge": 1
+   },
+   "single_chain_binding_failures_by_unbound_names": {
+    "1": 102
+   },
+   "one_unbound_name_where": {
+    "Companion end": 56,
+    "middle": 46
+   }
+  },
+  "darimi": {
+   "units": 3565,
+   "unscored": 369,
+   "share": 0.1035,
+   "reasons": {
+    "gap_inside": 171,
+    "companion_end_unbound": 125,
+    "no_chain": 49,
+    "one_name": 23,
+    "degenerate": 1
+   },
+   "single_chain_binding_failures_by_unbound_names": {
+    "1": 266,
+    "2": 20,
+    "3": 1
+   },
+   "one_unbound_name_where": {
+    "middle": 155,
+    "Companion end": 111
+   }
+  },
+  "ibn_khuzayma": {
+   "units": 4559,
+   "unscored": 2104,
+   "share": 0.4615,
+   "reasons": {
+    "no_chain": 1664,
+    "gap_inside": 270,
+    "companion_end_unbound": 138,
+    "one_name": 31,
+    "sludge": 1
+   },
+   "single_chain_binding_failures_by_unbound_names": {
+    "1": 270,
+    "2": 24
+   },
+   "one_unbound_name_where": {
+    "middle": 191,
+    "Companion end": 79
+   }
+  },
+  "ibn_hibban": {
+   "units": 7699,
+   "unscored": 1387,
+   "share": 0.1802,
+   "reasons": {
+    "gap_inside": 646,
+    "no_chain": 313,
+    "companion_end_unbound": 274,
+    "one_name": 138,
+    "degenerate": 12,
+    "sludge": 4
+   },
+   "single_chain_binding_failures_by_unbound_names": {
+    "1": 773,
+    "2": 87,
+    "3": 6
+   },
+   "one_unbound_name_where": {
+    "middle": 542,
+    "Companion end": 231
+   }
+  },
+  "ahmad": {
+   "units": 27028,
+   "unscored": 5029,
+   "share": 0.1861,
+   "reasons": {
+    "companion_end_unbound": 2465,
+    "gap_inside": 1596,
+    "no_chain": 765,
+    "continuation": 138,
+    "degenerate": 59,
+    "suffix_under_half": 6
+   },
+   "single_chain_binding_failures_by_unbound_names": {
+    "1": 3612,
+    "2": 401,
+    "3": 33,
+    "4": 7
+   },
+   "one_unbound_name_where": {
+    "Companion end": 2116,
+    "middle": 1496
+   }
+  }
+ },
+ "examples": {
+  "companion_end_unbound": [
+   {
+    "book": "bukhari",
+    "pos": 6,
+    "num": "٨",
+    "bound_chains": [
+     [
+      3639,
+      8704,
+      3882,
+      null
+     ]
+    ]
+   },
+   {
+    "book": "bukhari",
+    "pos": 7,
+    "num": "٩",
+    "bound_chains": [
+     [
+      3089,
+      3542,
+      8908,
+      9098,
+      2918,
+      null
+     ]
+    ]
+   },
+   {
+    "book": "muslim",
+    "pos": 12,
+    "num": "٨",
+    "bound_chains": [
+     [
+      4584,
+      9459,
+      9956,
+      9913,
+      5833,
+      5306,
+      2612,
+      null
+     ]
+    ]
+   },
+   {
+    "book": "muslim",
+    "pos": 46,
+    "num": "٥١",
+    "bound_chains": [
+     [
+      2948,
+      1824,
+      3759,
+      null
+     ]
+    ]
+   },
+   {
+    "book": "abudawud",
+    "pos": 3,
+    "num": "٤",
+    "bound_chains": [
+     [
+      9492,
+      1375,
+      3491,
+      null,
+      null
+     ]
+    ]
+   },
+   {
+    "book": "abudawud",
+    "pos": 8,
+    "num": "٩",
+    "bound_chains": [
+     [
+      9492,
+      9680,
+      6463,
+      3835,
+      null
+     ]
+    ]
+   },
+   {
+    "book": "tirmidhi",
+    "pos": 1,
+    "num": "٢",
+    "bound_chains": [
+     [
+      390,
+      9525,
+      1548,
+      4584,
+      6241,
+      8954,
+      null
+     ]
+    ]
+   },
+   {
+    "book": "tirmidhi",
+    "pos": 20,
+    "num": "٢٢",
+    "bound_chains": [
+     [
+      5133,
+      9779,
+      9421,
+      6869,
+      null
+     ]
+    ]
+   }
+  ],
+  "gap_inside": [
+   {
+    "book": "bukhari",
+    "pos": 11,
+    "num": "١٣",
+    "bound_chains": [
+     [
+      9492,
+      9637,
+      212,
+      2398,
+      null,
+      null,
+      2398,
+      574
+     ]
+    ]
+   },
+   {
+    "book": "bukhari",
+    "pos": 29,
+    "num": "٣١",
+    "bound_chains": [
+     [
+      3404,
+      1375,
+      null,
+      8664
+     ]
+    ]
+   },
+   {
+    "book": "muslim",
+    "pos": 8,
+    "num": "٤",
+    "bound_chains": [
+     [
+      9541,
+      null,
+      6327,
+      3623,
+      8803
+     ]
+    ]
+   },
+   {
+    "book": "muslim",
+    "pos": 17,
+    "num": "١٨",
+    "bound_chains": [
+     [
+      9522,
+      5189,
+      2573,
+      null,
+      10795,
+      8602,
+      1354,
+      9656,
+      9200
+     ]
+    ]
+   },
+   {
+    "book": "abudawud",
+    "pos": 2,
+    "num": "٣",
+    "bound_chains": [
+     [
+      9547,
+      1375,
+      null,
+      5824
+     ]
+    ]
+   },
+   {
+    "book": "abudawud",
+    "pos": 19,
+    "num": "٢٠",
+    "bound_chains": [
+     [
+      6123,
+      2282,
+      null,
+      8196
+     ]
+    ]
+   },
+   {
+    "book": "tirmidhi",
+    "pos": 3,
+    "num": "٤",
+    "bound_chains": [
+     [
+      1238,
+      2270,
+      null,
+      5337,
+      2573
+     ]
+    ]
+   },
+   {
+    "book": "tirmidhi",
+    "pos": 10,
+    "num": "١٢",
+    "bound_chains": [
+     [
+      3908,
+      8983,
+      5659,
+      null,
+      10503,
+      3463,
+      3623
+     ]
+    ]
+   }
+  ],
+  "degenerate": [
+   {
+    "book": "bukhari",
+    "pos": 387,
+    "num": "٣٩٩",
+    "bound_chains": [
+     [
+      null,
+      8883
+     ]
+    ]
+   },
+   {
+    "book": "bukhari",
+    "pos": 1693,
+    "num": "١٨٠٣",
+    "bound_chains": [
+     [
+      null,
+      8883
+     ]
+    ]
+   },
+   {
+    "book": "muslim",
+    "pos": 11,
+    "num": "٧",
+    "bound_chains": [
+     [
+      null,
+      10499
+     ]
+    ]
+   },
+   {
+    "book": "muslim",
+    "pos": 34,
+    "num": "٣٧",
+    "bound_chains": [
+     [
+      null,
+      1901
+     ]
+    ]
+   },
+   {
+    "book": "abudawud",
+    "pos": 618,
+    "num": "٦٣٤",
+    "bound_chains": [
+     [
+      null,
+      10984
+     ]
+    ]
+   },
+   {
+    "book": "abudawud",
+    "pos": 1087,
+    "num": "١١٠٩",
+    "bound_chains": [
+     [
+      null,
+      2786
+     ]
+    ]
+   },
+   {
+    "book": "tirmidhi",
+    "pos": 443,
+    "num": "٤٥٧",
+    "bound_chains": [
+     [
+      null,
+      3426
+     ]
+    ]
+   },
+   {
+    "book": "tirmidhi",
+    "pos": 3551,
+    "num": "٣٦٢٠",
+    "bound_chains": [
+     [
+      null,
+      7017
+     ]
+    ]
+   }
+  ],
+  "suffix_under_half": [
+   {
+    "book": "bukhari",
+    "pos": 3637,
+    "num": "٣٨٩١",
+    "bound_chains": [
+     [
+      null,
+      null,
+      9596
+     ]
+    ]
+   },
+   {
+    "book": "muslim",
+    "pos": 237,
+    "num": "٢٧٤",
+    "bound_chains": [
+     [
+      null,
+      null,
+      5837
+     ]
+    ]
+   },
+   {
+    "book": "muslim",
+    "pos": 406,
+    "num": "١١١",
+    "bound_chains": [
+     [
+      null,
+      null,
+      3566
+     ]
+    ]
+   },
+   {
+    "book": "abudawud",
+    "pos": 4048,
+    "num": "٤١٥٦",
+    "bound_chains": [
+     [
+      null,
+      null,
+      6190
+     ]
+    ]
+   },
+   {
+    "book": "ahmad",
+    "pos": 1454,
+    "num": "1471",
+    "bound_chains": [
+     [
+      null,
+      null,
+      1659
+     ]
+    ]
+   },
+   {
+    "book": "ahmad",
+    "pos": 5257,
+    "num": "5359",
+    "bound_chains": [
+     [
+      null,
+      null,
+      9437
+     ]
+    ]
+   }
+  ],
+  "mixed": [
+   {
+    "book": "bukhari",
+    "pos": 4436,
+    "num": "٤٧٧٠",
+    "bound_chains": [
+     [
+      null,
+      null,
+      8620
+     ],
+     [
+      null,
+      null,
+      1262
+     ],
+     [
+      null,
+      null,
+      null
+     ]
+    ]
+   },
+   {
+    "book": "muslim",
+    "pos": 158,
+    "num": "١٧٥",
+    "bound_chains": [
+     [
+      6123,
+      3605,
+      2918,
+      null
+     ],
+     [
+      null,
+      5591
+     ]
+    ]
+   },
+   {
+    "book": "muslim",
+    "pos": 688,
+    "num": "٢١٣",
+    "bound_chains": [
+     [
+      8990,
+      null
+     ],
+     [
+      null,
+      9456,
+      105,
+      218,
+      2835,
+      9123,
+      2745,
+      null,
+      944,
+      908,
+      9439,
+      2835
+     ],
+     [
+      null,
+      9456,
+      105,
+      218,
+      2835,
+      2565,
+      9106,
+      null,
+      944,
+      908,
+      9439,
+      2835
+     ]
+    ]
+   },
+   {
+    "book": "abudawud",
+    "pos": 2926,
+    "num": "٢٩٨٤",
+    "bound_chains": [
+     [
+      10338,
+      3144,
+      5978,
+      null,
+      9758,
+      3401,
+      4160
+     ],
+     [
+      10338,
+      3144,
+      5978,
+      null,
+      9758,
+      3401,
+      null
+     ],
+     [
+      10338,
+      3144,
+      5978,
+      null,
+      9758,
+      3401,
+      2910
+     ]
+    ]
+   },
+   {
+    "book": "abudawud",
+    "pos": 3559,
+    "num": "٣٦٣٢",
+    "bound_chains": [
+     [
+      9137,
+      9362,
+      null,
+      407,
+      6188
+     ],
+     [
+      9137,
+      9362,
+      null,
+      8602,
+      4483
+     ],
+     [
+      9137,
+      9362,
+      null,
+      407,
+      null
+     ]
+    ]
+   }
+  ],
+  "no_chain": [
+   {
+    "book": "muwatta",
+    "pos": 3,
+    "num": "1",
+    "bound_chains": []
+   },
+   {
+    "book": "muwatta",
+    "pos": 71,
+    "num": "2",
+    "bound_chains": []
+   },
+   {
+    "book": "darimi",
+    "pos": 261,
+    "num": "262",
+    "bound_chains": []
+   },
+   {
+    "book": "darimi",
+    "pos": 269,
+    "num": "270",
+    "bound_chains": []
+   },
+   {
+    "book": "ibn_khuzayma",
+    "pos": 2,
+    "num": "2",
+    "bound_chains": []
+   },
+   {
+    "book": "ibn_khuzayma",
+    "pos": 11,
+    "num": "10",
+    "bound_chains": []
+   },
+   {
+    "book": "ibn_hibban",
+    "pos": 0,
+    "num": "1",
+    "bound_chains": []
+   },
+   {
+    "book": "ibn_hibban",
+    "pos": 3,
+    "num": "2",
+    "bound_chains": []
+   }
+  ],
+  "one_name": [
+   {
+    "book": "muwatta",
+    "pos": 20,
+    "num": "1",
+    "bound_chains": [
+     [
+      574
+     ]
+    ]
+   },
+   {
+    "book": "muwatta",
+    "pos": 64,
+    "num": "2",
+    "bound_chains": [
+     [
+      574
+     ]
+    ]
+   },
+   {
+    "book": "darimi",
+    "pos": 383,
+    "num": "384",
+    "bound_chains": [
+     [
+      58
+     ]
+    ]
+   },
+   {
+    "book": "darimi",
+    "pos": 437,
+    "num": "438",
+    "bound_chains": [
+     [
+      58
+     ]
+    ]
+   },
+   {
+    "book": "ibn_khuzayma",
+    "pos": 9,
+    "num": "9",
+    "bound_chains": [
+     [
+      8664
+     ]
+    ]
+   },
+   {
+    "book": "ibn_khuzayma",
+    "pos": 45,
+    "num": "34",
+    "bound_chains": [
+     [
+      9452
+     ]
+    ]
+   },
+   {
+    "book": "ibn_hibban",
+    "pos": 2,
+    "num": "2",
+    "bound_chains": [
+     [
+      6384
+     ]
+    ]
+   },
+   {
+    "book": "ibn_hibban",
+    "pos": 518,
+    "num": "499",
+    "bound_chains": [
+     [
+      10734
+     ]
+    ]
+   }
+  ],
+  "balagha": [
+   {
+    "book": "muwatta",
+    "pos": 32,
+    "num": "1",
+    "bound_chains": [
+     [
+      574
+     ]
+    ]
+   },
+   {
+    "book": "muwatta",
+    "pos": 58,
+    "num": "1",
+    "bound_chains": [
+     [
+      574
+     ]
+    ]
+   }
+  ],
+  "sludge": [
+   {
+    "book": "muwatta",
+    "pos": 1868,
+    "num": "43",
+    "bound_chains": []
+   },
+   {
+    "book": "ibn_khuzayma",
+    "pos": 4558,
+    "num": "3079",
+    "bound_chains": []
+   },
+   {
+    "book": "ibn_hibban",
+    "pos": 7692,
+    "num": "50",
+    "bound_chains": []
+   },
+   {
+    "book": "ibn_hibban",
+    "pos": 7696,
+    "num": "6143",
+    "bound_chains": []
+   }
+  ],
+  "continuation": [
+   {
+    "book": "ahmad",
+    "pos": 7305,
+    "num": "7453",
+    "bound_chains": []
+   },
+   {
+    "book": "ahmad",
+    "pos": 7962,
+    "num": "8117",
+    "bound_chains": []
+   }
+  ]
+ }
+}

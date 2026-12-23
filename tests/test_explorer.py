@@ -143,6 +143,21 @@ class TestBottleneckLabel(unittest.TestCase):
             self.assertNotIn("eakest link", visible)
 
 
+class TestUnscoredCensus(unittest.TestCase):
+    def test_chain_reasons(self):
+        # B5: the restated fuse_unit chain-use rule
+        sys.path.insert(0, str(ROOT / "tools" / "audits"))
+        import unscored_census as U
+        self.assertEqual(U.chain_reason([1]), "one_name")
+        self.assertEqual(U.chain_reason([1, 2, None]), "companion_end_unbound")
+        self.assertEqual(U.chain_reason([1, None, 3]), "gap_inside")
+        self.assertEqual(U.chain_reason([None, None, None, 4, 5]), "suffix_under_half")
+        self.assertEqual(U.chain_reason([None, 5, 5]), "degenerate")
+        self.assertEqual(U.chain_reason([None, 4, 5]), "rule_passes")
+        self.assertEqual(U.unit_reason({"balagha": True, "bound_chains": []}), "balagha")
+        self.assertEqual(U.unit_reason({"bound_chains": [[1, None], [1, None, 3]]}), "mixed")
+
+
 class TestLauncher(unittest.TestCase):
     def test_launchers_present(self):
         # A7: both launchers ship; the shell one parses and prints its help
