@@ -4,6 +4,10 @@ Report only. Nothing under `data/` changed and no re-cut text was produced
 (that is R6). Tool: `tools/recut/muslim_records.py`; numbers:
 `muslim_records_stats.json`.
 
+**R6 is done:** see `RECUT.md`. It corrects three points here: `ordered()` moved
+90 sister routes away from their hadith at a page turn, 47 repeat routes stand
+inside other records, and «N - م-2 - (S)» was read with the wrong serial.
+
 ## Answer
 
 - **There is no second page-numbering system.** In this export a page marker

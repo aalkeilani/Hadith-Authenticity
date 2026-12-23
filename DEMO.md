@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R5 Ibn Mājah page re-cut (2026-12-23), `automation/demos/2026-12-23-2327-R5.md`. Each automated run adds a note under
+**Latest demo:** R6 Muslim re-cut by record (2026-12-23), `automation/demos/2026-12-23-2337-R6.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -134,6 +134,11 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R6 (2026-12-23):** all 5,752 Muslim units have a clean candidate text; 2,098
+  differ from what the engine read, because other hadiths or chapter headings
+  were attached. 1,646 hadith records the engine never cut are listed
+  separately. It is a proposal; the Explorer still shows the old text until R7
+  and R8. Report: `docs/proposals/muslim/RECUT.md`.
 - **R5 (2026-12-23):** 273 of Ibn Mājah's 4,324 units have a corrected candidate
   text. For example, Jābir's account of the Ḥajj (3074) is whole again. All
   four Sunan books are now done. It is a proposal; the Explorer still shows the

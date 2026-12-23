@@ -1,0 +1,59 @@
+{
+ "status": "CANDIDATE - not canonical",
+ "records": 7495,
+ "segments": {
+  "preface": 2,
+  "heading": 1366,
+  "hadith": 7398,
+  "introduction": 50,
+  "continuation": 44
+ },
+ "engine_units": 5752,
+ "engine_units_in_canonical_list": 4638,
+ "changed_units": 2098,
+ "changed_units_in_canonical_list": 1787,
+ "by_change": {
+  "introduction_removed": 51,
+  "headings_removed": 1341,
+  "other_hadiths_removed": 1021,
+  "continuation_restored": 13,
+  "foreign_continuation_removed": 14
+ },
+ "changed_only_by_headings": 1011,
+ "chains_changed": 670,
+ "units_that_gain_a_first_chain": 1,
+ "units_that_lose_every_chain": 129,
+ "chars_old": 2405356,
+ "chars_new": 1994451,
+ "continuations_joined": 44,
+ "new_records": 1646,
+ "new_by_marker": {
+  "numbered": 37,
+  "serial_only": 1009,
+  "inside_a_record": 47,
+  "variant_k": 93,
+  "repeat_n": 460
+ },
+ "new_isnad": {
+  "own": 1638,
+  "starts_in_previous": 8
+ },
+ "new_refers_back": 1344,
+ "new_with_an_extracted_chain": 746,
+ "placed_by_rule_added_in_R6": 949,
+ "placed_by_hand": 21,
+ "order": {
+  "emitted": {
+   "number_back": 341,
+   "serial_back": 228,
+   "number_same_or_next": 5099,
+   "number_pairs": 6248
+  },
+  "recut": {
+   "number_back": 64,
+   "serial_back": 165,
+   "number_same_or_next": 6158,
+   "number_pairs": 6248
+  }
+ }
+}

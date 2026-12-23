@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R5 done. Next: R6–R8,
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R6 done. Next: R7, R8,
   then C3, C4, D1, D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
@@ -34,7 +34,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (22 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (27 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -64,6 +64,10 @@ source of truth. This file holds what they do not say.
   there is no second numbering system (R1). Never run `pages.recut` on it (it
   drops 413 hadith records). Hadith numbers restart in each kitāb, so match
   units by record. Rule: `docs/proposals/muslim/README.md`.
+  Do not use `ordered()` in `muslim_records.py` alone either: use
+  `tools/recut/muslim_recut.py` (R6), and
+  `docs/proposals/muslim/muslim_position_map.tsv` for positions. Its `HAND`
+  table goes by record index and is tied to the export by a checksum.
 - The engine binder today does not reproduce the stored v61 chains (K9); use
   the stored chains.
 
@@ -78,6 +82,9 @@ source of truth. This file holds what they do not say.
   R1 found why: the engine skips units with no extracted chain.
 - R1: `matn_units.jsonl` holds the wrong text for 4,147 of 4,638 Muslim units
   (one text per printed number). The Explorer shows it. Fix queued as R8.
-- R1: whether Muslim's ~1,600 uncut records become units of their own.
+- R6: whether Muslim's 1,646 uncut records become units of their own
+  (`muslim_new_records.jsonl`; 1,344 refer back to the hadith before them).
+- R6: 129 stored Muslim units have a chain that the engine could extract only
+  with the help of text that is not theirs (`chains_new` empty in `muslim_recut_units.jsonl`).
 - Not verified anywhere: `run_demo.ps1` (no PowerShell here), downloads
   inside the hosted Explorer, the Arabic interface wording.

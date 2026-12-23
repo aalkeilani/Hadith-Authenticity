@@ -41,7 +41,7 @@ import matn_bleed as mb  # noqa: E402
 import no_chain_units  # noqa: E402
 
 BOOKS = ("abudawud", "tirmidhi", "nasai", "ibnmajah")
-OTHER_RULE = {"bukhari": "use tools/bukhari/recut_report.py (K4)", "muslim": "needs the R1 rule"}
+OTHER_RULE = {"bukhari": "use tools/bukhari/recut_report.py (K4)", "muslim": "use tools/recut/muslim_recut.py (R6)"}
 INTRO = {"مقدمة", "المقدمة"}
 MARK = re.compile(r"########## الجزء (\S+) ##########|--- \[صفحة (\d+)\] ---")
 TAG = re.compile("\uE000(\\d+)\uE001")      # private-use tag: index of a page in `pages`
