@@ -1,0 +1,72 @@
+# Handoff notes for a new session (written 2026-12-23)
+
+Read `automation/RUNBOOK.md` and `automation/TASKS.md` first; they are the
+source of truth. This file holds what they do not say.
+
+## State
+
+- Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
+  pull request, never force-push.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. Next: Track R (R1 first),
+  then C3, C4, D1, D2.
+- Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
+  Six Books before the rest of the queue (2026-12-23).
+- Everything from Track K and Track R is a proposal for Pax to adopt or
+  reject. Nothing canonical has been changed by any run.
+
+## Working facts
+
+- The local checkout is sparse and blob-less. Use `git add --sparse` for
+  paths outside it (for example `.github/`). `git ls-tree --long` times out;
+  use `--name-only`.
+- Raw texts: `git show HEAD:data/artifacts/<book>.txt > <scratch>`
+  (bukhari, muslim, abudawud, tirmidhi, nasai, ibnmajah and the Shamela
+  biography works). Scratch files do not survive a new session.
+- Env vars the Bukhari tools read: `BUKHARI_TEXT`, `RAW_LISTS`, `WORK`,
+  `K7_DIR`, `TEXT_DIR`. `tools/bukhari/rescore.py` documents the WORK folder
+  (canonical inputs plus `tadlis_tiers_e4_flat.json`,
+  `itemA_stub_audit.json`); it imports `engine/fusion_v49e11.py` read-only
+  with an expit shim because scipy is not installed.
+- Narrator uid = row index in `tahdhib_merged_v49ks.jsonl` (11,047 rows;
+  backbone below 9831, synthesis from 9831; the 1,172 class-(b) syntheses
+  start at 9875).
+- Engine chain-use rule and the meaning of "bottleneck": see
+  `docs/proposals/unscored_units_census.md` and
+  `docs/proposals/bottleneck_position_audit.md`.
+- Tests: `python3 explorer/build_index.py` then
+  `python3 -m unittest discover -s tests` (14 tests). GitHub Actions runs
+  them on every push (`.github/workflows/tests.yml`).
+- One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
+  in `explorer/static/app.js` and `explorer/web/app.js`.
+- Hosted Explorer: artifact slug `d3cd76ce-419c-459f-bdf1-d6f31d8b4670`
+  ("Hadith Explorer"), private to the owner. After a UI change run
+  `python3 explorer/export_static.py`, then update it with the
+  claude-artifacts tools (`guide` topic pages, `list_files`, `get_artifact`
+  for the base version, `publish_files` with only the changed files). Data
+  total is 60.78 MB; the limit is 64 MiB.
+- Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
+  commit screenshots.
+- Commit messages carry no model name.
+
+## Known pitfalls
+
+- `tools/bukhari/pages.py recut`: never drop a page chunk that starts a
+  unit. An earlier version lost 751 Muslim units.
+- Shamela exports emit pages out of order with alternating volume labels; in
+  five books an editor's introduction paginated from 1 shares page numbers
+  with hadith pages.
+- Muslim: repeated page numbers are a second numbering system, and hadith
+  numbers restart in each kitāb. Its re-cut is untrusted until R1.
+- The engine binder today does not reproduce the stored v61 chains (K9); use
+  the stored chains.
+
+## Open findings waiting on the owner or Pax
+
+- Bukhari candidate chains and scores (`docs/proposals/bukhari/`): adopt or
+  reject. Gold files dev2/heldout2 are drafts.
+- B3: 947 non-narrator rows in the backbone; row 2195 is another fragment
+  row that B3 missed.
+- B6: 8 tombstone candidates; 4 clear, 2 to reject.
+- C2: the Six Books summaries count 1,506 units the unit lists do not hold.
+- Not verified anywhere: `run_demo.ps1` (no PowerShell here), downloads
+  inside the hosted Explorer, the Arabic interface wording.

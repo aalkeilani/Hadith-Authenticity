@@ -42,6 +42,30 @@ tools/bukhari/; nothing under data/ or golden/ changes.
 Tracks A–D below wait until Track K is done, except quick fixes the
 explorer needs.
 
+## Track R — Six Books text re-cut (owner approved 2026-12-23; take before Tracks A–D)
+
+Owner decision 2026-12-23: re-cut the other Six Books' texts before the rest
+of the queue. Background: docs/proposals/matn_bleed_audit.md (B2: 5,901 of
+32,566 units change under the page re-cut), docs/proposals/page_order_audit.md
+(K10), docs/proposals/unscored_units_census.md (B5),
+docs/proposals/canonical_invariants.md (C2: Muslim has 1,114 units counted
+but not stored). Method and pattern: K4 (tools/bukhari/pages.py `recut`,
+tools/bukhari/recut_report.py, docs/proposals/bukhari/). Get each raw text
+with `git show HEAD:data/artifacts/<book>.txt > <scratch>`. All output is a
+PROPOSAL under docs/proposals/<book>/; nothing canonical changes. One book
+per run. For each book: changed-unit count, regained/lost pages, number
+continuity before/after, 5 examples read by eye, changed units as
+`<book>_recut_units.jsonl` + stats json, a README, and a generalised
+`tools/recut/` script (do not break tools/bukhari).
+
+- [ ] R1 Muslim page numbering: inspect why 45.6% of units change under the re-cut (repeated page numbers are a second numbering system, numbers restart per kitāb). Decide and document a re-cut rule that is safe for Muslim; report only, with 10 examples read by eye. No re-cut output yet. — open
+- [ ] R2 Abū Dāwūd re-cut (903 units change in B2). — open
+- [ ] R3 Tirmidhī re-cut (736). — open
+- [ ] R4 Nasāʾī re-cut (463). — open
+- [ ] R5 Ibn Mājah re-cut (275). — open
+- [ ] R6 Muslim re-cut, using the R1 rule (depends on R1). — open
+- [ ] R7 Explorer: show the re-cut text beside the canonical text for changed units in the five books, as the Bukhari comparison panel does (both builds; labelled proposal). — open
+
 ## Track A — Explorer
 
 - [x] A0 Explorer v0: index build, hadith/narrator/bottleneck/text views — done 2026-12-11
