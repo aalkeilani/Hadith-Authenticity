@@ -1,0 +1,125 @@
+{
+ "status": "CANDIDATE - not canonical",
+ "book": "nasai",
+ "units_old": 5718,
+ "units_new": 5718,
+ "units_only_old": 0,
+ "canonical_units_placed": 5702,
+ "changed_units": 463,
+ "changed_units_in_canonical_list": 458,
+ "by_change": {
+  "introduction_removed": 76,
+  "introduction_label_removed": 76,
+  "pages_restored": 199,
+  "foreign_pages_removed": 207
+ },
+ "chains_changed": 152,
+ "longer": 187,
+ "shorter": 276,
+ "chars_old": 323958,
+ "chars_new": 225365,
+ "number_continuity": {
+  "emitted": {
+   "backward_steps": 0,
+   "consecutive_pairs": 5673,
+   "single_misnumbered_units": 0,
+   "single_missing_numbers": 42,
+   "repeated_numbers": 2
+  },
+  "recut": {
+   "backward_steps": 0,
+   "consecutive_pairs": 5673,
+   "single_misnumbered_units": 0,
+   "single_missing_numbers": 42,
+   "repeated_numbers": 2
+  }
+ },
+ "page_joins": {
+  "emitted": {
+   "joins": 3999,
+   "broken": 171
+  },
+  "recut": {
+   "joins": 3922,
+   "broken": 5
+  }
+ },
+ "volumes": {
+  "المقدمة": {
+   "pages": 109,
+   "first": 9,
+   "last": 118,
+   "missing": [
+    100
+   ],
+   "out_of_order": 0,
+   "left_out": true
+  },
+  "1": {
+   "pages": 433,
+   "first": 5,
+   "last": 437,
+   "missing": [],
+   "out_of_order": 29,
+   "left_out": false
+  },
+  "2": {
+   "pages": 421,
+   "first": 5,
+   "last": 425,
+   "missing": [],
+   "out_of_order": 19,
+   "left_out": false
+  },
+  "3": {
+   "pages": 430,
+   "first": 5,
+   "last": 434,
+   "missing": [],
+   "out_of_order": 12,
+   "left_out": false
+  },
+  "4": {
+   "pages": 368,
+   "first": 5,
+   "last": 372,
+   "missing": [],
+   "out_of_order": 1,
+   "left_out": false
+  },
+  "5": {
+   "pages": 489,
+   "first": 5,
+   "last": 493,
+   "missing": [],
+   "out_of_order": 1,
+   "left_out": false
+  },
+  "6": {
+   "pages": 534,
+   "first": 5,
+   "last": 538,
+   "missing": [],
+   "out_of_order": 1,
+   "left_out": false
+  },
+  "7": {
+   "pages": 628,
+   "first": 5,
+   "last": 633,
+   "missing": [
+    632
+   ],
+   "out_of_order": 1,
+   "left_out": false
+  },
+  "8": {
+   "pages": 620,
+   "first": 5,
+   "last": 624,
+   "missing": [],
+   "out_of_order": 1,
+   "left_out": false
+  }
+ }
+}

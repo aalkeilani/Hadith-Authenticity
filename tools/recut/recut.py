@@ -122,7 +122,8 @@ def continuity(us):
             "single_missing_numbers": sum(b == a + 2 for a, b in pairs), "repeated_numbers": len(n) - len(set(n))}
 
 
-SENTENCE_END = re.compile(r'[.:؟!»")\]]\s*(?:\(¬\d+\)\.?\s*)*$')
+# "* * *" closes a book (kitab) in the Nasai edition
+SENTENCE_END = re.compile(r'(?:[.:؟!»")\]]\s*(?:\(¬\d+\)\.?\s*)*|\*)$')
 OPENS_NEW = re.compile(r"\s*(?:[٠-٩\d]+\s*-|(?:باب|ابواب)\b)")
 
 
@@ -213,7 +214,7 @@ def run(book, txt, positions_for=canonical_positions, chains_of=engine_chains):
         "longer": sum(r["new_len"] > r["old_len"] for r in rows),
         "shorter": sum(r["new_len"] < r["old_len"] for r in rows),
         "chars_old": sum(r["old_len"] for r in rows), "chars_new": sum(r["new_len"] for r in rows),
-        "number_continuity": {"emitted": continuity(old), "recut": continuity(new)}, 
+        "number_continuity": {"emitted": continuity(old), "recut": continuity(new)},
         "page_joins": {k: {"joins": n, "broken": len(b)} for k, (n, b) in (
             ("emitted", broken_joins(pages, range(len(pages)))), ("recut", broken_joins(pages, order)))},
         "volumes": vols}

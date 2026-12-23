@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R3 Tirmidhī page re-cut (2026-12-23), `automation/demos/2026-12-23-2027-R3.md`. Each automated run adds a note under
+**Latest demo:** R4 Nasāʾī page re-cut (2026-12-23), `automation/demos/2026-12-23-2031-R4.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -134,6 +134,10 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R4 (2026-12-23):** 463 of Nasāʾī's 5,718 units have a corrected candidate
+  text. For example, the hadith of the man who prayed badly (1053) is whole
+  again. It is a proposal; the Explorer still shows the old text until R7.
+  Report: `docs/proposals/nasai/README.md`.
 - **R3 (2026-12-23):** 737 of Tirmidhī's 4,249 units have a corrected candidate
   text. For example, ʿĀʾisha's account of the slander (3454) is whole again.
   It is a proposal; the Explorer still shows the old text until R7. Report:

@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R3 done. Next: R4–R8,
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R4 done. Next: R5–R8,
   then C3, C4, D1, D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
@@ -56,10 +56,10 @@ source of truth. This file holds what they do not say.
   five books an editor's introduction paginated from 1 shares page numbers
   with hadith pages. The introduction has its own label («الجزء مقدمة» or
   «المقدمة»), which `pages.py` ignores. For the Sunan books use
-  `tools/recut/recut.py`: it reads the label (R2, R3). Its
+  `tools/recut/recut.py`: it reads the label (R2–R4). Its
   `page_joins` count checks the page order without using any numbers; read
-  the joins it still flags. A trial run on Nasāʾī and Ibn Mājah completed
-  without errors; no output was written.
+  the joins it still flags. A trial run on Ibn Mājah completed without errors;
+  no output was written.
 - Muslim: one page marker opens one hadith record, so page numbers repeat;
   there is no second numbering system (R1). Never run `pages.recut` on it (it
   drops 413 hadith records). Hadith numbers restart in each kitāb, so match

@@ -36,6 +36,8 @@ class RecutTest(unittest.TestCase):
         pages = [("1", 1, "١ - حدثنا زيد عن"), ("1", 3, "بابُ الصلاة\n٢ - حدثنا بكر."), ("1", 2, "عمرو قال تم.")]
         self.assertEqual(recut.broken_joins(pages, [0, 1, 2]), (2, [(0, 1)]))
         self.assertEqual(recut.broken_joins(pages, [0, 2, 1]), (2, []))
+        ornament = [("1", 1, "آخر كتاب الجمعة\n* * *\n"), ("1", 2, "١٤ - كتاب تقصير الصلاة")]
+        self.assertEqual(recut.broken_joins(ornament, [0, 1]), (1, []))
 
     def setUp(self):
         self.rows, self.stats = recut.run("abudawud", TEXT, no_positions, words)
