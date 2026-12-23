@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B6 tombstone candidates (2026-12-23), `automation/demos/2026-12-23-0900-B6.md`. Each automated run adds a note under
+**Latest demo:** C1 tests run on GitHub on every push (2026-12-23), `automation/demos/2026-12-23-1200-C1.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -134,6 +134,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **C1 (2026-12-23):** a GitHub Actions workflow runs the test suite on every
+  push to the automation branch (`.github/workflows/tests.yml`). See the
+  «Actions» tab of the repository.
 - **B6 (2026-12-23):** 8 synthesis rows pass the round-112 duplicate rule
   against a backbone row; 4 are clear by name, 2 should be rejected. Nothing
   was merged. Table: `docs/proposals/tombstone_candidates.md`.

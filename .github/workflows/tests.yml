@@ -1,0 +1,40 @@
+# Runs the Explorer test suite on the automation branch.
+# Read-only: it builds the index into a temp dir and never writes to data/.
+# The checkout is sparse and blob-less so the job does not download the whole
+# repository (library/, archive/, results/ and data/artifacts are skipped).
+name: tests
+
+on:
+  push:
+    branches: ["claude/eloquent-fermi-z300ek"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            data/canonical
+            data/units
+            docs/proposals
+            explorer
+            tests
+            tools
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build the index (stdlib only)
+        run: python3 explorer/build_index.py
+      - name: Run the tests
+        run: python3 -m unittest discover -s tests -v
