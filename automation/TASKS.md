@@ -62,7 +62,7 @@ explorer needs.
 - [x] B4 Bottleneck position study (F-7): distribution of bottleneck chain position; position-0 rate vs posterior; is it structural? Report only, no rescoring. — done 2026-12-22: structural. The stored bottleneck is the collector's shaykh in 58,228 of 58,703 single-chain units (99.2%), because `faithful` is cumulative from the Companion side. A per-hop weakest link sits at position 0 in 39.2%. docs/proposals/bottleneck_position_audit.md
 - [x] A9 Explorer: relabel the bottleneck (B4). «Weakest link» is the collector's shaykh by construction; rename it to what it is (lowest cumulative point) on the hadith page, the narrator page and the «Weakest links» page, and show the weakest hop from the A1 hop table where Layer-3 values exist. Both builds. — done 2026-12-23, demo `automation/demos/2026-12-23-0300-A9.md`
 - [x] B5 Unscored-unit census: why `fused` is None per book (unbound link, empty chain, balagha, ...), with counts. — done 2026-12-23, `docs/proposals/unscored_units_census.md`, demo `automation/demos/2026-12-23-0600-B5.md`
-- [~] B6 Item-E tombstone candidates: synthesis rows (uid > 9830) duplicating backbone rows by the round-112 rule (≥2 shared graph neighbours OR ≥1 shared neighbour of degree < 20); proposal table. — in-progress 2026-12-23T08:27Z
+- [x] B6 Item-E tombstone candidates: synthesis rows (uid > 9830) duplicating backbone rows by the round-112 rule (≥2 shared graph neighbours OR ≥1 shared neighbour of degree < 20); proposal table. — done 2026-12-23, `docs/proposals/tombstone_candidates.md`, demo `automation/demos/2026-12-23-0900-B6.md`
 
 ## Track C — Reproducibility
 
