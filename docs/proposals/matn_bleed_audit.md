@@ -4,6 +4,8 @@ This report is read-only; nothing under `data/` changed. Tool: `tools/audits/mat
 
 > **Correction (R1, 2026-12-23):** the Muslim row below is wrong. Its 2,620 changed units (45.6%) came from matching units by repeated number; matched by record it is 419 of 5,749 (7.3%). The 386 "introduction chunks dropped" were mostly real hadith text. So the 5,901 total is overstated. See `docs/proposals/muslim/README.md`.
 
+> **Correction (R2, 2026-12-23):** Abū Dāwūd's true count is 895, not 903. The re-cut used here kept the introduction instead of the hadith page on 10 page numbers. `tools/recut/recut.py` reads the introduction's own volume label instead. See `docs/proposals/abudawud/README.md`.
+
 ## Summary
 
 - **5,901 of 32,566 units (18.1%) hold text that is not their own, or lack text that is.** The cause is the source files, not the unit cut: pages are emitted out of order, and in five books an editor's introduction is paginated from 1 alongside the hadith pages.

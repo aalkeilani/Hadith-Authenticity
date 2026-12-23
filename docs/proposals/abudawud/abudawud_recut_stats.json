@@ -1,0 +1,121 @@
+{
+ "status": "CANDIDATE - not canonical",
+ "book": "abudawud",
+ "units_old": 5206,
+ "units_new": 5206,
+ "units_only_old": 0,
+ "canonical_units_placed": 5131,
+ "changed_units": 895,
+ "changed_units_in_canonical_list": 885,
+ "by_change": {
+  "introduction_removed": 81,
+  "introduction_label_removed": 81,
+  "pages_restored": 429,
+  "foreign_pages_removed": 461
+ },
+ "chains_changed": 289,
+ "longer": 387,
+ "shorter": 508,
+ "chars_old": 513767,
+ "chars_new": 410419,
+ "number_continuity": {
+  "emitted": {
+   "backward_steps": 36,
+   "consecutive_pairs": 5050,
+   "single_misnumbered_units": 10,
+   "single_missing_numbers": 69,
+   "repeated_numbers": 22
+  },
+  "recut": {
+   "backward_steps": 26,
+   "consecutive_pairs": 5087,
+   "single_misnumbered_units": 26,
+   "single_missing_numbers": 61,
+   "repeated_numbers": 22
+  }
+ },
+ "volumes": {
+  "مقدمة": {
+   "pages": 130,
+   "first": 1,
+   "last": 130,
+   "missing": [],
+   "out_of_order": 0,
+   "left_out": true
+  },
+  "1": {
+   "pages": 491,
+   "first": 1,
+   "last": 492,
+   "missing": [
+    290
+   ],
+   "out_of_order": 51,
+   "left_out": false
+  },
+  "2": {
+   "pages": 651,
+   "first": 1,
+   "last": 651,
+   "missing": [],
+   "out_of_order": 56,
+   "left_out": false
+  },
+  "3": {
+   "pages": 618,
+   "first": 1,
+   "last": 620,
+   "missing": [
+    126,
+    144
+   ],
+   "out_of_order": 53,
+   "left_out": false
+  },
+  "4": {
+   "pages": 694,
+   "first": 1,
+   "last": 697,
+   "missing": [
+    134,
+    484,
+    510
+   ],
+   "out_of_order": 60,
+   "left_out": false
+  },
+  "5": {
+   "pages": 657,
+   "first": 1,
+   "last": 662,
+   "missing": [
+    146,
+    424,
+    484,
+    510,
+    566
+   ],
+   "out_of_order": 24,
+   "left_out": false
+  },
+  "6": {
+   "pages": 648,
+   "first": 1,
+   "last": 650,
+   "missing": [
+    70,
+    136
+   ],
+   "out_of_order": 8,
+   "left_out": false
+  },
+  "7": {
+   "pages": 545,
+   "first": 1,
+   "last": 545,
+   "missing": [],
+   "out_of_order": 1,
+   "left_out": false
+  }
+ }
+}

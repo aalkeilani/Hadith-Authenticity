@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R1 Muslim page numbering explained (2026-12-23), `automation/demos/2026-12-23-1729-R1.md`. Each automated run adds a note under
+**Latest demo:** R2 Abū Dāwūd page re-cut (2026-12-23), `automation/demos/2026-12-23-1734-R2.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -134,6 +134,10 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R2 (2026-12-23):** 895 of Abū Dāwūd's 5,206 units have a corrected
+  candidate text: missing pages restored, foreign pages and the editor's
+  introduction removed. It is a proposal; the Explorer still shows the old
+  text until R7. Report: `docs/proposals/abudawud/README.md`.
 - **R1 (2026-12-23):** Muslim's repeated page numbers are explained: the source
   file marks a page for every hadith. 1,114 of its 5,752 units also hold
   another record's text. A safe re-cut rule is written; no text changed yet.
