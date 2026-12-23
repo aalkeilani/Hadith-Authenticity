@@ -59,7 +59,7 @@ continuity before/after, 5 examples read by eye, changed units as
 `tools/recut/` script (do not break tools/bukhari).
 
 - [ ] R1 Muslim page numbering: inspect why 45.6% of units change under the re-cut (repeated page numbers are a second numbering system, numbers restart per kitāb). Decide and document a re-cut rule that is safe for Muslim; report only, with 10 examples read by eye. No re-cut output yet. — in-progress 2026-12-23T17:25Z
-- [ ] R2 Abū Dāwūd re-cut (903 units change in B2). — open
+- [ ] R2 Abū Dāwūd re-cut (903 units change in B2). — in-progress 2026-12-23T17:29Z
 - [ ] R3 Tirmidhī re-cut (736). — open
 - [ ] R4 Nasāʾī re-cut (463). — open
 - [ ] R5 Ibn Mājah re-cut (275). — open
