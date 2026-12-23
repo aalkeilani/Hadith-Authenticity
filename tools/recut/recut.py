@@ -122,6 +122,20 @@ def continuity(us):
             "single_missing_numbers": sum(b == a + 2 for a, b in pairs), "repeated_numbers": len(n) - len(set(n))}
 
 
+SENTENCE_END = re.compile(r'[.:؟!»")\]]\s*(?:\(¬\d+\)\.?\s*)*$')
+OPENS_NEW = re.compile(r"\s*(?:[٠-٩\d]+\s*-|(?:باب|ابواب)\b)")
+
+
+def broken_joins(pages, order):
+    """Page joins where the page stops mid-sentence but the next page opens a
+    new hadith or chapter. This does not use page or hadith numbers, so it
+    checks the page order independently. Joins inside the introduction do not count."""
+    joins = [(a, b) for a, b in zip(order, order[1:]) if not (pages[a][0] in INTRO and pages[b][0] in INTRO)]
+    broken = [(a, b) for a, b in joins if not SENTENCE_END.search(pages[a][2].strip())
+              and OPENS_NEW.match(re.sub("[أإآ]", "ا", mb.devoc(pages[b][2])))]
+    return len(joins), broken
+
+
 def canonical_positions(book, old):
     """Position in the canonical unit list (what the Explorer links use) per
     emitted unit. The stored list is the emitted list with some units left out,
@@ -199,7 +213,10 @@ def run(book, txt, positions_for=canonical_positions, chains_of=engine_chains):
         "longer": sum(r["new_len"] > r["old_len"] for r in rows),
         "shorter": sum(r["new_len"] < r["old_len"] for r in rows),
         "chars_old": sum(r["old_len"] for r in rows), "chars_new": sum(r["new_len"] for r in rows),
-        "number_continuity": {"emitted": continuity(old), "recut": continuity(new)}, "volumes": vols}
+        "number_continuity": {"emitted": continuity(old), "recut": continuity(new)}, 
+        "page_joins": {k: {"joins": n, "broken": len(b)} for k, (n, b) in (
+            ("emitted", broken_joins(pages, range(len(pages)))), ("recut", broken_joins(pages, order)))},
+        "volumes": vols}
     return rows, stats
 
 

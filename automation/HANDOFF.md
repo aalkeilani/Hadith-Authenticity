@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1, R2 done. Next: R3–R8,
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R3 done. Next: R4–R8,
   then C3, C4, D1, D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
@@ -34,7 +34,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (20 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (21 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -56,8 +56,10 @@ source of truth. This file holds what they do not say.
   five books an editor's introduction paginated from 1 shares page numbers
   with hadith pages. The introduction has its own label («الجزء مقدمة» or
   «المقدمة»), which `pages.py` ignores. For the Sunan books use
-  `tools/recut/recut.py`: it reads the label (R2). A trial run on Tirmidhī,
-  Nasāʾī and Ibn Mājah completed without errors; no output was written.
+  `tools/recut/recut.py`: it reads the label (R2, R3). Its
+  `page_joins` count checks the page order without using any numbers; read
+  the joins it still flags. A trial run on Nasāʾī and Ibn Mājah completed
+  without errors; no output was written.
 - Muslim: one page marker opens one hadith record, so page numbers repeat;
   there is no second numbering system (R1). Never run `pages.recut` on it (it
   drops 413 hadith records). Hadith numbers restart in each kitāb, so match

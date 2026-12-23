@@ -32,6 +32,11 @@ def words(body):
 
 
 class RecutTest(unittest.TestCase):
+    def test_broken_joins(self):
+        pages = [("1", 1, "١ - حدثنا زيد عن"), ("1", 3, "بابُ الصلاة\n٢ - حدثنا بكر."), ("1", 2, "عمرو قال تم.")]
+        self.assertEqual(recut.broken_joins(pages, [0, 1, 2]), (2, [(0, 1)]))
+        self.assertEqual(recut.broken_joins(pages, [0, 2, 1]), (2, []))
+
     def setUp(self):
         self.rows, self.stats = recut.run("abudawud", TEXT, no_positions, words)
         self.by_num = {r["num"]: r for r in self.rows}

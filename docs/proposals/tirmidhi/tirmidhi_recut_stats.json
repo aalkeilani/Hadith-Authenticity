@@ -1,0 +1,136 @@
+{
+ "status": "CANDIDATE - not canonical",
+ "book": "tirmidhi",
+ "units_old": 4249,
+ "units_new": 4249,
+ "units_only_old": 0,
+ "canonical_units_placed": 4216,
+ "changed_units": 737,
+ "changed_units_in_canonical_list": 722,
+ "by_change": {
+  "introduction_removed": 167,
+  "introduction_label_removed": 167,
+  "pages_restored": 320,
+  "foreign_pages_removed": 344
+ },
+ "chains_changed": 357,
+ "longer": 259,
+ "shorter": 478,
+ "chars_old": 607170,
+ "chars_new": 455052,
+ "number_continuity": {
+  "emitted": {
+   "backward_steps": 0,
+   "consecutive_pairs": 4203,
+   "single_misnumbered_units": 0,
+   "single_missing_numbers": 40,
+   "repeated_numbers": 0
+  },
+  "recut": {
+   "backward_steps": 0,
+   "consecutive_pairs": 4203,
+   "single_misnumbered_units": 0,
+   "single_missing_numbers": 40,
+   "repeated_numbers": 0
+  }
+ },
+ "page_joins": {
+  "emitted": {
+   "joins": 3458,
+   "broken": 88
+  },
+  "recut": {
+   "joins": 3289,
+   "broken": 3
+  }
+ },
+ "volumes": {
+  "مقدمة": {
+   "pages": 195,
+   "first": 5,
+   "last": 199,
+   "missing": [],
+   "out_of_order": 0,
+   "left_out": true
+  },
+  "1": {
+   "pages": 493,
+   "first": 3,
+   "last": 495,
+   "missing": [],
+   "out_of_order": 79,
+   "left_out": false
+  },
+  "2": {
+   "pages": 603,
+   "first": 5,
+   "last": 615,
+   "missing": [
+    40,
+    78,
+    90,
+    152,
+    218,
+    332,
+    458,
+    552
+   ],
+   "out_of_order": 67,
+   "left_out": false
+  },
+  "3": {
+   "pages": 604,
+   "first": 5,
+   "last": 616,
+   "missing": [
+    32,
+    162,
+    220,
+    250,
+    348,
+    374,
+    434,
+    564
+   ],
+   "out_of_order": 50,
+   "left_out": false
+  },
+  "4": {
+   "pages": 610,
+   "first": 5,
+   "last": 621,
+   "missing": [
+    30,
+    194,
+    210,
+    320,
+    344,
+    494,
+    556
+   ],
+   "out_of_order": 38,
+   "left_out": false
+  },
+  "5": {
+   "pages": 547,
+   "first": 5,
+   "last": 553,
+   "missing": [
+    130,
+    146
+   ],
+   "out_of_order": 20,
+   "left_out": false
+  },
+  "6": {
+   "pages": 433,
+   "first": 5,
+   "last": 438,
+   "missing": [
+    202
+   ],
+   "out_of_order": 1,
+   "left_out": false
+  }
+ }
+}
