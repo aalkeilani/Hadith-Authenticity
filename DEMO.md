@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B5 census of unscored units (2026-12-23), `automation/demos/2026-12-23-0600-B5.md`. Each automated run adds a note under
+**Latest demo:** B6 tombstone candidates (2026-12-23), `automation/demos/2026-12-23-0900-B6.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -134,6 +134,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B6 (2026-12-23):** 8 synthesis rows pass the round-112 duplicate rule
+  against a backbone row; 4 are clear by name, 2 should be rejected. Nothing
+  was merged. Table: `docs/proposals/tombstone_candidates.md`.
 - **B5 (2026-12-23):** 14,965 of 75,807 units (19.7%) have no score. 64% of
   them are one unbound name away from one. Ibn Khuzayma has no chain stored
   for 1,664 units. Report: `docs/proposals/unscored_units_census.md`.
