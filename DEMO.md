@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** C1 tests run on GitHub on every push (2026-12-23), `automation/demos/2026-12-23-1200-C1.md`. Each automated run adds a note under
+**Latest demo:** C2 headline counts re-measured and turned into tests (2026-12-23), `automation/demos/2026-12-23-1500-C2.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -134,6 +134,10 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **C2 (2026-12-23):** all 25 headline numbers in README and BENCHMARKS match
+  the canonical data and are now tests. One gap found: the Six Books
+  summaries count 1,506 units that the unit lists do not hold. Report:
+  `docs/proposals/canonical_invariants.md`.
 - **C1 (2026-12-23):** a GitHub Actions workflow runs the test suite on every
   push to the automation branch (`.github/workflows/tests.yml`). See the
   «Actions» tab of the repository.

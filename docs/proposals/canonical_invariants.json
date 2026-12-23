@@ -1,0 +1,249 @@
+{
+ "checks": [
+  {
+   "id": "narrator_rows",
+   "quoted": 11047,
+   "measured": 11047,
+   "where": "README Phase 3; BENCHMARKS «FINAL locked stack»",
+   "match": true
+  },
+  {
+   "id": "graph_edges",
+   "quoted": 88405,
+   "measured": 88405,
+   "where": "README Phase 3; BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "layer3_edges",
+   "quoted": 88697,
+   "measured": 88697,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "layer3_mean_p_link",
+   "quoted": 0.823,
+   "measured": 0.8231,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "scored_units_all",
+   "quoted": 60842,
+   "measured": 60842,
+   "where": "README Phase 3",
+   "match": true
+  },
+  {
+   "id": "six_books_scored",
+   "quoted": 25477,
+   "measured": 25477,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "ahmad_scored",
+   "quoted": 21999,
+   "measured": 21999,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "ahmad_units",
+   "quoted": 27028,
+   "measured": 27028,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "muwatta_scored",
+   "quoted": 1403,
+   "measured": 1403,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "darimi_scored",
+   "quoted": 3196,
+   "measured": 3196,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "ibn_khuzayma_scored",
+   "quoted": 2455,
+   "measured": 2455,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "ibn_hibban_scored",
+   "quoted": 6312,
+   "measured": 6312,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "median_bukhari",
+   "quoted": 0.358,
+   "measured": 0.3578,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "median_muslim",
+   "quoted": 0.542,
+   "measured": 0.5421,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "median_abudawud",
+   "quoted": 0.273,
+   "measured": 0.273,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "median_tirmidhi",
+   "quoted": 0.268,
+   "measured": 0.2679,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "median_nasai",
+   "quoted": 0.259,
+   "measured": 0.2589,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "median_ibnmajah",
+   "quoted": 0.25,
+   "measured": 0.2499,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "median_ahmad",
+   "quoted": 0.36,
+   "measured": 0.3598,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "median_muwatta",
+   "quoted": 0.348,
+   "measured": 0.3478,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "median_darimi",
+   "quoted": 0.248,
+   "measured": 0.2485,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "median_ibn_khuzayma",
+   "quoted": 0.205,
+   "measured": 0.2053,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "median_ibn_hibban",
+   "quoted": 0.11,
+   "measured": 0.1095,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "clusters",
+   "quoted": 3666,
+   "measured": 3666,
+   "where": "BENCHMARKS",
+   "match": true
+  },
+  {
+   "id": "synthesis_rows_tombstoned",
+   "quoted": 30,
+   "measured": 30,
+   "where": "BENCHMARKS «30 duplicate syntheses tombstoned»",
+   "match": true
+  }
+ ],
+ "mismatches": 0,
+ "all_measurements": {
+  "narrator_rows": 11047,
+  "rows_tombstoned_all": 37,
+  "synthesis_rows_tombstoned": 30,
+  "graph_edges": 88405,
+  "graph_edges_distinct_pairs": 88405,
+  "layer3_edges": 88697,
+  "layer3_mean_p_link": 0.8231,
+  "bukhari_units": 7064,
+  "bukhari_scored": 5834,
+  "median_bukhari": 0.3578,
+  "summary_units_bukhari": 7320,
+  "summary_agrees_bukhari": true,
+  "muslim_units": 4638,
+  "muslim_scored": 3649,
+  "median_muslim": 0.5421,
+  "summary_units_muslim": 5752,
+  "summary_agrees_muslim": true,
+  "abudawud_units": 5131,
+  "abudawud_scored": 4045,
+  "median_abudawud": 0.273,
+  "summary_units_abudawud": 5206,
+  "summary_agrees_abudawud": true,
+  "tirmidhi_units": 4216,
+  "tirmidhi_scored": 3603,
+  "median_tirmidhi": 0.2679,
+  "summary_units_tirmidhi": 4249,
+  "summary_agrees_tirmidhi": true,
+  "nasai_units": 5702,
+  "nasai_scored": 4588,
+  "median_nasai": 0.2589,
+  "summary_units_nasai": 5718,
+  "summary_agrees_nasai": true,
+  "ibnmajah_units": 4312,
+  "ibnmajah_scored": 3758,
+  "median_ibnmajah": 0.2499,
+  "summary_units_ibnmajah": 4324,
+  "summary_agrees_ibnmajah": true,
+  "six_books_scored": 25477,
+  "muwatta_units": 1893,
+  "muwatta_scored": 1403,
+  "median_muwatta": 0.3478,
+  "summary_units_muwatta": 1893,
+  "summary_agrees_muwatta": true,
+  "darimi_units": 3565,
+  "darimi_scored": 3196,
+  "median_darimi": 0.2485,
+  "summary_units_darimi": 3565,
+  "summary_agrees_darimi": true,
+  "ibn_khuzayma_units": 4559,
+  "ibn_khuzayma_scored": 2455,
+  "median_ibn_khuzayma": 0.2053,
+  "summary_units_ibn_khuzayma": 4559,
+  "summary_agrees_ibn_khuzayma": true,
+  "ibn_hibban_units": 7699,
+  "ibn_hibban_scored": 6312,
+  "median_ibn_hibban": 0.1095,
+  "summary_units_ibn_hibban": 7699,
+  "summary_agrees_ibn_hibban": true,
+  "ahmad_units": 27028,
+  "ahmad_scored": 21999,
+  "median_ahmad": 0.3598,
+  "summary_units_ahmad": 27028,
+  "summary_agrees_ahmad": true,
+  "scored_units_all": 60842,
+  "units_all": 75807,
+  "clusters": 3666,
+  "clusters_fused": 2898
+ }
+}
