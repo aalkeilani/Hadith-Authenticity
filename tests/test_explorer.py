@@ -3,6 +3,7 @@
 Run:  python -m unittest discover -s tests -v
 Stdlib only. Builds a fresh index into a temp dir from data/canonical.
 """
+import gc
 import json
 import sqlite3
 import sys
@@ -114,6 +115,14 @@ class ExplorerTests(unittest.TestCase):
                 self.assertIsNone(get("/api/unit?book=muslim&num=2")["candidate"])
         finally:
             srv.shutdown()
+            srv.server_close()
+            # Each request thread holds its own database connection. Windows cannot
+            # delete the temporary database until those connections are gone.
+            t.join(10)
+            for worker in threading.enumerate():
+                if "process_request_thread" in worker.name:
+                    worker.join(10)
+            gc.collect()
 
 
 class TestArabicUi(unittest.TestCase):
@@ -166,7 +175,10 @@ class TestLauncher(unittest.TestCase):
         sh, ps = ROOT / "run_demo.sh", ROOT / "run_demo.ps1"
         self.assertTrue(sh.exists() and ps.exists())
         self.assertIn("-Rebuild", ps.read_text(encoding="utf-8"))
-        if shutil.which("bash"):
+        # On Windows "bash" may be WSL without access to this drive; only then is
+        # the shell launcher skipped. Anywhere bash can read it, it must work.
+        if shutil.which("bash") and subprocess.run(
+                ["bash", "-c", 'test -r "$1"', "_", str(sh)], capture_output=True).returncode == 0:
             r = subprocess.run(["bash", str(sh), "--help"], capture_output=True, text=True)
             self.assertEqual(r.returncode, 0)
             self.assertIn("--rebuild", r.stdout)
