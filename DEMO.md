@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B4 bottleneck position study (2026-12-22), `automation/demos/2026-12-23-0000-B4.md`. Each automated run adds a note under
+**Latest demo:** A9 bottleneck relabelled as «chain low point», costliest hop marked (2026-12-23), `automation/demos/2026-12-23-0300-A9.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -120,11 +120,12 @@ To check that everything works, run `./run_demo.sh --check`.
    students on the left, coloured by memory posterior. Then read the critics table. Each row is a
    critic, their words, and how the model read them. Compare the memory
    posterior with the held-out Taqrib grade.
-5. **Weakest links.** Strong narrators such as Qutayba ibn Saʿid top this
-   list. Audit B4 explains why: the engine's "bottleneck" is the lowest
-   cumulative point of a chain, which is the collector's shaykh by
-   construction. Read the list as "most-used first links", not as weak
-   narrators. A relabel is queued (A9).
+5. **Chain low points** (was «Weakest links»). Strong narrators such as
+   Qutayba ibn Saʿid top this list. The page now says why: the low point is
+   the lowest cumulative point of a chain, which is the collector's shaykh by
+   construction (audit B4). Read it as "most-used first links". For the step
+   that costs a chain most, open «Links» under a chain on any hadith page and
+   look for the row tagged «costliest hop».
 6. **Narrators → search «الزهري»**, then **Text search → «بالنيات»**.
 7. **Calibration** shows two checks. First, how wide the score intervals are
    per book. Second, whether the engine's memory posterior falls as Ibn Ḥajar's
@@ -133,6 +134,10 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A9 (2026-12-23):** «Weakest link» is renamed «chain low point» everywhere
+  in both builds, with a plain note that it is the collector's shaykh by
+  construction. The «Links» table under each chain now tags the costliest
+  hop (lowest P_link × fidelity × honesty among hops with Layer-3 values).
 - **B4 (2026-12-22):** the «weakest link» shown for a chain is the collector's
   shaykh in 99% of single chains, by construction. It is not a finding about
   that narrator. See `docs/proposals/bottleneck_position_audit.md`.

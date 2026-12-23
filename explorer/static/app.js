@@ -39,7 +39,7 @@ function chainHtml(chain, bottleneck, raw) {
     const bn = n.uid === bottleneck;
     return `<div class="node ${bn ? "bn" : ""}" onclick="location.hash='#/narrator/${n.uid}'">
       <div class="nm ar" dir="rtl">${esc(n.name)}</div>${rawLine(i)}
-      <div class="meta">${bn ? "<b style='color:var(--low)'>weakest link</b><br>" : ""}
+      <div class="meta">${bn ? "<b style='color:var(--low)' title=\"Lowest cumulative reliability in the chain. This is the collector's shaykh by construction (audit B4), not a judgement on the narrator.\">chain low point</b><br>" : ""}
         memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>
         ${n.death ? "d. " + esc(n.death) + " AH" : ""} ${narratorBadges(n)}</div></div>`;
   });
@@ -73,16 +73,21 @@ function hopTable(hops, chain) {
   if (!hops || !hops.length) return "";
   const nm = (i) => (chain[i] ? esc(chain[i].name).slice(0, 38) : "?");
   const missing = hops.filter((h) => !h.unbound && !(h.graph_prov || []).length).length;
+  // A9: the costliest hop = lowest own factor p_link × fidelity × honesty, among hops that have Layer-3 values
+  const fac = hops.map((h) => (h.unbound || h.p_link == null || h.hop_fidelity == null || h.honesty == null ? null : h.p_link * h.hop_fidelity * h.honesty));
+  const withVal = fac.filter((x) => x != null).length;
+  const costly = withVal ? fac.indexOf(Math.min(...fac.filter((x) => x != null))) : -1;
   const rows = hops.map((h, i) => {
     if (h.unbound) return `<tr class="muted"><td class="ar" dir="rtl">${nm(i)} ← ${nm(i + 1)}</td><td colspan="4">unbound link: no hop parameters</td></tr>`;
     const noEdge = !(h.graph_prov || []).length;
-    return `<tr class="${noEdge ? "noedge" : ""}"><td class="ar" dir="rtl">${nm(i)} ← ${nm(i + 1)}</td>
-      <td>${h.p_link != null ? num(h.p_link, 3) : '<span class="muted">—</span>'}</td><td>${h.hop_fidelity != null ? num(h.hop_fidelity, 3) : "—"}</td><td>${h.honesty != null ? num(h.honesty, 3) : "—"}</td>
+    return `<tr class="${noEdge ? "noedge" : ""}${i === costly ? " costly" : ""}"><td class="ar" dir="rtl">${nm(i)} ← ${nm(i + 1)}</td>
+      <td>${h.p_link != null ? num(h.p_link, 3) : '<span class="muted">—</span>'}</td><td>${h.hop_fidelity != null ? num(h.hop_fidelity, 3) : "—"}</td><td>${h.honesty != null ? num(h.honesty, 3) : "—"}${i === costly ? ` <span class="badge bad" title="Lowest p_link × fidelity × honesty among this chain's hops that have Layer-3 values">costliest hop ×${num(fac[i], 2)}</span>` : ""}</td>
       <td>${noEdge ? '<span class="badge warn" title="No teacher–student edge in the graph: the engine falls back to an era-gate estimate of the link">no graph edge</span>' : esc(h.graph_prov.join(", "))}</td></tr>`;
   }).join("");
   return `<details class="hops"><summary>Links: ${hops.length} hop(s)${missing ? `, <b>${missing} without a graph edge</b>` : ", all with a graph edge"}</summary>
     <table><tr><th>student ← teacher</th><th title="probability the student really heard this teacher">P_link</th><th title="hop fidelity">fidelity</th><th>honesty</th><th>graph edge provenance</th></tr>${rows}</table>
-    <p class="muted">P_link, fidelity and honesty are the engine's Layer-3 edge parameters (ent20h). Where there is no Layer-3 edge, the engine scores the hop from an era gate and tadlis tier instead.</p></details>`;
+    <p class="muted">P_link, fidelity and honesty are the engine's Layer-3 edge parameters (ent20h). Where there is no Layer-3 edge, the engine scores the hop from an era gate and tadlis tier instead.
+    ${costly >= 0 ? `The costliest hop is the one whose own factor (P_link × fidelity × honesty) is lowest${withVal < hops.length ? `; ${hops.length - withVal} hop(s) without Layer-3 values are not compared` : ""}.` : "No hop here has Layer-3 values, so no costliest hop is marked."}</p></details>`;
 }
 
 // A2: corroboration panel (matn cluster across the eleven books)
@@ -183,7 +188,7 @@ function cardMarkdown(c) {
   L.push(`- **Routes:** ${c.score.chains_found ?? 0} found, ${c.score.chains_used ?? 0} used; best single route ${p(c.score.best_single_route)}`);
   L.push(`- **90% interval:** ${c.interval_90 ? `${p(c.interval_90.s05)} – ${p(c.interval_90.s95)}` : "not computed for this unit"}`);
   if (c.tahdhib_core) L.push(`- **Tahdhib-core score:** ${p(c.tahdhib_core.score)}${c.tahdhib_core.post_horizon_hops ? ` (after trimming ${c.tahdhib_core.post_horizon_hops} post-horizon hop(s))` : ""}`);
-  if (c.weakest_link) L.push(`- **Weakest link:** ${c.weakest_link.name} (uid ${c.weakest_link.uid})`);
+  if (c.weakest_link) L.push(`- **Chain low point** (lowest cumulative reliability; the collector's shaykh by construction, not a judgement on him): ${c.weakest_link.name} (uid ${c.weakest_link.uid})`);
   if (c.corroboration) L.push(`- **Corroboration:** cluster ${c.corroboration.cluster}, cluster score ${p(c.corroboration.cluster_score)} vs best single book ${p(c.corroboration.best_single_book)}; ${c.corroboration.members.map((m) => `${m.book} ${m.printed_number}`).join(", ")}`);
   L.push(`- **Permalink:** ${c.permalink}`, "");
   if (c.text && c.text.body) L.push("## Text", "", c.text.section ? `*${c.text.section}*` : "", c.text.body, "");
@@ -253,7 +258,7 @@ async function viewOverview() {
       <div class="muted">${(b.scored_units || 0).toLocaleString()} / ${(b.units || 0).toLocaleString()} scored</div>
       <div class="hist">${h.map((v) => `<div style="height:${(100 * v) / mx}%" title="${v}"></div>`).join("")}</div>
       <div class="hist-axis"><span>0</span><span>0.5</span><span>1</span></div>
-      <div style="margin-top:.4rem"><a href="#/hadith/${b.book}/1">open first hadith</a> · <a href="#/bottlenecks/${b.book}">weakest links</a></div></div>`;
+      <div style="margin-top:.4rem"><a href="#/hadith/${b.book}/1">open first hadith</a> · <a href="#/bottlenecks/${b.book}">chain low points</a></div></div>`;
   }).join("")}</div>
   <p class="muted">Canonical stack: ${esc(o.meta.canonical_stack)}</p>`;
 }
@@ -283,7 +288,7 @@ async function viewHadith(book, n) {
         <li>${u.n_chains || 0} chain(s) found, ${u.n_used || 0} used in the fusion${u.n_used > 1 ? " — corroboration across routes lifted the score from the best single route (" + pct(u.best_single) + ")" : ""}.</li>
         ${u.s05 != null ? `<li>90% interval from narrator-parameter uncertainty: ${pct(u.s05)} – ${pct(u.s95)}.</li>` : "<li class='muted'>No Monte-Carlo interval computed for this unit yet (Item G covers a stratified sample).</li>"}
         ${u.score_core != null ? `<li>Tahdhib-core score (only well-evidenced narrators): ${pct(u.score_core)}${u.post_horizon_hops ? `, after trimming ${u.post_horizon_hops} post-horizon hop(s)` : ""}.</li>` : ""}
-        ${bn ? `<li>Weakest link: <a href="#/narrator/${bn.uid}"><span class="ar">${esc(bn.name)}</span></a> — the narrator whose reliability most limits this chain.</li>` : ""}
+        ${bn ? `<li>Chain low point: <a href="#/narrator/${bn.uid}"><span class="ar">${esc(bn.name)}</span></a> <span class="muted">(lowest cumulative reliability; the collector's shaykh by construction, not a judgement on him)</span></li>` : ""}
         ${u.balagha ? "<li>Balagha (no connected chain stated).</li>" : ""}
       </ul></div>
       <div><h3>Text ${u.section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(u.section)}</span>` : ""}</h3>
@@ -333,7 +338,7 @@ async function viewNarrator(uid) {
       <div class="card"><div class="muted">Memory (ḍabṭ) posterior</div><div>${latentBar(n.mem_mean, n.mem_sd)}</div></div>
       <div class="card"><div class="muted">Honesty (ʿadāla) posterior</div><div>${latentBar(n.hon_mean, n.hon_sd)}</div></div>
       <div class="card"><div class="muted">Critic observations</div><div class="kpi">${n.n_obs ?? 0}</div></div>
-      <div class="card"><div class="muted">Weakest link in</div><div class="kpi">${n.bottleneck_count}</div><div class="muted">units</div></div>
+      <div class="card"><div class="muted" title="Lowest cumulative reliability in the chain. This is the collector's shaykh by construction (audit B4), not a judgement on the narrator.">Chain low point in</div><div class="kpi">${n.bottleneck_count}</div><div class="muted">units</div></div>
       <div class="card"><div class="muted">Death (AH)</div><div class="kpi">${esc(n.death ?? "—")}</div></div>
       <div class="card"><div class="muted">Ibn Ḥajar's Taqrīb grade <span class="badge" title="Held-out benchmark: never used to fit the model">held out</span></div><div class="ar" dir="rtl">${esc(n.taqrib_grade ?? "—")}</div></div>
     </div>
@@ -346,16 +351,16 @@ async function viewNarrator(uid) {
     <div class="two"><div><h3>Teachers (${n.teachers.length})</h3><div dir="rtl">${people(n.teachers)}</div></div>
     <div><h3>Students (${n.students.length})</h3><div dir="rtl">${people(n.students)}</div></div></div>
     <h3>Hadiths whose chains include this narrator</h3>
-    <table><tr><th>Book</th><th>No.</th><th>Score</th><th></th></tr>${n.units.map((u) => `<tr><td>${esc(u.book)}</td><td><a href="#/hadith/${u.book}/@${u.pos}">${esc(u.num)}</a></td><td>${pct(u.fused)}</td><td>${u.is_bottleneck ? '<span class="badge bad">weakest link</span>' : ""}</td></tr>`).join("")}</table>`;
+    <table><tr><th>Book</th><th>No.</th><th>Score</th><th></th></tr>${n.units.map((u) => `<tr><td>${esc(u.book)}</td><td><a href="#/hadith/${u.book}/@${u.pos}">${esc(u.num)}</a></td><td>${pct(u.fused)}</td><td>${u.is_bottleneck ? '<span class="badge bad">chain low point</span>' : ""}</td></tr>`).join("")}</table>`;
 }
 
 async function viewBottlenecks(book) {
   if (!BOOKS.length) BOOKS = (await api("/api/overview")).books;
   const r = await api(`/api/bottlenecks?book=${book || ""}`);
-  $app.innerHTML = `<h2>Weakest links</h2>
-    <p class="muted">Narrators who most often limit a chain's score. These are where better biographical evidence would move the most scores.</p>
+  $app.innerHTML = `<h2>Chain low points</h2>
+    <p class="muted">For each chain the engine records the narrator with the lowest <i>cumulative</i> reliability, counted from the Companion's side. Along a single chain that value can only fall, so the low point is the collector's own shaykh in 99.2% of single-chain units (audit B4). This list therefore shows the <b>most-used first links</b>. It does not rank narrators by weakness. For the step that costs a chain most, open «Links» under any chain and look for the costliest hop.</p>
     <div class="row"><select id="b"><option value="">All eleven books</option>${BOOKS.map((b) => `<option value="${b.book}" ${b.book === book ? "selected" : ""}>${esc(b.name_en)}</option>`).join("")}</select></div>
-    <table><tr><th>Narrator</th><th>Units where weakest</th><th>Mean score of those units</th><th>memory</th><th>obs</th></tr>
+    <table><tr><th>Narrator</th><th>Units where he is the low point</th><th>Mean score of those units</th><th>memory</th><th>obs</th></tr>
     ${r.results.map((x) => `<tr><td dir="rtl"><a class="ar" href="#/narrator/${x.uid}">${esc(x.narrator?.name)}</a> ${narratorBadges(x.narrator)}</td><td>${x.n}</td><td>${pct(x.mean_fused)}</td><td>${num(x.narrator?.mem_mean)}</td><td>${x.narrator?.n_obs ?? 0}</td></tr>`).join("")}</table>`;
   document.getElementById("b").onchange = (e) => (location.hash = `#/bottlenecks/${e.target.value}`);
 }
@@ -388,7 +393,7 @@ function viewAbout() {
   $app.innerHTML = `<h2>How to read this</h2><div class="card explain"><ul>
   <li><b>Chain score</b> — the engine's probability that the chain transmitted the report faithfully, fusing every route it could bind. It is an isnad-only estimate; the matn layer is firewalled and is not shown here.</li>
   <li><b>Interval</b> — a 90% band from Monte-Carlo draws over narrator parameters (Item G). Narrow band: the evidence is consistent. Wide band: thin or conflicting biography evidence.</li>
-  <li><b>Weakest link</b> — the narrator that limits the chain most. Improving evidence about this person moves the score most.</li>
+  <li><b>Chain low point</b>: the narrator with the lowest cumulative reliability in the chain. It is the collector's shaykh by construction, so it does not single him out as weak. The <b>costliest hop</b> in the «Links» table is the single step that lowers the score most.</li>
   <li><b>Memory / honesty</b> — the two latent traits fitted from the critics' words (graded-response model). Values are on the model's latent scale; ± is the posterior standard deviation.</li>
   <li><b>Synthesis row</b> — a narrator reconstructed from Taqrib cross-references rather than a full Tahdhib biography; evidence is thinner.</li>
   <li><b>Taqrib grade</b> — shown for comparison only. It was held out and never used to fit the model, so it serves as an independent check.</li>
@@ -433,7 +438,9 @@ const AR_UI = {
   "Show": "اعرض", "‹ prev": "‹ السابق", "next ›": "التالي ›", "Search": "ابحث", "Text": "النص", "Isnad": "الإسناد",
   "Evidence card:": "بطاقة الأدلة:", "Copy permalink": "انسخ الرابط الدائم", "Download JSON": "تنزيل JSON", "Download Markdown": "تنزيل Markdown",
   "Link copied.": "تم نسخ الرابط.", "JSON card downloaded.": "تم تنزيل بطاقة JSON.", "Markdown card downloaded.": "تم تنزيل بطاقة Markdown.",
-  "weakest link": "أضعف حلقة", "memory": "الضبط", "honesty": "العدالة", "no posterior": "لا تقدير", "unfitted": "غير مقدَّر",
+  "weakest link": "أضعف حلقة", "chain low point": "أدنى نقطة تراكمية", "Chain low points": "أدنى النقاط التراكمية", "chain low points": "أدنى النقاط التراكمية",
+  "Chain low point:": "أدنى نقطة تراكمية:", "Chain low point in": "أدنى نقطة تراكمية في", "Units where he is the low point": "وحدات هو أدنى نقطة فيها",
+  "(lowest cumulative reliability; the collector's shaykh by construction, not a judgement on him)": "(أدنى موثوقية تراكمية؛ وهو شيخ المصنِّف بحكم طريقة الحساب، وليس حكمًا عليه)", "memory": "الضبط", "honesty": "العدالة", "no posterior": "لا تقدير", "unfitted": "غير مقدَّر",
   "Companion": "صحابي", "synthesis row": "صف مركّب", "ambiguous posterior key": "مفتاح تقدير ملتبس", "held out": "محجوب عن التدريب",
   "unbound link — name not resolved to a narrator": "حلقة غير مربوطة: لم يُعرَّف الاسم براوٍ", "unbound link: name not resolved to a narrator": "حلقة غير مربوطة: لم يُعرَّف الاسم براوٍ",
   "No chain bound.": "لا سند مربوط.", "Two readings of this isnad.": "قراءتان لهذا الإسناد.", "chain check": "فحص السند", "unresolved": "غير محلول",

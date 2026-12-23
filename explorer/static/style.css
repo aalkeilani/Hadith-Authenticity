@@ -78,3 +78,4 @@ html[dir=rtl] .prog, html[dir=rtl] .ego svg, html[dir=rtl] .hops svg { direction
 html[dir=rtl] body { font-family: "Amiri", "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif; }
 html[dir=rtl] .node .meta { direction: rtl; text-align: right; }
 html[dir=rtl] th, html[dir=rtl] td { text-align: right; }
+.hops tr.costly td:first-child { border-inline-start: 3px solid var(--low, #b4532a); }

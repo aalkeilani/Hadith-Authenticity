@@ -130,6 +130,19 @@ class TestArabicUi(unittest.TestCase):
         self.assertEqual(tables[0], tables[1])
 
 
+class TestBottleneckLabel(unittest.TestCase):
+    def test_relabelled_in_both_builds(self):
+        # A9: no visible "weakest link" label; the costliest hop is marked
+        for build in ("static", "web"):
+            html = (ROOT / "explorer" / build / "index.html").read_text(encoding="utf-8")
+            js = (ROOT / "explorer" / build / "app.js").read_text(encoding="utf-8")
+            self.assertIn("Chain low points", html)
+            self.assertNotIn("Weakest link", html)
+            self.assertIn("costliest hop", js)
+            visible = js[: js.index("const AR_UI = {")].replace("weakest_link", "")
+            self.assertNotIn("eakest link", visible)
+
+
 class TestLauncher(unittest.TestCase):
     def test_launchers_present(self):
         # A7: both launchers ship; the shell one parses and prints its help
