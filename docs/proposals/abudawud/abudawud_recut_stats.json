@@ -5,19 +5,19 @@
  "units_new": 5206,
  "units_only_old": 0,
  "canonical_units_placed": 5131,
- "changed_units": 895,
- "changed_units_in_canonical_list": 885,
+ "changed_units": 894,
+ "changed_units_in_canonical_list": 884,
  "by_change": {
   "introduction_removed": 81,
   "introduction_label_removed": 81,
-  "pages_restored": 429,
+  "pages_restored": 426,
   "foreign_pages_removed": 461
  },
  "chains_changed": 289,
- "longer": 387,
- "shorter": 508,
- "chars_old": 513767,
- "chars_new": 410419,
+ "longer": 385,
+ "shorter": 509,
+ "chars_old": 513442,
+ "chars_new": 406847,
  "number_continuity": {
   "emitted": {
    "backward_steps": 36,
@@ -32,6 +32,44 @@
    "single_misnumbered_units": 26,
    "single_missing_numbers": 61,
    "repeated_numbers": 22
+  }
+ },
+ "title_pages_left_out": [
+  "1/1",
+  "1/2",
+  "2/1",
+  "2/2",
+  "2/3",
+  "2/4",
+  "3/1",
+  "3/2",
+  "3/3",
+  "3/4",
+  "4/1",
+  "4/2",
+  "4/3",
+  "4/4",
+  "5/1",
+  "5/2",
+  "5/3",
+  "5/4",
+  "6/1",
+  "6/2",
+  "6/3",
+  "6/4",
+  "7/1",
+  "7/2",
+  "7/3",
+  "7/4"
+ ],
+ "page_joins": {
+  "emitted": {
+   "joins": 4385,
+   "broken": 238
+  },
+  "recut": {
+   "joins": 4277,
+   "broken": 1
   }
  },
  "volumes": {

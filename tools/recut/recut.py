@@ -14,7 +14,9 @@ number is hadith. Here the label is read, so nothing is guessed:
 
   1. gather each labelled volume's pages wherever they were emitted;
   2. leave out the volume labelled as the introduction;
-  3. sort the volumes and, inside each, the pages by number.
+  3. leave out each volume's title pages: its copyright page and the pages
+     before it (the run stops if one of them holds a hadith);
+  4. sort the volumes and, inside each, the pages by number.
 
 A page number that repeats inside one labelled volume stops the run: that
 needs a rule of its own. So does a book listed in OTHER_RULE.
@@ -46,6 +48,9 @@ TAG = re.compile("\uE000(\\d+)\uE001")      # private-use tag: index of a page i
 INTRO_LABEL = re.compile(r"########## الجزء (?:ال)?مقدمة ##########")
 
 
+COPYRIGHT = re.compile("جميع الحقوق|حقوق الطبع")
+
+
 def split_pages(txt):
     """-> [(label, page, text)] in emitted order. Text outside any page must be the file header."""
     out, label, page, pos = [], None, None, 0
@@ -65,13 +70,29 @@ def split_pages(txt):
     return out
 
 
+def title_pages(pages):
+    """-> indexes of the publisher's pages that open a volume: its copyright page
+    and the pages before it. Once the pages are sorted they would follow the last
+    hadith of the volume before."""
+    out = set()
+    for label in {p[0] for p in pages} - INTRO:
+        vol = sorted((i for i, p in enumerate(pages) if p[0] == label), key=lambda i: pages[i][1])
+        last = max((k for k, i in enumerate(vol[:6]) if COPYRIGHT.search(mb.devoc(pages[i][2]))), default=-1)
+        out.update(vol[:last + 1])
+    with_units = [pages[i][:2] for i in out if mb.cut(pages[i][2], "numbered")]
+    if with_units:
+        raise ValueError(f"title pages hold hadith units: {with_units}")
+    return out
+
+
 def recut_order(pages):
-    """-> page indexes in re-cut order, introduction left out."""
+    """-> page indexes in re-cut order, introduction and title pages left out."""
     seen = Counter((label, page) for label, page, _ in pages)
     repeated = [k for k, n in seen.items() if n > 1]
     if repeated:
         raise ValueError(f"page numbers repeat inside a volume: {repeated[:5]}")
-    keep = [i for i, (label, _, _) in enumerate(pages) if label not in INTRO]
+    titles = title_pages(pages)
+    keep = [i for i, (label, _, _) in enumerate(pages) if label not in INTRO and i not in titles]
     return sorted(keep, key=lambda i: (int(pages[i][0]), pages[i][1]))
 
 
@@ -198,7 +219,7 @@ def run(book, txt, positions_for=canonical_positions, chains_of=engine_chains):
         raise ValueError("emitted-order units differ from the engine's cut")
     positions = positions_for(book, old)
     rows = compare(pages, old, new, positions, book, chains_of)
-    vols = {}
+    vols, titles = {}, title_pages(pages)
     for label in dict.fromkeys(p[0] for p in pages):
         nums = [p for l, p, _ in pages if l == label]
         vols[label] = {"pages": len(nums), "first": min(nums), "last": max(nums),
@@ -215,6 +236,7 @@ def run(book, txt, positions_for=canonical_positions, chains_of=engine_chains):
         "shorter": sum(r["new_len"] < r["old_len"] for r in rows),
         "chars_old": sum(r["old_len"] for r in rows), "chars_new": sum(r["new_len"] for r in rows),
         "number_continuity": {"emitted": continuity(old), "recut": continuity(new)},
+        "title_pages_left_out": [f"{pages[i][0]}/{pages[i][1]}" for i in sorted(titles, key=lambda i: pages[i][:2])],
         "page_joins": {k: {"joins": n, "broken": len(b)} for k, (n, b) in (
             ("emitted", broken_joins(pages, range(len(pages)))), ("recut", broken_joins(pages, order)))},
         "volumes": vols}

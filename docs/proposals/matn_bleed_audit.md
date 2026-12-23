@@ -4,11 +4,13 @@ This report is read-only; nothing under `data/` changed. Tool: `tools/audits/mat
 
 > **Correction (R1, 2026-12-23):** the Muslim row below is wrong. Its 2,620 changed units (45.6%) came from matching units by repeated number; matched by record it is 419 of 5,749 (7.3%). The 386 "introduction chunks dropped" were mostly real hadith text. So the 5,901 total is overstated. See `docs/proposals/muslim/README.md`.
 
-> **Correction (R2, 2026-12-23):** Abū Dāwūd's true count is 895, not 903. The re-cut used here kept the introduction instead of the hadith page on 10 page numbers. `tools/recut/recut.py` reads the introduction's own volume label instead. See `docs/proposals/abudawud/README.md`.
+> **Correction (R2, 2026-12-23):** Abū Dāwūd's true count is 894, not 903. The re-cut used here kept the introduction instead of the hadith page on 10 page numbers. `tools/recut/recut.py` reads the introduction's own volume label instead. See `docs/proposals/abudawud/README.md`.
 >
 > **Correction (R3, 2026-12-23):** Tirmidhī's true count is 737, not 736, and the re-cut used here gave 35 units the wrong text. See `docs/proposals/tirmidhi/README.md`.
 >
 > **Correction (R4, 2026-12-23):** Nasāʾī's count of 463 stands, but the re-cut used here gave 8 units a different text. See `docs/proposals/nasai/README.md`.
+>
+> **Correction (R5, 2026-12-23):** Ibn Mājah's true count is 273, not 275, and the re-cut used here gave 3 units a different text. See `docs/proposals/ibnmajah/README.md`.
 
 ## Summary
 

@@ -1,0 +1,140 @@
+{
+ "status": "CANDIDATE - not canonical",
+ "book": "ibnmajah",
+ "units_old": 4324,
+ "units_new": 4324,
+ "units_only_old": 0,
+ "canonical_units_placed": 4312,
+ "changed_units": 273,
+ "changed_units_in_canonical_list": 271,
+ "by_change": {
+  "introduction_removed": 37,
+  "introduction_label_removed": 37,
+  "pages_restored": 114,
+  "foreign_pages_removed": 130
+ },
+ "chains_changed": 103,
+ "longer": 109,
+ "shorter": 164,
+ "chars_old": 164544,
+ "chars_new": 125871,
+ "number_continuity": {
+  "emitted": {
+   "backward_steps": 3,
+   "consecutive_pairs": 4298,
+   "single_misnumbered_units": 2,
+   "single_missing_numbers": 17,
+   "repeated_numbers": 4
+  },
+  "recut": {
+   "backward_steps": 2,
+   "consecutive_pairs": 4299,
+   "single_misnumbered_units": 2,
+   "single_missing_numbers": 17,
+   "repeated_numbers": 4
+  }
+ },
+ "title_pages_left_out": [
+  "2/1",
+  "2/3",
+  "2/4",
+  "3/1",
+  "3/3",
+  "3/4",
+  "4/1",
+  "4/3",
+  "4/4",
+  "5/1",
+  "5/3",
+  "5/4"
+ ],
+ "page_joins": {
+  "emitted": {
+   "joins": 3001,
+   "broken": 95
+  },
+  "recut": {
+   "joins": 2951,
+   "broken": 4
+  }
+ },
+ "volumes": {
+  "مقدمة": {
+   "pages": 59,
+   "first": 1,
+   "last": 60,
+   "missing": [
+    34
+   ],
+   "out_of_order": 0,
+   "left_out": true
+  },
+  "1": {
+   "pages": 512,
+   "first": 1,
+   "last": 514,
+   "missing": [
+    2,
+    472
+   ],
+   "out_of_order": 19,
+   "left_out": false
+  },
+  "2": {
+   "pages": 657,
+   "first": 1,
+   "last": 659,
+   "missing": [
+    2,
+    430
+   ],
+   "out_of_order": 28,
+   "left_out": false
+  },
+  "3": {
+   "pages": 689,
+   "first": 1,
+   "last": 699,
+   "missing": [
+    2,
+    52,
+    178,
+    268,
+    406,
+    458,
+    470,
+    542,
+    572,
+    636
+   ],
+   "out_of_order": 13,
+   "left_out": false
+  },
+  "4": {
+   "pages": 718,
+   "first": 1,
+   "last": 725,
+   "missing": [
+    2,
+    22,
+    298,
+    332,
+    396,
+    462,
+    628
+   ],
+   "out_of_order": 1,
+   "left_out": false
+  },
+  "5": {
+   "pages": 388,
+   "first": 1,
+   "last": 389,
+   "missing": [
+    2
+   ],
+   "out_of_order": 1,
+   "left_out": false
+  }
+ }
+}

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R4 Nasāʾī page re-cut (2026-12-23), `automation/demos/2026-12-23-2031-R4.md`. Each automated run adds a note under
+**Latest demo:** R5 Ibn Mājah page re-cut (2026-12-23), `automation/demos/2026-12-23-2327-R5.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -134,6 +134,10 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R5 (2026-12-23):** 273 of Ibn Mājah's 4,324 units have a corrected candidate
+  text. For example, Jābir's account of the Ḥajj (3074) is whole again. All
+  four Sunan books are now done. It is a proposal; the Explorer still shows the
+  old text until R7. Report: `docs/proposals/ibnmajah/README.md`.
 - **R4 (2026-12-23):** 463 of Nasāʾī's 5,718 units have a corrected candidate
   text. For example, the hadith of the man who prayed badly (1053) is whole
   again. It is a proposal; the Explorer still shows the old text until R7.
@@ -142,7 +146,7 @@ To check that everything works, run `./run_demo.sh --check`.
   text. For example, ʿĀʾisha's account of the slander (3454) is whole again.
   It is a proposal; the Explorer still shows the old text until R7. Report:
   `docs/proposals/tirmidhi/README.md`.
-- **R2 (2026-12-23):** 895 of Abū Dāwūd's 5,206 units have a corrected
+- **R2 (2026-12-23):** 894 of Abū Dāwūd's 5,206 units have a corrected
   candidate text: missing pages restored, foreign pages and the editor's
   introduction removed. It is a proposal; the Explorer still shows the old
   text until R7. Report: `docs/proposals/abudawud/README.md`.

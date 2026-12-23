@@ -32,6 +32,14 @@ def words(body):
 
 
 class RecutTest(unittest.TestCase):
+    def test_title_pages_left_out(self):
+        pages = [("1", 1, "١ - حدثنا زيد"), ("2", 1, "السنن"), ("2", 4, "جَميع الحقوق محفوظة\n٢٢١ - هاتف"),
+                 ("2", 5, "٢ - حدثنا بكر")]
+        self.assertEqual(recut.title_pages(pages), {1, 2})
+        self.assertEqual(recut.recut_order(pages), [0, 3])
+        with self.assertRaises(ValueError):
+            recut.title_pages([("2", 1, "١ - حدثنا زيد"), ("2", 2, "حقوق الطبع محفوظة")])
+
     def test_broken_joins(self):
         pages = [("1", 1, "١ - حدثنا زيد عن"), ("1", 3, "بابُ الصلاة\n٢ - حدثنا بكر."), ("1", 2, "عمرو قال تم.")]
         self.assertEqual(recut.broken_joins(pages, [0, 1, 2]), (2, [(0, 1)]))

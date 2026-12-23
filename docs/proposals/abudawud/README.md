@@ -3,9 +3,14 @@
 Nothing under `data/` changed. This folder holds candidate unit texts for Pax
 to adopt or reject. Tool: `tools/recut/recut.py`.
 
+> **Updated by R5 (2026-12-23).** The first version of this proposal added the
+> publisher's title pages (pages 1–4 of volumes 2–7) to six hadiths: 660, 1555,
+> 2312, 3088, 3854 and 4595. The tool now leaves those pages out, and the files
+> and counts here are the corrected ones. 660 no longer changes at all.
+
 ## Answer
 
-- **895 of 5,206 units (17.2%) change.** 885 of them are in the canonical list
+- **894 of 5,206 units (17.2%) change.** 884 of them are in the canonical list
   of 5,131 units.
 - **The engine extracts a different chain for 289 of the changed units.**
 - **No unit is lost or added**, and every unit still starts on the same page.
@@ -36,14 +41,14 @@ editions, manuscript descriptions and plates. None contains a hadith unit.
 
 | | units |
 |---|---:|
-| regained pages of their own | 429 |
+| regained pages of their own | 426 |
 | lost pages of another hadith | 461 |
 | lost pages of the introduction | 81 |
-| **changed in total** (a unit can be in several rows) | **895** |
-| longer / shorter after | 387 / 508 |
+| **changed in total** (a unit can be in several rows) | **894** |
+| longer / shorter after | 385 / 509 |
 | extracted chain changed | 289 |
 
-Characters in the changed units went from 513,767 to 410,419. Among the 289
+Characters in the changed units went from 513,442 to 406,847. Among the 289
 changed chains the longest route got longer in 164, shorter in 103, and stayed
 the same length in 22. A longer chain is not always better: in unit 14 the
 extractor now also picks up Abū Dāwūd's closing remark on al-Aʿmash.
@@ -58,6 +63,9 @@ because the blank lines at a page break differ. They are not in the file.
 | hadith number steps back | 36 | 26 |
 | next unit has the next number | 5,050 | 5,087 |
 | one number missing | 69 | 61 |
+
+Page joins (the check added in R3): 238 broken as emitted, 1 after. The one left
+is a correct join after a footnote.
 
 All 26 remaining backward steps come from wrong or repeated numbers in the
 source, not from page order. In most, a single unit is misnumbered between
@@ -80,7 +88,7 @@ One is a pair: 3707, **3758**, **3759**, 3710, on consecutive pages.
 
 ## Files
 
-- `abudawud_recut_units.jsonl`: the 895 changed units, old and new text
+- `abudawud_recut_units.jsonl`: the 894 changed units, old and new text
   (devocalised), pages before and after, extracted chains before and after.
   `canonical_pos` is the unit's position in the canonical list; the Explorer
   uses it in its links. Use it, not `num`: 22 printed numbers are repeats.
@@ -97,7 +105,7 @@ One is a pair: 3707, **3758**, **3759**, 3710, on consecutive pages.
 
 ## Not checked
 
-- Seven units were read, not all 895. The rest rests on the counts above.
+- Seven units were read, not all 894. The rest rests on the counts above.
 - Chains were extracted, not bound or scored, so the effect on scores is unknown.
 - No comparison with the printed edition.
 
