@@ -70,6 +70,8 @@ What this means:
   units that B5 could not see. They are probably units from which no chain
   was extracted (the Six Books lists contain no chainless unit, while the
   other five books do), but the files do not say.
+  **Confirmed by R1 (2026-12-23):** the engine skips units with no extracted
+  chain; the counts match in all six books (`tools/audits/no_chain_units.py`).
 - Muslim accounts for 1,114 of the 1,506.
 
 A second, smaller difference: the summaries' `multi_chain_units` is lower

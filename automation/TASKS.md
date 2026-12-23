@@ -58,13 +58,15 @@ continuity before/after, 5 examples read by eye, changed units as
 `<book>_recut_units.jsonl` + stats json, a README, and a generalised
 `tools/recut/` script (do not break tools/bukhari).
 
-- [ ] R1 Muslim page numbering: inspect why 45.6% of units change under the re-cut (repeated page numbers are a second numbering system, numbers restart per kitāb). Decide and document a re-cut rule that is safe for Muslim; report only, with 10 examples read by eye. No re-cut output yet. — in-progress 2026-12-23T17:25Z
-- [ ] R2 Abū Dāwūd re-cut (903 units change in B2). — in-progress 2026-12-23T17:29Z
+- [x] R1 Muslim page numbering: inspect why 45.6% of units change under the re-cut (repeated page numbers are a second numbering system, numbers restart per kitāb). Decide and document a re-cut rule that is safe for Muslim; report only, with 10 examples read by eye. No re-cut output yet. — done 2026-12-23: no second numbering system; one page marker = one hadith record (7,495 records, 2,200 pages). `pages.recut` drops 413 hadith records in Muslim: do not use it there. True change 419 units (7.3%), not 45.6%. 1,114 units hold several records. Rule: drop nothing, order by page then number, cut at records. docs/proposals/muslim/README.md
+- [ ] R2 Abū Dāwūd re-cut (903 units change in B2). Read the 129 dropped chunks first: R1 showed the drop rule removes real text in Muslim. Same check for R3–R5. — in-progress 2026-12-23T17:29Z
 - [ ] R3 Tirmidhī re-cut (736). — open
 - [ ] R4 Nasāʾī re-cut (463). — open
 - [ ] R5 Ibn Mājah re-cut (275). — open
-- [ ] R6 Muslim re-cut, using the R1 rule (depends on R1). — open
+- [ ] R6 Muslim re-cut, using the R1 rule (depends on R1). Use `ordered()` in tools/recut/muslim_records.py, not `pages.recut`. Deliver (a) cleaned text of the existing 5,752 units and (b) a separate list of the ~1,600 records the engine never cut as units; match by record; ship a position map. — open
 - [ ] R7 Explorer: show the re-cut text beside the canonical text for changed units in the five books, as the Bukhari comparison panel does (both builds; labelled proposal). — open
+
+- [ ] R8 Explorer: show the right text on Muslim pages. `data/units/matn_units.jsonl` repeats one text for every unit sharing a printed number (4,147 of 4,638 Muslim units wrong; Abū Dāwūd 21, Ibn Mājah 4, Bukhari 2, Nasāʾī 2; found in R1). Take each unit's text by position from the source, using the engine's cut minus chainless units (tools/audits/no_chain_units.py reproduces the stored counts), keep canonical data untouched, label it, update both builds and text search; report how many of the clusters with Muslim members were built on a wrong text. — open
 
 ## Track A — Explorer
 

@@ -10,6 +10,8 @@ Per volume, back-to-back repeats of one page marker are first collapsed into one
 - **bad transitions**: page breaks where the next page is not the following page. Text that crosses such a break runs into the wrong page. Missing blank pages also count, so this is an upper bound.
 - **label switches**: how often the volume label changes. A clean book switches (volumes − 1) times.
 
+> **Update (R1, 2026-12-23):** Muslim has no second page-number system. Its export opens one marker per hadith, not per page. See `docs/proposals/muslim/README.md`.
+
 | text | status | pages | displaced | bad transitions | descents | non-adjacent repeats | volume-label switches (volumes) |
 |---|---|---|---|---|---|---|---|
 | ʿIlal Ibn Abī Ḥātim (`ilal_ibn_abi_hatim.txt`) | out of order | 4,011 | 1,160 | 2,003 | 171 | 0 | 1,857 (6) |

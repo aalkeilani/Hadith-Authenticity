@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** C2 headline counts re-measured and turned into tests (2026-12-23), `automation/demos/2026-12-23-1500-C2.md`. Each automated run adds a note under
+**Latest demo:** R1 Muslim page numbering explained (2026-12-23), `automation/demos/2026-12-23-1729-R1.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -134,6 +134,13 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R1 (2026-12-23):** Muslim's repeated page numbers are explained: the source
+  file marks a page for every hadith. 1,114 of its 5,752 units also hold
+  another record's text. A safe re-cut rule is written; no text changed yet.
+  Report: `docs/proposals/muslim/README.md`.
+  **Warning:** the hadith text shown on most Muslim pages (4,147 of 4,638) is
+  from another hadith with the same printed number. The chain and score are
+  not affected by this. A fix is queued (R8).
 - **C2 (2026-12-23):** all 25 headline numbers in README and BENCHMARKS match
   the canonical data and are now tests. One gap found: the Six Books
   summaries count 1,506 units that the unit lists do not hold. Report:
