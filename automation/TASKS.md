@@ -67,7 +67,7 @@ explorer needs.
 ## Track C — Reproducibility
 
 - [x] C0 Explorer smoke/integrity tests (tests/test_explorer.py) — done 2026-12-11
-- [ ] C1 GitHub Actions workflow running the tests on the claude branch (sparse checkout of data/canonical + data/units only). — open
+- [~] C1 GitHub Actions workflow running the tests on the claude branch (sparse checkout of data/canonical + data/units only). — in-progress 2026-12-23T11:27Z
 - [ ] C2 Canonical invariant tests: counts in README/BENCHMARKS (11,047 rows, 88,405 edges, 60,842 units, per-book medians) re-measured from data/canonical; any doc/artifact mismatch reported, not "fixed". — open
 - [ ] C3 Provenance map: static scan of engine/ for which script writes which data/canonical file and reads which inputs; docs/PROVENANCE.md. — open
 - [ ] C4 Read-only re-measurement of Spearman vs held-out Taqrib from the ent19 posteriors (frozen cohort definition from results/frozen_cohort_keys.json); compare to the 0.708 headline. — open
