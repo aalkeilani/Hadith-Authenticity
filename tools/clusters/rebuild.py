@@ -125,7 +125,10 @@ def signatures(texts, rows, companions, cs, header):
 
 
 def ahmad_side(cs, item7, header):
-    """-> (rows that were clustered, their signatures by position, number of changed ones)."""
+    """-> (rows that were clustered, their positions in the book, their signatures).
+
+    Rows marked `continuation` are not clustered, so the n-th clustered row is not at
+    position n of the book."""
     scored = load("musnad_ahmad_scored_v4.json")["units"]["ahmad"]
     with open(ROOT / "data/units/musnad_units.jsonl", encoding="utf-8") as fh:
         raw = [json.loads(line) for line in fh]
@@ -135,7 +138,7 @@ def ahmad_side(cs, item7, header):
     rows = [scored[k] for k in keep]
     if [u["num"] for u in rows] != [x["num"] for x in item7]:
         raise ValueError("ahmad: cluster units do not line up")
-    return rows, signatures([raw[k]["body"] for k in keep], rows, [x["companion"] for x in item7], cs, header)
+    return rows, keep, signatures([raw[k]["body"] for k in keep], rows, [x["companion"] for x in item7], cs, header)
 
 
 def all_units(text_dir):
@@ -152,7 +155,7 @@ def all_units(text_dir):
     if was != stored[:len(was)]:
         raise ValueError("the stored Six Books signatures are not reproduced")
     n_ahmad = sum(x["book"] == "ahmad" for x in item7)
-    ahmad, ahmad_sigs = ahmad_side(cs, item7[len(now):len(now) + n_ahmad], header)
+    ahmad, ahmad_pos, ahmad_sigs = ahmad_side(cs, item7[len(now):len(now) + n_ahmad], header)
     item6 = load("item6_books_fused.json")["units"]
     rows = [u for b in KINDS for u in fused[b]] + ahmad + [u for b in NEW for u in item6[b]]
     sigs = now + ahmad_sigs + stored[len(now) + n_ahmad:]      # the other four were keyed by a unique number
@@ -160,7 +163,8 @@ def all_units(text_dir):
         raise ValueError("the unit lists do not line up")
     seen, units = Counter(), []
     for x, u, sig, old in zip(item7, rows, sigs, stored):
-        units.append({"book": x["book"], "pos": seen[x["book"]], "num": x["num"], "companion": x["companion"],
+        pos = ahmad_pos[seen["ahmad"]] if x["book"] == "ahmad" else seen[x["book"]]
+        units.append({"book": x["book"], "pos": pos, "num": x["num"], "companion": x["companion"],
                       "sig": sig, "stored_sig": old, "chains": u.get("bound_chains") or [], "fused": u.get("fused")})
         seen[x["book"]] += 1
     return units, bodies

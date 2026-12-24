@@ -95,6 +95,20 @@ async function clusterOf(book, pos) {
   const members = ms.map(([b, num, status, p]) => ({ book: b, num, status, pos: p, fused: p != null && D.units[b] && D.units[b][p] ? D.units[b][p][1] : null, is_self: b === book && p === pos }));
   return { cluster, fused, best_single, bottleneck, book_scores, n_units, members, books: [...new Set(ms.map((m) => m[0]))] };
 }
+async function proposedOf(book, pos) {
+  // R10: the rebuilt clusters (R9 proposal, not canonical), one file, indexed by book and position on first use
+  if (D.prop === undefined) {
+    try {
+      const f = await getJSON("clusters_prop.json"); D.prop = new Map();
+      f.c.forEach(([cluster, fused, best_single, book_scores, ms]) => {
+        const c = { cluster, fused, best_single, book_scores, members: ms.map(([b, p, bad]) => ({ book: f.books[b], pos: p, suspect: !!bad })) };
+        c.members.forEach((m) => D.prop.set(m.book + ":" + m.pos, c));
+      });
+    } catch (e) { D.prop = null; }
+  }
+  const c = D.prop && D.prop.get(book + ":" + pos);
+  return c ? { ...c, members: c.members.map((m) => { const r = D.units[m.book][m.pos]; return { ...m, num: r[0], fused: r[1], is_self: m.book === book && m.pos === pos }; }) } : null;
+}
 async function layer3() {
   if (D.l3 === undefined) {
     D.l3 = new Map();
@@ -172,6 +186,7 @@ function cardMarkdown(c) {
   if (c.tahdhib_core) L.push(`- **Tahdhib-core score:** ${p(c.tahdhib_core.score)}${c.tahdhib_core.post_horizon_hops ? ` (after trimming ${c.tahdhib_core.post_horizon_hops} post-horizon hop(s))` : ""}`);
   if (c.weakest_link) L.push(`- **Chain low point** (lowest cumulative reliability; the collector's shaykh by construction, not a judgement on him): ${c.weakest_link.name} (uid ${c.weakest_link.uid})`);
   if (c.corroboration) L.push(`- **Corroboration:** cluster ${c.corroboration.cluster}, cluster score ${p(c.corroboration.cluster_score)} vs best single book ${p(c.corroboration.best_single_book)}; ${c.corroboration.members.map((m) => `${m.book} ${m.printed_number}`).join(", ")}`);
+  if (c.corroboration_proposal) { const k = c.corroboration_proposal; L.push(`- **Rebuilt corroboration (proposal, not canonical):** cluster score ${p(k.cluster_score)} vs best single book ${p(k.best_single_book)}; ${k.members.map((m) => `${m.book} ${m.printed_number}${m.chains_suspect ? " (chain in doubt)" : ""}`).join(", ")}`); }
   L.push(`- **Permalink:** ${c.permalink}`, "");
   if (c.text && c.text.body) L.push("## Text", "", c.text.section ? `*${c.text.section}*` : "", c.text.body, "");
   (c.chains || []).forEach((ch, i) => {
@@ -239,6 +254,8 @@ async function buildCard(book, pos) {
   for (const ch of u.chains) { const row = []; for (const x of ch) row.push(await cardNarrator(x)); card.chains.push(row); }
   const cl = await clusterOf(book, pos);
   if (cl && !cl.ambiguous) card.corroboration = { cluster: cl.cluster, cluster_score: cl.fused, best_single_book: cl.best_single, members: cl.members.map((m) => ({ book: m.book, printed_number: m.num, score: m.fused, status: m.status })) };
+  const pc = await proposedOf(book, pos);
+  if (pc) card.corroboration_proposal = { status: "R9 proposal, not canonical", cluster_score: pc.fused, best_single_book: pc.best_single, members: pc.members.map((m) => ({ book: m.book, printed_number: m.num, position: m.pos, score: m.fused, chains_suspect: m.suspect })) };
   const c = await candidate(book, pos, u.num);
   if (c) card.candidate_chain_proposal = { status: "Track K proposal, not canonical", score: c.fused, chain_check: c.check,
     chains: c.chains.map((ch, i) => ch.map((x, j) => ({ uid: x, name: x != null ? narrator(x).name : null, text_name: (c.names[i] || [])[j] ?? null }))) };
@@ -329,6 +346,33 @@ function clusterHtml(c, link) {
     ${(c.books || []).includes("muslim") ? '<div class="muted"><span class="badge bad">known defect</span> <span>Groups with Sahih Muslim are unreliable: most were matched on the text of another hadith with the same printed number.</span></div>' : ""}
     <div class="muted">Clusters group units whose matn and Companion match (stem6). Shared narrators are counted once, so a common link caps the cluster score.</div></div>`;
 }
+// R10: the stored group beside the rebuilt one (R9 proposal, not canonical). Same code in both builds.
+function sameGroup(c, p) {
+  if (!c || !p || c.ambiguous || p.members.some((m) => m.suspect)) return false;
+  const keys = (g) => g.members.map((m) => `${m.book}:${m.pos}`).sort().join();
+  return keys(c) === keys(p) && pct(c.fused) === pct(p.fused);
+}
+function proposedHtml(p, link) {
+  const books = [...new Set(p.members.map((m) => m.book))], bad = p.members.some((m) => m.suspect);
+  const sib = p.members.map((m) => {
+    const lbl = `${BOOK_EN[m.book] || m.book} ${esc(m.num)}`, mark = m.suspect ? ' <span class="badge bad">chain in doubt</span>' : "";
+    return m.is_self ? `<li><b>${lbl}</b> (this unit) · ${pct(m.fused)}${mark}</li>` : `<li><a href="${link(m.book, m.pos)}">${lbl}</a> · ${pct(m.fused)}${mark}</li>`;
+  }).join("");
+  return `<div class="card corro"><b>The same report in ${books.length} book(s), ${p.members.length} units</b> <span class="badge warn">proposal</span>
+    ${p.fused != null ? `<div>Cluster score <b>${pct(p.fused)}</b> vs best single book <b>${pct(p.best_single)}</b></div>
+      <div class="muted">Per book: ${Object.entries(p.book_scores || {}).map(([b, v]) => `${BOOK_EN[b] || b} ${pct(v)}`).join(" · ")}</div>` : '<div class="muted">This cluster has no fused score.</div>'}
+    <ul class="sibs">${sib}</ul>
+    ${bad ? '<div class="muted"><span class="badge bad">chain in doubt</span> <span>The engine read part of the marked hadith\'s chain from another hadith\'s text. Do not rely on the score of this group.</span></div>' : ""}
+    <div class="muted">Matched on each hadith's own text, comparing every pair with the same Companion. A proposal for Pax to adopt or reject; not canonical.</div></div>`;
+}
+function corroHtml(c, p, link) {
+  if (!c && !p) return "";
+  if (sameGroup(c, p)) return `${clusterHtml(c, link)}<p class="muted"><span class="badge warn">proposal</span> <span>The rebuilt list gives the same group and the same score.</span></p>`;
+  const none = (t) => `<div class="card corro muted">${t}</div>`;
+  return `<h3>Corroboration</h3><div class="two"><div><h4>Stored group</h4>${c ? clusterHtml(c, link) : none("The stored list has no group for this hadith.")}</div>
+    <div><h4>Rebuilt group (proposal)</h4>${p ? proposedHtml(p, link) : none("The rebuilt list has no group for this hadith.")}</div></div>`;
+}
+// end R10
 // A1: per-hop link panel (student ← teacher), Layer-3 parameters + graph provenance
 function hopTable(chain) {
   if (!D.l3 || chain.length < 2) return "";
@@ -427,7 +471,7 @@ async function viewHadith(book, key) {
   const cand = await candidate(book, pos, u.num);
   const rec = await recutOf(book, pos);
   await layer3();
-  const clu = await clusterOf(book, pos);
+  const clu = await clusterOf(book, pos), prop = await proposedOf(book, pos);
   const bn = u.bottleneck != null ? narrator(u.bottleneck) : null;
   const dup = matches.length > 1 ? `<div class="card" style="margin:.8rem 0"><b>${matches.length} units carry the printed number ${esc(u.num)}</b> in this edition (numbering restarts per chapter). Showing position ${pos + 1}. Others: ${matches.map((m) => `<a href="#hadith-${slug(book)}-p${m}">#${m + 1}</a>`).join(" · ")}</div>` : "";
   $app.innerHTML = `<h2>Look up a hadith</h2>${form}
@@ -445,7 +489,7 @@ async function viewHadith(book, key) {
     <div><h3>Text ${section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(section)}</span>` : ""}</h3>
      <div class="text ar" dir="rtl">${esc(body || "(text not available for this unit)")}</div>${textNote(note)}</div></div>
    ${recutHtml(rec, book)}
-   ${clusterHtml(clu, (b, p) => `#hadith-${slug(b)}-p${p}`)}
+   ${corroHtml(clu, prop, (b, p) => `#hadith-${slug(b)}-p${p}`)}
    <h3>Isnad</h3>${cand ? compareHtml(u, cand) : u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to Companion (left)</div>${chainHtml(c, u.bottleneck)}${hopTable(c)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
   bindHadith(book, u);
   bindCard(() => buildCard(book, pos), `#hadith-${slug(book)}-p${pos}`, `${slug(book)}-${pos + 1}`);
@@ -660,6 +704,12 @@ const AR_UI = {
   "After": "بعد",
   "Names as extracted, collector's shaykh first. They are not matched to narrators or scored.": "الأسماء كما استُخرجت، بدءًا بشيخ المصنِّف. لم تُربط برواة ولم تُحسب لها درجة.",
   "The engine's extractor finds no chain here.": "لا يجد المستخرِج سندًا هنا.",
+  "Corroboration": "المتابعات والشواهد", "Stored group": "المجموعة المخزّنة", "Rebuilt group (proposal)": "المجموعة المعاد بناؤها (اقتراح)", "proposal": "اقتراح", "chain in doubt": "سند مشكوك فيه",
+  "The stored list has no group for this hadith.": "ليس لهذا الحديث مجموعة في القائمة المخزّنة.",
+  "The rebuilt list has no group for this hadith.": "ليس لهذا الحديث مجموعة في القائمة المعاد بناؤها.",
+  "The rebuilt list gives the same group and the same score.": "تعطي القائمة المعاد بناؤها المجموعة نفسها والدرجة نفسها.",
+  "The engine read part of the marked hadith's chain from another hadith's text. Do not rely on the score of this group.": "قرأ المحرّك جزءًا من سند الحديث المعلَّم من نص حديث آخر، فلا يُعتمد على درجة هذه المجموعة.",
+  "Matched on each hadith's own text, comparing every pair with the same Companion. A proposal for Pax to adopt or reject; not canonical.": "طوبق كل حديث بنصه هو، مع مقارنة كل حديثين لهما الصحابي نفسه. اقتراح لم يُعتمد بعد.",
 };
 const AR_RX = [
   [/^(\d+) word\(s\)$/, "$1 كلمة"],
@@ -675,6 +725,7 @@ const AR_RX = [
   [/^(.+) · printed no\. (\S+) · position (\d+) of (\d+)$/, "$1 · الرقم المطبوع $2 · الموضع $3 من $4"],
   [/^Canonical chain \(v61\) · (.+)$/, "السند المعتمد (v61) · $1"], [/^Candidate chain \(proposal\) · (.+)$/, "السند المقترح · $1"],
   [/^Corroboration: the same report in (\d+) book\(s\)$/, "متابعات وشواهد: الخبر نفسه في $1 كتاب"],
+  [/^The same report in (\d+) book\(s\), (\d+) units$/, "الخبر نفسه في $1 كتاب، $2 وحدة"],
   [/^Cluster score$/, "درجة المجموعة"], [/^vs best single book$/, "مقابل أفضل كتاب منفرد"],
   [/^Hadiths whose chains include this narrator \(([\d,]+)\)$/, "أحاديث في أسانيدها هذا الراوي ($1)"],
   [/^([\d,]+) \/ ([\d,]+) scored$/, "$1 / $2 لها درجة"],

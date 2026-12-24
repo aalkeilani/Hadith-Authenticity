@@ -93,6 +93,8 @@ CREATE TABLE recut (book TEXT, pos INTEGER, kinds TEXT, segs TEXT, names TEXT, P
 CREATE TABLE cluster_members (cluster INTEGER, unit_id INTEGER, book TEXT, num TEXT, status TEXT);
 CREATE TABLE clusters (cluster INTEGER PRIMARY KEY, books TEXT, n_units INTEGER,
     fused REAL, best_single REAL, bottleneck INTEGER, book_scores TEXT);
+CREATE TABLE prop_clusters (cluster INTEGER PRIMARY KEY, fused REAL, best_single REAL, book_scores TEXT);
+CREATE TABLE prop_members (cluster INTEGER, unit_id INTEGER, suspect INTEGER);
 """
 
 INDEXES = """
@@ -106,6 +108,8 @@ CREATE INDEX ix_un_uid ON unit_narrators(uid);
 CREATE INDEX ix_un_unit ON unit_narrators(unit_id);
 CREATE INDEX ix_cm_unit ON cluster_members(unit_id);
 CREATE INDEX ix_cm_cluster ON cluster_members(cluster);
+CREATE INDEX ix_pm_unit ON prop_members(unit_id);
+CREATE INDEX ix_pm_cluster ON prop_members(cluster);
 """
 
 
@@ -400,6 +404,9 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
 
     stats.update(add_cluster_members(con))
 
+    import cluster_panel   # R10: rebuilt clusters (R9 proposal, not canonical)
+    stats.update(cluster_panel.add(con))
+
     import recut_panel   # R7: corrected texts (proposals R2-R6, not canonical)
     for b in recut_panel.BOOKS:
         got = [(b, pos, jdump(k), jdump(s), jdump(c)) for pos, k, s, c in recut_panel.rows(b)]
@@ -419,7 +426,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "item6_books_fused + musnad_ahmad_scored_v4 + eleven_books_clusters_fused_stem6 + "
         "tahdhib_core_columns (Item D) + report_layer_intervals (Item G) + layer3_edges_ent20h; "
         "Bukhari candidate chains from docs/proposals/bukhari (NOT canonical); "
-        "unit texts matched by position from docs/proposals/unit_texts (NOT canonical)",))
+        "unit texts matched by position from docs/proposals/unit_texts (NOT canonical); "
+        "rebuilt clusters from docs/proposals/clusters (NOT canonical)",))
     con.commit()
     con.close()
     return stats

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R9 the hadiths that Bukhari and Muslim share (2026-12-24), `automation/demos/2026-12-24-0535-R9.md`. Each automated run adds a note under
+**Latest demo:** R10 rebuilt groups of shared hadiths beside the stored ones (2026-12-24), `automation/demos/2026-12-24-0834-R10.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -111,7 +111,8 @@ To check that everything works, run `./run_demo.sh --check`.
    falls back to an era-gate estimate (Bukhari 2: ʿUrwa ← ʿĀʾisha).
    *Corroboration:* the card above the Isnad lists the same report in other
    books. Bukhari 2 pairs with Nasāʾī 934: the cluster scores 60.4% against
-   48.0% for the best single book.
+   48.0% for the best single book. Where the rebuilt list (a proposal) differs, it is
+   shown beside the stored group: open Muslim position 4600 (`#/hadith/muslim/@4599`).
 3. **Look up Muslim 2.** The banner says 43 units share the printed number
    2, because Muslim's numbering restarts per chapter. Use the position
    links to step through them. This ambiguity was found while building the
@@ -139,9 +140,12 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R10 (2026-12-24):** hadith pages show the rebuilt group of shared hadiths beside the stored
+  one, labelled a proposal. 7,436 pages gain a group. Try `#/hadith/muslim/@4599`. The
+  hosted copy does not have this yet.
 - **R9 (2026-12-24):** a proposed new list of hadiths shared between books. It joins
   Bukhari and Muslim in 388 clusters; the stored list has 15. Report:
-  `docs/proposals/clusters/README.md`. The Explorer does not show it yet (R10).
+  `docs/proposals/clusters/README.md`. R10 shows it in the Explorer.
 - **R8 (2026-12-24):** Muslim pages show the right hadith. 4,321 of 4,638 texts were
   replaced, because the project's file had looked them up by printed number. Text
   search uses the new texts. Corroboration cards with Muslim carry a warning: 295 of

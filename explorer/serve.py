@@ -116,6 +116,7 @@ def api_unit(q):
     u["chains_resolved"] = [[narrator_brief(x) if isinstance(x, int) else None for x in ch] for ch in u["chains"]]
     u["hops"] = [hops_of(ch) for ch in u["chains"]]
     u["cluster"] = cluster_for(u["id"])
+    u["proposed_cluster"] = proposed_cluster_for(u["id"])
     u["bottleneck_narrator"] = narrator_brief(u["bottleneck"])
     u["candidate"] = candidate_for(book, u["num_ascii"], u["pos"])
     u["recut"] = recut_for(book, u["pos"])
@@ -151,6 +152,23 @@ def cluster_for(unit_id):
         "SELECT cm.book, cm.num, cm.status, u.pos, u.fused, u.id = ? AS is_self FROM cluster_members cm "
         "LEFT JOIN units u ON u.id = cm.unit_id WHERE cm.cluster=? ORDER BY cm.book, u.pos", (unit_id, cid))]
     c["bottleneck_narrator"] = narrator_brief(c.get("bottleneck"))
+    return c
+
+
+def proposed_cluster_for(unit_id):
+    """R10: the rebuilt cluster of this unit (R9 proposal, not canonical), or None."""
+    con = db()
+    try:
+        r = con.execute("SELECT c.* FROM prop_members m JOIN prop_clusters c ON c.cluster = m.cluster "
+                        "WHERE m.unit_id=?", (unit_id,)).fetchone()
+    except sqlite3.OperationalError:   # index built before R10
+        return None
+    if r is None:
+        return None
+    c = decode(rowdict(r))
+    c["members"] = [rowdict(x) for x in con.execute(
+        "SELECT u.book, u.num, u.pos, u.fused, m.suspect, u.id = ? AS is_self FROM prop_members m "
+        "JOIN units u ON u.id = m.unit_id WHERE m.cluster=? ORDER BY u.book, u.pos", (unit_id, c["cluster"]))]
     return c
 
 
@@ -242,6 +260,12 @@ def api_card(q):
                                  "best_single_book": cl.get("best_single"),
                                  "members": [{"book": m["book"], "printed_number": m["num"], "score": m["fused"],
                                               "status": m["status"]} for m in cl["members"]]}
+    pc = u.get("proposed_cluster")
+    if pc:
+        card["corroboration_proposal"] = {
+            "status": "R9 proposal, not canonical", "cluster_score": pc["fused"], "best_single_book": pc["best_single"],
+            "members": [{"book": m["book"], "printed_number": m["num"], "position": m["pos"], "score": m["fused"],
+                         "chains_suspect": bool(m["suspect"])} for m in pc["members"]]}
     c = u.get("candidate")
     if c:
         card["candidate_chain_proposal"] = {

@@ -7,8 +7,8 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R9 done. Next: R10,
-  then C3, C4, D1, D2.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10 done. Next: C3,
+  then C4, D1, D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -34,7 +34,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (39 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (41 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -43,13 +43,13 @@ source of truth. This file holds what they do not say.
   `python3 explorer/export_static.py`, then update it with the
   claude-artifacts tools (`guide` topic pages, `list_files`, `get_artifact`
   for the base version, `publish_files` with only the changed files). Data
-  total is 65.11 MB; the limit is 64 MiB (67.1 MB), so about 2 MB is left.
+  total is 65.57 MB; the limit is 64 MiB (67.1 MB), so about 1.5 MB is left.
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8 is not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8 and R10 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `texts_` muslim, abudawud, bukhari, nasai, ibnmajah.
+  `app.js`, `clusters_prop.json` (new, R10) and `texts_` muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Commit messages carry no model name.
@@ -74,6 +74,8 @@ source of truth. This file holds what they do not say.
   `tools/recut/muslim_recut.py` (R6), and
   `docs/proposals/muslim/muslim_position_map.tsv` for positions. Its `HAND`
   table goes by record index and is tied to the export by a checksum.
+- Musnad Ahmad has continuation rows that are not clustered. A count over the cluster units
+  is therefore not a position in the book (R10 corrected this in R9's files).
 - The engine binder today does not reproduce the stored v61 chains (K9); use
   the stored chains.
 

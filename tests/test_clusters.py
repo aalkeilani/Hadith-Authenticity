@@ -42,6 +42,8 @@ class Method(unittest.TestCase):
 class Files(unittest.TestCase):
     def test_members_are_positions_and_belong_to_one_cluster(self):
         fused = json.loads((ROOT / "data/canonical/six_books_fused_v61.json").read_text(encoding="utf-8"))["units"]
+        # Ahmad too: its continuation rows are not clustered but still count as positions
+        fused |= json.loads((ROOT / "data/canonical/musnad_ahmad_scored_v4.json").read_text(encoding="utf-8"))["units"]
         for name in ("clusters_candidate.jsonl", "clusters_engine_rule.jsonl"):
             seen = set()
             for c in lines(name):

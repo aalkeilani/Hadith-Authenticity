@@ -149,6 +149,22 @@ def main():
     except sqlite3.OperationalError:
         pass
 
+    # clusters_prop.json (R10): the rebuilt clusters (R9 proposal, not canonical).
+    # {"books": [...], "c": [[cluster, fused, best_single, {book: score}, [[book index, pos, suspect?], ...]], ...]}
+    try:
+        names = [b["book"] for b in books]
+        members = {}
+        for cid, book, pos, bad in con.execute(
+                "SELECT m.cluster, u.book, u.pos, m.suspect FROM prop_members m JOIN units u ON u.id = m.unit_id "
+                "ORDER BY m.cluster, u.book, u.pos"):
+            members.setdefault(cid, []).append([names.index(book), pos] + ([1] if bad else []))
+        prop = [[cid, r4(f), r4(bs), {k: r4(v) for k, v in json.loads(sc).items()}, members[cid]]
+                for cid, f, bs, sc in con.execute("SELECT * FROM prop_clusters ORDER BY cluster")]
+        if prop:
+            sizes["clusters_prop.json"] = dump("clusters_prop.json", {"books": names, "c": prop})
+    except sqlite3.OperationalError:
+        pass
+
     con.close()
     total = sum(sizes.values())
     for k, v in sorted(sizes.items()):

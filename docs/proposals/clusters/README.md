@@ -1,7 +1,12 @@
 # R9: cross-book clusters rebuilt by position
 
 PROPOSAL, 2026-12-24. Not canonical: Pax adopts or rejects. Nothing under `data/` or
-`engine/` changed, and the Explorer still shows the stored clusters.
+`engine/` changed. The Explorer shows these clusters beside the stored ones (R10).
+
+**Corrected in R10:** `pos` was wrong for 4,923 of 6,931 Ahmad members of
+`clusters_candidate.jsonl` and 3,331 of 4,647 of `clusters_engine_rule.jsonl`, because
+Ahmad's continuation rows were not counted. If you took an earlier copy, take this one.
+Members, clusters and scores are the same.
 
 ## Answer
 

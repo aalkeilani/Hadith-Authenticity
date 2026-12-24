@@ -102,6 +102,12 @@ class ExplorerTests(unittest.TestCase):
             c = get("/api/unit?book=bukhari&num=2")["cluster"]
             self.assertEqual(c["cluster"], 21979)
             self.assertEqual({(m["book"], m["num"]) for m in c["members"]}, {("bukhari", "٢"), ("nasai", "٩٣٤")})
+            # R10: the rebuilt cluster (proposal), beside the stored one
+            if (ROOT / "docs/proposals/clusters/clusters_candidate.jsonl").exists():
+                p = get("/api/unit?book=bukhari&num=2")["proposed_cluster"]
+                self.assertEqual({(m["book"], m["num"]) for m in p["members"]}, {("bukhari", "٢"), ("nasai", "٩٣٤")})
+                self.assertEqual([m["book"] for m in p["members"] if m["is_self"]], ["bukhari"])
+                self.assertIn("not canonical", get("/api/card?book=bukhari&num=2")["corroboration_proposal"]["status"])
             # A1 hop panel: one hop per adjacent pair of every chain
             m2 = get("/api/unit?book=muslim&num=2")
             for ch, hops in zip(m2["chains"], m2["hops"]):
@@ -221,6 +227,44 @@ class TestUnitTexts(unittest.TestCase):
             a = js.index("const TEXT_NOTE = {")
             parts.append(js[a:js.index("\n}\n", a)])
             self.assertNotIn("Text box above often shows", js)
+        self.assertEqual(parts[0], parts[1])
+
+
+class TestProposedClusters(unittest.TestCase):
+    """R10: the rebuilt clusters beside the stored ones."""
+
+    def test_every_member_is_matched_by_position_and_number(self):
+        import cluster_panel
+        import re
+        rows = list(build_index.read_jsonl(cluster_panel.FILE))
+        con = sqlite3.connect(":memory:")
+        con.executescript(re.sub(r"CREATE INDEX.*", "", build_index.SCHEMA))
+        # units exactly as the files list them; Ahmad's continuation rows keep their own positions
+        for name in ("six_books_fused_v61.json", "item6_books_fused.json", "musnad_ahmad_scored_v4.json"):
+            for book, us in json.loads((build_index.CANON / name).read_text(encoding="utf-8"))["units"].items():
+                con.executemany("INSERT INTO units (book, pos, num, seq) VALUES (?,?,?,?)",
+                                [(book, i, str(u.get("num")), u.get("seq")) for i, u in enumerate(us)])
+        got = cluster_panel.add(con)
+        self.assertEqual(got["prop_clusters_left_out"], 0)
+        self.assertEqual(got["prop_clusters"], len(rows))
+        self.assertEqual(got["prop_members"], sum(len(c["members"]) for c in rows))
+        self.assertGreater(got["prop_members_suspect"], 0)
+        # a wrong position must be refused, not shown
+        bad = json.loads(json.dumps(rows[0]))
+        bad["members"][0]["pos"] += 1
+        con.executescript("DELETE FROM prop_clusters; DELETE FROM prop_members;")
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "c.jsonl"
+            f.write_text(json.dumps(bad), encoding="utf-8")
+            self.assertEqual(cluster_panel.add(con, f), {"prop_clusters": 0, "prop_members": 0,
+                                                         "prop_members_suspect": 0, "prop_clusters_left_out": 1})
+        con.close()
+
+    def test_same_panel_in_both_builds(self):
+        parts = []
+        for build in ("static", "web"):
+            js = (ROOT / "explorer" / build / "app.js").read_text(encoding="utf-8")
+            parts.append(js[js.index("function sameGroup("):js.index("// end R10")])
         self.assertEqual(parts[0], parts[1])
 
 
