@@ -49,16 +49,17 @@ def main():
 
     # units_<book>.json: rows = [num, fused, best_single, bottleneck, n_chains, n_used,
     #                            chains, balagha, score_core, hops, s05, s95]
-    # texts_<book>.json: [[section, body], ...] in the same position order.
+    # texts_<book>.json: [[section, body, note?], ...] in the same position order;
+    # note (R8) says why the text is not the one in matn_units.jsonl.
     for (book,) in con.execute("SELECT book FROM books").fetchall():
         rows, texts = [], []
         for u in con.execute(
                 "SELECT num, fused, best_single, bottleneck, n_chains, n_used, chains, balagha, "
-                "score_core, post_horizon_hops, s05, s95, section, body FROM units WHERE book=? ORDER BY pos",
+                "score_core, post_horizon_hops, s05, s95, section, body, text_note FROM units WHERE book=? ORDER BY pos",
                 (book,)):
             rows.append([u[0], r4(u[1]), r4(u[2]), u[3], u[4], u[5], json.loads(u[6]), u[7],
                          r4(u[8]), u[9], r4(u[10]), r4(u[11])])
-            texts.append([u[12] or "", u[13] or ""])
+            texts.append([u[12] or "", u[13] or ""] + ([u[14]] if u[14] else []))
         sizes[f"units_{book}.json"] = dump(f"units_{book}.json", rows)
         sizes[f"texts_{book}.json"] = dump(f"texts_{book}.json", texts)
 

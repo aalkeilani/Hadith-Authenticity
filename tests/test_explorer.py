@@ -113,6 +113,12 @@ class ExplorerTests(unittest.TestCase):
                 self.assertEqual(len(b2["candidate"]["chains"][0]), len(b2["candidate"]["names"][0]))
                 self.assertIn("missing_canon", b2["candidate"]["chain_check"])
                 self.assertIsNone(get("/api/unit?book=muslim&num=2")["candidate"])
+            # R8: Muslim positions 58 and 367 share the number 64; each has its own text
+            a, b = (get(f"/api/unit?book=muslim&pos={p}") for p in (58, 367))
+            self.assertEqual(a["num"], b["num"])
+            self.assertNotEqual(a["body"], b["body"])
+            self.assertEqual(b["text_note"], "other_hadith")
+            self.assertIsNone(get("/api/unit?book=bukhari&pos=0")["text_note"])
             # R7 corrected text: matched by position, absent where nothing changed
             if (ROOT / "docs/proposals/ibnmajah/ibnmajah_recut_units.jsonl").exists():
                 r = get("/api/unit?book=ibnmajah&pos=3054")["recut"]
@@ -178,6 +184,43 @@ class TestRecutPanel(unittest.TestCase):
             js = (ROOT / "explorer" / build / "app.js").read_text(encoding="utf-8")
             a = js.index("const RECUT_KIND = {")
             parts.append(js[a:js.index("\n}\n", a)])
+        self.assertEqual(parts[0], parts[1])
+
+
+class TestUnitTexts(unittest.TestCase):
+    """R8: the Text box shows the unit's own hadith."""
+
+    @staticmethod
+    def letters(s):
+        import re
+        for a, b in (("[إأآٱ]", "ا"), ("ى", "ي"), ("ة", "ه"), ("ؤ", "و"), ("ئ", "ي"), ("[^\u0621-\u063A\u0641-\u064A]", "")):
+            s = re.sub(a, b, s)
+        return s
+
+    def test_every_muslim_text_is_in_its_own_record(self):
+        f = ROOT / "docs/proposals/muslim/muslim_recut_units.jsonl"
+        texts = {r["idx"]: r["matn"] for r in build_index.read_jsonl(ROOT / "data/units/matn_units.jsonl") if r["book"] == "muslim"}
+        stored = dict(texts)
+        texts.update({pos: t for (book, pos), (t, _) in build_index.own_texts().items() if book == "muslim"})
+        own = {r["canonical_pos"]: self.letters(r["body_new"]) for r in build_index.read_jsonl(f) if r["canonical_pos"] is not None}
+        self.assertEqual(sorted(own), sorted(texts))
+        self.assertEqual([k for k in own if self.letters(texts[k]) not in own[k]], [])
+        self.assertGreater(sum(self.letters(stored[k]) not in own[k] for k in own), 4000)   # the check can fail
+
+    def test_end_at(self):
+        sys.path.insert(0, str(ROOT / "tools" / "recut"))
+        from unit_texts import end_at
+        self.assertEqual(end_at('قال "انما الاعمال". (٢) وحدثنا', "قال انما الأعمال"), 'قال "انما الاعمال". ')
+        with self.assertRaises(ValueError):
+            end_at("حدثنا زيد", "حدثنا عمرو")
+
+    def test_same_note_in_both_builds(self):
+        parts = []
+        for build in ("static", "web"):
+            js = (ROOT / "explorer" / build / "app.js").read_text(encoding="utf-8")
+            a = js.index("const TEXT_NOTE = {")
+            parts.append(js[a:js.index("\n}\n", a)])
+            self.assertNotIn("Text box above often shows", js)
         self.assertEqual(parts[0], parts[1])
 
 

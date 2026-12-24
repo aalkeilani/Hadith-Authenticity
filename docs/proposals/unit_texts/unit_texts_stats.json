@@ -1,0 +1,65 @@
+{
+ "status": "PROPOSAL - not canonical",
+ "books": {
+  "bukhari": {
+   "units": 7064,
+   "stored_texts_reproduced": 7064,
+   "text_looked_up_from_another_unit": 2,
+   "text_changed": 2,
+   "of_these_another_hadith": 2,
+   "of_these_ran_on": 0,
+   "shown_from_the_opening": 0,
+   "new_text_empty": 0
+  },
+  "muslim": {
+   "units": 4638,
+   "stored_texts_reproduced": 4638,
+   "text_looked_up_from_another_unit": 4214,
+   "text_changed": 4321,
+   "of_these_another_hadith": 4214,
+   "of_these_ran_on": 107,
+   "shown_from_the_opening": 2,
+   "new_text_empty": 0
+  },
+  "abudawud": {
+   "units": 5131,
+   "stored_texts_reproduced": 5131,
+   "text_looked_up_from_another_unit": 21,
+   "text_changed": 21,
+   "of_these_another_hadith": 21,
+   "of_these_ran_on": 0,
+   "shown_from_the_opening": 0,
+   "new_text_empty": 0
+  },
+  "tirmidhi": {
+   "units": 4216,
+   "stored_texts_reproduced": 4216,
+   "text_looked_up_from_another_unit": 0,
+   "text_changed": 0,
+   "of_these_another_hadith": 0,
+   "of_these_ran_on": 0,
+   "shown_from_the_opening": 0,
+   "new_text_empty": 0
+  },
+  "nasai": {
+   "units": 5702,
+   "stored_texts_reproduced": 5702,
+   "text_looked_up_from_another_unit": 2,
+   "text_changed": 2,
+   "of_these_another_hadith": 2,
+   "of_these_ran_on": 0,
+   "shown_from_the_opening": 0,
+   "new_text_empty": 0
+  },
+  "ibnmajah": {
+   "units": 4312,
+   "stored_texts_reproduced": 4312,
+   "text_looked_up_from_another_unit": 4,
+   "text_changed": 4,
+   "of_these_another_hadith": 4,
+   "of_these_ran_on": 0,
+   "shown_from_the_opening": 0,
+   "new_text_empty": 0
+  }
+ }
+}

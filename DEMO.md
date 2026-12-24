@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R7 corrected texts in the Explorer (2026-12-24), `automation/demos/2026-12-24-0229-R7.md`. Each automated run adds a note under
+**Latest demo:** R8 the right text on Muslim pages (2026-12-24), `automation/demos/2026-12-24-0237-R8.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -117,8 +117,10 @@ To check that everything works, run `./run_demo.sh --check`.
    links to step through them. This ambiguity was found while building the
    demo (findings F-1 to F-3).
    *Corrected text:* open position 60 (`#/hadith/muslim/@59`). The panel strikes
-   out a passage of Muslim's introduction that was glued to the hadith. The Text
-   box above it can still show another hadith with the same number (R8).
+   out a passage of Muslim's introduction that was glued to the hadith.
+   *Right text:* positions 59 and 368 (`@58`, `@367`) are both number 64. Each now
+   shows its own text; «text replaced» marks where the project's file had another
+   hadith.
 4. **Click any narrator card.** Look at the «Network»: teachers on the right,
    students on the left, coloured by memory posterior. Then read the critics table. Each row is a
    critic, their words, and how the model read them. Compare the memory
@@ -137,6 +139,11 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R8 (2026-12-24):** Muslim pages show the right hadith. 4,321 of 4,638 texts were
+  replaced, because the project's file had looked them up by printed number. Text
+  search uses the new texts. Corroboration cards with Muslim carry a warning: 295 of
+  345 such groups were matched on a wrong text. Report:
+  `docs/proposals/unit_texts/README.md`. The hosted copy does not have this yet.
 - **R7 (2026-12-24):** 4,122 hadith pages in Muslim and the four Sunan books now
   show a «Corrected text (proposal)» panel: the text as the engine cut it beside
   the corrected one, with foreign text struck out and missing text underlined.

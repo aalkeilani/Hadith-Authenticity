@@ -227,7 +227,7 @@ async function cardNarrator(uid) {
     critic_observations: n.n_obs || 0, verdicts: vs.map((g) => ({ critic: g[0], words: g[1], reading: g[2], scope: g[3] })) };
 }
 async function buildCard(book, pos) {
-  const u = unit(book, pos); const [section, body] = (await texts(book))[pos] || ["", ""];
+  const u = unit(book, pos); const [section, body, note] = (await texts(book))[pos] || ["", ""];
   const b = D.books.find((x) => x.book === book) || {};
   await layer3();
   const card = { schema: "hadith-explorer-card/1", note: CARD_NOTE, canonical_stack: D.meta.canonical_stack, book, book_name: b.name_en || book, book_name_ar: b.name_ar || "",
@@ -235,7 +235,7 @@ async function buildCard(book, pos) {
     score: { fused: u.fused, best_single_route: u.best_single, chains_found: u.n_chains, chains_used: u.n_used, percentile_in_book: u.percentile != null ? +u.percentile : null },
     interval_90: u.s05 != null ? { s05: u.s05, s50: null, s95: u.s95 } : null,
     tahdhib_core: u.score_core != null ? { score: u.score_core, post_horizon_hops: u.hops } : null,
-    weakest_link: await cardNarrator(u.bottleneck), chains: [], hops: u.chains.map((ch) => hopsOf(ch)), text: { section, body } };
+    weakest_link: await cardNarrator(u.bottleneck), chains: [], hops: u.chains.map((ch) => hopsOf(ch)), text: { section, body, note: note || null } };
   for (const ch of u.chains) { const row = []; for (const x of ch) row.push(await cardNarrator(x)); card.chains.push(row); }
   const cl = await clusterOf(book, pos);
   if (cl && !cl.ambiguous) card.corroboration = { cluster: cl.cluster, cluster_score: cl.fused, best_single_book: cl.best_single, members: cl.members.map((m) => ({ book: m.book, printed_number: m.num, score: m.fused, status: m.status })) };
@@ -326,6 +326,7 @@ function clusterHtml(c, link) {
       ${c.fused > c.best_single + 1e-9 ? `<span class="muted">: independent routes lift it by ${(100 * (c.fused - c.best_single)).toFixed(1)} points</span>` : ""}</div>
       <div class="muted">Per book: ${Object.entries(bs).map(([b, v]) => `${BOOK_EN[b] || b} ${pct(v)}`).join(" · ")}</div>` : '<div class="muted">This cluster has no fused score.</div>'}
     <ul class="sibs">${sib}</ul>
+    ${(c.books || []).includes("muslim") ? '<div class="muted"><span class="badge bad">known defect</span> <span>Groups with Sahih Muslim are unreliable: most were matched on the text of another hadith with the same printed number.</span></div>' : ""}
     <div class="muted">Clusters group units whose matn and Companion match (stem6). Shared narrators are counted once, so a common link caps the cluster score.</div></div>`;
 }
 // A1: per-hop link panel (student ← teacher), Layer-3 parameters + graph provenance
@@ -350,6 +351,12 @@ function hopTable(chain) {
     <p class="muted">P_link, fidelity and honesty are the engine's Layer-3 edge parameters (ent20h). Where there is no Layer-3 edge, the engine scores the hop from an era gate and tadlis tier instead.
     ${costly >= 0 ? `The costliest hop is the one whose own factor (P_link × fidelity × honesty) is lowest${withVal < hops.length ? `; ${hops.length - withVal} hop(s) without Layer-3 values are not compared` : ""}.` : "No hop here has Layer-3 values, so no costliest hop is marked."}</p></details>`;
 }
+// R8: the Text box shows the unit's own text where the stored file has another hadith's. Same code in both builds.
+const TEXT_NOTE = { other_hadith: "The project's text file holds another hadith with the same printed number here. This is the unit's own text, matched by position.",
+  ran_on: "In the project's text file this text runs on into other hadiths. Here it ends with its own hadith." };
+function textNote(note) {
+  return TEXT_NOTE[note] ? `<p class="muted"><span class="badge warn">text replaced</span> <span>${TEXT_NOTE[note]}</span> <span>A proposal, not canonical; the score does not use it.</span></p>` : "";
+}
 // R7: the corrected («re-cut») text beside the text as the engine cut it. Same code in both builds.
 const RECUT_KIND = { pages_restored: "missing pages restored", foreign_pages_removed: "pages of other hadiths removed", introduction_removed: "introduction pages removed",
   headings_removed: "chapter heading removed", other_hadiths_removed: "other hadiths removed", foreign_continuation_removed: "another hadith's continuation removed", continuation_restored: "its own continuation restored" };
@@ -361,7 +368,6 @@ function recutHtml(r, book) {
   return `<h3>Corrected text (proposal)</h3>
   <div class="card recut"><b>This hadith's text was cut wrongly.</b> <span>${r.kinds.map((k) => `<span class="badge warn">${esc(RECUT_KIND[k] || k)}</span>`).join(" ")}</span>
     <p class="muted"><span>${book === "muslim" ? "The engine misses where some hadiths and chapter headings begin, so their text was added to the hadith before them." : "The source file has its pages out of order, so some hadiths lost text or took in text that is not theirs."}</span> <span>The corrected text is a proposal for Pax to adopt or reject; it is not canonical, and the score on this page does not use it.</span></p>
-    ${book === "muslim" ? '<p><span class="badge bad">known defect</span> <span>In Sahih Muslim the Text box above often shows a different hadith that has the same printed number. Both columns here belong to this hadith.</span></p>' : ""}
     <div class="two"><div><h4>As the engine cut it</h4><div class="text" dir="rtl">${cut}</div>${r.segs.some((s) => s[0] === "-") ? '<p class="muted">Struck out: does not belong here. Only its opening words are shown.</p>' : ""}</div>
     <div><h4>Corrected text</h4><div class="text" dir="rtl">${fixed}</div>${r.segs.some((s) => s[0] === "+") ? '<p class="muted">Underlined: text that was missing.</p>' : ""}</div></div>
     ${r.names ? `<details><summary>Names the engine reads in the chain change</summary><div class="two"><div><h4>Before</h4>${names(r.names[0])}</div><div><h4>After</h4>${names(r.names[1])}</div></div><p class="muted">Names as extracted, collector's shaykh first. They are not matched to narrators or scored.</p></details>` : ""}</div>`;
@@ -417,7 +423,7 @@ async function viewHadith(book, key) {
   const form = `<div class="row"><select id="book">${bookOptions(book)}</select><input id="num" inputmode="numeric" value="${u && !/^p/.test(key) ? esc(key) : ""}" size="6" placeholder="number">
     <button id="go">Show</button><button class="ghost" id="prev">‹ prev</button><button class="ghost" id="next">next ›</button></div>`;
   if (!u) { $app.innerHTML = `<h2>Look up a hadith</h2>${form}<p class="muted">No unit numbered ${esc(key)} in ${esc(bookName(book))}. Numbering follows the printed edition; some numbers are absent.</p>`; bindHadith(book, null); return; }
-  const [section, body] = (await texts(book))[pos] || ["", ""];
+  const [section, body, note] = (await texts(book))[pos] || ["", ""];
   const cand = await candidate(book, pos, u.num);
   const rec = await recutOf(book, pos);
   await layer3();
@@ -437,7 +443,7 @@ async function viewHadith(book, key) {
      ${u.balagha ? "<li>Balagha: no connected chain stated.</li>" : ""}
     </ul></div>
     <div><h3>Text ${section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(section)}</span>` : ""}</h3>
-     <div class="text ar" dir="rtl">${esc(body || "(text not available for this unit)")}</div></div></div>
+     <div class="text ar" dir="rtl">${esc(body || "(text not available for this unit)")}</div>${textNote(note)}</div></div>
    ${recutHtml(rec, book)}
    ${clusterHtml(clu, (b, p) => `#hadith-${slug(b)}-p${p}`)}
    <h3>Isnad</h3>${cand ? compareHtml(u, cand) : u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to Companion (left)</div>${chainHtml(c, u.bottleneck)}${hopTable(c)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
@@ -640,7 +646,11 @@ const AR_UI = {
   "The engine misses where some hadiths and chapter headings begin, so their text was added to the hadith before them.": "لا يتعرّف المحرّك على بداية بعض الأحاديث وعناوين الأبواب، فأُلحق نصها بالحديث الذي قبلها.",
   "The corrected text is a proposal for Pax to adopt or reject; it is not canonical, and the score on this page does not use it.": "النص المصحَّح اقتراح لم يُعتمد بعد، والدرجة في هذه الصفحة لا تستعمله.",
   "known defect": "خلل معروف",
-  "In Sahih Muslim the Text box above often shows a different hadith that has the same printed number. Both columns here belong to this hadith.": "في صحيح مسلم كثيرًا ما يعرض مربع النص أعلاه حديثًا آخر له الرقم المطبوع نفسه. أما العمودان هنا فلهذا الحديث.",
+  "Groups with Sahih Muslim are unreliable: most were matched on the text of another hadith with the same printed number.": "المجموعات التي فيها صحيح مسلم غير موثوقة: أكثرها طوبق على نص حديث آخر له الرقم المطبوع نفسه.",
+  "text replaced": "نص مُستبدَل",
+  "The project's text file holds another hadith with the same printed number here. This is the unit's own text, matched by position.": "في ملف نصوص المشروع هنا حديث آخر له الرقم المطبوع نفسه. وهذا نص الحديث نفسه، حُدِّد بموضعه.",
+  "In the project's text file this text runs on into other hadiths. Here it ends with its own hadith.": "يمتد هذا النص في ملف نصوص المشروع إلى أحاديث أخرى. وهو هنا ينتهي بانتهاء حديثه.",
+  "A proposal, not canonical; the score does not use it.": "اقتراح لم يُعتمد بعد، والدرجة لا تستعمله.",
   "As the engine cut it": "كما قطعه المحرّك",
   "Corrected text": "النص المصحَّح",
   "Struck out: does not belong here. Only its opening words are shown.": "المشطوب ليس من هذا الحديث، ولا يظهر منه إلا أوله.",

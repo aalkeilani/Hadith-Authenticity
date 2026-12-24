@@ -25,6 +25,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 CANON = ROOT / "data" / "canonical"
 UNITS = ROOT / "data" / "units"
 PROPOSALS = ROOT / "docs" / "proposals" / "bukhari"   # candidate (non-canonical) Bukhari chains
+UNIT_TEXTS = ROOT / "docs" / "proposals" / "unit_texts" / "unit_texts.jsonl"   # R8, not canonical
 DEFAULT_DB = Path(__file__).resolve().parent / "explorer.db"
 
 AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
@@ -84,7 +85,7 @@ CREATE TABLE units (id INTEGER PRIMARY KEY, book TEXT, pos INTEGER, num TEXT, nu
     seq INTEGER, fused REAL, best_single REAL, bottleneck INTEGER,
     n_chains INTEGER, n_used INTEGER, chains TEXT, balagha INTEGER,
     score_core REAL, post_horizon_hops INTEGER,
-    s05 REAL, s50 REAL, s95 REAL, section TEXT, body TEXT, body_norm TEXT);
+    s05 REAL, s50 REAL, s95 REAL, section TEXT, body TEXT, body_norm TEXT, text_note TEXT);
 CREATE TABLE unit_narrators (unit_id INTEGER, uid INTEGER);
 CREATE TABLE candidate (book TEXT, num_ascii TEXT, chains TEXT, names TEXT, fused REAL,
     best_single REAL, bottleneck INTEGER, chain_check TEXT, PRIMARY KEY (book, num_ascii));
@@ -222,6 +223,14 @@ def add_candidates(con) -> dict:
     return {"candidate_units": n}
 
 
+def own_texts() -> dict:
+    """R8: {(book, position): (text, why)} where matn_units.jsonl holds another
+    hadith's text (looked up by printed number) or text that runs on into one."""
+    if not UNIT_TEXTS.exists():
+        return {}
+    return {(r["book"], r["pos"]): (r["text"], r["why"]) for r in read_jsonl(UNIT_TEXTS)}
+
+
 def build(db_path: Path = DEFAULT_DB) -> dict:
     t0 = time.time()
     if db_path.exists():
@@ -311,6 +320,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         if f.exists():
             for u in read_jsonl(f):
                 texts[(b, f"seq:{u['seq']}")] = (u.get("section") or "", u.get("body") or "")
+    replaced = own_texts()
+    stats["texts_replaced"] = len(replaced)
     musnad_seq = []
     if (UNITS / "musnad_units.jsonl").exists():
         musnad_seq = list(read_jsonl(UNITS / "musnad_units.jsonl"))
@@ -329,6 +340,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
                 section, body = ((mu.get("section") or ""), (mu.get("body") or "")) if mu else ("", "")
             else:
                 section, body = texts.get((book, f"idx:{i}"), ("", ""))
+            body, text_note = replaced.get((book, i), (body, None))
             c = {}
             if u.get("fused") is not None:
                 c = next(core_iter, {}) or {}
@@ -350,12 +362,12 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
             chains = u.get("bound_chains") or []
             cur = con.execute(
                 "INSERT INTO units (book,pos,num,num_ascii,seq,fused,best_single,bottleneck,n_chains,n_used,chains,"
-                "balagha,score_core,post_horizon_hops,s05,s50,s95,section,body,body_norm) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                "balagha,score_core,post_horizon_hops,s05,s50,s95,section,body,body_norm,text_note) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                 (
                     book, i, num, norm_num(num), seq, u.get("fused"), u.get("best_single"), u.get("bottleneck"),
                     u.get("n_chains"), u.get("n_used"), jdump(chains), int(bool(u.get("balagha"))),
                     c.get("score_tahdhib_core"), c.get("n_post_horizon_hops"),
-                    iv.get("S_05"), iv.get("S_50"), iv.get("S_95"), section, body, ar_norm(body),
+                    iv.get("S_05"), iv.get("S_50"), iv.get("S_95"), section, body, ar_norm(body), text_note,
                 ),
             )
             uid_set = {x for ch in chains for x in ch if isinstance(x, int)}
@@ -406,7 +418,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "tahdhib_merged_v49ks + graph_v49g2 + fit_pass1_ent19 + six_books_fused_v61 + "
         "item6_books_fused + musnad_ahmad_scored_v4 + eleven_books_clusters_fused_stem6 + "
         "tahdhib_core_columns (Item D) + report_layer_intervals (Item G) + layer3_edges_ent20h; "
-        "Bukhari candidate chains from docs/proposals/bukhari (NOT canonical)",))
+        "Bukhari candidate chains from docs/proposals/bukhari (NOT canonical); "
+        "unit texts matched by position from docs/proposals/unit_texts (NOT canonical)",))
     con.commit()
     con.close()
     return stats

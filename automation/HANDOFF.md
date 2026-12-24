@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R7 done. Next: R8,
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R8 done. Next: R9,
   then C3, C4, D1, D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
@@ -34,7 +34,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (30 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (33 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -43,9 +43,13 @@ source of truth. This file holds what they do not say.
   `python3 explorer/export_static.py`, then update it with the
   claude-artifacts tools (`guide` topic pages, `list_files`, `get_artifact`
   for the base version, `publish_files` with only the changed files). Data
-  total is 65.06 MB; the limit is 64 MiB (67.1 MB), so about 2 MB is left.
+  total is 65.11 MB; the limit is 64 MiB (67.1 MB), so about 2 MB is left.
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
-  hosted copy and an export made here; R7 did not overwrite them.
+  hosted copy and an export made here; R7 and R8 did not overwrite them
+  (`narrators.json` matches again). Publish `app.js` with LF line endings.
+  **R8 is not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  session may not attach files from the job folder until the owner approves it. To publish:
+  `app.js` and `texts_` muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Commit messages carry no model name.
@@ -83,10 +87,13 @@ source of truth. This file holds what they do not say.
 - C2: the Six Books summaries count 1,506 units the unit lists do not hold.
   R1 found why: the engine skips units with no extracted chain.
 - R1: `matn_units.jsonl` holds the wrong text for 4,147 of 4,638 Muslim units
-  (one text per printed number). The Explorer shows it. Fix queued as R8.
+  (one text per printed number). R8 fixed the display from a sidecar; the file itself is unchanged.
+- R8: the stored clusters have the same defect (295 of 345 with a Muslim unit), and their
+  scores take chains from the wrong unit too. Three engine scripts need a lookup by
+  position: `docs/proposals/unit_texts/README.md`.
 - R6: whether Muslim's 1,646 uncut records become units of their own
   (`muslim_new_records.jsonl`; 1,344 refer back to the hadith before them).
 - R6: 129 stored Muslim units have a chain that the engine could extract only
   with the help of text that is not theirs (`chains_new` empty in `muslim_recut_units.jsonl`).
-- Not verified anywhere: `run_demo.ps1` (no PowerShell here), downloads
+- Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.

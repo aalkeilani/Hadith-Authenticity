@@ -234,7 +234,7 @@ def api_card(q):
         "weakest_link": card_narrator(u["bottleneck"]),
         "chains": [[card_narrator(x) for x in ch] for ch in u["chains"]],
         "hops": u.get("hops"),
-        "text": {"section": u["section"], "body": u["body"]},
+        "text": {"section": u["section"], "body": u["body"], "note": u["text_note"]},
     }
     cl = u.get("cluster")
     if cl and not cl.get("ambiguous"):

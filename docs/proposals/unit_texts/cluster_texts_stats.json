@@ -1,0 +1,68 @@
+{
+ "status": "REPORT - nothing canonical changed",
+ "signatures_reproduced": {
+  "bukhari": [
+   7064,
+   7064
+  ],
+  "muslim": [
+   4638,
+   4638
+  ],
+  "abudawud": [
+   5120,
+   5131
+  ],
+  "tirmidhi": [
+   4207,
+   4216
+  ],
+  "nasai": [
+   5702,
+   5702
+  ],
+  "ibnmajah": [
+   4310,
+   4312
+  ]
+ },
+ "stored_clusters": {
+  "with_a_muslim_unit": 345,
+  "muslim_members": 710,
+  "only_muslim": 290,
+  "muslim_members_certainly_with_another_units_text": 634,
+  "with_such_text": 295,
+  "every_muslim_member_such_text": 273,
+  "possibly_with_such_text": 295,
+  "muslim_members_certainly_with_another_units_chains": 658,
+  "with_such_chains": 322,
+  "every_muslim_member_such_chains": 296,
+  "possibly_with_such_chains": 323
+ },
+ "repeat": {
+  "clusters_stored": 3666,
+  "clusters_repeated_here": 3744,
+  "clusters_identical_to_stored": 3584,
+  "clusters_with_a_muslim_unit": 351,
+  "of_these_with_a_muslim_unit_on_another_hadiths_text": 300,
+  "of_these_every_muslim_unit_on_another_hadiths_text": 278,
+  "of_these_only_muslim_units": 295,
+  "of_these_with_a_unit_whose_chains_come_from_another_unit": 328,
+  "of_these_unchanged_when_texts_are_fixed": 49,
+  "muslim_units_in_clusters": 722,
+  "of_these_on_another_hadiths_text": 645,
+  "clusters_when_texts_are_fixed": 3856,
+  "clusters_with_a_muslim_unit_when_fixed": 655,
+  "muslim_units_in_clusters_when_fixed": 749,
+  "muslim_units_with_the_same_partners": 54,
+  "clusters_without_muslim_unchanged": [
+   3149,
+   3393
+  ],
+  "clusters_without_muslim_that_only_gain_muslim_units": 177,
+  "bukhari_muslim_clusters": [
+   16,
+   125
+  ]
+ }
+}
