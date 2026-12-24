@@ -1,0 +1,5233 @@
+{
+ "scripts_scanned": 451,
+ "targets": [
+  "eleven_books_clusters_fused_stem6.json",
+  "eleven_books_clusters_stem6.json",
+  "fit_pass1_ent19_posteriors.json",
+  "graph_v49g2.jsonl",
+  "graph_v49g2_edges.jsonl",
+  "item6_books_fused.json",
+  "layer3_edges_ent20h.jsonl",
+  "musnad_ahmad_scored_v4.json",
+  "pass2_bt_rank5.json",
+  "pass2_delta_pair_rank5b.jsonl",
+  "report_layer_intervals.jsonl",
+  "six_books_fused_v61.json",
+  "tahdhib_core_columns.jsonl",
+  "tahdhib_merged_v49ks.jsonl",
+  "item4_units.jsonl",
+  "item6_cluster_units.jsonl",
+  "item6_units_darimi.jsonl",
+  "item6_units_darimi_prod.jsonl",
+  "item6_units_ibn_hibban.jsonl",
+  "item6_units_ibn_hibban_prod.jsonl",
+  "item6_units_ibn_khuzayma.jsonl",
+  "item6_units_ibn_khuzayma_prod.jsonl",
+  "item6_units_muwatta.jsonl",
+  "item6_units_muwatta_prod.jsonl",
+  "item7_cluster_units.jsonl",
+  "item7_cluster_units_v0.jsonl",
+  "item7_cluster_units_v1.jsonl",
+  "matn_units.jsonl",
+  "musnad_units.jsonl"
+ ],
+ "files": {
+  "abudawud.txt": {
+   "file": "abudawud.txt",
+   "stored_at": "data/artifacts/abudawud.txt",
+   "writers": []
+  },
+  "ambig_resolved.json": {
+   "file": "ambig_resolved.json",
+   "stored_at": "data/artifacts/ambig_resolved.json",
+   "writers": []
+  },
+  "asm.txt": {
+   "file": "asm.txt",
+   "stored_at": null,
+   "writers": []
+  },
+  "asm_c.txt": {
+   "file": "asm_c.txt",
+   "stored_at": "data/texts/asm_c.txt",
+   "writers": []
+  },
+  "audit_cohort151.json": {
+   "file": "audit_cohort151.json",
+   "stored_at": "data/artifacts/audit_cohort151.json",
+   "writers": [
+    {
+     "script": "audit_cohort.py",
+     "loads": [],
+     "reads": {
+      "fit_pass1_ent2_posteriors.json": "direct",
+      "tahdhib_merged_v35e.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "bt_all.jsonl": {
+   "file": "bt_all.jsonl",
+   "stored_at": "data/artifacts/bt_all.jsonl",
+   "writers": [
+    {
+     "script": "merge_all.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "shard_01_results.jsonl": "direct",
+      "shard_02_results.jsonl": "direct",
+      "shard_03_results.jsonl": "direct",
+      "shard_04_results.jsonl": "direct",
+      "shard_05_results.jsonl": "direct",
+      "shard_06_results.jsonl": "direct",
+      "shard_07_results.jsonl": "direct",
+      "shard_08_results.jsonl": "direct",
+      "shard_09_results.jsonl": "direct",
+      "shard_10_results.jsonl": "direct",
+      "shard_11_results.jsonl": "direct",
+      "shard_12_results.jsonl": "direct",
+      "shard_13_results.jsonl": "direct",
+      "shard_14_results.jsonl": "direct",
+      "shard_15_results.jsonl": "direct",
+      "shard_16_results.jsonl": "direct",
+      "shard_17_results.jsonl": "direct",
+      "shard_18_results.jsonl": "direct",
+      "shard_19_results.jsonl": "direct",
+      "shard_20_results.jsonl": "direct",
+      "stage2_deterministic.jsonl": "direct",
+      "tahdhib_stage1_v24.jsonl": "direct"
+     }
+    },
+    {
+     "script": "merge_v32.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "stage2_deterministic.jsonl": "direct",
+      "stage2_rebound.jsonl": "direct",
+      "tahdhib_stage1_v24.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "bt_merged.jsonl": {
+   "file": "bt_merged.jsonl",
+   "stored_at": "data/artifacts/bt_merged.jsonl",
+   "writers": [
+    {
+     "script": "fix_round22.py",
+     "loads": [
+      "extract12.py (loads)",
+      "taqrib_join5.py (copies code from)"
+     ],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "entry_graph.json": "direct",
+      "sama_merged.jsonl": "direct",
+      "tahdhib_merged_v27.jsonl": "direct",
+      "taqrib_parsed_v2.json": "direct"
+     }
+    },
+    {
+     "script": "fix_streams_linker.py",
+     "loads": [
+      "extract12.py (loads)"
+     ],
+     "reads": {
+      "bt_stage2.jsonl": "direct",
+      "link_stage2.jsonl": "direct",
+      "shuhrah_index.json": "direct",
+      "tahdhib_merged_v20.jsonl": "direct"
+     }
+    },
+    {
+     "script": "linker_v2.py",
+     "loads": [],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "sama_merged.jsonl": "direct",
+      "shuhrah_index.json": "direct",
+      "tahdhib_merged_v21.jsonl": "direct",
+      "tahdhib_merged_v22.jsonl": "direct"
+     }
+    },
+    {
+     "script": "linker_v3.py",
+     "loads": [
+      "extract12.py (loads)"
+     ],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "sama_merged.jsonl": "direct",
+      "tahdhib_merged_v21.jsonl": "direct",
+      "tahdhib_merged_v23.jsonl": "direct"
+     }
+    },
+    {
+     "script": "linker_v4.py",
+     "loads": [
+      "extract12.py (loads)",
+      "taqrib_join5.py (copies code from)"
+     ],
+     "reads": {
+      "bt_all.jsonl": "direct",
+      "entry_lists.json": "direct",
+      "link_all.jsonl": "direct",
+      "repaired_rows.json": "direct",
+      "tahdhib_merged_v25.jsonl": "direct",
+      "tahdhib_merged_v26.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "bt_shard_1.jsonl": {
+   "file": "bt_shard_1.jsonl",
+   "stored_at": "data/artifacts/bt_shard_1.jsonl",
+   "writers": []
+  },
+  "bt_shard_1_results.jsonl": {
+   "file": "bt_shard_1_results.jsonl",
+   "stored_at": "data/artifacts/bt_shard_1_results.jsonl",
+   "writers": []
+  },
+  "bt_shard_2.jsonl": {
+   "file": "bt_shard_2.jsonl",
+   "stored_at": "data/artifacts/bt_shard_2.jsonl",
+   "writers": []
+  },
+  "bt_shard_2_results.jsonl": {
+   "file": "bt_shard_2_results.jsonl",
+   "stored_at": "data/artifacts/bt_shard_2_results.jsonl",
+   "writers": []
+  },
+  "bt_shard_3.jsonl": {
+   "file": "bt_shard_3.jsonl",
+   "stored_at": "data/artifacts/bt_shard_3.jsonl",
+   "writers": []
+  },
+  "bt_shard_3_results.jsonl": {
+   "file": "bt_shard_3_results.jsonl",
+   "stored_at": "data/artifacts/bt_shard_3_results.jsonl",
+   "writers": []
+  },
+  "bt_shard_4.jsonl": {
+   "file": "bt_shard_4.jsonl",
+   "stored_at": "data/artifacts/bt_shard_4.jsonl",
+   "writers": []
+  },
+  "bt_shard_4_results.jsonl": {
+   "file": "bt_shard_4_results.jsonl",
+   "stored_at": "data/artifacts/bt_shard_4_results.jsonl",
+   "writers": []
+  },
+  "bt_shard_5.jsonl": {
+   "file": "bt_shard_5.jsonl",
+   "stored_at": "data/artifacts/bt_shard_5.jsonl",
+   "writers": []
+  },
+  "bt_shard_5_results.jsonl": {
+   "file": "bt_shard_5_results.jsonl",
+   "stored_at": "data/artifacts/bt_shard_5_results.jsonl",
+   "writers": []
+  },
+  "bt_shard_6.jsonl": {
+   "file": "bt_shard_6.jsonl",
+   "stored_at": "data/artifacts/bt_shard_6.jsonl",
+   "writers": []
+  },
+  "bt_shard_6_results.jsonl": {
+   "file": "bt_shard_6_results.jsonl",
+   "stored_at": "data/artifacts/bt_shard_6_results.jsonl",
+   "writers": []
+  },
+  "bt_shard_7.jsonl": {
+   "file": "bt_shard_7.jsonl",
+   "stored_at": "data/artifacts/bt_shard_7.jsonl",
+   "writers": []
+  },
+  "bt_shard_7_results.jsonl": {
+   "file": "bt_shard_7_results.jsonl",
+   "stored_at": "data/artifacts/bt_shard_7_results.jsonl",
+   "writers": []
+  },
+  "bt_shard_8.jsonl": {
+   "file": "bt_shard_8.jsonl",
+   "stored_at": "data/artifacts/bt_shard_8.jsonl",
+   "writers": []
+  },
+  "bt_shard_8_results.jsonl": {
+   "file": "bt_shard_8_results.jsonl",
+   "stored_at": "data/artifacts/bt_shard_8_results.jsonl",
+   "writers": []
+  },
+  "bt_stage2.jsonl": {
+   "file": "bt_stage2.jsonl",
+   "stored_at": "data/artifacts/bt_stage2.jsonl",
+   "writers": [
+    {
+     "script": "merge_stage2.py",
+     "loads": [
+      "extract12.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "shard_01_results.jsonl": "direct",
+      "shard_02_results.jsonl": "direct",
+      "shard_03_results.jsonl": "direct",
+      "shard_04_results.jsonl": "direct",
+      "shard_05_results.jsonl": "direct",
+      "shard_06_results.jsonl": "direct",
+      "shard_07_results.jsonl": "direct",
+      "shard_08_results.jsonl": "direct",
+      "shard_09_results.jsonl": "direct",
+      "shard_10_results.jsonl": "direct",
+      "shard_11_results.jsonl": "direct",
+      "shard_12_results.jsonl": "direct",
+      "shard_13_results.jsonl": "direct",
+      "shard_14_results.jsonl": "direct",
+      "shard_15_results.jsonl": "direct",
+      "shard_16_results.jsonl": "direct",
+      "shard_17_results.jsonl": "direct",
+      "shard_18_results.jsonl": "direct",
+      "shard_19_results.jsonl": "direct",
+      "shard_20_results.jsonl": "direct",
+      "stage2_deterministic.jsonl": "direct",
+      "tahdhib_stage1_v19.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "bukhari.txt": {
+   "file": "bukhari.txt",
+   "stored_at": "data/artifacts/bukhari.txt",
+   "writers": []
+  },
+  "census4.json": {
+   "file": "census4.json",
+   "stored_at": "data/artifacts/census4.json",
+   "writers": [
+    {
+     "script": "census4.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "census5.json": {
+   "file": "census5.json",
+   "stored_at": "data/artifacts/census5.json",
+   "writers": [
+    {
+     "script": "census5.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "census_absent_verified.json": {
+   "file": "census_absent_verified.json",
+   "stored_at": "data/artifacts/census_absent_verified.json",
+   "writers": []
+  },
+  "classb_new_rows.json": {
+   "file": "classb_new_rows.json",
+   "stored_at": "data/artifacts/classb_new_rows.json",
+   "writers": [
+    {
+     "script": "classb_build.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "classb_trigger2.json": "direct",
+      "classb_trigger3.json": "direct",
+      "critic_whitelist.json": "direct",
+      "jarh_verdicts.jsonl": "direct",
+      "kamil_verdicts.jsonl": "direct",
+      "lisan_verdicts.jsonl": "direct",
+      "majruhin_verdicts.jsonl": "direct",
+      "mizan_verdicts.jsonl": "direct",
+      "taqrib_unlinked.json": "direct",
+      "tarikh_verdicts.jsonl": "direct",
+      "uqayli_verdicts.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "classb_trigger2.json": {
+   "file": "classb_trigger2.json",
+   "stored_at": "data/artifacts/classb_trigger2.json",
+   "writers": [
+    {
+     "script": "classb_triggers.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "taqrib_unlinked.json": "direct"
+     }
+    }
+   ]
+  },
+  "classb_trigger3.json": {
+   "file": "classb_trigger3.json",
+   "stored_at": "data/artifacts/classb_trigger3.json",
+   "writers": [
+    {
+     "script": "classb_trigger3.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_merged_v49e4s.jsonl": "direct",
+      "taqrib_unlinked.json": "direct"
+     }
+    }
+   ]
+  },
+  "critic_whitelist.json": {
+   "file": "critic_whitelist.json",
+   "stored_at": "data/artifacts/critic_whitelist.json",
+   "writers": [
+    {
+     "script": "pipeline_finalize.py",
+     "loads": [
+      "extract13.py (loads)",
+      "taqrib_join5.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_stage1_v12_raw.jsonl": "direct",
+      "tahdhib_toc.jsonl": "direct",
+      "taqrib_pages.jsonl": "taqrib_join5.py"
+     }
+    }
+   ]
+  },
+  "darimi_raw.txt": {
+   "file": "darimi_raw.txt",
+   "stored_at": "data/texts/darimi_raw.txt",
+   "writers": []
+  },
+  "dup_audit2.jsonl": {
+   "file": "dup_audit2.jsonl",
+   "stored_at": "data/artifacts/dup_audit2.jsonl",
+   "writers": [
+    {
+     "script": "dup_audit2.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v49js.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "dup_tombstone_plan.json": {
+   "file": "dup_tombstone_plan.json",
+   "stored_at": "data/artifacts/dup_tombstone_plan.json",
+   "writers": []
+  },
+  "eleven_books_clusters_fused_stem6.json": {
+   "file": "eleven_books_clusters_fused_stem6.json",
+   "stored_at": "data/canonical/eleven_books_clusters_fused_stem6.json",
+   "writers": [
+    {
+     "script": "cluster_fuse14.py",
+     "loads": [
+      "fusion_v49e10.py (loads)"
+     ],
+     "reads": {
+      "eleven_books_clusters_stem6.json": "direct",
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e10.py",
+      "graph_v49g2.jsonl": "fusion_v49e10.py",
+      "item6_books_fused.json": "direct",
+      "layer3_edges_ent20h.jsonl": "fusion_v49e10.py",
+      "musnad_ahmad_scored_v4.json": "direct",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e10.py",
+      "six_books_fused_v61.json": "direct",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e10.py",
+      "tahdhib_merged_v49ks.jsonl": "fusion_v49e10.py"
+     }
+    }
+   ]
+  },
+  "eleven_books_clusters_stem6.json": {
+   "file": "eleven_books_clusters_stem6.json",
+   "stored_at": "data/canonical/eleven_books_clusters_stem6.json",
+   "writers": [
+    {
+     "script": "cluster_stem6.py",
+     "loads": [
+      "fusion_v49e9.py (loads)",
+      "stemmer.py (loads)"
+     ],
+     "reads": {
+      "abudawud.txt": "fusion_v49e9.py",
+      "bukhari.txt": "fusion_v49e9.py",
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e9.py",
+      "graph_v49f.jsonl": "fusion_v49e9.py",
+      "ibnmajah.txt": "fusion_v49e9.py",
+      "item6_books_fused.json": "direct",
+      "item6_units_darimi_prod.jsonl": "direct",
+      "item6_units_ibn_hibban_prod.jsonl": "direct",
+      "item6_units_ibn_khuzayma_prod.jsonl": "direct",
+      "item6_units_muwatta_prod.jsonl": "direct",
+      "layer3_edges_ent19b.jsonl": "fusion_v49e9.py",
+      "muslim.txt": "fusion_v49e9.py",
+      "musnad_ahmad_scored_v4.json": "direct",
+      "musnad_units.jsonl": "direct",
+      "nasai.txt": "fusion_v49e9.py",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e9.py",
+      "six_books_fused_v61.json": "direct",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e9.py",
+      "tahdhib_merged_v49is.jsonl": "fusion_v49e9.py",
+      "tahdhib_merged_v49ks.jsonl": "direct",
+      "tirmidhi.txt": "fusion_v49e9.py"
+     }
+    }
+   ]
+  },
+  "entity_map_v3base.json": {
+   "file": "entity_map_v3base.json",
+   "stored_at": "data/artifacts/entity_map_v3base.json",
+   "writers": [
+    {
+     "script": "entity_map2.py",
+     "loads": [],
+     "reads": {
+      "spans_merged.json": "direct",
+      "tahdhib_merged_v33f.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "entity_map_v4.json": {
+   "file": "entity_map_v4.json",
+   "stored_at": "data/artifacts/entity_map_v4.json",
+   "writers": [
+    {
+     "script": "build_entity_dataset3.py",
+     "loads": [],
+     "reads": {
+      "entity_map_v4base.json": "direct",
+      "graph_uid4.jsonl": "direct",
+      "sama_uid.jsonl": "direct",
+      "tadlis_tiers.json": "direct",
+      "tahdhib_merged_v34.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "entity_map_v4base.json": {
+   "file": "entity_map_v4base.json",
+   "stored_at": "data/artifacts/entity_map_v4base.json",
+   "writers": [
+    {
+     "script": "entity_map3.py",
+     "loads": [],
+     "reads": {
+      "spans_merged.json": "direct",
+      "tahdhib_merged_v34.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "entry_graph.json": {
+   "file": "entry_graph.json",
+   "stored_at": "data/artifacts/entry_graph.json",
+   "writers": [
+    {
+     "script": "fix_round22.py",
+     "loads": [
+      "extract12.py (loads)",
+      "taqrib_join5.py (copies code from)"
+     ],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "entry_graph.json": "direct",
+      "sama_merged.jsonl": "direct",
+      "tahdhib_merged_v27.jsonl": "direct",
+      "taqrib_parsed_v2.json": "direct"
+     }
+    },
+    {
+     "script": "linker_v4.py",
+     "loads": [
+      "extract12.py (loads)",
+      "taqrib_join5.py (copies code from)"
+     ],
+     "reads": {
+      "bt_all.jsonl": "direct",
+      "entry_lists.json": "direct",
+      "link_all.jsonl": "direct",
+      "repaired_rows.json": "direct",
+      "tahdhib_merged_v25.jsonl": "direct",
+      "tahdhib_merged_v26.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "entry_lists.json": {
+   "file": "entry_lists.json",
+   "stored_at": "data/artifacts/entry_lists.json",
+   "writers": [
+    {
+     "script": "linker_v3.py",
+     "loads": [
+      "extract12.py (loads)"
+     ],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "sama_merged.jsonl": "direct",
+      "tahdhib_merged_v21.jsonl": "direct",
+      "tahdhib_merged_v23.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "fit_pass1_ent11_posteriors.json": {
+   "file": "fit_pass1_ent11_posteriors.json",
+   "stored_at": "data/artifacts/fit_pass1_ent11_posteriors.json",
+   "writers": [
+    {
+     "script": "fit_pass1_ent11.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v47e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "fit_pass1_ent13_params.json": {
+   "file": "fit_pass1_ent13_params.json",
+   "stored_at": "data/artifacts/fit_pass1_ent13_params.json",
+   "writers": [
+    {
+     "script": "fit_pass1_ent13.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v49e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "fit_pass1_ent13_posteriors.json": {
+   "file": "fit_pass1_ent13_posteriors.json",
+   "stored_at": "data/artifacts/fit_pass1_ent13_posteriors.json",
+   "writers": [
+    {
+     "script": "fit_pass1_ent13.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v49e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "fit_pass1_ent14_params.json": {
+   "file": "fit_pass1_ent14_params.json",
+   "stored_at": "data/artifacts/fit_pass1_ent14_params.json",
+   "writers": [
+    {
+     "script": "fit_pass1_ent14.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v49e1_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "fit_pass1_ent14_posteriors.json": {
+   "file": "fit_pass1_ent14_posteriors.json",
+   "stored_at": "data/artifacts/fit_pass1_ent14_posteriors.json",
+   "writers": [
+    {
+     "script": "fit_pass1_ent14.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v49e1_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "fit_pass1_ent19_posteriors.json": {
+   "file": "fit_pass1_ent19_posteriors.json",
+   "stored_at": "data/canonical/fit_pass1_ent19_posteriors.json",
+   "writers": [
+    {
+     "script": "fit_pass1_ent19.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v49is.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "fit_pass1_ent2_posteriors.json": {
+   "file": "fit_pass1_ent2_posteriors.json",
+   "stored_at": "data/artifacts/fit_pass1_ent2_posteriors.json",
+   "writers": [
+    {
+     "script": "fit_pass1_ent2.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v35e.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "fit_pass1_ent8_params.json": {
+   "file": "fit_pass1_ent8_params.json",
+   "stored_at": "data/artifacts/fit_pass1_ent8_params.json",
+   "writers": [
+    {
+     "script": "fit_pass1_ent8.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v44e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "fit_pass1_ent8_posteriors.json": {
+   "file": "fit_pass1_ent8_posteriors.json",
+   "stored_at": "data/artifacts/fit_pass1_ent8_posteriors.json",
+   "writers": [
+    {
+     "script": "fit_pass1_ent8.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v44e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "fit_pass1d_params.json": {
+   "file": "fit_pass1d_params.json",
+   "stored_at": "data/artifacts/fit_pass1d_params.json",
+   "writers": [
+    {
+     "script": "fit_pass1d.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v31.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "fit_pass1e_posteriors.json": {
+   "file": "fit_pass1e_posteriors.json",
+   "stored_at": "data/artifacts/fit_pass1e_posteriors.json",
+   "writers": [
+    {
+     "script": "fit_pass1e.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v32f.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "graph_bleed_suspects2.json": {
+   "file": "graph_bleed_suspects2.json",
+   "stored_at": "data/artifacts/graph_bleed_suspects2.json",
+   "writers": []
+  },
+  "graph_e3.jsonl": {
+   "file": "graph_e3.jsonl",
+   "stored_at": "data/artifacts/graph_e3.jsonl",
+   "writers": [
+    {
+     "script": "build_entity_dataset3.py",
+     "loads": [],
+     "reads": {
+      "entity_map_v4base.json": "direct",
+      "graph_uid4.jsonl": "direct",
+      "sama_uid.jsonl": "direct",
+      "tadlis_tiers.json": "direct",
+      "tahdhib_merged_v34.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "graph_e6.jsonl": {
+   "file": "graph_e6.jsonl",
+   "stored_at": "data/artifacts/graph_e6.jsonl",
+   "writers": [
+    {
+     "script": "graph_patch3_apply.py",
+     "loads": [],
+     "reads": {
+      "graph_e3.jsonl": "direct",
+      "graph_patch3_proposals.json": "direct"
+     }
+    }
+   ]
+  },
+  "graph_g7_raw_lists.json": {
+   "file": "graph_g7_raw_lists.json",
+   "stored_at": "data/artifacts/graph_g7_raw_lists.json",
+   "writers": [
+    {
+     "script": "graph_rebuild_g7.py",
+     "loads": [],
+     "reads": {
+      "asm_c.txt": "direct",
+      "graph_v49f.jsonl": "direct",
+      "musnad_ahmad_scored_v3.json": "direct",
+      "six_books_fused_v60.json": "direct",
+      "spans_c.json": "direct",
+      "tahdhib_merged_v49js.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "graph_patch3_proposals.json": {
+   "file": "graph_patch3_proposals.json",
+   "stored_at": "data/artifacts/graph_patch3_proposals.json",
+   "writers": [
+    {
+     "script": "graph_patch3.py",
+     "loads": [],
+     "reads": {
+      "graph_e3.jsonl": "direct",
+      "tahdhib_merged_v45e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "graph_rank2.jsonl": {
+   "file": "graph_rank2.jsonl",
+   "stored_at": "data/artifacts/graph_rank2.jsonl",
+   "writers": [
+    {
+     "script": "rank2_graph.py",
+     "loads": [],
+     "reads": {
+      "graph_e6.jsonl": "direct",
+      "tahdhib_merged_v48e_clean.jsonl": "direct"
+     }
+    },
+    {
+     "script": "rank2_graph_fix.py",
+     "loads": [
+      "extract12.py (loads)",
+      "extract13.py (loads)",
+      "rank2_graph.py (copies code from)"
+     ],
+     "reads": {
+      "graph_rank2.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "graph_rank2d.jsonl": {
+   "file": "graph_rank2d.jsonl",
+   "stored_at": "data/artifacts/graph_rank2d.jsonl",
+   "writers": []
+  },
+  "graph_uid.jsonl": {
+   "file": "graph_uid.jsonl",
+   "stored_at": "data/artifacts/graph_uid.jsonl",
+   "writers": []
+  },
+  "graph_uid2.jsonl": {
+   "file": "graph_uid2.jsonl",
+   "stored_at": "data/artifacts/graph_uid2.jsonl",
+   "writers": []
+  },
+  "graph_uid3.jsonl": {
+   "file": "graph_uid3.jsonl",
+   "stored_at": "data/artifacts/graph_uid3.jsonl",
+   "writers": []
+  },
+  "graph_uid4.jsonl": {
+   "file": "graph_uid4.jsonl",
+   "stored_at": "data/artifacts/graph_uid4.jsonl",
+   "writers": [
+    {
+     "script": "graph_patch.py",
+     "loads": [],
+     "reads": {
+      "graph_uid3.jsonl": "direct",
+      "swallow_repair_report.json": "direct",
+      "tahdhib_merged_v34.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "graph_v49f.jsonl": {
+   "file": "graph_v49f.jsonl",
+   "stored_at": "data/artifacts/graph_v49f.jsonl",
+   "writers": [
+    {
+     "script": "graph_extend_1b.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "graph_rank2d.jsonl": "direct",
+      "new_row_lists.json": "direct",
+      "recovery_audit.json": "direct",
+      "recovery_host_updates.json": "direct",
+      "tahdhib_merged_v49fs.jsonl": "direct",
+      "v49f_build_audit.json": "direct"
+     }
+    }
+   ]
+  },
+  "graph_v49g2.jsonl": {
+   "file": "graph_v49g2.jsonl",
+   "stored_at": "data/canonical/graph_v49g2.jsonl",
+   "writers": [
+    {
+     "script": "graph_rebuild_g8.py",
+     "loads": [],
+     "reads": {
+      "asm_c.txt": "direct",
+      "graph_v49f.jsonl": "direct",
+      "item5_pointer_audit_ge10.jsonl": "direct",
+      "musnad_ahmad_scored_v3.json": "direct",
+      "six_books_fused_v60.json": "direct",
+      "spans_c.json": "direct",
+      "tahdhib_merged_v49ks.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "graph_v49g2_edges.jsonl": {
+   "file": "graph_v49g2_edges.jsonl",
+   "stored_at": "data/canonical/graph_v49g2_edges.jsonl",
+   "writers": [
+    {
+     "script": "graph_rebuild_g8.py",
+     "loads": [],
+     "reads": {
+      "asm_c.txt": "direct",
+      "graph_v49f.jsonl": "direct",
+      "item5_pointer_audit_ge10.jsonl": "direct",
+      "musnad_ahmad_scored_v3.json": "direct",
+      "six_books_fused_v60.json": "direct",
+      "spans_c.json": "direct",
+      "tahdhib_merged_v49ks.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "graph_v49g_edges.jsonl": {
+   "file": "graph_v49g_edges.jsonl",
+   "stored_at": "data/artifacts/graph_v49g_edges.jsonl",
+   "writers": [
+    {
+     "script": "graph_rebuild_g.py",
+     "loads": [],
+     "reads": {
+      "asm_c.txt": "direct",
+      "graph_v49f.jsonl": "direct",
+      "spans_c.json": "direct",
+      "tahdhib_merged_v49js.jsonl": "direct"
+     }
+    },
+    {
+     "script": "graph_rebuild_g2.py",
+     "loads": [],
+     "reads": {
+      "asm_c.txt": "direct",
+      "graph_v49f.jsonl": "direct",
+      "musnad_ahmad_scored_v3.json": "direct",
+      "six_books_fused_v60.json": "direct",
+      "spans_c.json": "direct",
+      "tahdhib_merged_v49js.jsonl": "direct"
+     }
+    },
+    {
+     "script": "graph_rebuild_g3.py",
+     "loads": [],
+     "reads": {
+      "graph_v49f.jsonl": "direct",
+      "musnad_ahmad_scored_v3.json": "direct",
+      "six_books_fused_v60.json": "direct",
+      "spans.json": "direct",
+      "tahdhib_merged_v49js.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    },
+    {
+     "script": "graph_rebuild_g4.py",
+     "loads": [],
+     "reads": {
+      "graph_v49f.jsonl": "direct",
+      "musnad_ahmad_scored_v3.json": "direct",
+      "six_books_fused_v60.json": "direct",
+      "spans.json": "direct",
+      "tahdhib_merged_v49js.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    },
+    {
+     "script": "graph_rebuild_g5.py",
+     "loads": [],
+     "reads": {
+      "asm_c.txt": "direct",
+      "graph_v49f.jsonl": "direct",
+      "musnad_ahmad_scored_v3.json": "direct",
+      "six_books_fused_v60.json": "direct",
+      "spans_c.json": "direct",
+      "tahdhib_merged_v49js.jsonl": "direct"
+     }
+    },
+    {
+     "script": "graph_rebuild_g6.py",
+     "loads": [],
+     "reads": {
+      "asm_c.txt": "direct",
+      "graph_v49f.jsonl": "direct",
+      "musnad_ahmad_scored_v3.json": "direct",
+      "six_books_fused_v60.json": "direct",
+      "spans_c.json": "direct",
+      "tahdhib_merged_v49js.jsonl": "direct"
+     }
+    },
+    {
+     "script": "graph_rebuild_g7.py",
+     "loads": [],
+     "reads": {
+      "asm_c.txt": "direct",
+      "graph_v49f.jsonl": "direct",
+      "musnad_ahmad_scored_v3.json": "direct",
+      "six_books_fused_v60.json": "direct",
+      "spans_c.json": "direct",
+      "tahdhib_merged_v49js.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "ibn_hibban_raw.txt": {
+   "file": "ibn_hibban_raw.txt",
+   "stored_at": "data/texts/ibn_hibban_raw.txt",
+   "writers": []
+  },
+  "ibn_khuzayma_raw.txt": {
+   "file": "ibn_khuzayma_raw.txt",
+   "stored_at": "data/texts/ibn_khuzayma_raw.txt",
+   "writers": []
+  },
+  "ibnmajah.txt": {
+   "file": "ibnmajah.txt",
+   "stored_at": "data/artifacts/ibnmajah.txt",
+   "writers": []
+  },
+  "item4_units.jsonl": {
+   "file": "item4_units.jsonl",
+   "stored_at": "data/units/item4_units.jsonl",
+   "writers": [
+    {
+     "script": "cluster_stem2.py",
+     "loads": [
+      "fusion_v49e9.py (loads)",
+      "stemmer.py (loads)"
+     ],
+     "reads": {
+      "abudawud.txt": "fusion_v49e9.py",
+      "bukhari.txt": "fusion_v49e9.py",
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e9.py",
+      "graph_v49f.jsonl": "fusion_v49e9.py",
+      "ibnmajah.txt": "fusion_v49e9.py",
+      "layer3_edges_ent19b.jsonl": "fusion_v49e9.py",
+      "muslim.txt": "fusion_v49e9.py",
+      "musnad_ahmad_scored_v3.json": "direct",
+      "musnad_units.jsonl": "direct",
+      "nasai.txt": "fusion_v49e9.py",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e9.py",
+      "six_books_fused_v60.json": "direct",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e9.py",
+      "tahdhib_merged_v49is.jsonl": "fusion_v49e9.py",
+      "tahdhib_merged_v49js.jsonl": "direct",
+      "tirmidhi.txt": "fusion_v49e9.py"
+     }
+    }
+   ]
+  },
+  "item5_pointer_audit_ge10.jsonl": {
+   "file": "item5_pointer_audit_ge10.jsonl",
+   "stored_at": "data/artifacts/item5_pointer_audit_ge10.jsonl",
+   "writers": [
+    {
+     "script": "item5_pointer_audit.py",
+     "loads": [],
+     "reads": {
+      "graph_g7_raw_lists.json": "direct",
+      "graph_v49f.jsonl": "direct",
+      "graph_v49g_edges.jsonl": "direct",
+      "musnad_ahmad_scored_v3.json": "direct",
+      "six_books_fused_v60.json": "direct",
+      "tahdhib_merged_v49js.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "item6_books_fused.json": {
+   "file": "item6_books_fused.json",
+   "stored_at": "data/canonical/item6_books_fused.json",
+   "writers": [
+    {
+     "script": "item6_fusion.py",
+     "loads": [
+      "fusion_v49e10.py (loads)"
+     ],
+     "reads": {
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e10.py",
+      "graph_v49g2.jsonl": "fusion_v49e10.py",
+      "item6_units_darimi_prod.jsonl": "direct",
+      "item6_units_ibn_hibban_prod.jsonl": "direct",
+      "item6_units_ibn_khuzayma_prod.jsonl": "direct",
+      "item6_units_muwatta_prod.jsonl": "direct",
+      "layer3_edges_ent20h.jsonl": "fusion_v49e10.py",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e10.py",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e10.py",
+      "tahdhib_merged_v49ks.jsonl": "fusion_v49e10.py"
+     }
+    }
+   ]
+  },
+  "item6_cluster_units.jsonl": {
+   "file": "item6_cluster_units.jsonl",
+   "stored_at": "data/units/item6_cluster_units.jsonl",
+   "writers": [
+    {
+     "script": "cluster_stem3.py",
+     "loads": [
+      "fusion_v49e9.py (loads)",
+      "stemmer.py (loads)"
+     ],
+     "reads": {
+      "abudawud.txt": "fusion_v49e9.py",
+      "bukhari.txt": "fusion_v49e9.py",
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e9.py",
+      "graph_v49f.jsonl": "fusion_v49e9.py",
+      "ibnmajah.txt": "fusion_v49e9.py",
+      "item6_books_fused.json": "direct",
+      "item6_units_darimi_prod.jsonl": "direct",
+      "item6_units_ibn_hibban_prod.jsonl": "direct",
+      "item6_units_ibn_khuzayma_prod.jsonl": "direct",
+      "item6_units_muwatta_prod.jsonl": "direct",
+      "layer3_edges_ent19b.jsonl": "fusion_v49e9.py",
+      "muslim.txt": "fusion_v49e9.py",
+      "musnad_ahmad_scored_v4.json": "direct",
+      "musnad_units.jsonl": "direct",
+      "nasai.txt": "fusion_v49e9.py",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e9.py",
+      "six_books_fused_v61.json": "direct",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e9.py",
+      "tahdhib_merged_v49is.jsonl": "fusion_v49e9.py",
+      "tahdhib_merged_v49ks.jsonl": "direct",
+      "tirmidhi.txt": "fusion_v49e9.py"
+     }
+    }
+   ]
+  },
+  "item6_units_darimi.jsonl": {
+   "file": "item6_units_darimi.jsonl",
+   "stored_at": "data/units/item6_units_darimi.jsonl",
+   "writers": [
+    {
+     "script": "ref_parse.py",
+     "loads": [],
+     "reads": {
+      "darimi_raw.txt": "direct",
+      "ibn_hibban_raw.txt": "direct",
+      "ibn_khuzayma_raw.txt": "direct",
+      "muwatta_raw.txt": "direct"
+     }
+    }
+   ]
+  },
+  "item6_units_darimi_prod.jsonl": {
+   "file": "item6_units_darimi_prod.jsonl",
+   "stored_at": "data/units/item6_units_darimi_prod.jsonl",
+   "writers": [
+    {
+     "script": "parse_darimi.py",
+     "loads": [],
+     "reads": {
+      "darimi_raw.txt": "direct"
+     }
+    }
+   ]
+  },
+  "item6_units_ibn_hibban.jsonl": {
+   "file": "item6_units_ibn_hibban.jsonl",
+   "stored_at": "data/units/item6_units_ibn_hibban.jsonl",
+   "writers": [
+    {
+     "script": "ref_parse.py",
+     "loads": [],
+     "reads": {
+      "darimi_raw.txt": "direct",
+      "ibn_hibban_raw.txt": "direct",
+      "ibn_khuzayma_raw.txt": "direct",
+      "muwatta_raw.txt": "direct"
+     }
+    }
+   ]
+  },
+  "item6_units_ibn_hibban_prod.jsonl": {
+   "file": "item6_units_ibn_hibban_prod.jsonl",
+   "stored_at": "data/units/item6_units_ibn_hibban_prod.jsonl",
+   "writers": [
+    {
+     "script": "parse_ibn_hibban.py",
+     "loads": [],
+     "reads": {
+      "ibn_hibban_raw.txt": "direct"
+     }
+    }
+   ]
+  },
+  "item6_units_ibn_khuzayma.jsonl": {
+   "file": "item6_units_ibn_khuzayma.jsonl",
+   "stored_at": "data/units/item6_units_ibn_khuzayma.jsonl",
+   "writers": [
+    {
+     "script": "ref_parse.py",
+     "loads": [],
+     "reads": {
+      "darimi_raw.txt": "direct",
+      "ibn_hibban_raw.txt": "direct",
+      "ibn_khuzayma_raw.txt": "direct",
+      "muwatta_raw.txt": "direct"
+     }
+    }
+   ]
+  },
+  "item6_units_ibn_khuzayma_prod.jsonl": {
+   "file": "item6_units_ibn_khuzayma_prod.jsonl",
+   "stored_at": "data/units/item6_units_ibn_khuzayma_prod.jsonl",
+   "writers": [
+    {
+     "script": "parse_ibn_khuzayma.py",
+     "loads": [],
+     "reads": {
+      "ibn_khuzayma_raw.txt": "direct"
+     }
+    }
+   ]
+  },
+  "item6_units_muwatta.jsonl": {
+   "file": "item6_units_muwatta.jsonl",
+   "stored_at": "data/units/item6_units_muwatta.jsonl",
+   "writers": [
+    {
+     "script": "ref_parse.py",
+     "loads": [],
+     "reads": {
+      "darimi_raw.txt": "direct",
+      "ibn_hibban_raw.txt": "direct",
+      "ibn_khuzayma_raw.txt": "direct",
+      "muwatta_raw.txt": "direct"
+     }
+    }
+   ]
+  },
+  "item6_units_muwatta_prod.jsonl": {
+   "file": "item6_units_muwatta_prod.jsonl",
+   "stored_at": "data/units/item6_units_muwatta_prod.jsonl",
+   "writers": [
+    {
+     "script": "parse_muwatta.py",
+     "loads": [],
+     "reads": {
+      "muwatta_raw.txt": "direct"
+     }
+    }
+   ]
+  },
+  "item7_cluster_units.jsonl": {
+   "file": "item7_cluster_units.jsonl",
+   "stored_at": "data/units/item7_cluster_units.jsonl",
+   "writers": [
+    {
+     "script": "cluster_stem4.py",
+     "loads": [
+      "fusion_v49e9.py (loads)",
+      "stemmer.py (loads)"
+     ],
+     "reads": {
+      "abudawud.txt": "fusion_v49e9.py",
+      "bukhari.txt": "fusion_v49e9.py",
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e9.py",
+      "graph_v49f.jsonl": "fusion_v49e9.py",
+      "ibnmajah.txt": "fusion_v49e9.py",
+      "item6_books_fused.json": "direct",
+      "item6_units_darimi_prod.jsonl": "direct",
+      "item6_units_ibn_hibban_prod.jsonl": "direct",
+      "item6_units_ibn_khuzayma_prod.jsonl": "direct",
+      "item6_units_muwatta_prod.jsonl": "direct",
+      "layer3_edges_ent19b.jsonl": "fusion_v49e9.py",
+      "muslim.txt": "fusion_v49e9.py",
+      "musnad_ahmad_scored_v4.json": "direct",
+      "musnad_units.jsonl": "direct",
+      "nasai.txt": "fusion_v49e9.py",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e9.py",
+      "six_books_fused_v61.json": "direct",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e9.py",
+      "tahdhib_merged_v49is.jsonl": "fusion_v49e9.py",
+      "tahdhib_merged_v49ks.jsonl": "direct",
+      "tirmidhi.txt": "fusion_v49e9.py"
+     }
+    }
+   ]
+  },
+  "item7_cluster_units_v0.jsonl": {
+   "file": "item7_cluster_units_v0.jsonl",
+   "stored_at": "data/units/item7_cluster_units_v0.jsonl",
+   "writers": [
+    {
+     "script": "cluster_stem6.py",
+     "loads": [
+      "fusion_v49e9.py (loads)",
+      "stemmer.py (loads)"
+     ],
+     "reads": {
+      "abudawud.txt": "fusion_v49e9.py",
+      "bukhari.txt": "fusion_v49e9.py",
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e9.py",
+      "graph_v49f.jsonl": "fusion_v49e9.py",
+      "ibnmajah.txt": "fusion_v49e9.py",
+      "item6_books_fused.json": "direct",
+      "item6_units_darimi_prod.jsonl": "direct",
+      "item6_units_ibn_hibban_prod.jsonl": "direct",
+      "item6_units_ibn_khuzayma_prod.jsonl": "direct",
+      "item6_units_muwatta_prod.jsonl": "direct",
+      "layer3_edges_ent19b.jsonl": "fusion_v49e9.py",
+      "muslim.txt": "fusion_v49e9.py",
+      "musnad_ahmad_scored_v4.json": "direct",
+      "musnad_units.jsonl": "direct",
+      "nasai.txt": "fusion_v49e9.py",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e9.py",
+      "six_books_fused_v61.json": "direct",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e9.py",
+      "tahdhib_merged_v49is.jsonl": "fusion_v49e9.py",
+      "tahdhib_merged_v49ks.jsonl": "direct",
+      "tirmidhi.txt": "fusion_v49e9.py"
+     }
+    }
+   ]
+  },
+  "item7_cluster_units_v1.jsonl": {
+   "file": "item7_cluster_units_v1.jsonl",
+   "stored_at": "data/units/item7_cluster_units_v1.jsonl",
+   "writers": [
+    {
+     "script": "cluster_stem5.py",
+     "loads": [
+      "fusion_v49e9.py (loads)",
+      "stemmer.py (loads)"
+     ],
+     "reads": {
+      "abudawud.txt": "fusion_v49e9.py",
+      "bukhari.txt": "fusion_v49e9.py",
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e9.py",
+      "graph_v49f.jsonl": "fusion_v49e9.py",
+      "ibnmajah.txt": "fusion_v49e9.py",
+      "item6_books_fused.json": "direct",
+      "item6_units_darimi_prod.jsonl": "direct",
+      "item6_units_ibn_hibban_prod.jsonl": "direct",
+      "item6_units_ibn_khuzayma_prod.jsonl": "direct",
+      "item6_units_muwatta_prod.jsonl": "direct",
+      "layer3_edges_ent19b.jsonl": "fusion_v49e9.py",
+      "muslim.txt": "fusion_v49e9.py",
+      "musnad_ahmad_scored_v4.json": "direct",
+      "musnad_units.jsonl": "direct",
+      "nasai.txt": "fusion_v49e9.py",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e9.py",
+      "six_books_fused_v61.json": "direct",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e9.py",
+      "tahdhib_merged_v49is.jsonl": "fusion_v49e9.py",
+      "tahdhib_merged_v49ks.jsonl": "direct",
+      "tirmidhi.txt": "fusion_v49e9.py"
+     }
+    }
+   ]
+  },
+  "item8_classified0.jsonl": {
+   "file": "item8_classified0.jsonl",
+   "stored_at": "data/artifacts/item8_classified0.jsonl",
+   "writers": []
+  },
+  "item8_classified1.jsonl": {
+   "file": "item8_classified1.jsonl",
+   "stored_at": "data/artifacts/item8_classified1.jsonl",
+   "writers": []
+  },
+  "item8_classified2.jsonl": {
+   "file": "item8_classified2.jsonl",
+   "stored_at": "data/artifacts/item8_classified2.jsonl",
+   "writers": []
+  },
+  "item8_entities.json": {
+   "file": "item8_entities.json",
+   "stored_at": "data/artifacts/item8_entities.json",
+   "writers": []
+  },
+  "item8_residue.json": {
+   "file": "item8_residue.json",
+   "stored_at": "data/artifacts/item8_residue.json",
+   "writers": [
+    {
+     "script": "item8_prep.py",
+     "loads": [
+      "extract12.py (loads)",
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "swallow_repair_report.json": "direct",
+      "tahdhib_merged_v34.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "item8_shard0.jsonl": {
+   "file": "item8_shard0.jsonl",
+   "stored_at": "data/artifacts/item8_shard0.jsonl",
+   "writers": []
+  },
+  "item8_shard1.jsonl": {
+   "file": "item8_shard1.jsonl",
+   "stored_at": "data/artifacts/item8_shard1.jsonl",
+   "writers": []
+  },
+  "item8_shard2.jsonl": {
+   "file": "item8_shard2.jsonl",
+   "stored_at": "data/artifacts/item8_shard2.jsonl",
+   "writers": []
+  },
+  "itemA_stub_audit.json": {
+   "file": "itemA_stub_audit.json",
+   "stored_at": "data/artifacts/itemA_stub_audit.json",
+   "writers": []
+  },
+  "jarh_entries.jsonl": {
+   "file": "jarh_entries.jsonl",
+   "stored_at": "data/artifacts/jarh_entries.jsonl",
+   "writers": [
+    {
+     "script": "jarh_segment.py",
+     "loads": [],
+     "reads": {
+      "jarh_wa_tadil.txt": "direct"
+     }
+    }
+   ]
+  },
+  "jarh_links_strict.jsonl": {
+   "file": "jarh_links_strict.jsonl",
+   "stored_at": "data/artifacts/jarh_links_strict.jsonl",
+   "writers": []
+  },
+  "jarh_verdicts.jsonl": {
+   "file": "jarh_verdicts.jsonl",
+   "stored_at": "data/artifacts/jarh_verdicts.jsonl",
+   "writers": [
+    {
+     "script": "jarh_extract.py",
+     "loads": [],
+     "reads": {
+      "jarh_entries.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "jarh_wa_tadil.txt": {
+   "file": "jarh_wa_tadil.txt",
+   "stored_at": "data/artifacts/jarh_wa_tadil.txt",
+   "writers": []
+  },
+  "kamil.txt": {
+   "file": "kamil.txt",
+   "stored_at": "data/artifacts/kamil.txt",
+   "writers": []
+  },
+  "kamil_entries.jsonl": {
+   "file": "kamil_entries.jsonl",
+   "stored_at": "data/artifacts/kamil_entries.jsonl",
+   "writers": [
+    {
+     "script": "kamil_segment.py",
+     "loads": [],
+     "reads": {
+      "kamil.txt": "direct"
+     }
+    }
+   ]
+  },
+  "kamil_links_strict.jsonl": {
+   "file": "kamil_links_strict.jsonl",
+   "stored_at": "data/artifacts/kamil_links_strict.jsonl",
+   "writers": []
+  },
+  "kamil_verdicts.jsonl": {
+   "file": "kamil_verdicts.jsonl",
+   "stored_at": "data/artifacts/kamil_verdicts.jsonl",
+   "writers": [
+    {
+     "script": "kamil_extract.py",
+     "loads": [],
+     "reads": {
+      "kamil_entries.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "kamil_verdicts2.jsonl": {
+   "file": "kamil_verdicts2.jsonl",
+   "stored_at": "data/artifacts/kamil_verdicts2.jsonl",
+   "writers": [
+    {
+     "script": "kamil_extract2.py",
+     "loads": [],
+     "reads": {
+      "kamil_entries.jsonl": "direct",
+      "kamil_verdicts.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "layer3_edges_ent11.jsonl": {
+   "file": "layer3_edges_ent11.jsonl",
+   "stored_at": "data/artifacts/layer3_edges_ent11.jsonl",
+   "writers": [
+    {
+     "script": "layer3_build_ent11.py",
+     "loads": [],
+     "reads": {
+      "fit_pass1_ent11_posteriors.json": "direct",
+      "graph_e6.jsonl": "direct",
+      "pass2_delta_pair_ent8.jsonl": "direct",
+      "sama_e4.jsonl": "direct",
+      "tadlis_tiers_e3_flat.json": "direct",
+      "tahdhib_merged_v47e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "layer3_edges_ent14.jsonl": {
+   "file": "layer3_edges_ent14.jsonl",
+   "stored_at": "data/artifacts/layer3_edges_ent14.jsonl",
+   "writers": [
+    {
+     "script": "layer3_build_ent14.py",
+     "loads": [],
+     "reads": {
+      "fit_pass1_ent14_posteriors.json": "direct",
+      "graph_rank2.jsonl": "direct",
+      "pass2_delta_pair_rank3.jsonl": "direct",
+      "sama_e4.jsonl": "direct",
+      "tadlis_tiers_e4_flat.json": "direct",
+      "tahdhib_merged_v49e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "layer3_edges_ent19b.jsonl": {
+   "file": "layer3_edges_ent19b.jsonl",
+   "stored_at": "data/artifacts/layer3_edges_ent19b.jsonl",
+   "writers": [
+    {
+     "script": "layer3_build_ent19b.py",
+     "loads": [],
+     "reads": {
+      "fit_pass1_ent19_posteriors.json": "direct",
+      "graph_v49f.jsonl": "direct",
+      "pass2_delta_pair_rank5b.jsonl": "direct",
+      "sama_e4.jsonl": "direct",
+      "tadlis_tiers_e4_flat.json": "direct",
+      "tahdhib_merged_v49is.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "layer3_edges_ent20h.jsonl": {
+   "file": "layer3_edges_ent20h.jsonl",
+   "stored_at": "data/canonical/layer3_edges_ent20h.jsonl",
+   "writers": [
+    {
+     "script": "layer3_build_ent20h.py",
+     "loads": [],
+     "reads": {
+      "fit_pass1_ent19_posteriors.json": "direct",
+      "graph_v49g2.jsonl": "direct",
+      "pass2_delta_pair_rank5b.jsonl": "direct",
+      "sama_e4.jsonl": "direct",
+      "tadlis_tiers_e4_flat.json": "direct",
+      "tahdhib_merged_v49ks.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "layer3_edges_ent7.jsonl": {
+   "file": "layer3_edges_ent7.jsonl",
+   "stored_at": "data/artifacts/layer3_edges_ent7.jsonl",
+   "writers": [
+    {
+     "script": "layer3_build_ent7.py",
+     "loads": [],
+     "reads": {
+      "fit_pass1_ent8_posteriors.json": "direct",
+      "graph_e3.jsonl": "direct",
+      "pass2_delta_pair_ent6.jsonl": "direct",
+      "sama_e4.jsonl": "direct",
+      "tahdhib_merged_v44e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "layer3_edges_ent8.jsonl": {
+   "file": "layer3_edges_ent8.jsonl",
+   "stored_at": "data/artifacts/layer3_edges_ent8.jsonl",
+   "writers": [
+    {
+     "script": "layer3_build_ent8.py",
+     "loads": [],
+     "reads": {
+      "fit_pass1_ent8_posteriors.json": "direct",
+      "graph_e6.jsonl": "direct",
+      "pass2_delta_pair_ent6.jsonl": "direct",
+      "sama_e4.jsonl": "direct",
+      "tahdhib_merged_v45e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "lexicon_axis.json": {
+   "file": "lexicon_axis.json",
+   "stored_at": "data/artifacts/lexicon_axis.json",
+   "writers": [
+    {
+     "script": "fix_round23.py",
+     "loads": [
+      "extract13.py (copies code from)",
+      "taqrib_join5.py (copies code from)"
+     ],
+     "reads": {
+      "tahdhib_merged_v27.jsonl": "direct",
+      "tahdhib_merged_v28.jsonl": "direct",
+      "taqrib_parsed_v2.json": "direct"
+     }
+    },
+    {
+     "script": "fix_streams_linker.py",
+     "loads": [
+      "extract12.py (loads)"
+     ],
+     "reads": {
+      "bt_stage2.jsonl": "direct",
+      "link_stage2.jsonl": "direct",
+      "shuhrah_index.json": "direct",
+      "tahdhib_merged_v20.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "link_all.jsonl": {
+   "file": "link_all.jsonl",
+   "stored_at": "data/artifacts/link_all.jsonl",
+   "writers": [
+    {
+     "script": "merge_all.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "shard_01_results.jsonl": "direct",
+      "shard_02_results.jsonl": "direct",
+      "shard_03_results.jsonl": "direct",
+      "shard_04_results.jsonl": "direct",
+      "shard_05_results.jsonl": "direct",
+      "shard_06_results.jsonl": "direct",
+      "shard_07_results.jsonl": "direct",
+      "shard_08_results.jsonl": "direct",
+      "shard_09_results.jsonl": "direct",
+      "shard_10_results.jsonl": "direct",
+      "shard_11_results.jsonl": "direct",
+      "shard_12_results.jsonl": "direct",
+      "shard_13_results.jsonl": "direct",
+      "shard_14_results.jsonl": "direct",
+      "shard_15_results.jsonl": "direct",
+      "shard_16_results.jsonl": "direct",
+      "shard_17_results.jsonl": "direct",
+      "shard_18_results.jsonl": "direct",
+      "shard_19_results.jsonl": "direct",
+      "shard_20_results.jsonl": "direct",
+      "stage2_deterministic.jsonl": "direct",
+      "tahdhib_stage1_v24.jsonl": "direct"
+     }
+    },
+    {
+     "script": "merge_v32.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "stage2_deterministic.jsonl": "direct",
+      "stage2_rebound.jsonl": "direct",
+      "tahdhib_stage1_v24.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "link_stage2.jsonl": {
+   "file": "link_stage2.jsonl",
+   "stored_at": "data/artifacts/link_stage2.jsonl",
+   "writers": [
+    {
+     "script": "merge_stage2.py",
+     "loads": [
+      "extract12.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "shard_01_results.jsonl": "direct",
+      "shard_02_results.jsonl": "direct",
+      "shard_03_results.jsonl": "direct",
+      "shard_04_results.jsonl": "direct",
+      "shard_05_results.jsonl": "direct",
+      "shard_06_results.jsonl": "direct",
+      "shard_07_results.jsonl": "direct",
+      "shard_08_results.jsonl": "direct",
+      "shard_09_results.jsonl": "direct",
+      "shard_10_results.jsonl": "direct",
+      "shard_11_results.jsonl": "direct",
+      "shard_12_results.jsonl": "direct",
+      "shard_13_results.jsonl": "direct",
+      "shard_14_results.jsonl": "direct",
+      "shard_15_results.jsonl": "direct",
+      "shard_16_results.jsonl": "direct",
+      "shard_17_results.jsonl": "direct",
+      "shard_18_results.jsonl": "direct",
+      "shard_19_results.jsonl": "direct",
+      "shard_20_results.jsonl": "direct",
+      "stage2_deterministic.jsonl": "direct",
+      "tahdhib_stage1_v19.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "lisan.txt": {
+   "file": "lisan.txt",
+   "stored_at": "data/artifacts/lisan.txt",
+   "writers": []
+  },
+  "lisan_entries.jsonl": {
+   "file": "lisan_entries.jsonl",
+   "stored_at": "data/artifacts/lisan_entries.jsonl",
+   "writers": [
+    {
+     "script": "lisan_segment.py",
+     "loads": [],
+     "reads": {
+      "lisan.txt": "direct"
+     }
+    }
+   ]
+  },
+  "lisan_links_clean.jsonl": {
+   "file": "lisan_links_clean.jsonl",
+   "stored_at": "data/artifacts/lisan_links_clean.jsonl",
+   "writers": []
+  },
+  "lisan_verdicts.jsonl": {
+   "file": "lisan_verdicts.jsonl",
+   "stored_at": "data/artifacts/lisan_verdicts.jsonl",
+   "writers": [
+    {
+     "script": "lisan_extract.py",
+     "loads": [],
+     "reads": {
+      "lisan_entries.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "majruhin.txt": {
+   "file": "majruhin.txt",
+   "stored_at": "data/artifacts/majruhin.txt",
+   "writers": []
+  },
+  "majruhin_entries.jsonl": {
+   "file": "majruhin_entries.jsonl",
+   "stored_at": "data/artifacts/majruhin_entries.jsonl",
+   "writers": [
+    {
+     "script": "majruhin_segment.py",
+     "loads": [],
+     "reads": {
+      "majruhin.txt": "direct"
+     }
+    }
+   ]
+  },
+  "majruhin_links_strict.jsonl": {
+   "file": "majruhin_links_strict.jsonl",
+   "stored_at": "data/artifacts/majruhin_links_strict.jsonl",
+   "writers": []
+  },
+  "majruhin_verdicts.jsonl": {
+   "file": "majruhin_verdicts.jsonl",
+   "stored_at": "data/artifacts/majruhin_verdicts.jsonl",
+   "writers": [
+    {
+     "script": "majruhin_extract.py",
+     "loads": [],
+     "reads": {
+      "majruhin_entries.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "matn_units.jsonl": {
+   "file": "matn_units.jsonl",
+   "stored_at": "data/units/matn_units.jsonl",
+   "writers": [
+    {
+     "script": "matn_extract.py",
+     "loads": [
+      "cluster_matn.py (loads)",
+      "six_books_fusion.py (loads)"
+     ],
+     "reads": {
+      "abudawud.txt": "cluster_matn.py",
+      "bukhari.txt": "cluster_matn.py",
+      "fit_pass1_ent8_posteriors.json": "cluster_matn.py",
+      "graph_e3.jsonl": "cluster_matn.py",
+      "ibnmajah.txt": "cluster_matn.py",
+      "layer3_edges_ent7.jsonl": "cluster_matn.py",
+      "muslim.txt": "cluster_matn.py",
+      "nasai.txt": "cluster_matn.py",
+      "pass2_delta_pair_ent6.jsonl": "cluster_matn.py",
+      "six_books_clusters.json": "direct",
+      "six_books_fused_v49.json": "direct",
+      "tadlis_tiers_e2.json": "cluster_matn.py",
+      "tahdhib_merged_v44e_clean.jsonl": "cluster_matn.py",
+      "tirmidhi.txt": "cluster_matn.py"
+     }
+    }
+   ]
+  },
+  "mizan.txt": {
+   "file": "mizan.txt",
+   "stored_at": "data/artifacts/mizan.txt",
+   "writers": []
+  },
+  "mizan_entries.jsonl": {
+   "file": "mizan_entries.jsonl",
+   "stored_at": "data/artifacts/mizan_entries.jsonl",
+   "writers": [
+    {
+     "script": "mizan_segment.py",
+     "loads": [],
+     "reads": {
+      "mizan.txt": "direct"
+     }
+    }
+   ]
+  },
+  "mizan_links_strict.jsonl": {
+   "file": "mizan_links_strict.jsonl",
+   "stored_at": "data/artifacts/mizan_links_strict.jsonl",
+   "writers": []
+  },
+  "mizan_verdicts.jsonl": {
+   "file": "mizan_verdicts.jsonl",
+   "stored_at": "data/artifacts/mizan_verdicts.jsonl",
+   "writers": [
+    {
+     "script": "mizan_extract.py",
+     "loads": [],
+     "reads": {
+      "mizan_entries.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "muslim.txt": {
+   "file": "muslim.txt",
+   "stored_at": "data/artifacts/muslim.txt",
+   "writers": []
+  },
+  "musnad_ahmad_raw.txt": {
+   "file": "musnad_ahmad_raw.txt",
+   "stored_at": "data/texts/musnad_ahmad_raw.txt",
+   "writers": []
+  },
+  "musnad_ahmad_scored_v3.json": {
+   "file": "musnad_ahmad_scored_v3.json",
+   "stored_at": "data/artifacts/musnad_ahmad_scored_v3.json",
+   "writers": [
+    {
+     "script": "musnad_fusion6.py",
+     "loads": [
+      "fusion_v49e9.py (loads)"
+     ],
+     "reads": {
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e9.py",
+      "graph_v49f.jsonl": "fusion_v49e9.py",
+      "layer3_edges_ent19b.jsonl": "fusion_v49e9.py",
+      "musnad_units.jsonl": "direct",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e9.py",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e9.py",
+      "tahdhib_merged_v49is.jsonl": "fusion_v49e9.py"
+     }
+    }
+   ]
+  },
+  "musnad_ahmad_scored_v4.json": {
+   "file": "musnad_ahmad_scored_v4.json",
+   "stored_at": "data/canonical/musnad_ahmad_scored_v4.json",
+   "writers": [
+    {
+     "script": "musnad_fusion7.py",
+     "loads": [
+      "fusion_v49e10.py (loads)"
+     ],
+     "reads": {
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e10.py",
+      "graph_v49g2.jsonl": "fusion_v49e10.py",
+      "layer3_edges_ent20h.jsonl": "fusion_v49e10.py",
+      "musnad_units.jsonl": "direct",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e10.py",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e10.py",
+      "tahdhib_merged_v49ks.jsonl": "fusion_v49e10.py"
+     }
+    }
+   ]
+  },
+  "musnad_units.jsonl": {
+   "file": "musnad_units.jsonl",
+   "stored_at": "data/units/musnad_units.jsonl",
+   "writers": [
+    {
+     "script": "musnad_segment.py",
+     "loads": [
+      "six_books_fusion10.py (copies code from)",
+      "six_books_fusion10.py (loads)"
+     ],
+     "reads": {
+      "fit_pass1_ent14_posteriors.json": "six_books_fusion10.py",
+      "graph_rank2.jsonl": "six_books_fusion10.py",
+      "layer3_edges_ent14.jsonl": "six_books_fusion10.py",
+      "musnad_ahmad_raw.txt": "direct",
+      "pass2_delta_pair_rank4.jsonl": "six_books_fusion10.py",
+      "tadlis_tiers_e4_flat.json": "six_books_fusion10.py",
+      "tahdhib_merged_v49e1_clean.jsonl": "six_books_fusion10.py"
+     }
+    }
+   ]
+  },
+  "muwatta_raw.txt": {
+   "file": "muwatta_raw.txt",
+   "stored_at": "data/texts/muwatta_raw.txt",
+   "writers": []
+  },
+  "nasai.txt": {
+   "file": "nasai.txt",
+   "stored_at": "data/artifacts/nasai.txt",
+   "writers": []
+  },
+  "new_row_lists.json": {
+   "file": "new_row_lists.json",
+   "stored_at": "data/artifacts/new_row_lists.json",
+   "writers": [
+    {
+     "script": "build_v49f.py",
+     "loads": [],
+     "reads": {
+      "classb_new_rows.json": "direct",
+      "recovery_audit.json": "direct",
+      "recovery_host_updates.json": "direct",
+      "recovery_new_rows.json": "direct",
+      "tahdhib_merged_v34.jsonl": "direct",
+      "tahdhib_merged_v49e4s.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "pass2_bt_rank5.json": {
+   "file": "pass2_bt_rank5.json",
+   "stored_at": "data/canonical/pass2_bt_rank5.json",
+   "writers": [
+    {
+     "script": "bt_bind_rank5.py",
+     "loads": [],
+     "reads": {
+      "bt_shard_1.jsonl": "direct",
+      "bt_shard_1_results.jsonl": "direct",
+      "bt_shard_2.jsonl": "direct",
+      "bt_shard_2_results.jsonl": "direct",
+      "bt_shard_3.jsonl": "direct",
+      "bt_shard_3_results.jsonl": "direct",
+      "bt_shard_4.jsonl": "direct",
+      "bt_shard_4_results.jsonl": "direct",
+      "bt_shard_5.jsonl": "direct",
+      "bt_shard_5_results.jsonl": "direct",
+      "bt_shard_6.jsonl": "direct",
+      "bt_shard_6_results.jsonl": "direct",
+      "bt_shard_7.jsonl": "direct",
+      "bt_shard_7_results.jsonl": "direct",
+      "bt_shard_8.jsonl": "direct",
+      "bt_shard_8_results.jsonl": "direct",
+      "graph_bleed_suspects2.json": "direct",
+      "graph_e3.jsonl": "direct",
+      "tahdhib_merged_v49e2_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "pass2_delta_pair_ent6.jsonl": {
+   "file": "pass2_delta_pair_ent6.jsonl",
+   "stored_at": "data/artifacts/pass2_delta_pair_ent6.jsonl",
+   "writers": [
+    {
+     "script": "fit_pass2_ent6.py",
+     "loads": [],
+     "reads": {
+      "entity_map_v4.json": "direct",
+      "fit_pass1_ent8_params.json": "direct",
+      "fit_pass1_ent8_posteriors.json": "direct",
+      "graph_e3.jsonl": "direct",
+      "tahdhib_merged_v44e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "pass2_delta_pair_ent8.jsonl": {
+   "file": "pass2_delta_pair_ent8.jsonl",
+   "stored_at": "data/artifacts/pass2_delta_pair_ent8.jsonl",
+   "writers": [
+    {
+     "script": "fit_pass2_ent8.py",
+     "loads": [],
+     "reads": {
+      "entity_map_v4.json": "direct",
+      "fit_pass1_ent11_posteriors.json": "direct",
+      "fit_pass1_ent8_params.json": "direct",
+      "graph_e3.jsonl": "direct",
+      "tahdhib_merged_v44e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "pass2_delta_pair_rank3.jsonl": {
+   "file": "pass2_delta_pair_rank3.jsonl",
+   "stored_at": "data/artifacts/pass2_delta_pair_rank3.jsonl",
+   "writers": [
+    {
+     "script": "fit_pass2_rank3.py",
+     "loads": [],
+     "reads": {
+      "entity_map_v4.json": "direct",
+      "fit_pass1_ent13_params.json": "direct",
+      "fit_pass1_ent13_posteriors.json": "direct",
+      "graph_e3.jsonl": "direct",
+      "tahdhib_merged_v44e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "pass2_delta_pair_rank4.jsonl": {
+   "file": "pass2_delta_pair_rank4.jsonl",
+   "stored_at": "data/artifacts/pass2_delta_pair_rank4.jsonl",
+   "writers": [
+    {
+     "script": "fit_pass2_rank4.py",
+     "loads": [],
+     "reads": {
+      "entity_map_v4.json": "direct",
+      "fit_pass1_ent14_params.json": "direct",
+      "fit_pass1_ent14_posteriors.json": "direct",
+      "graph_e3.jsonl": "direct",
+      "tahdhib_merged_v44e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "pass2_delta_pair_rank5b.jsonl": {
+   "file": "pass2_delta_pair_rank5b.jsonl",
+   "stored_at": "data/canonical/pass2_delta_pair_rank5b.jsonl",
+   "writers": []
+  },
+  "pass2_delta_pair_v32.jsonl": {
+   "file": "pass2_delta_pair_v32.jsonl",
+   "stored_at": "data/artifacts/pass2_delta_pair_v32.jsonl",
+   "writers": [
+    {
+     "script": "fit_pass2_v32.py",
+     "loads": [],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "fit_pass1d_params.json": "direct",
+      "fit_pass1e_posteriors.json": "direct",
+      "tahdhib_merged_v32f.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "phrase_table_2d.json": {
+   "file": "phrase_table_2d.json",
+   "stored_at": "data/artifacts/phrase_table_2d.json",
+   "writers": []
+  },
+  "rank2_hub_slices.json": {
+   "file": "rank2_hub_slices.json",
+   "stored_at": "data/artifacts/rank2_hub_slices.json",
+   "writers": [
+    {
+     "script": "rank2_locate.py",
+     "loads": [
+      "extract12.py (loads)",
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_merged_v33f.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "recovery_audit.json": {
+   "file": "recovery_audit.json",
+   "stored_at": "data/artifacts/recovery_audit.json",
+   "writers": [
+    {
+     "script": "recover_r1_r2.py",
+     "loads": [
+      "build_v32_final.py (copies code from)",
+      "extract13.py (loads)",
+      "taqrib_join5.py (loads)"
+     ],
+     "reads": {
+      "census4.json": "direct",
+      "census5.json": "direct",
+      "census_absent_verified.json": "direct",
+      "critic_whitelist.json": "direct",
+      "tahdhib_merged_v49e4s.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct",
+      "tahdhib_stage1_v13_raw.jsonl": "direct",
+      "taqrib_fixed.json": "direct",
+      "taqrib_parsed_v2.json": "direct"
+     }
+    }
+   ]
+  },
+  "recovery_host_updates.json": {
+   "file": "recovery_host_updates.json",
+   "stored_at": "data/artifacts/recovery_host_updates.json",
+   "writers": [
+    {
+     "script": "recover_r1_r2.py",
+     "loads": [
+      "build_v32_final.py (copies code from)",
+      "extract13.py (loads)",
+      "taqrib_join5.py (loads)"
+     ],
+     "reads": {
+      "census4.json": "direct",
+      "census5.json": "direct",
+      "census_absent_verified.json": "direct",
+      "critic_whitelist.json": "direct",
+      "tahdhib_merged_v49e4s.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct",
+      "tahdhib_stage1_v13_raw.jsonl": "direct",
+      "taqrib_fixed.json": "direct",
+      "taqrib_parsed_v2.json": "direct"
+     }
+    }
+   ]
+  },
+  "recovery_new_rows.json": {
+   "file": "recovery_new_rows.json",
+   "stored_at": "data/artifacts/recovery_new_rows.json",
+   "writers": [
+    {
+     "script": "recover_r1_r2.py",
+     "loads": [
+      "build_v32_final.py (copies code from)",
+      "extract13.py (loads)",
+      "taqrib_join5.py (loads)"
+     ],
+     "reads": {
+      "census4.json": "direct",
+      "census5.json": "direct",
+      "census_absent_verified.json": "direct",
+      "critic_whitelist.json": "direct",
+      "tahdhib_merged_v49e4s.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct",
+      "tahdhib_stage1_v13_raw.jsonl": "direct",
+      "taqrib_fixed.json": "direct",
+      "taqrib_parsed_v2.json": "direct"
+     }
+    }
+   ]
+  },
+  "repaired_rows.json": {
+   "file": "repaired_rows.json",
+   "stored_at": "data/artifacts/repaired_rows.json",
+   "writers": [
+    {
+     "script": "repair_missing_entries.py",
+     "loads": [
+      "extract12.py (loads)",
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_merged_v23.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "report_layer_intervals.jsonl": {
+   "file": "report_layer_intervals.jsonl",
+   "stored_at": "data/canonical/report_layer_intervals.jsonl",
+   "writers": [
+    {
+     "script": "itemG_mc.py",
+     "loads": [
+      "fusion_v49e10.py (loads)"
+     ],
+     "reads": {
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e10.py",
+      "graph_v49g2.jsonl": "fusion_v49e10.py",
+      "item6_books_fused.json": "direct",
+      "layer3_edges_ent20h.jsonl": "fusion_v49e10.py",
+      "musnad_ahmad_scored_v4.json": "direct",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e10.py",
+      "six_books_fused_v61.json": "direct",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e10.py",
+      "tahdhib_merged_v49ks.jsonl": "fusion_v49e10.py",
+      "tirmidhi_grades.json": "direct"
+     }
+    }
+   ]
+  },
+  "round8_critic_proposals.jsonl": {
+   "file": "round8_critic_proposals.jsonl",
+   "stored_at": null,
+   "writers": []
+  },
+  "round8_twin_candidates.tsv": {
+   "file": "round8_twin_candidates.tsv",
+   "stored_at": null,
+   "writers": []
+  },
+  "sama_e4.jsonl": {
+   "file": "sama_e4.jsonl",
+   "stored_at": "data/artifacts/sama_e4.jsonl",
+   "writers": []
+  },
+  "sama_merged.jsonl": {
+   "file": "sama_merged.jsonl",
+   "stored_at": "data/artifacts/sama_merged.jsonl",
+   "writers": [
+    {
+     "script": "fix_round22.py",
+     "loads": [
+      "extract12.py (loads)",
+      "taqrib_join5.py (copies code from)"
+     ],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "entry_graph.json": "direct",
+      "sama_merged.jsonl": "direct",
+      "tahdhib_merged_v27.jsonl": "direct",
+      "taqrib_parsed_v2.json": "direct"
+     }
+    },
+    {
+     "script": "fix_streams_linker.py",
+     "loads": [
+      "extract12.py (loads)"
+     ],
+     "reads": {
+      "bt_stage2.jsonl": "direct",
+      "link_stage2.jsonl": "direct",
+      "shuhrah_index.json": "direct",
+      "tahdhib_merged_v20.jsonl": "direct"
+     }
+    },
+    {
+     "script": "linker_v2.py",
+     "loads": [],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "sama_merged.jsonl": "direct",
+      "shuhrah_index.json": "direct",
+      "tahdhib_merged_v21.jsonl": "direct",
+      "tahdhib_merged_v22.jsonl": "direct"
+     }
+    },
+    {
+     "script": "linker_v3.py",
+     "loads": [
+      "extract12.py (loads)"
+     ],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "sama_merged.jsonl": "direct",
+      "tahdhib_merged_v21.jsonl": "direct",
+      "tahdhib_merged_v23.jsonl": "direct"
+     }
+    },
+    {
+     "script": "linker_v4.py",
+     "loads": [
+      "extract12.py (loads)",
+      "taqrib_join5.py (copies code from)"
+     ],
+     "reads": {
+      "bt_all.jsonl": "direct",
+      "entry_lists.json": "direct",
+      "link_all.jsonl": "direct",
+      "repaired_rows.json": "direct",
+      "tahdhib_merged_v25.jsonl": "direct",
+      "tahdhib_merged_v26.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "sama_uid.jsonl": {
+   "file": "sama_uid.jsonl",
+   "stored_at": "data/artifacts/sama_uid.jsonl",
+   "writers": [
+    {
+     "script": "relink_uid.py",
+     "loads": [],
+     "reads": {
+      "graph_uid.jsonl": "direct",
+      "pass2_delta_pair_v32.jsonl": "direct",
+      "sama_merged.jsonl": "direct",
+      "tahdhib_merged_v33.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "seg_recovery2.json": {
+   "file": "seg_recovery2.json",
+   "stored_at": "data/artifacts/seg_recovery2.json",
+   "writers": [
+    {
+     "script": "seg_recover2.py",
+     "loads": [
+      "reduce_patched.py (loads)"
+     ],
+     "reads": {
+      "sweep_plan2.json": "direct",
+      "unresolved_all.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "seg_recovery3.json": {
+   "file": "seg_recovery3.json",
+   "stored_at": "data/artifacts/seg_recovery3.json",
+   "writers": [
+    {
+     "script": "seg_recover3.py",
+     "loads": [
+      "extract12.py (loads)",
+      "rank2_reduce.py (loads)",
+      "reduce_patched.py (loads)"
+     ],
+     "reads": {
+      "sweep_plan2.json": "direct",
+      "unresolved_all.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "shard_01_results.jsonl": {
+   "file": "shard_01_results.jsonl",
+   "stored_at": "data/artifacts/phrase_pass_results/shard_01_results.jsonl",
+   "writers": []
+  },
+  "shard_02.jsonl": {
+   "file": "shard_02.jsonl",
+   "stored_at": "data/artifacts/phrase_pass_shards/shard_02.jsonl",
+   "writers": []
+  },
+  "shard_02_results.jsonl": {
+   "file": "shard_02_results.jsonl",
+   "stored_at": "data/artifacts/phrase_pass_results/shard_02_results.jsonl",
+   "writers": [
+    {
+     "script": "classify_shard02.py",
+     "loads": [],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "shard_02.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "shard_03_results.jsonl": {
+   "file": "shard_03_results.jsonl",
+   "stored_at": "data/artifacts/phrase_pass_results/shard_03_results.jsonl",
+   "writers": []
+  },
+  "shard_04_results.jsonl": {
+   "file": "shard_04_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_04_results.jsonl",
+   "writers": []
+  },
+  "shard_05.jsonl": {
+   "file": "shard_05.jsonl",
+   "stored_at": "data/artifacts/stage2_shards/shard_05.jsonl",
+   "writers": []
+  },
+  "shard_05_results.jsonl": {
+   "file": "shard_05_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_05_results.jsonl",
+   "writers": [
+    {
+     "script": "build_shard05.py",
+     "loads": [],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "shard_05.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "shard_06_results.jsonl": {
+   "file": "shard_06_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_06_results.jsonl",
+   "writers": []
+  },
+  "shard_07_results.jsonl": {
+   "file": "shard_07_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_07_results.jsonl",
+   "writers": []
+  },
+  "shard_08_results.jsonl": {
+   "file": "shard_08_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_08_results.jsonl",
+   "writers": []
+  },
+  "shard_09_results.jsonl": {
+   "file": "shard_09_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_09_results.jsonl",
+   "writers": []
+  },
+  "shard_10_results.jsonl": {
+   "file": "shard_10_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_10_results.jsonl",
+   "writers": []
+  },
+  "shard_11_results.jsonl": {
+   "file": "shard_11_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_11_results.jsonl",
+   "writers": []
+  },
+  "shard_12_results.jsonl": {
+   "file": "shard_12_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_12_results.jsonl",
+   "writers": []
+  },
+  "shard_13_results.jsonl": {
+   "file": "shard_13_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_13_results.jsonl",
+   "writers": []
+  },
+  "shard_14_results.jsonl": {
+   "file": "shard_14_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_14_results.jsonl",
+   "writers": []
+  },
+  "shard_15_results.jsonl": {
+   "file": "shard_15_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_15_results.jsonl",
+   "writers": []
+  },
+  "shard_16_results.jsonl": {
+   "file": "shard_16_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_16_results.jsonl",
+   "writers": []
+  },
+  "shard_17_results.jsonl": {
+   "file": "shard_17_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_17_results.jsonl",
+   "writers": []
+  },
+  "shard_18_results.jsonl": {
+   "file": "shard_18_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_18_results.jsonl",
+   "writers": []
+  },
+  "shard_19_results.jsonl": {
+   "file": "shard_19_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_19_results.jsonl",
+   "writers": []
+  },
+  "shard_20_results.jsonl": {
+   "file": "shard_20_results.jsonl",
+   "stored_at": "data/artifacts/stage2_results/shard_20_results.jsonl",
+   "writers": []
+  },
+  "shuhrah_index.json": {
+   "file": "shuhrah_index.json",
+   "stored_at": "data/artifacts/shuhrah_index.json",
+   "writers": [
+    {
+     "script": "extract.py",
+     "loads": [],
+     "reads": {}
+    }
+   ]
+  },
+  "six_books_clusters.json": {
+   "file": "six_books_clusters.json",
+   "stored_at": "data/artifacts/six_books_clusters.json",
+   "writers": [
+    {
+     "script": "cluster_matn.py",
+     "loads": [
+      "six_books_fusion.py (loads)"
+     ],
+     "reads": {
+      "abudawud.txt": "six_books_fusion.py",
+      "bukhari.txt": "six_books_fusion.py",
+      "fit_pass1_ent8_posteriors.json": "six_books_fusion.py",
+      "graph_e3.jsonl": "six_books_fusion.py",
+      "ibnmajah.txt": "six_books_fusion.py",
+      "layer3_edges_ent7.jsonl": "six_books_fusion.py",
+      "muslim.txt": "six_books_fusion.py",
+      "nasai.txt": "six_books_fusion.py",
+      "pass2_delta_pair_ent6.jsonl": "six_books_fusion.py",
+      "six_books_fused.json": "direct",
+      "tadlis_tiers_e2.json": "six_books_fusion.py",
+      "tahdhib_merged_v44e_clean.jsonl": "six_books_fusion.py",
+      "tirmidhi.txt": "six_books_fusion.py"
+     }
+    }
+   ]
+  },
+  "six_books_fused.json": {
+   "file": "six_books_fused.json",
+   "stored_at": "data/artifacts/six_books_fused.json",
+   "writers": [
+    {
+     "script": "six_books_fusion.py",
+     "loads": [],
+     "reads": {
+      "abudawud.txt": "direct",
+      "bukhari.txt": "direct",
+      "fit_pass1_ent8_posteriors.json": "direct",
+      "graph_e3.jsonl": "direct",
+      "ibnmajah.txt": "direct",
+      "layer3_edges_ent7.jsonl": "direct",
+      "muslim.txt": "direct",
+      "nasai.txt": "direct",
+      "pass2_delta_pair_ent6.jsonl": "direct",
+      "tadlis_tiers_e2.json": "direct",
+      "tahdhib_merged_v44e_clean.jsonl": "direct",
+      "tirmidhi.txt": "direct"
+     }
+    },
+    {
+     "script": "six_books_fusion2.py",
+     "loads": [],
+     "reads": {
+      "abudawud.txt": "direct",
+      "bukhari.txt": "direct",
+      "fit_pass1_ent8_posteriors.json": "direct",
+      "graph_e6.jsonl": "direct",
+      "ibnmajah.txt": "direct",
+      "layer3_edges_ent8.jsonl": "direct",
+      "muslim.txt": "direct",
+      "nasai.txt": "direct",
+      "pass2_delta_pair_ent6.jsonl": "direct",
+      "tadlis_tiers_e2.json": "direct",
+      "tahdhib_merged_v45e_clean.jsonl": "direct",
+      "tirmidhi.txt": "direct"
+     }
+    },
+    {
+     "script": "six_books_fusion3.py",
+     "loads": [],
+     "reads": {
+      "abudawud.txt": "direct",
+      "bukhari.txt": "direct",
+      "fit_pass1_ent8_posteriors.json": "direct",
+      "graph_e6.jsonl": "direct",
+      "ibnmajah.txt": "direct",
+      "layer3_edges_ent8.jsonl": "direct",
+      "muslim.txt": "direct",
+      "nasai.txt": "direct",
+      "pass2_delta_pair_ent6.jsonl": "direct",
+      "tadlis_tiers_e2.json": "direct",
+      "tahdhib_merged_v45e_clean.jsonl": "direct",
+      "tirmidhi.txt": "direct"
+     }
+    }
+   ]
+  },
+  "six_books_fused_v49.json": {
+   "file": "six_books_fused_v49.json",
+   "stored_at": "data/artifacts/six_books_fused_v49.json",
+   "writers": [
+    {
+     "script": "six_books_fusion6.py",
+     "loads": [],
+     "reads": {
+      "abudawud.txt": "direct",
+      "bukhari.txt": "direct",
+      "fit_pass1_ent11_posteriors.json": "direct",
+      "graph_e6.jsonl": "direct",
+      "ibnmajah.txt": "direct",
+      "layer3_edges_ent11.jsonl": "direct",
+      "muslim.txt": "direct",
+      "nasai.txt": "direct",
+      "pass2_delta_pair_ent8.jsonl": "direct",
+      "tadlis_tiers_e3_flat.json": "direct",
+      "tahdhib_merged_v47e_clean.jsonl": "direct",
+      "tirmidhi.txt": "direct"
+     }
+    }
+   ]
+  },
+  "six_books_fused_v60.json": {
+   "file": "six_books_fused_v60.json",
+   "stored_at": "data/artifacts/six_books_fused_v60.json",
+   "writers": [
+    {
+     "script": "fusion_v49e9.py",
+     "loads": [],
+     "reads": {
+      "abudawud.txt": "direct",
+      "bukhari.txt": "direct",
+      "fit_pass1_ent19_posteriors.json": "direct",
+      "graph_v49f.jsonl": "direct",
+      "ibnmajah.txt": "direct",
+      "layer3_edges_ent19b.jsonl": "direct",
+      "muslim.txt": "direct",
+      "nasai.txt": "direct",
+      "pass2_delta_pair_rank5b.jsonl": "direct",
+      "tadlis_tiers_e4_flat.json": "direct",
+      "tahdhib_merged_v49is.jsonl": "direct",
+      "tirmidhi.txt": "direct"
+     }
+    }
+   ]
+  },
+  "six_books_fused_v61.json": {
+   "file": "six_books_fused_v61.json",
+   "stored_at": "data/canonical/six_books_fused_v61.json",
+   "writers": [
+    {
+     "script": "fusion_v49e10.py",
+     "loads": [],
+     "reads": {
+      "abudawud.txt": "direct",
+      "bukhari.txt": "direct",
+      "fit_pass1_ent19_posteriors.json": "direct",
+      "graph_v49g2.jsonl": "direct",
+      "ibnmajah.txt": "direct",
+      "layer3_edges_ent20h.jsonl": "direct",
+      "muslim.txt": "direct",
+      "nasai.txt": "direct",
+      "pass2_delta_pair_rank5b.jsonl": "direct",
+      "tadlis_tiers_e4_flat.json": "direct",
+      "tahdhib_merged_v49ks.jsonl": "direct",
+      "tirmidhi.txt": "direct"
+     }
+    },
+    {
+     "script": "fusion_v49e11.py",
+     "loads": [],
+     "reads": {
+      "abudawud.txt": "direct",
+      "bukhari.txt": "direct",
+      "fit_pass1_ent19_posteriors.json": "direct",
+      "graph_v49g2.jsonl": "direct",
+      "ibnmajah.txt": "direct",
+      "itemA_stub_audit.json": "direct",
+      "layer3_edges_ent20h.jsonl": "direct",
+      "muslim.txt": "direct",
+      "nasai.txt": "direct",
+      "pass2_delta_pair_rank5b.jsonl": "direct",
+      "tadlis_tiers_e4_flat.json": "direct",
+      "tahdhib_merged_v49ks.jsonl": "direct",
+      "tirmidhi.txt": "direct"
+     }
+    }
+   ]
+  },
+  "span_audit_suspects.json": {
+   "file": "span_audit_suspects.json",
+   "stored_at": "data/artifacts/span_audit_suspects.json",
+   "writers": []
+  },
+  "spans.json": {
+   "file": "spans.json",
+   "stored_at": "data/artifacts/spans.json",
+   "writers": [
+    {
+     "script": "graph_rebuild3.py",
+     "loads": [],
+     "reads": {
+      "graph_uid.jsonl": "direct",
+      "spans.json": "direct",
+      "tahdhib_merged_v33.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    },
+    {
+     "script": "graph_rebuild4.py",
+     "loads": [],
+     "reads": {
+      "graph_uid2.jsonl": "direct",
+      "spans.json": "direct",
+      "spans_repaired.json": "direct",
+      "spans_repaired2.json": "direct",
+      "tahdhib_merged_v33.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    },
+    {
+     "script": "graph_rebuild5.py",
+     "loads": [],
+     "reads": {
+      "graph_uid3.jsonl": "direct",
+      "spans.json": "direct",
+      "spans_repaired.json": "direct",
+      "spans_repaired2.json": "direct",
+      "tahdhib_merged_v33f.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    },
+    {
+     "script": "graph_rebuild6.py",
+     "loads": [],
+     "reads": {
+      "graph_uid4.jsonl": "direct",
+      "spans.json": "direct",
+      "spans_repaired.json": "direct",
+      "spans_repaired2.json": "direct",
+      "tahdhib_merged_v33f.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "spans_c.json": {
+   "file": "spans_c.json",
+   "stored_at": "data/artifacts/spans_c.json",
+   "writers": []
+  },
+  "spans_merged.json": {
+   "file": "spans_merged.json",
+   "stored_at": "data/artifacts/spans_merged.json",
+   "writers": []
+  },
+  "spans_repaired.json": {
+   "file": "spans_repaired.json",
+   "stored_at": "data/artifacts/spans_repaired.json",
+   "writers": [
+    {
+     "script": "span_repair.py",
+     "loads": [],
+     "reads": {
+      "graph_uid.jsonl": "direct",
+      "span_audit_suspects.json": "direct",
+      "spans.json": "direct",
+      "spans_repaired.json": "direct",
+      "tahdhib_merged_v33.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct",
+      "tahdhib_toc.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "spans_repaired2.json": {
+   "file": "spans_repaired2.json",
+   "stored_at": "data/artifacts/spans_repaired2.json",
+   "writers": [
+    {
+     "script": "span_repair2.py",
+     "loads": [],
+     "reads": {
+      "graph_uid.jsonl": "direct",
+      "spans.json": "direct",
+      "spans_repaired.json": "direct",
+      "spans_repaired2.json": "direct",
+      "tahdhib_merged_v33.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "stage2_deterministic.jsonl": {
+   "file": "stage2_deterministic.jsonl",
+   "stored_at": "data/artifacts/stage2_deterministic.jsonl",
+   "writers": []
+  },
+  "stage2_rebound.jsonl": {
+   "file": "stage2_rebound.jsonl",
+   "stored_at": "data/artifacts/stage2_rebound.jsonl",
+   "writers": [
+    {
+     "script": "rebind_stage2.py",
+     "loads": [],
+     "reads": {
+      "shard_01_results.jsonl": "direct",
+      "shard_02_results.jsonl": "direct",
+      "shard_03_results.jsonl": "direct",
+      "shard_04_results.jsonl": "direct",
+      "shard_05_results.jsonl": "direct",
+      "shard_06_results.jsonl": "direct",
+      "shard_07_results.jsonl": "direct",
+      "shard_08_results.jsonl": "direct",
+      "shard_09_results.jsonl": "direct",
+      "shard_10_results.jsonl": "direct",
+      "shard_11_results.jsonl": "direct",
+      "shard_12_results.jsonl": "direct",
+      "shard_13_results.jsonl": "direct",
+      "shard_14_results.jsonl": "direct",
+      "shard_15_results.jsonl": "direct",
+      "shard_16_results.jsonl": "direct",
+      "shard_17_results.jsonl": "direct",
+      "shard_18_results.jsonl": "direct",
+      "shard_19_results.jsonl": "direct",
+      "shard_20_results.jsonl": "direct",
+      "tahdhib_merged_v31.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "swallow_repair_report.json": {
+   "file": "swallow_repair_report.json",
+   "stored_at": "data/artifacts/swallow_repair_report.json",
+   "writers": [
+    {
+     "script": "swallow_repair.py",
+     "loads": [
+      "extract12.py (loads)",
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_merged_v33f.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "sweep_clauses.jsonl": {
+   "file": "sweep_clauses.jsonl",
+   "stored_at": "data/artifacts/sweep_clauses.jsonl",
+   "writers": []
+  },
+  "sweep_plan2.json": {
+   "file": "sweep_plan2.json",
+   "stored_at": "data/artifacts/sweep_plan2.json",
+   "writers": [
+    {
+     "script": "apply_sweep2.py",
+     "loads": [
+      "merge_stage2.py (loads)"
+     ],
+     "reads": {
+      "asm.txt": "direct",
+      "critic_whitelist.json": "direct",
+      "round8_critic_proposals.jsonl": "direct",
+      "round8_twin_candidates.tsv": "direct",
+      "spans.json": "direct",
+      "stage2_rebound.jsonl": "direct",
+      "tahdhib_merged_v49hs.jsonl": "direct",
+      "unresolved_all.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tadlis_tiers.json": {
+   "file": "tadlis_tiers.json",
+   "stored_at": "data/artifacts/tadlis_tiers.json",
+   "writers": [
+    {
+     "script": "tadlis_scan.py",
+     "loads": [],
+     "reads": {
+      "spans.json": "direct",
+      "tahdhib_merged_v33.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tadlis_tiers_e2.json": {
+   "file": "tadlis_tiers_e2.json",
+   "stored_at": "data/artifacts/tadlis_tiers_e2.json",
+   "writers": [
+    {
+     "script": "build_entity_dataset2.py",
+     "loads": [],
+     "reads": {
+      "entity_map_v3base.json": "direct",
+      "graph_uid3.jsonl": "direct",
+      "sama_uid.jsonl": "direct",
+      "tadlis_tiers.json": "direct",
+      "tahdhib_merged_v33f.jsonl": "direct"
+     }
+    },
+    {
+     "script": "build_entity_dataset3.py",
+     "loads": [],
+     "reads": {
+      "entity_map_v4base.json": "direct",
+      "graph_uid4.jsonl": "direct",
+      "sama_uid.jsonl": "direct",
+      "tadlis_tiers.json": "direct",
+      "tahdhib_merged_v34.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tadlis_tiers_e3_flat.json": {
+   "file": "tadlis_tiers_e3_flat.json",
+   "stored_at": "data/artifacts/tadlis_tiers_e3_flat.json",
+   "writers": []
+  },
+  "tadlis_tiers_e4_flat.json": {
+   "file": "tadlis_tiers_e4_flat.json",
+   "stored_at": "data/artifacts/tadlis_tiers_e4_flat.json",
+   "writers": []
+  },
+  "tahdhib_assembly_c.txt": {
+   "file": "tahdhib_assembly_c.txt",
+   "stored_at": "data/texts/tahdhib_assembly_c.txt",
+   "writers": []
+  },
+  "tahdhib_core_columns.jsonl": {
+   "file": "tahdhib_core_columns.jsonl",
+   "stored_at": "data/canonical/tahdhib_core_columns.jsonl",
+   "writers": [
+    {
+     "script": "itemD_build.py",
+     "loads": [
+      "fusion_v49e10.py (loads)"
+     ],
+     "reads": {
+      "fit_pass1_ent19_posteriors.json": "fusion_v49e10.py",
+      "graph_v49g2.jsonl": "fusion_v49e10.py",
+      "item6_books_fused.json": "direct",
+      "layer3_edges_ent20h.jsonl": "fusion_v49e10.py",
+      "musnad_ahmad_scored_v4.json": "direct",
+      "pass2_delta_pair_rank5b.jsonl": "fusion_v49e10.py",
+      "six_books_fused_v61.json": "direct",
+      "tadlis_tiers_e4_flat.json": "fusion_v49e10.py",
+      "tahdhib_merged_v49ks.jsonl": "fusion_v49e10.py"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v20.jsonl": {
+   "file": "tahdhib_merged_v20.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v20.jsonl",
+   "writers": [
+    {
+     "script": "merge_stage2.py",
+     "loads": [
+      "extract12.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "shard_01_results.jsonl": "direct",
+      "shard_02_results.jsonl": "direct",
+      "shard_03_results.jsonl": "direct",
+      "shard_04_results.jsonl": "direct",
+      "shard_05_results.jsonl": "direct",
+      "shard_06_results.jsonl": "direct",
+      "shard_07_results.jsonl": "direct",
+      "shard_08_results.jsonl": "direct",
+      "shard_09_results.jsonl": "direct",
+      "shard_10_results.jsonl": "direct",
+      "shard_11_results.jsonl": "direct",
+      "shard_12_results.jsonl": "direct",
+      "shard_13_results.jsonl": "direct",
+      "shard_14_results.jsonl": "direct",
+      "shard_15_results.jsonl": "direct",
+      "shard_16_results.jsonl": "direct",
+      "shard_17_results.jsonl": "direct",
+      "shard_18_results.jsonl": "direct",
+      "shard_19_results.jsonl": "direct",
+      "shard_20_results.jsonl": "direct",
+      "stage2_deterministic.jsonl": "direct",
+      "tahdhib_stage1_v19.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v21.jsonl": {
+   "file": "tahdhib_merged_v21.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v21.jsonl",
+   "writers": [
+    {
+     "script": "fix_streams_linker.py",
+     "loads": [
+      "extract12.py (loads)"
+     ],
+     "reads": {
+      "bt_stage2.jsonl": "direct",
+      "link_stage2.jsonl": "direct",
+      "shuhrah_index.json": "direct",
+      "tahdhib_merged_v20.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v22.jsonl": {
+   "file": "tahdhib_merged_v22.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v22.jsonl",
+   "writers": [
+    {
+     "script": "linker_v2.py",
+     "loads": [],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "sama_merged.jsonl": "direct",
+      "shuhrah_index.json": "direct",
+      "tahdhib_merged_v21.jsonl": "direct",
+      "tahdhib_merged_v22.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v23.jsonl": {
+   "file": "tahdhib_merged_v23.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v23.jsonl",
+   "writers": [
+    {
+     "script": "linker_v3.py",
+     "loads": [
+      "extract12.py (loads)"
+     ],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "sama_merged.jsonl": "direct",
+      "tahdhib_merged_v21.jsonl": "direct",
+      "tahdhib_merged_v23.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v25.jsonl": {
+   "file": "tahdhib_merged_v25.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v25.jsonl",
+   "writers": [
+    {
+     "script": "merge_all.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "shard_01_results.jsonl": "direct",
+      "shard_02_results.jsonl": "direct",
+      "shard_03_results.jsonl": "direct",
+      "shard_04_results.jsonl": "direct",
+      "shard_05_results.jsonl": "direct",
+      "shard_06_results.jsonl": "direct",
+      "shard_07_results.jsonl": "direct",
+      "shard_08_results.jsonl": "direct",
+      "shard_09_results.jsonl": "direct",
+      "shard_10_results.jsonl": "direct",
+      "shard_11_results.jsonl": "direct",
+      "shard_12_results.jsonl": "direct",
+      "shard_13_results.jsonl": "direct",
+      "shard_14_results.jsonl": "direct",
+      "shard_15_results.jsonl": "direct",
+      "shard_16_results.jsonl": "direct",
+      "shard_17_results.jsonl": "direct",
+      "shard_18_results.jsonl": "direct",
+      "shard_19_results.jsonl": "direct",
+      "shard_20_results.jsonl": "direct",
+      "stage2_deterministic.jsonl": "direct",
+      "tahdhib_stage1_v24.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v26.jsonl": {
+   "file": "tahdhib_merged_v26.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v26.jsonl",
+   "writers": [
+    {
+     "script": "linker_v4.py",
+     "loads": [
+      "extract12.py (loads)",
+      "taqrib_join5.py (copies code from)"
+     ],
+     "reads": {
+      "bt_all.jsonl": "direct",
+      "entry_lists.json": "direct",
+      "link_all.jsonl": "direct",
+      "repaired_rows.json": "direct",
+      "tahdhib_merged_v25.jsonl": "direct",
+      "tahdhib_merged_v26.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v27.jsonl": {
+   "file": "tahdhib_merged_v27.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v27.jsonl",
+   "writers": []
+  },
+  "tahdhib_merged_v28.jsonl": {
+   "file": "tahdhib_merged_v28.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v28.jsonl",
+   "writers": [
+    {
+     "script": "fix_round22.py",
+     "loads": [
+      "extract12.py (loads)",
+      "taqrib_join5.py (copies code from)"
+     ],
+     "reads": {
+      "bt_merged.jsonl": "direct",
+      "entry_graph.json": "direct",
+      "sama_merged.jsonl": "direct",
+      "tahdhib_merged_v27.jsonl": "direct",
+      "taqrib_parsed_v2.json": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v31.jsonl": {
+   "file": "tahdhib_merged_v31.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v31.jsonl",
+   "writers": []
+  },
+  "tahdhib_merged_v32.jsonl": {
+   "file": "tahdhib_merged_v32.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v32.jsonl",
+   "writers": [
+    {
+     "script": "merge_v32.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "stage2_deterministic.jsonl": "direct",
+      "stage2_rebound.jsonl": "direct",
+      "tahdhib_stage1_v24.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v32f.jsonl": {
+   "file": "tahdhib_merged_v32f.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v32f.jsonl",
+   "writers": [
+    {
+     "script": "build_v32_final.py",
+     "loads": [
+      "extract13.py (loads)",
+      "fix_round23.py (copies code from)"
+     ],
+     "reads": {
+      "lexicon_axis.json": "direct",
+      "phrase_table_2d.json": "direct",
+      "tahdhib_merged_v31.jsonl": "direct",
+      "tahdhib_merged_v32.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v33.jsonl": {
+   "file": "tahdhib_merged_v33.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v33.jsonl",
+   "writers": [
+    {
+     "script": "fix_v33.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v31.jsonl": "direct",
+      "tahdhib_merged_v32f.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v33f.jsonl": {
+   "file": "tahdhib_merged_v33f.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v33f.jsonl",
+   "writers": [
+    {
+     "script": "death_fix.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_merged_v33.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v34.jsonl": {
+   "file": "tahdhib_merged_v34.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v34.jsonl",
+   "writers": [
+    {
+     "script": "swallow_repair.py",
+     "loads": [
+      "extract12.py (loads)",
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_merged_v33f.jsonl": "direct",
+      "tahdhib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v35e.jsonl": {
+   "file": "tahdhib_merged_v35e.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v35e.jsonl",
+   "writers": [
+    {
+     "script": "build_entity_dataset2.py",
+     "loads": [],
+     "reads": {
+      "entity_map_v3base.json": "direct",
+      "graph_uid3.jsonl": "direct",
+      "sama_uid.jsonl": "direct",
+      "tadlis_tiers.json": "direct",
+      "tahdhib_merged_v33f.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v37e.jsonl": {
+   "file": "tahdhib_merged_v37e.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v37e.jsonl",
+   "writers": [
+    {
+     "script": "build_entity_dataset3.py",
+     "loads": [],
+     "reads": {
+      "entity_map_v4base.json": "direct",
+      "graph_uid4.jsonl": "direct",
+      "sama_uid.jsonl": "direct",
+      "tadlis_tiers.json": "direct",
+      "tahdhib_merged_v34.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v38e_clean.jsonl": {
+   "file": "tahdhib_merged_v38e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v38e_clean.jsonl",
+   "writers": [
+    {
+     "script": "jarh_merge3.py",
+     "loads": [],
+     "reads": {
+      "audit_cohort151.json": "direct",
+      "jarh_links_strict.jsonl": "direct",
+      "jarh_verdicts.jsonl": "direct",
+      "tahdhib_merged_v37e.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v39e_clean.jsonl": {
+   "file": "tahdhib_merged_v39e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v39e_clean.jsonl",
+   "writers": [
+    {
+     "script": "mizan_merge2.py",
+     "loads": [],
+     "reads": {
+      "mizan_links_strict.jsonl": "direct",
+      "mizan_verdicts.jsonl": "direct",
+      "tahdhib_merged_v38e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v40e_clean.jsonl": {
+   "file": "tahdhib_merged_v40e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v40e_clean.jsonl",
+   "writers": [
+    {
+     "script": "kamil_merge2.py",
+     "loads": [],
+     "reads": {
+      "kamil_links_strict.jsonl": "direct",
+      "kamil_verdicts.jsonl": "direct",
+      "tahdhib_merged_v39e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v41e_clean.jsonl": {
+   "file": "tahdhib_merged_v41e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v41e_clean.jsonl",
+   "writers": [
+    {
+     "script": "lisan_merge2.py",
+     "loads": [],
+     "reads": {
+      "lisan_links_clean.jsonl": "direct",
+      "lisan_verdicts.jsonl": "direct",
+      "tahdhib_merged_v40e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v42e_clean.jsonl": {
+   "file": "tahdhib_merged_v42e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v42e_clean.jsonl",
+   "writers": [
+    {
+     "script": "tarikh_merge.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v41e_clean.jsonl": "direct",
+      "tarikh_links_strict.jsonl": "direct",
+      "tarikh_verdicts.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v43e_clean.jsonl": {
+   "file": "tahdhib_merged_v43e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v43e_clean.jsonl",
+   "writers": [
+    {
+     "script": "majruhin_merge.py",
+     "loads": [],
+     "reads": {
+      "majruhin_links_strict.jsonl": "direct",
+      "majruhin_verdicts.jsonl": "direct",
+      "tahdhib_merged_v42e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v44e_clean.jsonl": {
+   "file": "tahdhib_merged_v44e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v44e_clean.jsonl",
+   "writers": [
+    {
+     "script": "uqayli_merge.py",
+     "loads": [],
+     "reads": {
+      "tahdhib_merged_v43e_clean.jsonl": "direct",
+      "uqayli_links_strict.jsonl": "direct",
+      "uqayli_verdicts.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v45e_clean.jsonl": {
+   "file": "tahdhib_merged_v45e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v45e_clean.jsonl",
+   "writers": [
+    {
+     "script": "kamil_merge3.py",
+     "loads": [],
+     "reads": {
+      "kamil_links_strict.jsonl": "direct",
+      "kamil_verdicts2.jsonl": "direct",
+      "tahdhib_merged_v44e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v46e_clean.jsonl": {
+   "file": "tahdhib_merged_v46e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v46e_clean.jsonl",
+   "writers": [
+    {
+     "script": "item8_merge.py",
+     "loads": [
+      "extract13.py (loads)",
+      "fix_round23.py (copies code from)"
+     ],
+     "reads": {
+      "item8_classified0.jsonl": "direct",
+      "item8_classified1.jsonl": "direct",
+      "item8_classified2.jsonl": "direct",
+      "item8_entities.json": "direct",
+      "item8_residue.json": "direct",
+      "item8_shard0.jsonl": "direct",
+      "item8_shard1.jsonl": "direct",
+      "item8_shard2.jsonl": "direct",
+      "lexicon_axis.json": "direct",
+      "phrase_table_2d.json": "direct",
+      "tahdhib_merged_v45e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v47e_clean.jsonl": {
+   "file": "tahdhib_merged_v47e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v47e_clean.jsonl",
+   "writers": [
+    {
+     "script": "item8_reduce_fix.py",
+     "loads": [
+      "fix_round23.py (copies code from)"
+     ],
+     "reads": {
+      "lexicon_axis.json": "direct",
+      "phrase_table_2d.json": "direct",
+      "tahdhib_merged_v46e_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v48e_clean.jsonl": {
+   "file": "tahdhib_merged_v48e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v48e_clean.jsonl",
+   "writers": [
+    {
+     "script": "rank2_graph.py",
+     "loads": [],
+     "reads": {
+      "graph_e6.jsonl": "direct",
+      "tahdhib_merged_v48e_clean.jsonl": "direct"
+     }
+    },
+    {
+     "script": "rank2_surgery.py",
+     "loads": [
+      "build_v32_final.py (loads)"
+     ],
+     "reads": {
+      "graph_e6.jsonl": "direct",
+      "jarh_verdicts.jsonl": "direct",
+      "lexicon_axis.json": "build_v32_final.py",
+      "mizan_verdicts.jsonl": "direct",
+      "phrase_table_2d.json": "build_v32_final.py",
+      "rank2_hub_slices.json": "direct",
+      "tahdhib_merged_v31.jsonl": "build_v32_final.py",
+      "tahdhib_merged_v32.jsonl": "build_v32_final.py",
+      "tahdhib_merged_v33f.jsonl": "direct",
+      "tahdhib_merged_v47e_clean.jsonl": "direct",
+      "taqrib_parsed_v2.json": "direct"
+     }
+    },
+    {
+     "script": "rank2_surgery_fix.py",
+     "loads": [
+      "rank2_reduce.py (loads)"
+     ],
+     "reads": {
+      "rank2_hub_slices.json": "direct",
+      "tahdhib_merged_v48e_clean.jsonl": "direct",
+      "taqrib_parsed_v2.json": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v49e1_clean.jsonl": {
+   "file": "tahdhib_merged_v49e1_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v49e1_clean.jsonl",
+   "writers": [
+    {
+     "script": "tt_merge.py",
+     "loads": [
+      "daraq_bind.py (loads)",
+      "reduce_patched.py (loads)"
+     ],
+     "reads": {
+      "ambig_resolved.json": "direct",
+      "graph_rank2.jsonl": "daraq_bind.py",
+      "jarh_verdicts.jsonl": "direct",
+      "kamil_entries.jsonl": "direct",
+      "kamil_links_strict.jsonl": "direct",
+      "kamil_verdicts.jsonl": "direct",
+      "kamil_verdicts2.jsonl": "direct",
+      "lisan_verdicts.jsonl": "direct",
+      "majruhin_verdicts.jsonl": "direct",
+      "mizan_verdicts.jsonl": "direct",
+      "tahdhib_merged_v48e_clean.jsonl": "direct",
+      "tarikh_verdicts.jsonl": "direct",
+      "tt_bind_rejected.json": "direct",
+      "tt_stage2_verdicts.jsonl": "direct",
+      "tt_verdicts_clean.jsonl": "direct",
+      "uqayli_verdicts.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v49e2_clean.jsonl": {
+   "file": "tahdhib_merged_v49e2_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v49e2_clean.jsonl",
+   "writers": [
+    {
+     "script": "repair_rank4b.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_assembly_c.txt": "direct",
+      "tahdhib_merged_v49e1_clean.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v49e4_clean.jsonl": {
+   "file": "tahdhib_merged_v49e4_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v49e4_clean.jsonl",
+   "writers": [
+    {
+     "script": "repro_sanitize.py",
+     "loads": [
+      "death_sanitize.py (runs)",
+      "extract13.py (copies code from)"
+     ],
+     "reads": {
+      "tahdhib_merged_v49e4_clean.jsonl": "death_sanitize.py",
+      "tahdhib_merged_v49e4s.jsonl": "direct",
+      "tahdhib_stage1_v13_raw.jsonl": "death_sanitize.py",
+      "taqrib_relink_map.json": "death_sanitize.py"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v49e4s.jsonl": {
+   "file": "tahdhib_merged_v49e4s.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v49e4s.jsonl",
+   "writers": [
+    {
+     "script": "death_sanitize.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_merged_v49e4_clean.jsonl": "direct",
+      "tahdhib_merged_v49e4s.jsonl": "direct",
+      "tahdhib_stage1_v13_raw.jsonl": "direct",
+      "taqrib_relink_map.json": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v49e_clean.jsonl": {
+   "file": "tahdhib_merged_v49e_clean.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v49e_clean.jsonl",
+   "writers": []
+  },
+  "tahdhib_merged_v49f_raw.jsonl": {
+   "file": "tahdhib_merged_v49f_raw.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v49f_raw.jsonl",
+   "writers": [
+    {
+     "script": "build_v49f.py",
+     "loads": [],
+     "reads": {
+      "classb_new_rows.json": "direct",
+      "recovery_audit.json": "direct",
+      "recovery_host_updates.json": "direct",
+      "recovery_new_rows.json": "direct",
+      "tahdhib_merged_v34.jsonl": "direct",
+      "tahdhib_merged_v49e4s.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v49fs.jsonl": {
+   "file": "tahdhib_merged_v49fs.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v49fs.jsonl",
+   "writers": [
+    {
+     "script": "death_sanitize_f.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_merged_v49f_raw.jsonl": "direct",
+      "tahdhib_merged_v49fs.jsonl": "direct",
+      "tahdhib_stage1_v13_raw.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v49hs.jsonl": {
+   "file": "tahdhib_merged_v49hs.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v49hs.jsonl",
+   "writers": []
+  },
+  "tahdhib_merged_v49is.jsonl": {
+   "file": "tahdhib_merged_v49is.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v49is.jsonl",
+   "writers": [
+    {
+     "script": "apply_sweep_final.py",
+     "loads": [
+      "merge_stage2.py (loads)",
+      "reduce_patched.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "round8_critic_proposals.jsonl": "direct",
+      "seg_recovery2.json": "direct",
+      "seg_recovery3.json": "direct",
+      "sweep_clauses.jsonl": "direct",
+      "sweep_plan2.json": "direct",
+      "tahdhib_merged_v49hs.jsonl": "direct",
+      "unresolved_all.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_merged_v49js.jsonl": {
+   "file": "tahdhib_merged_v49js.jsonl",
+   "stored_at": "data/artifacts/tahdhib_merged_v49js.jsonl",
+   "writers": []
+  },
+  "tahdhib_merged_v49ks.jsonl": {
+   "file": "tahdhib_merged_v49ks.jsonl",
+   "stored_at": "data/canonical/tahdhib_merged_v49ks.jsonl",
+   "writers": [
+    {
+     "script": "tombstone_synth_dups.py",
+     "loads": [],
+     "reads": {
+      "dup_audit2.jsonl": "direct",
+      "dup_tombstone_plan.json": "direct",
+      "tahdhib_merged_v49js.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tahdhib_pages.jsonl": {
+   "file": "tahdhib_pages.jsonl",
+   "stored_at": "data/artifacts/tahdhib_pages.jsonl",
+   "writers": []
+  },
+  "tahdhib_stage1_v12_raw.jsonl": {
+   "file": "tahdhib_stage1_v12_raw.jsonl",
+   "stored_at": "data/artifacts/tahdhib_stage1_v12_raw.jsonl",
+   "writers": [
+    {
+     "script": "extract12.py",
+     "loads": [],
+     "reads": {}
+    }
+   ]
+  },
+  "tahdhib_stage1_v13_raw.jsonl": {
+   "file": "tahdhib_stage1_v13_raw.jsonl",
+   "stored_at": "data/artifacts/tahdhib_stage1_v13_raw.jsonl",
+   "writers": [
+    {
+     "script": "extract13.py",
+     "loads": [],
+     "reads": {}
+    },
+    {
+     "script": "repro_sanitize.py",
+     "loads": [
+      "death_sanitize.py (runs)",
+      "extract13.py (copies code from)"
+     ],
+     "reads": {
+      "tahdhib_merged_v49e4_clean.jsonl": "death_sanitize.py",
+      "tahdhib_merged_v49e4s.jsonl": "direct",
+      "tahdhib_stage1_v13_raw.jsonl": "death_sanitize.py",
+      "taqrib_relink_map.json": "death_sanitize.py"
+     }
+    }
+   ]
+  },
+  "tahdhib_stage1_v19.jsonl": {
+   "file": "tahdhib_stage1_v19.jsonl",
+   "stored_at": "data/artifacts/tahdhib_stage1_v19.jsonl",
+   "writers": []
+  },
+  "tahdhib_stage1_v24.jsonl": {
+   "file": "tahdhib_stage1_v24.jsonl",
+   "stored_at": "data/artifacts/tahdhib_stage1_v24.jsonl",
+   "writers": []
+  },
+  "tahdhib_tahdhib_raw.txt": {
+   "file": "tahdhib_tahdhib_raw.txt",
+   "stored_at": "data/texts/tahdhib_tahdhib_raw.txt",
+   "writers": []
+  },
+  "tahdhib_toc.jsonl": {
+   "file": "tahdhib_toc.jsonl",
+   "stored_at": "data/artifacts/tahdhib_toc.jsonl",
+   "writers": []
+  },
+  "taqrib_fixed.json": {
+   "file": "taqrib_fixed.json",
+   "stored_at": "data/artifacts/taqrib_fixed.json",
+   "writers": [
+    {
+     "script": "taqrib_deaths_fix.py",
+     "loads": [
+      "extract9.py (loads)",
+      "taqrib_join5.py (loads)"
+     ],
+     "reads": {
+      "taqrib_pages.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "taqrib_pages.jsonl": {
+   "file": "taqrib_pages.jsonl",
+   "stored_at": "data/artifacts/taqrib_pages.jsonl",
+   "writers": [
+    {
+     "script": "repro_part_a.py",
+     "loads": [
+      "extract13.py (loads)",
+      "taqrib_deaths_fix.py (runs)",
+      "taqrib_join5.py (loads)"
+     ],
+     "reads": {
+      "taqrib_fixed.json": "direct",
+      "taqrib_pages.jsonl": "taqrib_deaths_fix.py"
+     }
+    }
+   ]
+  },
+  "taqrib_parsed_v2.json": {
+   "file": "taqrib_parsed_v2.json",
+   "stored_at": "data/artifacts/taqrib_parsed_v2.json",
+   "writers": []
+  },
+  "taqrib_relink_map.json": {
+   "file": "taqrib_relink_map.json",
+   "stored_at": "data/artifacts/taqrib_relink_map.json",
+   "writers": [
+    {
+     "script": "repro_sanitize.py",
+     "loads": [
+      "death_sanitize.py (runs)",
+      "extract13.py (copies code from)"
+     ],
+     "reads": {
+      "tahdhib_merged_v49e4_clean.jsonl": "death_sanitize.py",
+      "tahdhib_merged_v49e4s.jsonl": "direct",
+      "tahdhib_stage1_v13_raw.jsonl": "death_sanitize.py",
+      "taqrib_relink_map.json": "death_sanitize.py"
+     }
+    },
+    {
+     "script": "taqrib_relink.py",
+     "loads": [
+      "taqrib_join5.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_merged_v49e4_clean.jsonl": "direct",
+      "tahdhib_stage1_v13_raw.jsonl": "direct",
+      "taqrib_fixed.json": "direct",
+      "taqrib_pages.jsonl": "taqrib_join5.py"
+     }
+    }
+   ]
+  },
+  "taqrib_unlinked.json": {
+   "file": "taqrib_unlinked.json",
+   "stored_at": "data/artifacts/taqrib_unlinked.json",
+   "writers": [
+    {
+     "script": "taqrib_relink.py",
+     "loads": [
+      "taqrib_join5.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_merged_v49e4_clean.jsonl": "direct",
+      "tahdhib_stage1_v13_raw.jsonl": "direct",
+      "taqrib_fixed.json": "direct",
+      "taqrib_pages.jsonl": "taqrib_join5.py"
+     }
+    }
+   ]
+  },
+  "tarikh_entries.jsonl": {
+   "file": "tarikh_entries.jsonl",
+   "stored_at": "data/artifacts/tarikh_entries.jsonl",
+   "writers": [
+    {
+     "script": "tarikh_segment.py",
+     "loads": [],
+     "reads": {
+      "tarikh_kabir.txt": "direct"
+     }
+    }
+   ]
+  },
+  "tarikh_kabir.txt": {
+   "file": "tarikh_kabir.txt",
+   "stored_at": "data/artifacts/tarikh_kabir.txt",
+   "writers": []
+  },
+  "tarikh_links_strict.jsonl": {
+   "file": "tarikh_links_strict.jsonl",
+   "stored_at": "data/artifacts/tarikh_links_strict.jsonl",
+   "writers": []
+  },
+  "tarikh_verdicts.jsonl": {
+   "file": "tarikh_verdicts.jsonl",
+   "stored_at": "data/artifacts/tarikh_verdicts.jsonl",
+   "writers": [
+    {
+     "script": "tarikh_extract.py",
+     "loads": [],
+     "reads": {
+      "tarikh_entries.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tirmidhi.txt": {
+   "file": "tirmidhi.txt",
+   "stored_at": "data/artifacts/tirmidhi.txt",
+   "writers": []
+  },
+  "tirmidhi_grades.json": {
+   "file": "tirmidhi_grades.json",
+   "stored_at": "data/artifacts/tirmidhi_grades.json",
+   "writers": [
+    {
+     "script": "tirmidhi_grades.py",
+     "loads": [
+      "six_books_fusion.py (loads)"
+     ],
+     "reads": {
+      "abudawud.txt": "six_books_fusion.py",
+      "bukhari.txt": "six_books_fusion.py",
+      "fit_pass1_ent8_posteriors.json": "six_books_fusion.py",
+      "graph_e3.jsonl": "six_books_fusion.py",
+      "ibnmajah.txt": "six_books_fusion.py",
+      "layer3_edges_ent7.jsonl": "six_books_fusion.py",
+      "muslim.txt": "six_books_fusion.py",
+      "nasai.txt": "six_books_fusion.py",
+      "pass2_delta_pair_ent6.jsonl": "six_books_fusion.py",
+      "tadlis_tiers_e2.json": "six_books_fusion.py",
+      "tahdhib_merged_v44e_clean.jsonl": "six_books_fusion.py",
+      "tirmidhi.txt": "six_books_fusion.py"
+     }
+    }
+   ]
+  },
+  "tt_bind_rejected.json": {
+   "file": "tt_bind_rejected.json",
+   "stored_at": "data/artifacts/tt_bind_rejected.json",
+   "writers": [
+    {
+     "script": "tt_bind_audit.py",
+     "loads": [
+      "daraq_bind.py (loads)"
+     ],
+     "reads": {
+      "graph_rank2.jsonl": "daraq_bind.py",
+      "tahdhib_merged_v48e_clean.jsonl": "daraq_bind.py",
+      "tt_entity_map.json": "direct",
+      "tt_entries.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "tt_entity_map.json": {
+   "file": "tt_entity_map.json",
+   "stored_at": "data/artifacts/tt_entity_map.json",
+   "writers": []
+  },
+  "tt_entries.jsonl": {
+   "file": "tt_entries.jsonl",
+   "stored_at": "data/artifacts/tt_entries.jsonl",
+   "writers": [
+    {
+     "script": "tt_segment.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "tahdhib_tahdhib_raw.txt": "direct"
+     }
+    }
+   ]
+  },
+  "tt_stage2_verdicts.jsonl": {
+   "file": "tt_stage2_verdicts.jsonl",
+   "stored_at": "data/artifacts/tt_stage2_verdicts.jsonl",
+   "writers": []
+  },
+  "tt_verdicts_clean.jsonl": {
+   "file": "tt_verdicts_clean.jsonl",
+   "stored_at": "data/artifacts/tt_verdicts_clean.jsonl",
+   "writers": []
+  },
+  "unresolved_all.jsonl": {
+   "file": "unresolved_all.jsonl",
+   "stored_at": "data/artifacts/unresolved_all.jsonl",
+   "writers": [
+    {
+     "script": "merge_all.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "shard_01_results.jsonl": "direct",
+      "shard_02_results.jsonl": "direct",
+      "shard_03_results.jsonl": "direct",
+      "shard_04_results.jsonl": "direct",
+      "shard_05_results.jsonl": "direct",
+      "shard_06_results.jsonl": "direct",
+      "shard_07_results.jsonl": "direct",
+      "shard_08_results.jsonl": "direct",
+      "shard_09_results.jsonl": "direct",
+      "shard_10_results.jsonl": "direct",
+      "shard_11_results.jsonl": "direct",
+      "shard_12_results.jsonl": "direct",
+      "shard_13_results.jsonl": "direct",
+      "shard_14_results.jsonl": "direct",
+      "shard_15_results.jsonl": "direct",
+      "shard_16_results.jsonl": "direct",
+      "shard_17_results.jsonl": "direct",
+      "shard_18_results.jsonl": "direct",
+      "shard_19_results.jsonl": "direct",
+      "shard_20_results.jsonl": "direct",
+      "stage2_deterministic.jsonl": "direct",
+      "tahdhib_stage1_v24.jsonl": "direct"
+     }
+    },
+    {
+     "script": "merge_v32.py",
+     "loads": [
+      "extract13.py (loads)"
+     ],
+     "reads": {
+      "critic_whitelist.json": "direct",
+      "stage2_deterministic.jsonl": "direct",
+      "stage2_rebound.jsonl": "direct",
+      "tahdhib_stage1_v24.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "uqayli.txt": {
+   "file": "uqayli.txt",
+   "stored_at": "data/artifacts/uqayli.txt",
+   "writers": []
+  },
+  "uqayli_entries.jsonl": {
+   "file": "uqayli_entries.jsonl",
+   "stored_at": "data/artifacts/uqayli_entries.jsonl",
+   "writers": [
+    {
+     "script": "uqayli_segment.py",
+     "loads": [],
+     "reads": {
+      "uqayli.txt": "direct"
+     }
+    }
+   ]
+  },
+  "uqayli_links_strict.jsonl": {
+   "file": "uqayli_links_strict.jsonl",
+   "stored_at": "data/artifacts/uqayli_links_strict.jsonl",
+   "writers": []
+  },
+  "uqayli_verdicts.jsonl": {
+   "file": "uqayli_verdicts.jsonl",
+   "stored_at": "data/artifacts/uqayli_verdicts.jsonl",
+   "writers": [
+    {
+     "script": "uqayli_extract.py",
+     "loads": [],
+     "reads": {
+      "uqayli_entries.jsonl": "direct"
+     }
+    }
+   ]
+  },
+  "v49f_build_audit.json": {
+   "file": "v49f_build_audit.json",
+   "stored_at": "data/artifacts/v49f_build_audit.json",
+   "writers": [
+    {
+     "script": "build_v49f.py",
+     "loads": [],
+     "reads": {
+      "classb_new_rows.json": "direct",
+      "recovery_audit.json": "direct",
+      "recovery_host_updates.json": "direct",
+      "recovery_new_rows.json": "direct",
+      "tahdhib_merged_v34.jsonl": "direct",
+      "tahdhib_merged_v49e4s.jsonl": "direct"
+     }
+    }
+   ]
+  }
+ },
+ "no_writer_stored": [
+  "abudawud.txt",
+  "ambig_resolved.json",
+  "asm_c.txt",
+  "bt_shard_1.jsonl",
+  "bt_shard_1_results.jsonl",
+  "bt_shard_2.jsonl",
+  "bt_shard_2_results.jsonl",
+  "bt_shard_3.jsonl",
+  "bt_shard_3_results.jsonl",
+  "bt_shard_4.jsonl",
+  "bt_shard_4_results.jsonl",
+  "bt_shard_5.jsonl",
+  "bt_shard_5_results.jsonl",
+  "bt_shard_6.jsonl",
+  "bt_shard_6_results.jsonl",
+  "bt_shard_7.jsonl",
+  "bt_shard_7_results.jsonl",
+  "bt_shard_8.jsonl",
+  "bt_shard_8_results.jsonl",
+  "bukhari.txt",
+  "census_absent_verified.json",
+  "darimi_raw.txt",
+  "dup_tombstone_plan.json",
+  "graph_bleed_suspects2.json",
+  "graph_rank2d.jsonl",
+  "graph_uid.jsonl",
+  "graph_uid2.jsonl",
+  "graph_uid3.jsonl",
+  "ibn_hibban_raw.txt",
+  "ibn_khuzayma_raw.txt",
+  "ibnmajah.txt",
+  "item8_classified0.jsonl",
+  "item8_classified1.jsonl",
+  "item8_classified2.jsonl",
+  "item8_entities.json",
+  "item8_shard0.jsonl",
+  "item8_shard1.jsonl",
+  "item8_shard2.jsonl",
+  "itemA_stub_audit.json",
+  "jarh_links_strict.jsonl",
+  "jarh_wa_tadil.txt",
+  "kamil.txt",
+  "kamil_links_strict.jsonl",
+  "lisan.txt",
+  "lisan_links_clean.jsonl",
+  "majruhin.txt",
+  "majruhin_links_strict.jsonl",
+  "mizan.txt",
+  "mizan_links_strict.jsonl",
+  "muslim.txt",
+  "musnad_ahmad_raw.txt",
+  "muwatta_raw.txt",
+  "nasai.txt",
+  "pass2_delta_pair_rank5b.jsonl",
+  "phrase_table_2d.json",
+  "sama_e4.jsonl",
+  "shard_01_results.jsonl",
+  "shard_02.jsonl",
+  "shard_03_results.jsonl",
+  "shard_04_results.jsonl",
+  "shard_05.jsonl",
+  "shard_06_results.jsonl",
+  "shard_07_results.jsonl",
+  "shard_08_results.jsonl",
+  "shard_09_results.jsonl",
+  "shard_10_results.jsonl",
+  "shard_11_results.jsonl",
+  "shard_12_results.jsonl",
+  "shard_13_results.jsonl",
+  "shard_14_results.jsonl",
+  "shard_15_results.jsonl",
+  "shard_16_results.jsonl",
+  "shard_17_results.jsonl",
+  "shard_18_results.jsonl",
+  "shard_19_results.jsonl",
+  "shard_20_results.jsonl",
+  "span_audit_suspects.json",
+  "spans_c.json",
+  "spans_merged.json",
+  "stage2_deterministic.jsonl",
+  "sweep_clauses.jsonl",
+  "tadlis_tiers_e3_flat.json",
+  "tadlis_tiers_e4_flat.json",
+  "tahdhib_assembly_c.txt",
+  "tahdhib_merged_v27.jsonl",
+  "tahdhib_merged_v31.jsonl",
+  "tahdhib_merged_v49e_clean.jsonl",
+  "tahdhib_merged_v49hs.jsonl",
+  "tahdhib_merged_v49js.jsonl",
+  "tahdhib_pages.jsonl",
+  "tahdhib_stage1_v19.jsonl",
+  "tahdhib_stage1_v24.jsonl",
+  "tahdhib_tahdhib_raw.txt",
+  "tahdhib_toc.jsonl",
+  "taqrib_parsed_v2.json",
+  "tarikh_kabir.txt",
+  "tarikh_links_strict.jsonl",
+  "tirmidhi.txt",
+  "tt_entity_map.json",
+  "tt_stage2_verdicts.jsonl",
+  "tt_verdicts_clean.jsonl",
+  "uqayli.txt",
+  "uqayli_links_strict.jsonl"
+ ],
+ "no_writer_not_stored": [
+  "asm.txt",
+  "round8_critic_proposals.jsonl",
+  "round8_twin_candidates.tsv"
+ ],
+ "not_stored_but_rebuildable": [],
+ "several_writers": {
+  "bt_all.jsonl": [
+   "merge_all.py",
+   "merge_v32.py"
+  ],
+  "bt_merged.jsonl": [
+   "fix_round22.py",
+   "fix_streams_linker.py",
+   "linker_v2.py",
+   "linker_v3.py",
+   "linker_v4.py"
+  ],
+  "entry_graph.json": [
+   "fix_round22.py",
+   "linker_v4.py"
+  ],
+  "graph_rank2.jsonl": [
+   "rank2_graph.py",
+   "rank2_graph_fix.py"
+  ],
+  "graph_v49g_edges.jsonl": [
+   "graph_rebuild_g.py",
+   "graph_rebuild_g2.py",
+   "graph_rebuild_g3.py",
+   "graph_rebuild_g4.py",
+   "graph_rebuild_g5.py",
+   "graph_rebuild_g6.py",
+   "graph_rebuild_g7.py"
+  ],
+  "lexicon_axis.json": [
+   "fix_round23.py",
+   "fix_streams_linker.py"
+  ],
+  "link_all.jsonl": [
+   "merge_all.py",
+   "merge_v32.py"
+  ],
+  "sama_merged.jsonl": [
+   "fix_round22.py",
+   "fix_streams_linker.py",
+   "linker_v2.py",
+   "linker_v3.py",
+   "linker_v4.py"
+  ],
+  "six_books_fused.json": [
+   "six_books_fusion.py",
+   "six_books_fusion2.py",
+   "six_books_fusion3.py"
+  ],
+  "six_books_fused_v61.json": [
+   "fusion_v49e10.py",
+   "fusion_v49e11.py"
+  ],
+  "spans.json": [
+   "graph_rebuild3.py",
+   "graph_rebuild4.py",
+   "graph_rebuild5.py",
+   "graph_rebuild6.py"
+  ],
+  "tadlis_tiers_e2.json": [
+   "build_entity_dataset2.py",
+   "build_entity_dataset3.py"
+  ],
+  "tahdhib_merged_v48e_clean.jsonl": [
+   "rank2_graph.py",
+   "rank2_surgery.py",
+   "rank2_surgery_fix.py"
+  ],
+  "tahdhib_stage1_v13_raw.jsonl": [
+   "extract13.py",
+   "repro_sanitize.py"
+  ],
+  "taqrib_relink_map.json": [
+   "repro_sanitize.py",
+   "taqrib_relink.py"
+  ],
+  "unresolved_all.jsonl": [
+   "merge_all.py",
+   "merge_v32.py"
+  ]
+ },
+ "unresolved_opens": [
+  {
+   "script": "apply_sweep_final.py",
+   "file": "?",
+   "mode": "r",
+   "line": 22,
+   "scope": "module",
+   "function": null,
+   "source": "TOKENS_FILE"
+  },
+  {
+   "script": "apply_sweep_final.py",
+   "file": "?",
+   "mode": "r",
+   "line": 22,
+   "scope": "module",
+   "function": null,
+   "source": "TOKENS_FILE"
+  },
+  {
+   "script": "classb_triggers.py",
+   "file": "?",
+   "mode": "r",
+   "line": 59,
+   "scope": "module",
+   "function": null,
+   "source": "lf"
+  },
+  {
+   "script": "classb_triggers.py",
+   "file": "?",
+   "mode": "r",
+   "line": 60,
+   "scope": "module",
+   "function": null,
+   "source": "vf"
+  },
+  {
+   "script": "claude_census.py",
+   "file": "?",
+   "mode": "r",
+   "line": 96,
+   "scope": "main",
+   "function": "main",
+   "source": "adjpath"
+  },
+  {
+   "script": "claude_census.py",
+   "file": "?",
+   "mode": "r",
+   "line": 97,
+   "scope": "main",
+   "function": "main",
+   "source": "cpath"
+  },
+  {
+   "script": "claude_census.py",
+   "file": "?",
+   "mode": "r",
+   "line": 98,
+   "scope": "main",
+   "function": "main",
+   "source": "kpath"
+  },
+  {
+   "script": "claude_census_b2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 31,
+   "scope": "main",
+   "function": "main",
+   "source": "rpath"
+  },
+  {
+   "script": "claude_census_b2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 32,
+   "scope": "main",
+   "function": "main",
+   "source": "cpath"
+  },
+  {
+   "script": "claude_census_b2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 33,
+   "scope": "main",
+   "function": "main",
+   "source": "kpath"
+  },
+  {
+   "script": "claude_census_b2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 34,
+   "scope": "main",
+   "function": "main",
+   "source": "rowspath"
+  },
+  {
+   "script": "claude_census_b2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 35,
+   "scope": "main",
+   "function": "main",
+   "source": "conflpath"
+  },
+  {
+   "script": "claude_census_b2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 36,
+   "scope": "main",
+   "function": "main",
+   "source": "adjpath"
+  },
+  {
+   "script": "extract.py",
+   "file": "?",
+   "mode": "r",
+   "line": 39,
+   "scope": "main",
+   "function": "load_pages",
+   "source": "path"
+  },
+  {
+   "script": "extract10.py",
+   "file": "?",
+   "mode": "r",
+   "line": 52,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "pages_path"
+  },
+  {
+   "script": "extract10.py",
+   "file": "?",
+   "mode": "r",
+   "line": 60,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "toc_path"
+  },
+  {
+   "script": "extract11.py",
+   "file": "?",
+   "mode": "r",
+   "line": 52,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "pages_path"
+  },
+  {
+   "script": "extract11.py",
+   "file": "?",
+   "mode": "r",
+   "line": 60,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "toc_path"
+  },
+  {
+   "script": "extract12.py",
+   "file": "?",
+   "mode": "r",
+   "line": 52,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "pages_path"
+  },
+  {
+   "script": "extract12.py",
+   "file": "?",
+   "mode": "r",
+   "line": 60,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "toc_path"
+  },
+  {
+   "script": "extract13.py",
+   "file": "?",
+   "mode": "r",
+   "line": 52,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "pages_path"
+  },
+  {
+   "script": "extract13.py",
+   "file": "?",
+   "mode": "r",
+   "line": 60,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "toc_path"
+  },
+  {
+   "script": "extract3.py",
+   "file": "?",
+   "mode": "r",
+   "line": 43,
+   "scope": "main",
+   "function": "load_pages",
+   "source": "path"
+  },
+  {
+   "script": "extract3.py",
+   "file": "?",
+   "mode": "r",
+   "line": 310,
+   "scope": "main",
+   "function": "load_book",
+   "source": "pages_path"
+  },
+  {
+   "script": "extract3.py",
+   "file": "?",
+   "mode": "r",
+   "line": 317,
+   "scope": "main",
+   "function": "load_book",
+   "source": "toc_path"
+  },
+  {
+   "script": "extract4.py",
+   "file": "?",
+   "mode": "r",
+   "line": 46,
+   "scope": "main",
+   "function": "load_book_chunks",
+   "source": "pages_path"
+  },
+  {
+   "script": "extract5.py",
+   "file": "?",
+   "mode": "r",
+   "line": 46,
+   "scope": "main",
+   "function": "load_book_chunks",
+   "source": "pages_path"
+  },
+  {
+   "script": "extract6.py",
+   "file": "?",
+   "mode": "r",
+   "line": 47,
+   "scope": "main",
+   "function": "load_book_chunks",
+   "source": "pages_path"
+  },
+  {
+   "script": "extract7.py",
+   "file": "?",
+   "mode": "r",
+   "line": 52,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "pages_path"
+  },
+  {
+   "script": "extract7.py",
+   "file": "?",
+   "mode": "r",
+   "line": 60,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "toc_path"
+  },
+  {
+   "script": "extract8.py",
+   "file": "?",
+   "mode": "r",
+   "line": 52,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "pages_path"
+  },
+  {
+   "script": "extract8.py",
+   "file": "?",
+   "mode": "r",
+   "line": 60,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "toc_path"
+  },
+  {
+   "script": "extract9.py",
+   "file": "?",
+   "mode": "r",
+   "line": 52,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "pages_path"
+  },
+  {
+   "script": "extract9.py",
+   "file": "?",
+   "mode": "r",
+   "line": 60,
+   "scope": "main",
+   "function": "load_book_hybrid",
+   "source": "toc_path"
+  },
+  {
+   "script": "f1_split.py",
+   "file": "?",
+   "mode": "r",
+   "line": 5,
+   "scope": "main",
+   "function": "split_book",
+   "source": "path"
+  },
+  {
+   "script": "fusion_v49e10.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "fusion_v49e11.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "fusion_v49e2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "fusion_v49e3.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "fusion_v49e4.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "fusion_v49e5.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "fusion_v49e6.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "fusion_v49e7.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "fusion_v49e8.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "fusion_v49e9.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "ilal_bind_ent.py",
+   "file": "?",
+   "mode": "r",
+   "line": 212,
+   "scope": "module",
+   "function": null,
+   "source": "fn"
+  },
+  {
+   "script": "ilal_bind_ent2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 212,
+   "scope": "module",
+   "function": null,
+   "source": "fn"
+  },
+  {
+   "script": "ilal_bind_ent3.py",
+   "file": "?",
+   "mode": "r",
+   "line": 212,
+   "scope": "module",
+   "function": null,
+   "source": "fn"
+  },
+  {
+   "script": "ilal_bind_v2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 210,
+   "scope": "module",
+   "function": null,
+   "source": "fn"
+  },
+  {
+   "script": "ilal_score_b.py",
+   "file": "?",
+   "mode": "r",
+   "line": 205,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_7c.py",
+   "file": "?",
+   "mode": "r",
+   "line": 218,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_abl5d_a.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_abl5d_b.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_abl_g.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_abl_l3.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ctrl.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent.py",
+   "file": "?",
+   "mode": "r",
+   "line": 208,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent10.py",
+   "file": "?",
+   "mode": "r",
+   "line": 208,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent11.py",
+   "file": "?",
+   "mode": "r",
+   "line": 208,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent12.py",
+   "file": "?",
+   "mode": "r",
+   "line": 208,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent13.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent14.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent15.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent16.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent17.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent18.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent1819_tmp.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent19.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 208,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent20.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent21.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent22.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent23.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent24.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent25.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent26.py",
+   "file": "?",
+   "mode": "r",
+   "line": 211,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent3.py",
+   "file": "?",
+   "mode": "r",
+   "line": 208,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent4.py",
+   "file": "?",
+   "mode": "r",
+   "line": 208,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent5.py",
+   "file": "?",
+   "mode": "r",
+   "line": 208,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent6.py",
+   "file": "?",
+   "mode": "r",
+   "line": 208,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent8.py",
+   "file": "?",
+   "mode": "r",
+   "line": 208,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "ilal_score_b_ent9.py",
+   "file": "?",
+   "mode": "r",
+   "line": 208,
+   "scope": "module",
+   "function": null,
+   "source": "_fn"
+  },
+  {
+   "script": "merge_all.py",
+   "file": "?",
+   "mode": "r",
+   "line": 99,
+   "scope": "module",
+   "function": null,
+   "source": "path"
+  },
+  {
+   "script": "merge_all.py",
+   "file": "?",
+   "mode": "r",
+   "line": 103,
+   "scope": "module",
+   "function": null,
+   "source": "path"
+  },
+  {
+   "script": "merge_stage2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 179,
+   "scope": "main",
+   "function": "main",
+   "source": "f"
+  },
+  {
+   "script": "pair_scan.py",
+   "file": "?",
+   "mode": "r",
+   "line": 80,
+   "scope": "module",
+   "function": null,
+   "source": "links_f.replace('kamil_links_strict', 'kamil_links_strict')"
+  },
+  {
+   "script": "parse_darimi.py",
+   "file": "?",
+   "mode": "r",
+   "line": 1623,
+   "scope": "main",
+   "function": null,
+   "source": "sys.argv[1]"
+  },
+  {
+   "script": "parse_darimi.py",
+   "file": "?",
+   "mode": "w",
+   "line": 1625,
+   "scope": "main",
+   "function": null,
+   "source": "sys.argv[2]"
+  },
+  {
+   "script": "parse_ibn_hibban.py",
+   "file": "?",
+   "mode": "r",
+   "line": 1630,
+   "scope": "main",
+   "function": null,
+   "source": "sys.argv[1]"
+  },
+  {
+   "script": "parse_ibn_hibban.py",
+   "file": "?",
+   "mode": "w",
+   "line": 1632,
+   "scope": "main",
+   "function": null,
+   "source": "sys.argv[2]"
+  },
+  {
+   "script": "parse_ibn_khuzayma.py",
+   "file": "?",
+   "mode": "r",
+   "line": 1636,
+   "scope": "main",
+   "function": null,
+   "source": "sys.argv[1]"
+  },
+  {
+   "script": "parse_ibn_khuzayma.py",
+   "file": "?",
+   "mode": "w",
+   "line": 1638,
+   "scope": "main",
+   "function": null,
+   "source": "sys.argv[2]"
+  },
+  {
+   "script": "parse_muwatta.py",
+   "file": "?",
+   "mode": "r",
+   "line": 1672,
+   "scope": "main",
+   "function": null,
+   "source": "sys.argv[1]"
+  },
+  {
+   "script": "parse_muwatta.py",
+   "file": "?",
+   "mode": "w",
+   "line": 1674,
+   "scope": "main",
+   "function": null,
+   "source": "sys.argv[2]"
+  },
+  {
+   "script": "pipeline_finalize.py",
+   "file": "?",
+   "mode": "r",
+   "line": 53,
+   "scope": "module",
+   "function": null,
+   "source": "IN_PATH"
+  },
+  {
+   "script": "pipeline_finalize.py",
+   "file": "?",
+   "mode": "w",
+   "line": 302,
+   "scope": "module",
+   "function": null,
+   "source": "OUT_PATH"
+  },
+  {
+   "script": "rebind_stage2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 64,
+   "scope": "module",
+   "function": null,
+   "source": "ip"
+  },
+  {
+   "script": "rebind_stage2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 64,
+   "scope": "module",
+   "function": null,
+   "source": "ip"
+  },
+  {
+   "script": "rebind_stage2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 65,
+   "scope": "module",
+   "function": null,
+   "source": "rp"
+  },
+  {
+   "script": "seg_recover.py",
+   "file": "?",
+   "mode": "r",
+   "line": 17,
+   "scope": "module",
+   "function": null,
+   "source": "'stage2_wave2_shards/*.jsonl'"
+  },
+  {
+   "script": "seg_recover.py",
+   "file": "?",
+   "mode": "r",
+   "line": 18,
+   "scope": "module",
+   "function": null,
+   "source": "f"
+  },
+  {
+   "script": "seg_recover2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 10,
+   "scope": "module",
+   "function": null,
+   "source": "'stage2_wave2_shards/*.jsonl'"
+  },
+  {
+   "script": "seg_recover2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 11,
+   "scope": "module",
+   "function": null,
+   "source": "f"
+  },
+  {
+   "script": "seg_recover3.py",
+   "file": "?",
+   "mode": "r",
+   "line": 21,
+   "scope": "module",
+   "function": null,
+   "source": "'stage2_wave2_shards/*.jsonl'"
+  },
+  {
+   "script": "seg_recover3.py",
+   "file": "?",
+   "mode": "r",
+   "line": 22,
+   "scope": "module",
+   "function": null,
+   "source": "f"
+  },
+  {
+   "script": "six_books.py",
+   "file": "?",
+   "mode": "r",
+   "line": 39,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "six_books_fusion.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "six_books_fusion10.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "six_books_fusion2.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "six_books_fusion3.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "six_books_fusion4.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "six_books_fusion5.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "six_books_fusion6.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "six_books_fusion7.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "six_books_fusion8.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  },
+  {
+   "script": "six_books_fusion9.py",
+   "file": "?",
+   "mode": "r",
+   "line": 50,
+   "scope": "main",
+   "function": "load_units",
+   "source": "fn"
+  }
+ ]
+}

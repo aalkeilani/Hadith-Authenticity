@@ -1,0 +1,527 @@
+{
+ "full_replays": {
+  "ahmad-units": {
+   "script": "musnad_segment.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "musnad_units.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "bt": {
+   "script": "bt_bind_rank5.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "pass2_bt_rank5.json": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "cluster-scores": {
+   "script": "cluster_fuse14.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "eleven_books_clusters_fused_stem6.json": {
+     "verdict": "same values",
+     "numbers_off": 0,
+     "other_differences": 0,
+     "largest_gap": 2.220446049250313e-16
+    }
+   }
+  },
+  "clusters-2": {
+   "script": "cluster_stem2.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item4_units.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "clusters-3": {
+   "script": "cluster_stem3.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_cluster_units.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "clusters-4": {
+   "script": "cluster_stem4.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item7_cluster_units.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "clusters-5": {
+   "script": "cluster_stem5.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item7_cluster_units_v1.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "clusters": {
+   "script": "cluster_stem6.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "eleven_books_clusters_stem6.json": {
+     "verdict": "different",
+     "numbers_off": 0,
+     "other_differences": 1,
+     "largest_gap": 0.0
+    },
+    "item7_cluster_units_v0.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "core": {
+   "script": "itemD_build.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "tahdhib_core_columns.jsonl": {
+     "verdict": "same values",
+     "numbers_off": 0,
+     "other_differences": 0,
+     "largest_gap": 2.220446049250313e-16
+    }
+   }
+  },
+  "fit-overrides": {
+   "script": "fit_pass1_ent20ovr.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "fit_pass1_ent20ovr_posteriors.json": {
+     "verdict": "different",
+     "numbers_off": 10915,
+     "other_differences": 0,
+     "largest_gap": 0.7160000000000001
+    }
+   }
+  },
+  "fit": {
+   "script": "fit_pass1_ent19.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "fit_pass1_ent19_posteriors.json": {
+     "verdict": "different",
+     "numbers_off": 10915,
+     "other_differences": 0,
+     "largest_gap": 0.7160000000000001
+    }
+   }
+  },
+  "graph": {
+   "script": "graph_rebuild_g8.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "graph_v49g2.jsonl": {
+     "verdict": "different",
+     "numbers_off": 33,
+     "other_differences": 144,
+     "largest_gap": 1394
+    },
+    "graph_v49g2_edges.jsonl": {
+     "verdict": "different",
+     "numbers_off": 0,
+     "other_differences": 1,
+     "largest_gap": 0.0
+    }
+   }
+  },
+  "layer3": {
+   "script": "layer3_build_ent20h.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "layer3_edges_ent20h.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "parse-darimi-as-stored": {
+   "script": "run_parser.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_darimi_prod.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "parse-darimi": {
+   "script": "parse_darimi.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_darimi_prod.jsonl": {
+     "verdict": "different",
+     "numbers_off": 0,
+     "other_differences": 154,
+     "largest_gap": 0.0
+    }
+   }
+  },
+  "parse-ibn_hibban-as-stored": {
+   "script": "run_parser.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_ibn_hibban_prod.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "parse-ibn_hibban": {
+   "script": "parse_ibn_hibban.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_ibn_hibban_prod.jsonl": {
+     "verdict": "different",
+     "numbers_off": 0,
+     "other_differences": 1,
+     "largest_gap": 0.0
+    }
+   }
+  },
+  "parse-ibn_khuzayma-as-stored": {
+   "script": "run_parser.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_ibn_khuzayma_prod.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "parse-ibn_khuzayma": {
+   "script": "parse_ibn_khuzayma.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_ibn_khuzayma_prod.jsonl": {
+     "verdict": "different",
+     "numbers_off": 0,
+     "other_differences": 102,
+     "largest_gap": 0.0
+    }
+   }
+  },
+  "parse-muwatta-as-stored": {
+   "script": "run_parser.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_muwatta_prod.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "parse-muwatta": {
+   "script": "parse_muwatta.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_muwatta_prod.jsonl": {
+     "verdict": "different",
+     "numbers_off": 0,
+     "other_differences": 424,
+     "largest_gap": 0.0
+    }
+   }
+  },
+  "ref-darimi": {
+   "script": "ref_parse.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_darimi.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "ref-ibn_hibban": {
+   "script": "ref_parse.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_ibn_hibban.jsonl": {
+     "verdict": "different",
+     "numbers_off": 0,
+     "other_differences": 3735,
+     "largest_gap": 0.0
+    }
+   }
+  },
+  "ref-ibn_khuzayma": {
+   "script": "ref_parse.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_ibn_khuzayma.jsonl": {
+     "verdict": "different",
+     "numbers_off": 0,
+     "other_differences": 2565,
+     "largest_gap": 0.0
+    }
+   }
+  },
+  "ref-muwatta": {
+   "script": "ref_parse.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "item6_units_muwatta.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "rows": {
+   "script": "tombstone_synth_dups.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "tahdhib_merged_v49ks.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  },
+  "six-units": {
+   "script": "matn_extract.py",
+   "exit": 0,
+   "missing_inputs": [],
+   "outputs": {
+    "matn_units.jsonl": {
+     "verdict": "identical"
+    }
+   }
+  }
+ },
+ "samples": {
+  "e10-intervals": {
+   "binder": "fusion_v49e10.py",
+   "missing_inputs": [],
+   "intervals": {
+    "stored": 7235,
+    "sampled": 658,
+    "same_values": 658
+   }
+  },
+  "e10-item6-ahmad": {
+   "binder": "fusion_v49e10.py",
+   "missing_inputs": [],
+   "item6": {
+    "muwatta": {
+     "aligned": true,
+     "sampled": 146,
+     "same_chains": 146,
+     "same_score": 146
+    },
+    "darimi": {
+     "aligned": true,
+     "sampled": 149,
+     "same_chains": 149,
+     "same_score": 149
+    },
+    "ibn_khuzayma": {
+     "aligned": true,
+     "sampled": 88,
+     "same_chains": 88,
+     "same_score": 88
+    },
+    "ibn_hibban": {
+     "aligned": true,
+     "sampled": 143,
+     "same_chains": 143,
+     "same_score": 143
+    }
+   },
+   "ahmad": {
+    "ahmad": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 150,
+     "same_score": 150
+    }
+   }
+  },
+  "e10-six": {
+   "binder": "fusion_v49e10.py",
+   "missing_inputs": [],
+   "six": {
+    "bukhari": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 150,
+     "same_score": 150
+    },
+    "muslim": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 150,
+     "same_score": 150
+    },
+    "abudawud": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 150,
+     "same_score": 150
+    },
+    "tirmidhi": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 150,
+     "same_score": 150
+    },
+    "nasai": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 150,
+     "same_score": 150
+    },
+    "ibnmajah": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 150,
+     "same_score": 150
+    }
+   }
+  },
+  "e11-six": {
+   "binder": "fusion_v49e11.py",
+   "missing_inputs": [],
+   "six": {
+    "bukhari": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 35,
+     "same_score": 58
+    },
+    "muslim": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 65,
+     "same_score": 87
+    },
+    "abudawud": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 47,
+     "same_score": 70
+    },
+    "tirmidhi": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 54,
+     "same_score": 65
+    },
+    "nasai": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 32,
+     "same_score": 52
+    },
+    "ibnmajah": {
+     "aligned": true,
+     "sampled": 150,
+     "same_chains": 61,
+     "same_score": 74
+    }
+   }
+  }
+ },
+ "cluster_seeds": {
+  "stored": {
+   "clusters": 3666,
+   "bukhari_and_muslim": 15
+  },
+  "runs": [
+   {
+    "seed": 0,
+    "clusters": 3677,
+    "bukhari_and_muslim": 16,
+    "same_as_stored": 3535
+   },
+   {
+    "seed": 1,
+    "clusters": 3674,
+    "bukhari_and_muslim": 15,
+    "same_as_stored": 3544
+   },
+   {
+    "seed": 2,
+    "clusters": 3675,
+    "bukhari_and_muslim": 17,
+    "same_as_stored": 3536
+   },
+   {
+    "seed": 3,
+    "clusters": 3679,
+    "bukhari_and_muslim": 15,
+    "same_as_stored": 3542
+   },
+   {
+    "seed": 4,
+    "clusters": 3674,
+    "bukhari_and_muslim": 17,
+    "same_as_stored": 3540
+   },
+   {
+    "seed": 5,
+    "clusters": 3664,
+    "bukhari_and_muslim": 16,
+    "same_as_stored": 3536
+   },
+   {
+    "seed": 6,
+    "clusters": 3695,
+    "bukhari_and_muslim": 16,
+    "same_as_stored": 3557
+   },
+   {
+    "seed": 7,
+    "clusters": 3689,
+    "bukhari_and_muslim": 17,
+    "same_as_stored": 3549
+   }
+  ],
+  "in_every_run": 3383,
+  "stored_found_in_no_run": 4
+ },
+ "graph_seeds": {
+  "stored_edges": 88405,
+  "runs": [
+   {
+    "seed": 0,
+    "edges": 88417,
+    "stored_edges_missing": 39,
+    "edges_not_stored": 51
+   },
+   {
+    "seed": 1,
+    "edges": 88420,
+    "stored_edges_missing": 48,
+    "edges_not_stored": 63
+   }
+  ]
+ }
+}

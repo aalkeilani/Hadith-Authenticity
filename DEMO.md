@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R10 rebuilt groups of shared hadiths beside the stored ones (2026-12-24), `automation/demos/2026-12-24-0834-R10.md`. Each automated run adds a note under
+**Latest demo:** C3 where every stored file comes from (2026-12-24), `automation/demos/2026-12-24-1145-C3.md`. The last change to the Explorer itself is R10. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -140,6 +140,10 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **C3 (2026-12-24):** a map of which script made each stored data file, and whether it
+  can be made again. Most can. The stored Six Books scores come from `fusion_v49e10.py`;
+  the newer `fusion_v49e11.py` would overwrite them with different ones. Report:
+  `docs/PROVENANCE.md`. No UI change.
 - **R10 (2026-12-24):** hadith pages show the rebuilt group of shared hadiths beside the stored
   one, labelled a proposal. 7,436 pages gain a group. Try `#/hadith/muslim/@4599`. The
   hosted copy does not have this yet.

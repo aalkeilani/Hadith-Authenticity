@@ -7,8 +7,8 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10 done. Next: C3,
-  then C4, D1, D2.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10, C3 done. Next: C4,
+  then D1, D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -34,7 +34,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (41 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (52 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -76,8 +76,13 @@ source of truth. This file holds what they do not say.
   table goes by record index and is tied to the export by a checksum.
 - Musnad Ahmad has continuation rows that are not clustered. A count over the cluster units
   is therefore not a position in the book (R10 corrected this in R9's files).
-- The engine binder today does not reproduce the stored v61 chains (K9); use
-  the stored chains.
+- The stored v61 chains and scores come from `fusion_v49e10.py`, which reproduces them (C3).
+  `fusion_v49e11.py` does not (this is what K9 saw) and writes the same file name: never run
+  it in a folder that holds the stored file.
+- `cluster_stem6.py` and `graph_rebuild_g8.py` depend on Python's set order. Set
+  `PYTHONHASHSEED` when running them (C3, `docs/PROVENANCE.md`).
+- For C4: a refit of `fit_pass1_ent19.py` gives other memory values (C3). Measure from the stored
+  posteriors, as the task says.
 
 ## Open findings waiting on the owner or Pax
 
@@ -99,5 +104,7 @@ source of truth. This file holds what they do not say.
   (`muslim_new_records.jsonl`; 1,344 refer back to the hadith before them).
 - R6: 129 stored Muslim units have a chain that the engine could extract only
   with the help of text that is not theirs (`chains_new` empty in `muslim_recut_units.jsonl`).
+- C3: rename the output of `fusion_v49e11.py`; sort before the tie in the two scripts above; give σ
+  a floor before the next fit (`docs/PROVENANCE.md`, «For Pax»).
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.
