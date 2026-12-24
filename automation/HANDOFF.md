@@ -7,8 +7,8 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10, C3, C4, B7 done. Next: B8,
-  then D1, D2.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10, C3, C4, B7, B8 done. Next: D1,
+  then D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -34,7 +34,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (64 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (67 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -43,13 +43,13 @@ source of truth. This file holds what they do not say.
   `python3 explorer/export_static.py`, then update it with the
   claude-artifacts tools (`guide` topic pages, `list_files`, `get_artifact`
   for the base version, `publish_files` with only the changed files). Data
-  total is 65.57 MB; the limit is 64 MiB (67.1 MB), so about 1.5 MB is left.
+  total is 65.59 MB; the limit is 64 MiB (67.1 MB), so about 1.5 MB is left.
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8 and R10 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10 and B8 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js`, `clusters_prop.json` (new, R10) and `texts_` muslim, abudawud, bukhari, nasai, ibnmajah.
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10) and `texts_` muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Commit messages carry no model name.
@@ -85,7 +85,8 @@ source of truth. This file holds what they do not say.
   posteriors, as C4 did (`tools/audits/taqrib_spearman.py`).
 
 - `is_sahabi` is unreliable. Use `verdict` in `docs/proposals/companion_flag_rows.jsonl` (B7); it lists
-  flagged rows, missed Companions and disputed ones by `uid`.
+  flagged rows, missed Companions and disputed ones by `uid`. Its «disputed» also covers men who only
+  lived in the Prophet's time, such as Masrūq: do not call their status disputed (B8).
 
 ## Open findings waiting on the owner or Pax
 

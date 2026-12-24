@@ -41,7 +41,7 @@ fi
 echo "Python: $("$PY" -c 'import sys; print(sys.version.split()[0])') ($PY)"
 
 # 2. The folders the demo reads. In a sparse checkout, add any that are missing.
-NEED="explorer tests tools data/canonical data/units docs/proposals/bukhari docs/proposals/muslim docs/proposals/abudawud docs/proposals/tirmidhi docs/proposals/nasai docs/proposals/ibnmajah docs/proposals/unit_texts"
+NEED="explorer tests tools data/canonical data/units docs/proposals/bukhari docs/proposals/muslim docs/proposals/abudawud docs/proposals/tirmidhi docs/proposals/nasai docs/proposals/ibnmajah docs/proposals/unit_texts docs/proposals/clusters"
 MISSING=""
 for d in $NEED; do [ -d "$d" ] || MISSING="$MISSING $d"; done
 if [ -n "$MISSING" ]; then
@@ -63,7 +63,7 @@ fi
 DB=explorer/explorer.db
 if [ ! -f "$DB" ]; then REBUILD=1; fi
 if [ "$REBUILD" = 0 ]; then
-  for f in explorer/build_index.py explorer/calibration.py explorer/recut_panel.py data/canonical/six_books_fused_v61.json docs/proposals/bukhari/bukhari_v2_chains.json docs/proposals/unit_texts/unit_texts.jsonl docs/proposals/*/*_recut_units.jsonl; do
+  for f in explorer/build_index.py explorer/calibration.py explorer/recut_panel.py explorer/cluster_panel.py explorer/companion_panel.py data/canonical/six_books_fused_v61.json docs/proposals/bukhari/bukhari_v2_chains.json docs/proposals/unit_texts/unit_texts.jsonl docs/proposals/clusters/clusters_candidate.jsonl docs/proposals/companion_flag_rows.jsonl docs/proposals/*/*_recut_units.jsonl; do
     if [ -f "$f" ] && [ "$f" -nt "$DB" ]; then REBUILD=1; echo "Index is older than $f"; break; fi
   done
 fi

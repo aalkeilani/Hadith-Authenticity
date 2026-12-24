@@ -78,7 +78,8 @@ CREATE TABLE narrators (uid INTEGER PRIMARY KEY, entry TEXT, header TEXT,
     cross_book_refs TEXT, canonical_usage TEXT, city_tags TEXT,
     taqrib_grade TEXT, taqrib_tabaqa INTEGER,
     hon_mean REAL, hon_sd REAL, mem_mean REAL, mem_sd REAL, n_obs INTEGER,
-    post_key_ambiguous INTEGER, n_units INTEGER DEFAULT 0, header_norm TEXT);
+    post_key_ambiguous INTEGER, n_units INTEGER DEFAULT 0, header_norm TEXT,
+    companion_status TEXT);
 CREATE TABLE edges (student INTEGER, teacher INTEGER, prov TEXT);
 CREATE TABLE layer3 (student INTEGER, teacher INTEGER, p_link REAL, hop_fidelity REAL, honesty REAL);
 CREATE TABLE units (id INTEGER PRIMARY KEY, book TEXT, pos INTEGER, num TEXT, num_ascii TEXT,
@@ -272,7 +273,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         p = post_by_uid.get(uid, {})
         tq = r.get("taqrib") or {}
         con.execute(
-            "INSERT INTO narrators VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,0,?)",
+            "INSERT INTO narrators VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,0,?,NULL)",
             (
                 uid, r["entry"], r["header"], int(bool(r.get("is_sahabi"))),
                 r.get("med_death") or r.get("death"), jdump(r.get("death_candidates") or []),
@@ -285,6 +286,9 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
                 p.get("n_obs"), int(uid in ambiguous), ar_norm(r["header"]),
             ),
         )
+
+    import companion_panel   # B8: who the biographies call a Companion (B7 audit, not canonical)
+    stats.update(companion_panel.add(con))
 
     con.executemany(
         "INSERT INTO edges VALUES (?,?,?)",
@@ -427,7 +431,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "tahdhib_core_columns (Item D) + report_layer_intervals (Item G) + layer3_edges_ent20h; "
         "Bukhari candidate chains from docs/proposals/bukhari (NOT canonical); "
         "unit texts matched by position from docs/proposals/unit_texts (NOT canonical); "
-        "rebuilt clusters from docs/proposals/clusters (NOT canonical)",))
+        "rebuilt clusters from docs/proposals/clusters (NOT canonical); "
+        "Companion badge from docs/proposals/companion_flag_rows.jsonl (NOT canonical)",))
     con.commit()
     con.close()
     return stats

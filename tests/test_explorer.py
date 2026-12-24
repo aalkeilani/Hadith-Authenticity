@@ -86,10 +86,21 @@ class ExplorerTests(unittest.TestCase):
                 self.assertIn(b"Hadith Explorer", r.read())
             # A6: evidence card is self-contained (score, chains with critics' words, text)
             card = get("/api/card?book=bukhari&num=2")
-            self.assertEqual(card["schema"], "hadith-explorer-card/1")
+            self.assertEqual(card["schema"], "hadith-explorer-card/2")
             self.assertEqual(card["permalink"], "#/hadith/bukhari/@1")
             self.assertTrue(card["chains"][0][0]["verdicts"])
             self.assertIn("not a sahih", card["note"])
+            # B8: the badge follows the biographies, and the engine's mark is kept beside it
+            n = get("/api/narrator?uid=5837")   # Nafi', marked by the engine
+            self.assertEqual((n["is_sahabi"], n["companion_status"]), (1, "not_companion"))
+            n = get("/api/narrator?uid=9186")   # Umar b. al-Khattab, not marked
+            self.assertEqual((n["is_sahabi"], n["companion_status"]), (0, "companion_unmarked"))
+            c = serve.card_narrator(5837)
+            self.assertEqual((c["companion"], c["companion_engine_mark"]), (False, True))
+            c = serve.card_narrator(9186)
+            self.assertEqual((c["companion"], c["companion_engine_mark"]), (True, False))
+            serve.db().close()
+            serve._local.con = None
             # A5: calibration summary present; Taqrib shown as a held-out check only
             cal = json.loads(get("/api/overview")["meta"]["calibration"])
             self.assertTrue(cal["intervals"])
@@ -266,6 +277,56 @@ class TestProposedClusters(unittest.TestCase):
             js = (ROOT / "explorer" / build / "app.js").read_text(encoding="utf-8")
             parts.append(js[js.index("function sameGroup("):js.index("// end R10")])
         self.assertEqual(parts[0], parts[1])
+
+
+class TestCompanionBadge(unittest.TestCase):
+    """B8: the badge comes from the B7 audit, not from the engine's mark."""
+
+    def index(self, rows):
+        con = sqlite3.connect(":memory:")
+        con.execute("CREATE TABLE narrators (uid INTEGER, is_sahabi INTEGER, header TEXT, companion_status TEXT)")
+        con.executemany("INSERT INTO narrators VALUES (?,?,?,NULL)", rows)
+        return con
+
+    def test_every_listed_row_fits_the_narrator_table(self):
+        import companion_panel as P
+        table = list(build_index.read_jsonl(build_index.CANON / "tahdhib_merged_v49ks.jsonl"))
+        con = self.index([(i, int(bool(r.get("is_sahabi"))), r["header"]) for i, r in enumerate(table)])
+        got = P.add(con)
+        self.assertEqual(got["companion_rows_left_out"], 0)
+        self.assertEqual(got["companion_rows"], sum(1 for _ in build_index.read_jsonl(P.FILE)))
+        # no narrator keeps the engine's mark without a verdict beside it
+        self.assertEqual(con.execute("SELECT COUNT(*) FROM narrators WHERE is_sahabi=1 AND companion_status IS NULL").fetchone()[0], 0)
+        audit = json.loads((ROOT / "docs/proposals/companion_flag.json").read_text(encoding="utf-8"))["flagged_by_verdict"]
+        self.assertEqual(got["companion_status_not_companion"], audit["not"])
+        self.assertEqual(got["companion_status_not_a_person"], audit["no narrator"])
+        con.close()
+
+    def test_a_line_that_does_not_fit_is_refused(self):
+        import companion_panel as P
+        con = self.index([(0, 1, "زيد بن ثابت"), (1, 0, "نافع"), (2, 1, "أنس")])
+        lines = [{"uid": 0, "flag": True, "verdict": "companion", "header": "زيد"},
+                 {"uid": 1, "flag": True, "verdict": "not", "header": "نافع"},        # the mark differs
+                 {"uid": 2, "flag": True, "verdict": "not", "header": "سالم"},        # another man
+                 {"uid": 9, "flag": True, "verdict": "not", "header": "سالم"}]        # no such row
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "r.jsonl"
+            f.write_text("\n".join(map(json.dumps, lines)), encoding="utf-8")
+            got = P.add(con, f)
+        self.assertEqual((got["companion_rows"], got["companion_rows_left_out"]), (1, 3))
+        self.assertEqual([r[0] for r in con.execute("SELECT companion_status FROM narrators ORDER BY uid")], ["companion", None, None])
+        con.close()
+
+    def test_same_badge_in_both_builds(self):
+        import companion_panel as P
+        parts = []
+        for build in ("static", "web"):
+            js = (ROOT / "explorer" / build / "app.js").read_text(encoding="utf-8")
+            parts.append(js[js.index("const COMPANION = {"):js.index("// end B8")])
+            self.assertNotIn("n.is_sahabi)", js[: js.index("async function cardNarrator") if build == "web" else None])
+        self.assertEqual(parts[0], parts[1])
+        for code in P.STATUS.values():
+            self.assertIn(f"\n  {code}: [", parts[0])
 
 
 class TestBottleneckLabel(unittest.TestCase):

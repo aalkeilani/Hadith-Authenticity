@@ -20,6 +20,7 @@ from urllib.parse import parse_qs, urlparse
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from build_index import DEFAULT_DB, ar_norm, build, norm_num  # noqa: E402
+from companion_panel import IS_COMPANION  # noqa: E402
 
 STATIC = HERE / "static"
 _local = threading.local()
@@ -67,7 +68,7 @@ def narrator_brief(uid) -> dict | None:
     if uid is None:
         return None
     r = db().execute(
-        "SELECT uid, header, death, is_sahabi, hon_mean, hon_sd, mem_mean, mem_sd, n_obs, "
+        "SELECT uid, header, death, is_sahabi, companion_status, hon_mean, hon_sd, mem_mean, mem_sd, n_obs, "
         "taqrib_grade, post_key_ambiguous, uid > 9830 AS synthesis, n_units FROM narrators WHERE uid=?", (uid,)
     ).fetchone()
     d = rowdict(r)
@@ -221,11 +222,14 @@ def card_narrator(uid):
     """Narrator as shown on an evidence card: identity, posteriors, critics' words."""
     if not isinstance(uid, int):
         return None
-    r = db().execute("SELECT uid, header, death, is_sahabi, hon_mean, hon_sd, mem_mean, mem_sd, n_obs, groups "
+    r = db().execute("SELECT uid, header, death, is_sahabi, companion_status, hon_mean, hon_sd, mem_mean, mem_sd, n_obs, groups "
                      "FROM narrators WHERE uid=?", (uid,)).fetchone()
     if r is None:
         return None
-    return {"uid": r["uid"], "name": short_name(r["header"]), "death_ah": r["death"], "companion": bool(r["is_sahabi"]),
+    return {"uid": r["uid"], "name": short_name(r["header"]), "death_ah": r["death"],
+            # B8: what the biographies say; the stored scores used the engine's mark
+            "companion": r["companion_status"] in IS_COMPANION, "companion_status": r["companion_status"],
+            "companion_engine_mark": bool(r["is_sahabi"]),
             "synthesis_row": uid > 9830, "memory": [r["mem_mean"], r["mem_sd"]], "honesty": [r["hon_mean"], r["hon_sd"]],
             "critic_observations": r["n_obs"] or 0,
             "verdicts": [{"critic": g.get("critic"), "words": g.get("phrases") or [], "reading": g.get("semantics") or [],
@@ -241,7 +245,7 @@ def api_card(q):
     b = con.execute("SELECT name_ar, name_en FROM books WHERE book=?", (u["book"],)).fetchone()
     meta = {r["k"]: r["v"] for r in con.execute("SELECT * FROM meta WHERE k='canonical_stack'")}
     card = {
-        "schema": "hadith-explorer-card/1", "note": CARD_NOTE, "canonical_stack": meta.get("canonical_stack"),
+        "schema": "hadith-explorer-card/2", "note": CARD_NOTE, "canonical_stack": meta.get("canonical_stack"),
         "book": u["book"], "book_name": b["name_en"] if b else u["book"], "book_name_ar": b["name_ar"] if b else "",
         "printed_number": u["num"], "position": u["pos"], "permalink": f"#/hadith/{u['book']}/@{u['pos']}",
         "score": {"fused": u["fused"], "best_single_route": u["best_single"], "chains_found": u["n_chains"],

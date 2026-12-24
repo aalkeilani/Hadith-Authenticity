@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B7 the «Companion» mark checked (2026-12-24), `automation/demos/2026-12-24-1738-B7.md`. A report only; the last new feature is R10. Each automated run adds a note under
+**Latest demo:** B8 the «Companion» badge corrected (2026-12-24), `automation/demos/2026-12-24-2032-B8.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -125,7 +125,8 @@ To check that everything works, run `./run_demo.sh --check`.
 4. **Click any narrator card.** Look at the «Network»: teachers on the right,
    students on the left, coloured by memory posterior. Then read the critics table. Each row is a
    critic, their words, and how the model read them. Compare the memory
-   posterior with the held-out Taqrib grade.
+   posterior with the held-out Taqrib grade. A blue ring marks a Companion. For a
+   narrator the engine wrongly treats as one, open `#/narrator/5837` (Nāfiʿ).
 5. **Chain low points** (was «Weakest links»). Strong narrators such as
    Qutayba ibn Saʿid top this list. The page now says why: the low point is
    the lowest cumulative point of a chain, which is the collector's shaykh by
@@ -140,6 +141,10 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B8 (2026-12-24):** the «Companion» badge follows the biographies, not the engine's mark. 237
+  narrators gain it, among them ʿUmar and Abū Hurayra; 270 now read «not a Companion». Where the
+  engine differs, the page says so. Scores are unchanged. Try `#/narrator/5837`. The hosted copy
+  does not have this yet.
 - **B7 (2026-12-24):** at least 408 of the 1,163 narrators marked as Companions are not
   Companions, and at least 237 Companions have no mark. The wrong marks raise 5,060 hadith
   scores slightly. Report: `docs/proposals/companion_flag.md`. No UI change yet; the Explorer

@@ -64,12 +64,13 @@ def main():
         sizes[f"texts_{book}.json"] = dump(f"texts_{book}.json", texts)
 
     # narrators.json: [header, death, is_sahabi, hon, hon_sd, mem, mem_sd, n_obs,
-    #                  taqrib_grade, post_key_ambiguous, n_units]
+    #                  taqrib_grade, post_key_ambiguous, n_units, companion_status?]
+    # is_sahabi is the engine's mark; companion_status (B8) is what the biographies say.
     nar, verdicts = [], []
     for r in con.execute(
             "SELECT header, death, is_sahabi, hon_mean, hon_sd, mem_mean, mem_sd, n_obs, taqrib_grade, "
-            "post_key_ambiguous, n_units, groups FROM narrators ORDER BY uid"):
-        nar.append([r[0].strip(), r[1], r[2], r[3], r[4], r[5], r[6], r[7], r[8], r[9], r[10]])
+            "post_key_ambiguous, n_units, groups, companion_status FROM narrators ORDER BY uid"):
+        nar.append([r[0].strip(), r[1], r[2], r[3], r[4], r[5], r[6], r[7], r[8], r[9], r[10]] + ([r[12]] if r[12] else []))
         verdicts.append([[g.get("critic"), g.get("phrases") or [], g.get("semantics") or [],
                           g.get("scope_kind"), g.get("scope_teacher")] for g in json.loads(r[11])])
     sizes["narrators.json"] = dump("narrators.json", nar)

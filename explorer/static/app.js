@@ -13,13 +13,36 @@ function latentBar(mean, sd) {
   return `<span class="mini" title="mean ${num(mean)} ± ${num(sd)}"><i style="width:${w}%"></i></span> ${num(mean)}<span class="muted">±${num(sd)}</span>`;
 }
 
+// B8: the Companion badge follows the biographies (B7 audit), not the engine's mark. Same code in both builds.
+// code: [badge, badge class, what to say where the engine's mark and the biographies differ]
+const COMPANION = {
+  companion: ["Companion", "", ""],
+  companion_unmarked: ["Companion", "", "The engine does not treat this narrator as a Companion; the biographies do. The stored scores follow the engine."],
+  not_companion: ["not a Companion", "warn", "The engine treats this narrator as a Companion; the biographies do not. The stored scores follow the engine."],
+  not_a_person: ["not a person", "warn", "The engine treats this row as a Companion, but it is not a person's entry. The stored scores follow the engine."],
+  disputed: ["not clearly a Companion", "", "The engine treats this narrator as a Companion; the biographies dispute it, or say only that the narrator lived in the Prophet's time. The stored scores follow the engine."],
+  disputed_unmarked: ["not clearly a Companion", "", "The engine does not treat this narrator as a Companion; the biographies dispute it, or say only that the narrator lived in the Prophet's time. The stored scores follow the engine."],
+  undecided: ["Companion: not confirmed", "warn", "The engine treats this narrator as a Companion; the check of the biographies found no clear statement. The stored scores follow the engine."],
+};
+const companionInfo = (code) => COMPANION[code] || ["", "", ""];
+const isCompanion = (code) => code === "companion" || code === "companion_unmarked";
+function companionBadge(code) {
+  const [label, cls, note] = companionInfo(code);
+  return label ? `<span class="badge ${cls}"${note ? ` title="${esc(note)}"` : ""}>${label}</span>` : "";
+}
+function companionLine(code) {
+  const note = companionInfo(code)[2];
+  return note ? `<p class="muted companion-note">${esc(note)}</p>` : "";
+}
+// end B8
+
 function narratorBadges(n) {
   let b = "";
   if (!n) return b;
-  if (n.is_sahabi) b += '<span class="badge">Companion</span>';
+  b += companionBadge(n.companion_status);
   if (n.synthesis) b += '<span class="badge warn" title="Row synthesised from Taqrib cross-references (uid > 9830), thinner evidence">synthesis row</span>';
   if (n.post_key_ambiguous) b += '<span class="badge bad" title="Posterior key entry|header[:20] collides across rows">ambiguous posterior key</span>';
-  if (n.mem_mean == null && !n.is_sahabi) b += '<span class="badge warn">unfitted</span>';
+  if (n.mem_mean == null && !isCompanion(n.companion_status)) b += '<span class="badge warn">unfitted</span>';
   return b;
 }
 
@@ -175,6 +198,7 @@ function memColour(m) {
   const [r, g, bb] = t < 0.5 ? mix(a, b, t * 2) : mix(b, c, (t - 0.5) * 2);
   return `rgb(${r},${g},${bb})`;
 }
+const RING = "#2b7de9";   // B8: a Companion in the network
 function egoSvg(center, teachers, students, href, cap = 24) {
   const pick = (xs) => xs.slice().sort((x, y) => (y.n || 0) - (x.n || 0)).slice(0, cap);
   const T = pick(teachers), S = pick(students);
@@ -184,7 +208,7 @@ function egoSvg(center, teachers, students, href, cap = 24) {
   const yAt = (i, n) => top + (rows - n) * rowH / 2 + i * rowH + rowH / 2;
   const short = (s) => esc(String(s || "").split(/[،,(]/)[0].split(" ").slice(0, 5).join(" ")).slice(0, 34);
   const edge = (x, y, p) => `<path d="M${cx},${cy} C${(cx + x) / 2},${cy} ${(cx + x) / 2},${y} ${x},${y}" fill="none" stroke="${PROV_COL[p] || "#999"}" stroke-width="1.4" opacity=".75"><title>${esc(p || "")}</title></path>`;
-  const node = (d, x, y, side) => `<a href="${href(d.uid)}"><circle cx="${x}" cy="${y}" r="6" fill="${memColour(d.mem)}" stroke="#555" stroke-width=".6"><title>${esc(d.name)} · memory ${d.mem == null ? "—" : d.mem.toFixed(2)} · ${esc(d.prov || "")}</title></circle>
+  const node = (d, x, y, side) => `<a href="${href(d.uid)}"><circle cx="${x}" cy="${y}" r="6" fill="${memColour(d.mem)}" stroke="${isCompanion(d.comp) ? RING : "#555"}" stroke-width="${isCompanion(d.comp) ? 2.5 : 0.6}"><title>${esc(d.name)}${companionInfo(d.comp)[0] ? " · " + companionInfo(d.comp)[0] : ""} · memory ${d.mem == null ? "—" : d.mem.toFixed(2)} · ${esc(d.prov || "")}</title></circle>
     <text x="${side === "T" ? x + 10 : x - 10}" y="${y + 4}" font-size="12" text-anchor="${side === "T" ? "end" : "start"}" direction="rtl" class="ar" fill="currentColor">${short(d.name)}</text></a>`;
   const parts = [];
   T.forEach((d, i) => parts.push(edge(xT, yAt(i, T.length), d.prov)));
@@ -196,9 +220,9 @@ function egoSvg(center, teachers, students, href, cap = 24) {
     <text x="${xT}" y="16" font-size="12" fill="currentColor" opacity=".7">teachers (${teachers.length}${teachers.length > T.length ? `, ${T.length} most-used shown` : ""})</text>
     <text x="${xS}" y="16" font-size="12" text-anchor="end" fill="currentColor" opacity=".7">students (${students.length}${students.length > S.length ? `, ${S.length} most-used shown` : ""})</text>
     ${parts.join("")}
-    <circle cx="${cx}" cy="${cy}" r="11" fill="${memColour(center.mem)}" stroke="#222" stroke-width="1.2"><title>${esc(center.name)}</title></circle>
+    <circle cx="${cx}" cy="${cy}" r="11" fill="${memColour(center.mem)}" stroke="${isCompanion(center.comp) ? RING : "#222"}" stroke-width="${isCompanion(center.comp) ? 3 : 1.2}"><title>${esc(center.name)}${companionInfo(center.comp)[0] ? " · " + companionInfo(center.comp)[0] : ""}</title></circle>
     <text x="${cx}" y="${cy - 16}" font-size="13" font-weight="700" text-anchor="middle" direction="rtl" class="ar" fill="currentColor">${short(center.name)}</text></svg>
-    <div class="muted" style="font-size:.8rem">Node colour: memory posterior (red weak → green strong; grey = no posterior). Edge colour: graph provenance — ${legend}. Most-used = appears in most chains.</div></div>`;
+    <div class="muted" style="font-size:.8rem">Node colour: memory posterior (red weak → green strong; grey = no posterior). Edge colour: graph provenance — ${legend}. Most-used = appears in most chains. <span>Blue ring: Companion.</span></div></div>`;
 }
 
 // A5: calibration & benchmark view (display only; the Taqrib grade is held out)
@@ -246,9 +270,10 @@ function cardMarkdown(c) {
     L.push(`## Chain ${i + 1} (collector's shaykh first)`, "");
     ch.forEach((n, j) => {
       if (!n) { L.push(`${j + 1}. *(unbound link: name not resolved to a narrator)*`); return; }
-      const tags = [n.companion ? "Companion" : "", n.synthesis_row ? "synthesis row" : "", n.memory[0] == null && !n.companion ? "unfitted" : ""].filter(Boolean).join(", ");
+      const tags = [companionInfo(n.companion_status)[0], n.synthesis_row ? "synthesis row" : "", n.memory[0] == null && !n.companion ? "unfitted" : ""].filter(Boolean).join(", ");
       L.push(`${j + 1}. **${n.name}** (uid ${n.uid}${n.death_ah ? `, d. ${n.death_ah} AH` : ""}${tags ? `; ${tags}` : ""})`);
       L.push(`   - memory ${f(n.memory[0])} ± ${f(n.memory[1])}, honesty ${f(n.honesty[0])} ± ${f(n.honesty[1])}, ${n.critic_observations} critic observation(s)`);
+      if (companionInfo(n.companion_status)[2]) L.push(`   - ${companionInfo(n.companion_status)[2]}`);
       (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}`));
       if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
     });
@@ -384,7 +409,7 @@ async function viewNarrator(uid) {
   const people = (xs) => xs.length ? xs.map((p) => `<a class="ar" href="#/narrator/${p.uid}">${esc(p.name)}</a>`).join(" · ") : '<span class="muted">none in graph</span>';
   $app.innerHTML = `<h2 class="ar" dir="rtl">${esc(n.name)}</h2>
     <div class="muted ar" dir="rtl">${esc(n.header)}</div>
-    <div>${narratorBadges(n)}</div>
+    <div>${narratorBadges(n)}</div>${companionLine(n.companion_status)}
     <div class="grid" style="margin-top:1rem">
       <div class="card"><div class="muted">Memory (ḍabṭ) posterior</div><div>${latentBar(n.mem_mean, n.mem_sd)}</div></div>
       <div class="card"><div class="muted">Honesty (ʿadāla) posterior</div><div>${latentBar(n.hon_mean, n.hon_sd)}</div></div>
@@ -395,9 +420,9 @@ async function viewNarrator(uid) {
     </div>
     <h3>What the critics said (verdict groups the model was fitted on)</h3>
     ${verdicts ? `<table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${verdicts}</table>` : '<p class="muted">No extracted verdicts — this narrator\'s score rests on priors, which is why the uncertainty is wide.</p>'}
-    <h3>Network</h3>${egoSvg({ name: n.name, mem: n.mem_mean },
-      n.teachers.map((t) => ({ uid: t.uid, name: t.name, mem: t.mem_mean, prov: t.prov, n: t.n_units })),
-      n.students.map((t) => ({ uid: t.uid, name: t.name, mem: t.mem_mean, prov: t.prov, n: t.n_units })),
+    <h3>Network</h3>${egoSvg({ name: n.name, mem: n.mem_mean, comp: n.companion_status },
+      n.teachers.map((t) => ({ uid: t.uid, comp: t.companion_status, name: t.name, mem: t.mem_mean, prov: t.prov, n: t.n_units })),
+      n.students.map((t) => ({ uid: t.uid, comp: t.companion_status, name: t.name, mem: t.mem_mean, prov: t.prov, n: t.n_units })),
       (u) => `#/narrator/${u}`)}
     <div class="two"><div><h3>Teachers (${n.teachers.length})</h3><div dir="rtl">${people(n.teachers)}</div></div>
     <div><h3>Students (${n.students.length})</h3><div dir="rtl">${people(n.students)}</div></div></div>
@@ -447,6 +472,7 @@ function viewAbout() {
   <li><b>Chain low point</b>: the narrator with the lowest cumulative reliability in the chain. It is the collector's shaykh by construction, so it does not single him out as weak. The <b>costliest hop</b> in the «Links» table is the single step that lowers the score most.</li>
   <li><b>Memory / honesty</b> — the two latent traits fitted from the critics' words (graded-response model). Values are on the model's latent scale; ± is the posterior standard deviation.</li>
   <li><b>Synthesis row</b> — a narrator reconstructed from Taqrib cross-references rather than a full Tahdhib biography; evidence is thinner.</li>
+  <li><b>Companion</b> — the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 408 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.</li>
   <li><b>Taqrib grade</b> — shown for comparison only. It was held out and never used to fit the model, so it serves as an independent check.</li>
   <li><b>No ṣaḥīḥ/ḍaʿīf labels</b> — by design (round 112). Scores are evidence-weighted estimates, not rulings.</li></ul></div>`;
 }
@@ -492,7 +518,15 @@ const AR_UI = {
   "weakest link": "أضعف حلقة", "chain low point": "أدنى نقطة تراكمية", "Chain low points": "أدنى النقاط التراكمية", "chain low points": "أدنى النقاط التراكمية",
   "Chain low point:": "أدنى نقطة تراكمية:", "Chain low point in": "أدنى نقطة تراكمية في", "Units where he is the low point": "وحدات هو أدنى نقطة فيها",
   "(lowest cumulative reliability; the collector's shaykh by construction, not a judgement on him)": "(أدنى موثوقية تراكمية؛ وهو شيخ المصنِّف بحكم طريقة الحساب، وليس حكمًا عليه)", "memory": "الضبط", "honesty": "العدالة", "no posterior": "لا تقدير", "unfitted": "غير مقدَّر",
-  "Companion": "صحابي", "synthesis row": "صف مركّب", "ambiguous posterior key": "مفتاح تقدير ملتبس", "held out": "محجوب عن التدريب",
+  "Companion": "صحابي", "not a Companion": "ليس صحابيًّا", "not a person": "ليس ترجمة راوٍ", "not clearly a Companion": "صحبته غير ثابتة", "Companion: not confirmed": "لم تتأكد صحبته",
+  "Blue ring: Companion.": "الحلقة الزرقاء: صحابي.",
+  "The engine does not treat this narrator as a Companion; the biographies do. The stored scores follow the engine.": "لا يعدّ المحرّك هذا الراوي صحابيًّا، وكتب التراجم تعدّه منهم. والدرجات المخزّنة مبنية على ما في المحرّك.",
+  "The engine treats this narrator as a Companion; the biographies do not. The stored scores follow the engine.": "يعدّ المحرّك هذا الراوي صحابيًّا، وكتب التراجم لا تعدّه منهم. والدرجات المخزّنة مبنية على ما في المحرّك.",
+  "The engine treats this row as a Companion, but it is not a person's entry. The stored scores follow the engine.": "يعدّ المحرّك هذا الصف صحابيًّا، وهو ليس ترجمة لراوٍ. والدرجات المخزّنة مبنية على ما في المحرّك.",
+  "The engine treats this narrator as a Companion; the biographies dispute it, or say only that the narrator lived in the Prophet's time. The stored scores follow the engine.": "يعدّ المحرّك هذا الراوي صحابيًّا، وكتب التراجم تختلف في صحبته، أو تذكر فقط أنه أدرك زمن النبي ﷺ. والدرجات المخزّنة مبنية على ما في المحرّك.",
+  "The engine does not treat this narrator as a Companion; the biographies dispute it, or say only that the narrator lived in the Prophet's time. The stored scores follow the engine.": "لا يعدّ المحرّك هذا الراوي صحابيًّا، وكتب التراجم تختلف في صحبته، أو تذكر فقط أنه أدرك زمن النبي ﷺ. والدرجات المخزّنة مبنية على ما في المحرّك.",
+  "The engine treats this narrator as a Companion; the check of the biographies found no clear statement. The stored scores follow the engine.": "يعدّ المحرّك هذا الراوي صحابيًّا، ولم يجد الفحص في كتب التراجم نصًّا صريحًا على ذلك. والدرجات المخزّنة مبنية على ما في المحرّك.",
+  "synthesis row": "صف مركّب", "ambiguous posterior key": "مفتاح تقدير ملتبس", "held out": "محجوب عن التدريب",
   "unbound link — name not resolved to a narrator": "حلقة غير مربوطة: لم يُعرَّف الاسم براوٍ", "unbound link: name not resolved to a narrator": "حلقة غير مربوطة: لم يُعرَّف الاسم براوٍ",
   "No chain bound.": "لا سند مربوط.", "Two readings of this isnad.": "قراءتان لهذا الإسناد.", "chain check": "فحص السند", "unresolved": "غير محلول",
   "Every name the text gives is in the canonical chain.": "كل اسم في النص موجود في السند المعتمد.",
