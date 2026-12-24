@@ -98,7 +98,7 @@ continuity before/after, 5 examples read by eye, changed units as
 - [x] C1 GitHub Actions workflow running the tests on the claude branch (sparse checkout of data/canonical + data/units only). — done 2026-12-23, `.github/workflows/tests.yml`, demo `automation/demos/2026-12-23-1200-C1.md`
 - [x] C2 Canonical invariant tests: counts in README/BENCHMARKS (11,047 rows, 88,405 edges, 60,842 units, per-book medians) re-measured from data/canonical; any doc/artifact mismatch reported, not "fixed". — done 2026-12-23, `docs/proposals/canonical_invariants.md`, `tests/test_canonical_invariants.py`, demo `automation/demos/2026-12-23-1500-C2.md`
 - [x] C3 Provenance map: static scan of engine/ for which script writes which data/canonical file and reads which inputs; docs/PROVENANCE.md. — done 2026-12-24: 13 of 14 canonical files and all 15 unit files have a writer (`pass2_delta_pair_rank5b.jsonl` has none; traced to rank5 + rank7). Scripts replayed on copies: stored Six Books scores are `fusion_v49e10.py` (900/900 sampled), not e11 (406/900), which writes the same file name; cluster list depends on set order (3,664–3,695 over 8 runs); refit gives other memory values. docs/PROVENANCE.md, tools/audits/provenance_{map,replay,sample,seeds}.py
-- [ ] C4 Read-only re-measurement of Spearman vs held-out Taqrib from the ent19 posteriors (frozen cohort definition from results/frozen_cohort_keys.json); compare to the 0.708 headline. — open
+- [ ] C4 Read-only re-measurement of Spearman vs held-out Taqrib from the ent19 posteriors (frozen cohort definition from results/frozen_cohort_keys.json); compare to the 0.708 headline. — in-progress 2026-12-24 14:28 UTC
 
 ## Track D — Phase-4 drafts (Pax gate; dev goldens only)
 
