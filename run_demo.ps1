@@ -33,7 +33,7 @@ if (-not $py) {
 Write-Host ("Python: " + (& $py -c "import sys; print(sys.version.split()[0])") + " ($py)")
 
 # 2. The folders the demo reads. In a sparse checkout, add any that are missing.
-$need = @("explorer", "tests", "data/canonical", "data/units", "docs/proposals/bukhari")
+$need = @("explorer", "tests", "data/canonical", "data/units", "docs/proposals/bukhari", "docs/proposals/muslim", "docs/proposals/abudawud", "docs/proposals/tirmidhi", "docs/proposals/nasai", "docs/proposals/ibnmajah")
 $missing = @($need | Where-Object { -not (Test-Path $_) })
 if ($missing.Count -gt 0) {
     $sparse = (& git config --get core.sparseCheckout 2>$null)
@@ -55,7 +55,8 @@ $db = "explorer/explorer.db"
 $build = $Rebuild -or -not (Test-Path $db)
 if (-not $build) {
     $dbTime = (Get-Item $db).LastWriteTimeUtc
-    foreach ($f in @("explorer/build_index.py", "explorer/calibration.py", "data/canonical/six_books_fused_v61.json", "docs/proposals/bukhari/bukhari_v2_chains.json")) {
+    $recut = @(Get-ChildItem "docs/proposals/*/*_recut_units.jsonl" -ErrorAction SilentlyContinue | ForEach-Object { $_.FullName })
+    foreach ($f in @("explorer/build_index.py", "explorer/calibration.py", "explorer/recut_panel.py", "data/canonical/six_books_fused_v61.json", "docs/proposals/bukhari/bukhari_v2_chains.json") + $recut) {
         if ((Test-Path $f) -and ((Get-Item $f).LastWriteTimeUtc -gt $dbTime)) { $build = $true; Write-Host "Index is older than $f"; break }
     }
 }

@@ -92,6 +92,17 @@ def main():
     if cand:
         sizes["cand_bukhari.json"] = dump("cand_bukhari.json", cand)
 
+    # recut_<book>.json (R7): {pos: [kinds, segments, [names before, after] or null]}
+    # Corrected texts (proposals R2-R6, not canonical); loaded on demand.
+    try:
+        recut = {}
+        for book, pos, k, s, c in con.execute("SELECT book, pos, kinds, segs, names FROM recut ORDER BY book, pos"):
+            recut.setdefault(book, {})[pos] = [json.loads(k), json.loads(s), json.loads(c)]
+        for book, d in recut.items():
+            sizes[f"recut_{book}.json"] = dump(f"recut_{book}.json", d)
+    except sqlite3.OperationalError:
+        pass
+
     # hops_l3.json: Layer-3 parameters for the hops that occur in some chain
     # (canonical or candidate), flat [student, teacher, p_link*1e4, fidelity*1e4, honesty*1e4, ...]
     try:

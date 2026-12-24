@@ -46,6 +46,22 @@ function chainHtml(chain, bottleneck, raw) {
   return `<div class="chain">${parts.join('<span class="arrow">←</span>')}</div>`;
 }
 
+// R7: the corrected («re-cut») text beside the text as the engine cut it. Same code in both builds.
+const RECUT_KIND = { pages_restored: "missing pages restored", foreign_pages_removed: "pages of other hadiths removed", introduction_removed: "introduction pages removed",
+  headings_removed: "chapter heading removed", other_hadiths_removed: "other hadiths removed", foreign_continuation_removed: "another hadith's continuation removed", continuation_restored: "its own continuation restored" };
+function recutHtml(r, book) {
+  if (!r) return "";
+  const cut = r.segs.map(([op, t, n]) => (op === "=" ? esc(t) : op === "-" ? `<del>${esc(t)}${n > t.split(" ").length ? " …" : ""}</del> <span class="badge" dir="auto">${n} word(s)</span>` : "")).join(" ");
+  const fixed = r.segs.map(([op, t]) => (op === "=" ? esc(t) : op === "+" ? `<ins>${esc(t)}</ins>` : "")).join(" ");
+  const names = (cs) => (cs && cs.length ? cs.map((c) => `<div class="ar" dir="rtl">${c.map(esc).join(" ← ")}</div>`).join("") : '<div class="muted">The engine\'s extractor finds no chain here.</div>');
+  return `<h3>Corrected text (proposal)</h3>
+  <div class="card recut"><b>This hadith's text was cut wrongly.</b> <span>${r.kinds.map((k) => `<span class="badge warn">${esc(RECUT_KIND[k] || k)}</span>`).join(" ")}</span>
+    <p class="muted"><span>${book === "muslim" ? "The engine misses where some hadiths and chapter headings begin, so their text was added to the hadith before them." : "The source file has its pages out of order, so some hadiths lost text or took in text that is not theirs."}</span> <span>The corrected text is a proposal for Pax to adopt or reject; it is not canonical, and the score on this page does not use it.</span></p>
+    ${book === "muslim" ? '<p><span class="badge bad">known defect</span> <span>In Sahih Muslim the Text box above often shows a different hadith that has the same printed number. Both columns here belong to this hadith.</span></p>' : ""}
+    <div class="two"><div><h4>As the engine cut it</h4><div class="text" dir="rtl">${cut}</div>${r.segs.some((s) => s[0] === "-") ? '<p class="muted">Struck out: does not belong here. Only its opening words are shown.</p>' : ""}</div>
+    <div><h4>Corrected text</h4><div class="text" dir="rtl">${fixed}</div>${r.segs.some((s) => s[0] === "+") ? '<p class="muted">Underlined: text that was missing.</p>' : ""}</div></div>
+    ${r.names ? `<details><summary>Names the engine reads in the chain change</summary><div class="two"><div><h4>Before</h4>${names(r.names[0])}</div><div><h4>After</h4>${names(r.names[1])}</div></div><p class="muted">Names as extracted, collector's shaykh first. They are not matched to narrators or scored.</p></details>` : ""}</div>`;
+}
 // Track K: canonical chain beside the candidate chain (proposal, not canonical)
 const KIN_LABEL = { "KIN:father": "أبيه (his father)", "KIN:mother": "أمه (his mother)", "KIN:grandfather": "جده (his grandfather)",
   "KIN:uncle": "عمه (his uncle)", "KIN:brother": "أخيه (his brother)", "KIN:aunt": "خالته (his aunt)" };
@@ -293,6 +309,7 @@ async function viewHadith(book, n) {
       </ul></div>
       <div><h3>Text ${u.section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(u.section)}</span>` : ""}</h3>
       <div class="text ar" dir="rtl">${esc(u.body || "(text not available for this unit)")}</div></div></div>
+      ${recutHtml(u.recut, book)}
       ${clusterHtml(u.cluster, (b, p) => `#/hadith/${b}/@${p}`)}
       <h3>Isnad</h3>${u.candidate ? compareHtml(u) : (chains || '<p class="muted">No chain bound.</p>')}`;
   }
@@ -472,8 +489,32 @@ const AR_UI = {
   "Left: the canonical chain (v61). Right: the candidate chain from Track K (a proposal for Pax to adopt or reject; not canonical). Under each card is the name as the extractor read it in the text.": "على اليمين: السند المعتمد (v61). على اليسار: السند المقترح من المسار K (اقتراح لم يُعتمد بعد). تحت كل بطاقة الاسم كما قرأه المستخرِج في النص.",
   "Clusters group units whose matn and Companion match (stem6). Shared narrators are counted once, so a common link caps the cluster score.": "تجمع المجموعات الوحدات المتفقة في المتن والصحابي (stem6). الرواة المشتركون يُحسبون مرة واحدة، فالمدار المشترك يحدّ درجة المجموعة.",
   "The candidate could not bind:": "لم يستطع السند المقترح ربط:", "Balagha (no connected chain stated).": "بلاغ (لا سند متصل مذكور).", "Balagha: no connected chain stated.": "بلاغ (لا سند متصل مذكور).",
+  "Corrected text (proposal)": "النص المصحَّح (اقتراح)",
+  "This hadith's text was cut wrongly.": "نص هذا الحديث قُطع خطأً.",
+  "missing pages restored": "أعيدت صفحات ناقصة",
+  "pages of other hadiths removed": "حُذفت صفحات من أحاديث أخرى",
+  "introduction pages removed": "حُذفت صفحات من المقدمة",
+  "chapter heading removed": "حُذف عنوان باب",
+  "other hadiths removed": "حُذفت أحاديث أخرى",
+  "another hadith's continuation removed": "حُذفت تتمة حديث آخر",
+  "its own continuation restored": "أعيدت تتمته",
+  "The source file has its pages out of order, so some hadiths lost text or took in text that is not theirs.": "صفحات الملف المصدر غير مرتبة، ففقدت بعض الأحاديث جزءًا من نصها أو دخل فيها ما ليس منها.",
+  "The engine misses where some hadiths and chapter headings begin, so their text was added to the hadith before them.": "لا يتعرّف المحرّك على بداية بعض الأحاديث وعناوين الأبواب، فأُلحق نصها بالحديث الذي قبلها.",
+  "The corrected text is a proposal for Pax to adopt or reject; it is not canonical, and the score on this page does not use it.": "النص المصحَّح اقتراح لم يُعتمد بعد، والدرجة في هذه الصفحة لا تستعمله.",
+  "known defect": "خلل معروف",
+  "In Sahih Muslim the Text box above often shows a different hadith that has the same printed number. Both columns here belong to this hadith.": "في صحيح مسلم كثيرًا ما يعرض مربع النص أعلاه حديثًا آخر له الرقم المطبوع نفسه. أما العمودان هنا فلهذا الحديث.",
+  "As the engine cut it": "كما قطعه المحرّك",
+  "Corrected text": "النص المصحَّح",
+  "Struck out: does not belong here. Only its opening words are shown.": "المشطوب ليس من هذا الحديث، ولا يظهر منه إلا أوله.",
+  "Underlined: text that was missing.": "ما تحته خط كان ناقصًا.",
+  "Names the engine reads in the chain change": "تتغير الأسماء التي يقرؤها المحرّك في السند",
+  "Before": "قبل",
+  "After": "بعد",
+  "Names as extracted, collector's shaykh first. They are not matched to narrators or scored.": "الأسماء كما استُخرجت، بدءًا بشيخ المصنِّف. لم تُربط برواة ولم تُحسب لها درجة.",
+  "The engine's extractor finds no chain here.": "لا يجد المستخرِج سندًا هنا.",
 };
 const AR_RX = [
+  [/^(\d+) word\(s\)$/, "$1 كلمة"],
   [/^Chain score: (.+)$/, "درجة السند: $1"],
   [/^\(higher than ([\d.]+)% of this book\)$/, "(أعلى من $1٪ من هذا الكتاب)"],
   [/^(\d+) chain\(s\) found, (\d+) used in the fusion\.?$/, "وُجد $1 طريق، واستُعمل $2 في الدمج."],

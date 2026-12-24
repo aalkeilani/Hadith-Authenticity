@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R6 done. Next: R7, R8,
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R7 done. Next: R8,
   then C3, C4, D1, D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
@@ -34,7 +34,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (27 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (30 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -43,7 +43,9 @@ source of truth. This file holds what they do not say.
   `python3 explorer/export_static.py`, then update it with the
   claude-artifacts tools (`guide` topic pages, `list_files`, `get_artifact`
   for the base version, `publish_files` with only the changed files). Data
-  total is 60.78 MB; the limit is 64 MiB.
+  total is 65.06 MB; the limit is 64 MiB (67.1 MB), so about 2 MB is left.
+  `narrators.json`, `meta.json` and `index.html` differ slightly between the
+  hosted copy and an export made here; R7 did not overwrite them.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Commit messages carry no model name.

@@ -118,11 +118,21 @@ def api_unit(q):
     u["cluster"] = cluster_for(u["id"])
     u["bottleneck_narrator"] = narrator_brief(u["bottleneck"])
     u["candidate"] = candidate_for(book, u["num_ascii"], u["pos"])
+    u["recut"] = recut_for(book, u["pos"])
     if u["fused"] is not None:
         below = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused < ?", (book, u["fused"])).fetchone()[0]
         total = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused IS NOT NULL", (book,)).fetchone()[0]
         u["book_percentile"] = round(100 * below / max(total, 1), 1)
     return u
+
+
+def recut_for(book, pos):
+    """R7: the corrected text (proposal, not canonical), or None if unchanged."""
+    try:
+        r = db().execute("SELECT kinds, segs, names FROM recut WHERE book=? AND pos=?", (book, pos)).fetchone()
+    except sqlite3.OperationalError:   # index built before R7
+        return None
+    return {"kinds": json.loads(r[0]), "segs": json.loads(r[1]), "names": json.loads(r[2])} if r else None
 
 
 def cluster_for(unit_id):

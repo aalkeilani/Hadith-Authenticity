@@ -113,6 +113,13 @@ class ExplorerTests(unittest.TestCase):
                 self.assertEqual(len(b2["candidate"]["chains"][0]), len(b2["candidate"]["names"][0]))
                 self.assertIn("missing_canon", b2["candidate"]["chain_check"])
                 self.assertIsNone(get("/api/unit?book=muslim&num=2")["candidate"])
+            # R7 corrected text: matched by position, absent where nothing changed
+            if (ROOT / "docs/proposals/ibnmajah/ibnmajah_recut_units.jsonl").exists():
+                r = get("/api/unit?book=ibnmajah&pos=3054")["recut"]
+                self.assertEqual(r["kinds"], ["pages_restored"])
+                self.assertTrue(any(s[0] == "+" and "لنزعت معكم" in s[1] for s in r["segs"]))
+                self.assertIsNone(get("/api/unit?book=ibnmajah&pos=0")["recut"])
+                self.assertIsNone(get("/api/unit?book=bukhari&pos=0")["recut"])
         finally:
             srv.shutdown()
             srv.server_close()
@@ -137,6 +144,41 @@ class TestArabicUi(unittest.TestCase):
             a, b = js.index("const AR_UI = {"), js.index("let UI_LANG")
             tables.append(js[a:b])
         self.assertEqual(tables[0], tables[1])
+
+
+class TestRecutPanel(unittest.TestCase):
+    def test_segments(self):
+        import recut_panel as R
+        old = "ا ب ج د ه و " + "ز " * 30 + "ح ط ي ك ل م"
+        new = "ا ب ج د ه و ح ط ي ك ل م ن س"
+        segs = R.segments(old, new)
+        self.assertEqual([s[0] for s in segs], ["=", "-", "=", "+"])
+        self.assertEqual(segs[1][2], 30)
+        self.assertEqual(len(segs[1][1].split()), R.OPENING)
+        self.assertEqual(R.corrected(segs), new)
+
+    def test_corrected_text_is_whole(self):
+        # every shown text, put together again, is exactly the proposal's text
+        import recut_panel as R
+        for book in R.BOOKS:
+            f = ROOT / "docs/proposals" / book / f"{book}_recut_units.jsonl"
+            if not f.exists():
+                continue
+            want = {}
+            with f.open(encoding="utf-8") as fh:
+                for r in map(json.loads, fh):
+                    if r["canonical_pos"] is not None and r["change"]:
+                        want[r["canonical_pos"]] = " ".join(r["body_new"].split())
+            got = {pos: R.corrected(segs) for pos, _, segs, _ in R.rows(book)}
+            self.assertEqual(got, want)
+
+    def test_same_panel_in_both_builds(self):
+        parts = []
+        for build in ("static", "web"):
+            js = (ROOT / "explorer" / build / "app.js").read_text(encoding="utf-8")
+            a = js.index("const RECUT_KIND = {")
+            parts.append(js[a:js.index("\n}\n", a)])
+        self.assertEqual(parts[0], parts[1])
 
 
 class TestBottleneckLabel(unittest.TestCase):

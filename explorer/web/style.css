@@ -89,3 +89,6 @@ html[dir=rtl] body { font-family: "Amiri", "Noto Naskh Arabic", "Segoe UI", Taho
 html[dir=rtl] .node .meta { direction: rtl; text-align: right; }
 html[dir=rtl] th, html[dir=rtl] td { text-align: right; }
 .hops tr.costly td:first-child { border-inline-start: 3px solid var(--low, #b4532a); }
+.recut { margin: .6rem 0; } .recut .text { background: var(--bg); overflow-wrap: anywhere; }
+.recut del { color: var(--low); text-decoration: line-through; } .recut ins { background: var(--band); text-decoration: underline; text-underline-offset: .3em; }
+.recut details { margin-top: .6rem; } .recut summary { cursor: pointer; }

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R6 Muslim re-cut by record (2026-12-23), `automation/demos/2026-12-23-2337-R6.md`. Each automated run adds a note under
+**Latest demo:** R7 corrected texts in the Explorer (2026-12-24), `automation/demos/2026-12-24-0229-R7.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -116,6 +116,9 @@ To check that everything works, run `./run_demo.sh --check`.
    2, because Muslim's numbering restarts per chapter. Use the position
    links to step through them. This ambiguity was found while building the
    demo (findings F-1 to F-3).
+   *Corrected text:* open position 60 (`#/hadith/muslim/@59`). The panel strikes
+   out a passage of Muslim's introduction that was glued to the hadith. The Text
+   box above it can still show another hadith with the same number (R8).
 4. **Click any narrator card.** Look at the «Network»: teachers on the right,
    students on the left, coloured by memory posterior. Then read the critics table. Each row is a
    critic, their words, and how the model read them. Compare the memory
@@ -134,6 +137,10 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R7 (2026-12-24):** 4,122 hadith pages in Muslim and the four Sunan books now
+  show a «Corrected text (proposal)» panel: the text as the engine cut it beside
+  the corrected one, with foreign text struck out and missing text underlined.
+  Try `#/hadith/abudawud/@1870`, Jābir's account of the Ḥajj.
 - **R6 (2026-12-23):** all 5,752 Muslim units have a clean candidate text; 2,098
   differ from what the engine read, because other hadiths or chapter headings
   were attached. 1,646 hadith records the engine never cut are listed
