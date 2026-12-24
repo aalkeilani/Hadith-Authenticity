@@ -1,0 +1,4 @@
+GATE: pass 47/50 | fail 3 | unlocated 0
+ FAIL (23, 'ibn_khuzayma', 4538, 'mention:', 'جده', 'got:', None, 'gold:', 4153, 'was:', None)
+ FAIL (30, 'ibn_hibban', 5220, 'mention:', 'أبيه', 'got:', None, 'gold:', 5914, 'was:', None)
+ FAIL (47, 'muwatta', 1469, 'mention:', 'طريف', 'got:', 2599, 'gold:', None, 'was:', 4584)

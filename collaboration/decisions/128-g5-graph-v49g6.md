@@ -287,3 +287,139 @@ The comparison is e16-on-g4 against e16-on-g6, so the graph's effect is read alo
   renamed rank10 / ent23. Accept, or build new script versions?
 - **Q5.** Backlog: the stub-row redirect, the bare-nisba fame rule, and Abū al-Aḥwaṣ's era gap
   (section E). Agree?
+
+## H. Round 131: the review-130 fixes, the final graph and its refit
+
+Sections B–D and F above describe the first g6 (75,831 edges, `36D2FB3260ACBE4E`). This section replaces
+their figures. The default rules are now `T,C,J,E,L,K,A,M,S,F,V,H,B,Q`; W, Z, P and X are off.
+
+### H1. Rules since review 130
+
+| rule | state | what |
+|---|---|---|
+| S | on | findings 2a, 2b, 2c as ruled |
+| W | **off** | findings 3a, 3b built as ruled; the fresh sample then failed (H2) |
+| F | on | finding 4: a kin item takes a row only when the tied rows resolve (a «والد» header, or name twins). It keeps its own twin test with W off |
+| V | on | name order: «X بن Y» never names a row that reads «Y بن X»; «ابو X» never names «X بن ابي X» |
+| H | on | women's entries («روت عن», «روت عنه»), relational labels in their lists, and list markers |
+| B | on | a numberless head with real sigla ends the span before it |
+| Q | on | an item holding a sentence word is no item |
+| P | off | a period ends an item. Its adds drew 7/20, then 14/20 |
+| X | off | core cut at the first list marker. H with X drew 13/20 |
+
+### H2. Spot checks (20 edges each, read by Claude against the raw items)
+
+| rule | build | result |
+|---|---|---|
+| S, Tier B adds | final (seed 15001) | 20/20 |
+| S, Tier B adds | the same rules plus W (seed 14001) | 19/20 |
+| H, adds | the final rules plus W, before Q (seed 13702) | 19/20 |
+| Q, removals | seed 13902 | 20/20 were wrong edges |
+| **W, adds** | the final rules plus W (seed 14102) | **16–17/20: fails the ≥90% condition** |
+
+W's three faults are 5267 ← «ابراهيم بن عبد الرحمن الكوفي» (194), 4558 → «عبد الله بن حباب» (2951) and
+8792 → «محمد بن صالح المدني» (4952; the student is in 4955's own list). «محمد بن هارون» (5241 → 5075)
+could not be settled. Earlier builds had drawn 18/20 and 20/20 for W. It was not redrawn or retuned
+after failing. W added 236 edges, none reciprocal, and 0.0005 of e16 coverage.
+
+### H3. Graph measures
+
+| measure | g4 | g6 final |
+|---|---|---|
+| edges | 69,030 | 71,910 (+13,299 −10,419) |
+| reciprocal | 17,261 | 27,142 |
+| kin | 3,766 | 1,442 |
+| era-plausible dated edges | 0.9973 | 0.9972 |
+| e16 hop coverage | 0.6795 | 0.7385 |
+| e16 pairs with ≥5 hops covered | 6,412 / 9,559 | 6,891 / 9,559 |
+| v60 hop coverage | 0.4536 | 0.4713 |
+| kin list: right / wrong present | 12/14, 5/10 | 13/14, 3/10 |
+
+Seeds 0 and 1 are identical, and `G12_RULES=none` is still g4 (`A8724B61F814CB1A`). `loo_v.txt` leaves
+out each of the 15 rules on the build that still had W; only S was left out again on the final build
+(`loo_x.txt`). K, A, C, F, B and Q each lower e16 coverage slightly (at most 0.0023).
+
+Removed edges that the e16 chains use, under the strict classes of review 130 finding 1: 1,051 edges,
+6,504 hops.
+
+| class | edges | hops |
+|---|---|---|
+| layth | 42 | 706 |
+| synth_twin | 33 | 135 |
+| base_3w | 3 | 14 |
+| alias_2name | 489 | 3,752 |
+| diff_or_lost | 484 | 1,897 |
+
+**Some diff_or_lost edges are true pairs.** Of 14 of the larger ones traced, these have no edge in g6
+between the men's rows: Dāwūd b. Abī Hind → ʿIkrima, Abū Bakr b. ʿAyyāsh → Abū Isḥāq, Isḥāq b. Rāhawayh →
+Ibn Idrīs, ʿĀṣim al-Aḥwal → Abū al-Mutawakkil, Abū al-Mutawakkil → Abū Saʿīd, Muḥammad b. Rāshid →
+Sulaymān b. Mūsā. In five of the six, g4 had the pair only on a duplicate row or a namesake. In all six
+the main row's list names the other man, so they are recoverable. The class was not sampled as a whole.
+
+### H4. The refit: e16 on g4 against e16 on g6
+
+`fit_pass2_rank9.py`, `layer3_build_ent22.py` and `fusion_v49e16.py` ran unchanged. Pass-2's output is
+byte-identical to rank9 (`727817B562CD8FFE`): it does not depend on the graph.
+
+| gate | g4 | g6 |
+|---|---|---|
+| Dāraquṭnī, local split / frozen / + mursal (floor 74) | 77 / 77 / 78 of 92 | 78 / 77 / 78 of 92 |
+| ʿIlal cases fully bound; hops attested | 169; 481/773 | 167; 528/770 |
+| **ʿIlal Mode A, frozen: Top-1 / Top-2** | 41 / 73 of 103 | **38 / 72 of 102** |
+| ʿIlal Mode A, grid best: Top-1 / Top-2 | 43 / 77 of 103 | 42 / 74 of 102 |
+| ʿIlal Mode B | 48/88 | 50/88 |
+| binder golden (dev) | 47/50 | 47/50 (37 fixed, **30 broken**) |
+| A2 dev: exact; decided | 50/60; 46/47 | 50/60; 46/47 |
+| Item D gate_bad | 0 | 0 |
+| Item G: Tirmidhī AUC, S_50 AUC; median width | 0.693, 0.692; 0.106 | 0.702, 0.701; 0.110 |
+| clusters; fused | 5,084; 4,276 | 5,115; 4,291 |
+| cluster gain: mean, median, negative | 0.1017, 0.0778, 3 | 0.1007, 0.0760, 2 |
+| six-book units scored | 26,054 | 26,001 |
+| **six-book chains with no bound terminal** | 2,909 | **3,046** |
+
+Regression cases: Sufyān b. Ḥusayn → al-Zuhrī Δ −0.622. Pass-2 is unchanged, so the Qatāda neighbourhood
+is too, and there is no Maʿmar → al-Zuhrī record.
+
+7,330 six-book units changed a chain. Median score changes per book are +0.005 to +0.014.
+
+**Regressions**
+- **Abū Bakra 5914.** 38 chains «عبد الرحمن بن ابي بكره عن ابيه» lose the Companion (binder golden
+  case 30). His row 3260 never had a father edge. g4 bound «ابنه عبد الرحمن ابن ابي بكره» to the synthesis
+  row 10387, and the binder borrowed it. F now leaves the item open: 3260, 10387 and 11037 share the name,
+  and a two-unit name has no twin key. Not patched, by Q4's condition (measure g6 alone first).
+- **5001.** 188 first chains lose 5001 as terminal and get none. Not traced.
+- **Mode A.** Top-1 lost: 579, 600, 869, 1120, 2009, and 919 by leaving scoring. Gained: 354, 386, 1801.
+  In 579 and 600 «يحيى» between al-Awzāʿī and Abū Salama is bound to Yaḥyā b. Saʿīd on both graphs;
+  Ibn Abī Kathīr is expected, so those two hits rested on a wrong binding.
+
+**Improvements among the terminal rebinds:** 7264 al-Ḥadhdhāʾ → Abū Mūsā (126), 840 → Jābir b. ʿAbd Allāh
+(55), None → Burayda (50), 7215 → Abū Masʿūd (47), and Zayd b. Wahb / Murra → Ibn Masʿūd instead of
+Abū Mūsā (15).
+
+### H5. Residuals
+
+- `kinchk`: 8601 → 3445 is missing; 5757 → 2611, 9989 → 2266 and 2648 → 9186 are wrong.
+- The mubhamāt rows («سفيان الثوري. عن: رجل»: the entry is the unnamed man) hold edges of the named man.
+- Al-Ḥumaydī (2863) is bound in no six-book chain of the canonical v64, though Bukhārī's text has
+  «حدثنا الحميدي» 69 times. Bukhārī 1 opens with 2573 instead. Binder backlog, first in line.
+
+### H6. Hashes
+
+| file | sha256 (first 16) |
+|---|---|
+| `engine/graph_rebuild_g12.py` | `54F4B3675138C019` |
+| `graph_v49g6.jsonl` | `CA01F3F4FE4D14AC` |
+| `graph_v49g6_edges.jsonl` | `31264E9373D57B11` |
+| `graph_v49g6_diagnostics.json` | `A1AB5CA1B8ADAA69` |
+| `fit_pass2_rank9.py` → `pass2_delta_pair_rank10.jsonl` | `9D08C17D248536AD` → `727817B562CD8FFE` |
+| `layer3_build_ent22.py` → `layer3_edges_ent23.jsonl` | `36DECF287C2FE6F9` → `DDC73204F49FDFEF` |
+| `fusion_v49e16.py` | `14019517E7940EFF` |
+
+### Questions for review 131
+
+- **Q1.** Accept the final rule set, with W off, as `graph_v49g6`?
+- **Q2.** Accept the refit (rank10 / ent23) for a promotion PR, given the Mode A and terminal regressions
+  above? Or should the Abū Bakra fix come first?
+- **Q3.** Proposed fix: when a kin item names a son whose tied rows are one base row and synthesis rows
+  with the same two-unit name, take the base row. Agree, or prefer another rule?
+- **Q4.** Mubhamāt rows: bar them from binding a named item. Agree for the next round?
