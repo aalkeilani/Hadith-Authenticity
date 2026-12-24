@@ -66,6 +66,7 @@ Only 49 of the 351 stay as they are. This is an estimate, not a new cluster file
 repeat gives 3,584 of the 3,666 stored clusters identically. The rest differ mainly
 because the engine breaks ties between equally rare stems in an arbitrary order. 22 of
 the 31,063 signatures (in the Sunan books) are not reproduced; I did not find out why.
+(R9 found it, a spelling rule, and rebuilt the clusters: `docs/proposals/clusters/README.md`.)
 
 ## For Pax
 

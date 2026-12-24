@@ -1,0 +1,142 @@
+{
+ "status": "CANDIDATE - not canonical; Pax adopts or rejects",
+ "checks": {
+  "six_books_signatures_reproduced": 31063,
+  "stored_clusters": 3666,
+  "stored_cluster_scores_reproduced": 2898
+ },
+ "signatures_changed_by_position": {
+  "bukhari": 2,
+  "muslim": 4386,
+  "abudawud": 22,
+  "nasai": 2,
+  "ibnmajah": 4,
+  "ahmad": 6
+ },
+ "runs": {
+  "stored_texts_every_pair": {
+   "clusters": 5537,
+   "units": 13950,
+   "largest": 17,
+   "in_two_books_or_more": 3259,
+   "with_a_unit_of": {
+    "abudawud": 848,
+    "ahmad": 3865,
+    "bukhari": 1190,
+    "darimi": 226,
+    "ibn_hibban": 237,
+    "ibn_khuzayma": 286,
+    "ibnmajah": 957,
+    "muslim": 402,
+    "muwatta": 158,
+    "nasai": 1143,
+    "tirmidhi": 397
+   },
+   "only_muslim": 291,
+   "bukhari_and_muslim": 42,
+   "muslim_and_another_book": 111
+  },
+  "candidate": {
+   "clusters": 5947,
+   "units": 15419,
+   "largest": 19,
+   "in_two_books_or_more": 4026,
+   "with_a_unit_of": {
+    "abudawud": 909,
+    "ahmad": 4207,
+    "bukhari": 1307,
+    "darimi": 230,
+    "ibn_hibban": 252,
+    "ibn_khuzayma": 291,
+    "ibnmajah": 1020,
+    "muslim": 1388,
+    "muwatta": 162,
+    "nasai": 1228,
+    "tirmidhi": 432
+   },
+   "only_muslim": 38,
+   "bukhari_and_muslim": 388,
+   "muslim_and_another_book": 1350,
+   "scored": 5078,
+   "fused_p50": 0.4596
+  },
+  "stored_texts_engine_shortcut": {
+   "clusters": 3744,
+   "units": 8700,
+   "largest": 12,
+   "in_two_books_or_more": 1880,
+   "with_a_unit_of": {
+    "abudawud": 466,
+    "ahmad": 2618,
+    "bukhari": 578,
+    "darimi": 125,
+    "ibn_hibban": 91,
+    "ibn_khuzayma": 169,
+    "ibnmajah": 577,
+    "muslim": 351,
+    "muwatta": 76,
+    "nasai": 672,
+    "tirmidhi": 223
+   },
+   "only_muslim": 295,
+   "bukhari_and_muslim": 16,
+   "muslim_and_another_book": 56
+  },
+  "by_position_engine_shortcut": {
+   "clusters": 3926,
+   "units": 9268,
+   "largest": 13,
+   "in_two_books_or_more": 2387,
+   "with_a_unit_of": {
+    "abudawud": 499,
+    "ahmad": 2865,
+    "bukhari": 641,
+    "darimi": 128,
+    "ibn_hibban": 95,
+    "ibn_khuzayma": 171,
+    "ibnmajah": 610,
+    "muslim": 799,
+    "muwatta": 80,
+    "nasai": 712,
+    "tirmidhi": 240
+   },
+   "only_muslim": 34,
+   "bukhari_and_muslim": 164,
+   "muslim_and_another_book": 765,
+   "scored": 3266,
+   "fused_p50": 0.4436
+  }
+ },
+ "candidate_against_stored": {
+  "stored": 3666,
+  "same_members": 2468,
+  "without_muslim": 3321,
+  "without_muslim_inside_one_candidate": 3316,
+  "without_muslim_same_members": 2427,
+  "with_muslim": 345,
+  "with_muslim_inside_one_candidate": 194,
+  "with_muslim_same_members": 41,
+  "same_members_both_scored": 1975,
+  "of_these_score_changed": 20,
+  "of_these_changed_without_muslim": 1
+ },
+ "engine_rule_against_stored": {
+  "stored": 3666,
+  "same_members": 2996,
+  "without_muslim": 3321,
+  "without_muslim_inside_one_candidate": 3215,
+  "without_muslim_same_members": 2951,
+  "with_muslim": 345,
+  "with_muslim_inside_one_candidate": 120,
+  "with_muslim_same_members": 45,
+  "same_members_both_scored": 2425,
+  "of_these_score_changed": 23,
+  "of_these_changed_without_muslim": 1
+ },
+ "similar_pairs": 13683,
+ "six_books_pairs_only_the_full_comparison_joins": 2118,
+ "new_bukhari_muslim_clusters": 353,
+ "muslim_members": 1488,
+ "muslim_members_with_suspect_chains": 102,
+ "clusters_with_suspect_chains": 101
+}

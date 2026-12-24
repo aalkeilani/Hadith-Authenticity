@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R8 done. Next: R9,
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R9 done. Next: R10,
   then C3, C4, D1, D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
@@ -34,7 +34,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (33 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (39 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -88,6 +88,8 @@ source of truth. This file holds what they do not say.
   R1 found why: the engine skips units with no extracted chain.
 - R1: `matn_units.jsonl` holds the wrong text for 4,147 of 4,638 Muslim units
   (one text per printed number). R8 fixed the display from a sidecar; the file itself is unchanged.
+- R9: candidate clusters (`docs/proposals/clusters/`): adopt or reject, and whether to drop
+  the engine's rarest-stem shortcut, which misses many matches in large groups.
 - R8: the stored clusters have the same defect (295 of 345 with a Muslim unit), and their
   scores take chains from the wrong unit too. Three engine scripts need a lookup by
   position: `docs/proposals/unit_texts/README.md`.

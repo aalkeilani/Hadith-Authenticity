@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R8 the right text on Muslim pages (2026-12-24), `automation/demos/2026-12-24-0237-R8.md`. Each automated run adds a note under
+**Latest demo:** R9 the hadiths that Bukhari and Muslim share (2026-12-24), `automation/demos/2026-12-24-0535-R9.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -139,6 +139,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R9 (2026-12-24):** a proposed new list of hadiths shared between books. It joins
+  Bukhari and Muslim in 388 clusters; the stored list has 15. Report:
+  `docs/proposals/clusters/README.md`. The Explorer does not show it yet (R10).
 - **R8 (2026-12-24):** Muslim pages show the right hadith. 4,321 of 4,638 texts were
   replaced, because the project's file had looked them up by printed number. Text
   search uses the new texts. Corroboration cards with Muslim carry a warning: 295 of
