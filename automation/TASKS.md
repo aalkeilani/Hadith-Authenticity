@@ -97,7 +97,7 @@ continuity before/after, 5 examples read by eye, changed units as
 - [x] C0 Explorer smoke/integrity tests (tests/test_explorer.py) — done 2026-12-11
 - [x] C1 GitHub Actions workflow running the tests on the claude branch (sparse checkout of data/canonical + data/units only). — done 2026-12-23, `.github/workflows/tests.yml`, demo `automation/demos/2026-12-23-1200-C1.md`
 - [x] C2 Canonical invariant tests: counts in README/BENCHMARKS (11,047 rows, 88,405 edges, 60,842 units, per-book medians) re-measured from data/canonical; any doc/artifact mismatch reported, not "fixed". — done 2026-12-23, `docs/proposals/canonical_invariants.md`, `tests/test_canonical_invariants.py`, demo `automation/demos/2026-12-23-1500-C2.md`
-- [ ] C3 Provenance map: static scan of engine/ for which script writes which data/canonical file and reads which inputs; docs/PROVENANCE.md. — open
+- [ ] C3 Provenance map: static scan of engine/ for which script writes which data/canonical file and reads which inputs; docs/PROVENANCE.md. — in-progress 2026-12-24T11:29Z
 - [ ] C4 Read-only re-measurement of Spearman vs held-out Taqrib from the ent19 posteriors (frozen cohort definition from results/frozen_cohort_keys.json); compare to the 0.708 headline. — open
 
 ## Track D — Phase-4 drafts (Pax gate; dev goldens only)
