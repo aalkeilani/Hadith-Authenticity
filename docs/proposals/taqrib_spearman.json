@@ -1,0 +1,198 @@
+{
+ "headline": {
+  "n": 1391,
+  "rho": 0.7079,
+  "quoted": 0.708,
+  "interval_95": [
+   0.677,
+   0.736
+  ],
+  "pairs_in_same_order": 0.8466
+ },
+ "harness_check_ent15": {
+  "n": 1269,
+  "rho": 0.602,
+  "quoted": 0.602
+ },
+ "cohort": {
+  "keys": 1905,
+  "used": 1391,
+  "grade wording not on the engine's scale": 89,
+  "no Taqrib grade linked": 351,
+  "maqbul or mastur (left out by design)": 74
+ },
+ "memory_by_answer_key": {
+  "ent12": {
+   "grades of ent15": {
+    "n": 1269,
+    "rho": 0.5944
+   },
+   "grades of ent18": {
+    "n": 1386,
+    "rho": 0.6917
+   },
+   "grades of ent19": {
+    "n": 1391,
+    "rho": 0.6926
+   }
+  },
+  "ent15": {
+   "grades of ent15": {
+    "n": 1269,
+    "rho": 0.602
+   },
+   "grades of ent18": {
+    "n": 1386,
+    "rho": 0.6985
+   },
+   "grades of ent19": {
+    "n": 1391,
+    "rho": 0.6989
+   }
+  },
+  "ent18": {
+   "grades of ent15": {
+    "n": 1269,
+    "rho": 0.6003
+   },
+   "grades of ent18": {
+    "n": 1386,
+    "rho": 0.697
+   },
+   "grades of ent19": {
+    "n": 1391,
+    "rho": 0.6972
+   }
+  },
+  "ent19": {
+   "grades of ent15": {
+    "n": 1269,
+    "rho": 0.6199
+   },
+   "grades of ent18": {
+    "n": 1386,
+    "rho": 0.7073
+   },
+   "grades of ent19": {
+    "n": 1391,
+    "rho": 0.7079
+   }
+  }
+ },
+ "answer_key_change_ent15_to_ent19": {
+  "in_both": 1166,
+  "left": 103,
+  "entered": 225,
+  "grade_changed": 67,
+  "changed_old_memory_old_grade": {
+   "n": 67,
+   "rho": -0.286
+  },
+  "changed_old_memory_new_grade": {
+   "n": 67,
+   "rho": 0.7286
+  },
+  "unchanged_old_memory": {
+   "n": 1099,
+   "rho": 0.674
+  },
+  "unchanged_new_memory": {
+   "n": 1099,
+   "rho": 0.692
+  }
+ },
+ "fit_change_on_todays_grades": {
+  "from": "ent15",
+  "to": "ent19",
+  "rho": [
+   0.677,
+   0.736
+  ],
+  "difference": [
+   -0.006,
+   0.024
+  ]
+ },
+ "common_cohort": {
+  "quoted": 0.581,
+  "ent15, old links": {
+   "n": 1627,
+   "rho": 0.5545
+  },
+  "ent15, today's links": {
+   "n": 1763,
+   "rho": 0.6552
+  },
+  "ent18, old links": {
+   "n": 1627,
+   "rho": 0.5536
+  },
+  "ent18, today's links": {
+   "n": 1763,
+   "rho": 0.6532
+  },
+  "ent19, old links": {
+   "n": 1627,
+   "rho": 0.5811
+  },
+  "ent19, today's links": {
+   "n": 1763,
+   "rho": 0.6709
+  },
+  "interval_95_ent18_to_ent19_todays_links": [
+   0.003,
+   0.034
+  ]
+ },
+ "wider_populations": {
+  "all_graded": {
+   "n": 3804,
+   "rho": 0.5774
+  },
+  "all_graded_3_verdicts": {
+   "n": 1938,
+   "rho": 0.6447
+  },
+  "3_verdicts_outside_cohort": {
+   "n": 547,
+   "rho": 0.4797
+  }
+ },
+ "sensitivity": {
+  "without narrators Ibn Hajar himself judges in the fit": {
+   "n": 1388,
+   "rho": 0.7075
+  },
+  "without narrators flagged as Companions": {
+   "n": 1337,
+   "rho": 0.7136
+  },
+  "without Taqrib entries linked to two narrators": {
+   "n": 1383,
+   "rho": 0.709
+  },
+  "with maqbul and mastur added at 2.5": {
+   "n": 1465,
+   "rho": 0.6645
+  },
+  "same narrators, the Explorer's finer grade scale": {
+   "n": 1391,
+   "rho": 0.6952
+  }
+ },
+ "ibn_hajar_in_the_fit": {
+  "narrators": 76,
+  "in_measured_cohort": 3
+ },
+ "companion_flag": {
+  "flagged": 1163,
+  "with_taqrib_grade": 593,
+  "ordinary_grade": 279,
+  "ordinary_grade_and_died_after_120": 54,
+  "in_measured_cohort": 54
+ },
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 2026
+ }
+}

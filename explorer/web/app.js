@@ -281,7 +281,7 @@ function calibrationHtml(cal) {
   <div class="tblwrap"><table><tr><th>Taqrīb rank</th><th>graded</th><th>with posterior</th><th>median</th><th>memory posterior (−3 … +3)</th></tr>
   ${t.ranks.map((r) => `<tr><td dir="rtl" class="ar">${r.rank}. ${esc(r.label)}</td><td>${r.n_graded}</td><td>${r.n_posterior}</td><td>${num(r.p50)}</td><td>${box(r)}</td></tr>`).join("")}</table></div>
   <p>Spearman correlation between rank (2 = strongest … 12 = weakest) and memory posterior: <b>${num(t.spearman_rank_vs_memory, 3)}</b> over ${t.pairs.toLocaleString()} narrators. Negative means agreement.</p>
-  <p class="muted">This is every graded narrator with a posterior, not the frozen benchmark cohort (results/frozen_cohort_keys.json) behind the project's 0.708 headline. The two numbers are not comparable (re-measuring the headline is task C4). ${t.unranked} of ${t.graded.toLocaleString()} grade phrases fit no rank and are left out. Companions (rank 1) are shown but not in the correlation. These are narrator grades, not hadith grades: no ṣaḥīḥ/ḍaʿīf label is implied.</p>`;
+  <p class="muted">This is every graded narrator with a posterior, not the frozen benchmark cohort (results/frozen_cohort_keys.json) behind the project's 0.708 headline. The two numbers are not comparable. Re-measured from the stored files, the headline is 0.708 over 1,391 well-documented narrators (docs/proposals/taqrib_spearman.md). ${t.unranked} of ${t.graded.toLocaleString()} grade phrases fit no rank and are left out. Companions (rank 1) are shown but not in the correlation. These are narrator grades, not hadith grades: no ṣaḥīḥ/ḍaʿīf label is implied.</p>`;
 }
 
 // A4: narrator ego-network (teachers right, students left), plain SVG, no libraries.

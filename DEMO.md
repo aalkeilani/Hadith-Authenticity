@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** C3 where every stored file comes from (2026-12-24), `automation/demos/2026-12-24-1145-C3.md`. The last change to the Explorer itself is R10. Each automated run adds a note under
+**Latest demo:** C4 the 0.708 headline measured again (2026-12-24), `automation/demos/2026-12-24-1432-C4.md`. It changes one sentence on the Calibration page; the last new feature is R10. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -140,6 +140,10 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **C4 (2026-12-24):** the 0.708 agreement with Ibn Hajar's Taqrib grades was measured again
+  and is right, for 1,391 well-documented narrators. Over all 3,804 graded narrators it is
+  0.577. Most of the earlier rise from 0.602 came from correcting Taqrib links, not from a
+  better model. Report: `docs/proposals/taqrib_spearman.md`. The «Calibration» page says so.
 - **C3 (2026-12-24):** a map of which script made each stored data file, and whether it
   can be made again. Most can. The stored Six Books scores come from `fusion_v49e10.py`;
   the newer `fusion_v49e11.py` would overwrite them with different ones. Report:

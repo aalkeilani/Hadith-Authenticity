@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10, C3 done. Next: C4,
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10, C3, C4 done. Next: B7,
   then D1, D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
@@ -34,7 +34,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (52 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (57 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -81,8 +81,8 @@ source of truth. This file holds what they do not say.
   it in a folder that holds the stored file.
 - `cluster_stem6.py` and `graph_rebuild_g8.py` depend on Python's set order. Set
   `PYTHONHASHSEED` when running them (C3, `docs/PROVENANCE.md`).
-- For C4: a refit of `fit_pass1_ent19.py` gives other memory values (C3). Measure from the stored
-  posteriors, as the task says.
+- A refit of `fit_pass1_ent19.py` gives other memory values (C3). Measure from the stored
+  posteriors, as C4 did (`tools/audits/taqrib_spearman.py`).
 
 ## Open findings waiting on the owner or Pax
 
@@ -106,5 +106,7 @@ source of truth. This file holds what they do not say.
   with the help of text that is not theirs (`chains_new` empty in `muslim_recut_units.jsonl`).
 - C3: rename the output of `fusion_v49e11.py`; sort before the tie in the two scripts above; give σ
   a floor before the next fit (`docs/PROVENANCE.md`, «For Pax»).
+- C4: quote 0.708 with its population; the 0.581 in BENCHMARKS uses outdated Taqrib links
+  (`docs/proposals/taqrib_spearman.md`).
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.
