@@ -1,0 +1,847 @@
+{
+ "scored_units": 60842,
+ "reproduction": {
+  "narrators": 5664,
+  "largest_gap": 2.2528,
+  "within_0.01": 5663
+ },
+ "ahmad_units_with_a_gap_left_open": 84,
+ "all_flagged": {
+  "narrators": 1163,
+  "flag_works_through": {
+   "footprint": 739,
+   "prior": 356,
+   "none": 68
+  },
+  "units_only_as_last_man": 7737,
+  "units_as_student": 7381,
+  "narrators_whose_hop_would_change": 338,
+  "units_whose_score_would_change": 7189,
+  "units_by_book": {
+   "ahmad": 1910,
+   "ibn_hibban": 1397,
+   "nasai": 820,
+   "bukhari": 654,
+   "ibn_khuzayma": 434,
+   "darimi": 420,
+   "abudawud": 400,
+   "tirmidhi": 398,
+   "ibnmajah": 328,
+   "muslim": 277,
+   "muwatta": 151
+  },
+  "median_change_of_the_hop": -0.069,
+  "hop_would_fall": 288,
+  "hop_would_rise": 50,
+  "largest_fall_and_rise": [
+   -0.416,
+   0.046
+  ],
+  "most_used": [
+   {
+    "uid": 9541,
+    "header": "٦٢٠١ - ع: منصور بن المعتمر بن عبد الله بن ربيعة , ويقال: منص",
+    "units_as_student": 1024,
+    "change": -0.065
+   },
+   {
+    "uid": 2298,
+    "header": "٢٥٧٩ - خت م ٤: سماك بن حرب بن أوس بن خالد بن نزار بن معاوية ",
+    "units_as_student": 543,
+    "change": -0.071
+   },
+   {
+    "uid": 61,
+    "header": "أحمد بن حرب بن محمد بن علي بن حيان بن مازن ابن الغضوبة الطائ",
+    "units_as_student": 445,
+    "change": -0.101
+   },
+   {
+    "uid": 5607,
+    "header": "٦٠٩٨ - ت ق: معلى بن راشد الهذلي أبو اليمان النبال البراء الب",
+    "units_as_student": 340,
+    "change": -0.086
+   },
+   {
+    "uid": 5949,
+    "header": "٦٥٠٤ - ت: نيار بن مكرم الأسلمي ، له صحبة. روى حديثه أبو الزن",
+    "units_as_student": 313,
+    "change": -0.101
+   },
+   {
+    "uid": 1493,
+    "header": "١٥٩٨ - ع: خالد بن الحارث بن عبيد بن سليمان بن عبيد بن سفيان ",
+    "units_as_student": 294,
+    "change": -0.043
+   },
+   {
+    "uid": 3543,
+    "header": "٣٥٤٦ - ع: عبد الملك بن عمير بن سويد بن جارية القرشي ، ويقال:",
+    "units_as_student": 277,
+    "change": -0.043
+   },
+   {
+    "uid": 5837,
+    "header": "٦٣٧٣ - ع: نافع ، مولى عبد الله بن عمر بن الخطاب القرشي العدو",
+    "units_as_student": 220,
+    "change": -0.047
+   },
+   {
+    "uid": 6379,
+    "header": "٧٠١١ - ع: يزيد بن عبد الله بن أسامة بن الهاد الليثي، أبو عبد",
+    "units_as_student": 202,
+    "change": -0.075
+   },
+   {
+    "uid": 9098,
+    "header": "٣٢٥١ - ع: عبد الله بن دينار القرشي العدوي ، أبو عبد الرحمن ا",
+    "units_as_student": 170,
+    "change": -0.068
+   },
+   {
+    "uid": 9106,
+    "header": "٣٣٥٨ - ع: عبد الله بن عباس بن عبد المطلب القرشي الهاشمي، أبو",
+    "units_as_student": 157,
+    "change": 0.046
+   },
+   {
+    "uid": 3886,
+    "header": "٤٠٠٨ - خت م ٤: عكرمة بن عمار العجلي، أبو عمار اليمامي ، بصري",
+    "units_as_student": 138,
+    "change": -0.048
+   }
+  ]
+ },
+ "flagged, companion": {
+  "narrators": 503,
+  "flag_works_through": {
+   "prior": 106,
+   "footprint": 392,
+   "none": 5
+  },
+  "units_only_as_last_man": 3992,
+  "units_as_student": 1284,
+  "narrators_whose_hop_would_change": 100,
+  "units_whose_score_would_change": 1224,
+  "units_by_book": {
+   "ibn_hibban": 267,
+   "ahmad": 240,
+   "bukhari": 140,
+   "darimi": 105,
+   "nasai": 92,
+   "muwatta": 79,
+   "ibn_khuzayma": 77,
+   "abudawud": 71,
+   "tirmidhi": 62,
+   "muslim": 47,
+   "ibnmajah": 44
+  },
+  "median_change_of_the_hop": -0.071,
+  "hop_would_fall": 62,
+  "hop_would_rise": 38,
+  "largest_fall_and_rise": [
+   -0.352,
+   0.046
+  ],
+  "most_used": [
+   {
+    "uid": 5949,
+    "header": "٦٥٠٤ - ت: نيار بن مكرم الأسلمي ، له صحبة. روى حديثه أبو الزن",
+    "units_as_student": 313,
+    "change": -0.101
+   },
+   {
+    "uid": 9106,
+    "header": "٣٣٥٨ - ع: عبد الله بن عباس بن عبد المطلب القرشي الهاشمي، أبو",
+    "units_as_student": 157,
+    "change": 0.046
+   },
+   {
+    "uid": 9523,
+    "header": "٦٠٩٥ - ع: معقل بن يسار المزني ، أبو علي، ويقال: أبو يسار، وي",
+    "units_as_student": 122,
+    "change": 0.046
+   },
+   {
+    "uid": 1560,
+    "header": "١٦٧٤ - ع: خباب بن الأرت بن جندلة بن سعد بن خزيمة بن كعب بن س",
+    "units_as_student": 99,
+    "change": 0.046
+   },
+   {
+    "uid": 2881,
+    "header": "٣٤٠٦ - م ٤: عبد الله بن عبيد بن عمير بن قتادة بن سعد بن عامر",
+    "units_as_student": 77,
+    "change": -0.047
+   },
+   {
+    "uid": 3954,
+    "header": "٤٠٨٩ - ع: علي بن أبي طالب ، واسمه عبد مناف بن عبد المطلب بن ",
+    "units_as_student": 69,
+    "change": -0.109
+   },
+   {
+    "uid": 2726,
+    "header": "٣١٠٧ - ع: عبادة بن الصامت بن قيس بن أصرم بن فهر بن قيس بن ثع",
+    "units_as_student": 61,
+    "change": 0.046
+   },
+   {
+    "uid": 5372,
+    "header": "٥٨٢٠ - بخ م ٤: محمود بن لبيد بن عقبة بن رافع بن امرئ القيس ب",
+    "units_as_student": 26,
+    "change": -0.097
+   },
+   {
+    "uid": 5368,
+    "header": "٥٨١٥ - ع: محمود بن الربيع بن سراقة بن عمرو بن زيد بن عبدة بن",
+    "units_as_student": 16,
+    "change": -0.091
+   },
+   {
+    "uid": 1570,
+    "header": "١٦٨٢ - ع: خرشة بن الحر ، الفزاري، أخو سلمة بنت الحر الصحابية",
+    "units_as_student": 16,
+    "change": -0.091
+   },
+   {
+    "uid": 3242,
+    "header": "٣٧٤٨ - ع: عبد الرحمن بن أبزى الخزاعي ، مولى نافع بن عبد الحا",
+    "units_as_student": 15,
+    "change": 0.046
+   },
+   {
+    "uid": 9667,
+    "header": "٧٠١٠ - د: يزيد بن عامر بن الأسود بن حبيب بن سواءة ابن عامر ب",
+    "units_as_student": 15,
+    "change": -0.352
+   }
+  ]
+ },
+ "flagged, disputed": {
+  "narrators": 53,
+  "flag_works_through": {
+   "footprint": 27,
+   "prior": 24,
+   "none": 2
+  },
+  "units_only_as_last_man": 277,
+  "units_as_student": 148,
+  "narrators_whose_hop_would_change": 23,
+  "units_whose_score_would_change": 133,
+  "units_by_book": {
+   "ibn_hibban": 42,
+   "ahmad": 20,
+   "darimi": 17,
+   "ibn_khuzayma": 13,
+   "abudawud": 11,
+   "ibnmajah": 8,
+   "muslim": 6,
+   "tirmidhi": 6,
+   "nasai": 5,
+   "bukhari": 4,
+   "muwatta": 1
+  },
+  "median_change_of_the_hop": -0.062,
+  "hop_would_fall": 20,
+  "hop_would_rise": 3,
+  "largest_fall_and_rise": [
+   -0.122,
+   0.046
+  ],
+  "most_used": [
+   {
+    "uid": 6335,
+    "header": "٦٩٦١ - بخ م ٤: يزيد بن الأصم ، واسم الأصم عمرو، ويقال: عبد ع",
+    "units_as_student": 19,
+    "change": -0.101
+   },
+   {
+    "uid": 3673,
+    "header": "٣٧٣٠ - ع: عبيد بن عمير بن قتادة بن سعد بن عامر بن جندع بن لي",
+    "units_as_student": 15,
+    "change": -0.042
+   },
+   {
+    "uid": 4314,
+    "header": "٤٥٣٥ - م ٤: عنبسة بن أبي سفيان ، واسمه صخر، بن حرب بن أمية ب",
+    "units_as_student": 13,
+    "change": 0.046
+   },
+   {
+    "uid": 3059,
+    "header": "٣٥١٢ - د س ق: عبد الله بن لحي الحميري ، أبو عامر الهوزني الش",
+    "units_as_student": 11,
+    "change": -0.06
+   },
+   {
+    "uid": 2932,
+    "header": "٣٣٥٢ - ع: عبد الله بن عامر بن ربيعة العنزي ، أبو محمد المدني",
+    "units_as_student": 11,
+    "change": -0.122
+   },
+   {
+    "uid": 4474,
+    "header": "٤٧٢٢ - م ٤: فروة بن نوفل الأشجعي الكوفي .",
+    "units_as_student": 9,
+    "change": 0.046
+   },
+   {
+    "uid": 3192,
+    "header": "٣٦٧٩ - د س ق: عبد الله الصنابحي ، ويقال: أبو عبد الله (ق) ، ",
+    "units_as_student": 8,
+    "change": -0.101
+   },
+   {
+    "uid": 4448,
+    "header": "٤٦٩٦ - م ٤: غنيم بن قيس المازني الكعبي ، أبو العنبر البصري. ",
+    "units_as_student": 7,
+    "change": -0.06
+   },
+   {
+    "uid": 2423,
+    "header": "٢٧٢٩ - بخ م ٤: شريح بن هانئ بن يزيد بن نهيك ، ويقال: ابن يزي",
+    "units_as_student": 6,
+    "change": -0.043
+   },
+   {
+    "uid": 3620,
+    "header": "٣٦٦٤ - خ م د س: عبيد الله بن عدي بن الخيار بن عدي بن نوفل بن",
+    "units_as_student": 6,
+    "change": -0.061
+   },
+   {
+    "uid": 5292,
+    "header": "٥٧٢٩ - ع: مالك بن أوس بن الحدثان بن سعد بن يربوع، وقيل: ابن ",
+    "units_as_student": 5,
+    "change": -0.119
+   },
+   {
+    "uid": 3374,
+    "header": "٣٩١١ - عخ س: عبد الرحمن بن علقمة ، ويقال: ابن أبي علقمة، ويق",
+    "units_as_student": 4,
+    "change": -0.054
+   }
+  ]
+ },
+ "flagged, no narrator": {
+  "narrators": 138,
+  "flag_works_through": {
+   "footprint": 135,
+   "prior": 2,
+   "none": 1
+  },
+  "units_only_as_last_man": 21,
+  "units_as_student": 51,
+  "narrators_whose_hop_would_change": 11,
+  "units_whose_score_would_change": 51,
+  "units_by_book": {
+   "ibn_hibban": 29,
+   "ahmad": 11,
+   "muslim": 6,
+   "tirmidhi": 2,
+   "bukhari": 1,
+   "abudawud": 1,
+   "nasai": 1
+  },
+  "median_change_of_the_hop": -0.101,
+  "hop_would_fall": 11,
+  "hop_would_rise": 0,
+  "largest_fall_and_rise": [
+   -0.183,
+   -0.101
+  ],
+  "most_used": [
+   {
+    "uid": 7965,
+    "header": "شباب: خليفة بن خياط. • شقران: مولى رسول الله ﷺ، قيل: اسمه صا",
+    "units_as_student": 22,
+    "change": -0.101
+   },
+   {
+    "uid": 8067,
+    "header": "الناقد: عمرو بن محمد بن بكير. • النبيل: أبو عاصم الضحاك بن م",
+    "units_as_student": 10,
+    "change": -0.101
+   },
+   {
+    "uid": 7838,
+    "header": "الباقر: أبو جعفر، محمد بن علي بن الحسين. • باني كعبة الرحمن:",
+    "units_as_student": 5,
+    "change": -0.101
+   },
+   {
+    "uid": 8196,
+    "header": "طاووس. عن: رجل أدرك النبي ﷺ الطواف حول الكعبة مثل الصلاة . ه",
+    "units_as_student": 3,
+    "change": -0.101
+   },
+   {
+    "uid": 7835,
+    "header": "• - الأعور: جماعة، منهم: الحارث الأعور، وهارون الأعور، وآخرو",
+    "units_as_student": 3,
+    "change": -0.101
+   },
+   {
+    "uid": 8190,
+    "header": "سماك بن حرب. عن: رجل، عن عائشة بنت طلحة، عن عائشة: كان النبي",
+    "units_as_student": 3,
+    "change": -0.101
+   },
+   {
+    "uid": 8194,
+    "header": "صالح بن خوات بن جبير. عن: من صلى مع النبي ﷺ صلاة الخوف . هو:",
+    "units_as_student": 1,
+    "change": -0.101
+   },
+   {
+    "uid": 8207,
+    "header": "عبد الله بن بسر المازني. عن: أخته ، وقيل: عن عمته (س) ، وقيل",
+    "units_as_student": 1,
+    "change": -0.101
+   },
+   {
+    "uid": 2070,
+    "header": "ومن الأوهام: - سعيد بن سعد بن أيوب بن سعيد، أبو عثمان البخار",
+    "units_as_student": 1,
+    "change": -0.183
+   },
+   {
+    "uid": 8246,
+    "header": "عياض الأشعري. عن: امرأة أبي موسى، عن أبي موسى فيمن حلق أو سل",
+    "units_as_student": 1,
+    "change": -0.101
+   },
+   {
+    "uid": 7832,
+    "header": "الأغطش: سعد بن عبد الله الشامي، ويقال: سعيد. • الأفرق، هو: أ",
+    "units_as_student": 1,
+    "change": -0.101
+   }
+  ]
+ },
+ "flagged, not": {
+  "narrators": 270,
+  "flag_works_through": {
+   "footprint": 52,
+   "prior": 171,
+   "none": 47
+  },
+  "units_only_as_last_man": 2816,
+  "units_as_student": 5068,
+  "narrators_whose_hop_would_change": 148,
+  "units_whose_score_would_change": 5017,
+  "units_by_book": {
+   "ahmad": 1281,
+   "ibn_hibban": 971,
+   "nasai": 603,
+   "bukhari": 514,
+   "ibn_khuzayma": 321,
+   "tirmidhi": 279,
+   "darimi": 271,
+   "abudawud": 269,
+   "ibnmajah": 242,
+   "muslim": 195,
+   "muwatta": 71
+  },
+  "median_change_of_the_hop": -0.066,
+  "hop_would_fall": 144,
+  "hop_would_rise": 4,
+  "largest_fall_and_rise": [
+   -0.416,
+   0.046
+  ],
+  "most_used": [
+   {
+    "uid": 9541,
+    "header": "٦٢٠١ - ع: منصور بن المعتمر بن عبد الله بن ربيعة , ويقال: منص",
+    "units_as_student": 1024,
+    "change": -0.065
+   },
+   {
+    "uid": 61,
+    "header": "أحمد بن حرب بن محمد بن علي بن حيان بن مازن ابن الغضوبة الطائ",
+    "units_as_student": 445,
+    "change": -0.101
+   },
+   {
+    "uid": 5607,
+    "header": "٦٠٩٨ - ت ق: معلى بن راشد الهذلي أبو اليمان النبال البراء الب",
+    "units_as_student": 340,
+    "change": -0.086
+   },
+   {
+    "uid": 1493,
+    "header": "١٥٩٨ - ع: خالد بن الحارث بن عبيد بن سليمان بن عبيد بن سفيان ",
+    "units_as_student": 294,
+    "change": -0.043
+   },
+   {
+    "uid": 3543,
+    "header": "٣٥٤٦ - ع: عبد الملك بن عمير بن سويد بن جارية القرشي ، ويقال:",
+    "units_as_student": 277,
+    "change": -0.043
+   },
+   {
+    "uid": 5837,
+    "header": "٦٣٧٣ - ع: نافع ، مولى عبد الله بن عمر بن الخطاب القرشي العدو",
+    "units_as_student": 220,
+    "change": -0.047
+   },
+   {
+    "uid": 6379,
+    "header": "٧٠١١ - ع: يزيد بن عبد الله بن أسامة بن الهاد الليثي، أبو عبد",
+    "units_as_student": 202,
+    "change": -0.075
+   },
+   {
+    "uid": 9098,
+    "header": "٣٢٥١ - ع: عبد الله بن دينار القرشي العدوي ، أبو عبد الرحمن ا",
+    "units_as_student": 170,
+    "change": -0.068
+   },
+   {
+    "uid": 3886,
+    "header": "٤٠٠٨ - خت م ٤: عكرمة بن عمار العجلي، أبو عمار اليمامي ، بصري",
+    "units_as_student": 138,
+    "change": -0.048
+   },
+   {
+    "uid": 390,
+    "header": "٣٨٥- م ت س ق: إسحاق بن موسى بن عبد الله موسى بن عبد الله بن ",
+    "units_as_student": 135,
+    "change": -0.07
+   },
+   {
+    "uid": 1546,
+    "header": "١٦٥٣ - ع: خالد بن معدان بن أبي كرب الكلاعي ، أبو عبد الله ال",
+    "units_as_student": 108,
+    "change": -0.047
+   },
+   {
+    "uid": 3159,
+    "header": "٣٦٣٩ - خ م س: عبيد الله سعيد بن يحيى بن برد اليشكري ، مولاهم",
+    "units_as_student": 104,
+    "change": -0.037
+   }
+  ]
+ },
+ "flagged, unknown": {
+  "narrators": 199,
+  "flag_works_through": {
+   "footprint": 133,
+   "prior": 53,
+   "none": 13
+  },
+  "units_only_as_last_man": 631,
+  "units_as_student": 1080,
+  "narrators_whose_hop_would_change": 56,
+  "units_whose_score_would_change": 987,
+  "units_by_book": {
+   "ahmad": 386,
+   "ibn_hibban": 158,
+   "nasai": 157,
+   "tirmidhi": 63,
+   "abudawud": 56,
+   "ibn_khuzayma": 46,
+   "ibnmajah": 42,
+   "darimi": 39,
+   "muslim": 30,
+   "bukhari": 8,
+   "muwatta": 2
+  },
+  "median_change_of_the_hop": -0.072,
+  "hop_would_fall": 51,
+  "hop_would_rise": 5,
+  "largest_fall_and_rise": [
+   -0.19,
+   0.046
+  ],
+  "most_used": [
+   {
+    "uid": 2298,
+    "header": "٢٥٧٩ - خت م ٤: سماك بن حرب بن أوس بن خالد بن نزار بن معاوية ",
+    "units_as_student": 543,
+    "change": -0.071
+   },
+   {
+    "uid": 2037,
+    "header": "سعدان بن يحيى اللخمي، هو سعيد بن يحيى بن صالح، يأتي فيما بعد",
+    "units_as_student": 110,
+    "change": -0.101
+   },
+   {
+    "uid": 3381,
+    "header": "٣٩٢٠ - ع: عبد الرحمن بن أبي عمرة الأنصاري النجاري المدني الق",
+    "units_as_student": 35,
+    "change": -0.091
+   },
+   {
+    "uid": 9104,
+    "header": "٣٣٣٣ - بخ م ٤: عبد الله بن شقيق العقيلي ، أبو عبد الرحمن، وي",
+    "units_as_student": 32,
+    "change": -0.046
+   },
+   {
+    "uid": 2619,
+    "header": "٢٩٨٨ - بخ م ٤: طلق بن حبيب العنزي - بالعين والنون - البصري.",
+    "units_as_student": 31,
+    "change": -0.102
+   },
+   {
+    "uid": 594,
+    "header": "من اسمه إياد وإياس - بخ م د ت س: إياد بن لقيط السدوسي. والد ",
+    "units_as_student": 17,
+    "change": -0.061
+   },
+   {
+    "uid": 7250,
+    "header": "٧٦٤٨ - ع: أبو المليح بن أسامة الهذلي. قيل: اسمه عامر، وقيل: ",
+    "units_as_student": 17,
+    "change": -0.066
+   },
+   {
+    "uid": 3291,
+    "header": "٣٨٠٥ - (خ م مد ت س) : عبد الرحمن بن خالد بن مسافر ، ويقال: ع",
+    "units_as_student": 17,
+    "change": -0.087
+   },
+   {
+    "uid": 6785,
+    "header": "باب الراء ٧٣٥٢ - بخ د ت ق: أبو راشد الحبراني الشامي الحمصي، ",
+    "units_as_student": 16,
+    "change": -0.091
+   },
+   {
+    "uid": 2458,
+    "header": "٢٧٧٣ - مد ت سي: شمر بن عطية الأسدي الكاهلي الكوفي .",
+    "units_as_student": 15,
+    "change": -0.044
+   },
+   {
+    "uid": 3388,
+    "header": "٣٩٢٧ - خ د ت س: عبد الرحمن بن غزوان الخزاعي ، ويقال: الضبي، ",
+    "units_as_student": 12,
+    "change": -0.058
+   },
+   {
+    "uid": 3362,
+    "header": "٣٨٩٥ - ع: عبد الرحمن بن عبيد بن نسطاس بن أبي صفية الثعلبي ال",
+    "units_as_student": 9,
+    "change": -0.047
+   }
+  ]
+ },
+ "flagged, wrongly (not + no narrator)": {
+  "narrators": 408,
+  "flag_works_through": {
+   "footprint": 187,
+   "prior": 173,
+   "none": 48
+  },
+  "units_only_as_last_man": 2837,
+  "units_as_student": 5111,
+  "narrators_whose_hop_would_change": 159,
+  "units_whose_score_would_change": 5060,
+  "units_by_book": {
+   "ahmad": 1291,
+   "ibn_hibban": 994,
+   "nasai": 604,
+   "bukhari": 515,
+   "ibn_khuzayma": 321,
+   "tirmidhi": 281,
+   "darimi": 271,
+   "abudawud": 270,
+   "ibnmajah": 242,
+   "muslim": 200,
+   "muwatta": 71
+  },
+  "median_change_of_the_hop": -0.068,
+  "hop_would_fall": 155,
+  "hop_would_rise": 4,
+  "largest_fall_and_rise": [
+   -0.416,
+   0.046
+  ],
+  "most_used": [
+   {
+    "uid": 9541,
+    "header": "٦٢٠١ - ع: منصور بن المعتمر بن عبد الله بن ربيعة , ويقال: منص",
+    "units_as_student": 1024,
+    "change": -0.065
+   },
+   {
+    "uid": 61,
+    "header": "أحمد بن حرب بن محمد بن علي بن حيان بن مازن ابن الغضوبة الطائ",
+    "units_as_student": 445,
+    "change": -0.101
+   },
+   {
+    "uid": 5607,
+    "header": "٦٠٩٨ - ت ق: معلى بن راشد الهذلي أبو اليمان النبال البراء الب",
+    "units_as_student": 340,
+    "change": -0.086
+   },
+   {
+    "uid": 1493,
+    "header": "١٥٩٨ - ع: خالد بن الحارث بن عبيد بن سليمان بن عبيد بن سفيان ",
+    "units_as_student": 294,
+    "change": -0.043
+   },
+   {
+    "uid": 3543,
+    "header": "٣٥٤٦ - ع: عبد الملك بن عمير بن سويد بن جارية القرشي ، ويقال:",
+    "units_as_student": 277,
+    "change": -0.043
+   },
+   {
+    "uid": 5837,
+    "header": "٦٣٧٣ - ع: نافع ، مولى عبد الله بن عمر بن الخطاب القرشي العدو",
+    "units_as_student": 220,
+    "change": -0.047
+   },
+   {
+    "uid": 6379,
+    "header": "٧٠١١ - ع: يزيد بن عبد الله بن أسامة بن الهاد الليثي، أبو عبد",
+    "units_as_student": 202,
+    "change": -0.075
+   },
+   {
+    "uid": 9098,
+    "header": "٣٢٥١ - ع: عبد الله بن دينار القرشي العدوي ، أبو عبد الرحمن ا",
+    "units_as_student": 170,
+    "change": -0.068
+   },
+   {
+    "uid": 3886,
+    "header": "٤٠٠٨ - خت م ٤: عكرمة بن عمار العجلي، أبو عمار اليمامي ، بصري",
+    "units_as_student": 138,
+    "change": -0.048
+   },
+   {
+    "uid": 390,
+    "header": "٣٨٥- م ت س ق: إسحاق بن موسى بن عبد الله موسى بن عبد الله بن ",
+    "units_as_student": 135,
+    "change": -0.07
+   },
+   {
+    "uid": 1546,
+    "header": "١٦٥٣ - ع: خالد بن معدان بن أبي كرب الكلاعي ، أبو عبد الله ال",
+    "units_as_student": 108,
+    "change": -0.047
+   },
+   {
+    "uid": 3159,
+    "header": "٣٦٣٩ - خ م س: عبيد الله سعيد بن يحيى بن برد اليشكري ، مولاهم",
+    "units_as_student": 104,
+    "change": -0.037
+   }
+  ]
+ },
+ "not flagged, companion": {
+  "narrators": 237,
+  "flag_works_through": {
+   "footprint": 187,
+   "prior": 48,
+   "none": 2
+  },
+  "units_only_as_last_man": 8187,
+  "units_as_student": 1874,
+  "narrators_whose_hop_would_change": 68,
+  "units_whose_score_would_change": 1860,
+  "units_by_book": {
+   "muwatta": 468,
+   "ahmad": 428,
+   "ibn_hibban": 225,
+   "tirmidhi": 206,
+   "muslim": 98,
+   "bukhari": 91,
+   "darimi": 89,
+   "ibn_khuzayma": 88,
+   "nasai": 80,
+   "abudawud": 54,
+   "ibnmajah": 33
+  },
+  "median_change_of_the_hop": -0.004,
+  "hop_would_fall": 34,
+  "hop_would_rise": 34,
+  "largest_fall_and_rise": [
+   -0.044,
+   0.211
+  ],
+  "most_used": [
+   {
+    "uid": 574,
+    "header": "أنس بن مالك بن النضر بن ضمضم بن زيد بن حرام بن جندب بن عامر ",
+    "units_as_student": 883,
+    "change": -0.044
+   },
+   {
+    "uid": 9186,
+    "header": "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد ",
+    "units_as_student": 188,
+    "change": -0.044
+   },
+   {
+    "uid": 3482,
+    "header": "٣٤٤١ - ع: عبد الله بن عمر بن الخطاب القرشي العدوي ، أبو عبد ",
+    "units_as_student": 157,
+    "change": 0.06
+   },
+   {
+    "uid": 9717,
+    "header": "٣٤٥٠ - ع: عبد الله بن عمرو بن العاص بن وائل بن هاشم بن سعيد ",
+    "units_as_student": 78,
+    "change": 0.067
+   },
+   {
+    "uid": 7302,
+    "header": "٧٦٨١ - ع: أبو هريرة الدوسي اليماني، صاحب رسول الله ﷺ، وحافظ ",
+    "units_as_student": 74,
+    "change": -0.044
+   },
+   {
+    "uid": 8538,
+    "header": "٧٩٩٩ - د ت: أم فروة عمة القاسم بن غنام الأنصاري، لها صحبة، و",
+    "units_as_student": 52,
+    "change": 0.181
+   },
+   {
+    "uid": 8647,
+    "header": "٨٧١ - ع: جابر بن عبد الله بن عمرو بن حرام بن ثعلبة بن كعب بن",
+    "units_as_student": 46,
+    "change": -0.044
+   },
+   {
+    "uid": 1987,
+    "header": "٢١٧٤ - ع: السائب بن يزيد بن سعيد بن ثمامة بن الأسود بن عبد ا",
+    "units_as_student": 38,
+    "change": -0.044
+   },
+   {
+    "uid": 8380,
+    "header": "٧٨٤٧ - ع: زينب بنت أبي سلمة، واسمه عبد الله بن عبد الأسد بن ",
+    "units_as_student": 29,
+    "change": 0.101
+   },
+   {
+    "uid": 8826,
+    "header": "٢٢٢٤ - ع: سعد بن مالك بن سنان بن عبيد بن ثعلبة بن عبيد بن ال",
+    "units_as_student": 27,
+    "change": -0.044
+   },
+   {
+    "uid": 11040,
+    "header": "عبيد الله ابن عبد الله ابن عتبة عن أم عبد الله والدة عبد الل",
+    "units_as_student": 24,
+    "change": 0.175
+   },
+   {
+    "uid": 9806,
+    "header": "٣٨٨٤ - ع: عدي بن حاتم بن عبد الله بن سعد بن الحشرج بن امرئ ا",
+    "units_as_student": 20,
+    "change": 0.049
+   }
+  ]
+ }
+}

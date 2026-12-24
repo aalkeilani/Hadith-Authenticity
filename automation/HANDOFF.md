@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10, C3, C4 done. Next: B7,
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10, C3, C4, B7 done. Next: B8,
   then D1, D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
@@ -34,7 +34,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (57 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (64 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -84,6 +84,9 @@ source of truth. This file holds what they do not say.
 - A refit of `fit_pass1_ent19.py` gives other memory values (C3). Measure from the stored
   posteriors, as C4 did (`tools/audits/taqrib_spearman.py`).
 
+- `is_sahabi` is unreliable. Use `verdict` in `docs/proposals/companion_flag_rows.jsonl` (B7); it lists
+  flagged rows, missed Companions and disputed ones by `uid`.
+
 ## Open findings waiting on the owner or Pax
 
 - Bukhari candidate chains and scores (`docs/proposals/bukhari/`): adopt or
@@ -108,5 +111,7 @@ source of truth. This file holds what they do not say.
   a floor before the next fit (`docs/PROVENANCE.md`, «For Pax»).
 - C4: quote 0.708 with its population; the 0.581 in BENCHMARKS uses outdated Taqrib links
   (`docs/proposals/taqrib_spearman.md`).
+- B7: the Companion flag is wrong both ways, and the Companion prior does not reach Companions without
+  verdicts. The two need fixing together, with a new fit (`docs/proposals/companion_flag.md`, «For Pax»).
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.

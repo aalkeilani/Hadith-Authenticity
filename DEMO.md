@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** C4 the 0.708 headline measured again (2026-12-24), `automation/demos/2026-12-24-1432-C4.md`. It changes one sentence on the Calibration page; the last new feature is R10. Each automated run adds a note under
+**Latest demo:** B7 the «Companion» mark checked (2026-12-24), `automation/demos/2026-12-24-1738-B7.md`. A report only; the last new feature is R10. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -140,6 +140,10 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B7 (2026-12-24):** at least 408 of the 1,163 narrators marked as Companions are not
+  Companions, and at least 237 Companions have no mark. The wrong marks raise 5,060 hadith
+  scores slightly. Report: `docs/proposals/companion_flag.md`. No UI change yet; the Explorer
+  still shows the stored mark.
 - **C4 (2026-12-24):** the 0.708 agreement with Ibn Hajar's Taqrib grades was measured again
   and is right, for 1,391 well-documented narrators. Over all 3,804 graded narrators it is
   0.577. Most of the earlier rise from 0.602 came from correcting Taqrib links, not from a
