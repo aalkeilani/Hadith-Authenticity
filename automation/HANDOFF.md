@@ -7,8 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10, C3, C4, B7, B8 done. Next: D1,
-  then D2.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10, C3, C4, B7, B8, D1 done. Next: D2.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -34,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (67 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (72 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -56,6 +55,9 @@ source of truth. This file holds what they do not say.
 
 ## Known pitfalls
 
+- F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
+  both books before and after any change and read every changed unit. The recension names «يونس» and «بشر» are also
+  ordinary narrators: never cut them by name (D1).
 - `tools/bukhari/pages.py recut`: never drop a page chunk that starts a
   unit. An earlier version lost 751 Muslim units.
 - Shamela exports emit pages out of order with alternating volume labels; in
@@ -114,5 +116,7 @@ source of truth. This file holds what they do not say.
   (`docs/proposals/taqrib_spearman.md`).
 - B7: the Companion flag is wrong both ways, and the Companion prior does not reach Companions without
   verdicts. The two need fixing together, with a new fit (`docs/proposals/companion_flag.md`, «For Pax»).
+- D1: round F1b is ready for Pax's acceptance gate, with four questions in its report (the asker in Humaydi 18,
+  the name of an unnamed link, «كنا عند X», «قالت عائشة»). D1 did not open the F1 acceptance goldens: keep it so.
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.

@@ -104,5 +104,5 @@ continuity before/after, 5 examples read by eye, changed units as
 
 ## Track D — Phase-4 drafts (Pax gate; dev goldens only)
 
-- [ ] D1 F1b: revise collaboration/claude_inbox/round-F1 parsers for the 18 failure classes listed in docs/design-record/GOAL.md round 115; score on golden/golden_f1_*_dev.jsonl only; deliver to collaboration/claude_inbox/round-F1b with a report. Split into parts if needed. — in-progress 2026-12-24 23:28 UTC
+- [x] D1 F1b: revise collaboration/claude_inbox/round-F1 parsers for the 18 failure classes listed in docs/design-record/GOAL.md round 115; score on golden/golden_f1_*_dev.jsonl only; deliver to collaboration/claude_inbox/round-F1b with a report. Split into parts if needed. — done 2026-12-24: dev goldens 48/53 → 53/53; 105 of 4,249 units read a different chain, all read by eye; the acceptance goldens were not opened (Pax's gate). Four questions for Pax in the report. collaboration/claude_inbox/round-F1b/item6_roundF1b_report.md
 - [ ] D2 A2 classifier fixes (round 116): HUKMAN formula gaps, Hibban 2925 speech frame, يرفعه/يبلغ به = explicit attribution; deliver to collaboration/claude_inbox/round-A2b. — open

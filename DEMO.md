@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B8 the «Companion» badge corrected (2026-12-24), `automation/demos/2026-12-24-2032-B8.md`. Each automated run adds a note under
+**Latest demo:** D1 revised parsers for two more books (2026-12-24), `automation/demos/2026-12-24-2336-D1.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -141,6 +141,8 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **D1 (2026-12-24):** corrected chain parsers for Musnad al-Ṭayālisī and Musnad al-Ḥumaydī, two books not in
+  the Explorer yet. 105 of 4,249 units read a different chain. A proposal for Pax; no page changed.
 - **B8 (2026-12-24):** the «Companion» badge follows the biographies, not the engine's mark. 237
   narrators gain it, among them ʿUmar and Abū Hurayra; 270 now read «not a Companion». Where the
   engine differs, the page says so. Scores are unchanged. Try `#/narrator/5837`. The hosted copy
