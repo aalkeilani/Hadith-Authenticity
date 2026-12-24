@@ -33,7 +33,7 @@ if (-not $py) {
 Write-Host ("Python: " + (& $py -c "import sys; print(sys.version.split()[0])") + " ($py)")
 
 # 2. The folders the demo reads. In a sparse checkout, add any that are missing.
-$need = @("explorer", "tests", "data/canonical", "data/units", "docs/proposals/bukhari", "docs/proposals/muslim", "docs/proposals/abudawud", "docs/proposals/tirmidhi", "docs/proposals/nasai", "docs/proposals/ibnmajah")
+$need = @("explorer", "tests", "tools", "data/canonical", "data/units", "docs/proposals/bukhari", "docs/proposals/muslim", "docs/proposals/abudawud", "docs/proposals/tirmidhi", "docs/proposals/nasai", "docs/proposals/ibnmajah")
 $missing = @($need | Where-Object { -not (Test-Path $_) })
 if ($missing.Count -gt 0) {
     $sparse = (& git config --get core.sparseCheckout 2>$null)
