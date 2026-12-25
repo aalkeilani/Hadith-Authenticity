@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R14, C3, C4, B7, B8, D1, D2 done. Next: R15.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R15, C3, C4, B7, B8, D1, D2 done. Next: R16.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -42,21 +42,21 @@ source of truth. This file holds what they do not say.
   `python3 explorer/export_static.py`, then update it with the
   claude-artifacts tools (`guide` topic pages, `list_files`, `get_artifact`
   for the base version, `publish_files` with only the changed files). Data
-  total is 66.23 MB; the limit is 64 MiB (67.1 MB), so about 0.8 MB is left (`app.js` and the other page files included). A
-  corrected-text panel for another book must be packed (`PACKED` in explorer/recut_panel.py, R12).
+  total is 66.56 MB; the limit is 64 MiB (67.1 MB), so about 0.44 MB is left (`app.js` and the other page files included). A
+  corrected-text panel for another book must be packed (`PACKED` in explorer/recut_panel.py, R12; `share` stores repeated strings once, R15).
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8 and R12 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, R12 and R15 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `recut_ibn_hibban.json` (new, R12) and `texts_` muslim, abudawud, bukhari, nasai, ibnmajah.
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Commit messages carry no model name.
 
 ## Known pitfalls
 
-- `recut_ibn_hibban.json` points into `texts_ibn_hibban.json` by word (R12). Publish the two from the same export. The word
+- `recut_ibn_hibban.json` and `recut_ahmad.json` point into `texts_<book>.json` by word (R12, R15). Publish each pair from the same export. Ahmad's proposal keeps «ؤ» and «ئ», the others do not (`FORM`). The word
   folding exists twice, in `recut_panel.py` and `explorer/web/app.js`; a test compares them and needs Node.
 - Unattended runs cannot start a preview server (R12). The panel code can be run with Node on the exported data instead.
 - A2 classifier: the dev sample has no unit of the classes the verdict listed. Compare all four books before and after any

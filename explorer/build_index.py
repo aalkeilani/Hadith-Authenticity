@@ -90,7 +90,7 @@ CREATE TABLE units (id INTEGER PRIMARY KEY, book TEXT, pos INTEGER, num TEXT, nu
 CREATE TABLE unit_narrators (unit_id INTEGER, uid INTEGER);
 CREATE TABLE candidate (book TEXT, num_ascii TEXT, chains TEXT, names TEXT, fused REAL,
     best_single REAL, bottleneck INTEGER, chain_check TEXT, PRIMARY KEY (book, num_ascii));
-CREATE TABLE recut (book TEXT, pos INTEGER, kinds TEXT, segs TEXT, names TEXT, scores TEXT, PRIMARY KEY (book, pos));
+CREATE TABLE recut (book TEXT, pos INTEGER, kinds TEXT, segs TEXT, names TEXT, scores TEXT, sections TEXT, PRIMARY KEY (book, pos));
 CREATE TABLE cluster_members (cluster INTEGER, unit_id INTEGER, book TEXT, num TEXT, status TEXT);
 CREATE TABLE clusters (cluster INTEGER PRIMARY KEY, books TEXT, n_units INTEGER,
     fused REAL, best_single REAL, bottleneck INTEGER, book_scores TEXT);
@@ -344,7 +344,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
             if book in ("muwatta", "darimi", "ibn_khuzayma", "ibn_hibban"):
                 section, body = texts.get((book, f"seq:{seq}"), ("", ""))
             elif book == "ahmad":
-                mu = musnad_seq[i] if i < len(musnad_seq) and str(musnad_seq[i].get("num")) == num else None
+                # a continuation row repeats its number; the scores file writes it «13349#2»
+                mu = musnad_seq[i] if i < len(musnad_seq) and str(musnad_seq[i].get("num")) == num.split("#")[0] else None
                 section, body = ((mu.get("section") or ""), (mu.get("body") or "")) if mu else ("", "")
             else:
                 section, body = texts.get((book, f"idx:{i}"), ("", ""))
@@ -411,10 +412,10 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
     import cluster_panel   # R10: rebuilt clusters (R9 proposal, not canonical)
     stats.update(cluster_panel.add(con))
 
-    import recut_panel   # R7: corrected texts (proposals R2-R6 and R11, not canonical)
+    import recut_panel   # R7: corrected texts (proposals R2-R6, R11 and R13, not canonical)
     for b in recut_panel.BOOKS:
-        got = [(b, pos, jdump(k), jdump(s), jdump(c), jdump(f)) for pos, k, s, c, f in recut_panel.rows(b)]
-        con.executemany("INSERT INTO recut VALUES (?,?,?,?,?,?)", got)
+        got = [(b, pos, jdump(k), jdump(s), jdump(c), jdump(f), jdump(e)) for pos, k, s, c, f, e in recut_panel.rows(b)]
+        con.executemany("INSERT INTO recut VALUES (?,?,?,?,?,?,?)", got)
         stats[f"recut_{b}"] = len(got)
 
     con.executescript(INDEXES)

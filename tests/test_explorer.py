@@ -150,6 +150,13 @@ class ExplorerTests(unittest.TestCase):
                 self.assertEqual(u["recut"]["scores"][0], u["fused"])
                 self.assertLess(u["recut"]["scores"][1], 0.01)
                 self.assertEqual([len(c[0]) for c in u["recut"]["names"]], [2, 7])
+            # R15: Musnad Ahmad; hadith 8443 changes only through its section, 13349#2 has its text
+            if (ROOT / "docs/proposals/ahmad/ahmad_recut_units.jsonl").exists():
+                u = get("/api/unit?book=ahmad&num=8443")
+                self.assertEqual((u["fused"], u["recut"]["kinds"], u["recut"]["segs"]), (None, ["section_only"], []))
+                self.assertGreater(u["recut"]["scores"][1], 0.1)
+                self.assertEqual([bool(x) for x in u["recut"]["sections"]], [False, True])
+                self.assertTrue(get("/api/unit?book=ahmad&pos=13094")["body"])
         finally:
             srv.shutdown()
             srv.server_close()
@@ -197,9 +204,9 @@ class TestRecutPanel(unittest.TestCase):
             want = {}
             with f.open(encoding="utf-8") as fh:
                 for r in map(json.loads, fh):
-                    if r["canonical_pos"] is not None and r["change"]:
+                    if r["canonical_pos"] is not None and r["change"] and r["change"] != ["section_only"]:
                         want[r["canonical_pos"]] = " ".join(r["body_new"].split())
-            got = {pos: R.corrected(segs) for pos, _, segs, *_ in R.rows(book)}
+            got = {pos: R.corrected(segs) for pos, kinds, segs, *_ in R.rows(book) if kinds != ["section_only"]}
             self.assertEqual(got, want)
 
     def test_a_unit_that_does_not_come_back_is_not_packed(self):
@@ -212,38 +219,48 @@ class TestRecutPanel(unittest.TestCase):
         self.assertEqual(R.unpack(0, packed, words), segs)
         self.assertIs(R.pack(1, segs, words, index), segs)      # another unit's text
 
-    def test_browser_gives_every_packed_text_back(self):
-        # the web build's own code, run by node on every Ibn Hibban unit of the proposal
+    def test_browser_gives_every_packed_unit_back(self):
+        # the web build's own code, run by node on every packed unit (R12, R15)
         import shutil
         import subprocess
         import recut_panel as R
-        node, rows = shutil.which("node"), list(R.rows("ibn_hibban"))
-        if not node or not rows:
-            self.skipTest("needs node and the Ibn Hibban proposal")
-        texts = [["", u.get("body") or ""] for u in build_index.read_jsonl(ROOT / "data/units/item6_units_ibn_hibban_prod.jsonl")]
-        words = {i: R.fold_words(t[1]) for i, t in enumerate(texts)}
-        index = R.word_index(words)
-        packed = {pos: R.pack(pos, segs, words, index) for pos, _, segs, *_ in rows}
-        self.assertTrue(all(isinstance(s[1], (int, list)) for p in packed.values() for s in p if s[0] != "+"))
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("needs node")
         js = (ROOT / "explorer/web/app.js").read_text(encoding="utf-8")
-        code = js[js.index("function foldWords("):js.index("// end R12")] + """
-const { texts, packed, want } = JSON.parse(require("fs").readFileSync(process.argv[2], "utf8"));
-const bad = Object.keys(packed).filter((p) => JSON.stringify(unpackSegs(+p, packed[p], texts)) !== JSON.stringify(want[p]));
-console.log(JSON.stringify([Object.keys(packed).length, bad]));"""
-        with tempfile.TemporaryDirectory() as d:
-            (Path(d) / "t.js").write_text(code, encoding="utf-8")
-            data = {"texts": texts, "packed": packed, "want": {pos: segs for pos, _, segs, *_ in rows}}
-            (Path(d) / "d.json").write_text(json.dumps(data), encoding="utf-8")
-            out = subprocess.run([node, str(Path(d) / "t.js"), str(Path(d) / "d.json")], capture_output=True, text=True, check=True).stdout
-        self.assertEqual(json.loads(out), [len(rows), []])
+        code = js[js.index("function unpackRecut("):js.index("// end R12")] + """
+const { book, texts, file, want } = JSON.parse(require("fs").readFileSync(process.argv[2], "utf8"));
+const got = (p) => { const r = unpackRecut(book, +p, file, texts); return [r.kinds, r.segs, r.names, r.scores, r.sections]; };
+const bad = Object.keys(want).filter((p) => JSON.stringify(got(p)) !== JSON.stringify(want[p]));
+console.log(JSON.stringify([Object.keys(want).length, bad]));"""
+        sources = {"ibn_hibban": "item6_units_ibn_hibban_prod.jsonl", "ahmad": "musnad_units.jsonl"}
+        self.assertEqual(set(sources), set(R.PACKED))
+        for book, name in sources.items():
+            rows = {pos: r for pos, *r in R.rows(book)}
+            if not rows:
+                continue
+            texts = [["", u.get("body") or ""] for u in build_index.read_jsonl(ROOT / "data/units" / name)]
+            words = {i: R.fold_words(t[1], R.FORM.get(book, "NFKD")) for i, t in enumerate(texts)}
+            index = R.word_index(words)
+            packed = {pos: [r[0], R.pack(pos, r[1], words, index), *r[2:]] for pos, r in rows.items()}
+            self.assertTrue(all(isinstance(s[1], (int, list)) for r in packed.values() for s in r[1] if s[0] != "+"))
+            with tempfile.TemporaryDirectory() as d:
+                (Path(d) / "t.js").write_text(code, encoding="utf-8")
+                data = {"book": book, "texts": texts, "file": R.share(packed), "want": rows}
+                (Path(d) / "d.json").write_text(json.dumps(data), encoding="utf-8")
+                out = subprocess.run([node, str(Path(d) / "t.js"), str(Path(d) / "d.json")], capture_output=True, text=True, check=True).stdout
+            self.assertEqual(json.loads(out), [len(rows), []])
 
     def test_scores_are_shown_with_the_right_unit(self):
         # the score before is the stored score of that very unit
         import recut_panel as R
-        rows = list(R.rows("ibn_hibban"))
-        stored = json.loads((build_index.CANON / "item6_books_fused.json").read_text(encoding="utf-8"))["units"]["ibn_hibban"]
-        self.assertEqual([p for p, *_, sc in rows if sc[0] != stored[p].get("fused")], [])
-        self.assertEqual([p for p, _, _, names, sc in rows if names is None and sc[0] != sc[1]], [])
+        for book, name in (("ibn_hibban", "item6_books_fused.json"), ("ahmad", "musnad_ahmad_scored_v4.json")):
+            rows = list(R.rows(book))
+            stored = json.loads((build_index.CANON / name).read_text(encoding="utf-8"))["units"][book]
+            self.assertEqual([p for p, *_, sc, _ in rows if sc[0] != stored[p].get("fused")], [])
+            # the panel says why a score moves: other names, or another Companion from the section
+            self.assertEqual([p for p, _, _, names, sc, sec in rows if names is None and sec is None and sc[0] != sc[1]], [])
+            self.assertEqual([p for p, kinds, segs, _, _, sec in rows if (kinds == ["section_only"]) != (not segs) or (not segs and not sec)], [])
 
     def test_every_kind_has_a_label(self):
         import recut_panel as R

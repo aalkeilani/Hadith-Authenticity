@@ -76,23 +76,27 @@ async function candidate(book, pos, num) {
   const [chains, names, fused, bottleneck, check] = D.cand[k];
   return { chains, names, fused, bottleneck, check };
 }
-const RECUT_BOOKS = ["muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ibn_hibban"];
+const RECUT_BOOKS = ["muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ibn_hibban", "ahmad"];
 async function recutOf(book, pos) {
   // R7 corrected texts (proposals, not canonical), one file per book
   if (!RECUT_BOOKS.includes(book)) return null;
   D.recut = D.recut || {};
   if (D.recut[book] === undefined) { try { D.recut[book] = await getJSON(`recut_${book}.json`); } catch (e) { D.recut[book] = null; } }
-  const r = D.recut[book] && D.recut[book][pos];
-  if (!r) return null;
-  return { kinds: r[0], segs: r[1].some((s) => typeof s[1] !== "string") ? unpackSegs(pos, r[1], await texts(book)) : r[1], names: r[2], scores: r[3] || null };
+  return D.recut[book] && D.recut[book][pos] ? unpackRecut(book, pos, D.recut[book], await texts(book)) : null;
 }
-// R12: Ibn Hibban's segments are places in the stored texts (recut_panel.py `pack` and `unpack`).
-function foldWords(text) {
-  return text.normalize("NFKD").replace(/\p{M}/gu, "").replace(/[إأآٱ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه")
+// R12: the segments of Ibn Hibban and Ahmad are places in the stored texts (recut_panel.py `pack` and `unpack`).
+// R15: their kinds, names and sections are places in the file's list `t` (recut_panel.py `share`).
+function unpackRecut(book, pos, file, all) {
+  const r = file[pos], of = (x) => (Array.isArray(x) ? x.map(of) : file.t && x != null ? file.t[x] : x);
+  return { kinds: of(r[0]), segs: r[1].some((s) => typeof s[1] !== "string") ? unpackSegs(pos, r[1], all, book === "ahmad" ? "NFKC" : "NFKD") : r[1],
+    names: of(r[2]), scores: r[3] || null, sections: of(r[4] || null) };
+}
+function foldWords(text, form) {
+  return text.normalize(form).replace(/\p{M}/gu, "").replace(/[إأآٱ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه")
     .replace(/[^\u0621-\u064A\s]/g, " ").trim().split(/\s+/);
 }
-function unpackSegs(pos, packed, all) {
-  const words = {}, of = (p) => (words[p] = words[p] || foldWords(all[p][1]));
+function unpackSegs(pos, packed, all, form) {
+  const words = {}, of = (p) => (words[p] = words[p] || foldWords(all[p][1], form));
   let at = 0;
   return packed.map(([op, ...rest]) => {
     if (op === "+") return ["+", rest.map((x) => (typeof x === "string" ? x : of(x[0]).slice(x[1], x[1] + x[2]).join(" "))).join(" ")];
@@ -445,14 +449,15 @@ function textNote(note) {
 }
 // R12: a pointer beside the stored score, where the corrected chain scores differently.
 function recutScoreNote(r) {
-  if (!r || !r.scores || !r.names || r.scores[0] === r.scores[1]) return "";
+  if (!r || !r.scores || r.scores[0] === r.scores[1]) return "";
   return r.scores[1] == null ? "<li><span>The corrected chain (a proposal, below) gets no score.</span></li>"
     : `<li><span>The corrected chain (a proposal, below) scores</span> <b>${pct(r.scores[1])}</b></li>`;
 }
 // R7: the corrected («re-cut») text beside the text as the engine cut it. Same code in both builds.
 const RECUT_KIND = { pages_restored: "missing pages restored", foreign_pages_removed: "pages of other hadiths removed", introduction_removed: "introduction pages removed",
   headings_removed: "chapter heading removed", other_hadiths_removed: "other hadiths removed", foreign_continuation_removed: "another hadith's continuation removed", continuation_restored: "its own continuation restored",
-  next_heading_changed: "text after the hadith corrected", chain_only: "chain read differently" };
+  next_heading_changed: "text after the hadith corrected", chain_only: "chain read differently",
+  front_matter_removed: "title or preface pages removed", order: "pages put in order", section_only: "section heading corrected" };
 function recutHtml(r, book) {
   if (!r) return "";
   const cut = r.segs.map(([op, t, n]) => (op === "=" ? esc(t) : op === "-" ? `<del>${esc(t)}${n > t.split(" ").length ? " …" : ""}</del> <span class="badge" dir="auto">${n} word(s)</span>` : "")).join(" ");
@@ -460,16 +465,21 @@ function recutHtml(r, book) {
   const names = (cs) => (cs && cs.length ? cs.map((c) => `<div class="ar" dir="rtl">${c.map(esc).join(" ← ")}</div>`).join("") : '<div class="muted">The engine\'s extractor finds no chain here.</div>');
   const same = r.kinds.includes("chain_only"), sc = r.scores, count = (cs) => (cs || []).reduce((a, c) => a + c.length, 0);
   const val = (x) => (x == null ? '<b class="noscore">no score</b>' : `<b>${pct(x)}</b>`);
-  // R12: only Ibn Hibban's proposal has scores
-  const score = !sc ? "" : !r.names ? '<p class="muted">The names in the chain do not change, so the score stays the same.</p>'
-    : `<p><span>Score with the chain as cut:</span> ${val(sc[0])} · <span>with the corrected chain:</span> ${val(sc[1])}</p>
-      ${sc[0] != null && sc[1] != null && sc[1] < sc[0] && count(r.names[1]) > count(r.names[0]) ? '<p class="muted">The chain was cut short, and a chain with fewer names usually scores higher. The lower score is for the longer chain.</p>' : ""}
+  // R15: the Companion taken from the section heading; where only that changes, the text is not compared
+  const only = r.kinds.includes("section_only"), sec = r.sections, who = (x) => (x ? `<b class="ar" dir="rtl">${esc(x)}</b>` : "<b>none</b>");
+  const section = !sec ? "" : `<p><span>Companion taken from the section heading, as stored:</span> ${who(sec[0])} · <span>corrected:</span> ${who(sec[1])}</p>
+      <p class="muted">When the last name in a chain matches no narrator, the engine puts the Companion named in the section heading there.</p>`;
+  // R12: only the proposals for Ibn Hibban and Ahmad have scores
+  const score = !sc ? "" : !r.names && !sec ? '<p class="muted">The names in the chain do not change, so the score stays the same.</p>'
+    : `<p><span>${only ? "Score as stored:" : "Score with the chain as cut:"}</span> ${val(sc[0])} · <span>with the corrected chain:</span> ${val(sc[1])}</p>
+      ${sc[0] != null && sc[1] != null && sc[1] < sc[0] && r.names && count(r.names[1]) > count(r.names[0]) ? '<p class="muted">The chain was cut short, and a chain with fewer names usually scores higher. The lower score is for the longer chain.</p>' : ""}
       <p class="muted">Scored with the engine's own code. The corrected chains were not checked against hand-read chains.</p>`;
-  return `<h3>Corrected text (proposal)</h3>
-  <div class="card recut"><b>${same ? "This hadith's text is right, but the engine misread its chain." : "This hadith's text was cut wrongly."}</b> <span>${r.kinds.map((k) => `<span class="badge warn">${esc(RECUT_KIND[k] || k)}</span>`).join(" ")}</span>
-    <p class="muted"><span>${same ? "The source file has a row of dots inside the chain, where a page holds only footnotes." : book === "muslim" ? "The engine misses where some hadiths and chapter headings begin, so their text was added to the hadith before them." : "The source file has its pages out of order, so some hadiths lost text or took in text that is not theirs."}</span> <span>${sc ? "The correction is a proposal for Pax to adopt or reject; it is not canonical, and the chain score at the top of this page does not use it." : "The corrected text is a proposal for Pax to adopt or reject; it is not canonical, and the score on this page does not use it."}</span></p>
+  return `<h3>${only ? "Corrected section (proposal)" : "Corrected text (proposal)"}</h3>
+  <div class="card recut"><b>${only ? "This hadith's text is right, but the engine used the wrong section heading for it." : same ? "This hadith's text is right, but the engine misread its chain." : "This hadith's text was cut wrongly."}</b> <span>${r.kinds.map((k) => `<span class="badge warn">${esc(RECUT_KIND[k] || k)}</span>`).join(" ")}</span>
+    <p class="muted"><span>${only ? "In the source file the pages are out of order, and each volume's title page reads like a section heading." : same ? "The source file has a row of dots inside the chain, where a page holds only footnotes." : book === "muslim" ? "The engine misses where some hadiths and chapter headings begin, so their text was added to the hadith before them." : "The source file has its pages out of order, so some hadiths lost text or took in text that is not theirs."}</span> <span>${sc ? "The correction is a proposal for Pax to adopt or reject; it is not canonical, and the chain score at the top of this page does not use it." : "The corrected text is a proposal for Pax to adopt or reject; it is not canonical, and the score on this page does not use it."}</span></p>
+    ${section}
     ${score}
-    ${same ? "" : `<div class="two"><div><h4>As the engine cut it</h4><div class="text" dir="rtl">${cut}</div>${r.segs.some((s) => s[0] === "-") ? '<p class="muted">Struck out: does not belong here. Only its opening words are shown.</p>' : ""}</div>
+    ${same || only ? "" : `<div class="two"><div><h4>As the engine cut it</h4><div class="text" dir="rtl">${cut}</div>${r.segs.some((s) => s[0] === "-") ? '<p class="muted">Struck out: does not belong here. Only its opening words are shown.</p>' : ""}</div>
     <div><h4>Corrected text</h4><div class="text" dir="rtl">${fixed}</div>${r.segs.some((s) => s[0] === "+") ? '<p class="muted">Underlined: text that was missing.</p>' : ""}</div></div>`}
     ${r.names ? `<details${sc ? " open" : ""}><summary>Names the engine reads in the chain change</summary><div class="two"><div><h4>Before</h4>${names(r.names[0])}</div><div><h4>After</h4>${names(r.names[1])}</div></div><p class="muted">${sc ? "Names as extracted, collector's shaykh first." : "Names as extracted, collector's shaykh first. They are not matched to narrators or scored."}</p></details>` : ""}</div>`;
 }
@@ -755,6 +765,12 @@ const AR_UI = {
   "its own continuation restored": "أعيدت تتمته",
   "text after the hadith corrected": "صُحِّح ما بعد الحديث",
   "chain read differently": "يُقرأ السند قراءة أخرى",
+  "title or preface pages removed": "حُذفت صفحات العنوان أو المقدمة", "pages put in order": "رُتِّبت الصفحات", "section heading corrected": "صُحِّح عنوان المسند",
+  "Corrected section (proposal)": "عنوان المسند المصحَّح (اقتراح)",
+  "This hadith's text is right, but the engine used the wrong section heading for it.": "نص هذا الحديث صحيح، لكن المحرّك أخذ له عنوان مسند غير عنوانه.",
+  "In the source file the pages are out of order, and each volume's title page reads like a section heading.": "صفحات الملف المصدر غير مرتبة، وصفحة العنوان في كل مجلد تُقرأ كأنها عنوان مسند.",
+  "Companion taken from the section heading, as stored:": "الصحابي المأخوذ من عنوان المسند، كما خُزِّن:", "corrected:": "بعد التصحيح:", "none": "لا أحد", "Score as stored:": "الدرجة كما خُزِّنت:",
+  "When the last name in a chain matches no narrator, the engine puts the Companion named in the section heading there.": "إذا لم يطابق آخر اسم في السند راويًا، وضع المحرّك مكانه الصحابي المسمَّى في عنوان المسند.",
   "no score": "بلا درجة",
   "The names in the chain do not change, so the score stays the same.": "لا تتغير الأسماء في السند، فتبقى الدرجة كما هي.",
   "Score with the chain as cut:": "الدرجة بالسند كما قُطع:", "with the corrected chain:": "بالسند المصحَّح:",

@@ -41,7 +41,7 @@ fi
 echo "Python: $("$PY" -c 'import sys; print(sys.version.split()[0])') ($PY)"
 
 # 2. The folders the demo reads. In a sparse checkout, add any that are missing.
-NEED="explorer tests tools data/canonical data/units docs/proposals/bukhari docs/proposals/muslim docs/proposals/abudawud docs/proposals/tirmidhi docs/proposals/nasai docs/proposals/ibnmajah docs/proposals/ibn_hibban docs/proposals/unit_texts docs/proposals/clusters"
+NEED="explorer tests tools data/canonical data/units docs/proposals/bukhari docs/proposals/muslim docs/proposals/abudawud docs/proposals/tirmidhi docs/proposals/nasai docs/proposals/ibnmajah docs/proposals/ibn_hibban docs/proposals/ahmad docs/proposals/unit_texts docs/proposals/clusters"
 MISSING=""
 for d in $NEED; do [ -d "$d" ] || MISSING="$MISSING $d"; done
 if [ -n "$MISSING" ]; then

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R14 corrected chapters of three books (2026-12-25), `automation/demos/2026-12-25-1437-R14.md`. Each automated run adds a note under
+**Latest demo:** R15 corrected texts on Musnad Aḥmad's pages (2026-12-25), `automation/demos/2026-12-25-1736-R15.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -119,7 +119,8 @@ To check that everything works, run `./run_demo.sh --check`.
    demo (findings F-1 to F-3).
    *Corrected text:* open position 60 (`#/hadith/muslim/@59`). The panel strikes
    out a passage of Muslim's introduction that was glued to the hadith. In Ibn Ḥibbān it also
-   compares the scores: open `#/hadith/ibn_hibban/@1793`.
+   compares the scores: open `#/hadith/ibn_hibban/@1793`. In Musnad Aḥmad some hadiths only had the wrong section
+   heading: open `#/hadith/ahmad/8443`.
    *Right text:* positions 59 and 368 (`@58`, `@367`) are both number 64. Each now
    shows its own text; «text replaced» marks where the project's file had another
    hadith.
@@ -142,6 +143,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R15 (2026-12-25):** 6,032 pages of Musnad Aḥmad show the correction beside the text as the engine cut it, and both scores. 668 of
+  them only had the wrong section heading: try `#/hadith/ahmad/8443`, which has no score today and gets 16.4%. A proposal; the
+  stored scores are unchanged. The hosted copy does not have this yet.
 - **R14 (2026-12-25):** in al-Dārimī, Ibn Khuzayma and the Muwaṭṭaʾ, the chapter name shown above the text is wrong for almost every
   hadith (8,330 of 8,470 for certain), and 142 texts carry a piece of another report. Corrected chapters and texts are ready as a proposal;
   scores hardly move. No page changed yet (R16). Report: `docs/proposals/chapter_sections.md`.

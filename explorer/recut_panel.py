@@ -1,7 +1,7 @@
 """R7: corrected («re-cut») texts beside the text the engine cut, for display.
 
 Reads the proposals in docs/proposals/<book>/<book>_recut_units.jsonl (R2-R6,
-R11; NOT canonical) and turns each changed unit into a short list of segments:
+R11, R13; NOT canonical) and turns each changed unit into a short list of segments:
 
     ["=", text]             in both texts
     ["+", text]             only in the corrected text (restored)
@@ -14,18 +14,25 @@ R12: Ibn Hibban's segments take 4.7 MB, more than the hosted copy has left. Its
 missing passages are nearly all in the book already, attached to another unit, so
 `pack` replaces words by their place in the stored texts, which the browser loads
 anyway. `unpack` is the reverse; explorer/web/app.js has the same in JS.
+
+R15: Musnad Ahmad. Its rows leave out the old text (it is the stored one), spell hamza
+seats out, and may change only the Companion that the engine takes from the section.
 """
 from __future__ import annotations
 
 import json
 import re
 import unicodedata
+from collections import Counter
 from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BOOKS = ("muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ibn_hibban")
-PACKED = ("ibn_hibban",)
+BOOKS = ("muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ibn_hibban", "ahmad")
+PACKED = ("ibn_hibban", "ahmad")
+FORM = {"ahmad": "NFKC"}      # its proposal keeps «ؤ» and «ئ»; the others write «و» and «ي»
+STORED = {"ahmad": ROOT / "data" / "units" / "musnad_units.jsonl"}   # old texts, line = canonical_pos
+KIND = {"dots_removed": "chain_only"}   # the same fault, under R11's name
 OPENING = 14      # words shown of a removed passage
 MIN_SAME = 5      # a shorter match between two changes is chance («عن», «قال»)
 RUN = 8           # shortest passage worth pointing to instead of writing out
@@ -63,26 +70,41 @@ def corrected(segs: list) -> str:
     return " ".join(s[1] for s in segs if s[0] != "-")
 
 
+def section_companions(r: dict):
+    """[before, after]: the section whose Companion the engine put in place of a last name it
+    could not match, None where it did not. None for the pair if the bound chain is unchanged."""
+    if not r.get("bound_changed") or not (r.get("clamped_old") or r.get("clamped_new")):
+        return None
+    return [" ".join(r[f"section_{t}"].split()) if r[f"clamped_{t}"] else None for t in ("old", "new")]
+
+
 def rows(book: str):
-    """-> (canonical position, change kinds, segments, chains or None, scores or None)
-    per changed unit. Scores are [stored, with the corrected chain]; only R11 has them."""
+    """-> (canonical position, change kinds, segments, chains or None, scores or None, sections or None)
+    per changed unit. Scores are [stored, with the corrected chain]; only R11 and R13 have them.
+    Where only the section changes there are no segments: the text is the stored one."""
     f = ROOT / "docs" / "proposals" / book / f"{book}_recut_units.jsonl"
     if not f.exists():
         return
+    stored = None
+    if book in STORED:
+        with STORED[book].open(encoding="utf-8") as fh:
+            stored = [json.loads(line)["body"] for line in fh if line.strip()]
     with f.open(encoding="utf-8") as fh:
         for line in fh:
             r = json.loads(line)
             if r["canonical_pos"] is None or not r["change"]:
                 continue
-            kinds = [k for k in r["change"] if k != "introduction_label_removed"]
+            kinds = [KIND.get(k, k) for k in r["change"] if k != "introduction_label_removed"]
             chains = [r["chains_old"], r["chains_new"]] if r["chains_changed"] else None
             scores = [r["score_old"], r["score_new"]] if "score_new" in r else None
-            yield r["canonical_pos"], kinds, segments(r["body_old"], r["body_new"]), chains, scores
+            old = r["body_old"] if stored is None else " ".join(fold_words(stored[r["canonical_pos"]], FORM[book]))
+            segs = [] if kinds == ["section_only"] else segments(old, r["body_new"])
+            yield r["canonical_pos"], kinds, segs, chains, scores, section_companions(r)
 
 
-def fold_words(text: str) -> list:
+def fold_words(text: str, form: str = "NFKD") -> list:
     """The spelling of the proposal files: no vowel signs, one alef, letters only."""
-    s = "".join(c for c in unicodedata.normalize("NFKD", text) if not unicodedata.combining(c))
+    s = "".join(c for c in unicodedata.normalize(form, text) if not unicodedata.combining(c))
     s = re.sub("[إأآٱ]", "ا", s).replace("ى", "ي").replace("ة", "ه")
     return re.sub("[^\u0621-\u064A\\s]", " ", s).split()
 
@@ -136,3 +158,22 @@ def unpack(pos: int, packed: list, words: dict) -> list:
         out.append(["=", " ".join(held)] if op == "=" else ["-", " ".join(held), n])
         at += n
     return out
+
+
+def share(book: dict) -> dict:
+    """R15: {pos: [kinds, segments, names, scores, sections]} with every kind, name and section as
+    a place in one list, "t", because the same few thousand strings come back all the time."""
+    count = Counter()
+
+    def walk(x, leaf):
+        return [walk(y, leaf) for y in x] if isinstance(x, list) else None if x is None else leaf(x)
+
+    def add(x):
+        count[x] += 1
+
+    for r in book.values():
+        walk([r[0], *r[2:3], *r[4:]], add)
+    table = [k for k, _ in count.most_common()]
+    at = {k: i for i, k in enumerate(table)}.__getitem__
+    return {"t": table, **{p: [walk(r[0], at), r[1], walk(r[2], at), *r[3:4], *(walk(x, at) for x in r[4:])]
+                           for p, r in book.items()}}

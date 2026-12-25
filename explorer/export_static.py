@@ -95,19 +95,20 @@ def main():
     if cand:
         sizes["cand_bukhari.json"] = dump("cand_bukhari.json", cand)
 
-    # recut_<book>.json (R7): {pos: [kinds, segments, [names before, after] or null, [score before, after]?]}
-    # Corrected texts (proposals R2-R6 and R11, not canonical); loaded on demand.
-    # Ibn Hibban's segments are packed (R12): places in texts_ibn_hibban.json, see recut_panel.pack.
+    # recut_<book>.json (R7): {pos: [kinds, segments, [names before, after] or null, [score before, after]?, [section before, after]?]}
+    # Corrected texts (proposals R2-R6, R11 and R13, not canonical); loaded on demand.
+    # Ibn Hibban and Ahmad are packed: segments are places in texts_<book>.json (R12, recut_panel.pack),
+    # kinds, names and sections are places in the file's own list "t" (R15, recut_panel.share).
     try:
         recut = {}
-        for book, pos, *cols in con.execute("SELECT book, pos, kinds, segs, names, scores FROM recut ORDER BY book, pos"):
-            k, s, c, f = map(json.loads, cols)
-            recut.setdefault(book, {})[pos] = [k, s, c] + ([[r4(x) for x in f]] if f else [])
+        for book, pos, *cols in con.execute("SELECT book, pos, kinds, segs, names, scores, sections FROM recut ORDER BY book, pos"):
+            k, s, c, f, e = map(json.loads, cols)
+            recut.setdefault(book, {})[pos] = [k, s, c] + ([[r4(x) for x in f]] if f else []) + ([e] if e else [])
         for book, d in recut.items():
             if book in recut_panel.PACKED:
-                words = {p: recut_panel.fold_words(b or "") for p, b in con.execute("SELECT pos, body FROM units WHERE book=?", (book,))}
+                words = {p: recut_panel.fold_words(b or "", recut_panel.FORM.get(book, "NFKD")) for p, b in con.execute("SELECT pos, body FROM units WHERE book=?", (book,))}
                 index = recut_panel.word_index(words)
-                d = {p: [r[0], recut_panel.pack(p, r[1], words, index), *r[2:]] for p, r in d.items()}
+                d = recut_panel.share({p: [r[0], recut_panel.pack(p, r[1], words, index), *r[2:]] for p, r in d.items()})
             sizes[f"recut_{book}.json"] = dump(f"recut_{book}.json", d)
     except sqlite3.OperationalError:
         pass
