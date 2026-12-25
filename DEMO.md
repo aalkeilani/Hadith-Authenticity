@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R16 right chapters in three books (2026-12-25), `automation/demos/2026-12-25-2035-R16.md`. Each automated run adds a note under
+**Latest demo:** R17 room in the hosted copy (2026-12-25), `automation/demos/2026-12-25-2332-R17.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -144,6 +144,8 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R17 (2026-12-25):** nothing new to see. The corrected texts of Muslim and the four Sunan books take less than half the space in the
+  browser-only build, so the next features fit again. The 4,122 pages show exactly what they showed before.
 - **R16 (2026-12-25):** 8,362 pages of al-Dārimī, Ibn Khuzayma and the Muwaṭṭaʾ show the right chapter, and 3,381 the corrected text.
   Where the place is inferred, the page says so. 1,463 entries of Ibn Khuzayma are marked as editors' gradings, not hadiths. Try
   `#/hadith/muwatta/@982`. A proposal; the stored scores are unchanged. The hosted copy does not have this yet.

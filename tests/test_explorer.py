@@ -227,8 +227,25 @@ class TestRecutPanel(unittest.TestCase):
         self.assertEqual(R.unpack(0, packed, words), segs)
         self.assertIs(R.pack(1, segs, words, index), segs)      # another unit's text
 
+    @staticmethod
+    def six_books_texts(book):
+        """The texts by position as build_index stores them: the unit's own text (R8) where there is one."""
+        own = build_index.own_texts()
+        units = {u["idx"]: u.get("matn") or "" for u in build_index.read_jsonl(ROOT / "data/units/matn_units.jsonl")
+                 if u["book"] == book}
+        return [own.get((book, i), (units.get(i, ""), None))[0] for i in range(max(units) + 1)]
+
+    def test_words_by_number(self):
+        # R17: places where a stored text has five words or more, otherwise numbers, the most frequent word first
+        import recut_panel as R
+        words = {0: list("ابتثجح"), 1: list("سشص")}
+        segs = [["=", "ن ن ا ب ت ث ج ح"], ["-", "س ش ص", 40], ["+", "ن"]]
+        rows, table = R.number_words({7: [["k"], segs, None]}, words)
+        self.assertEqual(rows, {7: [["k"], [["=", 0, 0, [0, 0, 6]], ["-", 40, 1, 2, 3], ["+", 0]], None]})
+        self.assertEqual(table, list("نسشص"))
+
     def test_browser_gives_every_packed_unit_back(self):
-        # the web build's own code, run by node on every packed unit (R12, R15)
+        # the web build's own code, run by node on every packed unit (R12, R15, R17)
         import shutil
         import subprocess
         import recut_panel as R
@@ -244,18 +261,23 @@ console.log(JSON.stringify([Object.keys(want).length, bad]));"""
         sources = {"ibn_hibban": "item6_units_ibn_hibban_prod.jsonl", "ahmad": "musnad_units.jsonl",
                    **{b: f"item6_units_{b}_prod.jsonl" for b in ("darimi", "ibn_khuzayma", "muwatta")}}
         self.assertEqual(set(sources), set(R.PACKED))
-        for book, name in sources.items():
+        self.assertEqual(set(R.PACKED) | set(R.NUMBERED), set(R.BOOKS))
+        bodies = {book: [u.get("body") or "" for u in build_index.read_jsonl(ROOT / "data/units" / name)]
+                  for book, name in sources.items()}
+        bodies.update({book: self.six_books_texts(book) for book in R.NUMBERED})
+        for book, stored in bodies.items():
             rows = {pos: r for pos, *r in R.rows(book)}
             if not rows:
                 continue
-            texts = [["", u.get("body") or ""] for u in build_index.read_jsonl(ROOT / "data/units" / name)]
-            words = {i: R.fold_words(t[1], R.FORM.get(book, "NFKD")) for i, t in enumerate(texts)}
-            index = R.word_index(words)
-            packed = {pos: [r[0], R.pack(pos, r[1], words, index), *r[2:]] for pos, r in rows.items()}
-            self.assertTrue(all(isinstance(s[1], (int, list)) for r in packed.values() for s in r[1] if s[0] != "+"))
+            texts = [["", b] for b in stored]
+            file = R.pack_book(book, rows, enumerate(stored))
+            if book in R.PACKED:
+                self.assertTrue(all(isinstance(s[1], int) for p in rows for s in file[p][1] if s[0] != "+"))
+            else:       # R17: nothing is written out
+                self.assertTrue(all(isinstance(x, (int, list)) for p in rows for s in file[p][1] for x in s[1:]))
             with tempfile.TemporaryDirectory() as d:
                 (Path(d) / "t.js").write_text(code, encoding="utf-8")
-                data = {"book": book, "texts": texts, "file": R.share(packed), "want": rows}
+                data = {"book": book, "texts": texts, "file": file, "want": rows}
                 (Path(d) / "d.json").write_text(json.dumps(data), encoding="utf-8")
                 out = subprocess.run([node, str(Path(d) / "t.js"), str(Path(d) / "d.json")], capture_output=True, text=True, check=True).stdout
             self.assertEqual(json.loads(out), [len(rows), []])

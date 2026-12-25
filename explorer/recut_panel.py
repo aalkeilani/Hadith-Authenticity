@@ -20,6 +20,10 @@ seats out, and may change only the Companion that the engine takes from the sect
 
 R16: al-Darimi, Ibn Khuzayma and the Muwatta. Here `rows` gives only the units whose text
 changes; their chapters are in chapter_panel.py.
+
+R17: Muslim and the four Sunan books. Their stored texts hold the matn alone, but the proposals'
+texts start at the isnad, so `pack` cannot count along the stored text. `number_words` writes every
+segment as places where a stored text has the words, and otherwise as numbers in the file's word list, "w".
 """
 from __future__ import annotations
 
@@ -33,6 +37,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BOOKS = ("muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ibn_hibban", "ahmad", "darimi", "ibn_khuzayma", "muwatta")
 PACKED = ("ibn_hibban", "ahmad", "darimi", "ibn_khuzayma", "muwatta")
+NUMBERED = ("muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah")    # R17: stored texts without isnads
 FORM = {"ahmad": "NFKC"}      # its proposal keeps «ؤ» and «ئ»; the others write «و» and «ي»
 STORED = {"ahmad": ROOT / "data" / "units" / "musnad_units.jsonl"}   # old texts, line = canonical_pos
 KIND = {"dots_removed": "chain_only",    # the same faults, under other tasks' names
@@ -42,6 +47,7 @@ NOT_TEXT = ("introduction_label_removed", "section_changed", "chapter_only")
 OPENING = 14      # words shown of a removed passage
 MIN_SAME = 5      # a shorter match between two changes is chance («عن», «قال»)
 RUN = 8           # shortest passage worth pointing to instead of writing out
+RUN_NUMBERED = 5  # the same where a word costs a number, not its letters
 
 
 def segments(old: str, new: str) -> list:
@@ -120,25 +126,25 @@ def fold_words(text: str, form: str = "NFKD") -> list:
     return re.sub("[^\u0621-\u064A\\s]", " ", s).split()
 
 
-def word_index(words: dict) -> dict:
-    """{RUN words: (position, first word)} over all stored texts of a book."""
+def word_index(words: dict, run: int = RUN) -> dict:
+    """{`run` words: (position, first word)} over all stored texts of a book."""
     index = {}
     for pos, w in words.items():
-        for i in range(len(w) - RUN + 1):
-            index.setdefault(tuple(w[i:i + RUN]), (pos, i))
+        for i in range(len(w) - run + 1):
+            index.setdefault(tuple(w[i:i + run]), (pos, i))
     return index
 
 
-def pack_words(ws: list, words: dict, index: dict) -> list:
+def pack_words(ws: list, words: dict, index: dict, run: int = RUN) -> list:
     """A passage as places [position, first word, count] and, where no stored text has it, plain text."""
     out, plain, i = [], [], 0
     while i < len(ws):
-        hit = index.get(tuple(ws[i:i + RUN]))
+        hit = index.get(tuple(ws[i:i + run]))
         if hit is None:
             plain.append(ws[i])
             i += 1
             continue
-        (pos, start), n = hit, RUN
+        (pos, start), n = hit, run
         there = words[pos]
         while i + n < len(ws) and start + n < len(there) and there[start + n] == ws[i + n]:
             n += 1
@@ -169,6 +175,36 @@ def unpack(pos: int, packed: list, words: dict) -> list:
         out.append(["=", " ".join(held)] if op == "=" else ["-", " ".join(held), n])
         at += n
     return out
+
+
+def number_words(rows: dict, words: dict) -> tuple:
+    """R17 -> (rows, word list). Each segment becomes ["=" or "+", item, ...] or ["-", length, item, ...];
+    an item is a place [position, first word, count] or the number of one word in the list."""
+    index, count = word_index(words, RUN_NUMBERED), Counter()
+
+    def items(text):
+        out = []
+        for x in pack_words(text.split(), words, index, RUN_NUMBERED):
+            out += x.split() if isinstance(x, str) else [x]
+        count.update(x for x in out if isinstance(x, str))
+        return out
+
+    packed = {p: [r[0], [[s[0], *s[2:], *items(s[1])] for s in r[1]], *r[2:]] for p, r in rows.items()}
+    table = [w for w, _ in count.most_common()]
+    at = {w: i for i, w in enumerate(table)}
+    # the sign, and the length of a removed passage, are kept; only the words after them become numbers
+    return {p: [r[0], [[at[x] if i and isinstance(x, str) else x for i, x in enumerate(s)] for s in r[1]], *r[2:]]
+            for p, r in packed.items()}, table
+
+
+def pack_book(book: str, rows: dict, bodies) -> dict:
+    """recut_<book>.json from {pos: [kinds, segments, names, scores?, sections?]} and (pos, stored text) pairs."""
+    words = {p: fold_words(b or "", FORM.get(book, "NFKD")) for p, b in bodies}
+    if book in NUMBERED:
+        numbered, table = number_words(rows, words)
+        return {"w": table, **share(numbered)}
+    index = word_index(words)
+    return share({p: [r[0], pack(p, r[1], words, index), *r[2:]] for p, r in rows.items()})
 
 
 def share(book: dict) -> dict:

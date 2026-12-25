@@ -98,19 +98,16 @@ def main():
 
     # recut_<book>.json (R7): {pos: [kinds, segments, [names before, after] or null, [score before, after]?, [section before, after]?]}
     # Corrected texts (proposals R2-R6, R11, R13 and R14, not canonical); loaded on demand.
-    # From Ibn Hibban on they are packed: segments are places in texts_<book>.json (R12, recut_panel.pack),
-    # kinds, names and sections are places in the file's own list "t" (R15, recut_panel.share).
+    # All are packed (recut_panel.pack_book): segments are places in texts_<book>.json (R12), with a word
+    # list "w" for Muslim and the Sunan books (R17); kinds, names and sections are places in the list "t" (R15).
     try:
         recut = {}
         for book, pos, *cols in con.execute("SELECT book, pos, kinds, segs, names, scores, sections FROM recut ORDER BY book, pos"):
             k, s, c, f, e = map(json.loads, cols)
             recut.setdefault(book, {})[pos] = [k, s, c] + ([[r4(x) for x in f]] if f else []) + ([e] if e else [])
         for book, d in recut.items():
-            if book in recut_panel.PACKED:
-                words = {p: recut_panel.fold_words(b or "", recut_panel.FORM.get(book, "NFKD")) for p, b in con.execute("SELECT pos, body FROM units WHERE book=?", (book,))}
-                index = recut_panel.word_index(words)
-                d = recut_panel.share({p: [r[0], recut_panel.pack(p, r[1], words, index), *r[2:]] for p, r in d.items()})
-            sizes[f"recut_{book}.json"] = dump(f"recut_{book}.json", d)
+            bodies = con.execute("SELECT pos, body FROM units WHERE book=?", (book,))
+            sizes[f"recut_{book}.json"] = dump(f"recut_{book}.json", recut_panel.pack_book(book, d, bodies))
     except sqlite3.OperationalError:
         pass
 

@@ -86,14 +86,20 @@ async function recutOf(book, pos) {
 }
 // R12: from Ibn Hibban on, the segments are places in the stored texts (recut_panel.py `pack` and `unpack`).
 // R15: their kinds, names and sections are places in the file's list `t` (recut_panel.py `share`).
+// R17: Muslim and the Sunan books have a word list `w` as well (recut_panel.py `number_words`).
 function unpackRecut(book, pos, file, all) {
   const r = file[pos], of = (x) => (Array.isArray(x) ? x.map(of) : file.t && x != null ? file.t[x] : x);
-  return { kinds: of(r[0]), segs: r[1].some((s) => typeof s[1] !== "string") ? unpackSegs(pos, r[1], all, book === "ahmad" ? "NFKC" : "NFKD") : r[1],
+  return { kinds: of(r[0]), segs: file.w ? unpackNumbered(r[1], file.w, all) : r[1].some((s) => typeof s[1] !== "string") ? unpackSegs(pos, r[1], all, book === "ahmad" ? "NFKC" : "NFKD") : r[1],
     names: of(r[2]), scores: r[3] || null, sections: of(r[4] || null) };
 }
 function foldWords(text, form) {
   return text.normalize(form).replace(/\p{M}/gu, "").replace(/[إأآٱ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه")
     .replace(/[^\u0621-\u064A\s]/g, " ").trim().split(/\s+/);
+}
+function unpackNumbered(packed, list, all) {
+  const words = {}, of = (p) => (words[p] = words[p] || foldWords(all[p][1], "NFKD"));
+  const text = (items) => items.map((x) => (Array.isArray(x) ? of(x[0]).slice(x[1], x[1] + x[2]).join(" ") : list[x])).join(" ");
+  return packed.map(([op, ...rest]) => (op === "-" ? [op, text(rest.slice(1)), rest[0]] : [op, text(rest)]));
 }
 function unpackSegs(pos, packed, all, form) {
   const words = {}, of = (p) => (words[p] = words[p] || foldWords(all[p][1], form));
