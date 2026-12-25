@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10, C3, C4, B7, B8, D1 done. Next: D2.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R10, C3, C4, B7, B8, D1, D2 done. Next: R11.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -55,6 +55,9 @@ source of truth. This file holds what they do not say.
 
 ## Known pitfalls
 
+- A2 classifier: the dev sample has no unit of the classes the verdict listed. Compare all four books before and after any
+  change (`tools/a2/run_a2.py`) and read the changed units (D2). Ibn Hibban's stored bodies often continue with another
+  hadith after three or more line breaks: stop there until R11 is done.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
   both books before and after any change and read every changed unit. The recension names «يونس» and «بشر» are also
   ordinary narrators: never cut them by name (D1).
@@ -118,5 +121,7 @@ source of truth. This file holds what they do not say.
   verdicts. The two need fixing together, with a new fit (`docs/proposals/companion_flag.md`, «For Pax»).
 - D1: round F1b is ready for Pax's acceptance gate, with four questions in its report (the asker in Humaydi 18,
   the name of an unnamed link, «كنا عند X», «قالت عائشة»). D1 did not open the F1 acceptance goldens: keep it so.
+- D2: round A2b is ready for Pax's gate, with five questions in its report («مثله», «كنا نفعل» without the era, «فُرضت», who may say
+  «أُمِرَ», «عصى الله ورسوله»). D2 did not open the A2 golden set: keep it so.
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.

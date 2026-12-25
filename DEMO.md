@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** D1 revised parsers for two more books (2026-12-24), `automation/demos/2026-12-24-2336-D1.md`. Each automated run adds a note under
+**Latest demo:** D2 corrected attribution classifier (2026-12-25), `automation/demos/2026-12-25-0240-D2.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -141,6 +141,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **D2 (2026-12-25):** the classifier that says whether a report goes back to the Prophet, a Companion or a later man is
+  corrected: 936 of 17,716 units get another label. A proposal for Pax; no page changed. It also showed that about a third
+  of Ibn Ḥibbān's stored texts have other text attached, mostly from a different hadith (next task, R11).
 - **D1 (2026-12-24):** corrected chain parsers for Musnad al-Ṭayālisī and Musnad al-Ḥumaydī, two books not in
   the Explorer yet. 105 of 4,249 units read a different chain. A proposal for Pax; no page changed.
 - **B8 (2026-12-24):** the «Companion» badge follows the biographies, not the engine's mark. 237
