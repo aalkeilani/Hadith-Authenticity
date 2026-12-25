@@ -121,6 +121,7 @@ def api_unit(q):
     u["bottleneck_narrator"] = narrator_brief(u["bottleneck"])
     u["candidate"] = candidate_for(book, u["num_ascii"], u["pos"])
     u["recut"] = recut_for(book, u["pos"])
+    u["chapter"] = chapter_for(book, u["pos"])
     if u["fused"] is not None:
         below = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused < ?", (book, u["fused"])).fetchone()[0]
         total = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused IS NOT NULL", (book,)).fetchone()[0]
@@ -135,6 +136,15 @@ def recut_for(book, pos):
     except sqlite3.OperationalError:   # index built before R15
         return None
     return dict(zip(("kinds", "segs", "names", "scores", "sections"), map(json.loads, r))) if r else None
+
+
+def chapter_for(book, pos):
+    """R16: the right chapter (R14 proposal, not canonical), or None for the other books."""
+    try:
+        r = db().execute("SELECT state, chapter, sure FROM chapter WHERE book=? AND pos=?", (book, pos)).fetchone()
+    except sqlite3.OperationalError:   # index built before R16
+        return None
+    return {"state": r["state"], "chapter": r["chapter"], "sure": bool(r["sure"])} if r else None
 
 
 def cluster_for(unit_id):
@@ -258,6 +268,10 @@ def api_card(q):
         "hops": u.get("hops"),
         "text": {"section": u["section"], "body": u["body"], "note": u["text_note"]},
     }
+    ch = u.get("chapter")
+    if ch:
+        card["chapter_proposal"] = {"status": "R14 proposal, not canonical", "stored_chapter": ch["state"],
+                                    "chapter": ch["chapter"], "place_inferred": ch["chapter"] is not None and not ch["sure"]}
     cl = u.get("cluster")
     if cl and not cl.get("ambiguous"):
         card["corroboration"] = {"cluster": cl["cluster"], "cluster_score": cl.get("fused"),

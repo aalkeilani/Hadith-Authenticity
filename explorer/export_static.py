@@ -15,6 +15,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import chapter_panel  # noqa: E402
 import recut_panel  # noqa: E402
 from build_index import DEFAULT_DB, build  # noqa: E402
 
@@ -96,8 +97,8 @@ def main():
         sizes["cand_bukhari.json"] = dump("cand_bukhari.json", cand)
 
     # recut_<book>.json (R7): {pos: [kinds, segments, [names before, after] or null, [score before, after]?, [section before, after]?]}
-    # Corrected texts (proposals R2-R6, R11 and R13, not canonical); loaded on demand.
-    # Ibn Hibban and Ahmad are packed: segments are places in texts_<book>.json (R12, recut_panel.pack),
+    # Corrected texts (proposals R2-R6, R11, R13 and R14, not canonical); loaded on demand.
+    # From Ibn Hibban on they are packed: segments are places in texts_<book>.json (R12, recut_panel.pack),
     # kinds, names and sections are places in the file's own list "t" (R15, recut_panel.share).
     try:
         recut = {}
@@ -110,6 +111,19 @@ def main():
                 index = recut_panel.word_index(words)
                 d = recut_panel.share({p: [r[0], recut_panel.pack(p, r[1], words, index), *r[2:]] for p, r in d.items()})
             sizes[f"recut_{book}.json"] = dump(f"recut_{book}.json", d)
+    except sqlite3.OperationalError:
+        pass
+
+    # chapters.json (R16): {book: the states and right chapters of its units}, see chapter_panel.pack
+    try:
+        chapters = {}
+        for book in chapter_panel.BOOKS:
+            got = con.execute("SELECT pos, state, chapter, sure FROM chapter WHERE book=? ORDER BY pos", (book,)).fetchall()
+            if got:
+                chapters[book] = chapter_panel.pack(got, con.execute(
+                    "SELECT section, body FROM units WHERE book=? ORDER BY pos", (book,)).fetchall())
+        if chapters:
+            sizes["chapters.json"] = dump("chapters.json", chapters)
     except sqlite3.OperationalError:
         pass
 

@@ -157,6 +157,14 @@ class ExplorerTests(unittest.TestCase):
                 self.assertGreater(u["recut"]["scores"][1], 0.1)
                 self.assertEqual([bool(x) for x in u["recut"]["sections"]], [False, True])
                 self.assertTrue(get("/api/unit?book=ahmad&pos=13094")["body"])
+            # R16: Muwatta @982 (the wounded) is stored under the times of prayer
+            if (ROOT / "docs/proposals/muwatta/muwatta_recut_units.jsonl").exists():
+                c = get("/api/unit?book=muwatta&pos=982")["chapter"]
+                self.assertEqual(c["state"], "page_order")
+                self.assertIn("الشهداء", build_index.ar_norm(c["chapter"]))
+                card = get("/api/card?book=muwatta&pos=982")
+                self.assertEqual(card["chapter_proposal"]["chapter"], c["chapter"])
+                self.assertIsNone(get("/api/unit?book=ahmad&pos=0")["chapter"])
         finally:
             srv.shutdown()
             srv.server_close()
@@ -204,7 +212,7 @@ class TestRecutPanel(unittest.TestCase):
             want = {}
             with f.open(encoding="utf-8") as fh:
                 for r in map(json.loads, fh):
-                    if r["canonical_pos"] is not None and r["change"] and r["change"] != ["section_only"]:
+                    if r["canonical_pos"] is not None and r["change"] != ["section_only"] and "body_new" in r and r["change"]:
                         want[r["canonical_pos"]] = " ".join(r["body_new"].split())
             got = {pos: R.corrected(segs) for pos, kinds, segs, *_ in R.rows(book) if kinds != ["section_only"]}
             self.assertEqual(got, want)
@@ -233,7 +241,8 @@ const { book, texts, file, want } = JSON.parse(require("fs").readFileSync(proces
 const got = (p) => { const r = unpackRecut(book, +p, file, texts); return [r.kinds, r.segs, r.names, r.scores, r.sections]; };
 const bad = Object.keys(want).filter((p) => JSON.stringify(got(p)) !== JSON.stringify(want[p]));
 console.log(JSON.stringify([Object.keys(want).length, bad]));"""
-        sources = {"ibn_hibban": "item6_units_ibn_hibban_prod.jsonl", "ahmad": "musnad_units.jsonl"}
+        sources = {"ibn_hibban": "item6_units_ibn_hibban_prod.jsonl", "ahmad": "musnad_units.jsonl",
+                   **{b: f"item6_units_{b}_prod.jsonl" for b in ("darimi", "ibn_khuzayma", "muwatta")}}
         self.assertEqual(set(sources), set(R.PACKED))
         for book, name in sources.items():
             rows = {pos: r for pos, *r in R.rows(book)}
@@ -262,6 +271,16 @@ console.log(JSON.stringify([Object.keys(want).length, bad]));"""
             self.assertEqual([p for p, _, _, names, sc, sec in rows if names is None and sec is None and sc[0] != sc[1]], [])
             self.assertEqual([p for p, kinds, segs, _, _, sec in rows if (kinds == ["section_only"]) != (not segs) or (not segs and not sec)], [])
 
+    def test_scores_of_the_three_chapter_books(self):
+        # R16: as above, but a unit without any score carries none
+        import recut_panel as R
+        stored = json.loads((build_index.CANON / "item6_books_fused.json").read_text(encoding="utf-8"))["units"]
+        for book in ("darimi", "ibn_khuzayma", "muwatta"):
+            rows = list(R.rows(book))
+            self.assertEqual([p for p, *_, sc, _ in rows if (sc[0] if sc else None) != stored[book][p].get("fused")], [])
+            self.assertEqual([p for p, _, _, names, sc, _ in rows if sc and names is None and sc[0] != sc[1]], [])
+            self.assertEqual([p for p, kinds, *_ in rows if not kinds], [])
+
     def test_every_kind_has_a_label(self):
         import recut_panel as R
         js = (ROOT / "explorer/static/app.js").read_text(encoding="utf-8")
@@ -277,6 +296,69 @@ console.log(JSON.stringify([Object.keys(want).length, bad]));"""
             a = js.index("function recutScoreNote(")
             parts.append(js[a:js.index("// Track K: canonical chain", a)])
         self.assertEqual(parts[0], parts[1])
+
+
+class TestChapterPanel(unittest.TestCase):
+    """R16: the right chapter in al-Darimi, Ibn Khuzayma and the Muwatta."""
+
+    @staticmethod
+    def units(book):
+        return [(u.get("section") or "", u.get("body") or "")
+                for u in build_index.read_jsonl(ROOT / "data/units" / f"item6_units_{book}_prod.jsonl")]
+
+    def test_counts_are_those_of_the_report(self):
+        import chapter_panel as P
+        from collections import Counter
+        for book in P.BOOKS:
+            stats = json.loads((ROOT / f"docs/proposals/{book}/{book}_recut_stats.json").read_text(encoding="utf-8"))
+            got = list(P.rows(book, self.units(book)))
+            self.assertEqual([r[0] for r in got], list(range(stats["units"])))
+            state = Counter(r[1] for r in got)
+            self.assertEqual({k: state[P.WRONG.get(k, k)] for k in stats["section"]}, stats["section"])
+            self.assertEqual(state["note"], stats["editor_notes_stored_as_units"])
+            self.assertEqual(state["title"], stats["units"] - stats["section_checked"] - state["note"])
+            self.assertEqual([r[0] for r in got if (r[2] is not None) != (r[1] in P.WRONG.values())], [])
+
+    def test_same_rules_as_the_recut(self):
+        sys.path.insert(0, str(ROOT / "tools" / "recut"))
+        import chapter_panel as P
+        import chapter_recut as C
+        for book in P.BOOKS:
+            for _, body in self.units(book):
+                want = "note" if C.NOTE.match(C.bare(body.split("\n")[0])) else "title" if C.kind(body) == "kitab" else None
+                self.assertEqual(P.what(body), want, body[:60])
+
+    def test_browser_gives_every_chapter_back(self):
+        import shutil
+        import subprocess
+        import chapter_panel as P
+        node = shutil.which("node")
+        if not node:
+            self.skipTest("needs node")
+        js = (ROOT / "explorer/web/app.js").read_text(encoding="utf-8")
+        code = js[js.index("const CHAPTER_STATES"):js.index("async function chapterOf(")] + """
+const { file, texts, want } = JSON.parse(require("fs").readFileSync(process.argv[2], "utf8"));
+const bad = want.filter(([p, state, chapter, sure]) => { const c = unpackChapter(file, p, texts); return c.state !== state || c.chapter !== chapter || c.sure !== !!sure; });
+console.log(JSON.stringify([want.length, bad.map((r) => r[0])]));"""
+        for book in P.BOOKS:
+            units = self.units(book)
+            got = list(P.rows(book, units))
+            with tempfile.TemporaryDirectory() as d:
+                (Path(d) / "t.js").write_text(code, encoding="utf-8")
+                (Path(d) / "d.json").write_text(json.dumps({"file": P.pack(got, units), "texts": units, "want": got}), encoding="utf-8")
+                out = subprocess.run([node, str(Path(d) / "t.js"), str(Path(d) / "d.json")], capture_output=True, text=True, check=True).stdout
+            self.assertEqual(json.loads(out), [len(units), []])
+
+    def test_same_panel_in_both_builds_with_every_state(self):
+        import chapter_panel as P
+        parts = []
+        for build in ("static", "web"):
+            js = (ROOT / "explorer" / build / "app.js").read_text(encoding="utf-8")
+            parts.append(js[js.index("const CHAPTER_WHY = {"):js.index("// end R16\n")])
+        self.assertEqual(parts[0], parts[1])
+        for state in P.STATES[1:]:
+            self.assertIn(f" {state}: ", parts[0])
+        self.assertIn(json.dumps(list(P.STATES)), js)
 
 
 class TestUnitTexts(unittest.TestCase):

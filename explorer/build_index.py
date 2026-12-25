@@ -91,6 +91,7 @@ CREATE TABLE unit_narrators (unit_id INTEGER, uid INTEGER);
 CREATE TABLE candidate (book TEXT, num_ascii TEXT, chains TEXT, names TEXT, fused REAL,
     best_single REAL, bottleneck INTEGER, chain_check TEXT, PRIMARY KEY (book, num_ascii));
 CREATE TABLE recut (book TEXT, pos INTEGER, kinds TEXT, segs TEXT, names TEXT, scores TEXT, sections TEXT, PRIMARY KEY (book, pos));
+CREATE TABLE chapter (book TEXT, pos INTEGER, state TEXT, chapter TEXT, sure INTEGER, PRIMARY KEY (book, pos));
 CREATE TABLE cluster_members (cluster INTEGER, unit_id INTEGER, book TEXT, num TEXT, status TEXT);
 CREATE TABLE clusters (cluster INTEGER PRIMARY KEY, books TEXT, n_units INTEGER,
     fused REAL, best_single REAL, bottleneck INTEGER, book_scores TEXT);
@@ -412,11 +413,18 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
     import cluster_panel   # R10: rebuilt clusters (R9 proposal, not canonical)
     stats.update(cluster_panel.add(con))
 
-    import recut_panel   # R7: corrected texts (proposals R2-R6, R11 and R13, not canonical)
+    import recut_panel   # R7: corrected texts (proposals R2-R6, R11, R13 and R14, not canonical)
     for b in recut_panel.BOOKS:
         got = [(b, pos, jdump(k), jdump(s), jdump(c), jdump(f), jdump(e)) for pos, k, s, c, f, e in recut_panel.rows(b)]
         con.executemany("INSERT INTO recut VALUES (?,?,?,?,?,?,?)", got)
         stats[f"recut_{b}"] = len(got)
+
+    import chapter_panel   # R16: the right chapter (R14 proposal, not canonical)
+    for b in chapter_panel.BOOKS:
+        units = con.execute("SELECT section, body FROM units WHERE book=? ORDER BY pos", (b,)).fetchall()
+        got = [(b, *r) for r in chapter_panel.rows(b, units)]
+        con.executemany("INSERT INTO chapter VALUES (?,?,?,?,?)", got)
+        stats[f"chapter_wrong_{b}"] = sum(r[3] is not None for r in got)
 
     con.executescript(INDEXES)
     con.execute(

@@ -75,6 +75,26 @@ const TEXT_NOTE = { other_hadith: "The project's text file holds another hadith 
 function textNote(note) {
   return TEXT_NOTE[note] ? `<p class="muted"><span class="badge warn">text replaced</span> <span>${TEXT_NOTE[note]}</span> <span>A proposal, not canonical; the score does not use it.</span></p>` : "";
 }
+// R16: the right chapter where the stored one is wrong (R14 proposal, not canonical). Same code in both builds.
+const CHAPTER_WHY = { page_order: "The stored chapter comes from another page, because the source file has its pages out of order.",
+  heading_not_read: "The stored chapter comes from another page. The engine does not read this chapter's own heading, because of its spelling or length.",
+  inferred: "The page holds more than one chapter. The stored chapter is on it too, or runs on from the page before." };
+const CHAPTER_OTHER = { note: "This entry is not a hadith: it is the modern editors' grading of one.", title: "This entry is not a hadith: it is the title of a book within the collection." };
+function chapterTitle(section, c) {
+  if (!section) return "";
+  const wrong = c && (c.state === "page_order" || c.state === "heading_not_read");
+  return `<span class="muted ar" style="font-size:.9rem">— ${wrong ? `<del>${esc(section)}</del>` : esc(section)}</span>${wrong ? ' <span class="badge warn">wrong chapter</span>' : ""}`;
+}
+function chapterHtml(c, section) {
+  if (!c) return "";
+  if (CHAPTER_OTHER[c.state]) return `<p class="chapter"><span class="badge warn">not a hadith</span> <span>${CHAPTER_OTHER[c.state]}</span>${section ? ' <span class="muted">The chapter named above was not checked.</span>' : ""}</p>`;
+  if (!c.chapter) return '<p class="muted chapter">The proposed correction gives the same chapter.</p>';
+  const words = c.chapter.split(" "), long = words.length > 60;
+  const name = long ? `<details><summary class="ar" dir="rtl">${esc(words.slice(0, 30).join(" "))} …</summary><div class="ar" dir="rtl">${esc(c.chapter)}</div></details>` : `<div class="ar" dir="rtl">${esc(c.chapter)}</div>`;
+  return `<div class="card chapter"><b>Right chapter (proposal)</b>${c.sure ? "" : ' <span class="badge">place inferred</span>'}${name}
+    <p class="muted"><span>${section ? CHAPTER_WHY[c.state] : "No chapter is stored for this hadith."}</span>${c.sure ? "" : " <span>Hadiths and chapter headings share this page, and the page number does not say which comes first. The place was inferred from the wording.</span>"} <span>A proposal, not canonical; the score does not use it.</span></p></div>`;
+}
+// end R16
 // R12: a pointer beside the stored score, where the corrected chain scores differently.
 function recutScoreNote(r) {
   if (!r || !r.scores || r.scores[0] === r.scores[1]) return "";
@@ -86,7 +106,7 @@ const RECUT_KIND = { pages_restored: "missing pages restored", foreign_pages_rem
   headings_removed: "chapter heading removed", other_hadiths_removed: "other hadiths removed", foreign_continuation_removed: "another hadith's continuation removed", continuation_restored: "its own continuation restored",
   next_heading_changed: "text after the hadith corrected", chain_only: "chain read differently",
   front_matter_removed: "title or preface pages removed", order: "pages put in order", section_only: "section heading corrected" };
-function recutHtml(r, book) {
+function recutHtml(r, book, entry) {
   if (!r) return "";
   const cut = r.segs.map(([op, t, n]) => (op === "=" ? esc(t) : op === "-" ? `<del>${esc(t)}${n > t.split(" ").length ? " …" : ""}</del> <span class="badge" dir="auto">${n} word(s)</span>` : "")).join(" ");
   const fixed = r.segs.map(([op, t]) => (op === "=" ? esc(t) : op === "+" ? `<ins>${esc(t)}</ins>` : "")).join(" ");
@@ -97,13 +117,13 @@ function recutHtml(r, book) {
   const only = r.kinds.includes("section_only"), sec = r.sections, who = (x) => (x ? `<b class="ar" dir="rtl">${esc(x)}</b>` : "<b>none</b>");
   const section = !sec ? "" : `<p><span>Companion taken from the section heading, as stored:</span> ${who(sec[0])} · <span>corrected:</span> ${who(sec[1])}</p>
       <p class="muted">When the last name in a chain matches no narrator, the engine puts the Companion named in the section heading there.</p>`;
-  // R12: only the proposals for Ibn Hibban and Ahmad have scores
+  // R12: only the proposals from Ibn Hibban on have scores
   const score = !sc ? "" : !r.names && !sec ? '<p class="muted">The names in the chain do not change, so the score stays the same.</p>'
     : `<p><span>${only ? "Score as stored:" : "Score with the chain as cut:"}</span> ${val(sc[0])} · <span>with the corrected chain:</span> ${val(sc[1])}</p>
       ${sc[0] != null && sc[1] != null && sc[1] < sc[0] && r.names && count(r.names[1]) > count(r.names[0]) ? '<p class="muted">The chain was cut short, and a chain with fewer names usually scores higher. The lower score is for the longer chain.</p>' : ""}
       <p class="muted">Scored with the engine's own code. The corrected chains were not checked against hand-read chains.</p>`;
   return `<h3>${only ? "Corrected section (proposal)" : "Corrected text (proposal)"}</h3>
-  <div class="card recut"><b>${only ? "This hadith's text is right, but the engine used the wrong section heading for it." : same ? "This hadith's text is right, but the engine misread its chain." : "This hadith's text was cut wrongly."}</b> <span>${r.kinds.map((k) => `<span class="badge warn">${esc(RECUT_KIND[k] || k)}</span>`).join(" ")}</span>
+  <div class="card recut"><b>${only ? "This hadith's text is right, but the engine used the wrong section heading for it." : same ? "This hadith's text is right, but the engine misread its chain." : entry === "note" || entry === "title" ? "This entry's text was cut wrongly." : "This hadith's text was cut wrongly."}</b> <span>${r.kinds.map((k) => `<span class="badge warn">${esc(RECUT_KIND[k] || k)}</span>`).join(" ")}</span>
     <p class="muted"><span>${only ? "In the source file the pages are out of order, and each volume's title page reads like a section heading." : same ? "The source file has a row of dots inside the chain, where a page holds only footnotes." : book === "muslim" ? "The engine misses where some hadiths and chapter headings begin, so their text was added to the hadith before them." : "The source file has its pages out of order, so some hadiths lost text or took in text that is not theirs."}</span> <span>${sc ? "The correction is a proposal for Pax to adopt or reject; it is not canonical, and the chain score at the top of this page does not use it." : "The corrected text is a proposal for Pax to adopt or reject; it is not canonical, and the score on this page does not use it."}</span></p>
     ${section}
     ${score}
@@ -286,7 +306,10 @@ function cardMarkdown(c) {
   if (c.corroboration) L.push(`- **Corroboration:** cluster ${c.corroboration.cluster}, cluster score ${p(c.corroboration.cluster_score)} vs best single book ${p(c.corroboration.best_single_book)}; ${c.corroboration.members.map((m) => `${m.book} ${m.printed_number}`).join(", ")}`);
   if (c.corroboration_proposal) { const k = c.corroboration_proposal; L.push(`- **Rebuilt corroboration (proposal, not canonical):** cluster score ${p(k.cluster_score)} vs best single book ${p(k.best_single_book)}; ${k.members.map((m) => `${m.book} ${m.printed_number}${m.chains_suspect ? " (chain in doubt)" : ""}`).join(", ")}`); }
   L.push(`- **Permalink:** ${c.permalink}`, "");
-  if (c.text && c.text.body) L.push("## Text", "", c.text.section ? `*${c.text.section}*` : "", c.text.body, "");
+  const cp = c.chapter_proposal, badChapter = cp && (cp.stored_chapter === "page_order" || cp.stored_chapter === "heading_not_read");
+  if (cp && CHAPTER_OTHER[cp.stored_chapter]) L.push(`> ${CHAPTER_OTHER[cp.stored_chapter]}`, "");
+  if (c.text && c.text.body) L.push("## Text", "", c.text.section ? `*${c.text.section}*${badChapter ? " (chapter as stored; wrong)" : ""}` : "",
+    cp && cp.chapter ? `Right chapter (proposal, not canonical${cp.place_inferred ? "; place inferred" : ""}): *${cp.chapter}*` : "", c.text.body, "");
   (c.chains || []).forEach((ch, i) => {
     L.push(`## Chain ${i + 1} (collector's shaykh first)`, "");
     ch.forEach((n, j) => {
@@ -388,9 +411,9 @@ async function viewHadith(book, n) {
         ${recutScoreNote(u.recut)}
         ${u.balagha ? "<li>Balagha (no connected chain stated).</li>" : ""}
       </ul></div>
-      <div><h3>Text ${u.section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(u.section)}</span>` : ""}</h3>
-      <div class="text ar" dir="rtl">${esc(u.body || "(text not available for this unit)")}</div>${textNote(u.text_note)}</div></div>
-      ${recutHtml(u.recut, book)}
+      <div><h3>Text ${chapterTitle(u.section, u.chapter)}</h3>
+      <div class="text ar" dir="rtl">${esc(u.body || "(text not available for this unit)")}</div>${textNote(u.text_note)}${chapterHtml(u.chapter, u.section)}</div></div>
+      ${recutHtml(u.recut, book, (u.chapter || {}).state)}
       ${corroHtml(u.cluster, u.proposed_cluster, (b, p) => `#/hadith/${b}/@${p}`)}
       <h3>Isnad</h3>${u.candidate ? compareHtml(u) : (chains || '<p class="muted">No chain bound.</p>')}`;
   }
@@ -580,6 +603,16 @@ const AR_UI = {
   "Clusters group units whose matn and Companion match (stem6). Shared narrators are counted once, so a common link caps the cluster score.": "تجمع المجموعات الوحدات المتفقة في المتن والصحابي (stem6). الرواة المشتركون يُحسبون مرة واحدة، فالمدار المشترك يحدّ درجة المجموعة.",
   "The candidate could not bind:": "لم يستطع السند المقترح ربط:", "Balagha (no connected chain stated).": "بلاغ (لا سند متصل مذكور).", "Balagha: no connected chain stated.": "بلاغ (لا سند متصل مذكور).",
   "Corrected text (proposal)": "النص المصحَّح (اقتراح)",
+  "Right chapter (proposal)": "الباب الصحيح (اقتراح)", "wrong chapter": "باب خاطئ", "place inferred": "موضع مستنتَج", "not a hadith": "ليس حديثًا",
+  "The stored chapter comes from another page, because the source file has its pages out of order.": "الباب المخزَّن من صفحة أخرى، لأن صفحات الملف المصدر غير مرتبة.",
+  "The stored chapter comes from another page. The engine does not read this chapter's own heading, because of its spelling or length.": "الباب المخزَّن من صفحة أخرى. ولا يقرأ المحرّك عنوان هذا الباب بسبب رسمه أو طوله.",
+  "The page holds more than one chapter. The stored chapter is on it too, or runs on from the page before.": "في الصفحة أكثر من باب، والباب المخزَّن منها أيضًا أو ممتد من الصفحة التي قبلها.",
+  "No chapter is stored for this hadith.": "لم يُخزَّن لهذا الحديث باب.",
+  "Hadiths and chapter headings share this page, and the page number does not say which comes first. The place was inferred from the wording.": "في هذه الصفحة أحاديث وعناوين أبواب، ورقم الصفحة لا يبيّن أيها أسبق، فاستُنتج الموضع من الألفاظ.",
+  "The proposed correction gives the same chapter.": "يعطي التصحيح المقترح الباب نفسه.",
+  "This entry is not a hadith: it is the modern editors' grading of one.": "هذا المدخل ليس حديثًا، بل حكم المحقِّقين المعاصرين على حديث.",
+  "This entry is not a hadith: it is the title of a book within the collection.": "هذا المدخل ليس حديثًا، بل عنوان كتاب من كتب المصنَّف.",
+  "The chapter named above was not checked.": "لم يُفحص الباب المذكور أعلاه.", "This entry's text was cut wrongly.": "نص هذا المدخل قُطع خطأً.",
   "This hadith's text was cut wrongly.": "نص هذا الحديث قُطع خطأً.",
   "missing pages restored": "أعيدت صفحات ناقصة",
   "pages of other hadiths removed": "حُذفت صفحات من أحاديث أخرى",

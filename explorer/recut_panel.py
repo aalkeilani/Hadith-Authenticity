@@ -1,7 +1,7 @@
 """R7: corrected («re-cut») texts beside the text the engine cut, for display.
 
 Reads the proposals in docs/proposals/<book>/<book>_recut_units.jsonl (R2-R6,
-R11, R13; NOT canonical) and turns each changed unit into a short list of segments:
+R11, R13, R14; NOT canonical) and turns each changed unit into a short list of segments:
 
     ["=", text]             in both texts
     ["+", text]             only in the corrected text (restored)
@@ -17,6 +17,9 @@ anyway. `unpack` is the reverse; explorer/web/app.js has the same in JS.
 
 R15: Musnad Ahmad. Its rows leave out the old text (it is the stored one), spell hamza
 seats out, and may change only the Companion that the engine takes from the section.
+
+R16: al-Darimi, Ibn Khuzayma and the Muwatta. Here `rows` gives only the units whose text
+changes; their chapters are in chapter_panel.py.
 """
 from __future__ import annotations
 
@@ -28,11 +31,14 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BOOKS = ("muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ibn_hibban", "ahmad")
-PACKED = ("ibn_hibban", "ahmad")
+BOOKS = ("muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ibn_hibban", "ahmad", "darimi", "ibn_khuzayma", "muwatta")
+PACKED = ("ibn_hibban", "ahmad", "darimi", "ibn_khuzayma", "muwatta")
 FORM = {"ahmad": "NFKC"}      # its proposal keeps «ؤ» and «ئ»; the others write «و» and «ي»
 STORED = {"ahmad": ROOT / "data" / "units" / "musnad_units.jsonl"}   # old texts, line = canonical_pos
-KIND = {"dots_removed": "chain_only"}   # the same fault, under R11's name
+KIND = {"dots_removed": "chain_only",    # the same faults, under other tasks' names
+        "own_text_restored": "continuation_restored", "foreign_text_removed": "foreign_continuation_removed",
+        "heading_in_text_changed": "next_heading_changed"}
+NOT_TEXT = ("introduction_label_removed", "section_changed", "chapter_only")
 OPENING = 14      # words shown of a removed passage
 MIN_SAME = 5      # a shorter match between two changes is chance («عن», «قال»)
 RUN = 8           # shortest passage worth pointing to instead of writing out
@@ -80,7 +86,8 @@ def section_companions(r: dict):
 
 def rows(book: str):
     """-> (canonical position, change kinds, segments, chains or None, scores or None, sections or None)
-    per changed unit. Scores are [stored, with the corrected chain]; only R11 and R13 have them.
+    per changed unit. Scores are [stored, with the corrected chain]; only R11, R13 and R14 have them,
+    and a unit without a score before and after has none.
     Where only the section changes there are no segments: the text is the stored one."""
     f = ROOT / "docs" / "proposals" / book / f"{book}_recut_units.jsonl"
     if not f.exists():
@@ -94,9 +101,13 @@ def rows(book: str):
             r = json.loads(line)
             if r["canonical_pos"] is None or not r["change"]:
                 continue
-            kinds = [KIND.get(k, k) for k in r["change"] if k != "introduction_label_removed"]
+            if "section_verdict" in r and "body_new" not in r:      # R14: only the chapter is wrong
+                continue
+            kinds = [KIND.get(k, k) for k in r["change"] if k not in NOT_TEXT]
             chains = [r["chains_old"], r["chains_new"]] if r["chains_changed"] else None
             scores = [r["score_old"], r["score_new"]] if "score_new" in r else None
+            if "section_verdict" in r and scores == [None, None]:
+                scores = None
             old = r["body_old"] if stored is None else " ".join(fold_words(stored[r["canonical_pos"]], FORM[book]))
             segs = [] if kinds == ["section_only"] else segments(old, r["body_new"])
             yield r["canonical_pos"], kinds, segs, chains, scores, section_companions(r)

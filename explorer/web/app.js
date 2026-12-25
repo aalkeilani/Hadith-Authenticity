@@ -76,7 +76,7 @@ async function candidate(book, pos, num) {
   const [chains, names, fused, bottleneck, check] = D.cand[k];
   return { chains, names, fused, bottleneck, check };
 }
-const RECUT_BOOKS = ["muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ibn_hibban", "ahmad"];
+const RECUT_BOOKS = ["muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ibn_hibban", "ahmad", "darimi", "ibn_khuzayma", "muwatta"];
 async function recutOf(book, pos) {
   // R7 corrected texts (proposals, not canonical), one file per book
   if (!RECUT_BOOKS.includes(book)) return null;
@@ -84,7 +84,7 @@ async function recutOf(book, pos) {
   if (D.recut[book] === undefined) { try { D.recut[book] = await getJSON(`recut_${book}.json`); } catch (e) { D.recut[book] = null; } }
   return D.recut[book] && D.recut[book][pos] ? unpackRecut(book, pos, D.recut[book], await texts(book)) : null;
 }
-// R12: the segments of Ibn Hibban and Ahmad are places in the stored texts (recut_panel.py `pack` and `unpack`).
+// R12: from Ibn Hibban on, the segments are places in the stored texts (recut_panel.py `pack` and `unpack`).
 // R15: their kinds, names and sections are places in the file's list `t` (recut_panel.py `share`).
 function unpackRecut(book, pos, file, all) {
   const r = file[pos], of = (x) => (Array.isArray(x) ? x.map(of) : file.t && x != null ? file.t[x] : x);
@@ -106,6 +106,22 @@ function unpackSegs(pos, packed, all, form) {
   });
 }
 // end R12
+// R16: the right chapter, one file for three books (chapter_panel.py `pack`)
+const CHAPTER_STATES = ["right", "page_order", "heading_not_read", "inferred", "note", "title"];
+function unpackChapter(file, pos, all) {
+  const code = parseInt(file.s[pos], 16), state = CHAPTER_STATES[code >> 1], has = (c) => c >= 2 && c < 8;
+  if (!has(code)) return { state, chapter: null, sure: false };
+  let k = 0;
+  for (let p = 0; p < pos; p++) if (has(parseInt(file.s[p], 16))) k++;
+  const h = file.t[file.u[k]];
+  return { state, sure: !!(code & 1), chapter: typeof h === "string" ? h : Array.isArray(h) ? all[h[0]][1].slice(h[1], h[1] + h[2]) : all[h][0] };
+}
+async function chapterOf(book, pos) {
+  if (!["darimi", "ibn_khuzayma", "muwatta"].includes(book)) return null;
+  if (D.chapters === undefined) { try { D.chapters = await getJSON("chapters.json"); } catch (e) { D.chapters = null; } }
+  return D.chapters && D.chapters[book] ? unpackChapter(D.chapters[book], pos, await texts(book)) : null;
+}
+// end R16 data
 async function clusterOf(book, pos) {
   if (D.cl === undefined) { try { D.cl = await getJSON("clusters.json"); } catch (e) { D.cl = null; } }
   if (!D.cl) return null;
@@ -232,7 +248,10 @@ function cardMarkdown(c) {
   if (c.corroboration) L.push(`- **Corroboration:** cluster ${c.corroboration.cluster}, cluster score ${p(c.corroboration.cluster_score)} vs best single book ${p(c.corroboration.best_single_book)}; ${c.corroboration.members.map((m) => `${m.book} ${m.printed_number}`).join(", ")}`);
   if (c.corroboration_proposal) { const k = c.corroboration_proposal; L.push(`- **Rebuilt corroboration (proposal, not canonical):** cluster score ${p(k.cluster_score)} vs best single book ${p(k.best_single_book)}; ${k.members.map((m) => `${m.book} ${m.printed_number}${m.chains_suspect ? " (chain in doubt)" : ""}`).join(", ")}`); }
   L.push(`- **Permalink:** ${c.permalink}`, "");
-  if (c.text && c.text.body) L.push("## Text", "", c.text.section ? `*${c.text.section}*` : "", c.text.body, "");
+  const cp = c.chapter_proposal, badChapter = cp && (cp.stored_chapter === "page_order" || cp.stored_chapter === "heading_not_read");
+  if (cp && CHAPTER_OTHER[cp.stored_chapter]) L.push(`> ${CHAPTER_OTHER[cp.stored_chapter]}`, "");
+  if (c.text && c.text.body) L.push("## Text", "", c.text.section ? `*${c.text.section}*${badChapter ? " (chapter as stored; wrong)" : ""}` : "",
+    cp && cp.chapter ? `Right chapter (proposal, not canonical${cp.place_inferred ? "; place inferred" : ""}): *${cp.chapter}*` : "", c.text.body, "");
   (c.chains || []).forEach((ch, i) => {
     L.push(`## Chain ${i + 1} (collector's shaykh first)`, "");
     ch.forEach((n, j) => {
@@ -297,6 +316,8 @@ async function buildCard(book, pos) {
     tahdhib_core: u.score_core != null ? { score: u.score_core, post_horizon_hops: u.hops } : null,
     weakest_link: await cardNarrator(u.bottleneck), chains: [], hops: u.chains.map((ch) => hopsOf(ch)), text: { section, body, note: note || null } };
   for (const ch of u.chains) { const row = []; for (const x of ch) row.push(await cardNarrator(x)); card.chains.push(row); }
+  const ch = await chapterOf(book, pos);
+  if (ch) card.chapter_proposal = { status: "R14 proposal, not canonical", stored_chapter: ch.state, chapter: ch.chapter, place_inferred: ch.chapter != null && !ch.sure };
   const cl = await clusterOf(book, pos);
   if (cl && !cl.ambiguous) card.corroboration = { cluster: cl.cluster, cluster_score: cl.fused, best_single_book: cl.best_single, members: cl.members.map((m) => ({ book: m.book, printed_number: m.num, score: m.fused, status: m.status })) };
   const pc = await proposedOf(book, pos);
@@ -447,6 +468,26 @@ const TEXT_NOTE = { other_hadith: "The project's text file holds another hadith 
 function textNote(note) {
   return TEXT_NOTE[note] ? `<p class="muted"><span class="badge warn">text replaced</span> <span>${TEXT_NOTE[note]}</span> <span>A proposal, not canonical; the score does not use it.</span></p>` : "";
 }
+// R16: the right chapter where the stored one is wrong (R14 proposal, not canonical). Same code in both builds.
+const CHAPTER_WHY = { page_order: "The stored chapter comes from another page, because the source file has its pages out of order.",
+  heading_not_read: "The stored chapter comes from another page. The engine does not read this chapter's own heading, because of its spelling or length.",
+  inferred: "The page holds more than one chapter. The stored chapter is on it too, or runs on from the page before." };
+const CHAPTER_OTHER = { note: "This entry is not a hadith: it is the modern editors' grading of one.", title: "This entry is not a hadith: it is the title of a book within the collection." };
+function chapterTitle(section, c) {
+  if (!section) return "";
+  const wrong = c && (c.state === "page_order" || c.state === "heading_not_read");
+  return `<span class="muted ar" style="font-size:.9rem">— ${wrong ? `<del>${esc(section)}</del>` : esc(section)}</span>${wrong ? ' <span class="badge warn">wrong chapter</span>' : ""}`;
+}
+function chapterHtml(c, section) {
+  if (!c) return "";
+  if (CHAPTER_OTHER[c.state]) return `<p class="chapter"><span class="badge warn">not a hadith</span> <span>${CHAPTER_OTHER[c.state]}</span>${section ? ' <span class="muted">The chapter named above was not checked.</span>' : ""}</p>`;
+  if (!c.chapter) return '<p class="muted chapter">The proposed correction gives the same chapter.</p>';
+  const words = c.chapter.split(" "), long = words.length > 60;
+  const name = long ? `<details><summary class="ar" dir="rtl">${esc(words.slice(0, 30).join(" "))} …</summary><div class="ar" dir="rtl">${esc(c.chapter)}</div></details>` : `<div class="ar" dir="rtl">${esc(c.chapter)}</div>`;
+  return `<div class="card chapter"><b>Right chapter (proposal)</b>${c.sure ? "" : ' <span class="badge">place inferred</span>'}${name}
+    <p class="muted"><span>${section ? CHAPTER_WHY[c.state] : "No chapter is stored for this hadith."}</span>${c.sure ? "" : " <span>Hadiths and chapter headings share this page, and the page number does not say which comes first. The place was inferred from the wording.</span>"} <span>A proposal, not canonical; the score does not use it.</span></p></div>`;
+}
+// end R16
 // R12: a pointer beside the stored score, where the corrected chain scores differently.
 function recutScoreNote(r) {
   if (!r || !r.scores || r.scores[0] === r.scores[1]) return "";
@@ -458,7 +499,7 @@ const RECUT_KIND = { pages_restored: "missing pages restored", foreign_pages_rem
   headings_removed: "chapter heading removed", other_hadiths_removed: "other hadiths removed", foreign_continuation_removed: "another hadith's continuation removed", continuation_restored: "its own continuation restored",
   next_heading_changed: "text after the hadith corrected", chain_only: "chain read differently",
   front_matter_removed: "title or preface pages removed", order: "pages put in order", section_only: "section heading corrected" };
-function recutHtml(r, book) {
+function recutHtml(r, book, entry) {
   if (!r) return "";
   const cut = r.segs.map(([op, t, n]) => (op === "=" ? esc(t) : op === "-" ? `<del>${esc(t)}${n > t.split(" ").length ? " …" : ""}</del> <span class="badge" dir="auto">${n} word(s)</span>` : "")).join(" ");
   const fixed = r.segs.map(([op, t]) => (op === "=" ? esc(t) : op === "+" ? `<ins>${esc(t)}</ins>` : "")).join(" ");
@@ -469,13 +510,13 @@ function recutHtml(r, book) {
   const only = r.kinds.includes("section_only"), sec = r.sections, who = (x) => (x ? `<b class="ar" dir="rtl">${esc(x)}</b>` : "<b>none</b>");
   const section = !sec ? "" : `<p><span>Companion taken from the section heading, as stored:</span> ${who(sec[0])} · <span>corrected:</span> ${who(sec[1])}</p>
       <p class="muted">When the last name in a chain matches no narrator, the engine puts the Companion named in the section heading there.</p>`;
-  // R12: only the proposals for Ibn Hibban and Ahmad have scores
+  // R12: only the proposals from Ibn Hibban on have scores
   const score = !sc ? "" : !r.names && !sec ? '<p class="muted">The names in the chain do not change, so the score stays the same.</p>'
     : `<p><span>${only ? "Score as stored:" : "Score with the chain as cut:"}</span> ${val(sc[0])} · <span>with the corrected chain:</span> ${val(sc[1])}</p>
       ${sc[0] != null && sc[1] != null && sc[1] < sc[0] && r.names && count(r.names[1]) > count(r.names[0]) ? '<p class="muted">The chain was cut short, and a chain with fewer names usually scores higher. The lower score is for the longer chain.</p>' : ""}
       <p class="muted">Scored with the engine's own code. The corrected chains were not checked against hand-read chains.</p>`;
   return `<h3>${only ? "Corrected section (proposal)" : "Corrected text (proposal)"}</h3>
-  <div class="card recut"><b>${only ? "This hadith's text is right, but the engine used the wrong section heading for it." : same ? "This hadith's text is right, but the engine misread its chain." : "This hadith's text was cut wrongly."}</b> <span>${r.kinds.map((k) => `<span class="badge warn">${esc(RECUT_KIND[k] || k)}</span>`).join(" ")}</span>
+  <div class="card recut"><b>${only ? "This hadith's text is right, but the engine used the wrong section heading for it." : same ? "This hadith's text is right, but the engine misread its chain." : entry === "note" || entry === "title" ? "This entry's text was cut wrongly." : "This hadith's text was cut wrongly."}</b> <span>${r.kinds.map((k) => `<span class="badge warn">${esc(RECUT_KIND[k] || k)}</span>`).join(" ")}</span>
     <p class="muted"><span>${only ? "In the source file the pages are out of order, and each volume's title page reads like a section heading." : same ? "The source file has a row of dots inside the chain, where a page holds only footnotes." : book === "muslim" ? "The engine misses where some hadiths and chapter headings begin, so their text was added to the hadith before them." : "The source file has its pages out of order, so some hadiths lost text or took in text that is not theirs."}</span> <span>${sc ? "The correction is a proposal for Pax to adopt or reject; it is not canonical, and the chain score at the top of this page does not use it." : "The corrected text is a proposal for Pax to adopt or reject; it is not canonical, and the score on this page does not use it."}</span></p>
     ${section}
     ${score}
@@ -536,7 +577,7 @@ async function viewHadith(book, key) {
   if (!u) { $app.innerHTML = `<h2>Look up a hadith</h2>${form}<p class="muted">No unit numbered ${esc(key)} in ${esc(bookName(book))}. Numbering follows the printed edition; some numbers are absent.</p>`; bindHadith(book, null); return; }
   const [section, body, note] = (await texts(book))[pos] || ["", ""];
   const cand = await candidate(book, pos, u.num);
-  const rec = await recutOf(book, pos);
+  const rec = await recutOf(book, pos), chap = await chapterOf(book, pos);
   await layer3();
   const clu = await clusterOf(book, pos), prop = await proposedOf(book, pos);
   const bn = u.bottleneck != null ? narrator(u.bottleneck) : null;
@@ -554,9 +595,9 @@ async function viewHadith(book, key) {
      ${recutScoreNote(rec)}
      ${u.balagha ? "<li>Balagha: no connected chain stated.</li>" : ""}
     </ul></div>
-    <div><h3>Text ${section ? `<span class="muted ar" style="font-size:.9rem">— ${esc(section)}</span>` : ""}</h3>
-     <div class="text ar" dir="rtl">${esc(body || "(text not available for this unit)")}</div>${textNote(note)}</div></div>
-   ${recutHtml(rec, book)}
+    <div><h3>Text ${chapterTitle(section, chap)}</h3>
+     <div class="text ar" dir="rtl">${esc(body || "(text not available for this unit)")}</div>${textNote(note)}${chapterHtml(chap, section)}</div></div>
+   ${recutHtml(rec, book, (chap || {}).state)}
    ${corroHtml(clu, prop, (b, p) => `#hadith-${slug(b)}-p${p}`)}
    <h3>Isnad</h3>${cand ? compareHtml(u, cand) : u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to Companion (left)</div>${chainHtml(c, u.bottleneck)}${hopTable(c)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
   bindHadith(book, u);
@@ -755,6 +796,16 @@ const AR_UI = {
   "Clusters group units whose matn and Companion match (stem6). Shared narrators are counted once, so a common link caps the cluster score.": "تجمع المجموعات الوحدات المتفقة في المتن والصحابي (stem6). الرواة المشتركون يُحسبون مرة واحدة، فالمدار المشترك يحدّ درجة المجموعة.",
   "The candidate could not bind:": "لم يستطع السند المقترح ربط:", "Balagha (no connected chain stated).": "بلاغ (لا سند متصل مذكور).", "Balagha: no connected chain stated.": "بلاغ (لا سند متصل مذكور).",
   "Corrected text (proposal)": "النص المصحَّح (اقتراح)",
+  "Right chapter (proposal)": "الباب الصحيح (اقتراح)", "wrong chapter": "باب خاطئ", "place inferred": "موضع مستنتَج", "not a hadith": "ليس حديثًا",
+  "The stored chapter comes from another page, because the source file has its pages out of order.": "الباب المخزَّن من صفحة أخرى، لأن صفحات الملف المصدر غير مرتبة.",
+  "The stored chapter comes from another page. The engine does not read this chapter's own heading, because of its spelling or length.": "الباب المخزَّن من صفحة أخرى. ولا يقرأ المحرّك عنوان هذا الباب بسبب رسمه أو طوله.",
+  "The page holds more than one chapter. The stored chapter is on it too, or runs on from the page before.": "في الصفحة أكثر من باب، والباب المخزَّن منها أيضًا أو ممتد من الصفحة التي قبلها.",
+  "No chapter is stored for this hadith.": "لم يُخزَّن لهذا الحديث باب.",
+  "Hadiths and chapter headings share this page, and the page number does not say which comes first. The place was inferred from the wording.": "في هذه الصفحة أحاديث وعناوين أبواب، ورقم الصفحة لا يبيّن أيها أسبق، فاستُنتج الموضع من الألفاظ.",
+  "The proposed correction gives the same chapter.": "يعطي التصحيح المقترح الباب نفسه.",
+  "This entry is not a hadith: it is the modern editors' grading of one.": "هذا المدخل ليس حديثًا، بل حكم المحقِّقين المعاصرين على حديث.",
+  "This entry is not a hadith: it is the title of a book within the collection.": "هذا المدخل ليس حديثًا، بل عنوان كتاب من كتب المصنَّف.",
+  "The chapter named above was not checked.": "لم يُفحص الباب المذكور أعلاه.", "This entry's text was cut wrongly.": "نص هذا المدخل قُطع خطأً.",
   "This hadith's text was cut wrongly.": "نص هذا الحديث قُطع خطأً.",
   "missing pages restored": "أعيدت صفحات ناقصة",
   "pages of other hadiths removed": "حُذفت صفحات من أحاديث أخرى",

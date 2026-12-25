@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R15 corrected texts on Musnad Aḥmad's pages (2026-12-25), `automation/demos/2026-12-25-1736-R15.md`. Each automated run adds a note under
+**Latest demo:** R16 right chapters in three books (2026-12-25), `automation/demos/2026-12-25-2035-R16.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -121,6 +121,7 @@ To check that everything works, run `./run_demo.sh --check`.
    out a passage of Muslim's introduction that was glued to the hadith. In Ibn Ḥibbān it also
    compares the scores: open `#/hadith/ibn_hibban/@1793`. In Musnad Aḥmad some hadiths only had the wrong section
    heading: open `#/hadith/ahmad/8443`.
+   *Right chapter:* open `#/hadith/muwatta/@982`. The stored chapter is struck out and the right one stands below the text.
    *Right text:* positions 59 and 368 (`@58`, `@367`) are both number 64. Each now
    shows its own text; «text replaced» marks where the project's file had another
    hadith.
@@ -143,6 +144,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R16 (2026-12-25):** 8,362 pages of al-Dārimī, Ibn Khuzayma and the Muwaṭṭaʾ show the right chapter, and 3,381 the corrected text.
+  Where the place is inferred, the page says so. 1,463 entries of Ibn Khuzayma are marked as editors' gradings, not hadiths. Try
+  `#/hadith/muwatta/@982`. A proposal; the stored scores are unchanged. The hosted copy does not have this yet.
 - **R15 (2026-12-25):** 6,032 pages of Musnad Aḥmad show the correction beside the text as the engine cut it, and both scores. 668 of
   them only had the wrong section heading: try `#/hadith/ahmad/8443`, which has no score today and gets 16.4%. A proposal; the
   stored scores are unchanged. The hosted copy does not have this yet.
