@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R13 corrected texts of Musnad Aḥmad (2026-12-25), `automation/demos/2026-12-25-1140-R13.md`. Each automated run adds a note under
+**Latest demo:** R14 corrected chapters of three books (2026-12-25), `automation/demos/2026-12-25-1437-R14.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -142,6 +142,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R14 (2026-12-25):** in al-Dārimī, Ibn Khuzayma and the Muwaṭṭaʾ, the chapter name shown above the text is wrong for almost every
+  hadith (8,330 of 8,470 for certain), and 142 texts carry a piece of another report. Corrected chapters and texts are ready as a proposal;
+  scores hardly move. No page changed yet (R16). Report: `docs/proposals/chapter_sections.md`.
 - **R13 (2026-12-25):** 5,147 of Musnad Aḥmad's 27,028 stored texts stop at a page break or carry another page. Corrected texts, chains
   and scores are ready as a proposal: 926 hadiths gain a score, 150 lose one, 480 scores rise and 531 fall. Most of the gains come
   from ignoring the volumes' title pages. No page changed yet (R15). Report: `docs/proposals/ahmad/README.md`.

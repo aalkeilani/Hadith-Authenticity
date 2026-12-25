@@ -1,0 +1,62 @@
+{
+ "status": "CANDIDATE - not canonical",
+ "book": "muwatta",
+ "pieces": 2643,
+ "pieces_by_kind": {
+  "hadith": 1784,
+  "kitab": 61,
+  "bab": 689,
+  "loose": 109
+ },
+ "heading_stream": 811,
+ "units": 1893,
+ "editor_notes_stored_as_units": 0,
+ "of_these_scored": 0,
+ "changed_texts": 167,
+ "by_change": {
+  "section_changed": 1771,
+  "heading_in_text_changed": 116,
+  "own_text_restored": 66,
+  "foreign_text_removed": 60,
+  "chapter_only": 1
+ },
+ "own_text_changed": 123,
+ "own_text_changed_and_scored": 82,
+ "chains_changed": 1,
+ "section_checked": 1832,
+ "section": {
+  "wrong_page_order": 1719,
+  "wrong_inferred": 11,
+  "right": 60,
+  "wrong_heading_not_read": 42
+ },
+ "section_right_after_recut": 1790,
+ "headings_by_the_engines_rule": {
+  "read": 673,
+  "too_long": 14,
+  "other_spelling": 2
+ },
+ "chapter_inferred_inside_a_page": 1273,
+ "page_joins": {
+  "broken_emitted": 6,
+  "broken_recut": 5
+ },
+ "cue_check": {
+  "chapter_without_cue": 242,
+  "agree": 881,
+  "cue_without_chapter": 110
+ },
+ "scores": {
+  "old_chains_not_giving_the_stored_score": 0,
+  "score_changed": 0,
+  "up": 0,
+  "down": 0,
+  "changed_by_more_than_0.1": 0,
+  "gain_a_score": 0,
+  "lose_the_score": 1,
+  "scored_before": 1403,
+  "scored_after": 1402,
+  "book_median_before": 0.34784279006917096,
+  "book_median_after": 0.34784279006917096
+ }
+}

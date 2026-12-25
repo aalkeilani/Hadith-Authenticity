@@ -1,0 +1,57 @@
+{
+ "status": "CANDIDATE - not canonical",
+ "book": "ibn_khuzayma",
+ "pieces": 5117,
+ "pieces_by_kind": {
+  "hadith": 2802,
+  "loose": 72,
+  "kitab": 79,
+  "bab": 2164
+ },
+ "heading_stream": 2247,
+ "units": 4559,
+ "editor_notes_stored_as_units": 1463,
+ "of_these_scored": 0,
+ "changed_texts": 1971,
+ "by_change": {
+  "foreign_text_removed": 33,
+  "heading_in_text_changed": 1951,
+  "section_changed": 3949,
+  "chapter_only": 30,
+  "own_text_restored": 42
+ },
+ "own_text_changed": 75,
+ "own_text_changed_and_scored": 35,
+ "chains_changed": 1,
+ "section_checked": 3096,
+ "section": {
+  "wrong_inferred": 12,
+  "wrong_page_order": 897,
+  "wrong_heading_not_read": 2156,
+  "right": 31
+ },
+ "section_right_after_recut": 928,
+ "headings_by_the_engines_rule": {
+  "too_long": 1525,
+  "read": 616,
+  "other_spelling": 23
+ },
+ "chapter_inferred_inside_a_page": 2827,
+ "page_joins": {
+  "broken_emitted": 7,
+  "broken_recut": 7
+ },
+ "scores": {
+  "old_chains_not_giving_the_stored_score": 0,
+  "score_changed": 0,
+  "up": 0,
+  "down": 0,
+  "changed_by_more_than_0.1": 0,
+  "gain_a_score": 1,
+  "lose_the_score": 0,
+  "scored_before": 2455,
+  "scored_after": 2456,
+  "book_median_before": 0.2052518825358176,
+  "book_median_after": 0.205309814544977
+ }
+}

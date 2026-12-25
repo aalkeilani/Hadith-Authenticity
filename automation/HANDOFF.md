@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R13, C3, C4, B7, B8, D1, D2 done. Next: R14.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R14, C3, C4, B7, B8, D1, D2 done. Next: R15.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (97 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (106 tests). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -80,6 +80,8 @@ source of truth. This file holds what they do not say.
   that tool with `--score`, or it writes the files without scores.
 - Musnad Ahmad: `tools/recut/ahmad_recut.py` (R13) runs the engine's segmenter on a copy. A title page «مسند الإمام أحمد» counts as a
   section heading there, so leave the title pages out of any text you give it. A row of dots inside an isnad also stops the name reader.
+- Darimi, Ibn Khuzayma, Muwatta: never use the stored `section`; take `chapter` from R14's files. Headings and hadiths are two streams there, and
+  their order inside a page is inferred (`merge` in `tools/recut/chapter_recut.py`): say so wherever it is shown. Ibn Khuzayma's «N - قال الألباني» units are not hadiths.
 - Muslim: one page marker opens one hadith record, so page numbers repeat;
   there is no second numbering system (R1). Never run `pages.recut` on it (it
   drops 413 hadith records). Hadith numbers restart in each kitāb, so match
@@ -104,6 +106,8 @@ source of truth. This file holds what they do not say.
 
 ## Open findings waiting on the owner or Pax
 
+- R14: chapters and texts of Darimi, Ibn Khuzayma and the Muwatta (`docs/proposals/chapter_sections.md`): adopt or reject, with two parser
+  questions (headings the engine skips; editors' gradings and book titles stored as units).
 - R13: Musnad Ahmad's corrected texts, chains and scores (`docs/proposals/ahmad/`): adopt or reject. Two small engine points there:
   title pages read as sections, and `resolve_section` not stripping ﵄.
 - R11: Ibn Hibban's corrected texts, chains and scores (`docs/proposals/ibn_hibban/`): adopt or reject. The engine scores a chain

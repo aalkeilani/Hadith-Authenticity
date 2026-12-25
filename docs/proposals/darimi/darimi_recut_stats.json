@@ -1,0 +1,57 @@
+{
+ "status": "CANDIDATE - not canonical",
+ "book": "darimi",
+ "pieces": 4840,
+ "pieces_by_kind": {
+  "loose": 61,
+  "bab": 1372,
+  "hadith": 3383,
+  "kitab": 24
+ },
+ "heading_stream": 1454,
+ "units": 3565,
+ "editor_notes_stored_as_units": 0,
+ "of_these_scored": 0,
+ "changed_texts": 1243,
+ "by_change": {
+  "chapter_only": 164,
+  "section_changed": 3185,
+  "heading_in_text_changed": 1198,
+  "own_text_restored": 37,
+  "foreign_text_removed": 49
+ },
+ "own_text_changed": 86,
+ "own_text_changed_and_scored": 70,
+ "chains_changed": 0,
+ "section_checked": 3542,
+ "section": {
+  "right": 17,
+  "wrong_inferred": 9,
+  "wrong_heading_not_read": 2107,
+  "wrong_page_order": 1409
+ },
+ "section_right_after_recut": 1433,
+ "headings_by_the_engines_rule": {
+  "too_long": 9,
+  "read": 516,
+  "other_spelling": 847
+ },
+ "chapter_inferred_inside_a_page": 2007,
+ "page_joins": {
+  "broken_emitted": 9,
+  "broken_recut": 9
+ },
+ "scores": {
+  "old_chains_not_giving_the_stored_score": 0,
+  "score_changed": 0,
+  "up": 0,
+  "down": 0,
+  "changed_by_more_than_0.1": 0,
+  "gain_a_score": 0,
+  "lose_the_score": 0,
+  "scored_before": 3196,
+  "scored_after": 3196,
+  "book_median_before": 0.24846938547837327,
+  "book_median_after": 0.24846938547837327
+ }
+}
