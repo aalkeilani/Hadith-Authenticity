@@ -1,0 +1,12 @@
+﻿units 76145 | ihala inherited 637 | unresolved 94
+bukhari {'units': 6947, 'stems_removed': 41771, 'chapter': 3140, 'follow_on': 16}
+muslim {'units': 5540, 'stems_removed': 16492, 'follow_on': 531, 'chapter': 670}
+abudawud {'units': 5035, 'stems_removed': 18555, 'chapter': 1962, 'follow_on': 4, 'tirmidhi_note': 6}
+tirmidhi {'units': 4113, 'chapter': 508, 'stems_removed': 53356, 'tirmidhi_note': 2849, 'follow_on': 3}
+nasai {'units': 5608, 'chapter': 2177, 'stems_removed': 15886, 'follow_on': 5, 'tirmidhi_note': 9}
+ibnmajah {'units': 4296, 'stems_removed': 9357, 'chapter': 1433, 'follow_on': 31}
+ahmad {'units': 26890, 'stems_removed': 989, 'tirmidhi_note': 4, 'follow_on': 46}
+muwatta {'units': 1893, 'stems_removed': 84, 'follow_on': 1}
+darimi {'units': 3565, 'editor': 3211, 'stems_removed': 19612, 'follow_on': 2}
+ibn_khuzayma {'units': 4559, 'stems_removed': 14312, 'khuzayma_bab': 245, 'editor': 1373, 'khuzayma_note': 446, 'follow_on': 20}
+ibn_hibban {'units': 7699, 'chapter': 145, 'stems_removed': 47909, 'ref': 1272, 'heading_dhikr': 4733, 'taxonomy': 38, 'follow_on': 7, 'tirmidhi_note': 1}

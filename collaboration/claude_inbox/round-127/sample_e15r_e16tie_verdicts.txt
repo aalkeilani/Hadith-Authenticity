@@ -1,0 +1,50 @@
+Adjudication: e15' (A A2 C K R) -> e16 tie variant (the proposed e16), Six Books, uniform random sample of 40
+of 1,751 position rebinds (group_ctx.py, seed 1271; items and contexts in grp_e15r_e16tie.txt). Claude,
+round 127. N = the new row is the man (or old wrong -> a right row); O = the old row was the man; W = both
+wrong; ? = undecided.
+
+#01 N  «علي | يحيى | أبو سلمة»: Yaḥyā b. Abī Kathīr 9645
+#02 N  «شقيق | عبد الله»: Ibn Masʿūd
+#03 W  «صالح بن كيسان | الحارث | جعفر بن عبد الله بن الحكم»: al-Ḥārith b. Fuḍayl; 986 and 985 both wrong
+#04 W  «عبد الله بن محمد» (Bukhārī's shaykh al-Musnadī): neither 3089 nor Ibn ʿAqīl
+#05 N  «ابن عقيل | الربيع»: al-Rubayyiʿ bint Muʿawwidh 8371*
+#06 O  «عطاء | جابر»: Jābir b. ʿAbd Allāh, not Jābir b. ʿUmayr 840 (g4 lacks ʿAṭāʾ 9811 <- Jābir 8647)
+#07 O  same
+#08 N  «عبد الرحمن بن الأسود | علقمة | عبد الله»: ʿAlqama b. Qays 9154
+#09 N  «أبي إسحاق | الحارث | علي»: al-Ḥārith al-Aʿwar (Taqrīb row 10007)
+#10 W  Bukhārī «عبد الله | جويرية»: ʿAbd Allāh b. Muḥammad b. Asmāʾ; neither Ibn ʿUmar nor ʿAbd Allāh b. Abī Bakr
+#11 N  «عبد الله بن محمد | هشام | معمر»: Hishām b. Yūsuf 6030
+#12 W  «أبي الأحوص | عبد الله»: Ibn Masʿūd; neither Ibn ʿUmar nor 2573
+#13 W  «محمد بن بشار | محمد | شعبة»: Ghundar; neither 9362 nor 5006
+#14 N  «علقمة | عبد الله»: Ibn Masʿūd
+#15 ?  «أحمد بن أبي الحواري | الوليد | الأوزاعي»: al-Walīd b. Muslim or al-Walīd b. Mazyad
+#16 O  «يحيى | ابن جريج»: ʿAbd al-Malik b. Jurayj 9775, not ʿUbayd b. Jurayj
+#17 N  «شعبة | الوليد | أبي عمرو الشيباني»: al-Walīd b. al-ʿAyzār 6152
+#18 N  «شقيق | عبد الله»: Ibn Masʿūd
+#19 W  Ghundar, as #13
+#20 N  «علقمة بن قيس | عبد الله»: Ibn Masʿūd
+#21 N  «إبراهيم | أباه | عليا»: ʿAbd Allāh b. Ḥunayn 2835 (old None)
+#22 W  «عبد الله بن مسلم أخي الزهري»: neither 2573 nor 6987
+#23 N  «علقمة | عبد الله»: Ibn Masʿūd
+#24 O  as #06
+#25 W  Ghundar, as #13
+#26 N  al-Ḥārith al-Aʿwar, as #09
+#27 O  as #06
+#28 W  «أبا الأحوص | عبد الله»: Ibn Masʿūd; neither Ibn ʿUmar nor ʿAbd Allāh b. Ḥasan
+#29 N  «يزيد بن أبي عبيد | سلمة»: Salama b. al-Akwaʿ 8899*
+#30 N  «إبراهيم بن موسى | هشام | معمر»: Hishām b. Yūsuf
+#31 N  as #11
+#32 N  «يحيى | محمد بن أبي إسماعيل»: 4769
+#33 N  «علقمة | عبد الله»: Ibn Masʿūd
+#34 W  «سليمان بن يسار | الفضل بن عباس»: the Companion; 2752 and 3361 are both junk rows
+#35 O  «نافع | عبد الله»: Ibn ʿUmar, not 2573 (the DP re-routed the chain: «الليث» has no al-Layth b. Saʿd
+       candidate, his header reads «ليث بن سعد»)
+#36 N  Hishām b. Yūsuf, as #30
+#37 N  «علقمة | عبد الله»: Ibn Masʿūd
+#38 W  Bukhārī «محمد | أبو خالد الأحمر»: Muḥammad b. Salām; neither Muḥammad b. ʿUyayna nor Abū Kurayb
+#39 N  «شقيق | عبد الله»: Ibn Masʿūd
+#40 N  «عبد الواحد | الحسن | مجاهد»: al-Ḥasan b. ʿAmr al-Fuqaymī 1170
+
+Tally: N 22, O 6, W 11, ? 1. Precision of the change among decided items: 22 / 28 = 0.79.
+The six losses are three mechanisms: Jābir b. ʿUmayr after ʿAṭāʾ (4; 55 positions in all), the
+«الليث» chain re-route (1), ʿUbayd b. Jurayj (1).

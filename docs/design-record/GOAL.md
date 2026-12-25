@@ -1669,3 +1669,129 @@ Impact measurement (e10 vs e11 rebind of all Item-6 chains: synthesis-terminal r
 - **Item A is closed. fusion_v49e11 is the adopted rescore binder** (golden 46/50, synthesis terminals 1,221→276, stub 11018 capture 285→0).
 - A2 verification (Pax labelled all 60 dev units from the texts; truth in a2_dev_truth.json): Claude 46/60 exact, **42/42 on decided labels**, 18 UNRESOLVED = 4 true artifacts + 14 binder/parser-blocked. Golden-set run (91 units, e10 chains): 48/91 with 38 false-UNRESOLVED from e10 defects; 5 real disagreements (2 HUKMAN formula gaps, 1 kin-terminal binding, 1 long-narrative frame miss, 1 likely speech-frame bug at Hibban 2925). Rulings on Claude's 8 questions in the verdict note (notably: يرفعه/يبلغ به = explicit attribution, NOT hukman). Verdict folder "pax-verdict-round-A2" (1yE8zPhMnxHs38CigCA4ith0PXDaOwbGV). A2 goes live at the combined rescore on v49e11 chains.
 - Item E is now unblocked and next on the scores track.
+
+### Round 117 — F1b delivered by Claude Code (2026-12-16; accepted by Antigravity)
+- First round under the AGENTS.md roles (Claude Code builds, Antigravity reviews). Branch claude/eager-archimedes-ybwww8; files in collaboration/claude_inbox/round-F1b/ (parsers, report, change list) + new gate script engine/f1_gate.py.
+- Dev gate 48/53 → **53/53**. Acceptance NOT run by the author (reviewer's job). Unit counts unchanged (2,891 / 1,358); LF/CRLF-invariant and deterministic.
+- Classes ruled on in round 115 now handled by rule: relayed source in the terminal's speech (Abu Bakr class), collector asides glued to a name, «أنه/أنهما سمع(ا)» / «يحدث عن» / «ثنى» frames, the «يسأل» frame, encounter frames «جلست إلى / عدنا», a source's own account opening the speech, the Humaydi «أبو طاهر» recension preface.
+- Whole corpus: 21 Tayalisi + 86 Humaydi units changed, all hand-read; Humaydi chains of ≤2 links 127 → 90. Residuals and open questions (H389 «قلت لأبي», partial author-voice routes, T1650/T1850/trap 250/T18 not attempted) listed in item6_roundF1b_report.md.
+- **Antigravity review** (collaboration/reviews/F1b-antigravity.md): *accept with fixes*. Acceptance on f1_gate F1 37/52 → F1b first cut 38/52 (T22 and H160 fixed, H150 regressed; 39 → 40 crediting the H1250/H1350 section labels). Two blockers (the source's-own-account branch over-fires on «قال عمار لعمر:» and on a question; rule order lets «سمع X ، عن» swallow «أنه سمع X يحدث، عن»), two should-fix (H22 «حفظناه منه» aside; H389 «لِأُبَيٍّ» is Ubayy ibn Kaʿb, not kin), two nits (H18 → golden adjudication; T1694). Rulings: keep «الأنصاري» (T724) and «حليف بني زهرة» (T2720); H389 is Ubayy; partial stubs not acceptable.
+- **Fixes applied by Claude Code**: all four. The dialogue route now continues through «عن» and و-frames; the author-voice «قال أبو داود: وحدثنا X» is emitted as a separate route (closes the T1850 second-route class; T551, T1284 also). Whole-corpus diff vs the first cut: 5 Tayalisi + 13 Humaydi units, all hand-read; Humaydi ≤2-link chains 127 → 81. Dev stays 53/53. H972 (plural-asker frame) still partial.
+- **Held-out caveat**: the review quotes acceptance units and the fixes target them, so the post-fix acceptance score is not held-out. The honest held-out F1b number is the first cut's 38/52; a fresh acceptance sample is needed before F1 is promoted.
+- **Antigravity re-review** (b8f6ab1): **accept**. All four findings resolved, no regressions in the 17 changed units. Acceptance 38 → 39/52 (41 with the section credit; not held out); dev 53/53. Remaining acceptance fails are pre-existing encounter-rule interactions (H50 appends عائشة after «سألت عائشة»; H22 «ذهبت أنا ومسروق إلى»), H18 (golden adjudication) and H972. Next: merge to main; draw a fresh acceptance sample before F1 units are promoted to data/canonical/.
+
+### Round 118 — Item E, round E1 delivered by Claude Code (2026-12-16), accepted by Antigravity (2026-12-17)
+- Pax's itemE_build.py (stopped on a KeyError) re-run and audited. Its identity-binding proposals asked the wrong question (which row an item binds to) and were mostly wrong; itemE_bind_v2.py asks the 8(a) question (does the owner's list item identify the pair's other narrator) with full-name containment + head ism + era + city + 2-hop + uniqueness.
+- Upstream defects found and fixed by rule: (1) 10 birth years «U عشرة ومئة» stored as 1000+U (parse_year bug; Yazid ibn Harun 1007, Abu Mu'awiya 1003 …) + 9 births ≥ death → itemE_birth_sanitize.py, parse_year fixed at source; (2) era_strict rule 3 had no lower bounds — 331 role-reversed edges in g2 (death bound), and with corrected births 13 teachers who died before the student was ~4 (birth bound, added after review); (3) graph_rebuild_g8 output depended on PYTHONHASHSEED (~90-edge churn; g2 not reproducible). graph_rebuild_g9.py = g8 + the three fixes, deterministic; candidate graph_v49g3: 88,080 edges, +71/−396 vs g2, era-implausible dated edges 420 → 83, canaries unchanged.
+- No-regression: Daraqutni 74/92 (75 transfer, 76 + mursal), 'Ilal Mode A 38/68/35 and Mode B 50/89 identical to canonical (Mode B needs ilal_modeb_enriched_b2/_b3 staged; the script skips them silently). Layer-3 / Pass-1 / rescore left to the combined rescore.
+- Rulings (Antigravity, collaboration/reviews/E1-antigravity.md): adopt g9/v49ksb for the combined rescore; 3 net-new identity bindings (al-Layth ← 'Uqayl, ← Ibn al-Hadi; Yunus ibn Muhammad ← al-Layth; 115 hops; 3 more were already in g3 via the birth fix); tombstone 5 (10019, 10187, 10347, 10508, 10669; carry the synthesis row's Taqrib # where the target's is wrong), reject 10417→3370 and the 13 nasab conflicts for good, 50 held by 8(b); the 119 era-impossible pairs (5,147 hops) go to the binder as Item A residue. Nothing canonical changed. Report: collaboration/claude_inbox/round-E1/itemE_roundE1_report.md.
+
+### Round 119 — Item E, round E2: Taqrib-join repair, Companion flag, synthesis twins (raised by Claude Code, ruled by Antigravity, 2026-12-17)
+- Round 114's row defects (Ibn ʿUmar d. 224 / tabaqa 9; the synthesis duplicates of Tawus, Abu Bakra and ʿAmr ibn Umayya) traced to three rule-level defects. Taqrib joins contradict the row's own nasab: 287 CONFLICT_NAME, 18 homonym SWAP pairs. The Companion flag had precision 0.541 on AGREE joins. Synthesis rows duplicate backbone twins.
+- Ruling (collaboration/decisions/119-…md, Gemini 4 Neon Extra High): MODIFY on all options.
+  - Swaps with cross-fit guards: 17 pairs.
+  - Purge CONFLICT_NAME, with the «عبد»-glue / sigla / lead-in fixes: 260.
+  - Home inverse-unique: 73.
+  - Deaths re-derived by Step-1A v4 on the new entry.
+  - Companion flag v2b, text only (Taqrib tabaqa rejected as an input): P 0.927 / R 0.892.
+  - Twins with four guards (Mubhamat, true nisbas + بغير gloss, inverse uniqueness, order): 138.
+  - No duplicate Taqrib number on touched rows.
+  - Gates, plus Spearman on both label sets.
+
+### Round 120 — Item E, round E2: span alignment (g10), pointer rows, final gates (Claude Code, 2026-12-17; ruling pending)
+- **G.** graph_rebuild_g8/g9 aligned 0/11,047 rows in its two-pointer pass. Every span started at the first occurrence of the name core, often inside another entry's list (Ibn ʿUmar read his son Bilal's entry), and ran 60,000 chars. graph_rebuild_g10 pins spans to printed entry heads (8,286 rows, all on heads) and is deterministic.
+  - Edges 88,080 → 69,030.
+  - Chain-attested 10,101 → 11,363.
+  - Hop coverage 0.435 → 0.454.
+  - Reciprocal 10,589 → 17,261.
+  - Era plausibility 0.997 and canaries unchanged.
+- **P.** 104 cross-reference rows («اسمه: X، يأتي») resolved and tombstoned into their entries. Hand-read in three samples: 2 + 3 + 1 FPs, each fixed by rule.
+- **D.** E2-d death guard: a restored candidate on a window-less row must fit a dated teacher. It fires on 1 row (4902).
+- **E.** The E1 rulings are folded in: 3 more ruled tombstones (2 were already twins) and the 1 missing BIND edge.
+- **Final stack v49ksc + graph_v49g4** (vs E1):
+  - Daraqutni 75/75/76 (74/75/76).
+  - Mode B 51/89 (50).
+  - Binder golden 46/50 (=; case 22 fixed, case 30 lost).
+  - **ʿIlal Mode A 36/68/36 vs 38/68/35.** All three lost cases (205, 264, 1306) ride on wrong bindings in the frozen ilal_bound_ent3.
+  - Pass-1 refit: frozen cohort 0.697 / common 0.568, vs canonical 0.708 / 0.581. *Correction (review E2):* the gap is not round 101's group moves (reverted in round 102). It is a `sigma_beta → 0` Type-II MLE singularity in fit_pass1_ent19.py: the v49ksb "control" refit is a degenerate optimum (0.690, mem abar 8.50). With `lsb` boxed to [−3, 3]: v49ks 0.727 / 0.584, v49ksc 0.730 / 0.588.
+- Report: collaboration/claude_inbox/round-E2/itemE2_roundE2_report.md. Nothing canonical changed.
+- **Ruling 120 (Antigravity, 2026-12-17): G1, P1, D1, E1, M1, R1.** Review collaboration/reviews/E2-antigravity.md: *accept with fixes*. The independent rebuild matches byte-for-byte under two hash seeds and the gates reproduce. Hand-reads: pointers 20/20, twins 20/20, homes 15/15, swaps 17/17, Companion flips 18/20.
+  - Fixes landed: g10 `add_edge`/`unmerge` hygiene; `era_teachers_e2` in RESTORE; «•» chunks flag False (7634, 7835); the «روى له» cut of list-less openings (3259); SHORT cross-reference rescue with two true nisbas, and «عبد X» never a nisba (4618).
+  - The fixed table differs from the reviewed one in 4 rows; the graph is byte-identical; the gates are unchanged.
+  - Decision 121 is open: a hyperprior for Pass-1's `sigma_beta`.
+## Round 121 — Pass-1 `sigma_beta` singularity measured; options for ruling (2026-12-17, Claude Code)
+- **Defect.** In fit_pass1_ent19.py, `pen = −½Σβ²/σ_β² − K·lsb` is unbounded at β ≡ 0, the joint-mode funnel.
+  - σ_β collapses to ~1e-9 and every β_k to 0 in every fit. Round 93 had already noted σ_β on the 0 boundary.
+  - The −K·lsb term (about 8,000 nats) makes L-BFGS stop on relative reduction of f while the likelihood is unconverged.
+  - mem ᾱ lands wherever it stops: 3.11 (v49is), 3.50 (v49ksc), 8.50 (v49ks), 8.24 (v49js_moved_rejected).
+  - The canonical ent19 (frozen 0.708) is one such stopping point.
+- **Measured.** 188 fits of a measurement copy, with the model unchanged.
+  - Selector: 5-fold CV on the critics' own held-out verdicts. Taqrib and the gates are checks only.
+  - β ≡ 0, properly converged ("zero"), beats free in every fold: mem +0.17 to +0.34 nats per verdict.
+  - Zero is stable across tables: ᾱ 1.93–1.95; frozen ρ 0.727 / 0.728 / 0.727 on is / ksc / ks.
+  - σ_β ≈ 1 (mem) / 2 (hon) fits held-out verdicts best: a further +0.06 to +0.08.
+  - But σ_β ≈ 1 makes β absorb al-Mizzī's quotation selection on both sides: books of duʿafāʾ at the strict end, al-ʿIjlī / Ibn Saʿd at the lenient end. Matrūk/ḍaʿīf narrators rise 0.8–1.1 z and thiqa narrators who rest on al-ʿIjlī / Ibn Saʿd fall 0.7–0.8 z. (The Muʿallā example first given here was a canonical → zero convergence move, corrected in review E2b.)
+  - Under σ_β ≈ 1, critic-name aliases split critics into separately offset halves.
+  - Gates on the E2 stack, Layer 3 rebuilt, posterior swap:
+    - canonical: Daraqutni 75/75/76, Mode A 36/70/36, Mode B 51.
+    - zero: 77/77/78, 37/71/33, 50.
+    - σ_β 1: 77/77/79, 40/66/37, 52. The Mode A flips all ride on frozen ilal_bound_ent3 misbindings (6/6 hand-read).
+- **Round 101 re-read.** The round-101 group moves "failed" (0.708 → 0.692) on this artifact.
+  - Under zero, moved vs unmoved: 0.726 / 0.584 vs 0.727 / 0.585, so the moves are neutral.
+  - The measured negative behind ruling 102 Q1 is withdrawn. Its textual objections stand.
+- **Recommendation:** Z (β ≡ 0 by construction) as `fit_pass1_ent21`, adopted in the combined rescore with a Pass-2 cascade.
+  - Critic offsets (C) wait for critic-alias merging and a source-aware term.
+  - Decision: collaboration/decisions/121-pass1-sigma-beta-hyperprior.md. Bundle: collaboration/claude_inbox/round-121/. Nothing canonical changed.
+- **Ruling 121 (Antigravity, 2026-12-17): Z + T1**, superseding ruling 120 R1. Review collaboration/reviews/E2b-121-antigravity.md; it also accepts the E2 fixes (16df7c0).
+  - Z is reproduced exactly on ksc, js and js_moved: 0 floating-point errors, frozen ρ 0.728 / 0.727 / 0.726. Z also improves the held-out honesty AUC (fabricator + matrūk 0.877 → 0.905).
+  - B is rejected: the optimum sits on the bound. C and D are rejected for now: 44% of the CV gain comes from narrators with ≤ 1 training verdict; the selection is two-sided (al-ʿIjlī alone is 20% of the gain); β flips sign against within-narrator harshness (Ibn ʿAdī); and the Laplace marginal peaks at the same 1.5 / 2.0.
+  - Mandatory before adoption:
+    - `fit_pass1_ent21.py` (β, lsb removed; asserts convergence and 0 floating-point errors; output schema kept).
+    - A full Pass-2 refit and Layer-3 rebuild.
+    - Cascade gates: the Sufyān ibn Ḥusayn → al-Zuhrī Δ canary, Maʿmar, Qatāda, Validation B, Daraqutni ≥ 74, Mode A/B and binder golden, with flips hand-checked.
+  - Critic offsets return only after critic-alias canonicalization («أبيه» is Aḥmad via his sons), two-sided source modelling, and a REML / multi-verdict CV selector.
+  - Under Z, homonym-polluted thiqa groups now cost −2.5 to −3.1 z, so the Item A homonym cleanup is more urgent.
+  - Corrections to round 121 above: the Muʿallā / 5395 moves were canonical → zero; 39 of the 188 runs (all σ_β ≥ 2, plus one free fold) hit maxiter.
+- **Round 121 cascade (Claude Code, 2026-12-17): ruling 121 implemented; every gate passes.** Bundle: collaboration/claude_inbox/round-121-cascade/.
+  - Built: `fit_pass1_ent21` (β and lsb removed; hon converged at abar 1.150, mem at 1.948; 0 floating-point errors), `fit_pass2_rank8` (a full Pass-2 refit) and `layer3_build_ent21` (ent20h logic on ksc + g4 + ent21 + rank8; 69,305 edges, mean P_link 0.854). All three rebuild byte-identically.
+  - Pass-2 teacher resolution, rebuilt for the E2 table:
+    - rank7's name matcher misbound on Taqrib-joined and glossary / chunk rows. Examples: «يحيى بن سعيد الأنصاري» bound to his brother Saʿd; «محمد بن مسلم بن شهاب» to al-Zuhrī's nephew.
+    - rank8 adds six rules: name-part matching, an ism + father filter, identity-anchored and attested rows first, leading «أبيه» dropped, ties broken by degree.
+    - Against rank5b: resolutions onto chunk rows 19 → 3; «X بن Y» ism + father agreement 74/113 → 122/135. All 149 changed resolutions were hand-audited (decision 122, D7).
+  - Gates:
+    - Sufyān ibn Ḥusayn → al-Zuhrī Δ_mem −0.622 ± 0.525 (canonical −0.641). Maʿmar → al-Zuhrī: none. The Qatāda BT table is frozen and holds.
+    - Validation B: 0.900 > 0.704.
+    - Daraqutni 77/77/78. Mode A 37/71/33 (pure-wahm Top-1 28/69, was 27). Mode B 50/89. Binder golden 46/50 (independent of the cascade).
+    - The cascade moves no Mode A case beyond the zero-posterior swap. Of the canonical → Z Top-1 flips, 4 of 5 ride on `ilal_bound_ent3` misbindings.
+    - Check only: frozen ρ 0.728, common 0.587.
+  - Residuals:
+    - One person on two live rows (backbone without a Taqrib join + Taqrib-only stub: ʿAlī 3954 / 10573, the stub flagged non-Companion). 45 Taqrib numbers sit on more than one live row.
+    - The «الحجاج / حجاج» article mismatch.
+  - Decision 122 extended: D1 measured (fused medians −0.035 to −0.060 per book; Muslim most), D6 (the E2 stack alone raises the medians by +0.025 to +0.075, to be explained), D7. Nothing canonical changed.
+## Round 122 — The combined rescore: plan ruled; steps 1–4 built; decision 123 opened (2026-12-17)
+- **Decision 122 (Claude Code), ruled by Antigravity** (review collaboration/reviews/121c-122-antigravity.md):
+  - D1 (b): `layer3_build_ent22` without the boolean tadlīs fallback, with the `sama_pos` unmerge fix. Per-hop ṣīgha tiers (c) come after the rescore.
+  - D2 is moot under T1. D3 goes into e12, with a check of the unquoted «قال:» Companion loss.
+  - D4: rebind the ʿIlal chains now (`ilal_bound_ent4`) and report ent3 beside it.
+  - Gates amended: binder golden ≥ 47/50 with case 30 and 0 regressions; scored-unit coverage (decompose drops > 2 %); a rank9 resolution gate; A2 / Item G / cluster sanity; the Ibn Ḥibbān guard diff; the held-out hon AUC.
+  - D6 must be decomposed before the run. D7: rank8 is repaired as `fit_pass2_rank9`. E3 (one person on two rows) is deferred; ksc + g4 stay frozen.
+- **Step 1 (fbffe38):** Item-6 units re-parsed with the 13b terminal guard; `tirmidhi_validate_v62`.
+- **Steps 2–4 (Claude Code; bundle collaboration/claude_inbox/round-122-step2/):**
+  - `fit_pass2_rank9`: 208 records (hon 81, mem 127). Gate: 0 chunk, 0 unanchored and 0 non-g4 era targets. Yaḥyā b. Saʿīd binds 6241 (27 records), the synthesis row 10949 none. Sufyān b. Ḥusayn → al-Zuhrī Δ_mem −0.622 ± 0.525; Maʿmar none. Rebuilds byte-identically.
+  - `layer3_build_ent22`: 69,305 edges; 82 p_link changes against ent21 (the 5 boolean rows, the (1419, 605) clamp); mean P_link 0.854. Rebuilds byte-identically.
+  - `fusion_v49e12` = e11 + D3 + D8 + D9 + D10 + D11 + D12 + D13 (decision 123). D3 restores no golden case; case 30 needs D9, kin resolution through synthesis twins. D10 fixes the Arabic-comma token bug: a bare «الزهري» could not reach al-Zuhrī by name. D11–D13 rewrite chain extraction: 68 % of Six-Book first chains stopped one name before the Companion.
+  - Binder golden: E2 stack 47/50 (case 30 back, 0 regressions); canonical stack 46/50.
+  - `ilal_bound_ent4`: 269 cases, 177 fully bound. Hand sample: 84 % of changed bound positions right (ent3: 11 %).
+  - `graph_rebuild_g11` (E3-t) measured, not adopted: it does not restore case 30 and breaks the g4 freeze.
+  - D6 decomposed (decision 123): Six-Book scored units 25,477 (v61) → 26,230 on the rescore stack.
+    - e11's coverage loss is undone by D8.
+    - D10 doubles al-Zuhrī's bound occurrences.
+    - D11 + D12 lower the medians by 0.07–0.26. That is a correction: ≤ 2-node head chains had scored about 0.70 as infallible sources, and chains now reach the Companion, whose hop is charged (Companion-terminal share 0.19 → 0.60). Muslim's v61 lead over Bukhārī was mostly the head-chain artifact.
+    - The E2 stack adds +0.02 and the fit −0.007.
+    - Held-out Tirmidhī check (never fitted): ρ 0.116 → 0.230, strata AUC 0.603 → 0.672.
+  - The D6 work also exposed the chain-source rule: a non-Companion terminal enters `fuse_unit` as infallible (decision 123 Q6).
+  - Successors `musnad_fusion8` and `item6_fusion2` import e12. Scratch previews on the rescore stack:
+    - Musnad 21,573 scored (v4 21,999), p50 0.282 (0.360).
+    - Item-6 has no coverage drop. The Muwaṭṭaʾ median 0.348 → 0.532 is a repair: e10 bound the root «مالك» to Yaḥyā b. Saʿīd or Anas.
+  - Coverage drops over 2 %: Abū Dāwūd −6.1 % and Tirmidhī −2.4 %, decomposed (unresolved kin terminals, anonymous terminals, chains under 3 names).
+- **Decision 123 (open):** D9, D10, D8, ent4, g11, D11–D13, the chain-source rule (Q6) and the coverage drops (Q7), before the 11-book run. Nothing canonical changed.

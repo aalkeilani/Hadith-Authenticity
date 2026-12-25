@@ -1,0 +1,78 @@
+﻿fused diffs per step (fdiff.py, text-order aligned by seqmap.py)
+== C0 e10 -> C1 e11
+bukhari      units  7064/ 7064 bound-changed  5221 fused-changed  3100 lost 1067 gained   13 median d +0.004
+muslim       units  4638/ 4638 bound-changed  3049 fused-changed  1897 lost  449 gained   38 median d +0.000
+abudawud     units  5131/ 5131 bound-changed  3401 fused-changed  1790 lost  782 gained   22 median d +0.024
+tirmidhi     units  4216/ 4216 bound-changed  2614 fused-changed  1607 lost  468 gained   12 median d -0.002
+nasai        units  5702/ 5702 bound-changed  4367 fused-changed  1975 lost 1437 gained   12 median d +0.009
+ibnmajah     units  4312/ 4312 bound-changed  2393 fused-changed  1470 lost  488 gained   10 median d +0.017
+== C1 -> D8
+bukhari      units  7064/ 7064 bound-changed  1446 fused-changed    22 lost    0 gained 1289 median d +0.039
+muslim       units  4638/ 4638 bound-changed   340 fused-changed    20 lost    0 gained  274 median d +0.057
+abudawud     units  5131/ 5131 bound-changed   627 fused-changed     3 lost    0 gained  526 median d +0.097
+tirmidhi     units  4216/ 4216 bound-changed   297 fused-changed     2 lost    0 gained  259 median d +0.035
+nasai        units  5702/ 5702 bound-changed  1653 fused-changed    19 lost    0 gained 1413 median d +0.032
+ibnmajah     units  4312/ 4312 bound-changed   324 fused-changed     3 lost    0 gained  288 median d +0.019
+== D8 -> D3
+bukhari      units  7064/ 7064 bound-changed     0 fused-changed     0 lost    0 gained    0 median d +0.000
+muslim       units  4638/ 4638 bound-changed     0 fused-changed     0 lost    0 gained    0 median d +0.000
+abudawud     units  5131/ 5131 bound-changed     0 fused-changed     0 lost    0 gained    0 median d +0.000
+tirmidhi     units  4216/ 4216 bound-changed     0 fused-changed     0 lost    0 gained    0 median d +0.000
+nasai        units  5702/ 5702 bound-changed     0 fused-changed     0 lost    0 gained    0 median d +0.000
+ibnmajah     units  4312/ 4312 bound-changed     0 fused-changed     0 lost    0 gained    0 median d +0.000
+== D3 -> D9
+bukhari      units  7064/ 7064 bound-changed     0 fused-changed     0 lost    0 gained    0 median d +0.000
+muslim       units  4638/ 4638 bound-changed     0 fused-changed     0 lost    0 gained    0 median d +0.000
+abudawud     units  5131/ 5131 bound-changed     2 fused-changed     0 lost    0 gained    2 median d +0.000
+tirmidhi     units  4216/ 4216 bound-changed     0 fused-changed     0 lost    0 gained    0 median d +0.000
+nasai        units  5702/ 5702 bound-changed     0 fused-changed     0 lost    0 gained    0 median d +0.000
+ibnmajah     units  4312/ 4312 bound-changed     0 fused-changed     0 lost    0 gained    0 median d +0.000
+== D9 -> D10
+bukhari      units  7064/ 7064 bound-changed   942 fused-changed   752 lost    2 gained   21 median d +0.055
+muslim       units  4638/ 4638 bound-changed   530 fused-changed   371 lost    1 gained   19 median d +0.018
+abudawud     units  5131/ 5131 bound-changed   700 fused-changed   444 lost    5 gained   39 median d +0.018
+tirmidhi     units  4216/ 4216 bound-changed   663 fused-changed   477 lost    3 gained   48 median d +0.017
+nasai        units  5702/ 5702 bound-changed   806 fused-changed   614 lost    6 gained   30 median d +0.017
+ibnmajah     units  4312/ 4312 bound-changed  1321 fused-changed  1043 lost    7 gained   44 median d -0.014
+== D10 -> D11+D12
+bukhari      units  7064/ 6962 bound-changed  5359 fused-changed  4051 lost  522 gained  414 median d -0.111
+muslim       units  4638/ 5314 bound-changed  5519 fused-changed  2819 lost  656 gained 1064 median d -0.239
+abudawud     units  5131/ 5045 bound-changed  4004 fused-changed  2487 lost  485 gained  314 median d -0.100
+tirmidhi     units  4216/ 4140 bound-changed  3412 fused-changed  2423 lost  325 gained  288 median d -0.087
+nasai        units  5702/ 5610 bound-changed  3816 fused-changed  2663 lost  426 gained  320 median d -0.094
+ibnmajah     units  4312/ 4301 bound-changed  3663 fused-changed  2822 lost  238 gained  238 median d -0.085
+== D11+D12 -> D13 + word-start fixes
+bukhari      units  6962/ 6963 bound-changed   464 fused-changed   166 lost    5 gained  242 median d +0.066
+muslim       units  5314/ 5315 bound-changed   455 fused-changed   176 lost   15 gained  159 median d +0.047
+abudawud     units  5045/ 5046 bound-changed   190 fused-changed    53 lost    7 gained   77 median d +0.039
+tirmidhi     units  4140/ 4138 bound-changed   139 fused-changed    53 lost    8 gained   55 median d +0.013
+nasai        units  5610/ 5610 bound-changed   440 fused-changed   146 lost   15 gained  210 median d +0.051
+ibnmajah     units  4301/ 4301 bound-changed   125 fused-changed    42 lost    8 gained   52 median d +0.034
+== D13 -> E2 stack (ksc + g4)
+bukhari      units  6963/ 6963 bound-changed  3291 fused-changed  3415 lost   15 gained  103 median d +0.025
+muslim       units  5315/ 5315 bound-changed  2190 fused-changed  2005 lost    4 gained   68 median d +0.025
+abudawud     units  5046/ 5046 bound-changed  2074 fused-changed  1955 lost   18 gained   72 median d +0.022
+tirmidhi     units  4138/ 4138 bound-changed  1638 fused-changed  1805 lost    6 gained   61 median d +0.019
+nasai        units  5610/ 5610 bound-changed  2560 fused-changed  2571 lost   21 gained   86 median d +0.024
+ibnmajah     units  4301/ 4301 bound-changed  1608 fused-changed  1815 lost   10 gained   70 median d +0.019
+== E2 -> R (ent21 + rank9 + ent22)
+bukhari      units  6963/ 6963 bound-changed     0 fused-changed  6282 lost    0 gained    0 median d -0.008
+muslim       units  5315/ 5315 bound-changed     0 fused-changed  4138 lost    0 gained    0 median d -0.007
+abudawud     units  5046/ 5046 bound-changed     0 fused-changed  3796 lost    0 gained    0 median d -0.006
+tirmidhi     units  4138/ 4138 bound-changed     0 fused-changed  3510 lost    0 gained    0 median d -0.008
+nasai        units  5610/ 5610 bound-changed     0 fused-changed  4751 lost    0 gained    0 median d -0.009
+ibnmajah     units  4301/ 4301 bound-changed     0 fused-changed  3704 lost    0 gained    0 median d -0.007
+== R -> R + Q6 variant B
+bukhari      units  6963/ 6963 bound-changed     0 fused-changed  1891 lost    0 gained    0 median d -0.045
+muslim       units  5315/ 5315 bound-changed     0 fused-changed  1437 lost    0 gained    0 median d -0.050
+abudawud     units  5046/ 5046 bound-changed     0 fused-changed  1431 lost    0 gained    0 median d -0.049
+tirmidhi     units  4138/ 4138 bound-changed     0 fused-changed   906 lost    0 gained    0 median d -0.040
+nasai        units  5610/ 5610 bound-changed     0 fused-changed  1638 lost    0 gained    0 median d -0.042
+ibnmajah     units  4301/ 4301 bound-changed     0 fused-changed   926 lost    0 gained    0 median d -0.039
+== C0 -> R (all)
+bukhari      units  7064/ 6963 bound-changed  6966 fused-changed  5386 lost  446 gained  917 median d -0.076
+muslim       units  4638/ 5315 bound-changed  5562 fused-changed  2996 lost  653 gained 1150 median d -0.223
+abudawud     units  5131/ 5046 bound-changed  4955 fused-changed  3457 lost  587 gained  342 median d -0.036
+tirmidhi     units  4216/ 4138 bound-changed  4046 fused-changed  3233 lost  370 gained  283 median d -0.061
+nasai        units  5702/ 5610 bound-changed  5557 fused-changed  4133 lost  455 gained  621 median d -0.037
+ibnmajah     units  4312/ 4301 bound-changed  4203 fused-changed  3467 lost  290 gained  241 median d -0.062

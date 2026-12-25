@@ -26,18 +26,40 @@ narrator widens the interval rather than zeroing the score.
   (score intervals) in parallel.
   - Item A (binder terminal-repair) — **closed**: synthesis terminal
     captures fell 1,221 → 276; binder `fusion_v49e11` adopted.
-  - Item A2 (marfuʿ/mawquf classifier) — **design accepted** (42/42 on
-    decided dev units); goes live at the combined rescore.
+  - Item A2 (marfuʿ/mawquf classifier) — **live** at the combined rescore:
+    `a2_labels_v2.jsonl` labels 72,881 chained units, a column beside the score.
+    Acceptance set (run by Antigravity): decided 52/53, headline 40/40 (review 124).
   - Item D (Tahdhib-core sidecar) and Item G (Monte-Carlo score
     intervals) — **done**.
   - Item E (residue sweep: duplicate tombstones + identity bindings) —
-    in progress.
-  - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — Claude's
-    draft at 87/105 on Pax's goldens; revision round F1b requested.
+    round E1 delivered (birth-year and era-gate repairs, deterministic
+    graph builder g9, candidate graph_v49g3; Daraqutni and Modes A/B
+    unchanged); accepted by Antigravity, adoption at the combined rescore. See `collaboration/claude_inbox/round-E1/`.
+    Round E2 (decisions 119-120: Taqrib-join repair, Companion flag, synthesis twins,
+    pointer rows, entry-head span alignment g10 -> candidate v49ksc + graph_v49g4;
+    Daraqutni 75/92, Mode B 51/89, binder golden 46/50, Mode A 36/68/36) accepted with fixes
+    (ruling 120); fixes landed. Decision 121 (Pass-1 sigma_beta singularity; the beta = 0 repair
+    fit_pass1_ent21) ruled Z + T1: adopted at the combined rescore after its cascade gates.
+    See `collaboration/claude_inbox/round-E2/`.
+    The 121 cascade is built (fit_pass1_ent21 -> fit_pass2_rank8 -> layer3_build_ent21) and every
+    ruling-121 gate passes: Sufyan -> al-Zuhri delta -0.622, Daraqutni 77/92, Mode A 37/71/33,
+    Mode B 50/89. See `collaboration/claude_inbox/round-121-cascade/`.
+  - Combined rescore (decisions 122–124) — **done; promoted to `data/canonical/` in PR #1**.
+    Stack: narrator table `v49ksc`, graph g4 (69,030 edges), Pass-1 `ent21`, Pass-2 `rank9`,
+    Layer-3 `ent22`, binder `fusion_v49e14`. Scores for 61,588 units across 11 books, 5,091 matn
+    clusters (deterministic), A2 labels, Item D and Item G rebuilt. Gates: Daraqutni 77/92,
+    Mode A 37/71/33, Mode B 50/89, binder golden 47/50, Tirmidhi blind ρ 0.240 (was 0.116).
+    See `collaboration/decisions/124-rescore-a2-step7-gates.md` and `data/canonical/MANIFEST.md`.
+  - B0 (bare Companion-count proxy test) — design open (decision 125); it runs on the promoted
+    stack once PR #1 is merged.
+  - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — round F1b
+    accepted by Antigravity (dev 53/53, acceptance 39/52, no longer
+    held out); a fresh acceptance sample is needed before promotion.
 
 Frozen benchmarks: Spearman ρ 0.708 against held-out Taqrib grades
 (never used as features); Daraqutni agreement 74/92 (hard no-regression
-gate); Mode A / Mode B transfer suites in `docs/BENCHMARKS.md`.
+gate); Mode A / Mode B transfer suites in `docs/BENCHMARKS.md`. On the
+rescore stack: Pass-1 ρ 0.728 (ent21), Daraqutni 77/92.
 
 ## Repository layout
 
@@ -47,8 +69,8 @@ gate); Mode A / Mode B transfer suites in `docs/BENCHMARKS.md`.
 | `docs/` | Design docs (DESIGN, PIPELINE, DATA, BENCHMARKS, GLOSSARY, ROADMAP, CLAUDE_ROLE, ONBOARDING, AUDIT_STEP0) + all round reports, specs and item notes from the working directory |
 | `docs/design-record/` | `GOAL.md` — the complete design record, rounds 1–116, plus the goal workspace files |
 | `library/` | The Phase-1 library: `pipeline.py`, the book catalog (`Hadith_Library_Catalog.csv`, `catalog_rows.jsonl`), collection state, and `data/` |
-| `engine/` | All engine code (450+ Python files): parsers, the chain binder (`fusion_v49e11.py` is the adopted rescore binder), graph rebuilds, scoring passes, evaluators. File names are preserved exactly as worked — scripts reference each other by these names |
-| `data/canonical/` | The frozen canonical stack: `tahdhib_merged_v49ks.jsonl`, `graph_v49g2.jsonl` (+ edges), `layer3_edges_ent20h.jsonl`, `fit_pass1_ent19_posteriors.json`, Pass-2 BT files, the fused score files, cluster files, the Item-D sidecar and Item-G intervals |
+| `engine/` | All engine code (450+ Python files): parsers, the chain binder (`fusion_v49e14.py` is the adopted binder; it built the canonical rescore stack), graph rebuilds, scoring passes, evaluators. File names are preserved exactly as worked — scripts reference each other by these names |
+| `data/canonical/` | The frozen canonical stack (round-124 rescore): `tahdhib_merged_v49ksc.jsonl`, `graph_v49g4.jsonl` (+ edges), `layer3_edges_ent22.jsonl`, `fit_pass1_ent21_posteriors.json`, the Pass-2 files, the fused score files (`six_books_fused_v64`, `musnad_ahmad_scored_v7`, `item6_books_fused_v4`), A2 labels, cluster files, the Item-D sidecar and Item-G intervals. `MANIFEST.md` gives hashes and staging names; the stack it replaced is in `data/artifacts/canonical_pre124/` |
 | `data/texts/` | Raw book texts as parsed (Musnad Ahmad, Tayalisi, Humaydi, Tahdhib assembly…) |
 | `data/units/` | Parsed per-book unit files and cluster-unit files |
 | `data/artifacts/` | Every other working artifact: intermediate passes, shard outputs (`*_shards/`, `stage2_*`, `phrase_pass_*`, `relay/`), audits, diagnostics |

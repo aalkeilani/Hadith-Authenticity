@@ -1,0 +1,20 @@
+﻿round-128 verdict -> fate on b0_units_v2 (counts of the 200 sampled pairs)
+            no flagged Companion         under 6 stems        same Companion             below 0.5               bin 0.5               bin 0.6               bin 0.7               bin 0.8               bin 0.9
+Y                              1                     0                     0                     0                    12                    15                    25                    25                    17   total 95
+Y TERM                         4                     0                     0                     0                     1                     1                     2                     6                     5   total 19
+N PARSE                        1                     5                     0                    16                     4                     4                     3                     4                     8   total 45
+N                              1                     1                     0                     2                    15                    13                     4                     2                     3   total 41
+
+surviving pairs by v2 bin, with the round-128 verdicts (what-if: verdicts unchanged)
+  bin 0.5: n 32  Y 12  Y TERM 1  N PARSE 4  N 15
+  bin 0.6: n 33  Y 15  Y TERM 1  N PARSE 4  N 13
+  bin 0.7: n 34  Y 25  Y TERM 2  N PARSE 3  N 4
+  bin 0.8: n 37  Y 25  Y TERM 6  N PARSE 4  N 2
+  bin 0.9: n 33  Y 17  Y TERM 5  N PARSE 8  N 3
+
+what-if weighted precision on v2 bin counts (optimistic: the sample was drawn on v1 bins)
+  tau >= 0.5: matcher 0.519  cross-Companion 0.467
+  tau >= 0.6: matcher 0.640  cross-Companion 0.566
+  tau >= 0.7: matcher 0.783  cross-Companion 0.668
+  tau >= 0.8: matcher 0.775  cross-Companion 0.616
+  tau >= 0.9: matcher 0.667  cross-Companion 0.515

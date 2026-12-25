@@ -1,0 +1,62 @@
+﻿companion names (data): 1004 | kunyas: 81
+darimi|123	MAWQUF	MAWQUF	OK	companion flag
+darimi|1233	MARFU_MUSNAD	MAWQUF	XX	companion flag
+darimi|1796	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+darimi|2207	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+darimi|2525	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+darimi|2839	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+darimi|294	MAQTU	MAQTU	OK	tabaqa 3
+darimi|3045	MAWQUF	UNRESOLVED	XX	no bound terminal
+darimi|3090	MAWQUF	MAWQUF	OK	companion flag
+darimi|3475	MAWQUF	MAWQUF	OK	tabaqa 3; the scene reports a Companion's verdict («ابن عباس»): mawquf on that Companion
+darimi|3509	MAWQUF	MAWQUF	OK	companion flag
+darimi|528	MAQTU	MAQTU	OK	tabaqa 7
+darimi|544	MAQTU	UNRESOLVED	XX	tabaqa 11; tabaqa 11 impossible at depth 4 (bound 8.5)
+darimi|784	MARFU_MUSNAD	UNRESOLVED	XX	tabaqa 3; «عن ابو ايوب الانصاري» follows the parsed terminal: the chain continues to a Companion
+darimi|896	MAQTU	MAQTU	OK	no tabaqa, death 110 > 100
+ibn_hibban|1004	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_hibban|2214	UNRESOLVED	UNRESOLVED	OK	no tabaqa, no death year; a «ذكر …» heading follows the terminal: no matn in this unit
+ibn_hibban|2640	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_hibban|2916	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_hibban|3066	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_hibban|3636	UNRESOLVED	UNRESOLVED	OK	tabaqa 2; a «ذكر …» heading follows the terminal: no matn in this unit
+ibn_hibban|5090	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_hibban|5452	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_hibban|5498	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_hibban|5641	UNRESOLVED	UNRESOLVED	OK	tabaqa 4; terminal name cut off in the source («بن …»)
+ibn_hibban|5771	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_hibban|5943	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_hibban|6831	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_hibban|7006	UNRESOLVED	UNRESOLVED	OK	companion flag; a «ذكر …» heading follows the terminal: no matn in this unit
+ibn_hibban|7575	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_khuzayma|1459	MARFU_MUSNAD	MARFU_MUSNAD	OK	no tabaqa, no death year; surface name «أبو سعيد الخدري» is a Companion
+ibn_khuzayma|1606	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_khuzayma|1644	MARFU_MUSNAD	UNRESOLVED	XX	tabaqa 9; a transmission frame («نا») follows the parsed terminal: the chain continues
+ibn_khuzayma|1730	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_khuzayma|2263	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_khuzayma|2747	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_khuzayma|2793	MAWQUF	UNRESOLVED	XX	companion flag; the Prophet is named later in the matn: the narrative may be marfuʿ
+ibn_khuzayma|2884	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_khuzayma|3148	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_khuzayma|3577	MARFU_HUKMAN	MARFU_HUKMAN	OK	no tabaqa, no death year; surface name «أسماء بنت أبي بكر» is a Companion
+ibn_khuzayma|3672	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+ibn_khuzayma|503	MARFU_MUSNAD	UNRESOLVED	XX	tabaqa 4; an audition of the Prophet in the text: the chain continues past the parsed terminal, or the binding is wrong
+ibn_khuzayma|83	MARFU_MUSNAD	MARFU_MUSNAD	OK	tabaqa 1
+ibn_khuzayma|851	MARFU_MUSNAD	MARFU_MUSNAD	OK	no tabaqa, no death year; surface name «أبو مسعود» is a Companion
+ibn_khuzayma|893	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+muwatta|1317	MAWQUF	MAWQUF	OK	companion flag
+muwatta|1340	MARFU_MURSAL	UNRESOLVED	XX	tabaqa 5; a named man («سعد بن عباده») reports before the Prophet: not the terminal's own mursal
+muwatta|1369	MAWQUF	MAWQUF	OK	companion flag
+muwatta|1405	MAWQUF	MAWQUF	OK	companion flag
+muwatta|1408	MARFU_MURSAL	MARFU_MURSAL	OK	tabaqa 3
+muwatta|1648	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+muwatta|1747	MAQTU	UNRESOLVED	XX	no bound terminal
+muwatta|1790	MAQTU	MAQTU	OK	statement of the book's root (مالك)
+muwatta|1872	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+muwatta|304	MARFU_MUSNAD	MARFU_MUSNAD	OK	companion flag
+muwatta|384	MAQTU	MAQTU	OK	tabaqa 3
+muwatta|465	MARFU_MURSAL	MARFU_MURSAL	OK	tabaqa 3
+muwatta|476	MAWQUF	MAWQUF	OK	tabaqa 7; balagh: the bound uid is the root, not the source; the scene reports a Companion's verdict («ابو هريره»): mawquf on that Companion; balagh without a P
+muwatta|534	MAQTU	MAQTU	OK	tabaqa 3
+muwatta|599	MARFU_MUSNAD	UNRESOLVED	XX	tabaqa 2; «عن ام سلمه زوج النبي» follows the parsed terminal: the chain continues to a Companion
+{'exact': 50, 'n': 60, 'decided': 47, 'decided_ok': 46}

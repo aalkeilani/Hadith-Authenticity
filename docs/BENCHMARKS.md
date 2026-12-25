@@ -231,3 +231,27 @@ Item ledger (headline outcomes): Item 2 — polarity purge (1,173 groups), hon-s
 
 ### Queued for Phase 4 (not yet opened)
 Binder terminal-repair & synthesis stub-capture guard (round-110 spec): (i) audit surviving Item-1B syntheses for cross-reference/stub entries; demote stub rows beneath canonical backbone rows in terminal DP emission scoring; (ii) index multi-chain units under the union of resolved Companion anchors across all chains; (iii) gate on a 50-pair golden terminal-binding test.
+
+## Phase 4 combined rescore — canonical stack (decisions 122–124; reviews 124 / 124b, 2026-12-17)
+
+This stack replaced the round-110 stack above in `data/canonical/` (PR #1). The round-110 files are in `data/artifacts/canonical_pre124/`. Files, hashes and staging names: `data/canonical/MANIFEST.md`. All figures are from decision 124 (section D, addendum, promotion) and were reproduced by Antigravity.
+
+- Backbone & posteriors: `tahdhib_merged_v49ksc.jsonl` (11,047 rows; E2 Taqrib-join repair, Companion flag, synthesis twins, pointer rows), `fit_pass1_ent21` (sigma_beta hyperprior). Frozen-cohort Spearman 0.728 (was 0.708); common cohort 0.587 (was 0.581); hon AUC, fabricator + matruk, 0.905 (ent19 on the same table: 0.877). Pass-2 `rank9` pair deltas; `pass2_bt_rank5` unchanged.
+- Graph & Layer 3: `graph_v49g4` (69,030 edges, was 88,405) and `layer3_edges_ent22` (69,305).
+- Binder `fusion_v49e14`:
+  - Variant B: a non-Companion DAG source enters with its own F·TH, not 1.0.
+  - Every used chain's collector end is a sink.
+  - Binder golden 47/50 (was 46/50).
+  - Sufyan ibn Husayn → al-Zuhri Δ −0.622.
+- Scored corpora (61,588 units): Six Books v64 (Bukhari 6,318 / p50 0.264, Muslim 4,376 / 0.255, Abu Dawud 3,808 / 0.223, Tirmidhi 3,509 / 0.191, Nasa'i 4,767 / 0.210, Ibn Majah 3,713 / 0.178); Musnad v7 21,603 / 0.263; Item-6 v4 (Muwatta 1,406 / 0.527, Darimi 3,201 / 0.248, Ibn Khuzayma 2,503 / 0.213, Ibn Hibban 6,384 / 0.114).
+  - The medians fall against v61. Decision 123 (D6) and Variant B decompose the fall.
+  - Abu Dawud (−5.9 %) and Tirmidhi (−2.6 %) lose coverage. These are units whose terminal no longer binds (precision over recall; decision 124 D).
+- Tirmidhi blind (held out): ρ_fused 0.240 (was 0.116), strong / weak strata AUC 0.675 (was 0.603), n = 2,218.
+- 'Ilal and Daraqutni (unchanged by e13 → e14):
+  - Daraqutni base / div / mursal 77/77/78 (was 74/75/76).
+  - Mode A, ent3 bindings: 37/71/33 (95). Mode A, ent4 bindings: 38/75/49 (106).
+  - Mode B: 50/89 (ent3), 47/88 (ent4; the −3 was ruled in decision 123 Q4).
+- A2 labels (`a2_labels_v2.jsonl`, 72,881 chained units): MARFU_MUSNAD 46,233, MARFU_HUKMAN 623, MARFU_MURSAL 421, MAWQUF 1,572, MAQTU 1,113, UNRESOLVED 22,919. Acceptance set (91 units, run by Antigravity): decided 52/53, headline 40/40.
+- Clusters `stem9` (deterministic): 5,091 clusters; 4,348 fused; mean gain +0.101; 3 negative gains (dropped-source truncations). Muttafaq 250, fused median 0.473. The v61 figure, 15, was a text-order alignment defect.
+- Item D v4: 5,092 core narrators, `gate_bad` 0.
+- Item G v4: 7,489 rows, 0 NaN, 0 inverted; median width 0.099 (p90 0.168); the source weight is drawn like the hops.

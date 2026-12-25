@@ -1,0 +1,13 @@
+core narrators: 5092
+six bukhari units 6228 gate_bad 0 hops {1: 822, 0: 5353, 2: 49, 3: 4}
+six muslim units 4315 gate_bad 0 hops {0: 3446, 1: 793, 2: 67, 3: 4, 5: 1, 4: 4}
+six abudawud units 3730 gate_bad 0 hops {0: 3061, 1: 621, 2: 41, 3: 7}
+six tirmidhi units 3453 gate_bad 0 hops {0: 2997, 1: 421, 2: 27, 3: 6, 4: 2}
+six nasai units 4686 gate_bad 0 hops {0: 4112, 1: 517, 2: 50, 3: 6, 4: 1}
+six ibnmajah units 3642 gate_bad 0 hops {0: 3336, 1: 276, 2: 24, 3: 4, 4: 2}
+ahmad ahmad units 21196 gate_bad 0 hops {0: 17931, 1: 2853, 3: 31, 2: 364, 4: 15, 5: 2}
+item6 muwatta units 1386 gate_bad 0 hops {0: 1385, 1: 1}
+item6 darimi units 3162 gate_bad 0 hops {0: 2681, 1: 427, 2: 46, 3: 8}
+item6 ibn_khuzayma units 2441 gate_bad 0 hops {0: 2229, 1: 184, 2: 21, 3: 7}
+item6 ibn_hibban units 6289 gate_bad 0 hops {1: 2096, 0: 3637, 2: 527, 3: 25, 4: 3, 6: 1}
+DONE

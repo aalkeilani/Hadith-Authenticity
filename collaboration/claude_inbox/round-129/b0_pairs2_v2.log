@@ -1,0 +1,8 @@
+﻿units 76145 | flagged Companion and >= 6 stems: 40320 | not flagged: 18899 | no Companion: 9490
+cross-Companion pairs at containment >= 0.5: 99708 | units with a prefix stem of df > 400 (not probed): 12433
+  [0.5, 0.6): {'pairs': 51802, 'units': 20658, 'same_book': 10518}
+  [0.6, 0.7): {'pairs': 22952, 'units': 13341, 'same_book': 4977}
+  [0.7, 0.8): {'pairs': 10847, 'units': 8144, 'same_book': 2476}
+  [0.8, 0.9): {'pairs': 8898, 'units': 6419, 'same_book': 2091}
+  [0.9, 1.0]: {'pairs': 5209, 'units': 3949, 'same_book': 1250}
+cumulative: {'>= 0.5': 99708, '>= 0.6': 47906, '>= 0.7': 24954, '>= 0.8': 14107, '>= 0.9': 5209}

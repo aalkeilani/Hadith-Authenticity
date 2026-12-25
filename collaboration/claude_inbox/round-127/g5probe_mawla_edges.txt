@@ -1,0 +1,33 @@
+﻿('S', 'first', 'EDGE MISSING') 10
+('S', 'first', 'edge present') 7
+('S', 'first', 'no row by prefix') 24
+('S', 'last', 'EDGE MISSING') 16
+('S', 'last', 'no row by prefix') 1
+('T', 'first', 'EDGE MISSING') 15
+('T', 'first', 'edge present') 9
+('T', 'first', 'no row by prefix') 58
+S last row 331 «حرمله مولاه» -> 5 prefix rows
+S last row 8617 «يزيد بن ابي يزيد مولاه» -> 1 prefix rows
+T first row 801 «مولاه زيد بن ثابت» -> 1 prefix rows
+S first row 1164 «مولاه عبد الله بن رافع» -> 2 prefix rows
+S last row 8691 «ابو صالح مولاه» -> 10 prefix rows
+S last row 1505 «افلح مولاه» -> 4 prefix rows
+S last row 1524 «مسلم مولاه» -> 40 prefix rows
+S last row 8736 «هلال مولاه» -> 24 prefix rows
+S first row 8790 «مولاه ثابت بن عبيد» -> 1 prefix rows
+T first row 1976 «مولاه عبد الله بن عمرو بن العاص» -> 1 prefix rows
+S first row 2084 «مولاه كعب» -> 12 prefix rows
+T first row 2234 «مولاه البراء بن عازب» -> 1 prefix rows
+T first row 2285 «مولاته ميمونه» -> 4 prefix rows
+S last row 2746 «صهيب مولاه» -> 5 prefix rows
+S first row 9093 «مولاه يزيد بن ابي زياد» -> 2 prefix rows
+S last row 3482 «نافع مولاه» -> 17 prefix rows
+S last row 3482 «يسار مولاه» -> 5 prefix rows
+S last row 3489 «سالم مولاه» -> 26 prefix rows
+S last row 3308 «ابو الحكم مولاه» -> 3 prefix rows
+S first row 3321 «مولاه حمران بن ابان» -> 1 prefix rows
+S first row 3321 «مولاه ابو صالح» -> 10 prefix rows
+S first row 9129 «مولاه خالد بن سعد» -> 1 prefix rows
+S last row 3954 «هانئ مولاه» -> 8 prefix rows
+S last row 3961 «ابو كعب مولاه» -> 1 prefix rows
+S first row 9186 «مولاه اسلم» -> 6 prefix rows

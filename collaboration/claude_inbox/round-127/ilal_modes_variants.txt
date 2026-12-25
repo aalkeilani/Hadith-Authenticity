@@ -1,0 +1,5 @@
+﻿dq15     frozen 39/74/50 (n=104) | lambda0 37/71/50 | grid best 41/76/50 at tau 1.0 lam 1.0 | Mode B 47/88 | Daraqutni 77/77/78
+dq15r    frozen 40/73/50 (n=104) | lambda0 39/73/50 | grid best 42/77/50 at tau 1.0 lam 0.5 | Mode B 47/88 | Daraqutni 77/77/78
+dq16b    frozen 41/72/50 (n=104) | lambda0 40/71/50 | grid best 43/76/50 at tau 1.0 lam 1.0 | Mode B 48/88 | Daraqutni 77/77/78
+dq16t    frozen 41/73/50 (n=104) | lambda0 40/73/50 | grid best 43/77/50 at tau 1.0 lam 0.5 | Mode B 48/88 | Daraqutni 77/77/78
+dq16k    frozen 41/74/50 (n=104) | lambda0 39/72/50 | grid best 42/76/50 at tau 1.0 lam 0.5 | Mode B 48/88 | Daraqutni 77/77/78

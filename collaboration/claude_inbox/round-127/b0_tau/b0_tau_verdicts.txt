@@ -1,0 +1,203 @@
+# Claude's reading of b0_tau_sample.txt (rubric in the sheet header). id verdict [flags] note
+# flags: TERM = the two units' real Companion is one person (a terminal binding error makes the pair look cross-Companion);
+#        PARSE = the overlap comes from a unit-boundary or heading artifact, not from the two matns.
+1 N
+2 N
+3 N
+4 N
+5 N
+6 N
+7 N
+8 Y TERM  sutra / khatt hadith of Abu Hurayra both times; B's terminal is a link (Amr b. Hurayth)
+9 N
+10 N
+11 N  two different duas sharing «الثوب الابيض من الدنس»
+12 ?  B quotes A's core saying inside another event (images in the Kaaba)
+13 N
+14 Y  «الصلوات الخمس والجمعة الى الجمعة كفارة»
+15 Y  prohibition of donkey meat (A's terminal is wrong: al-Baraa / Ibn Abi Awfa)
+16 N
+17 N
+18 Y  istiadha from the grave punishment and the Dajjal
+19 Y  «البيعان بالخيار ما لم يتفرقا»
+20 Y  «فان غم عليكم فاقدروا»
+21 N
+22 N
+23 N
+24 N  A is a grading note, no matn
+25 Y  istiadha from the grave punishment, Jahannam and the Dajjal
+26 Y  witr at the start or the end of the night
+27 Y  «المؤمنون كرجل واحد / كجسد» (B is a composite unit)
+28 Y  «اعلفه ناضحك» (B's terminal is wrong: Muhayyisa)
+29 N PARSE  B matches through Ibn Khuzayma's commentary
+30 N PARSE  B is a lian hadith with the next hadith's tail
+31 N
+32 Y  «جعلت لي الارض مسجدا وطهورا»
+33 Y  «شغلونا / حبسونا عن الصلاة الوسطى» (A is Ibn Masud, bound to Ibn Umar)
+34 ?  the Prophet's last words; B is cut before the matching part; both are Aisha (TERM if Y)
+35 Y  «يا معشر النساء تصدقن»
+36 N
+37 N
+38 N
+39 N PARSE  B is sayyid al-istighfar with the next hadith's tail
+40 Y  «الانصار شعار والناس دثار»
+41 N PARSE  heading text
+42 Y  «اذابه الله كما يذوب الملح في الماء»
+43 N
+44 Y TERM  Abu Hurayra's sajda in al-Inshiqaq; B's terminal Abu Rafi al-Qibti is really al-Saigh, a Tabii
+45 Y  yawning is from Shaytan, suppress it (B is a composite unit)
+46 N  A is a note, no matn
+47 N PARSE  B is Anas's hijab hadith with the next hadith's tail (Dhu al-Yadayn)
+48 Y  «خمس فواسق»
+49 Y  «العائد في هبته كالكلب»
+50 N PARSE  heading text
+51 Y  two rakas at Mina with Abu Bakr, Umar, Uthman
+52 N
+53 N
+54 N  same frame, different saying (fuhsh / rifq)
+55 Y  «اياكم والظلم فان الظلم ظلمات يوم القيامة»
+56 Y  «ملء السماوات وملء الارض»
+57 N PARSE  heading text
+58 N
+59 Y  eclipse: «لا ينكسفان لموت احد»
+60 Y  wiping over the jawrabayn and the sandals
+61 N
+62 N PARSE  A is a heading only
+63 N
+64 Y  talbiya until the jamra (al-Fadl)
+65 N  two different istiadha duas
+66 Y  «اللهم بارك لهم في صاعهم ومدهم»
+67 N PARSE  heading text
+68 Y  «من همزه ونفخه ونفثه»
+69 N
+70 N
+71 Y  dog licking: wash seven times
+72 N
+73 N PARSE  heading text
+74 Y  Barira's meat: «لها صدقة ولنا هدية»
+75 Y  Laylat al-Qadr in the 9th, 7th, 5th remaining
+76 N  two different Id reports (no adhan / prayer before the khutba)
+77 N PARSE  B is a list of chapter titles
+78 Y  «لكل غادر لواء»
+79 N
+80 Y  «لضحكتم قليلا ولبكيتم كثيرا»
+81 N PARSE  B is Thabit b. al-Dahhak's hadith with the next hadith's tail (Anas's)
+82 N
+83 N  two different istiadha duas
+84 N  A is a note, no matn
+85 Y  «جزء من ستة واربعين جزءا من النبوة»
+86 Y  Aslam, Ghifar, Muzayna better than Tamim and Amir
+87 Y  «يسلم الراكب على الماشي»
+88 Y  «من حلف على يمين فراى غيرها خيرا منها»
+89 Y  fasting a day in the path of God, seventy years from the Fire
+90 Y  «اذا رايتم الهلال فصوموا»
+91 Y  «ليس فيما دون خمس ... صدقة»
+92 N  an ihala stub and another stub
+93 Y  Barira's meat (B contains A)
+94 N
+95 Y  «لم يقرا فيها بام القران فهي خداج»
+96 Y  the eclipse prayer (one event, two descriptions)
+97 Y  «البيعان بالخيار»
+98 Y  the khisal of the fitra (B's ten contain A's five in part)
+99 Y  eclipse: «لا يخسفان لموت احد»
+100 Y  al-samma and ihtiba in one garment
+101 Y  the khisal of the fitra (as 98)
+102 Y  «لكل نبي دعوة ... واختبات دعوتي شفاعة»
+103 Y  «من اريد ماله ... فهو شهيد»
+104 Y TERM  the hour on Friday; A (Ahmad 9239, in Musnad Abi Hurayra) is bound to Jabir: probably Abu Hurayra both times
+105 Y  «من كان يؤمن بالله واليوم الاخر فليكرم ضيفه»
+106 Y TERM  Abyad b. Hammal's salt grant both times; A is bound to Jabir
+107 Y TERM  «اذا كنتم ثلاثة فلا يتناج اثنان»; A («عن عبد الله», Musnad Ibn Masud) is bound to Ibn Umar
+108 N PARSE  heading text
+109 N
+110 N
+111 Y  «صلاة في مسجدي هذا افضل من الف صلاة»
+112 N PARSE  B is «لا تناجشوا» with Jabir's hajj hadith after a volume break
+113 Y  the five animals a muhrim may kill
+114 Y TERM  standing for a funeral: Ibn Umar narrates it from Amir b. Rabia (one source)
+115 Y  «هل من مزيد حتى يضع قدمه»
+116 Y  the opening takbir with «من همزه ونفثه ونفخه»
+117 N  dozing (Anas) / breaking wind (Ali b. Talq) in prayer
+118 N  the follower's «ربنا ولك الحمد» / Abu Hurayra's description of the takbirs
+119 Y TERM  Aisha: died at sixty-three; A says «عن عائشة» and is bound to Jabir b. Samura
+120 N
+121 Y  a woman travelling three days only with a mahram
+122 Y  Id without adhan or iqama
+123 Y  no prayer after asr and after fajr
+124 N PARSE  B is another hadith with a merged tail
+125 Y  «من كذب علي متعمدا فليتبوا مقعده من النار» (B contains A)
+126 Y  angels at the passes of Madina: no plague, no Dajjal
+127 Y  «الخيل معقود في نواصيها الخير»
+128 Y  «من حلف على يمين فراى غيرها خيرا منها»
+129 N PARSE  B is Anas's water miracle with a merged tail
+130 Y  three days for the traveller, a day and a night for the resident
+131 Y TERM  «ما من احد اغير من الله»; A is bound to Ibn Umar, the hadith is Ibn Masud's (probable)
+132 Y  the descent in the last part of the night
+133 Y TERM  al-Numan b. Bashir's gift hadith both times; A is bound to another Bashir
+134 Y  the tashahhud (Ibn Masud's / Ibn Abbas's wording)
+135 Y  two rakas at Mina with Abu Bakr and Umar
+136 N  B's excerpt is Tirmidhi's commentary
+137 Y  Id without adhan or iqama
+138 Y  the oath expiation
+139 Y  «امرت ان اقاتل الناس»
+140 Y  «صلاة في مسجدي افضل من الف صلاة»
+141 Y  «اتخذوا قبور انبيائهم مساجد»
+142 N  A is one word plus the editor's note; the match is the note
+143 N
+144 N PARSE  B matches through a chapter title
+145 Y  «اسباغ الوضوء على المكاره»
+146 Y  «ابردوا ... فان شدة الحر من فيح جهنم»
+147 Y  «لكل غادر لواء»
+148 N
+149 N PARSE  B is another hadith with a merged tail (Yunus b. Matta)
+150 Y  «الكماة من المن»
+151 Y TERM  al-Sab b. Jaththama's wild ass, both times (Ibn Abbas narrates it from al-Sab)
+152 Y  «من كذب علي متعمدا»
+153 Y  the oath expiation
+154 Y  Id without adhan or iqama
+155 N  the match is the editor's note
+156 Y TERM  the curse on al-mutanammisat: Ibn Masud's hadith both times; A is bound to Ibn Umar
+157 Y  «من انتسب الى غير ابيه ... فعليه لعنة الله»
+158 Y  «الولد للفراش وللعاهر الحجر» (B contains A)
+159 Y  the talbiya
+160 Y  «من هم بحسنة فلم يعملها» (B contains it)
+161 Y  «استقيموا ولن تحصوا»
+162 Y  «امرت ان اقاتل الناس»
+163 Y  the mawaqit
+164 Y TERM  Ibn Abbas's question to Umar about the two wives, both times
+165 Y  «لا ايمان لمن لا امانة له»
+166 Y  «الكافر ياكل في سبعة امعاء»
+167 Y TERM  «عرض عليه مقعده بالغداة والعشي»: Ibn Umar's; B is bound to Ali (probable)
+168 Y  «فليجعل لبيته نصيبا من صلاته»
+169 Y TERM  the Dajjal from Khurasan: Abu Bakr's hadith both times; A is bound to Amr b. Hurayth (a link)
+170 Y TERM  «ليتحلق عشرة عشرة ... يا انس ارفع»: Anas's both times; B is bound to Aisha
+171 Y TERM  «ليس منا من ضرب الخدود»: A (Musnad Ibn Masud) is bound to Abd Allah b. Amr (probable)
+172 Y  «صلاة في مسجدي هذا»
+173 Y  «رؤيا المؤمن جزء من ستة واربعين»
+174 Y  «المؤمن ياكل في معي واحد»
+175 N PARSE  B is another hadith with Anas's qunut text merged in
+176 Y TERM  the false oath to take a Muslim's property: Ibn Masud's both times; B is bound to Ibn Umar
+177 Y  «من ادرك من الصبح ركعة»
+178 Y TERM  «الرؤيا الصالحة جزء من سبعين»: A (Musnad Ibn Umar) is bound to Ibn Abbas (probable)
+179 Y  «جزء من سبعين جزءا من النبوة»
+180 Y  «فضل عائشة على النساء كفضل الثريد»
+181 Y  «لو كنت متخذا خليلا» (A, Musnad Ibn Masud, is bound to Ibn Umar; still two Companions)
+182 Y  «بدا الاسلام غريبا» (B's Anas is bound to the wrong Anas, al-Qushayri; still two Companions)
+183 Y TERM  Jabir's hajj hadith both times; B is bound to Abu Hurayra
+184 Y  «فابردوا بالصلاة»
+185 N PARSE  B is Abu Bakra's hadith with Fadala's hadith merged in
+186 N PARSE  B is another hadith with a long merged tail
+187 Y  «اتخذوا قبور انبيائهم مساجد»
+188 Y TERM  «امركم بخمس»: al-Harith al-Ashari's hadith; both units are bound to other Companions
+189 Y  «فابردوا بالصلاة»
+190 N PARSE  B matches through a chapter title
+191 N PARSE  B is a Tabarani-style note and a sarf hadith
+192 Y  «اذا رايتم الهلال فصوموا»
+193 Y  «من سئل عن علم فكتمه»
+194 Y  «لو تعلمون ما اعلم» inside Aisha's eclipse hadith (cut before the saying; c = 1.0)
+195 Y  «لامرتهم بالسواك عند كل صلاة»
+196 Y  the oath expiation
+197 Y  «بدا الاسلام غريبا»
+198 Y  «من اشترى طعاما فلا يبعه حتى يستوفيه»
+199 ?  two descriptions of the Prophet's wudu (Ali; al-Rubayyi): two events
+200 Y TERM  «حتى يتباهى الناس في المساجد»: Anas both times; B is bound to Anas al-Qushayri

@@ -1,0 +1,40 @@
+Adjudication: e15′ (A A2 C K R) -> e15 H (A A2 C K R H), Six Books, uniform random sample of 30 of 324
+position rebinds (group_ctx.py, seed 1274; items and contexts in h_grp_e15r_e15h.txt). Claude, round 127.
+N = the H build is right (the man, or None for a wrong link); O = e15′ was right; W = both wrong.
+
+#01 N  «ربعي | امرأته | أخت لحذيفة»: the stub 11043 -> None
+#02 N  «أمه» -> None (was the Companion Ama bint Khālid 8324*)
+#03 N  «عباد بن تميم | عمه»: the heading 7362* -> None (his uncle is ʿAbd Allāh b. Zayd; no resolver)
+#04 N  «أخي | سليمان | محمد بن أبي عتيق»: al-Aʿmash 2282 -> Sulaymān b. Bilāl 8908 (Ismāʿīl b. Abī Uways ʿan akhīhi ʿan Sulaymān b. Bilāl)
+#05 N  «عمه | عمي»: the stub 8224 -> None
+#06 N  «أمه» -> None (was 8324*)
+#07 N  «عمارة بن عمير | عمته | عائشة»: al-Zubayr 8755* -> None
+#08 N  «عبد العزيز بن محمد | عمه»: ʿUmar b. ʿAbd al-ʿAzīz -> None
+#09 N  «أخي | سليمان | ثور بن زيد»: 2282 -> Sulaymān b. Bilāl 8908
+#10 N  «إسماعيل | أخي»: Ibn ʿUyayna -> None
+#11 N  as #04
+#12 N  «إسماعيل بن عبد الله | أخي»: Mālik -> None
+#13 N  «أمه» -> None (was 8324*)
+#14 N  «منبوذ | أمه» -> None (was 8324*)
+#15 N  «الحسن | أمه | أم سلمة»: al-Zuhrī 9437 -> None (Khayra, al-Ḥasan's mother)
+#16 N  «منصور بن صفية | أمه» -> None (was 8324*)
+#17 N  «ابن عون | الحسن | أمه»: al-Ḥasan b. ʿUmāra 8671 -> al-Ḥasan al-Baṣrī 8664
+#18 N  «منصور | أمه | عائشة» -> None (was 8324*)
+#19 N  «منصور | أمه | عائشة»: al-Zuhrī 9437 -> None
+#20 N  «إسماعيل بن عبد الله | أخي»: Mālik -> None
+#21 N  «إسماعيل | أخي»: Ibn ʿUyayna -> None
+#22 N  «ابن أخي ابن شهاب | عمه»: ʿUmar b. ʿAbd al-ʿAzīz -> None (the uncle is al-Zuhrī; no resolver)
+#23 N  the heading 7362* -> None
+#24 N  the heading 7362* -> None
+#25 N  «عبيد الله بن سعد | عمي»: Abū Muʿāwiya 9362 -> None (the uncle is Yaʿqūb b. Ibrāhīm; no resolver)
+#26 N  «أمه» -> None (was the Companion Amat al-Wāḥid 8323*)
+#27 N  the heading 7362* -> None
+#28 N  «سالم بن أبي الجعد | أخيه»: the stub 7508 -> None
+#29 N  as #25
+#30 N  «أبيه أو | أخيه»: 7508 -> None
+
+Tally: N 30 (4 to the man, 26 from a wrong row to None), O 0, W 0.
+The cost: a chain with an unbound hop is not scored, so 207 Six-Book units lose their score
+(26,253 -> 26,046). Their old scores came from a wrong row: 60 of the 324 positions were the female
+Companion 8324* for «أمه», and 43 were the heading 7362*.
+A resolver for «عمه / أمه / أخيه» (the man named in the narrator's own entry) is a backlog item.

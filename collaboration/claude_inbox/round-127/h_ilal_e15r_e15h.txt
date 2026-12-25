@@ -1,0 +1,11 @@
+== case 263 mode A cat MEMORY fb False->False
+   [2] أخيه                     | 7508 ابن أخيه عبيد الله بن عبد الرحمن بن عبد ا -> None
+== case 468 mode B cat DIVERGENCE fb False->False
+   [3] خاله                     | 8144 أحمد بن عمرو بن السرح: رأيت في كتاب خالي. -> None
+== case 2096 mode A cat MEMORY fb True->False
+   [3] عمه                      | 7362* فصل فيمن اشتهر بالنسبة إلى أبيه أو جده أ -> None
+{('fb', True, '->', True): 169, ('fb', False, '->', False): 99, 'changed': 3, ('fb', True, '->', False): 1}
+moves:
+    1  7508 ابن أخيه عبيد الله بن عبد الرحمن بن عبد ا -> None
+    1  8144 أحمد بن عمرو بن السرح: رأيت في كتاب خالي. -> None
+    1  7362* فصل فيمن اشتهر بالنسبة إلى أبيه أو جده أ -> None

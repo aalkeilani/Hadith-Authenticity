@@ -1,0 +1,14 @@
+﻿chapter                  gain  380  loss   1  both   33  neither   23
+chapter+volume           gain  107  loss  12  both   62  neither   50
+chapter+volume_end       gain    1  loss   0  both    0  neither    0
+ih_block                 gain   35  loss   3  both   60  neither   31
+ih_block+ref_end         gain   10  loss   0  both   15  neither    2
+ih_para                  gain   14  loss   2  both   16  neither   10
+numbered                 gain  126  loss  20  both   78  neither   45
+numbered+numbered_block  gain    0  loss   1  both    0  neither    0
+numbered+volume          gain    1  loss   0  both    0  neither    0
+numbered_block           gain   30  loss   5  both    7  neither    9
+ref_end                  gain  402  loss  10  both   52  neither  106
+volume                   gain  138  loss  12  both   71  neither   58
+volume_end               gain    8  loss   2  both    3  neither    0
+TOTAL gain 1252 loss 68 both 397 neither 334 same_start 14890

@@ -1,0 +1,9 @@
+﻿units 76145 | flagged Companion and >= 6 stems: 40554 | not flagged: 24510 | no Companion: 3398
+cross-Companion pairs at containment >= 0.5: 106078 | units with a prefix stem of df > 400 (not probed): 12835
+  [0.5, 0.6): {'pairs': 55614, 'units': 21904, 'same_book': 11126}
+  [0.6, 0.7): {'pairs': 24105, 'units': 14189, 'same_book': 5186}
+  [0.7, 0.8): {'pairs': 11318, 'units': 8778, 'same_book': 2576}
+  [0.8, 0.9): {'pairs': 9415, 'units': 7033, 'same_book': 2182}
+  [0.9, 1.0]: {'pairs': 5626, 'units': 4337, 'same_book': 1330}
+cumulative: {'>= 0.5': 106078, '>= 0.6': 50464, '>= 0.7': 26359, '>= 0.8': 15041, '>= 0.9': 5626}
+sample 200 -> b0_tau2_sample.txt | blind 60

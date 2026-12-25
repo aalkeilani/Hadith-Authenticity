@@ -1,0 +1,12 @@
+six_books_fused_v65.json | graded units joined with scores: 2208
+Spearman grade vs FUSED score:  rho=0.265 (n=2208, p=7.3e-37)
+Spearman grade vs SINGLE chain: rho=0.266 (n=2197, p=5.5e-37)
+sensitivity (hasan-sahih-gharib=4): fused rho=0.266
+strata AUC fused (grade>=3 vs grade<=1): 0.69 (strong n=1505, weak n=331)
+per-grade fused medians:
+  grade 0: n=    9  median 0.096  p25 0.089  p75 0.227
+  grade 1: n=  322  median 0.142  p25 0.094  p75 0.216
+  grade 2: n=  372  median 0.181  p25 0.109  p75 0.250
+  grade 3: n=  420  median 0.200  p25 0.126  p75 0.274
+  grade 4: n=  963  median 0.233  p25 0.158  p75 0.317
+  grade 5: n=  122  median 0.245  p25 0.138  p75 0.312

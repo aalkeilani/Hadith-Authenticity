@@ -1,0 +1,38 @@
+{
+ "muwatta": {
+  "units": 1893,
+  "changed_units": 420,
+  "chain_changes": 29,
+  "links_before": 5633,
+  "links_after": 5605,
+  "stored_sha256": "E72C211A63D9F34E0B539C573097009EFD8F4EC72C870123A58179722E2307DF",
+  "guard_on_sha256": "C0908F1B388BADB3DF66406CE622E27662E9BBA5871C8AA4CEBFAB5DA4B6682D"
+ },
+ "darimi": {
+  "units": 3565,
+  "changed_units": 150,
+  "chain_changes": 18,
+  "links_before": 17236,
+  "links_after": 17216,
+  "stored_sha256": "1CA1EE1B36C79ACBA00E3E542BE023EC5262BAC7D7F9ED995DF9A71C6E5E9A2D",
+  "guard_on_sha256": "AF5AD1043209925347F86C4497FEB2DA312387536368BF533FD183F47BDA196D"
+ },
+ "ibn_khuzayma": {
+  "units": 4559,
+  "changed_units": 98,
+  "chain_changes": 25,
+  "links_before": 24178,
+  "links_after": 24174,
+  "stored_sha256": "75F4E3B419438D81F05ED20D6C336AD0F0ABD08B4B3F44C9FD4E56D4D36E3E1C",
+  "guard_on_sha256": "E618390CA4ECF9370383D376B63EF36AB7A6C9E732B8C2098C20CA6122685CC9"
+ },
+ "ibn_hibban": {
+  "units": 7699,
+  "changed_units": 304,
+  "chain_changes": 38,
+  "links_before": 48566,
+  "links_after": 48537,
+  "stored_sha256": "DCAFE6387A0764E0DF710153FCF9F7C1408509ECF76A7D638B70A323223A7DE3",
+  "guard_on_sha256": "646AAD3F6CB4FA0BD1C35F5BA6D1087629B2E9017A8AD02C3764D6AD805619ED"
+ }
+}

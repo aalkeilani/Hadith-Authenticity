@@ -1,0 +1,48 @@
+Adjudication: e16 tie (on A A2 C K R) -> K5 + R + tie, Six Books, uniform random sample of 40 of 1,354
+position rebinds (group_ctx.py, seed 1273; items and contexts in grp_e16tie_k5tie.txt). Claude, round 127.
+N = the K5 build has the man; O = the plain-K build has him; W = both wrong; ? = undecided.
+
+#01 O  «مسدد | أبو معاوية | الأعمش»: Muḥammad b. Khāzim 9362, not Hushaym 6033
+#02 O  same, after Hannād
+#03 W  «أبو إسحاق | حميد | أنسا»: Ḥumayd al-Ṭawīl; neither Ḥumayd b. Hilāl nor the list row 7377
+#04 O  Abū Muʿāwiya, as #01
+#05 W  «أبو بكر بن علي - صاحب حمص»: neither 61 nor 5097
+#06 ?  «عطاء بن أبي ميمونة | أبي رافع» (Muslim 111, chain cut after it): al-Ṣāʾigh or the Companion
+#07 O  Abū Muʿāwiya
+#08 O  Bukhārī «محمد | أبو معاوية | أبي إسحاق الشيباني»: Abū Muʿāwiya al-Ḍarīr, not Hushaym
+#09 O  «الحارث | أبي زرعة»: Abū Zurʿa b. ʿAmr b. Jarīr 6816, not Bilāl b. Saʿd
+#10 W  «أبي إسحاق | أبي الأحوص | عبد الله»: ʿAwf b. Mālik 4327; neither 6543 nor Suʿayr b. al-Khims
+#11 O  Abū Muʿāwiya
+#12 W  «عبد الرزاق (وتقاربا في اللفظ)»: neither the stub 8222 nor Mālik
+#13 W  a garbled mention «سفيان يتشهد بهذا …»
+#14 O  Abū Muʿāwiya
+#15 W  «أبو تميلة | أبو المنيب | عبد الله بن بريدة»: al-ʿAtakī; neither 7256 nor ʿĪsā b. ʿUbayd
+#16 W  «أبا الهيثم» after Darrāj: al-ʿUtwārī; neither
+#17 W  «الأعمش | إبراهيم | أبي معمر»: al-Nakhaʿī; neither
+#18 N  «حيوة | أبو صخر | ابن قسيط»: Ḥumayd b. Ziyād, the backbone row 1421 (the plain-K build has his Taqrīb row 10081)
+#19 N  «نصر بن علي | أبو أحمد | إسرائيل»: al-Zubayrī 4988
+#20 O  «أبي | الأعمش | أبو إسحاق»: al-Aʿmash 2282, not 9456
+#21 O  «يحيى بن يحيى | أبو معاوية | هشام بن عروة»: Abū Muʿāwiya al-Ḍarīr, not Yazīd b. Zurayʿ
+#22 N  «مجاهد | أبي معمر | عبد الله»: ʿAbd Allāh b. Sakhbara 2879
+#23 O  Abū Muʿāwiya
+#24 W  «أبي أحمد | سفيان»: al-Zubayrī; neither ʿAlī b. Thābit nor Khalaf b. Khalīfa
+#25 O  Abū Muʿāwiya
+#26 W  «أبا عثمان | ابن مسعود»: al-Nahdī; neither
+#27 O  «هشيم | أبو بشر»: Jaʿfar b. Iyās 9981, not 6601 (the K5 eviction of review 126 finding 1)
+#28 W  «أبي الأحوص | عبد الله»: Ibn Masʿūd; neither
+#29 ?  «محمد بن عيسى | أبو معاوية | هلال بن ميمون»: al-Ḍarīr or Yazīd b. Zurayʿ
+#30 O  «أبو عوانة | أبي بشر | مجاهد»: 9981
+#31 O  «أحمد بن حنبل | أبو معاوية | داود بن أبي هند»: al-Ḍarīr
+#32 O  «زهير | أبي إسحاق | هبيرة»: al-Sabīʿī 9225, not Ismāʿīl b. Abān
+#33 O  «أبي بكر بن حفص | أبا سلمة»: Abū Salama b. ʿAbd al-Raḥmān, not Misʿar
+#34 W  al-Nahdī, as #26
+#35 N  «أبو أسامة | شعبة | سعيد بن أبي بردة»: Shuʿba b. al-Ḥajjāj
+#36 O  «هشيم | أبي بشر»: 9981
+#37 N  «أبي قلابة | أبي الأشعث | عبادة»: Sharāḥīl b. Āda 2410
+#38 N  «عبدان | أبو حمزة | الأعمش»: al-Sukkarī 9442
+#39 W  «أبي الأحوص | عبد الله»
+#40 O  Abū Muʿāwiya
+
+Tally: N 6, O 19, W 13, ? 2. Without the 12 Abū Muʿāwiya items: N 6, O 7.
+The K5 build regains the post-comma kunyas (al-Zubayrī, al-Sukkarī, Abū al-Ashʿath, Abū Rāfiʿ al-Ṣāʾigh,
+Abū Masʿūd al-Badrī) and loses Abū Muʿāwiya (187 positions), Abū Bishr (61) and others. Plain K stays.

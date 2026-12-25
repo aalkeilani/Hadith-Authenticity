@@ -1,0 +1,13 @@
+Adjudication of the 9 matcher splits between Claude's verdicts and Antigravity's blind lines (review 127b
+section 0). Lines that start with a number replace Claude's verdict in the second scoring run; lines that
+start with "-" record a split that stays as Claude recorded it, and why.
+
+36 Y | Claude concedes: A's three clauses (bāʿid baynī wa-bayna khaṭāyāya / the white garment / water, snow and hail) stand word for word inside B's duʿāʾ; the rubric allows one to be part of the other
+105 Y | Claude concedes: B (ʿAmr b. ʿAbasa) goes on, past the sheet's cut-off, to the two forbidden times after Ṣubḥ and ʿAṣr; same ruling, contained (as Claude read 159)
+- 29 stays N PARSE | the raw body of Ibn Ḥibbān 5000 is Ibn ʿAmr's hijra hadith ending «[٣: ٦٦]»; the charity hadith follows after a blank-line break as an unnumbered «عن أبي هريرة» entry. The sheet showed only the cleaned matn, so a blind reader could not see this
+- 121 stays N PARSE | Ibn Ḥibbān 2238's raw body is al-Miswar's hadith (the missed verse); the abridged «عن أبي هريرة … فأبردوا» entry follows after a blank-line break
+- 162 stays N PARSE | Ahmad 6521's raw body is Abū al-Zubayr ʿan ʿAbd Allāh b. ʿAmr «إذا رأيتم» and then, after a page gap, the tail of Abū Hurayra's "I had ordered you to burn" hadith
+- 196 stays N PARSE | Ahmad 3430's raw body opens with its own chain and Ibn ʿAbbās's palm-trunk hadith; Ibn ʿUmar's «من يجر ثوبه» follows as a chainless block after a page gap. It is not the unit's primary text
+- 197 stays N PARSE | Nasāʾī 1101's raw body is Abū Ḥumayd's sujūd hadith with Aws b. Aws's Friday hadith spliced in at a «الجزء 3» volume marker; the Aws text has no chain in this unit
+- 160 stays N | the sentence "man māta lā yushrik … dakhala al-janna" is Ibn Masʿūd's own inference in A (wa-qultu anā); in B it is the Prophet's (Jibrīl's tidings). A Companion's mawqūf sentence does not corroborate the marfūʿ one
+- 167 stays N | A reports the two ʿĪds only, B Jumuʿa only. Al-Nuʿmān's fuller version covers both, but these two units report different prayers

@@ -1,0 +1,16 @@
+﻿g4 edges on 8990 that g6 lacks: 82 | moved to 4727: 79 | e16 hops: 706
+ 254 8990->3879 [students_only] moved=True other end: 3879 « ٤٠٠١ - ع: عقيل بن خالد بن عقيل الأيلي ،»
+  68 8990->9640 [students_only] moved=True other end: 9640 « ٦٨٦٠ - خ: يحيى بن عبد الله بن زياد بن ش»
+  66 2918->8990 [teachers_only] moved=True other end: 2918 «٣٣٣٦ - خت د ت ق: عبد الله بن صالح بن محم»
+  62 3188->8990 [teachers_only] moved=True other end: 3188 « ٣٦٧٣ - خ د ت س: - عبد الله بن يوسف التن»
+  56 8990->6533 [students_only] moved=True other end: 6533 « ٧١٨٨ - ع: يونس بن يزيد بن أبي النجاد ، »
+  51 3164->8990 [teachers_only] moved=True other end: 3164 «٣٦٤٥ - ع: - عبد الله بن وهب بن مسلم القر»
+  42 8990->6379 [students_only] moved=True other end: 6379 « ٧٠١١ - ع: يزيد بن عبد الله بن أسامة بن »
+  13 1068->8990 [teachers_only] moved=True other end: 1068 «حجين بن المثنى اليمامي ، أبو عمر نزيل بغ»
+   8 405->8990 [teachers_only] moved=True other end: 405 «٤٠٠- خت د س: أسد بن موسى بن إبراهيم بن ا»
+   7 9167->8990 [teachers_only] moved=True other end: 9167 « ٤١١٦ - خ ٤: علي بن عياش بن مسلم الالهان»
+   7 8990->9596 [students_only] moved=True other end: 9596 « ٦٥٨٥ - ع: هشام بن عروة بن الزبير بن الع»
+   7 8990->4672 [students_only] moved=True other end: 4672 « ٤٩٥٢ - خ د س: كثير بن فرقد المدني ، سكن»
+   5 9696->8990 [teachers_only] moved=True other end: 9696 « ٧١٨٤ - ع: يونس بن محمد بن مسلم البغدادي»
+   5 312->8990 [teachers_only] moved=True other end: 312 « ٢٩٤ - خ خد ت س ق: آدم بن أبي إياس، واسم»
+4727 -> 5837: reciprocal | 4727 -> 3879: reciprocal | 8990 -> 4727: kin_resolved
