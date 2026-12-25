@@ -1,0 +1,70 @@
+{
+ "status": "CANDIDATE - not canonical",
+ "book": "ahmad",
+ "pages": 23339,
+ "pages_without_letters_left_out": 1868,
+ "front_matter_pages_left_out": 219,
+ "units_old": 27028,
+ "units_new": 27028,
+ "changed_units": 6032,
+ "changed_texts": 5243,
+ "by_change": {
+  "pages_restored": 2607,
+  "front_matter_removed": 160,
+  "foreign_pages_removed": 2932,
+  "dots_removed": 121,
+  "next_heading_changed": 165,
+  "section_only": 668,
+  "order": 1
+ },
+ "own_text_changed": 5147,
+ "own_text_changed_and_scored": 4028,
+ "longer": 2375,
+ "shorter": 2867,
+ "chars_old": 2724060,
+ "chars_new": 2555379,
+ "chains_changed": 1614,
+ "chains_longer": 817,
+ "bound_chains_changed": 2362,
+ "top_100_scores_on_a_changed_chain": 8,
+ "section_value_changed": 19713,
+ "clamped_chains_in_compared_units": {
+  "old": 86,
+  "new": 796
+ },
+ "hadith_number_continuity": {
+  "emitted": {
+   "backward_steps": 219,
+   "consecutive_pairs": 26116,
+   "single_misnumbered_units": 14,
+   "single_missing_numbers": 332,
+   "repeated_numbers": 6
+  },
+  "recut": {
+   "backward_steps": 4,
+   "consecutive_pairs": 26645,
+   "single_misnumbered_units": 5,
+   "single_missing_numbers": 300,
+   "repeated_numbers": 6
+  }
+ },
+ "page_joins": {
+  "joins": 21251,
+  "broken_emitted": 505,
+  "broken_recut": 5
+ },
+ "units_recomputed": 12926,
+ "scores": {
+  "old_chains_not_giving_the_stored_score": 0,
+  "score_changed": 1011,
+  "up": 480,
+  "down": 531,
+  "changed_by_more_than_0.1": 732,
+  "gain_a_score": 926,
+  "lose_the_score": 150,
+  "scored_before": 21999,
+  "scored_after": 22775,
+  "book_median_before": 0.3598240194095206,
+  "book_median_after": 0.35524562943086857
+ }
+}
