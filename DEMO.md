@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** D2 corrected attribution classifier (2026-12-25), `automation/demos/2026-12-25-0240-D2.md`. Each automated run adds a note under
+**Latest demo:** R11 corrected texts for Ibn Ḥibbān (2026-12-25), `automation/demos/2026-12-25-0537-R11.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -141,6 +141,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R11 (2026-12-25):** about half of Ibn Ḥibbān's stored texts (3,991 of 7,699) stop at a page break or carry a piece of
+  another hadith. Corrected texts, chains and scores are ready as a proposal: 716 chains change, and 536 scores fall
+  because a chain cut short looked stronger than it is. No page changed yet (R12). Report: `docs/proposals/ibn_hibban/README.md`.
 - **D2 (2026-12-25):** the classifier that says whether a report goes back to the Prophet, a Companion or a later man is
   corrected: 936 of 17,716 units get another label. A proposal for Pax; no page changed. It also showed that about a third
   of Ibn Ḥibbān's stored texts have other text attached, mostly from a different hadith (next task, R11).

@@ -1,0 +1,60 @@
+{
+ "status": "CANDIDATE - not canonical",
+ "book": "ibn_hibban",
+ "pieces": 11223,
+ "pieces_without_letters_left_out": 975,
+ "pages_with_several_pieces": 2742,
+ "units_old": 7699,
+ "units_new": 7699,
+ "changed_units": 4049,
+ "changed_texts": 4024,
+ "by_change": {
+  "next_heading_changed": 129,
+  "pages_restored": 2646,
+  "foreign_pages_removed": 2128,
+  "chain_only": 25
+ },
+ "own_text_changed": 3991,
+ "own_text_changed_and_scored": 3344,
+ "longer": 2272,
+ "shorter": 1748,
+ "chars_old": 2477001,
+ "chars_new": 2399105,
+ "chains_changed": 716,
+ "chains_changed_and_scored": 599,
+ "changed_and_scored": 3386,
+ "hadith_number_continuity": {
+  "emitted": {
+   "backward_steps": 10,
+   "consecutive_pairs": 7298,
+   "single_misnumbered_units": 1,
+   "single_missing_numbers": 45,
+   "repeated_numbers": 15
+  },
+  "recut": {
+   "backward_steps": 5,
+   "consecutive_pairs": 7308,
+   "single_misnumbered_units": 3,
+   "single_missing_numbers": 42,
+   "repeated_numbers": 15
+  }
+ },
+ "page_joins": {
+  "joins": 10247,
+  "broken_emitted": 612,
+  "broken_recut": 7
+ },
+ "scores": {
+  "old_chains_not_giving_the_stored_score": 0,
+  "score_changed": 555,
+  "up": 19,
+  "down": 536,
+  "changed_by_more_than_0.1": 255,
+  "gain_a_score": 64,
+  "lose_the_score": 43,
+  "scored_before": 6312,
+  "scored_after": 6333,
+  "book_median_before": 0.10954891709660874,
+  "book_median_after": 0.10297646523475035
+ }
+}
