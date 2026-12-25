@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** R11 corrected texts for Ibn Ḥibbān (2026-12-25), `automation/demos/2026-12-25-0537-R11.md`. Each automated run adds a note under
+**Latest demo:** R12 corrected texts on Ibn Ḥibbān's pages (2026-12-25), `automation/demos/2026-12-25-0834-R12.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -118,7 +118,8 @@ To check that everything works, run `./run_demo.sh --check`.
    links to step through them. This ambiguity was found while building the
    demo (findings F-1 to F-3).
    *Corrected text:* open position 60 (`#/hadith/muslim/@59`). The panel strikes
-   out a passage of Muslim's introduction that was glued to the hadith.
+   out a passage of Muslim's introduction that was glued to the hadith. In Ibn Ḥibbān it also
+   compares the scores: open `#/hadith/ibn_hibban/@1793`.
    *Right text:* positions 59 and 368 (`@58`, `@367`) are both number 64. Each now
    shows its own text; «text replaced» marks where the project's file had another
    hadith.
@@ -141,6 +142,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **R12 (2026-12-25):** 4,049 pages of Ibn Ḥibbān show the corrected text beside the text as the engine cut it, and both scores
+  where the chain changes. Try `#/hadith/ibn_hibban/@1793`: 81.2% with the cut chain, 0.4% with the whole one. A proposal; the
+  stored scores are unchanged. The hosted copy does not have this yet.
 - **R11 (2026-12-25):** about half of Ibn Ḥibbān's stored texts (3,991 of 7,699) stop at a page break or carry a piece of
   another hadith. Corrected texts, chains and scores are ready as a proposal: 716 chains change, and 536 scores fall
   because a chain cut short looked stronger than it is. No page changed yet (R12). Report: `docs/proposals/ibn_hibban/README.md`.

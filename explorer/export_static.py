@@ -15,6 +15,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import recut_panel  # noqa: E402
 from build_index import DEFAULT_DB, build  # noqa: E402
 
 OUT = HERE / "web" / "data"
@@ -94,13 +95,19 @@ def main():
     if cand:
         sizes["cand_bukhari.json"] = dump("cand_bukhari.json", cand)
 
-    # recut_<book>.json (R7): {pos: [kinds, segments, [names before, after] or null]}
-    # Corrected texts (proposals R2-R6, not canonical); loaded on demand.
+    # recut_<book>.json (R7): {pos: [kinds, segments, [names before, after] or null, [score before, after]?]}
+    # Corrected texts (proposals R2-R6 and R11, not canonical); loaded on demand.
+    # Ibn Hibban's segments are packed (R12): places in texts_ibn_hibban.json, see recut_panel.pack.
     try:
         recut = {}
-        for book, pos, k, s, c in con.execute("SELECT book, pos, kinds, segs, names FROM recut ORDER BY book, pos"):
-            recut.setdefault(book, {})[pos] = [json.loads(k), json.loads(s), json.loads(c)]
+        for book, pos, *cols in con.execute("SELECT book, pos, kinds, segs, names, scores FROM recut ORDER BY book, pos"):
+            k, s, c, f = map(json.loads, cols)
+            recut.setdefault(book, {})[pos] = [k, s, c] + ([[r4(x) for x in f]] if f else [])
         for book, d in recut.items():
+            if book in recut_panel.PACKED:
+                words = {p: recut_panel.fold_words(b or "") for p, b in con.execute("SELECT pos, body FROM units WHERE book=?", (book,))}
+                index = recut_panel.word_index(words)
+                d = {p: [r[0], recut_panel.pack(p, r[1], words, index), *r[2:]] for p, r in d.items()}
             sizes[f"recut_{book}.json"] = dump(f"recut_{book}.json", d)
     except sqlite3.OperationalError:
         pass

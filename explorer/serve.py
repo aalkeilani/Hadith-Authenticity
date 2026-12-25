@@ -131,10 +131,10 @@ def api_unit(q):
 def recut_for(book, pos):
     """R7: the corrected text (proposal, not canonical), or None if unchanged."""
     try:
-        r = db().execute("SELECT kinds, segs, names FROM recut WHERE book=? AND pos=?", (book, pos)).fetchone()
-    except sqlite3.OperationalError:   # index built before R7
+        r = db().execute("SELECT kinds, segs, names, scores FROM recut WHERE book=? AND pos=?", (book, pos)).fetchone()
+    except sqlite3.OperationalError:   # index built before R12
         return None
-    return {"kinds": json.loads(r[0]), "segs": json.loads(r[1]), "names": json.loads(r[2])} if r else None
+    return dict(zip(("kinds", "segs", "names", "scores"), map(json.loads, r))) if r else None
 
 
 def cluster_for(unit_id):
