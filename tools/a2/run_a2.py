@@ -4,6 +4,9 @@
     python tools/a2/run_a2.py dev CLASSIFIER.py SAMPLE.json TRUTH.json [STATUS]
     python tools/a2/run_a2.py diff OLD.jsonl NEW.jsonl
     python tools/a2/run_a2.py status CLASSIFIER.py OUT.jsonl      (every unit whose label depends on STATUS)
+    python tools/a2/run_a2.py names OLD.py NEW.py OUT.jsonl PAIRS.tsv
+                      (D4: every unit whose label the name check of round A2d changes, with the verdicts;
+                       PAIRS: every written name bound to a man it cannot be, with the number of chains)
 
 STATUS says what the classifier is told about the last man of a chain (D3):
     death        only his death year (what D2's corpus run did, by mistake: it looked for the
@@ -61,6 +64,8 @@ def terminal_record(uid, row, status="generation", verdict=None):
         return None
     t = {"uid": uid, "tabaqa": None if status == "death" else (row.get("taqrib") or {}).get("tabaqa"),
          "med_death": row.get("med_death")}
+    if row.get("header"):
+        t["header"] = row["header"]          # the bound man's own heading, for round A2d's name check
     if status != "verdicts":
         return t
     if verdict in ("companion", "not"):
@@ -150,6 +155,45 @@ def status_effect(classifier, out):
     print("changed by step:", dict(steps))
 
 
+def names_effect(old, new, out, pairs_out):
+    """Label every unit with both classifiers; write the units where they differ and count the checks."""
+    before, after = load(old), load(new)
+    table, checks, wrong, wrong_units, chain_ends = Counter(), Counter(), {}, 0, 0
+    with open(out, "w", encoding="utf-8", newline="\n") as handle:
+        for rec in corpus_records("verdicts"):
+            hit = False
+            for t, names in zip(rec["terminals"], rec["surface_chains"]):
+                chain_ends += 1
+                if t and names:
+                    found = after.name_check(names[-1], t.get("header"))
+                    checks[found] += 1
+                    if found == "other":
+                        key = names[-1], t["uid"], " ".join(t["header"].split())[:90]
+                        wrong.setdefault(key, Counter())[rec["book"]] += 1
+                        hit = True
+            wrong_units += hit
+            a, b = before.classify(rec), after.classify(rec)
+            table[a["label"], b["label"]] += 1
+            if a["label"] != b["label"]:
+                ev = a["evidence"]
+                bound = next(t for t in rec["terminals"] if t and t["uid"] == ev["terminal_uid"])
+                handle.write(json.dumps({
+                    "book": rec["book"], "seq": rec["seq"], "num": rec["num"], "before": a["label"], "now": b["label"],
+                    "written": ev["terminal_surface"], "bound_uid": ev["terminal_uid"],
+                    "bound": " ".join(bound["header"].split())[:90],
+                    "opening": " ".join(rec["text"].split())[:220]}, ensure_ascii=False) + "\n")
+    with open(pairs_out, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write("\t".join(("chains", *BOOKS, "written", "bound_uid", "bound")) + "\n")
+        for key, books in sorted(wrong.items(), key=lambda kv: (-sum(kv[1].values()), kv[0])):
+            handle.write("\t".join(map(str, (sum(books.values()), *(books[b] for b in BOOKS), *key))) + "\n")
+    print("chain ends:", chain_ends, "name check:", dict(checks), "units with a wrong man:", wrong_units)
+    for side in (0, 1):
+        print(("before:", "now:   ")[side], dict(sum((Counter({k[side]: n}) for k, n in table.items()), Counter())))
+    for (a, b), n in table.most_common():
+        if a != b:
+            print(f"  {a} -> {b}: {n}")
+
+
 def main(argv):
     if argv[0] in ("corpus", "dev") and argv[3 if argv[0] == "corpus" else 4:] not in ([], *([s] for s in STATUS)):
         raise SystemExit(__doc__)
@@ -162,6 +206,8 @@ def main(argv):
             print("  ", *m)
     elif argv[0] == "status":
         status_effect(argv[1], argv[2])
+    elif argv[0] == "names":
+        names_effect(*argv[1:5])
     elif argv[0] == "diff":
         diff(argv[1], argv[2])
     else:

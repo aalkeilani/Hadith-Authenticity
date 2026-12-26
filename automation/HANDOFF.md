@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R17, C3, C4, B7–B9, D1–D3 done. Next: D4.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R17, C3, C4, B7–B9, D1–D4 done. Next: B10, D5.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (122 tests; about 3 minutes in one go, so
+  `python3 -m unittest discover -s tests` (128 tests; about 3 minutes in one go, so
   run `tests/test_explorer.py` and the other files side by side, after the export). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -66,6 +66,9 @@ source of truth. This file holds what they do not say.
   with another hadith: take `body_new` from docs/proposals/ibn_hibban/ (R11) by `canonical_pos`.
 - The generation (tabaqa) of a table row is at `taqrib.tabaqa`; there is no `tabaqa` at the top level. D2 missed this and got None for
   everyone (D3). `companion_flag_rows.jsonl` leaves out men judged «not» who have no flag: use `b7_verdicts()` in `tools/a2/run_a2.py`.
+- A narrator link can go to the wrong man: in four books 16% of the last links do (D4), mostly to a son or client whose heading contains the
+  written name. `name_check` in `collaboration/claude_inbox/round-A2d/a2_classify.py` finds them, except where the wrong man has the same name.
+  Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
   both books before and after any change and read every changed unit. The recension names «يونس» and «بشر» are also
   ordinary narrators: never cut them by name (D1).
@@ -148,5 +151,7 @@ source of truth. This file holds what they do not say.
   «أُمِرَ», «عصى الله ورسوله»). D2 did not open the A2 golden set: keep it so.
 - D3: two questions in round A2c's report (men who only saw the Prophet or lived in his time; undecided men who died by 100 AH).
   B7's verdicts are corrected (B9) and ready for Pax.
+- D4: two questions in round A2d's report: may a famous written name overrule a wrong row (445 more units decided), and should the
+  binder itself use the name check.
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.
