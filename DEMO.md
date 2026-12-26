@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A10 wrong narrator links marked on the hadith page (2026-12-26), `automation/demos/2026-12-26-1437-A10.md`. Each automated run adds a note under
+**Latest demo:** D5 most «mursal» labels were wrong (2026-12-26), `automation/demos/2026-12-26-1741-D5.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -146,6 +146,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **D5 (2026-12-26):** nothing new to see. The proposal that says whose words a report is gave the label «a later man quotes the Prophet» wrongly in
+  about three of four cases, mostly because the chain had been cut one step early. 741 of 1,048 now say «undecided»; about a third of the rest are
+  still wrong. The report is `collaboration/claude_inbox/round-A2e/a2e_report.md`.
 - **A10 (2026-12-26):** a hadith page now marks the links that go to the wrong person. The card shows the name in the text and, where one
   other narrator fits, a link to him as «Likely». The page says whether the stored score uses those links. Try Bukhari 2 (`#/hadith/bukhari/@1`)
   and narrator `#/narrator/212`. Scores are unchanged. The hosted copy does not have this yet.
