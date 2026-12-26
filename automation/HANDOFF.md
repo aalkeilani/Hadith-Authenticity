@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A10, B1–B6, C1, C2. R1–R17, C3, C4, B7–B10, D1–D5 done. Next: B11, D6.
+- Done: Track K (K1a–K10), A0–A10, B1–B6, C1, C2. R1–R17, C3, C4, B7–B11, D1–D5 done. Next: A11, D6.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (152 tests; about 3 minutes in one go, or 45 seconds with one process per file and per class of
+  `python3 -m unittest discover -s tests` (160 tests; about 3 minutes in one go, or 45 seconds with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time, after the export; keep the three `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -76,6 +76,9 @@ source of truth. This file holds what they do not say.
   `tools/audits/written_names.py` gives the written name behind every stored link (exact, 4 minutes with 12 workers).
   D5 finds some wrong men of the same name: `Links` in `tools/a2/run_a2.py` tells the classifier the links before the last man and whether the
   biographies know him as a teacher (`known_teacher`). That list has gaps: it lacks many pupils of al-Hasan al-Basri, so never use it alone.
+- B11 finds more of them (`tools/audits/namesake_bindings.py`): 10,550 links, mostly by-names such as «الزهري». Do not use D5's `too_late` and `namesake`
+  to call a link wrong: about a third of what they flag is right. Do not trust `taqrib.tabaqa` or `med_death` blindly either: some rows carry another
+  man's (Ibn ʿUmar, row 3482, generation 9). `Judge._generation` there drops the doubtful ones.
 - The A2 dev sample cannot show whether MURSAL is right: it stayed at 40 of 40 while about 30 of 40 random MURSAL were wrong (D5). Read
   random units of each label. Unit numbers in the A2 reports are `seq`, not the printed number.
 - Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
@@ -164,5 +167,7 @@ source of truth. This file holds what they do not say.
 - D4: two questions in round A2d's report: may a famous written name overrule a wrong row (445 more units decided), and should the
   binder itself use the name check.
 - B10: should the binder refuse a row whose own name does not fit; and which rows to fix first (`docs/proposals/wrong_bindings.md`, «For Pax»).
+- B11: should the binder get a list of ten by-names (6,886 links), and should the Taqrib entries of rows such as 3482 be relinked before the next
+  fit (`docs/proposals/namesake_bindings.md`, «For Pax»).
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.

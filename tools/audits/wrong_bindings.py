@@ -62,7 +62,7 @@ class Table:
         given = {n for h in headers for n in self._head(h)}
         used = {n for h in headers for n, _ in A2D.units(A2D.heading(h or ""))}
         both = sorted(n[2:] for n in used if n.startswith("ال") and n[2:] in given and len(n) > 4)
-        return re.compile(r"(?<![ء-ي])ال(%s)(?![ء-ي])" % "|".join(both)) if both else re.compile(r"(?!)")
+        return re.compile(r"(?<![ء-ي])ال(%s)(?![ء-ي])" % "|".join(both)) if both else re.compile(r"(?!)()")
 
     def one_way(self, text):
         return self.article.sub(r"\1", A2D.a2b.norm(text or ""))
