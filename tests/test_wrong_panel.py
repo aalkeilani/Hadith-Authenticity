@@ -1,4 +1,4 @@
-"""A10: the marks on links that go to the wrong man (explorer/wrong_panel.py and both builds)."""
+"""A10, A11: the marks on links that go to the wrong man (explorer/wrong_panel.py and both builds)."""
 import json
 import re
 import shutil
@@ -16,7 +16,7 @@ import build_index  # noqa: E402
 import wrong_panel as P  # noqa: E402
 
 JS = {b: (ROOT / "explorer" / b / "app.js").read_text(encoding="utf-8") for b in ("static", "web")}
-REPORT = json.loads((ROOT / "docs/proposals/wrong_bindings.json").read_text(encoding="utf-8"))["total"]
+REPORT = json.loads((ROOT / "docs/proposals/namesake_bindings.json").read_text(encoding="utf-8"))["total"]
 
 
 def index(units, narrators):
@@ -51,7 +51,7 @@ class TestRealFile(unittest.TestCase):
             headers = [json.loads(line)["header"] for line in fh if line.strip()]
         cls.con = index(units, enumerate(headers))
         cls.stats = P.add(cls.con)
-        cls.rows = cls.con.execute("SELECT book, pos, chain, link, written, likely FROM wrong_links "
+        cls.rows = cls.con.execute("SELECT book, pos, chain, link, written, likely, kind FROM wrong_links "
                                    "ORDER BY book, pos, chain, link").fetchall()
         cls.chains = {(b, p): json.loads(c) for b, p, c, _ in units}
         cls.fused = {(b, p): f for b, p, _, f in units}
@@ -61,13 +61,20 @@ class TestRealFile(unittest.TestCase):
         cls.con.close()
 
     def test_every_link_fits_the_stored_chains(self):
-        with P.FILE.open(encoding="utf-8") as fh:
-            lines = [json.loads(line) for line in fh]
+        lines = [json.loads(line) for f in P.FILES for line in f.read_text(encoding="utf-8").splitlines()]
+        units = {(r["book"], r["pos"]) for r in lines}
         self.assertEqual({k: self.stats[k] for k in ("wrong_links", "wrong_links_units", "wrong_links_left_out")},
-                         {"wrong_links": sum(len(r["wrong"]) for r in lines), "wrong_links_units": len(lines), "wrong_links_left_out": 0})
+                         {"wrong_links": sum(len(r["wrong"]) for r in lines), "wrong_links_units": len(units), "wrong_links_left_out": 0})
         self.assertEqual(self.stats["wrong_links_likely"] + self.stats["wrong_links_likely_hidden"],
                          sum(w[3] is not None for r in lines for w in r["wrong"]))
-        self.assertEqual(self.stats["wrong_links"], 65228)
+        self.assertEqual((self.stats["wrong_links"], self.stats["wrong_links_units"]), (65228 + 10550, REPORT["units: any"]))
+        self.assertEqual(self.stats["wrong_links_namesake"] + self.stats["wrong_links_probable"], REPORT["wrong"])
+        self.assertEqual(self.stats["wrong_links_probable"], 778 + 670)
+        self.assertEqual(len({r[:4] for r in self.rows}), len(self.rows))        # no link is marked twice
+
+    def test_a_by_name_keeps_its_owner(self):
+        # Bukhari position 5: «الزهري» does not open Ibn Shihab's entry, and he is shown all the same
+        self.assertIn(("bukhari", 5, 0, 2, "الزهري", 9437, "namesake"), self.rows)
 
     @unittest.skipUnless(shutil.which("node"), "needs node")
     def test_browser_gives_every_link_back(self):
@@ -76,7 +83,7 @@ class TestRealFile(unittest.TestCase):
 const { file, chains, want } = JSON.parse(require("fs").readFileSync(process.argv[2], "utf8"));
 const got = [];
 for (const b of Object.keys(file.b)) for (const [p, ws] of unpackWrong(file, b, (x) => chains[b + ":" + x]))
-  for (const w of ws) got.push([b, p, w.chain, w.link, w.written, w.likely_uid, w.uid]);
+  for (const w of ws) got.push([b, p, w.chain, w.link, w.written, w.likely_uid, w.kind, w.uid]);
 console.log(JSON.stringify([got.length, got.filter((g, i) => JSON.stringify(g) !== JSON.stringify(want[i])).length]));"""
         file = P.pack(self.rows, self.chains)
         want = [[*r, self.chains[r[0], r[1]][r[2]][r[3]]] for r in self.rows]
@@ -93,7 +100,7 @@ console.log(JSON.stringify([got.length, got.filter((g, i) => JSON.stringify(g) !
 const units = JSON.parse(require("fs").readFileSync(process.argv[2], "utf8"));
 console.log(JSON.stringify(units.filter(([ws, chains, fused]) => wrongInScore(ws, chains, fused)).length));"""
         got = run_node(code, [[ws, self.chains[k], self.fused[k]] for k, ws in units.items()])
-        self.assertEqual(got, REPORT["scored units with a wrong link"])
+        self.assertEqual(got, REPORT["units: any scored"])
 
 
 class TestPanel(unittest.TestCase):
@@ -105,10 +112,29 @@ class TestPanel(unittest.TestCase):
             f = Path(d) / "w.jsonl"
             f.write_text("\n".join(map(json.dumps, [{"book": "b", "pos": 0, "wrong": wrong},
                                                     {"book": "b", "pos": 7, "wrong": [[0, 0, "زيد", None]]}])), encoding="utf-8")
-            self.assertEqual(P.add(con, f), {"wrong_links": 1, "wrong_links_units": 1, "wrong_links_left_out": 6,
-                                             "wrong_links_likely": 1, "wrong_links_likely_hidden": 0})
-        self.assertEqual(con.execute("SELECT * FROM wrong_links").fetchall(), [("b", 0, 0, 0, 1, "زيد", 4)])
+            self.assertEqual(P.add(con, [f, Path(d) / "missing.jsonl"]),
+                             {"wrong_links": 1, "wrong_links_units": 1, "wrong_links_left_out": 6, "wrong_links_likely": 1,
+                              "wrong_links_likely_hidden": 0, "wrong_links_namesake": 0, "wrong_links_probable": 0})
+        self.assertEqual(con.execute("SELECT * FROM wrong_links").fetchall(), [("b", 0, 0, 0, 1, "زيد", 4, "name")])
         con.close()
+
+    def test_the_kind_comes_from_the_checks(self):
+        self.assertEqual([P.kind_of(), P.kind_of(["by-name"]), P.kind_of(["neighbour"]), P.kind_of(["neighbour", "too young"])],
+                         ["name", "namesake", "probable", "namesake"])
+
+    def test_the_narrator_page_counts_the_probable_ones(self):
+        import serve
+        con = index([], [(1, "x")])
+        con.row_factory = sqlite3.Row
+        con.executemany("INSERT INTO wrong_links VALUES ('b', ?, 0, ?, 1, ?, NULL, ?)",
+                        [(0, 0, "زيد", "probable"), (1, 0, "زيد", "probable"), (1, 1, "عمر", "name"), (2, 0, "زَيد", "namesake")])
+        with unittest.mock.patch.object(serve, "db", lambda: con):
+            self.assertEqual(serve.wrong_links_to(1), {"links": 4, "units": 3, "probable": 1, "names": [["زيد", 3], ["عمر", 1]]})
+        con.close()
+
+    def test_both_builds_describe_the_marks_alike(self):
+        import serve
+        self.assertIn(f'const WRONG_STATUS = "{serve.WRONG_STATUS}";', JS["web"])
 
     def test_a_likely_man_must_carry_the_name_himself(self):
         for header, written in ((" ٥٧٢٨ - ع: مالك بن أنس بن مالك", "مالك"), ("٥٠١٦ - ع: ليث بن سعد بن عبد الرحمن", "الليث بن سعد"),
@@ -125,7 +151,7 @@ class TestPanel(unittest.TestCase):
         con.row_factory = sqlite3.Row
         with unittest.mock.patch.object(serve, "db", lambda: con):
             self.assertIsNone(serve.wrong_links_for("b", 0))           # an empty table: not checked
-            con.execute("INSERT INTO wrong_links VALUES ('b', 3, 0, 0, 1, 'z', NULL)")
+            con.execute("INSERT INTO wrong_links VALUES ('b', 3, 0, 0, 1, 'z', NULL, 'name')")
             self.assertEqual(serve.wrong_links_for("b", 0), [])        # checked, nothing marked
         con.close()
 
@@ -135,7 +161,7 @@ class TestPanel(unittest.TestCase):
         js = JS["static"]
         code = shared("static").replace("function wrongCard", "function _unused") + js[js.index("const KIN_LABEL"):js.index("// A1: per-hop")] + """
 const esc = String, pct = String, hopTable = () => "", chainHtml = (ch, b, raw) => "<" + raw.join("|") + ">";
-const y = { uid: 7 }, u = { fused: 1, chains_resolved: [[y, y]], wrong_links: [{ chain: 0, link: 0, written: "Malik" }],
+const y = { uid: 7 }, u = { fused: 1, chains_resolved: [[y, y]], wrong_links: [{ chain: 0, link: 0, written: "Malik", kind: "name" }],
   candidate: { chains: [[5, 7]], names: [["Malik", "Yahya"]], chains_resolved: [], chain_check: {} } };
 console.log(JSON.stringify(compareHtml(u).includes("<Malik|Yahya>")));"""
         self.assertTrue(run_node(code, 0))
@@ -146,14 +172,18 @@ console.log(JSON.stringify(compareHtml(u).includes("<Malik|Yahya>")));"""
     @unittest.skipUnless(shutil.which("node"), "needs node")
     def test_what_the_page_says(self):
         code = "const esc = (s) => String(s);\n" + shared("static") + """
-const ws = [{ chain: 0, link: 1, written: "X", likely_uid: 7, likely_name: "N" }, { chain: 1, link: 0, written: "Y", likely_uid: null }];
+const ws = [{ chain: 0, link: 1, written: "X", likely_uid: 7, likely_name: "N", kind: "name" }, { chain: 1, link: 0, written: "Y", likely_uid: null, kind: "probable" }];
 const chains = [[1, 2, 3], [4, null, 5]], href = (u) => "#" + u;
 console.log(JSON.stringify([wrongLine(ws, chains, 0.5, null), wrongLine(ws.slice(1), chains, 0.5, null), wrongLine(ws, chains, null, null),
   wrongLine([], chains, 0.5, {}), wrongLine(null, chains, 0.5, null), wrongScoreNote(ws, chains, 0.5),
-  wrongCard("CARD", ws[0], href), wrongCard("CARD", ws[1], href), wrongCard("CARD", undefined, href)]));"""
-        line, unused, unscored, clean, old, note, card, no_likely, right = run_node(code, 0)
-        self.assertIn("2 of 5 links", line)
-        self.assertIn("still uses the wrong rows", line)
+  wrongCard("CARD", ws[0], href), wrongCard("CARD", ws[1], href), wrongCard("CARD", undefined, href),
+  wrongCard("CARD", { ...ws[0], kind: "namesake" }, href), wrongSummary({ units: 3, probable: 1, names: [["Z", 2]] }, 9),
+  wrongSummary({ units: 1, probable: 1, names: [["Z", 1]] }, 9)]));"""
+        line, unused, unscored, clean, old, note, card, no_likely, right, namesake, summary, doubtful = run_node(code, 0)
+        self.assertIn("1 of 5 links in the stored chains go to the wrong person", line)
+        self.assertIn("1 of 5 links in the stored chains probably go", line)
+        self.assertIn("still uses marked links", line)
+        self.assertNotIn(">wrong person<", unused)                 # only a probable mark there
         self.assertIn("does not use the marked links", unused)     # its chain has a gap, so it is not scored
         self.assertIn("no stored score", unscored)
         self.assertIn("A link can still be wrong", clean)
@@ -164,6 +194,16 @@ console.log(JSON.stringify([wrongLine(ws, chains, 0.5, null), wrongLine(ws.slice
         self.assertIn("Likely:", card)
         self.assertNotIn("Likely:", no_likely)
         self.assertEqual(right, "CARD")
+        self.assertIn("this row is someone else", card)
+        self.assertIn("another person is meant", namesake)
+        self.assertNotIn("probably", namesake)
+        self.assertIn("probably wrong person", no_likely)
+        self.assertIn("another person is probably meant", no_likely)
+        self.assertIn("In 3 of the 9 hadiths", summary)
+        self.assertIn("In 1 of them this is only probable", summary)
+        self.assertNotIn(">wrong person<", doubtful)
+        self.assertIn("probably meant for someone else", doubtful)
+        self.assertNotIn("only probable", doubtful)
 
     @unittest.skipUnless(shutil.which("node"), "needs node")
     def test_every_sentence_has_an_arabic_form(self):
@@ -174,8 +214,11 @@ console.log(JSON.stringify(texts.filter((t) => trText(t) == null)));"""
         body = shared("static")
         texts = re.findall(r"<span(?: class=\"[^\"]*\")?>([^<$]*[A-Za-z][^<$]*)</span>", re.sub(r' title="[^"]*"', "", body))
         texts += re.findall(r'[^=]"([A-Z][^"]*\.)"', body)
-        texts += ["2 of 5 links in the stored chains go to a person whose name does not fit the text.",
-                  "In 4,230 of the 5,012 hadiths linked to this row, at least one link to it is written with someone else's name."]
+        texts += re.findall(r'"(; [^"]*\.)"', body)
+        texts += ["2 of 5 links in the stored chains go to the wrong person.", "In 1,230 of them this is only probable.",
+                  "1 of 5 links in the stored chains probably go to the wrong person.",
+                  "In 4,230 of the 5,012 hadiths linked to this row, at least one link to it is meant for someone else.",
+                  "In 26 of the 1,072 hadiths linked to this row, at least one link to it is probably meant for someone else."]
         self.assertGreater(len(texts), 12)
         self.assertEqual(run_node(code, texts), [])
 

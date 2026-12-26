@@ -1,10 +1,16 @@
-"""A10: links that go to the wrong man (B10 audit, NOT canonical), for display.
+"""A10, A11: links that go to the wrong man (B10 and B11 audits, NOT canonical), for display.
 
 Reads docs/proposals/wrong_bindings_units.jsonl: for each hadith the links whose
 written name cannot be the name of the row they go to, and the row that is likely
 meant where only one fits. That row is shown only if its own entry opens with the
 written name (`opens_with`): some proposals of B10 are the client, a descendant or a
-namesake of the man, as Nufay', client of Umm Salama, for Umm Salama. The stored
+namesake of the man, as Nufay', client of Umm Salama, for Umm Salama.
+
+Reads docs/proposals/namesake_bindings_units.jsonl (B11) as well: links whose name
+could be the row's, but another man is meant. Its lines carry the checks that found
+the link; the check «neighbour» alone gives a false alarm about once in fifteen, so
+such a link is only «probable». Its likely rows are already filtered, and `opens_with`
+must not judge them: «الزهري» does not open the entry of Ibn Shihab. The stored
 chains and scores stay as they are; the Explorer only marks these links. A link that
 is not listed can be wrong too. A line that does not fit the stored chains is left
 out and counted. Stdlib only.
@@ -17,7 +23,9 @@ from collections import Counter
 from itertools import groupby
 from pathlib import Path
 
-FILE = Path(__file__).resolve().parent.parent / "docs" / "proposals" / "wrong_bindings_units.jsonl"
+DOCS = Path(__file__).resolve().parent.parent / "docs" / "proposals"
+FILES = (DOCS / "wrong_bindings_units.jsonl", DOCS / "namesake_bindings_units.jsonl")
+KINDS = ("name", "namesake", "probable")      # the browser build stores the place in this list
 
 
 MARKS = re.compile("[\u064B-\u0670\u06D6-\u06ED\u0640]")
@@ -46,46 +54,56 @@ def opens_with(header: str, written: str) -> bool:
     return len(name) >= n and entry[:n] == name[:n] and set(name) <= set(entry)
 
 
-def add(con, path: Path = FILE) -> dict:
+def kind_of(checks=None) -> str:
+    """The kind of a link from the checks of B11 that found it; B10's lines have none."""
+    return "name" if checks is None else "probable" if checks == ["neighbour"] else "namesake"
+
+
+def add(con, paths=FILES) -> dict:
     """Fill the table wrong_links; -> counts for the index's meta table."""
-    if not path.exists():
+    paths = [p for p in paths if p.exists()]
+    if not paths:
         return {"wrong_links": 0}
     chains = {(b, p): json.loads(c) for b, p, c in con.execute("SELECT book, pos, chains FROM units")}
     narrators = dict(con.execute("SELECT uid, header FROM narrators"))
     kept, left_out, hidden = [], 0, 0
-    with path.open(encoding="utf-8") as fh:
-        for r in map(json.loads, fh):
-            stored = chains.get((r["book"], r["pos"]), [])
-            for c, i, written, likely in r["wrong"]:
-                uid = stored[c][i] if c < len(stored) and i < len(stored[c]) else None
-                if uid is None or likely == uid or (likely is not None and likely not in narrators):
-                    left_out += 1
-                    continue
-                if likely is not None and not opens_with(narrators[likely] or "", written):
-                    likely, hidden = None, hidden + 1
-                kept.append((r["book"], r["pos"], c, i, uid, written, likely))
-    con.executemany("INSERT INTO wrong_links VALUES (?,?,?,?,?,?,?)", kept)
+    for path in paths:
+        with path.open(encoding="utf-8") as fh:
+            for r in map(json.loads, fh):
+                stored = chains.get((r["book"], r["pos"]), [])
+                for c, i, written, likely, *checks in r["wrong"]:
+                    uid = stored[c][i] if c < len(stored) and i < len(stored[c]) else None
+                    if uid is None or likely == uid or (likely is not None and likely not in narrators):
+                        left_out += 1
+                        continue
+                    kind = kind_of(*checks)
+                    if kind == "name" and likely is not None and not opens_with(narrators[likely] or "", written):
+                        likely, hidden = None, hidden + 1
+                    kept.append((r["book"], r["pos"], c, i, uid, written, likely, kind))
+    con.executemany("INSERT INTO wrong_links VALUES (?,?,?,?,?,?,?,?)", kept)
+    kinds = Counter(k[7] for k in kept)
     return {"wrong_links": len(kept), "wrong_links_units": len({k[:2] for k in kept}), "wrong_links_left_out": left_out,
-            "wrong_links_likely": sum(k[6] is not None for k in kept), "wrong_links_likely_hidden": hidden}
+            "wrong_links_likely": sum(k[6] is not None for k in kept), "wrong_links_likely_hidden": hidden,
+            "wrong_links_namesake": kinds["namesake"], "wrong_links_probable": kinds["probable"]}
 
 
 def pack(rows, chains: dict) -> dict:
-    """The table for the browser build. rows: (book, pos, chain, link, written, likely) in book and position
+    """The table for the browser build. rows: (book, pos, chain, link, written, likely, kind) in book and position
     order; chains: {(book, pos): stored chains}.
 
-    -> {"t": [name or [name, likely row], ...], the most frequent first,
+    -> {"t": [name or [name, likely row] or [name, likely row or null, place in KINDS], ...], the most frequent first,
         "b": {book: [[positions since the hadith before, card, place in t, card, place in t, ...], ...]}}
     A card is counted through all chains of the hadith. `unpackWrong` in explorer/web/app.js reads this.
     """
     rows = list(rows)
-    table = [k for k, _ in Counter((r[4], r[5]) for r in rows).most_common()]
+    table = [k for k, _ in Counter(tuple(r[4:7]) for r in rows).most_common()]
     place = {k: n for n, k in enumerate(table)}
     books: dict = {}
     before: dict = {}
     for (book, pos), links in groupby(rows, key=lambda r: r[:2]):
         line = [pos - before.get(book, 0)]
         before[book] = pos
-        for _, _, c, i, written, likely in links:
-            line += [sum(map(len, chains[book, pos][:c])) + i, place[written, likely]]
+        for _, _, c, i, *name in links:
+            line += [sum(map(len, chains[book, pos][:c])) + i, place[tuple(name)]]
         books.setdefault(book, []).append(line)
-    return {"t": [w if u is None else [w, u] for w, u in table], "b": books}
+    return {"t": [[w, u, KINDS.index(k)] if k != "name" else w if u is None else [w, u] for w, u, k in table], "b": books}

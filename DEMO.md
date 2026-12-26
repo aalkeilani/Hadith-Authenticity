@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B11 «al-Zuhri» is almost never linked to al-Zuhri (2026-12-26), `automation/demos/2026-12-26-2044-B11.md`. Each automated run adds a note under
+**Latest demo:** A11 links to another man of the same name, marked on the hadith page (2026-12-26), `automation/demos/2026-12-26-2334-A11.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -107,7 +107,8 @@ To check that everything works, run `./run_demo.sh --check`.
    small line under each name is how the text spells it, and the chain-check
    flag lists the names the canonical chain misses. Then open Bukhari 2.
    *Wrong person:* in Bukhari 2 the text says Mālik, but the stored chain links to Yaḥyā b. Saʿīd. The mark under
-   that card says so and offers the likely man. A link without a mark can be wrong too.
+   that card says so and offers the likely man. In position 6 (`#/hadith/bukhari/@5`) the text says al-Zuhrī, and the link goes to another
+   man called al-Zuhrī. An amber «probably» marks the least certain cases. A link without a mark can be wrong too.
    *Links:* open «Links» under a chain to see each hop's engine parameters. A
    highlighted row has no teacher–student edge in the graph, so the engine
    falls back to an era-gate estimate (Bukhari 2: ʿUrwa ← ʿĀʾisha).
@@ -146,6 +147,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A11 (2026-12-26):** a hadith page now also marks links that go to another man of the same name, 10,550 of them, most often «al-Zuhri». The
+  card says that the name could fit but someone else is meant, and offers the likely man where one is known. Less certain cases say «probably».
+  Try `#/hadith/bukhari/@5` and `#/narrator/6869`. Scores are unchanged. The hosted copy does not have this yet.
 - **B11 (2026-12-26):** nothing new to see yet. A second audit found 10,550 links that go to another man of the same name. Where the text says
   «al-Zuhri», the link almost never reaches him. Almost one link in four is now known to be wrong, and 65% of the scored hadiths have one. The
   report is `docs/proposals/namesake_bindings.md`; the marks on the hadith page come next (A11).

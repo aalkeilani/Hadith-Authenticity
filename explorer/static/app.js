@@ -55,39 +55,49 @@ function scoreBar(u) {
     <div class="lbl" style="left:${100 * f}%">${pct(f)}</div></div>`;
 }
 
-// A10: links that go to the wrong man (B10 audit, not canonical). Same code in both builds.
+// A10: links that go to the wrong man (B10 and B11 audits, not canonical). Same code in both builds.
+// kind: "name" (the written name cannot be his, B10), "namesake" (it could, but another is meant, B11), "probable" (the same, less certain)
 // Does link i of a chain enter the stored score? (`used_part` in tools/audits/companion_effect.py)
 function inScore(chain, i) {
   const from = chain.lastIndexOf(null) + 1, used = chain.slice(from);
   return i >= from && chain.length > 1 && chain.slice(0, from).every((x) => x == null) && used.length / chain.length >= 0.5 && used.some((x) => x !== used[0]);
 }
 const wrongAt = (ws, chain, link) => (ws || []).find((w) => w.chain === chain && w.link === link);
+const WRONG_WHY = {
+  name: "; this row is someone else.",
+  namesake: "; the name could fit this row, but another person is meant.",
+  probable: "; the name could fit this row, but another person is probably meant.",
+};
+const wrongBadge = (probable) => (probable ? '<span class="badge warn">probably wrong person</span>' : '<span class="badge bad">wrong person</span>');
 function wrongCard(card, w, href) {
   if (!w) return card;
-  const likely = w.likely_uid == null ? "" : `<div title="The only row that fits the name, or the only one that is a known teacher or student of his neighbours in the chain. A proposal, not confirmed."><span>Likely:</span> <a class="ar" dir="rtl" href="${href(w.likely_uid)}">${esc(w.likely_name)}</a></div>`;
-  return `<div class="wrongcol">${card}<div class="wrongnote"><span class="badge bad">wrong person</span> <span>The text says</span> <b class="ar" dir="rtl">«${esc(w.written)}»</b><span>; this row is someone else.</span>${likely}</div></div>`;
+  const likely = w.likely_uid == null ? "" : `<div title="The man known by this name, the only row that fits it, or the only one that is a known teacher or student of his neighbours in the chain. A proposal, not confirmed."><span>Likely:</span> <a class="ar" dir="rtl" href="${href(w.likely_uid)}">${esc(w.likely_name)}</a></div>`;
+  return `<div class="wrongcol">${card}<div class="wrongnote">${wrongBadge(w.kind === "probable")} <span>The text says</span> <b class="ar" dir="rtl">«${esc(w.written)}»</b><span>${WRONG_WHY[w.kind]}</span>${likely}</div></div>`;
 }
 function wrongInScore(ws, chains, fused) {
   return fused == null ? 0 : (ws || []).filter((w) => inScore(chains[w.chain], w.link)).length;
 }
 function wrongScoreNote(ws, chains, fused) {
   const n = wrongInScore(ws, chains, fused);
-  return n ? `<li><span>Links in this score that go to the wrong person:</span> <b>${n}</b> <span class="muted">(marked in the isnad below)</span></li>` : "";
+  return n ? `<li><span>Links in this score marked as going to the wrong person:</span> <b>${n}</b> <span class="muted">(marked in the isnad below)</span></li>` : "";
 }
 function wrongLine(ws, chains, fused, candidate) {
   const total = chains.flat().filter((x) => x != null).length;
   if (!ws || !total) return "";
   const cand = candidate ? " <span>The candidate chain was not checked.</span>" : "";
-  if (!ws.length) return `<p class="muted"><span>No link here is marked as wrong. A link can still be wrong: the check only finds names that cannot belong to the linked narrator.</span>${cand}</p>`;
-  const score = fused == null ? "This hadith has no stored score." : wrongInScore(ws, chains, fused) ? "The stored score still uses the wrong rows." : "The stored score does not use the marked links.";
-  return `<p><span class="badge bad">wrong person</span> <b>${ws.length} of ${total} links in the stored chains go to a person whose name does not fit the text.</b> <span>${score}</span>
-    <span class="muted">Links without a mark can be wrong too: the check only finds names that cannot belong to the linked narrator.</span>${cand}</p>`;
+  if (!ws.length) return `<p class="muted"><span>No link here is marked as wrong. A link can still be wrong: the checks do not find every mistake.</span>${cand}</p>`;
+  const score = fused == null ? "This hadith has no stored score." : wrongInScore(ws, chains, fused) ? "The stored score still uses marked links." : "The stored score does not use the marked links.";
+  const probable = ws.filter((w) => w.kind === "probable").length, sure = ws.length - probable;
+  const says = [sure ? `<b>${sure} of ${total} links in the stored chains go to the wrong person.</b>` : "",
+    probable ? `<b>${probable} of ${total} links in the stored chains probably go to the wrong person.</b>` : ""].filter(Boolean).join(" ");
+  return `<p>${wrongBadge(!sure)} ${says} <span>${score}</span>
+    <span class="muted">Links without a mark can be wrong too: the checks do not find every mistake.</span>${cand}</p>`;
 }
 function wrongSummary(w, units) {
   if (!w) return "";
-  return `<p><span class="badge bad">wrong person</span> <b>In ${w.units.toLocaleString("en")} of the ${units.toLocaleString("en")} hadiths linked to this row, at least one link to it is written with someone else's name.</b>
+  return `<p>${wrongBadge(w.probable === w.units)} <b>In ${w.units.toLocaleString("en")} of the ${units.toLocaleString("en")} hadiths linked to this row, at least one link to it is ${w.probable === w.units ? "probably " : ""}meant for someone else.</b>${w.probable && w.probable < w.units ? ` <span>In ${w.probable.toLocaleString("en")} of them this is only probable.</span>` : ""}
     <span>Written there most often:</span> ${w.names.map(([name, n]) => `<span class="ar wrongname" dir="rtl">«${esc(name)}»</span> <span class="muted">(${n.toLocaleString("en")})</span>`).join(" · ")}.
-    <span class="muted">Where such a link enters a score, the stored score still uses this row. More of its links can be wrong: the check only finds names that cannot belong to the linked narrator.</span></p>`;
+    <span class="muted">Where such a link enters a score, the stored score still uses this row. More of its links can be wrong: the checks do not find every mistake.</span></p>`;
 }
 // end A10
 
@@ -356,7 +366,7 @@ function cardMarkdown(c) {
       L.push(`${j + 1}. **${n.name}** (uid ${n.uid}${n.death_ah ? `, d. ${n.death_ah} AH` : ""}${tags ? `; ${tags}` : ""})`);
       L.push(`   - memory ${f(n.memory[0])} ± ${f(n.memory[1])}, honesty ${f(n.honesty[0])} ± ${f(n.honesty[1])}, ${n.critic_observations} critic observation(s)`);
       const wl = wrongAt((c.wrong_links || {}).links, i, j);
-      if (wl) L.push(`   - **Wrong person:** the text says «${wl.written}»; this row is someone else.${wl.likely_uid != null ? ` Likely: ${wl.likely_name} (uid ${wl.likely_uid}; a proposal).` : ""}`);
+      if (wl) L.push(`   - **${wl.kind === "probable" ? "Probably wrong person" : "Wrong person"}:** the text says «${wl.written}»${WRONG_WHY[wl.kind]}${wl.likely_uid != null ? ` Likely: ${wl.likely_name} (uid ${wl.likely_uid}; a proposal).` : ""}`);
       if (companionInfo(n.companion_status)[2]) L.push(`   - ${companionInfo(n.companion_status)[2]}`);
       (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}`));
       if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
@@ -513,7 +523,7 @@ async function viewNarrator(uid) {
     <div class="two"><div><h3>Teachers (${n.teachers.length})</h3><div dir="rtl">${people(n.teachers)}</div></div>
     <div><h3>Students (${n.students.length})</h3><div dir="rtl">${people(n.students)}</div></div></div>
     <h3>Hadiths whose chains include this narrator</h3>
-    <table><tr><th>Book</th><th>No.</th><th>Score</th><th></th></tr>${n.units.map((u) => `<tr><td>${esc(u.book)}</td><td><a href="#/hadith/${u.book}/@${u.pos}">${esc(u.num)}</a></td><td>${pct(u.fused)}</td><td>${u.is_bottleneck ? '<span class="badge bad">chain low point</span>' : ""}${u.is_wrong ? ' <span class="badge bad">wrong person</span>' : ""}</td></tr>`).join("")}</table>`;
+    <table><tr><th>Book</th><th>No.</th><th>Score</th><th></th></tr>${n.units.map((u) => `<tr><td>${esc(u.book)}</td><td><a href="#/hadith/${u.book}/@${u.pos}">${esc(u.num)}</a></td><td>${pct(u.fused)}</td><td>${u.is_bottleneck ? '<span class="badge bad">chain low point</span>' : ""}${u.is_wrong ? " " + wrongBadge(u.is_wrong === "probable") : ""}</td></tr>`).join("")}</table>`;
 }
 
 async function viewBottlenecks(book) {
@@ -559,7 +569,7 @@ function viewAbout() {
   <li><b>Memory / honesty</b> — the two latent traits fitted from the critics' words (graded-response model). Values are on the model's latent scale; ± is the posterior standard deviation.</li>
   <li><b>Synthesis row</b> — a narrator reconstructed from Taqrib cross-references rather than a full Tahdhib biography; evidence is thinner.</li>
   <li><b>Companion</b> — the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 412 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.</li>
-  <li><b>Wrong person</b> — a mark on a link whose written name cannot be the name of the narrator it goes to (audit B10: about one link in five). Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.</li>
+  <li><b>Wrong person</b> — a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.</li>
   <li><b>Taqrib grade</b> — shown for comparison only. It was held out and never used to fit the model, so it serves as an independent check.</li>
   <li><b>No ṣaḥīḥ/ḍaʿīf labels</b> — by design (round 112). Scores are evidence-weighted estimates, not rulings.</li></ul></div>`;
 }
@@ -685,15 +695,17 @@ const AR_UI = {
   "The engine misses where some hadiths and chapter headings begin, so their text was added to the hadith before them.": "لا يتعرّف المحرّك على بداية بعض الأحاديث وعناوين الأبواب، فأُلحق نصها بالحديث الذي قبلها.",
   "The corrected text is a proposal for Pax to adopt or reject; it is not canonical, and the score on this page does not use it.": "النص المصحَّح اقتراح لم يُعتمد بعد، والدرجة في هذه الصفحة لا تستعمله.",
   "known defect": "خلل معروف",
-  "wrong person": "راوٍ آخر", "The text says": "في النص", "; this row is someone else.": "، وهذه الترجمة لغيره.", "Likely:": "المرجَّح:",
-  "Links in this score that go to the wrong person:": "روابط في هذه الدرجة تشير إلى راوٍ آخر:", "(marked in the isnad below)": "(معلَّمة في الإسناد أدناه)",
+  "wrong person": "راوٍ آخر", "probably wrong person": "راوٍ آخر على الأرجح", "The text says": "في النص", "; this row is someone else.": "، وهذه الترجمة لغيره.",
+  "; the name could fit this row, but another person is meant.": "، وقد يوافق الاسم هذه الترجمة، لكن المقصود غيره.",
+  "; the name could fit this row, but another person is probably meant.": "، وقد يوافق الاسم هذه الترجمة، لكن المقصود غيره على الأرجح.", "Likely:": "المرجَّح:",
+  "Links in this score marked as going to the wrong person:": "روابط في هذه الدرجة معلَّمة بأنها تشير إلى راوٍ آخر:", "(marked in the isnad below)": "(معلَّمة في الإسناد أدناه)",
   "The candidate chain was not checked.": "لم يُفحص السند المقترح.",
-  "No link here is marked as wrong. A link can still be wrong: the check only finds names that cannot belong to the linked narrator.": "لم يُعلَّم هنا رابط خاطئ. وقد يكون فيها خطأ، لأن الفحص لا يكشف إلا الاسم الذي لا يمكن أن يكون اسم الراوي المربوط به.",
-  "This hadith has no stored score.": "ليس لهذا الحديث درجة مخزّنة.", "The stored score still uses the wrong rows.": "ما زالت الدرجة المخزّنة مبنية على التراجم الخاطئة.",
+  "No link here is marked as wrong. A link can still be wrong: the checks do not find every mistake.": "لم يُعلَّم هنا رابط خاطئ. وقد يكون فيها خطأ، لأن الفحوص لا تكشف كل خطأ.",
+  "This hadith has no stored score.": "ليس لهذا الحديث درجة مخزّنة.", "The stored score still uses marked links.": "ما زالت الدرجة المخزّنة تستعمل روابط معلَّمة.",
   "The stored score does not use the marked links.": "لا تستعمل الدرجة المخزّنة الروابط المعلَّمة.",
-  "Links without a mark can be wrong too: the check only finds names that cannot belong to the linked narrator.": "وقد تكون روابط بلا علامة خاطئة أيضًا، لأن الفحص لا يكشف إلا الاسم الذي لا يمكن أن يكون اسم الراوي المربوط به.",
+  "Links without a mark can be wrong too: the checks do not find every mistake.": "وقد تكون روابط بلا علامة خاطئة أيضًا، لأن الفحوص لا تكشف كل خطأ.",
   "Written there most often:": "وأكثر ما كُتب فيها:",
-  "Where such a link enters a score, the stored score still uses this row. More of its links can be wrong: the check only finds names that cannot belong to the linked narrator.": "وإذا دخل رابط من هذه في درجة، فالدرجة المخزّنة ما زالت تستعمل هذه الترجمة. وقد تكون روابط أخرى لها خاطئة، لأن الفحص لا يكشف إلا الاسم الذي لا يمكن أن يكون اسم الراوي المربوط به.",
+  "Where such a link enters a score, the stored score still uses this row. More of its links can be wrong: the checks do not find every mistake.": "وإذا دخل رابط من هذه في درجة، فالدرجة المخزّنة ما زالت تستعمل هذه الترجمة. وقد تكون روابط أخرى لها خاطئة، لأن الفحوص لا تكشف كل خطأ.",
   "Groups with Sahih Muslim are unreliable: most were matched on the text of another hadith with the same printed number.": "المجموعات التي فيها صحيح مسلم غير موثوقة: أكثرها طوبق على نص حديث آخر له الرقم المطبوع نفسه.",
   "text replaced": "نص مُستبدَل",
   "The project's text file holds another hadith with the same printed number here. This is the unit's own text, matched by position.": "في ملف نصوص المشروع هنا حديث آخر له الرقم المطبوع نفسه. وهذا نص الحديث نفسه، حُدِّد بموضعه.",
@@ -717,8 +729,11 @@ const AR_UI = {
 };
 const AR_RX = [
   [/^(\d+) word\(s\)$/, "$1 كلمة"],
-  [/^(\d+) of (\d+) links in the stored chains go to a person whose name does not fit the text\.$/, "$1 من $2 من روابط الأسانيد المخزّنة تشير إلى راوٍ لا يوافق اسمه ما في النص."],
-  [/^In ([\d,]+) of the ([\d,]+) hadiths linked to this row, at least one link to it is written with someone else's name\.$/, "في $1 من $2 من الأحاديث المربوطة بهذه الترجمة، رابط واحد على الأقل إليها مكتوب باسم راوٍ آخر."],
+  [/^(\d+) of (\d+) links in the stored chains go to the wrong person\.$/, "$1 من $2 من روابط الأسانيد المخزّنة تشير إلى راوٍ غير المقصود."],
+  [/^(\d+) of (\d+) links in the stored chains probably go to the wrong person\.$/, "$1 من $2 من روابط الأسانيد المخزّنة تشير على الأرجح إلى راوٍ غير المقصود."],
+  [/^In ([\d,]+) of the ([\d,]+) hadiths linked to this row, at least one link to it is probably meant for someone else\.$/, "في $1 من $2 من الأحاديث المربوطة بهذه الترجمة، رابط واحد على الأقل إليها المقصود به على الأرجح راوٍ آخر."],
+  [/^In ([\d,]+) of them this is only probable\.$/, "وهو في $1 منها على الأرجح فقط."],
+  [/^In ([\d,]+) of the ([\d,]+) hadiths linked to this row, at least one link to it is meant for someone else\.$/, "في $1 من $2 من الأحاديث المربوطة بهذه الترجمة، رابط واحد على الأقل إليها المقصود به راوٍ آخر."],
   [/^Chain score: (.+)$/, "درجة السند: $1"],
   [/^\(higher than ([\d.]+)% of this book\)$/, "(أعلى من $1٪ من هذا الكتاب)"],
   [/^(\d+) chain\(s\) found, (\d+) used in the fusion\.?$/, "وُجد $1 طريق، واستُعمل $2 في الدمج."],

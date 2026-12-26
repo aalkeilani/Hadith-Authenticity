@@ -128,7 +128,7 @@ def main():
     # wrong_links.json (A10): the links that go to the wrong man, see wrong_panel.pack
     (OUT / "wrong_links.json").unlink(missing_ok=True)     # never the marks of an earlier export
     try:
-        rows = con.execute("SELECT book, pos, chain, link, written, likely FROM wrong_links ORDER BY book, pos, chain, link").fetchall()
+        rows = con.execute("SELECT book, pos, chain, link, written, likely, kind FROM wrong_links ORDER BY book, pos, chain, link").fetchall()
         if rows:
             stored = {(b, p): json.loads(c) for b, p, c in con.execute("SELECT book, pos, chains FROM units")}
             sizes["wrong_links.json"] = dump("wrong_links.json", wrong_panel.pack(rows, stored))

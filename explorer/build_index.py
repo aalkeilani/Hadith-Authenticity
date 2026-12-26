@@ -92,7 +92,7 @@ CREATE TABLE candidate (book TEXT, num_ascii TEXT, chains TEXT, names TEXT, fuse
     best_single REAL, bottleneck INTEGER, chain_check TEXT, PRIMARY KEY (book, num_ascii));
 CREATE TABLE recut (book TEXT, pos INTEGER, kinds TEXT, segs TEXT, names TEXT, scores TEXT, sections TEXT, PRIMARY KEY (book, pos));
 CREATE TABLE chapter (book TEXT, pos INTEGER, state TEXT, chapter TEXT, sure INTEGER, PRIMARY KEY (book, pos));
-CREATE TABLE wrong_links (book TEXT, pos INTEGER, chain INTEGER, link INTEGER, uid INTEGER, written TEXT, likely INTEGER);
+CREATE TABLE wrong_links (book TEXT, pos INTEGER, chain INTEGER, link INTEGER, uid INTEGER, written TEXT, likely INTEGER, kind TEXT);
 CREATE TABLE cluster_members (cluster INTEGER, unit_id INTEGER, book TEXT, num TEXT, status TEXT);
 CREATE TABLE clusters (cluster INTEGER PRIMARY KEY, books TEXT, n_units INTEGER,
     fused REAL, best_single REAL, bottleneck INTEGER, book_scores TEXT);
@@ -429,7 +429,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         con.executemany("INSERT INTO chapter VALUES (?,?,?,?,?)", got)
         stats[f"chapter_wrong_{b}"] = sum(r[3] is not None for r in got)
 
-    import wrong_panel   # A10: links that go to the wrong man (B10 audit, not canonical)
+    import wrong_panel   # A10: links that go to the wrong man (B10 and B11 audits, not canonical)
     stats.update(wrong_panel.add(con))
 
     con.executescript(INDEXES)
@@ -448,7 +448,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "unit texts matched by position from docs/proposals/unit_texts (NOT canonical); "
         "rebuilt clusters from docs/proposals/clusters (NOT canonical); "
         "Companion badge from docs/proposals/companion_flag_rows.jsonl (NOT canonical); "
-        "wrong links marked from docs/proposals/wrong_bindings_units.jsonl (NOT canonical)",))
+        "wrong links marked from docs/proposals/wrong_bindings_units.jsonl and namesake_bindings_units.jsonl (NOT canonical)",))
     con.commit()
     con.close()
     return stats
