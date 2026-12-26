@@ -3,51 +3,52 @@
  "merged_away": 37,
  "flagged": 1163,
  "flagged_by_verdict": {
-  "companion": 503,
-  "not": 270,
-  "unknown": 198,
+  "companion": 510,
+  "not": 274,
+  "unknown": 186,
   "no narrator": 138,
-  "disputed": 53
+  "disputed": 54
  },
  "unflagged_by_verdict": {
-  "not": 6479,
-  "unknown": 2169,
+  "not": 6502,
+  "unknown": 2141,
   "no narrator": 806,
   "companion": 237,
-  "disputed": 157
+  "disputed": 162
  },
  "flagged_verdict_and_reason": {
-  "companion | Taqrib": 318,
-  "not | Taqrib": 234,
-  "unknown | no statement found": 190,
-  "companion | Tahdhib opening": 168,
+  "companion | Taqrib": 322,
+  "not | Taqrib": 241,
+  "unknown | no statement found": 185,
+  "companion | Tahdhib opening": 167,
   "no narrator | alias_list": 106,
   "disputed | Taqrib": 38,
   "no narrator | cross_ref": 25,
   "not | Taqrib, found by name": 22,
   "disputed | Tahdhib opening": 14,
-  "not | died after 120 AH": 14,
   "companion | Taqrib, found by name": 14,
-  "unknown | Taqrib and Tahdhib disagree": 8,
+  "not | died after 120 AH": 11,
+  "companion | read by hand": 7,
   "no narrator | front_matter": 5,
-  "companion | read by hand": 3,
   "no narrator | fragment": 2,
-  "disputed | Taqrib, found by name": 1
+  "disputed | read by hand": 1,
+  "disputed | Taqrib, found by name": 1,
+  "unknown | Taqrib and Tahdhib disagree": 1
  },
  "flagged_what_set_it": {
-  "phrase | companion": 332,
-  "phrase | not": 197,
-  "Taqrib link, still in place | companion": 138,
-  "phrase | unknown": 127,
+  "phrase | companion": 334,
+  "phrase | not": 201,
+  "Taqrib link, still in place | companion": 143,
   "phrase | no narrator": 121,
-  "Taqrib link, since removed or replaced | not": 66,
-  "Taqrib link, since removed or replaced | unknown": 57,
-  "phrase | disputed": 43,
+  "phrase | unknown": 120,
+  "Taqrib link, since removed or replaced | not": 67,
+  "Taqrib link, since removed or replaced | unknown": 56,
+  "phrase | disputed": 44,
   "Taqrib link, since removed or replaced | companion": 30,
   "Taqrib link, since removed or replaced | no narrator": 14,
-  "Taqrib link, still in place | unknown": 12,
-  "Taqrib link, still in place | not": 7,
+  "Taqrib link, still in place | unknown": 8,
   "Taqrib link, still in place | disputed": 6,
+  "Taqrib link, still in place | not": 6,
   "Taqrib link, still in place | no narrator": 3,
   "Taqrib link, since removed or replaced | disputed": 3,
   "not traced | companion": 3,
@@ -55,31 +56,31 @@
   "not traced | disputed": 1
  },
  "flagged_phrase_place": {
-  "opening | companion": 304,
+  "opening | companion": 305,
   "teacher list | no narrator": 108,
-  "teacher list | not": 96,
+  "teacher list | not": 95,
   "student list or later | not": 80,
   "teacher list | unknown": 61,
   "student list or later | unknown": 57,
-  "opening | not": 21,
+  "opening | not": 26,
+  "opening | disputed": 19,
   "student list or later | companion": 19,
-  "opening | disputed": 18,
   "student list or later | disputed": 18,
-  "opening | unknown": 9,
-  "teacher list | companion": 9,
+  "teacher list | companion": 10,
   "opening | no narrator": 8,
   "teacher list | disputed": 7,
-  "student list or later | no narrator": 5
+  "student list or later | no narrator": 5,
+  "opening | unknown": 2
  },
  "flagged_phrase": {
-  "له صحبة | companion": 290,
-  "له صحبة | not": 143,
-  "له صحبة | unknown": 105,
+  "له صحبة | companion": 292,
+  "له صحبة | not": 147,
+  "له صحبة | unknown": 98,
   "له صحبة | no narrator": 84,
   "شهد بدرا | companion": 34,
   "من أصحاب النبي | not": 32,
   "من أصحاب النبي | no narrator": 27,
-  "له صحبة | disputed": 24,
+  "له صحبة | disputed": 25,
   "أدرك النبي | disputed": 15,
   "من أصحاب النبي | unknown": 14,
   "أدرك النبي | not": 8,
@@ -98,13 +99,13 @@
   "أدرك النبي | companion": 1
  },
  "missed_was_text_searched": {
-  "False": 129,
-  "True": 108
+  "False": 130,
+  "True": 107
  },
  "missed_reason": {
-  "Taqrib": 141,
-  "Tahdhib opening": 82,
+  "Taqrib": 140,
+  "Tahdhib opening": 81,
   "Taqrib, found by name": 10,
-  "read by hand": 4
+  "read by hand": 6
  }
 }

@@ -517,7 +517,7 @@ function viewAbout() {
   <li><b>Chain low point</b>: the narrator with the lowest cumulative reliability in the chain. It is the collector's shaykh by construction, so it does not single him out as weak. The <b>costliest hop</b> in the «Links» table is the single step that lowers the score most.</li>
   <li><b>Memory / honesty</b> — the two latent traits fitted from the critics' words (graded-response model). Values are on the model's latent scale; ± is the posterior standard deviation.</li>
   <li><b>Synthesis row</b> — a narrator reconstructed from Taqrib cross-references rather than a full Tahdhib biography; evidence is thinner.</li>
-  <li><b>Companion</b> — the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 408 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.</li>
+  <li><b>Companion</b> — the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 412 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.</li>
   <li><b>Taqrib grade</b> — shown for comparison only. It was held out and never used to fit the model, so it serves as an independent check.</li>
   <li><b>No ṣaḥīḥ/ḍaʿīf labels</b> — by design (round 112). Scores are evidence-weighted estimates, not rulings.</li></ul></div>`;
 }

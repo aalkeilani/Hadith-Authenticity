@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R17, C3, C4, B7, B8, D1–D3 done. Next: B9, then D4.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R17, C3, C4, B7–B9, D1–D3 done. Next: D4.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,8 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (112 tests). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (122 tests; about 3 minutes in one go, so
+  run `tests/test_explorer.py` and the other files side by side, after the export). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -48,7 +49,7 @@ source of truth. This file holds what they do not say.
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, R12, R15, R16 and R17 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16 and R17 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
   `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `style.css` (R16), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
@@ -106,6 +107,8 @@ source of truth. This file holds what they do not say.
 - `is_sahabi` is unreliable. Use `verdict` in `docs/proposals/companion_flag_rows.jsonl` (B7); it lists
   flagged rows, missed Companions and disputed ones by `uid`. Its «disputed» also covers men who only
   lived in the Prophet's time, such as Masrūq: do not call their status disputed (B8).
+  Rows that no rule can judge are in `HAND`, `HAND_NOT` and `HAND_DISPUTED` in `tools/audits/companion_flag.py` (B9). After a change
+  there, compare all verdicts before and after, read each one that changes, and run `companion_effect.py` and `run_a2.py status` again.
 
 ## Open findings waiting on the owner or Pax
 
@@ -144,6 +147,6 @@ source of truth. This file holds what they do not say.
 - D2: round A2b is ready for Pax's gate, with five questions in its report («مثله», «كنا نفعل» without the era, «فُرضت», who may say
   «أُمِرَ», «عصى الله ورسوله»). D2 did not open the A2 golden set: keep it so.
 - D3: two questions in round A2c's report (men who only saw the Prophet or lived in his time; undecided men who died by 100 AH).
-  B7's verdicts need B9 before Pax adopts them.
+  B7's verdicts are corrected (B9) and ready for Pax.
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.

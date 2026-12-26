@@ -5,7 +5,7 @@
   "largest_gap": 2.2528,
   "within_0.01": 5663
  },
- "ahmad_units_with_a_gap_left_open": 84,
+ "ahmad_units_with_a_gap_left_open": 86,
  "all_flagged": {
   "narrators": 1163,
   "flag_works_through": {
@@ -113,32 +113,32 @@
   ]
  },
  "flagged, companion": {
-  "narrators": 503,
+  "narrators": 510,
   "flag_works_through": {
-   "prior": 106,
-   "footprint": 392,
+   "prior": 105,
+   "footprint": 400,
    "none": 5
   },
-  "units_only_as_last_man": 3992,
-  "units_as_student": 1284,
-  "narrators_whose_hop_would_change": 100,
-  "units_whose_score_would_change": 1224,
+  "units_only_as_last_man": 3912,
+  "units_as_student": 1203,
+  "narrators_whose_hop_would_change": 99,
+  "units_whose_score_would_change": 1139,
   "units_by_book": {
-   "ibn_hibban": 267,
-   "ahmad": 240,
-   "bukhari": 140,
-   "darimi": 105,
-   "nasai": 92,
+   "ibn_hibban": 254,
+   "ahmad": 228,
+   "bukhari": 138,
+   "darimi": 90,
+   "nasai": 84,
    "muwatta": 79,
-   "ibn_khuzayma": 77,
-   "abudawud": 71,
-   "tirmidhi": 62,
-   "muslim": 47,
-   "ibnmajah": 44
+   "abudawud": 67,
+   "ibn_khuzayma": 59,
+   "tirmidhi": 57,
+   "muslim": 45,
+   "ibnmajah": 38
   },
   "median_change_of_the_hop": -0.071,
-  "hop_would_fall": 62,
-  "hop_would_rise": 38,
+  "hop_would_fall": 60,
+  "hop_would_rise": 39,
   "largest_fall_and_rise": [
    -0.352,
    0.046
@@ -169,12 +169,6 @@
     "change": 0.046
    },
    {
-    "uid": 2881,
-    "header": "٣٤٠٦ - م ٤: عبد الله بن عبيد بن عمير بن قتادة بن سعد بن عامر",
-    "units_as_student": 77,
-    "change": -0.047
-   },
-   {
     "uid": 3954,
     "header": "٤٠٨٩ - ع: علي بن أبي طالب ، واسمه عبد مناف بن عبد المطلب بن ",
     "units_as_student": 69,
@@ -199,12 +193,6 @@
     "change": -0.091
    },
    {
-    "uid": 1570,
-    "header": "١٦٨٢ - ع: خرشة بن الحر ، الفزاري، أخو سلمة بنت الحر الصحابية",
-    "units_as_student": 16,
-    "change": -0.091
-   },
-   {
     "uid": 3242,
     "header": "٣٧٤٨ - ع: عبد الرحمن بن أبزى الخزاعي ، مولى نافع بن عبد الحا",
     "units_as_student": 15,
@@ -215,35 +203,47 @@
     "header": "٧٠١٠ - د: يزيد بن عامر بن الأسود بن حبيب بن سواءة ابن عامر ب",
     "units_as_student": 15,
     "change": -0.352
+   },
+   {
+    "uid": 5582,
+    "header": "٦٠٧٠ - ع: معبد بن خالد الجدلي القيسي أبو القاسم الكوفي القاص",
+    "units_as_student": 15,
+    "change": -0.073
+   },
+   {
+    "uid": 652,
+    "header": "٦٥٠ - ع: البراء بن عازب بن الحارث بن عدي بن مجدعة ابن حارثة ",
+    "units_as_student": 9,
+    "change": 0.046
    }
   ]
  },
  "flagged, disputed": {
-  "narrators": 53,
+  "narrators": 54,
   "flag_works_through": {
    "footprint": 27,
-   "prior": 24,
+   "prior": 25,
    "none": 2
   },
-  "units_only_as_last_man": 277,
-  "units_as_student": 148,
-  "narrators_whose_hop_would_change": 23,
-  "units_whose_score_would_change": 133,
+  "units_only_as_last_man": 288,
+  "units_as_student": 164,
+  "narrators_whose_hop_would_change": 24,
+  "units_whose_score_would_change": 149,
   "units_by_book": {
-   "ibn_hibban": 42,
-   "ahmad": 20,
-   "darimi": 17,
+   "ibn_hibban": 44,
+   "ahmad": 26,
+   "darimi": 18,
+   "abudawud": 13,
    "ibn_khuzayma": 13,
-   "abudawud": 11,
-   "ibnmajah": 8,
+   "ibnmajah": 9,
+   "nasai": 8,
+   "tirmidhi": 7,
    "muslim": 6,
-   "tirmidhi": 6,
-   "nasai": 5,
    "bukhari": 4,
    "muwatta": 1
   },
-  "median_change_of_the_hop": -0.062,
-  "hop_would_fall": 20,
+  "median_change_of_the_hop": -0.063,
+  "hop_would_fall": 21,
   "hop_would_rise": 3,
   "largest_fall_and_rise": [
    -0.122,
@@ -255,6 +255,12 @@
     "header": "٦٩٦١ - بخ م ٤: يزيد بن الأصم ، واسم الأصم عمرو، ويقال: عبد ع",
     "units_as_student": 19,
     "change": -0.101
+   },
+   {
+    "uid": 1570,
+    "header": "١٦٨٢ - ع: خرشة بن الحر ، الفزاري، أخو سلمة بنت الحر الصحابية",
+    "units_as_student": 16,
+    "change": -0.091
    },
    {
     "uid": 3673,
@@ -315,12 +321,6 @@
     "header": "٥٧٢٩ - ع: مالك بن أوس بن الحدثان بن سعد بن يربوع، وقيل: ابن ",
     "units_as_student": 5,
     "change": -0.119
-   },
-   {
-    "uid": 3374,
-    "header": "٣٩١١ - عخ س: عبد الرحمن بن علقمة ، ويقال: ابن أبي علقمة، ويق",
-    "units_as_student": 4,
-    "change": -0.054
    }
   ]
  },
@@ -421,31 +421,31 @@
   ]
  },
  "flagged, not": {
-  "narrators": 270,
+  "narrators": 274,
   "flag_works_through": {
-   "footprint": 52,
-   "prior": 171,
-   "none": 47
+   "footprint": 49,
+   "prior": 177,
+   "none": 48
   },
-  "units_only_as_last_man": 2816,
-  "units_as_student": 5068,
-  "narrators_whose_hop_would_change": 148,
-  "units_whose_score_would_change": 5017,
+  "units_only_as_last_man": 2901,
+  "units_as_student": 5187,
+  "narrators_whose_hop_would_change": 155,
+  "units_whose_score_would_change": 5131,
   "units_by_book": {
-   "ahmad": 1281,
-   "ibn_hibban": 971,
-   "nasai": 603,
-   "bukhari": 514,
-   "ibn_khuzayma": 321,
-   "tirmidhi": 279,
-   "darimi": 271,
-   "abudawud": 269,
-   "ibnmajah": 242,
-   "muslim": 195,
-   "muwatta": 71
+   "ahmad": 1299,
+   "ibn_hibban": 995,
+   "nasai": 617,
+   "bukhari": 519,
+   "ibn_khuzayma": 335,
+   "tirmidhi": 286,
+   "darimi": 286,
+   "abudawud": 274,
+   "ibnmajah": 249,
+   "muslim": 199,
+   "muwatta": 72
   },
-  "median_change_of_the_hop": -0.066,
-  "hop_would_fall": 144,
+  "median_change_of_the_hop": -0.065,
+  "hop_would_fall": 151,
   "hop_would_rise": 4,
   "largest_fall_and_rise": [
    -0.416,
@@ -527,32 +527,32 @@
   ]
  },
  "flagged, unknown": {
-  "narrators": 199,
+  "narrators": 187,
   "flag_works_through": {
-   "footprint": 133,
-   "prior": 53,
-   "none": 13
+   "footprint": 128,
+   "prior": 47,
+   "none": 12
   },
-  "units_only_as_last_man": 631,
-  "units_as_student": 1080,
-  "narrators_whose_hop_would_change": 56,
-  "units_whose_score_would_change": 987,
+  "units_only_as_last_man": 615,
+  "units_as_student": 1018,
+  "narrators_whose_hop_would_change": 49,
+  "units_whose_score_would_change": 933,
   "units_by_book": {
-   "ahmad": 386,
-   "ibn_hibban": 158,
-   "nasai": 157,
-   "tirmidhi": 63,
-   "abudawud": 56,
-   "ibn_khuzayma": 46,
-   "ibnmajah": 42,
-   "darimi": 39,
-   "muslim": 30,
-   "bukhari": 8,
-   "muwatta": 2
+   "ahmad": 372,
+   "nasai": 148,
+   "ibn_hibban": 147,
+   "tirmidhi": 58,
+   "abudawud": 52,
+   "ibn_khuzayma": 45,
+   "ibnmajah": 40,
+   "darimi": 38,
+   "muslim": 27,
+   "bukhari": 5,
+   "muwatta": 1
   },
-  "median_change_of_the_hop": -0.072,
-  "hop_would_fall": 51,
-  "hop_would_rise": 5,
+  "median_change_of_the_hop": -0.09,
+  "hop_would_fall": 45,
+  "hop_would_rise": 4,
   "largest_fall_and_rise": [
    -0.19,
    0.046
@@ -601,12 +601,6 @@
     "change": -0.066
    },
    {
-    "uid": 3291,
-    "header": "٣٨٠٥ - (خ م مد ت س) : عبد الرحمن بن خالد بن مسافر ، ويقال: ع",
-    "units_as_student": 17,
-    "change": -0.087
-   },
-   {
     "uid": 6785,
     "header": "باب الراء ٧٣٥٢ - بخ د ت ق: أبو راشد الحبراني الشامي الحمصي، ",
     "units_as_student": 16,
@@ -619,45 +613,51 @@
     "change": -0.044
    },
    {
-    "uid": 3388,
-    "header": "٣٩٢٧ - خ د ت س: عبد الرحمن بن غزوان الخزاعي ، ويقال: الضبي، ",
-    "units_as_student": 12,
+    "uid": 3887,
+    "header": "٤٠١٠ - م ت س ق - علباء بن أحمر اليشكري البصري.",
+    "units_as_student": 8,
     "change": -0.058
    },
    {
-    "uid": 3362,
-    "header": "٣٨٩٥ - ع: عبد الرحمن بن عبيد بن نسطاس بن أبي صفية الثعلبي ال",
-    "units_as_student": 9,
-    "change": -0.047
+    "uid": 8819,
+    "header": "٢٢٠٨ - خت م ٤: سعد بن سعيد بن عمرو الأنصاري ، المدني، أخو يح",
+    "units_as_student": 7,
+    "change": -0.067
+   },
+   {
+    "uid": 3428,
+    "header": "٣٩٧٢ - خ ٤: عبد الرحمن بن أبي الموال ، وقيل: عبد الرحمن بن ز",
+    "units_as_student": 7,
+    "change": -0.044
    }
   ]
  },
  "flagged, wrongly (not + no narrator)": {
-  "narrators": 408,
+  "narrators": 412,
   "flag_works_through": {
-   "footprint": 187,
-   "prior": 173,
-   "none": 48
+   "footprint": 184,
+   "prior": 179,
+   "none": 49
   },
-  "units_only_as_last_man": 2837,
-  "units_as_student": 5111,
-  "narrators_whose_hop_would_change": 159,
-  "units_whose_score_would_change": 5060,
+  "units_only_as_last_man": 2922,
+  "units_as_student": 5229,
+  "narrators_whose_hop_would_change": 166,
+  "units_whose_score_would_change": 5173,
   "units_by_book": {
-   "ahmad": 1291,
-   "ibn_hibban": 994,
-   "nasai": 604,
-   "bukhari": 515,
-   "ibn_khuzayma": 321,
-   "tirmidhi": 281,
-   "darimi": 271,
-   "abudawud": 270,
-   "ibnmajah": 242,
-   "muslim": 200,
-   "muwatta": 71
+   "ahmad": 1309,
+   "ibn_hibban": 1017,
+   "nasai": 618,
+   "bukhari": 520,
+   "ibn_khuzayma": 335,
+   "tirmidhi": 288,
+   "darimi": 286,
+   "abudawud": 275,
+   "ibnmajah": 249,
+   "muslim": 204,
+   "muwatta": 72
   },
   "median_change_of_the_hop": -0.068,
-  "hop_would_fall": 155,
+  "hop_would_fall": 162,
   "hop_would_rise": 4,
   "largest_fall_and_rise": [
    -0.416,
@@ -741,30 +741,30 @@
  "not flagged, companion": {
   "narrators": 237,
   "flag_works_through": {
-   "footprint": 187,
-   "prior": 48,
-   "none": 2
+   "footprint": 190,
+   "prior": 46,
+   "none": 1
   },
-  "units_only_as_last_man": 8187,
-  "units_as_student": 1874,
-  "narrators_whose_hop_would_change": 68,
-  "units_whose_score_would_change": 1860,
+  "units_only_as_last_man": 8210,
+  "units_as_student": 1857,
+  "narrators_whose_hop_would_change": 66,
+  "units_whose_score_would_change": 1844,
   "units_by_book": {
-   "muwatta": 468,
-   "ahmad": 428,
-   "ibn_hibban": 225,
-   "tirmidhi": 206,
-   "muslim": 98,
+   "muwatta": 466,
+   "ahmad": 423,
+   "ibn_hibban": 221,
+   "tirmidhi": 205,
+   "muslim": 97,
    "bukhari": 91,
-   "darimi": 89,
    "ibn_khuzayma": 88,
+   "darimi": 86,
    "nasai": 80,
    "abudawud": 54,
    "ibnmajah": 33
   },
-  "median_change_of_the_hop": -0.004,
+  "median_change_of_the_hop": -0.044,
   "hop_would_fall": 34,
-  "hop_would_rise": 34,
+  "hop_would_rise": 32,
   "largest_fall_and_rise": [
    -0.044,
    0.211

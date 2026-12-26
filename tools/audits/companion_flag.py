@@ -36,7 +36,12 @@ PROPHET = r"(?:النبي|رسول الله|النبى)"
 # Statements about the man himself. Checked in this order: denied, disputed, companion.
 DENIED = re.compile(
     r"(?:ليس(?:ت)?|لا (?:تصح|يصح|تثبت|يثبت|تعرف|يعرف)|لم (?:تصح|يصح|تثبت|يثبت)) (?:له |لها )?صحب"
-    r"|(?:وهم|أخطأ|غلط) من (?:زعم|ذكره|ذكرها|قال|عده|جعله|عد)")
+    # «he erred who claimed ...» denies only what follows: it must be the Companionship itself (B9)
+    r"|(?:وهم|أخطأ|غلط|يصب) من (?:(?:زعم|قال|ذكر)(?: [أإ]نه?)?(?: له| لها)? (?:صحبة|صحابي|رؤية|أدرك النبي|ولد في)"
+    r"|(?:ذكره|ذكرها|عده|عدها|جعله|جعلها|عد) (?:(?:في|من) الصحابة|صحابي))")
+# Someone else's claim, reported without agreeing to it. It counts only if the Tahdhib says the same.
+REPORTED = re.compile(
+    r"(?<!و)قال (?:ابن|أبو) \w+ (?:له|لها) صحبة|معدود في الصحابة|صحابي وقيل بل ثقة|له صحبة إلا أن الإسناد|فعلى هذا فله صحبة")
 DISPUTED = re.compile(
     r"مختلف في (?:صحبت|وجوده)|اختلف في صحبت|في صحبته|في صحبتها|(?:يقال|قيل)(?: إن| أن|:)? (?:له|لها) (?:صحبة|رؤية)"
     r"|له رؤية|لها رؤية|مخضرم|أدرك الجاهلية|أدرك زمان|أدرك " + PROPHET +
@@ -55,7 +60,12 @@ STRICT = re.compile(r"أم المؤمنين|" + PROPHET + r"$|من .*الصحا�
 LATER = re.compile(r"من (?:كبار |صغار |أواسط |رؤوس )?(?:الطبقة )?(?:الثالثة|الرابعة|الخامسة|السادسة|السابعة|الثامنة|التاسعة|العاشرة|الحادية|الثانية عشر)")
 # Read by hand: Companions beyond dispute whose entries never use one of the words above.
 HAND = {2015: "Sa'd b. 'Ubada", 8809: "Sabra b. Ma'bad", 9099: "Ibn al-Zubayr", 9186: "'Umar", 9530: "al-Mughira b. Shu'ba",
-        9798: "'Uthman", 9829: "Abu Bakr"}
+        9798: "'Uthman", 9829: "Abu Bakr",
+        # B9: judged before from a namesake, or not matched to their own entry because of a spelling
+        586: "Aws b. Abi Aws (Hudhayfa)", 1467: "Huwaytib b. 'Abd al-'Uzza", 4649: "Qays b. al-Nu'man al-Sakuni",
+        5422: "Mazida b. Jabir al-'Abdi", 9028: "Abu Umama al-Bahili", 9748: "'Abd al-Rahman b. Abi Bakr"}
+HAND_NOT = {4710: "Kinana, client of Safiyya: Taqrib «مقبول ... من الثالثة»"}
+HAND_DISPUTED = {1570: "Kharasha b. al-Hurr: only Abu Dawud's word; al-'Ijli has him among the Successors (Taqrib 1707)"}
 RELATIVE = re.compile(r"^\s*و?(?:جده|جدته|جدها|أبوه|أبوها|والده|أمه|أمها|عمه|أخوه|أخته|ابنه)\s|(?:^|\s)عن (?:رجل|امرأة|أبيه|جده)\s")
 GRADE = re.compile(r"ثقة|صدوق|مقبول|مستور|مجهول|ضعيف|متروك|لين الحديث|لا يعرف|لا بأس به|كذاب|متهم|مقبولة")
 
@@ -107,7 +117,7 @@ def name_parts(name: str) -> list:
     for w in words:
         if w in ("بن", "ابن", "بنت", "ابنة"):
             joined = bool(parts)
-        elif parts and parts[-1] in ("عبد", "أبو", "أم", "عبيد"):
+        elif parts and not joined and (parts[-1] in ("عبد", "أبو", "أم") or parts[-1] == "عبيد" and w in ("الله", "الرحمن")):
             parts[-1] += " " + w
         elif not parts or joined:
             parts.append(w)
@@ -125,8 +135,10 @@ def same_name(a: str, b: str) -> bool:
 
 def about_himself(text: str, m: re.Match) -> bool:
     clause = re.split(r"[،.؛:(]", text[:m.start()])[-1]
-    if m.group(0).startswith(("زوج", "أم المؤمنين")) and not (" بنت " in text[:60] or name_parts(text)[:1] and name_parts(text)[0].startswith("أم ")):
+    if m.group(0).startswith(("زوج", "أم المؤمنين")) and (re.search(r"مولا?[ىة]", text[:m.start()]) or not (" بنت " in text[:60] or name_parts(text)[:1] and name_parts(text)[0].startswith("أم "))):
         return False                                    # a man named after his patroness
+    if m.group(0).startswith("الصحابي") and re.search(r"\s(?:أخو|أخي|أخت|شقيق|والد|مولى)\s", clause):
+        return False                                    # "brother of Suraqa the Companion"
     if STRICT.search(m.group(0)) and len(name_parts(clause)) < 2 and OTHER.search(clause + " "):
         return False
     return not RELATIVE.search(clause + " ")
@@ -158,16 +170,23 @@ def headers(row: dict) -> list:
     return [h for h in re.split(r"(?=[٠-٩]{2,4}\s*-)|•", row["header"]) if h.strip()] or [row["header"]]
 
 
+def other_names(row: dict) -> list:
+    """The forms of his own name that the header gives after «or he is called»."""
+    ism = (name_parts(headers(row)[-1]) or [""])[0]
+    return [n for n in re.split(r"ويقال\s*:?|وقيل\s*:?", row["header"])[1:] if name_parts(n)[:1] == [ism] and len(name_parts(n)) > 1]
+
+
 def same_man(row: dict, text: str, tabaqa) -> bool:
     """Same name, and not a namesake from a much later generation."""
     if tabaqa and tabaqa >= 6 and (death(row) or 999) < 100:
         return False
-    return any(same_name(h, text) for h in headers(row))
+    return any(same_name(h, text) for h in headers(row) + other_names(row))
 
 
 def shared_parts(row: dict, text: str) -> int:
     b = name_parts(text)
-    return max(sum(x == y for x, y in zip(name_parts(h)[:3], b)) if same_name(h, text) else 0 for h in headers(row))
+    return max(sum(x == y for x, y in zip(name_parts(h)[:3], b)) if same_name(h, text) else 0
+               for h in headers(row) + other_names(row))
 
 
 def taqrib_text(row: dict, taqrib: dict, index: dict) -> tuple:
@@ -184,21 +203,41 @@ def taqrib_text(row: dict, taqrib: dict, index: dict) -> tuple:
     return (named[0], "Taqrib, found by name") if len(named) == 1 else (None, "other man" if text else "no link")
 
 
+def name_only(own: str) -> str:
+    """The first words of an opening, without the entry number. A row built from the Taqrib opens like it."""
+    return re.sub(r"^\s*[٠-٩]+\s*-[^:]{0,24}:\s*", "", own)[:30].strip()
+
+
+def plain_statement(own: str) -> bool:
+    """The biography itself says «he was a Companion» (صحبة), about him."""
+    return says(own) == "companion" and any(
+        about_himself(own, m) for m in COMPANION.finditer(own) if m.group(0).endswith(("صحبة", "صحبه")))
+
+
 def judge(row: dict, own: str, taqrib: dict, index: dict) -> tuple:
     """(verdict, reason). `own` is the opening of the row's biography."""
     text, how = taqrib_text(row, taqrib, index)
     if text:
         named_after = re.search(r"(?<!روى)(?<!يروي)(?<!حدث) عن (?!النبي|رسول)", text)
         said = says(text[:named_after.start()] if named_after else text)   # "X from a woman, a Companion"
+        if said == "companion" and REPORTED.search(text):
+            confirmed = says(own) == "companion" and name_only(own) not in text   # not the same words again
+            said = "companion" if confirmed else "disputed"
         if said and not (said == "companion" and LATER.search(text)):
             return said, how
         if GRADE.search(text) or LATER.search(text):
-            himself = any(about_himself(own, m) for m in COMPANION.finditer(own) if m.group(0).endswith(("صحبة", "صحبه")))
-            return ("unknown", "Taqrib and Tahdhib disagree") if himself else ("not", how)
-    if (death(row) or 0) > LAST_COMPANION:
+            return ("unknown", "Taqrib and Tahdhib disagree") if plain_statement(own) else ("not", how)
+    if (death(row) or 0) > LAST_COMPANION and not plain_statement(own):   # the stored year is sometimes wrong
         return "not", "died after 120 AH"
     said = says(own)
     return (said, "Tahdhib opening") if said else ("unknown", "no statement found")
+
+
+def own_opening(row: dict, texts: list) -> str:
+    """The opening of his biography. A row can hold entries of other men; theirs are left out (B9)."""
+    openings = [opening(texts[m]) for m in row.get("member_rows") or [] if m < len(texts)]
+    his = [o for o in openings if any(same_name(h, o) for h in headers(row))]
+    return " ".join(his or openings[:1]) or opening(row["header"])
 
 
 def trace(row: dict, texts: list, members: list) -> dict:
@@ -238,8 +277,10 @@ def rows_judged(rows=None) -> list:
     out = []
     for uid, r in enumerate(rows):
         members = r.get("member_rows") or []
-        own = " ".join(opening(texts[m]) for m in members if m < len(texts)) or opening(r["header"])
+        own = own_opening(r, texts)
         verdict, reason = (("no narrator", not_people[uid]) if uid in not_people else ("companion", "read by hand") if uid in HAND
+                           else ("not", "read by hand") if uid in HAND_NOT
+                           else ("disputed", "read by hand") if uid in HAND_DISPUTED
                            else judge(r, own, taqrib, index))
         rec = {"uid": uid, "header": r["header"].strip()[:90], "flag": bool(r["is_sahabi"]), "verdict": verdict,
                "reason": reason, "death": death(r), "merged_away": bool(r.get("merged_into")),

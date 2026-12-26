@@ -7,23 +7,27 @@ that man. It is a proposal: nothing canonical changed, and the golden set was no
 Files: `a2c_changed_units.jsonl` holds every unit whose label depends on this information, with its three labels. The script is
 `tools/a2/run_a2.py`.
 
+**Update 2026-12-26 (task B9): B7's verdicts are corrected, and this report and the unit file now use them.** 30 labels differ from the
+first version. The nine labels that had become wrong through B7 are right again. B9 also corrected Companions this report did not list, such as
+ʿAbd al-Raḥmān b. Abī Bakr. The verdicts are now ready for your decision.
+
 ## Result
 
 1. **Round A2b's four-book counts were made with a fault, now fixed.** The script looked for a narrator's generation
    (Taqrīb ṭabaqa) in the wrong field and never found it, so only the death year counted. Repairing this changes 2,546 of
    17,716 labels. The classifier itself and the dev sample were not affected.
-2. **B7's Companion verdicts change 687 more labels.** 491 fewer units stay undecided.
-3. **The verdicts should not be adopted as they are.** Reading the changed units showed that B7 misjudges at least eight rows.
-   Hishām b. Ḥakīm and ʿAbd Allāh b. Unays, both Companions, are judged «not». Task B9 corrects this.
+2. **B7's Companion verdicts change 665 more labels.** 490 fewer units stay undecided.
+3. **B7's first verdicts were wrong for at least eight of these men.** Reading the changed units showed it: Hishām b. Ḥakīm and
+   ʿAbd Allāh b. Unays, both Companions, were judged «not». Task B9 has corrected this.
 
 | label | A2b as reported (death year only) | with the generation | with B7's verdicts too |
 |---|---|---|---|
-| MARFU_MUSNAD | 7,070 | 6,042 | 6,539 |
+| MARFU_MUSNAD | 7,070 | 6,042 | 6,542 |
 | MARFU_HUKMAN | 68 | 67 | 70 |
-| MARFU_MURSAL | 875 | 1,549 | 1,466 |
-| MAWQUF | 870 | 617 | 691 |
-| MAQTU | 919 | 1,192 | 1,192 |
-| UNRESOLVED | 7,914 | 8,249 | 7,758 |
+| MARFU_MURSAL | 875 | 1,549 | 1,464 |
+| MAWQUF | 870 | 617 | 688 |
+| MAQTU | 919 | 1,192 | 1,193 |
+| UNRESOLVED | 7,914 | 8,249 | 7,759 |
 
 | dev sample (60 units) | death year only | with the generation | with B7's verdicts too |
 |---|---|---|---|
@@ -47,13 +51,13 @@ The comparison of round A2 with A2b hardly moves: 938 units change, not 936, and
 
 | from → to | units |
 |---|---|
-| UNRESOLVED → MUSNAD | 429 |
-| MURSAL → MUSNAD | 101 |
-| UNRESOLVED → MAWQUF | 79 |
-| MUSNAD → UNRESOLVED | 26 |
+| UNRESOLVED → MUSNAD | 424 |
+| MURSAL → MUSNAD | 98 |
+| UNRESOLVED → MAWQUF | 77 |
+| MUSNAD → UNRESOLVED | 20 |
 | MAWQUF → UNRESOLVED | 13 |
 | UNRESOLVED → MURSAL | 12 |
-| other | 27 |
+| other | 21 |
 
 Most of the gain is five Companions whose row is linked to another man's Taqrīb entry or has a wrong or missing date: ʿAlī (173 units),
 Ibn ʿUmar (91), ʿImrān b. Ḥuṣayn (62), al-Nuʿmān b. Bashīr (44) and Abū Ḥumayd (29).
@@ -72,6 +76,8 @@ script computes the verdict for every row.
 
 ## What I read
 
+The counts in this section belong to the first version. For the update I read the last man's name and the opening of all 30 changed units.
+
 - All 67 changed units where the verdict is «not» or «disputed» (the words around the last man's name).
 - For «companion» (620 units): the name in the text against the bound row for every group, and the text of the units where the two
   differ or the text says only «his father» or «his uncle». Also the 95 units that say only «علي»: all are ʿAlī.
@@ -79,7 +85,7 @@ script computes the verdict for every row.
 
 There was no second reader.
 
-**Rows where B7 is wrong:**
+**Rows where B7 was wrong (all corrected in B9):**
 
 | Row | Man | B7 | Should be | Why |
 |---|---|---|---|---|
@@ -92,12 +98,14 @@ There was no second reader.
 | 2881 | ʿAbd Allāh b. ʿUbayd b. ʿUmayr (d. 113) | Companion | not | needs tracing |
 | 4710 | Kināna, client of Ṣafiyya | Companion | not | the words describe his patroness |
 
-Wāsiʿ b. Ḥabbān (9606), Ḥuṣayn b. Miḥṣan (10067) and Kabsha bint Kaʿb (8450) are judged Companions, but the Taqrīb only reports the
-claim. «Disputed» fits better.
+Wāsiʿ b. Ḥabbān (9606), Ḥuṣayn b. Miḥṣan (10067) and Kabsha bint Kaʿb (8450) were judged Companions, but the Taqrīb only reports the
+claim. B9 made them «disputed».
 
 **Labels that became wrong, among those read:**
 
-- Through B7, nine: Darimi 1613, 716 and 3007, Ibn Khuzayma 2610 and 2627, Muwatta 239 and 540, Ibn Hibban 724 and 5727.
+- Through B7, nine (right again since B9): Darimi 1613, 716 and 3007, Ibn Khuzayma 2610 and 2627, Muwatta 239 and 540, Ibn Hibban 724 and 5727.
+- Through a wrong binding, four more since B9: Darimi 1819, Ibn Khuzayma 3332, Ibn Hibban 3726 and 3976. The text names Ṣafiyya, but she is
+  bound to her client Kināna, who is now rightly «not».
 - Through a wrong binding, twelve: Muwatta 161, 511 and 713 (ʿAlī b. al-Ḥusayn is bound to ʿAlī); Muwatta 712 (Abū
   al-Zinād); Darimi 132 and 2907; Ibn Khuzayma 2853; Ibn Hibban 2959, 4213, 5082, 6011 and 6291. In some of these the parser also
   stopped one man too early.

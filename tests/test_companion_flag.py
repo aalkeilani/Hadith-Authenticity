@@ -27,8 +27,31 @@ class TestReading(unittest.TestCase):
         self.assertIsNone(C.says("أبو مدلة المدني ، مولى عائشة أم المؤمنين"))
         self.assertEqual(C.says("عائشة بنت أبي بكر الصديق أم المؤمنين"), "companion")
 
+    def test_an_error_about_something_else_is_not_a_denial(self):   # B9
+        self.assertEqual(C.says("صحابي نزل الطائف ووهم من ذكره في الكوفيين"), "companion")
+        self.assertEqual(C.says("صحابي ابن صحابي ووهم من زعم أنه استشهد بأجنادين"), "companion")
+        self.assertEqual(C.says("ثقة من الثانية ووهم من ذكر أن له صحبة"), "not")
+        self.assertEqual(C.says("ثقة من الثانية ووهم من عده في الصحابة"), "not")
+
+    def test_a_reported_claim_needs_the_biography(self):   # B9
+        entry = "كبشة بنت كعب ابن مالك الأنصارية قال ابن حبان لها صحبة"
+        row, taqrib = {"header": "كبشة بنت كعب بن مالك", "taqrib": {"no": "1"}}, {"1": entry}
+        self.assertEqual(C.judge(row, "كبشة بنت كعب بن مالك .", taqrib, {})[0], "disputed")
+        self.assertEqual(C.judge(row, "كبشة بنت كعب بن مالك ، لها صحبة .", taqrib, {})[0], "companion")
+
+    def test_a_wrong_death_year_does_not_overrule_the_biography(self):   # B9
+        row = {"header": "معقل بن سنان", "med_death": 166}
+        self.assertEqual(C.judge(row, "معقل بن سنان الأشجعي . له صحبة", {}, {})[0], "companion")
+        self.assertEqual(C.judge(row, "معقل بن سنان الأشجعي .", {}, {})[0], "not")
+
+    def test_only_his_own_entry_is_read(self):   # B9
+        row = {"header": "عبد الله بن عبيد بن عمير", "member_rows": [0, 1]}
+        self.assertNotIn("صحبة", C.own_opening(row, ["عبد الله بن عبيد بن عمير الليثي", "عبد الله بن سرجس له صحبة"]))
+
     def test_names(self):
         self.assertTrue(C.same_name("٣٥٦٤ - ع: عبد الله بن مسعود بن غافل", "عبد الله ابن مسعود ابن غافل بمعجمة"))
+        self.assertEqual(C.name_parts("عبيد بن عمير")[:2], ["عبيد", "عمير"])
+        self.assertEqual(C.name_parts("عبيد الله بن عمر")[:2], ["عبيد الله", "عمر"])
         self.assertFalse(C.same_name("٤٠٨٩ - ع: علي بن أبي طالب ، واسمه", "عمر ابن علي ابن أبي طالب"))
 
     def test_only_the_scored_part_of_a_chain_is_used(self):
@@ -43,6 +66,15 @@ class TestStoredResult(unittest.TestCase):
         self.assertEqual(s["flagged"], sum(r["flag"] for r in listed))
         for part in ("flagged_by_verdict", "flagged_what_set_it"):
             self.assertEqual(sum(s[part].values()), s["flagged"] - sum(r["flag"] and r["merged_away"] for r in listed))
+
+    def test_rows_corrected_in_b9(self):
+        verdict = {r["uid"]: r["verdict"] for r in map(json.loads, C.ROWS_OUT.read_text(encoding="utf-8").splitlines())}
+        for uid in (6014, 9087, 6334, 10903, 586, 9566, 9748, 9028, 5334, 5602):
+            self.assertEqual(verdict[uid], "companion", uid)
+        for uid in (9606, 10067, 8450, 1570):
+            self.assertEqual(verdict[uid], "disputed", uid)
+        self.assertEqual(verdict[2881], "not")
+        self.assertNotIn(4710, verdict)          # judged «not» and not flagged: not listed
 
     def test_flag_count_matches_the_table(self):
         s = json.loads(C.OUT.read_text(encoding="utf-8"))

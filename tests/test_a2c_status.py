@@ -57,7 +57,7 @@ class TestDelivered(unittest.TestCase):
     def test_counts_in_the_report(self):
         units = run_a2.read_jsonl(CHANGED)
         self.assertEqual(sum(u["death"] != u["generation"] for u in units), 2546)
-        self.assertEqual(sum(u["generation"] != u["verdicts"] for u in units), 687)
+        self.assertEqual(sum(u["generation"] != u["verdicts"] for u in units), 665)
 
 
 if __name__ == "__main__":
