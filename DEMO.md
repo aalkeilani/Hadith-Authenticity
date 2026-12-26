@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** D4 names checked against the linked narrators (2026-12-26), `automation/demos/2026-12-26-0837-D4.md`. Each automated run adds a note under
+**Latest demo:** B10 wrong narrator links in all eleven books (2026-12-26), `automation/demos/2026-12-26-1143-B10.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -144,6 +144,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B10 (2026-12-26):** nothing new to see yet. One narrator link in five, in all eleven books, goes to a man who cannot be the one the text
+  names, and 59% of the scored hadiths have at least one. A note on the hadith page is the next task. The report is
+  `docs/proposals/wrong_bindings.md`.
 - **D4 (2026-12-26):** nothing new to see. In four books, 16% of the chains end with a link to the wrong man, often the right man's son. The
   proposal that says whose words a report is no longer relies on those links. The report is `collaboration/claude_inbox/round-A2d/a2d_report.md`.
 - **B9 (2026-12-26):** the «Companion» badge is corrected for 60 narrators. 14 men gain it, among them ʿAbd al-Raḥmān b. Abī Bakr

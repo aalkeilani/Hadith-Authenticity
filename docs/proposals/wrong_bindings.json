@@ -1,0 +1,457 @@
+{
+ "total": {
+  "scored units": 60842,
+  "links": 325394,
+  "first other": 17030,
+  "kind name not there": 12246,
+  "right row: none": 11564,
+  "middle fits": 141444,
+  "last other": 14395,
+  "kind other person": 4910,
+  "right row: name and neighbour": 12046,
+  "units with a wrong link": 43053,
+  "scored units with a wrong link": 36069,
+  "first fits": 57628,
+  "middle other": 33803,
+  "kind ancestor": 37667,
+  "last not judged": 4904,
+  "last fits": 50325,
+  "right row: several": 35087,
+  "unbound": 15400,
+  "kind same name, other father": 6735,
+  "middle not judged": 5565,
+  "right row: name": 6531,
+  "kind named later in the entry": 3670,
+  "first not judged": 300,
+  "from the section": 160
+ },
+ "books": {
+  "bukhari": {
+   "scored units": 5834,
+   "links": 29147,
+   "first other": 750,
+   "kind name not there": 648,
+   "right row: none": 551,
+   "middle fits": 11111,
+   "last other": 1497,
+   "kind other person": 345,
+   "right row: name and neighbour": 1813,
+   "units with a wrong link": 4466,
+   "scored units with a wrong link": 3733,
+   "first fits": 6301,
+   "middle other": 4241,
+   "kind ancestor": 4880,
+   "last not judged": 393,
+   "last fits": 4338,
+   "right row: several": 3702,
+   "unbound": 1477,
+   "kind same name, other father": 301,
+   "middle not judged": 516,
+   "right row: name": 422,
+   "kind named later in the entry": 314
+  },
+  "muslim": {
+   "scored units": 3649,
+   "links": 14797,
+   "first other": 1332,
+   "kind ancestor": 2450,
+   "right row: several": 2384,
+   "last fits": 3133,
+   "units with a wrong link": 2500,
+   "scored units with a wrong link": 2009,
+   "first fits": 3034,
+   "middle fits": 4372,
+   "middle other": 1308,
+   "last other": 988,
+   "last not judged": 333,
+   "unbound": 1807,
+   "right row: name": 259,
+   "middle not judged": 201,
+   "kind named later in the entry": 247,
+   "kind name not there": 490,
+   "right row: none": 499,
+   "kind other person": 214,
+   "kind same name, other father": 227,
+   "right row: name and neighbour": 486,
+   "first not judged": 96
+  },
+  "abudawud": {
+   "scored units": 4045,
+   "links": 22450,
+   "first fits": 4401,
+   "middle fits": 9831,
+   "last fits": 3300,
+   "units with a wrong link": 2828,
+   "scored units with a wrong link": 2251,
+   "unbound": 1356,
+   "last other": 1038,
+   "kind name not there": 761,
+   "right row: none": 801,
+   "kind ancestor": 2280,
+   "right row: several": 1869,
+   "middle other": 2310,
+   "kind named later in the entry": 285,
+   "right row: name and neighbour": 904,
+   "last not judged": 405,
+   "middle not judged": 387,
+   "first other": 770,
+   "kind other person": 352,
+   "right row: name": 544,
+   "kind same name, other father": 440,
+   "first not judged": 8
+  },
+  "tirmidhi": {
+   "scored units": 3603,
+   "links": 20323,
+   "first fits": 3812,
+   "middle fits": 9988,
+   "last fits": 2924,
+   "units with a wrong link": 1983,
+   "scored units with a wrong link": 1696,
+   "middle other": 1750,
+   "kind named later in the entry": 214,
+   "right row: name": 408,
+   "kind ancestor": 1488,
+   "right row: name and neighbour": 518,
+   "unbound": 741,
+   "kind name not there": 629,
+   "right row: several": 1592,
+   "kind other person": 214,
+   "last other": 738,
+   "last not judged": 294,
+   "middle not judged": 340,
+   "kind same name, other father": 275,
+   "right row: none": 302,
+   "first other": 332,
+   "first not judged": 145
+  },
+  "nasai": {
+   "scored units": 4588,
+   "links": 29487,
+   "first fits": 5900,
+   "middle other": 3866,
+   "kind other person": 313,
+   "right row: name and neighbour": 1565,
+   "middle fits": 13325,
+   "last fits": 3552,
+   "units with a wrong link": 3573,
+   "scored units with a wrong link": 2905,
+   "first other": 356,
+   "kind name not there": 1270,
+   "right row: none": 595,
+   "kind ancestor": 3361,
+   "right row: several": 2925,
+   "kind same name, other father": 390,
+   "right row: name": 646,
+   "unbound": 1409,
+   "kind named later in the entry": 397,
+   "last not judged": 453,
+   "last other": 1509,
+   "middle not judged": 510,
+   "first not judged": 16
+  },
+  "ibnmajah": {
+   "scored units": 3758,
+   "links": 19324,
+   "first fits": 4052,
+   "middle fits": 9421,
+   "last fits": 2980,
+   "units with a wrong link": 1711,
+   "scored units with a wrong link": 1503,
+   "unbound": 628,
+   "middle other": 1295,
+   "kind ancestor": 1103,
+   "right row: several": 1062,
+   "first other": 277,
+   "kind same name, other father": 281,
+   "right row: none": 377,
+   "right row: name": 497,
+   "middle not judged": 262,
+   "last other": 662,
+   "last not judged": 369,
+   "kind name not there": 396,
+   "kind named later in the entry": 189,
+   "kind other person": 265,
+   "right row: name and neighbour": 298,
+   "first not judged": 6
+  },
+  "muwatta": {
+   "scored units": 1403,
+   "links": 5525,
+   "first other": 1873,
+   "kind ancestor": 2144,
+   "right row: several": 1421,
+   "middle other": 440,
+   "last fits": 1255,
+   "units with a wrong link": 1823,
+   "scored units with a wrong link": 1398,
+   "right row: name and neighbour": 811,
+   "middle fits": 1540,
+   "unbound": 108,
+   "kind name not there": 103,
+   "right row: none": 176,
+   "middle not judged": 129,
+   "last other": 157,
+   "kind other person": 53,
+   "last not judged": 126,
+   "kind named later in the entry": 118,
+   "right row: name": 62,
+   "kind same name, other father": 52,
+   "first fits": 5
+  },
+  "darimi": {
+   "scored units": 3196,
+   "links": 16851,
+   "first fits": 3472,
+   "middle fits": 7604,
+   "last fits": 2851,
+   "units with a wrong link": 1795,
+   "scored units with a wrong link": 1662,
+   "first other": 233,
+   "kind same name, other father": 127,
+   "right row: none": 363,
+   "middle other": 1687,
+   "kind name not there": 263,
+   "right row: several": 1442,
+   "last not judged": 142,
+   "unbound": 382,
+   "kind ancestor": 1832,
+   "last other": 609,
+   "right row: name": 250,
+   "kind named later in the entry": 84,
+   "middle not judged": 253,
+   "right row: name and neighbour": 474,
+   "kind other person": 223
+  },
+  "ibn_khuzayma": {
+   "scored units": 2455,
+   "links": 23409,
+   "first fits": 4106,
+   "middle other": 2341,
+   "kind name not there": 459,
+   "right row: name": 455,
+   "unbound": 754,
+   "middle fits": 11885,
+   "last fits": 3491,
+   "units with a wrong link": 1614,
+   "scored units with a wrong link": 1375,
+   "middle not judged": 486,
+   "kind ancestor": 2094,
+   "right row: name and neighbour": 596,
+   "right row: several": 1674,
+   "kind other person": 273,
+   "first other": 347,
+   "kind same name, other father": 321,
+   "right row: none": 556,
+   "last not judged": 159,
+   "last other": 593,
+   "kind named later in the entry": 134,
+   "first not judged": 1
+  },
+  "ibn_hibban": {
+   "scored units": 6312,
+   "links": 47046,
+   "first other": 6017,
+   "kind name not there": 3107,
+   "right row: name": 991,
+   "middle fits": 25945,
+   "middle not judged": 1206,
+   "middle other": 4584,
+   "kind ancestor": 3981,
+   "right row: several": 4088,
+   "last fits": 6293,
+   "units with a wrong link": 6516,
+   "scored units with a wrong link": 5550,
+   "right row: none": 5440,
+   "kind other person": 1281,
+   "kind same name, other father": 2819,
+   "unbound": 1475,
+   "kind named later in the entry": 489,
+   "last other": 1076,
+   "first fits": 1665,
+   "right row: name and neighbour": 1158,
+   "last not judged": 257,
+   "first not judged": 3
+  },
+  "ahmad": {
+   "scored units": 21999,
+   "links": 97035,
+   "first fits": 20880,
+   "unbound": 5263,
+   "middle fits": 36422,
+   "last fits": 16208,
+   "units with a wrong link": 14244,
+   "scored units with a wrong link": 11987,
+   "middle other": 9981,
+   "kind ancestor": 12054,
+   "right row: several": 12928,
+   "first other": 4743,
+   "kind other person": 1377,
+   "right row: name": 1997,
+   "right row: name and neighbour": 3423,
+   "last not judged": 1973,
+   "last other": 5528,
+   "kind same name, other father": 1502,
+   "kind name not there": 4120,
+   "middle not judged": 1275,
+   "kind named later in the entry": 1199,
+   "right row: none": 1904,
+   "from the section": 160,
+   "first not judged": 25
+  }
+ },
+ "pairs": 9536,
+ "rows_wrongly_bound": 2753,
+ "most_wrong_rows": [
+  {
+   "uid": 212,
+   "header": "١٨٦- ع: إبراهيم بن طهمان بن شعبة الخراساني، أبو سعيد الهروي . ولد بهرا",
+   "wrong_links": 4249,
+   "written": [
+    "شعبه",
+    "شعبة",
+    "ابراهيم بن سعيد الجوهري البغدادي"
+   ]
+  },
+  {
+   "uid": 6241,
+   "header": "٦٨٣٦ - ع: يحيى بن سعيد بن قيس بن عمرو بن سهل ابن ثعلبة بن الحارث بن زي",
+   "wrong_links": 3552,
+   "written": [
+    "مالك",
+    "قيس",
+    "سعيد"
+   ]
+  },
+  {
+   "uid": 2573,
+   "header": "٣٦٧٦ - د: عبد الله ، أبو موسى الهمداني.",
+   "wrong_links": 2110,
+   "written": [
+    "عبد الله بن محمد بن سلم",
+    "جابر بن عبد الله قال:",
+    "عبد الله بن أحمد بن موسى"
+   ]
+  },
+  {
+   "uid": 8871,
+   "header": "٢٣٦١ - ع: سعيد بن منصور بن شعبة الخراساني أبو عثمان المروزي ، ويقال: ا",
+   "wrong_links": 1682,
+   "written": [
+    "شعبه",
+    "شعبة",
+    "منصور"
+   ]
+  },
+  {
+   "uid": 9437,
+   "header": "٥٦٠٦ - ع: محمد بن مسلم بن عبيد الله بن عبد الله بن شهاب بن عبد الله بن",
+   "wrong_links": 1571,
+   "written": [
+    "عبيد الله",
+    "عبد الله",
+    "محمد بن عبيد"
+   ]
+  },
+  {
+   "uid": 407,
+   "header": "٤٠٢- ع: إسرائيل بن يونس بن أبي إسحاق الهمداني السبيعي، أبو يوسف الكوفي",
+   "wrong_links": 1569,
+   "written": [
+    "يونس",
+    "اسحاق",
+    "ابن اسحاق"
+   ]
+  },
+  {
+   "uid": 8990,
+   "header": "٢٧٥٥ - م د س: شعيب بن الليث بن سعد بن عبد الرحمن الفهمي ، مولاهم، أبو ",
+   "wrong_links": 1557,
+   "written": [
+    "الليث",
+    "الليث بن سعد",
+    "ابو عبد الرحمن"
+   ]
+  },
+  {
+   "uid": 574,
+   "header": "أنس بن مالك بن النضر بن ضمضم بن زيد بن حرام بن جندب بن عامر بن غنم بن ",
+   "wrong_links": 1205,
+   "written": [
+    "مالك",
+    "عامر",
+    "زيد"
+   ]
+  },
+  {
+   "uid": 3463,
+   "header": "٣٤١٥ - ع: عبد الرزاق بن همام بن نافع الحميري ، مولاهم، اليماني، أبو بك",
+   "wrong_links": 1063,
+   "written": [
+    "نافع",
+    "همام",
+    "أبو بكر بن إسحاق الصنعاني"
+   ]
+  },
+  {
+   "uid": 8880,
+   "header": "٢٤٠٧ - ع: سفيان بن سعيد بن مسروق الثوري ، أبو عبد الله الكوفي، من ثور ",
+   "wrong_links": 909,
+   "written": [
+    "سعيد",
+    "مسروق",
+    "الله من ل"
+   ]
+  },
+  {
+   "uid": 4283,
+   "header": "٤٤٩٨ - ٤: عمران بن عيينة بن أبي عمران الهلالي ، أبو الحسن الكوفي، أخو ",
+   "wrong_links": 850,
+   "written": [
+    "الحسن بن سفيان",
+    "الحسن بن سفيان الشيباني",
+    "سفيان بن عيينه (ح) و"
+   ]
+  },
+  {
+   "uid": 10499,
+   "header": "عبيد الله ابن عبد الكريم ابن يزيد ابن فروخ أبو زرعة الرازي",
+   "wrong_links": 802,
+   "written": [
+    "عبد الله",
+    "يزيد",
+    "عبد الكريم"
+   ]
+  },
+  {
+   "uid": 5145,
+   "header": "٥٥٤٨ - ع: محمد بن فضيل بن غزوان بن جرير الضبي ، مولاهم، أو عبد الرحمن ",
+   "wrong_links": 744,
+   "written": [
+    "جرير",
+    "فضيل",
+    "عثمان بن الهيثم او محمد عنه"
+   ]
+  },
+  {
+   "uid": 10579,
+   "header": "علي ابن المثنى ابن يحيى التميمي الموصلي والد أبي يعلى الحافظ",
+   "wrong_links": 666,
+   "written": [
+    "أبو يعلى",
+    "أحمد بن علي بن المثنى",
+    "يعلى"
+   ]
+  },
+  {
+   "uid": 944,
+   "header": "حاتم بن إسماعيل المدني ، أبو إسماعيل مولى بني عبد المدان من بني الحارث",
+   "wrong_links": 637,
+   "written": [
+    "اسماعيل",
+    "إسماعيل",
+    "ابي بن كعب انه قال: يا"
+   ]
+  }
+ ]
+}

@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R17, C3, C4, B7–B9, D1–D4 done. Next: B10, D5.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R17, C3, C4, B7–B10, D1–D4 done. Next: A10, D5.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -68,6 +68,9 @@ source of truth. This file holds what they do not say.
   everyone (D3). `companion_flag_rows.jsonl` leaves out men judged «not» who have no flag: use `b7_verdicts()` in `tools/a2/run_a2.py`.
 - A narrator link can go to the wrong man: in four books 16% of the last links do (D4), mostly to a son or client whose heading contains the
   written name. `name_check` in `collaboration/claude_inbox/round-A2d/a2_classify.py` finds them, except where the wrong man has the same name.
+  B10 did this for all links of all books: 20% are wrong. Use the `Table` class in `tools/audits/wrong_bindings.py`, not `name_check` alone:
+  it treats «الليث» and «ليث» as one name, reads rows with two headings and cleans the written names of the Six Books and Ahmad.
+  `tools/audits/written_names.py` gives the written name behind every stored link (exact, 4 minutes with 12 workers).
   Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
   both books before and after any change and read every changed unit. The recension names «يونس» and «بشر» are also
@@ -153,5 +156,6 @@ source of truth. This file holds what they do not say.
   B7's verdicts are corrected (B9) and ready for Pax.
 - D4: two questions in round A2d's report: may a famous written name overrule a wrong row (445 more units decided), and should the
   binder itself use the name check.
+- B10: should the binder refuse a row whose own name does not fit; and which rows to fix first (`docs/proposals/wrong_bindings.md`, «For Pax»).
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.
