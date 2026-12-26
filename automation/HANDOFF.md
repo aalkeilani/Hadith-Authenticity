@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R17, C3, C4, B7, B8, D1, D2 done. Next: D3.
+- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R17, C3, C4, B7, B8, D1–D3 done. Next: B9, then D4.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -63,6 +63,8 @@ source of truth. This file holds what they do not say.
 - A2 classifier: the dev sample has no unit of the classes the verdict listed. Compare all four books before and after any
   change (`tools/a2/run_a2.py`) and read the changed units (D2). Ibn Hibban's stored bodies often stop early or continue
   with another hadith: take `body_new` from docs/proposals/ibn_hibban/ (R11) by `canonical_pos`.
+- The generation (tabaqa) of a table row is at `taqrib.tabaqa`; there is no `tabaqa` at the top level. D2 missed this and got None for
+  everyone (D3). `companion_flag_rows.jsonl` leaves out men judged «not» who have no flag: use `b7_verdicts()` in `tools/a2/run_a2.py`.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
   both books before and after any change and read every changed unit. The recension names «يونس» and «بشر» are also
   ordinary narrators: never cut them by name (D1).
@@ -141,5 +143,7 @@ source of truth. This file holds what they do not say.
   the name of an unnamed link, «كنا عند X», «قالت عائشة»). D1 did not open the F1 acceptance goldens: keep it so.
 - D2: round A2b is ready for Pax's gate, with five questions in its report («مثله», «كنا نفعل» without the era, «فُرضت», who may say
   «أُمِرَ», «عصى الله ورسوله»). D2 did not open the A2 golden set: keep it so.
+- D3: two questions in round A2c's report (men who only saw the Prophet or lived in his time; undecided men who died by 100 AH).
+  B7's verdicts need B9 before Pax adopts them.
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.

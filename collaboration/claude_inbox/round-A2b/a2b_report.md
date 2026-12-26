@@ -3,6 +3,11 @@
 Files: `a2_classify.py` (the whole module, same interface) and `a2b_changed_units.jsonl` (all 936 changed units, before and
 after, with cause and opening words). This answers the round-116 verdict. It is a proposal: nothing canonical changed.
 
+> **Correction (task D3, 2026-12-26).** The four-book figures below were made without the narrators' generation: the script
+> looked for it in the wrong field, so a later man who died by 100 AH counted as a Companion. The classifier and the dev
+> score are not affected. With the generation, 938 units change instead of 936 (815 are the same units). Use the counts in
+> `round-A2c/a2c_report.md`, not the label table here. It is also wrong below that al-Zuhri passed as a Companion.
+
 ## Result
 
 | | round A2 | round A2b |
