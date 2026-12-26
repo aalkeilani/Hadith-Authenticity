@@ -114,6 +114,13 @@ through G12_RULES (comma list; 'none' reproduces g4 byte for byte; default below
      «سنه», «ثقه», «لا», «ان», «اخبرنا», «غيره» …; a token's period is ignored for the test) is no item.
      g4 bound «ذكره ابن حبان في كتاب الثقات .» to 5384, whose core is that sentence, «غيره.» to 7983, «مات
      سنه خمسين ومئتين» to 45, «ثقه» to 2387.
+     Review 131 (round 132): an editorial tail («- ان كان محفوظا -», «. ذكره …») is cut before the test, so the
+     name before it stays (Shuʿayb b. Muḥammad 8991 -> his father 5001).
+  N  mubhamat rows (review 131 Q4): the entries of unnamed narrators under a named man's name («سفيان
+     الثوري. عن: رجل»), base and synthesis, are no candidate and take no edge. See MUBHAM.
+Round 132 also changed F (an open kin item with a name binds in Tier A only, without its kin word; «والد»
+ties two name units), V (a reversed name stays as a margin rival and is refused at the bind), K («ابيه ابي X»)
+and H (no colonless student form opens the teachers; «جد» is no kin word in a woman's list).
 Outputs: graph_v49g6.jsonl, graph_v49g6_edges.jsonl, graph_v49g6_diagnostics.json,
 graph_g12_raw_lists.json (suffix _<G12_TAG> when G12_TAG is set). Inputs as g10.
 
@@ -182,7 +189,7 @@ def norm(s):
     s = s.replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا').replace('ى', 'ي').replace('ة', 'ه').replace('ـ', '')
     return re.sub(r'\s+', ' ', s).strip()
 
-_RULES_DEFAULT = 'T,C,J,E,L,K,A,M,S,F,V,H,B,Q'    # W, Z, P, X off (decision 128, round 131)
+_RULES_DEFAULT = 'T,C,J,E,L,K,A,M,S,F,V,H,B,Q,N'    # W, Z, P, X off (decision 128, rounds 131-132)
 _r = os.environ.get('G12_RULES', _RULES_DEFAULT)
 RULES = set() if _r.strip().lower() == 'none' else {x.strip() for x in _r.split(',') if x.strip()}
 TAG = os.environ.get('G12_TAG', '')
@@ -256,6 +263,25 @@ if 'X' in RULES:
     cores = [b if b else a for a, b in zip(cores, _hc)]
 core = core_g10           # spans and every other use keep g10's core; only the matching cores above change
 MERGED = {i: r['merged_into'] for i, r in enumerate(rows) if r.get('merged_into') is not None}
+# N (review 131 Q4): the mubhamat rows: the entry of an unnamed narrator under the named man's name
+# («سفيان الثوري. عن: رجل، عن الحسن …»; «عبد الرحمن ابن ابي بكره الثقفي عن امه اسمها هوله»). Under N they are
+# no candidate and take no edge. They sit in the books' own mubhamat sections (Tahdhib: base rows from 8150;
+# the synthesis source: rows from 11010, its named women 11021-11028 between carry no «عن»). Outside them the
+# same words open real entries («محمد ابن يزيد ابن ركانه عن ابيه عن جده» 10841, «عمرو بن المرقع … عن: ابيه»
+# 4241), so there only a stranger («رجل», «شيخ», «امراه») marks the row.
+_N_STRANGER = r'(?:رجل|شيخ|امراه|نفر|بعض|رجال|ناس|غير واحد|اشياخ)'
+_N_KIN = (r'(?:عمه|عم|عمته|عميه|ابيه|امه|اخيه|اخته|جده|جدته|خاله|خالته|اصحاب|مولي|مولاه|بنت|ابن|ام|زوجته|اهل)')
+_N_BASE = re.compile(r'^\s*[^\d٠-٩.:]{3,70}\.\s*(?:عن|روي عن|روت عن)\s*:\s*(?:(' + _N_STRANGER + r')|' + _N_KIN + r')(?![^\s،,])')
+_N_SYN = re.compile(r'^\s*[^\d٠-٩.:،]{3,70}?\s+(?:عن|حدثني)\s')
+MUBHAM = set()
+if 'N' in RULES:
+    for _i, _r0 in enumerate(rows):
+        _h = norm(_r0.get('header') or '')
+        if _i <= 9830:
+            _m = _N_BASE.match(_h)
+            if _m and (_i >= 8150 or _m.group(1)): MUBHAM.add(_i)
+        elif _i >= 11010 and _N_SYN.match(_h): MUBHAM.add(_i)
+    print(f'N: mubhamat rows: {len(MUBHAM)} (synthesis {sum(1 for x in MUBHAM if x > 9830)})', flush=True)
 def unmerge(i):
     seen = set()
     while i in MERGED and i not in seen:      # follow tombstone chains to the live row
@@ -453,7 +479,7 @@ def h_markers(s):
     student-form first list marker opens the teachers only when the next list marker is also of the
     student form with no «قال» between (a misprinted «روى عن»: Jubayr b. Nufayr 9824, Thābit al-Bunānī
     792); else it opens the students of an entry with no teacher list. A span with no colon marker falls
-    back to g10's first marker, with the same student-form test."""
+    back to g10's first marker; a student form there opens the students."""
     ms = [(m.start(), m.end(), m.group(1)) for m in _H_LIST.finditer(s)]
     if ms:
         H_STATS['colon'] += 1
@@ -479,10 +505,7 @@ def h_markers(s):
     if s[q:q + 1] != 'ه':
         return first, _ha(s, find_first(s, STUD, first[1]))
     k = q + (2 if s[q:q + 2] == 'ها' else 1)
-    nx = find_first(s, STUD, k)
-    if nx is not None and not _H_QUOTE.search(s, k, nx[0]):
-        H_STATS['fallback_misprint'] += 1
-        return (first[0], k), _ha(s, nx)
+    # review 131 finding 3: a colonless student form never opens the teachers («عن: النبي … روي عنه جبير», 7458)
     H_STATS['fallback_students_only'] += 1
     return None, (first[0], k)
 def cut_seg(seg):
@@ -501,6 +524,10 @@ def cut_seg(seg):
 P_JUNK = {'لا', 'ما', 'هو', 'كان', 'ذكره', 'وذكره', 'مات', 'توفي', 'سنه', 'اعلم', 'الثقات', 'باس', 'يحتج', 'ثقه',
           'صدوق', 'ضعيف', 'مجهول', 'كتاب', 'له', 'لها', 'انه', 'ان', 'قد', 'لم', 'ليس', 'قلت', 'يروي', 'روي',
           'به', 'بها', 'استشهد', 'اخبرنا', 'حدثنا', 'اخبرني', 'حدثني', 'انبانا', 'غيره', 'وغيره'}
+# «ابيه محمد بن عبد الله بن عمرو بن العاص - ان كان محفوظا -» (8991 -> 5001, 188 chains), «X - وقيل: لم يسمع منه -»,
+# «X وهو اخر من روي عنه», «X . ذكره ابن حبان …»
+Q_TAIL = re.compile(r'\s*[-–]\s*(?:ان كان|وقيل|قيل|لم )|\s+ان كان محفوظا|\s+وهو اخر من روي'
+                    r'|\s*\.\s*(?:و?ذكره|مات|توفي|روي له|كان|ثقه)')
 P_STATS = collections.Counter()
 def parse_list(seg):
     if not seg: return []
@@ -518,6 +545,8 @@ def parse_list(seg):
         raw = re.sub(r'\s+', ' ', raw)
         if 'P' in RULES:  # P: the split frees sentences («ذكره ابن حبان في كتاب الثقات»)
             raw = raw.split(' في ')[0]
+        if 'Q' in RULES:  # Q (review 131 finding 4): an editorial tail goes, the name before it stays
+            raw = Q_TAIL.split(raw, maxsplit=1)[0].strip(' .-–')
         if RULES & {'P', 'Q'}:  # Q (split from P in round 131): a sentence is never an item
             if P_JUNK & {t.strip('.') for t in raw.split()}:
                 P_STATS['sentence_dropped'] += 1
@@ -671,9 +700,11 @@ class Cands(list):
     the top in cover (3a)."""
     cover = frozenset()
     s_part = frozenset()
+    v_bad = frozenset()   # V: rows whose best reading is the item's name the other way round; never bound
 def _cands_like(cs, items):
     out = Cands(items)
     out.cover, out.s_part = getattr(cs, 'cover', frozenset()), getattr(cs, 's_part', frozenset())
+    out.v_bad = getattr(cs, 'v_bad', frozenset())
     return out
 def candidates(name, owner_i, role, hname=None):
     """hname (K): the name after a kunya, for the head and prefix bonuses only; the tokens of the whole
@@ -718,6 +749,7 @@ def candidates(name, owner_i, role, hname=None):
     S_ON = 'S' in RULES
     V_ON = 'V' in RULES
     _iu, _inb = _units(norm(name)) if V_ON else ((), ())
+    _bad = {}
     _cov, _sp = {}, {}   # per emitted row: cover / s_part of the reading that gave its score (Cands)
     for ci in cand:
         if T_ON:
@@ -726,7 +758,9 @@ def candidates(name, owner_i, role, hname=None):
         else:
             live = ci
             if ci == owner_i or ci in MERGED: continue
-        if V_ON and v_bar(_iu, _inb, ci): continue   # V: the name read the other way round
+        if ci in MUBHAM or live in MUBHAM: continue   # N
+        _vb = V_ON and v_bar(_iu, _inb, ci)   # V: the name read the other way round. It stays as a rival for the
+        # margin and is refused at the bind (review 131 finding 2: dropped here, it freed the runner-up)
         ct = core_toks_a[ci] - STOP
         cfull = core_toks_a[ci]
         _al = set()
@@ -760,6 +794,7 @@ def candidates(name, owner_i, role, hname=None):
             if -25 <= gap <= 75: score += 0.4
             elif gap < -60 or gap > 110: score -= 0.8
         _flags = (toks <= cfull, bool(_al) and not (toks <= cfull and toks & ct & PERS[ci]))
+        if not T_ON or live not in out or score > out[live]: _bad[live] = _vb
         if T_ON:
             if live not in out or score > out[live]:
                 out[live] = score
@@ -774,6 +809,7 @@ def candidates(name, owner_i, role, hname=None):
     res = Cands((ci, s) for ci, s in out if s >= 0.6)
     res.cover = frozenset(c for c, _s in res if _cov[c])
     res.s_part = frozenset(c for c, _s in res if _sp[c])
+    res.v_bad = frozenset(c for c, _s in res if _bad[c])
     return res
 
 def era_strict(owner_i, ci, role, relax=False):
@@ -858,6 +894,9 @@ def prep(name, owner_i):
     name after a kunya for the head bonus."""
     n = norm(name)
     master = hn = None
+    if 'F' in RULES:   # F (review 131 finding 1a): the kin word is no part of the name («ابنه X» met «ابنه …» rows)
+        m = KIN_RE.match(n)
+        if m and m.group(2).strip(): n = m.group(2).strip()
     if 'M' in RULES:
         m = MAWLA_LEAD.match(n)
         if m: n = m.group(1)
@@ -891,16 +930,54 @@ def nasab_chain(owner_i):
         if t in ('بن', 'ابن'): expect = True; continue
         if expect: chain.append(t); expect = False
     return chain
+def _lineage(ws):
+    """F: (the names linked by بن in a token list, every token without بن); «عبد X» / «ابو X» one unit."""
+    lin, flat, linked, k = [], [], True, 0
+    while k < len(ws):
+        if ws[k] in ('بن', 'ابن', 'بنت'):
+            linked = True; k += 1; continue
+        n = 2 if ws[k] in ('عبد', 'عبيد', 'ابو', 'ابي', 'ام') and k + 1 < len(ws) else 1
+        u = ' '.join(['ابو' if ws[k] == 'ابي' else na(ws[k])] + [na(x) for x in ws[k + 1:k + n]])
+        if linked and len(lin) == len(flat): lin.append(u)
+        flat.append(u); linked = False; k += n
+    return lin, flat
+def _clash(x, y):
+    return any(p != q for p, q in zip(x, y))
+def _common(x, y):
+    n = 0
+    for p, q in zip(x, y):
+        if p != q: break
+        n += 1
+    return n
+_LIN = {}
+def _lin(i):
+    if i not in _LIN: _LIN[i] = _lineage(cores[i].split())
+    return _LIN[i]
+_LIN2 = collections.defaultdict(list)     # first two names -> the live base rows that open with them
+for _i in range(min(N, 9831)):
+    if _i not in MERGED and _i not in MUBHAM and len(_lin(_i)[0]) >= 2: _LIN2[tuple(_lin(_i)[0][:2])].append(_i)
 def _walid_names(a, b):
-    """F: row a's header names row b after «والد» (a is b's father): b's ism («عبد X» / «ابو X»: two
-    words) right after the word, the article off."""
-    h = [na(x.strip('،,:؛.()')) for x in norm(rows[a].get('header') or '')[:300].split()]
-    w = [na(x) for x in cores[b].split()]
-    if not w: return False
-    k = 2 if w[0] in ('عبد', 'عبيد', 'ابو', 'ام') and len(w) > 1 else 1
-    w = w[:k]
-    return any(t == 'والد' and h[j + 1:j + 1 + k] == w for j, t in enumerate(h))
+    """F: row a's header names row b after «والد» (a is b's father). The son's phrase and b agree on two names
+    (or b's only one) and clash nowhere in their lineages, a's own lineage does not clash with b's after his
+    ism, and the tie is b's own: a's name repeats b's from the father on for two words, or b fits the phrase
+    better than any other base row (review 131 finding 1b, round 132: on two names alone «والد محمد بن عبد الله
+    المعروف بالديباج» 3490 still claimed 5001, whose father is another ʿAbd Allāh b. ʿAmr)."""
+    h = [x.strip('،,:؛.()') for x in norm(rows[a].get('header') or '')[:300].split()]
+    bl, bf = _lin(b)
+    al, af = _lin(a)
+    if not bl: return False
+    for j, t in enumerate(h):
+        if t != 'والد': continue
+        pl, pf = _lineage(h[j + 1:j + 13])
+        k = min(2, len(bl))
+        if pl[:k] != bl[:k] or _clash(pl, bl): continue
+        if al and not al[0].startswith('ابو ') and _clash(al, bl[1:]): continue
+        if _common(af, bf[1:]) >= 2: return True
+        me = _common(pf, bf)
+        if len(bl) < 2 or all(_clash(pl, _lin(c)[0]) or _common(pf, _lin(c)[1]) < me for c in _LIN2[tuple(bl[:2])] if c != b): return True
+    return False
 KIN_STATS = collections.Counter()
+KIN_CLASH = []
 KIN_OPEN = -1   # F: a bare kin word whose rows rival each other binds no one
 def kin_pick(pool, owner_i, kind):
     """F (review 130 finding 4): the rows a kin item may name, best first. One -> it. Several: for a father
@@ -922,17 +999,24 @@ def kin_bind(item, owner_i, role):
     m = KIN_RE.match(norm(item))
     if not m: return None
     kind, rest = m.group(1), m.group(2).strip()
-    if 'H' in RULES and owner_i in WOMEN and kind != 'جد':
+    if 'H' in RULES and owner_i in WOMEN:
         # H: «ابنه» / «ابيه» in a woman's list is the kin of the man named before it, not hers (Zaynab bint
         # Muʿāwiya 8382: «ابنه محمد بن عمرو بن الحارث» went to 4817, born two centuries after her)
         KIN_STATS['her_masc'] += 1
         return KIN_OPEN
     if rest:
-        cs = candidates(rest, owner_i, role)
-        head = na(norm(rest).split()[0]) if norm(rest).split() else None
+        hn = None
+        if 'K' in RULES and rest.startswith('ابي '):   # K (review 131 finding 5): «ابيه ابي بكره» -> «ابو بكره»
+            rest, _m, hn = prep(rest, owner_i)
+        cs = candidates(rest, owner_i, role, hn)
+        _hw = norm(hn or rest).split()
+        head = na(_hw[0]) if _hw else None
+        _il = _lineage(_hw)[0]
+        if len(norm(item).split()) >= 9: _il = _il[:-1]   # parse_list cuts an item at nine words: its last name may be half
         ok = []
         _era_out = False
         for ci, _s in cs:
+            if ci in getattr(cs, 'v_bad', ()): continue
             if 'T' in RULES:   # T: the head may open the live row's core or a tombstone alias's
                 if head and not any(cores[a].split() and na(cores[a].split()[0]) == head for a in ALIASES.get(ci, (ci,))): continue
             elif head and cores[ci].split() and na(cores[ci].split()[0]) != head: continue
@@ -959,6 +1043,12 @@ def kin_bind(item, owner_i, role):
             if len(b) == 1:
                 KIN_STATS['to_base_twin'] += 1
                 pick = b[0]
+        if pick is not None and all(_clash(_il, _lin(a)[0]) for a in ALIASES.get(pick, (pick,))):
+            # F: another man's lineage («ابن اخيه عمرو بن عثمان بن سعيد الجعفي» is not 9229 «عمرو بن عثمان بن عبد
+            # الرحمن»). Refused after the pick: refused before it, the runner-up came in
+            KIN_STATS['clash_open'] += 1
+            KIN_CLASH.append((owner_i, item, pick))
+            return None
         return pick
     chain = nasab_chain(owner_i)
     target = None
@@ -969,6 +1059,7 @@ def kin_bind(item, owner_i, role):
     want_father = chain[target + 1] if len(chain) > target + 1 else None
     found = []
     for ci in range(N):
+        if ci in MUBHAM or unmerge(ci) in MUBHAM: continue   # N
         if 'T' in RULES:
             live = unmerge(ci)                     # T (E3-t)
             if ci == owner_i or live == owner_i: continue
@@ -1042,6 +1133,7 @@ def add_edge(s, t, prov):
 
 stats = collections.Counter()
 for i, lists in raw_lists.items():
+    if i in MUBHAM: continue   # N
     for role, key in (('teacher', 't'), ('student', 's')):
         for idx, name in enumerate(lists[key]):
             kb = kin_bind(name, i, role)
@@ -1056,6 +1148,7 @@ for i, lists in raw_lists.items():
             locked = None
             for v, sc in cs:
                 if sc < cs[0][1] - 0.1: break
+                if v in getattr(cs, 'v_bad', ()): continue
                 if era_strict(i, v, role, relax=True) is False: continue
                 opp_role = 'student' if role == 'teacher' else 'teacher'
                 opp_key = 's' if role == 'teacher' else 't'
@@ -1063,13 +1156,18 @@ for i, lists in raw_lists.items():
                 hit = False
                 for jdx in range(len(raw_lists[v][opp_key])):
                     oc = cand_set(v, opp_role, jdx)
-                    if oc and oc[0][0] == i: hit = True; break
+                    if oc and oc[0][0] == i and i not in getattr(oc, 'v_bad', ()): hit = True; break
                 if hit: locked = v; break
             if locked is not None:
                 s, t = (i, locked) if role == 'teacher' else (locked, i)
                 add_edge(s, t, 'reciprocal'); stats['tierA'] += 1
                 continue
+            _km = KIN_RE.match(norm(name)) if 'F' in RULES else None
+            if _km and _km.group(2).strip():
+                stats['kin_rest_open'] += 1; continue   # F (review 131 finding 1a): an open kin item binds in Tier A only
             top, tops = cs[0]
+            if top in getattr(cs, 'v_bad', ()):
+                stats['rejected_v'] += 1; continue
             if top in getattr(cs, 's_part', ()):
                 # review 130 (2a): a one-sided bind that leans on S's alias tokens must cover the whole item
                 # and match a personal name of the row («الرعيني الحمصي», «قدامه بن عتاب الكوفي» -> 4589)
@@ -1095,11 +1193,12 @@ for l in open('graph_v49f.jsonl', encoding='utf-8'):
     o = json.loads(l); g_old[o['row']] = o
 SURGICAL = set(range(9823, 9831))
 for i in range(N):
-    if i in MERGED: continue
+    if i in MERGED or i in MUBHAM: continue
     if i in raw_lists and i not in SURGICAL: continue
     prov = 'surgical_patch' if i in SURGICAL else 'legacy_carry'
     o = g_old.get(i, {})
     def carry_ok(s, t):
+        if s in MUBHAM or t in MUBHAM: return False   # N
         if prov == 'surgical_patch': return True
         ds, dt = med(rows[s]), med(rows[t])
         if ds and dt and not (-5 <= ds - dt <= 80): return False

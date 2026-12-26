@@ -1,0 +1,15 @@
+﻿[delta hon] pairs fitted: 81 (skipped unbound: 23)
+[delta mem] pairs fitted: 128 (skipped unbound: 42)
+numeric scope ids seen: 0
+resolution reasons: {'g4_teacher': 162, 'synthesis_swapped_to_backbone_twin': 30, 'name_match': 31, 'non_name_scope': 2, 'multi_teacher_scope': 4, 'era_guard_best_match': 11, 'no_candidate': 13, 'nisba_unmatched': 2, 'grandfather_unmatched': 4, 'era_guard': 2, 'x_bin_y_no_match': 3, 'ism_mismatch': 2, 'backbone_preferred': 1}
+gate: bullet/chunk targets 0 | unanchored targets 0 | non-g4 era anachronisms 0 | records on synthesis rows (uid >= 9831) 2 | records on 6241 / 10949 27 / 0
+al-Zuhri uid(s): [9437]
+CANARY 2156  ٢٣٩٩ - خت مق ٤: سفيان بن حسين بن  -> 9437  ٥٦٠٦ - ع: محمد بن مسلم بن عبيد ال mem -0.622 0.525 2
+Qatada uid(s): [2398]
+QATADA 2369  ٢٦٦٣ - خ م ل ت س ق: سلام بن أبي م 0.079 0.911 1
+QATADA 9182  ٤٢٠٠ - قد ت س ق: عمر بن إبراهيم ا -0.528 0.972 1
+QATADA 4163  ٤٣٤١ - ع: عمرو بن الحارث بن يعقوب -0.732 0.82 1
+QATADA 9660  ٦٩٥٩ - ع: يزيد بن إبراهيم التستري -0.891 0.881 1
+QATADA 8651  ٩١٣ - ع: جرير بن حازم بن زيد بن ع -0.936 0.792 1
+most negative deltas: [(' ٦٨٤١ - ع: يحيى بن سليم ', ' ٣٦٦٨ - ع: عبيد ال', 'mem', -1.225), (' ٤٧١٤ - د ت ق: فرج بن فض', ' ٦٨٣٦ - ع: يحيى بن', 'mem', -1.205), (' ٦٨٤٠ - د: يحيى بن سليم ', ' ٣٦٥٤ - ع: عبيد ال', 'mem', -1.201), (' ٦١٠٤ - ع: معمر بن راشد ', ' ٣٥٦٦ - خت م د ت س', 'mem', -1.05), (' ٢٥٢٣ - ٤: سليمان بن سلي', ' ٥٦٠٦ - ع: محمد بن', 'mem', -1.021)]
+total time 1 s

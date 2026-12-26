@@ -359,7 +359,8 @@ the main row's list names the other man, so they are recoverable. The class was 
 ### H4. The refit: e16 on g4 against e16 on g6
 
 `fit_pass2_rank9.py`, `layer3_build_ent22.py` and `fusion_v49e16.py` ran unchanged. Pass-2's output is
-byte-identical to rank9 (`727817B562CD8FFE`): it does not depend on the graph.
+`727817B562CD8FFE` (209 records), not rank9 (`0B4787F2D0ED3EE6`, 208): 6013's pair moves from 9094 to al-Ḥasan
+al-Baṣrī 8664, and 4210 → 8664 is added (corrected in round 132; review 131 finding 6).
 
 | gate | g4 | g6 |
 |---|---|---|
@@ -423,3 +424,111 @@ Abū Mūsā (15).
 - **Q3.** Proposed fix: when a kin item names a son whose tied rows are one base row and synthesis rows
   with the same two-unit name, take the base row. Agree, or prefer another rule?
 - **Q4.** Mubhamāt rows: bar them from binding a named item. Agree for the next round?
+
+## I. Round 132: the review-131 fixes
+
+Review 131 ruled CHANGES on Q1, held promotion (Q2), rejected Claude's Abū Bakra rule (Q3) and accepted the
+mubhamāt bar (Q4). All five fixes and Q4 are in; this section reports the rebuild and the refit.
+
+### I1. What changed in `graph_rebuild_g12.py`
+
+| finding | change |
+|---|---|
+| 1a (F) | an open kin item with a name loses its kin word and binds in Tier A only, never one-sided |
+| 1b (F) | «والد» ties two names, not one, and more (below) |
+| 2 (V) | a reversed name stays among the candidates as a margin rival and is refused at the bind |
+| 3 (H) | «جد» is no kin word in a woman's list; a marker without a colon in the student form never opens the teachers |
+| 4 (Q) | the editorial tail («- ان كان محفوظا -», «. ذكره …», «وهو اخر من روي …») is cut before the sentence test |
+| 5 (K) | «ابيه ابي X» is read as «ابو X» in `kin_bind` |
+| Q4 (N) | mubhamāt rows are no candidate and take no edge: 116 rows (87 base, 29 synthesis) |
+
+Three points go beyond the review's text:
+
+- **F, 1b.** Two names were not enough: 5001 → 3490 came back, because «والد محمد بن عبد الله المعروف بالديباج»
+  carries only two. The tie now also needs lineages that do not clash and a sign that the son is this one: the
+  father's name repeats the son's from the father on for two words, or the son fits the phrase better than any
+  other base row. A kin pick with a name whose lineage clashes with the picked row's is refused after the pick
+  (`clash_open`). Refusing before the pick was tried and let the runner-up in (F adds 38 → 144); it was dropped.
+- **N.** The review's pattern for synthesis rows also caught real men («محمد ابن يزيد ابن ركانه عن ابيه عن جده»
+  10841, 10942, 10092, 10426), and `mubham.py`'s caught base entries such as 4241. N is tied to the two mubhamāt
+  sections (base rows from 8150, synthesis rows from 11010); outside them only «رجل», «شيخ», «امراه» and the like
+  mark a row.
+- **Q.** Cutting the tail also strips a closing period, so the last name of a list now matches on all its words.
+  The final build has 980 new `teachers_only` edges against round 131. This was not the aim of the fix; please
+  sample it.
+
+### I2. Spot checks (read by Claude against the raw items)
+
+| sample | true / good | note |
+|---|---|---|
+| F adds, first round-132 build | 12/20 | failed; led to the lineage tests above |
+| F adds, final build, **all 32** | **26/32 (81%)** | **under the 90% bar** |
+| V adds, final build, the only one | 1/1 | 137 before, 2/20 in review 131 |
+| H adds, 20 of 731 | 20/20 | first build; H's code did not change after it |
+| new against round 131, 20 of 1,652 | 18/20 | first build; one wrong (7424 → 5487), one unsettled (1054 → 6336) |
+| removed since round 131, 20 of 1,367 | 20/20 | first build |
+| `clash_open` refusals, 30 of 382 | about 24 right | true pairs refused: OCR slips (416, 9635), a kunya in the nasab (3220), a skipped name (3403), and two items cut at nine words, which are now handled |
+
+F's six wrong adds: 3445 → 8623, 3159 → 8865, 3882 → 8710, 3623 → 1294, 8660 → 456, 2928 → 6950. They were not
+tuned away: the sample is the whole population, so a further rule would be fitted to it. F removes 1,006 edges.
+
+### I3. Graph measures
+
+| measure | g4 | round 131 | round 132 |
+|---|---|---|---|
+| edges | 69,030 | 71,910 | 71,904 |
+| reciprocal | 17,261 | 27,142 | 27,771 |
+| kin_resolved | 3,766 | 1,442 | 1,018 |
+| e16 hop coverage | 0.6795 | 0.7385 | 0.7404 |
+| era plausibility | 0.9973 | 0.9972 | 0.9972 |
+| kin list, right present / wrong present | – | 13 of 14 / 3 of 10 | 14 of 14 / 2 of 10 |
+
+Seeds 0 and 1 are identical and `G12_RULES=none` is still g4 (`A8724B61F814CB1A`). 8991 → 5001 and 3260 → 5914
+are present; 5001 → 3490 and 8417 → 8324 are gone. Edges of g4 that the e16 chains use and the graph removes:
+1,051 → 1,138 (6,504 → 6,471 hops). N removes 420 `legacy_carry` edges.
+
+### I4. The refit (the same unchanged scripts)
+
+| gate | e16 on g4 | round 131 | round 132 |
+|---|---|---|---|
+| Dāraquṭnī (baseline / divergence / + mursal), of 92, floor 74 | 77 / 77 / 78 | 78 / 77 / 78 | **79 / 78 / 79** |
+| ʿIlal Mode A, frozen Top-1 | 41/103 | 38/102 | **37/102 (worse)** |
+| ʿIlal Mode A, grid best Top-1 | 43 | 42 | **41 (worse)** |
+| ʿIlal Mode B | 48/88 | 50/88 | 51/88 |
+| binder golden | 47/50 | 47/50 | 48/50 (case 30 fixed; 23 and 47 fail) |
+| A2 dev, exact / decided | 50/60, 46/47 | the same | the same |
+| Item D gate_bad | 0 | 0 | 0 |
+| Tirmidhī AUC | 0.693 | 0.702 | 0.703 |
+| median interval width | 0.106 | 0.110 | 0.109 |
+| clusters / fused | 5,084 / 4,276 | 5,115 / 4,291 | 5,127 / 4,332 |
+| six-book units scored | 26,054 | 26,001 | **26,221** |
+| chains with no bound terminal | 2,909 | 3,046 | **2,815** |
+
+Against round 131, 227 six-book units gain a score and 7 lose one; against g4, 198 gain and 31 lose. The 188
+chains of 5001 and the 38 of 5914 are bound again; the largest loss of a terminal against g4 is now 3 chains.
+Sufyān b. Ḥusayn Δ stays −0.622, and `rank10` is byte-identical to round 131's.
+
+**Regression to weigh.** Mode A falls by one more case, 41 → 37 against g4. By case, against g4: lost 579, 600,
+869, 1120, 1566, 2009, and 919 by leaving scoring; gained 354, 386, 1801. The per-case chains are in
+`logs/modea_diff.txt`. Nothing was changed in answer to it: ʿIlal is held out.
+
+Also unexplained and worth a look: 16 chains move from Usāma b. Zayd the Companion (331) to Usāma b. Zayd
+al-Laythī (332), and 15 from Abū Mūsā (9722) to Ibn Masʿūd (9114). Both were already in round 131.
+
+### I5. Hashes
+
+| file | sha256 (first 16) |
+|---|---|
+| `engine/graph_rebuild_g12.py` | `6EEB65581C8AF155` |
+| `graph_v49g6.jsonl` | `32986B2B1F06A942` |
+| `graph_v49g6_edges.jsonl` | `BD1ACFC1F6EA3DCF` |
+| `graph_v49g6_diagnostics.json` | `F4BE3994E7487DC0` |
+| `pass2_delta_pair_rank10.jsonl` | `727817B562CD8FFE` |
+| `layer3_edges_ent23.jsonl` | `A66E45768209825B` |
+
+### I6. Questions for review 132
+
+- **Q1.** Accept this rule set as `graph_v49g6`, with F's adds at 26/32 (81%), under the bar? Options: accept; or
+  drop the six-in-32 class by letting F only remove (no new edge from F).
+- **Q2.** Accept `rank10` and `ent23` for a promotion PR, given Mode A 41 → 37?
+- **Q3.** Is the extra Q effect (980 one-sided teacher edges) precise enough on your own sample?

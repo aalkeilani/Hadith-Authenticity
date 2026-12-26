@@ -1,0 +1,13 @@
+﻿====================================================================================================
+graph_v49g4_edges.jsonl | edges 69030 | reciprocal 17261 | kin 3766 | era 30554/30636 = 0.9973
+   [v60] chain-attested 11363 (0.165) | hop-instance coverage 0.4536 | hops>=5 covered 2836/5875
+   [e16] chain-attested 19852 (0.288) | hop-instance coverage 0.6795 | hops>=5 covered 6412/9559
+   named: Nafi -> Ibn Umar=-; al-Layth -> Nafi=-; Ata -> Jabir=-; Abu Muawiya -> al-Amash=-; al-Amash -> Talha b. Nafi=-; Abu Burda -> Abu Musa=-; Abu al-Ahwas -> Ibn Masud=-; Abu Ishaq -> 2573 (wrong)=kin_resolved; Ata -> Jabir b. Umayr 840=reciprocal; al-Layth -> Nafi al-Jumahi 5832=list_resolved; 5832 -> 2573=list_resolved; Malik -> al-Zuhri=reciprocal; Shuba -> Qatada=reciprocal; Ibn Uyayna -> al-Zuhri=reciprocal; Sufyan b. Husayn -> al-Zuhri=reciprocal; Mamar -> al-Zuhri=reciprocal; Dawud b. Abi Hind -> al-Shabi=-; Abu al-Aswad -> Abu Dharr=students_only
+====================================================================================================
+graph_v49g6_y_edges.jsonl | edges 71904 | reciprocal 27771 | kin 1018 | era 34031/34128 = 0.9972
+   [v60] chain-attested 12496 (0.174) | hop-instance coverage 0.4719 | hops>=5 covered 3008/5875
+   [e16] chain-attested 21519 (0.299) | hop-instance coverage 0.7404 | hops>=5 covered 6889/9559
+   [v60] added 14418 (attested 1499) | removed 11544 (attested 366)
+   [e16] added 14418 (attested 2805) | removed 11544 (attested 1138)
+   added edges era-plausible 6520/6540
+   named: Nafi -> Ibn Umar=reciprocal; al-Layth -> Nafi=reciprocal; Ata -> Jabir=reciprocal; Abu Muawiya -> al-Amash=teachers_only; al-Amash -> Talha b. Nafi=reciprocal; Abu Burda -> Abu Musa=students_only; Abu al-Ahwas -> Ibn Masud=-; Abu Ishaq -> 2573 (wrong)=-; Ata -> Jabir b. Umayr 840=reciprocal; al-Layth -> Nafi al-Jumahi 5832=list_resolved; 5832 -> 2573=list_resolved; Malik -> al-Zuhri=reciprocal; Shuba -> Qatada=reciprocal; Ibn Uyayna -> al-Zuhri=reciprocal; Sufyan b. Husayn -> al-Zuhri=reciprocal; Mamar -> al-Zuhri=reciprocal; Dawud b. Abi Hind -> al-Shabi=reciprocal; Abu al-Aswad -> Abu Dharr=reciprocal
