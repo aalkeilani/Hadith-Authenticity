@@ -83,3 +83,5 @@ html[dir=rtl] th, html[dir=rtl] td { text-align: right; }
 .recut del { color: var(--low); text-decoration: line-through; } .recut ins { background: var(--band); text-decoration: underline; text-underline-offset: .3em; }
 .chapter { margin: .6rem 0; overflow-wrap: anywhere; } h3 del { color: var(--low); }
 .recut details { margin-top: .6rem; } .recut summary { cursor: pointer; }
+.wrongcol { display: flex; flex-direction: column; max-width: 200px; } .wrongcol .node { flex: 1; }
+.wrongnote { font-size: .78rem; padding: .3rem .4rem 0; border-inline-start: 3px solid var(--low); margin-top: .3rem; overflow-wrap: anywhere; } .wrongnote .ar { font-size: .95rem; } .wrongname { display: inline-block; }

@@ -13,6 +13,7 @@ import json
 import sqlite3
 import sys
 import threading
+from collections import Counter
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -122,6 +123,7 @@ def api_unit(q):
     u["candidate"] = candidate_for(book, u["num_ascii"], u["pos"])
     u["recut"] = recut_for(book, u["pos"])
     u["chapter"] = chapter_for(book, u["pos"])
+    u["wrong_links"] = wrong_links_for(book, u["pos"])
     if u["fused"] is not None:
         below = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused < ?", (book, u["fused"])).fetchone()[0]
         total = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused IS NOT NULL", (book,)).fetchone()[0]
@@ -145,6 +147,37 @@ def chapter_for(book, pos):
     except sqlite3.OperationalError:   # index built before R16
         return None
     return {"state": r["state"], "chapter": r["chapter"], "sure": bool(r["sure"])} if r else None
+
+
+def wrong_links_for(book, pos):
+    """A10: the links of this hadith that go to the wrong man (B10 audit, not canonical); None in an older index."""
+    try:
+        rows = db().execute("SELECT w.chain, w.link, w.uid, w.written, w.likely AS likely_uid, n.header FROM wrong_links w "
+                            "LEFT JOIN narrators n ON n.uid = w.likely WHERE w.book=? AND w.pos=? ORDER BY w.chain, w.link",
+                            (book, pos)).fetchall()
+        if not rows and db().execute("SELECT 1 FROM wrong_links LIMIT 1").fetchone() is None:
+            return None                # built without the audit: nothing was checked
+    except sqlite3.OperationalError:   # index built before A10
+        return None
+    return [{k: r[k] for k in ("chain", "link", "uid", "written", "likely_uid")} |
+            {"likely_name": short_name(r["header"]) if r["header"] else None} for r in rows]
+
+
+def wrong_links_to(uid):
+    """A10: how often the text names someone else where the engine links to this row, or None."""
+    try:
+        rows = db().execute("SELECT book, pos, written FROM wrong_links WHERE uid=? ORDER BY book, pos", (uid,)).fetchall()
+    except sqlite3.OperationalError:   # index built before A10
+        return None
+    if not rows:
+        return None
+    names, shown = Counter(), {}
+    for r in rows:              # spellings of one name are counted together
+        k = ar_norm(r["written"])
+        names[k] += 1
+        shown.setdefault(k, r["written"])
+    return {"links": len(rows), "units": len({(r["book"], r["pos"]) for r in rows}),
+            "names": [[shown[k], n] for k, n in sorted(names.items(), key=lambda x: (-x[1], x[0]))[:3]]}
 
 
 def cluster_for(unit_id):
@@ -228,6 +261,10 @@ CARD_NOTE = ("Research instrument, not a ruling. The score is the engine's estim
              "transmitted the report faithfully under the stated model. It is not a sahih/da'if grade.")
 
 
+WRONG_STATUS = ("B10 check, not canonical. The written name cannot be the name of the row it is linked to. chain and link "
+                "count from 0. Links that are not listed can be wrong too; likely_uid is a proposal.")
+
+
 def card_narrator(uid):
     """Narrator as shown on an evidence card: identity, posteriors, critics' words."""
     if not isinstance(uid, int):
@@ -272,6 +309,8 @@ def api_card(q):
     if ch:
         card["chapter_proposal"] = {"status": "R14 proposal, not canonical", "stored_chapter": ch["state"],
                                     "chapter": ch["chapter"], "place_inferred": ch["chapter"] is not None and not ch["sure"]}
+    if u.get("wrong_links"):
+        card["wrong_links"] = {"status": WRONG_STATUS, "links": u["wrong_links"]}
     cl = u.get("cluster")
     if cl and not cl.get("ambiguous"):
         card["corroboration"] = {"cluster": cl["cluster"], "cluster_score": cl.get("fused"),
@@ -310,6 +349,10 @@ def api_narrator(q):
         "SELECT u.book, u.num, u.pos, u.fused, u.bottleneck = ? AS is_bottleneck FROM unit_narrators un "
         "JOIN units u ON u.id = un.unit_id WHERE un.uid=? ORDER BY u.bottleneck = ? DESC, u.fused LIMIT 60",
         (uid, uid, uid))]
+    n["wrong_links"] = wrong_links_to(uid)
+    if n["wrong_links"]:
+        marked = {tuple(r) for r in con.execute("SELECT book, pos FROM wrong_links WHERE uid=?", (uid,))}
+        n["units"] = [x | {"is_wrong": (x["book"], x["pos"]) in marked} for x in n["units"]]
     n["bottleneck_count"] = con.execute("SELECT COUNT(*) FROM units WHERE bottleneck=?", (uid,)).fetchone()[0]
     return n
 

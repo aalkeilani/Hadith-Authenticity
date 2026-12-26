@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A9, B1–B6, C1, C2. R1–R17, C3, C4, B7–B10, D1–D4 done. Next: A10, D5.
+- Done: Track K (K1a–K10), A0–A10, B1–B6, C1, C2. R1–R17, C3, C4, B7–B10, D1–D4 done. Next: D5.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,8 +33,8 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (128 tests; about 3 minutes in one go, so
-  run `tests/test_explorer.py` and the other files side by side, after the export). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (145 tests; about 3 minutes in one go, or 45 seconds with one process per file and per class of
+  `tests/test_explorer.py`, 5 at a time, after the export; keep the three `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -43,15 +43,15 @@ source of truth. This file holds what they do not say.
   `python3 explorer/export_static.py`, then update it with the
   claude-artifacts tools (`guide` topic pages, `list_files`, `get_artifact`
   for the base version, `publish_files` with only the changed files). Data
-  total is 64.53 MB; the limit is 64 MiB (67.11 MB), so about 2.47 MB is left (`app.js` and the other page files included, R17). A
+  total is 65.63 MB; the limit is 64 MiB (67.11 MB), so about 1.36 MB is left (`app.js` and the other page files included, A10). A
   corrected-text panel for another book must be packed (explorer/recut_panel.py `pack_book`): `PACKED` where the stored text is the
   proposal's old text (R12), `NUMBERED` where it is only the matn (R17).
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, B9, R12, R15, R16 and R17 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16, R17 and A10 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `style.css` (R16), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `style.css` (R16, A10), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Commit messages carry no model name.
@@ -60,7 +60,10 @@ source of truth. This file holds what they do not say.
 
 - All ten `recut_<book>.json` files point into `texts_<book>.json` by word, and `chapters.json` by character (R12, R15, R16, R17). Publish each pair from the same export. Ahmad's proposal keeps «ؤ» and «ئ», the others do not (`FORM`). The word
   folding exists twice, in `recut_panel.py` and `explorer/web/app.js`; a test compares them and needs Node.
-- Unattended runs cannot start a preview server (R12). The panel code can be run with Node on the exported data instead.
+- Unattended runs could not start a preview server in R12. In A10 they could: start `explorer/serve.py --port N` and `python -m http.server` on
+  `explorer/web` as background commands, then open both in the built-in browser. The panel code can also be run with Node on the exported data.
+- `wrong_links.json` counts cards through the chains in `units_<book>.json` (A10): publish them from the same export.
+- B10's `likely` row can be a client, descendant or namesake of the man. `opens_with` in `explorer/wrong_panel.py` holds those back (A10).
 - A2 classifier: the dev sample has no unit of the classes the verdict listed. Compare all four books before and after any
   change (`tools/a2/run_a2.py`) and read the changed units (D2). Ibn Hibban's stored bodies often stop early or continue
   with another hadith: take `body_new` from docs/proposals/ibn_hibban/ (R11) by `canonical_pos`.

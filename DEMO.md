@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B10 wrong narrator links in all eleven books (2026-12-26), `automation/demos/2026-12-26-1143-B10.md`. Each automated run adds a note under
+**Latest demo:** A10 wrong narrator links marked on the hadith page (2026-12-26), `automation/demos/2026-12-26-1437-A10.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -106,6 +106,8 @@ To check that everything works, run `./run_demo.sh --check`.
    candidate chain (right). The candidate is a proposal, not canonical. The
    small line under each name is how the text spells it, and the chain-check
    flag lists the names the canonical chain misses. Then open Bukhari 2.
+   *Wrong person:* in Bukhari 2 the text says Mālik, but the stored chain links to Yaḥyā b. Saʿīd. The mark under
+   that card says so and offers the likely man. A link without a mark can be wrong too.
    *Links:* open «Links» under a chain to see each hop's engine parameters. A
    highlighted row has no teacher–student edge in the graph, so the engine
    falls back to an era-gate estimate (Bukhari 2: ʿUrwa ← ʿĀʾisha).
@@ -144,6 +146,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A10 (2026-12-26):** a hadith page now marks the links that go to the wrong person. The card shows the name in the text and, where one
+  other narrator fits, a link to him as «Likely». The page says whether the stored score uses those links. Try Bukhari 2 (`#/hadith/bukhari/@1`)
+  and narrator `#/narrator/212`. Scores are unchanged. The hosted copy does not have this yet.
 - **B10 (2026-12-26):** nothing new to see yet. One narrator link in five, in all eleven books, goes to a man who cannot be the one the text
   names, and 59% of the scored hadiths have at least one. A note on the hadith page is the next task. The report is
   `docs/proposals/wrong_bindings.md`.

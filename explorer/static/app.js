@@ -55,16 +55,53 @@ function scoreBar(u) {
     <div class="lbl" style="left:${100 * f}%">${pct(f)}</div></div>`;
 }
 
-function chainHtml(chain, bottleneck, raw) {
+// A10: links that go to the wrong man (B10 audit, not canonical). Same code in both builds.
+// Does link i of a chain enter the stored score? (`used_part` in tools/audits/companion_effect.py)
+function inScore(chain, i) {
+  const from = chain.lastIndexOf(null) + 1, used = chain.slice(from);
+  return i >= from && chain.length > 1 && chain.slice(0, from).every((x) => x == null) && used.length / chain.length >= 0.5 && used.some((x) => x !== used[0]);
+}
+const wrongAt = (ws, chain, link) => (ws || []).find((w) => w.chain === chain && w.link === link);
+function wrongCard(card, w, href) {
+  if (!w) return card;
+  const likely = w.likely_uid == null ? "" : `<div title="The only row that fits the name, or the only one that is a known teacher or student of his neighbours in the chain. A proposal, not confirmed."><span>Likely:</span> <a class="ar" dir="rtl" href="${href(w.likely_uid)}">${esc(w.likely_name)}</a></div>`;
+  return `<div class="wrongcol">${card}<div class="wrongnote"><span class="badge bad">wrong person</span> <span>The text says</span> <b class="ar" dir="rtl">«${esc(w.written)}»</b><span>; this row is someone else.</span>${likely}</div></div>`;
+}
+function wrongInScore(ws, chains, fused) {
+  return fused == null ? 0 : (ws || []).filter((w) => inScore(chains[w.chain], w.link)).length;
+}
+function wrongScoreNote(ws, chains, fused) {
+  const n = wrongInScore(ws, chains, fused);
+  return n ? `<li><span>Links in this score that go to the wrong person:</span> <b>${n}</b> <span class="muted">(marked in the isnad below)</span></li>` : "";
+}
+function wrongLine(ws, chains, fused, candidate) {
+  const total = chains.flat().filter((x) => x != null).length;
+  if (!ws || !total) return "";
+  const cand = candidate ? " <span>The candidate chain was not checked.</span>" : "";
+  if (!ws.length) return `<p class="muted"><span>No link here is marked as wrong. A link can still be wrong: the check only finds names that cannot belong to the linked narrator.</span>${cand}</p>`;
+  const score = fused == null ? "This hadith has no stored score." : wrongInScore(ws, chains, fused) ? "The stored score still uses the wrong rows." : "The stored score does not use the marked links.";
+  return `<p><span class="badge bad">wrong person</span> <b>${ws.length} of ${total} links in the stored chains go to a person whose name does not fit the text.</b> <span>${score}</span>
+    <span class="muted">Links without a mark can be wrong too: the check only finds names that cannot belong to the linked narrator.</span>${cand}</p>`;
+}
+function wrongSummary(w, units) {
+  if (!w) return "";
+  return `<p><span class="badge bad">wrong person</span> <b>In ${w.units.toLocaleString("en")} of the ${units.toLocaleString("en")} hadiths linked to this row, at least one link to it is written with someone else's name.</b>
+    <span>Written there most often:</span> ${w.names.map(([name, n]) => `<span class="ar wrongname" dir="rtl">«${esc(name)}»</span> <span class="muted">(${n.toLocaleString("en")})</span>`).join(" · ")}.
+    <span class="muted">Where such a link enters a score, the stored score still uses this row. More of its links can be wrong: the check only finds names that cannot belong to the linked narrator.</span></p>`;
+}
+// end A10
+
+function chainHtml(chain, bottleneck, raw, wrong) {
   const rawLine = (i) => (raw ? `<div class="raw ar" dir="rtl" title="name as read in the text">${esc(raw[i] || "—")}</div>` : "");
   const parts = chain.map((n, i) => {
     if (!n) return `<div class="node unbound"><div class="nm">?</div>${rawLine(i)}<div class="meta">unbound link — name not resolved to a narrator</div></div>`;
     const bn = n.uid === bottleneck;
-    return `<div class="node ${bn ? "bn" : ""}" onclick="location.hash='#/narrator/${n.uid}'">
+    const card = `<div class="node ${bn ? "bn" : ""}" onclick="location.hash='#/narrator/${n.uid}'">
       <div class="nm ar" dir="rtl">${esc(n.name)}</div>${rawLine(i)}
       <div class="meta">${bn ? "<b style='color:var(--low)' title=\"Lowest cumulative reliability in the chain. This is the collector's shaykh by construction (audit B4), not a judgement on the narrator.\">chain low point</b><br>" : ""}
         memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>
         ${n.death ? "d. " + esc(n.death) + " AH" : ""} ${narratorBadges(n)}</div></div>`;
+    return wrongCard(card, wrong && wrong(i), (x) => `#/narrator/${x}`);
   });
   return `<div class="chain">${parts.join('<span class="arrow">←</span>')}</div>`;
 }
@@ -140,7 +177,7 @@ function compareHtml(u) {
   const c = u.candidate, ck = c.chain_check || {};
   const nameOf = {};
   (c.chains || []).forEach((ch, i) => ch.forEach((x, j) => { if (x != null && !(x in nameOf)) nameOf[x] = (c.names[i] || [])[j]; }));
-  const canon = u.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((n) => (n ? rawName(nameOf[n.uid]) || "—" : "—")))}${hopTable((u.hops || [])[i], ch)}`).join("") || '<p class="muted">No chain bound.</p>';
+  const canon = u.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((n, j) => (n ? (wrongAt(u.wrong_links, i, j) || {}).written || rawName(nameOf[n.uid]) || "—" : "—")), (j) => wrongAt(u.wrong_links, i, j))}${hopTable((u.hops || [])[i], ch)}`).join("") || '<p class="muted">No chain bound.</p>';
   const cand = c.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, c.bottleneck, (c.names[i] || []).map(rawName))}${hopTable((c.hops || [])[i], ch)}`).join("") || '<p class="muted">No chain extracted.</p>';
   const flag = [];
   if ((ck.missing_canon || []).length) flag.push(`<li><span class="badge bad">chain check</span> The text names ${ck.missing_canon.length} narrator(s) that the canonical chain does not carry (missing, or bound to someone else): <span class="ar" dir="rtl">${ck.missing_canon.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
@@ -305,6 +342,7 @@ function cardMarkdown(c) {
   if (c.weakest_link) L.push(`- **Chain low point** (lowest cumulative reliability; the collector's shaykh by construction, not a judgement on him): ${c.weakest_link.name} (uid ${c.weakest_link.uid})`);
   if (c.corroboration) L.push(`- **Corroboration:** cluster ${c.corroboration.cluster}, cluster score ${p(c.corroboration.cluster_score)} vs best single book ${p(c.corroboration.best_single_book)}; ${c.corroboration.members.map((m) => `${m.book} ${m.printed_number}`).join(", ")}`);
   if (c.corroboration_proposal) { const k = c.corroboration_proposal; L.push(`- **Rebuilt corroboration (proposal, not canonical):** cluster score ${p(k.cluster_score)} vs best single book ${p(k.best_single_book)}; ${k.members.map((m) => `${m.book} ${m.printed_number}${m.chains_suspect ? " (chain in doubt)" : ""}`).join(", ")}`); }
+  if (c.wrong_links) L.push(`- **Links to the wrong person:** ${c.wrong_links.links.length} (marked below; other links can be wrong too). The stored chains and scores are unchanged.`);
   L.push(`- **Permalink:** ${c.permalink}`, "");
   const cp = c.chapter_proposal, badChapter = cp && (cp.stored_chapter === "page_order" || cp.stored_chapter === "heading_not_read");
   if (cp && CHAPTER_OTHER[cp.stored_chapter]) L.push(`> ${CHAPTER_OTHER[cp.stored_chapter]}`, "");
@@ -317,6 +355,8 @@ function cardMarkdown(c) {
       const tags = [companionInfo(n.companion_status)[0], n.synthesis_row ? "synthesis row" : "", n.memory[0] == null && !n.companion ? "unfitted" : ""].filter(Boolean).join(", ");
       L.push(`${j + 1}. **${n.name}** (uid ${n.uid}${n.death_ah ? `, d. ${n.death_ah} AH` : ""}${tags ? `; ${tags}` : ""})`);
       L.push(`   - memory ${f(n.memory[0])} ± ${f(n.memory[1])}, honesty ${f(n.honesty[0])} ± ${f(n.honesty[1])}, ${n.critic_observations} critic observation(s)`);
+      const wl = wrongAt((c.wrong_links || {}).links, i, j);
+      if (wl) L.push(`   - **Wrong person:** the text says «${wl.written}»; this row is someone else.${wl.likely_uid != null ? ` Likely: ${wl.likely_name} (uid ${wl.likely_uid}; a proposal).` : ""}`);
       if (companionInfo(n.companion_status)[2]) L.push(`   - ${companionInfo(n.companion_status)[2]}`);
       (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}`));
       if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
@@ -396,7 +436,7 @@ async function viewHadith(book, n) {
   let body;
   if (u.error) body = `<p class="muted">${esc(u.error)} — numbering follows the printed edition; some numbers are absent.</p>`;
   else {
-    const chains = u.chains_resolved.map((c, i) => `<div class="muted">Chain ${i + 1}${u.chains_resolved.length > 1 ? "" : ""} (collector's shaykh → Companion)</div>${chainHtml(c, u.bottleneck)}${hopTable((u.hops || [])[i], c)}`).join("");
+    const chains = u.chains_resolved.map((c, i) => `<div class="muted">Chain ${i + 1}${u.chains_resolved.length > 1 ? "" : ""} (collector's shaykh → Companion)</div>${chainHtml(c, u.bottleneck, null, (j) => wrongAt(u.wrong_links, i, j))}${hopTable((u.hops || [])[i], c)}`).join("");
     const bn = u.bottleneck_narrator;
     const dup = u.matches && u.matches.length > 1 ? `<div class="card" style="margin:.8rem 0"><b>${u.matches.length} units carry the printed number ${esc(u.num)}</b> in this edition (numbering restarts per chapter). Showing position ${u.pos + 1}. Others:
       ${u.matches.map((m) => `<a href="#/hadith/${book}/@${m.pos}">#${m.pos + 1}</a>`).join(" · ")}</div>` : "";
@@ -409,13 +449,14 @@ async function viewHadith(book, n) {
         ${u.score_core != null ? `<li>Tahdhib-core score (only well-evidenced narrators): ${pct(u.score_core)}${u.post_horizon_hops ? `, after trimming ${u.post_horizon_hops} post-horizon hop(s)` : ""}.</li>` : ""}
         ${bn ? `<li>Chain low point: <a href="#/narrator/${bn.uid}"><span class="ar">${esc(bn.name)}</span></a> <span class="muted">(lowest cumulative reliability; the collector's shaykh by construction, not a judgement on him)</span></li>` : ""}
         ${recutScoreNote(u.recut)}
+        ${wrongScoreNote(u.wrong_links, u.chains, u.fused)}
         ${u.balagha ? "<li>Balagha (no connected chain stated).</li>" : ""}
       </ul></div>
       <div><h3>Text ${chapterTitle(u.section, u.chapter)}</h3>
       <div class="text ar" dir="rtl">${esc(u.body || "(text not available for this unit)")}</div>${textNote(u.text_note)}${chapterHtml(u.chapter, u.section)}</div></div>
       ${recutHtml(u.recut, book, (u.chapter || {}).state)}
       ${corroHtml(u.cluster, u.proposed_cluster, (b, p) => `#/hadith/${b}/@${p}`)}
-      <h3>Isnad</h3>${u.candidate ? compareHtml(u) : (chains || '<p class="muted">No chain bound.</p>')}`;
+      <h3>Isnad</h3>${wrongLine(u.wrong_links, u.chains, u.fused, u.candidate)}${u.candidate ? compareHtml(u) : (chains || '<p class="muted">No chain bound.</p>')}`;
   }
   $app.innerHTML = `<h2>Look up a hadith</h2>${form}${body}`;
   const go = (d) => {
@@ -454,7 +495,7 @@ async function viewNarrator(uid) {
   const people = (xs) => xs.length ? xs.map((p) => `<a class="ar" href="#/narrator/${p.uid}">${esc(p.name)}</a>`).join(" · ") : '<span class="muted">none in graph</span>';
   $app.innerHTML = `<h2 class="ar" dir="rtl">${esc(n.name)}</h2>
     <div class="muted ar" dir="rtl">${esc(n.header)}</div>
-    <div>${narratorBadges(n)}</div>${companionLine(n.companion_status)}
+    <div>${narratorBadges(n)}</div>${companionLine(n.companion_status)}${wrongSummary(n.wrong_links, n.n_units)}
     <div class="grid" style="margin-top:1rem">
       <div class="card"><div class="muted">Memory (ḍabṭ) posterior</div><div>${latentBar(n.mem_mean, n.mem_sd)}</div></div>
       <div class="card"><div class="muted">Honesty (ʿadāla) posterior</div><div>${latentBar(n.hon_mean, n.hon_sd)}</div></div>
@@ -472,7 +513,7 @@ async function viewNarrator(uid) {
     <div class="two"><div><h3>Teachers (${n.teachers.length})</h3><div dir="rtl">${people(n.teachers)}</div></div>
     <div><h3>Students (${n.students.length})</h3><div dir="rtl">${people(n.students)}</div></div></div>
     <h3>Hadiths whose chains include this narrator</h3>
-    <table><tr><th>Book</th><th>No.</th><th>Score</th><th></th></tr>${n.units.map((u) => `<tr><td>${esc(u.book)}</td><td><a href="#/hadith/${u.book}/@${u.pos}">${esc(u.num)}</a></td><td>${pct(u.fused)}</td><td>${u.is_bottleneck ? '<span class="badge bad">chain low point</span>' : ""}</td></tr>`).join("")}</table>`;
+    <table><tr><th>Book</th><th>No.</th><th>Score</th><th></th></tr>${n.units.map((u) => `<tr><td>${esc(u.book)}</td><td><a href="#/hadith/${u.book}/@${u.pos}">${esc(u.num)}</a></td><td>${pct(u.fused)}</td><td>${u.is_bottleneck ? '<span class="badge bad">chain low point</span>' : ""}${u.is_wrong ? ' <span class="badge bad">wrong person</span>' : ""}</td></tr>`).join("")}</table>`;
 }
 
 async function viewBottlenecks(book) {
@@ -518,6 +559,7 @@ function viewAbout() {
   <li><b>Memory / honesty</b> — the two latent traits fitted from the critics' words (graded-response model). Values are on the model's latent scale; ± is the posterior standard deviation.</li>
   <li><b>Synthesis row</b> — a narrator reconstructed from Taqrib cross-references rather than a full Tahdhib biography; evidence is thinner.</li>
   <li><b>Companion</b> — the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 412 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.</li>
+  <li><b>Wrong person</b> — a mark on a link whose written name cannot be the name of the narrator it goes to (audit B10: about one link in five). Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.</li>
   <li><b>Taqrib grade</b> — shown for comparison only. It was held out and never used to fit the model, so it serves as an independent check.</li>
   <li><b>No ṣaḥīḥ/ḍaʿīf labels</b> — by design (round 112). Scores are evidence-weighted estimates, not rulings.</li></ul></div>`;
 }
@@ -643,6 +685,15 @@ const AR_UI = {
   "The engine misses where some hadiths and chapter headings begin, so their text was added to the hadith before them.": "لا يتعرّف المحرّك على بداية بعض الأحاديث وعناوين الأبواب، فأُلحق نصها بالحديث الذي قبلها.",
   "The corrected text is a proposal for Pax to adopt or reject; it is not canonical, and the score on this page does not use it.": "النص المصحَّح اقتراح لم يُعتمد بعد، والدرجة في هذه الصفحة لا تستعمله.",
   "known defect": "خلل معروف",
+  "wrong person": "راوٍ آخر", "The text says": "في النص", "; this row is someone else.": "، وهذه الترجمة لغيره.", "Likely:": "المرجَّح:",
+  "Links in this score that go to the wrong person:": "روابط في هذه الدرجة تشير إلى راوٍ آخر:", "(marked in the isnad below)": "(معلَّمة في الإسناد أدناه)",
+  "The candidate chain was not checked.": "لم يُفحص السند المقترح.",
+  "No link here is marked as wrong. A link can still be wrong: the check only finds names that cannot belong to the linked narrator.": "لم يُعلَّم هنا رابط خاطئ. وقد يكون فيها خطأ، لأن الفحص لا يكشف إلا الاسم الذي لا يمكن أن يكون اسم الراوي المربوط به.",
+  "This hadith has no stored score.": "ليس لهذا الحديث درجة مخزّنة.", "The stored score still uses the wrong rows.": "ما زالت الدرجة المخزّنة مبنية على التراجم الخاطئة.",
+  "The stored score does not use the marked links.": "لا تستعمل الدرجة المخزّنة الروابط المعلَّمة.",
+  "Links without a mark can be wrong too: the check only finds names that cannot belong to the linked narrator.": "وقد تكون روابط بلا علامة خاطئة أيضًا، لأن الفحص لا يكشف إلا الاسم الذي لا يمكن أن يكون اسم الراوي المربوط به.",
+  "Written there most often:": "وأكثر ما كُتب فيها:",
+  "Where such a link enters a score, the stored score still uses this row. More of its links can be wrong: the check only finds names that cannot belong to the linked narrator.": "وإذا دخل رابط من هذه في درجة، فالدرجة المخزّنة ما زالت تستعمل هذه الترجمة. وقد تكون روابط أخرى لها خاطئة، لأن الفحص لا يكشف إلا الاسم الذي لا يمكن أن يكون اسم الراوي المربوط به.",
   "Groups with Sahih Muslim are unreliable: most were matched on the text of another hadith with the same printed number.": "المجموعات التي فيها صحيح مسلم غير موثوقة: أكثرها طوبق على نص حديث آخر له الرقم المطبوع نفسه.",
   "text replaced": "نص مُستبدَل",
   "The project's text file holds another hadith with the same printed number here. This is the unit's own text, matched by position.": "في ملف نصوص المشروع هنا حديث آخر له الرقم المطبوع نفسه. وهذا نص الحديث نفسه، حُدِّد بموضعه.",
@@ -666,6 +717,8 @@ const AR_UI = {
 };
 const AR_RX = [
   [/^(\d+) word\(s\)$/, "$1 كلمة"],
+  [/^(\d+) of (\d+) links in the stored chains go to a person whose name does not fit the text\.$/, "$1 من $2 من روابط الأسانيد المخزّنة تشير إلى راوٍ لا يوافق اسمه ما في النص."],
+  [/^In ([\d,]+) of the ([\d,]+) hadiths linked to this row, at least one link to it is written with someone else's name\.$/, "في $1 من $2 من الأحاديث المربوطة بهذه الترجمة، رابط واحد على الأقل إليها مكتوب باسم راوٍ آخر."],
   [/^Chain score: (.+)$/, "درجة السند: $1"],
   [/^\(higher than ([\d.]+)% of this book\)$/, "(أعلى من $1٪ من هذا الكتاب)"],
   [/^(\d+) chain\(s\) found, (\d+) used in the fusion\.?$/, "وُجد $1 طريق، واستُعمل $2 في الدمج."],

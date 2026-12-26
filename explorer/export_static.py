@@ -17,6 +17,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import chapter_panel  # noqa: E402
 import recut_panel  # noqa: E402
+import wrong_panel  # noqa: E402
 from build_index import DEFAULT_DB, build  # noqa: E402
 
 OUT = HERE / "web" / "data"
@@ -121,6 +122,16 @@ def main():
                     "SELECT section, body FROM units WHERE book=? ORDER BY pos", (book,)).fetchall())
         if chapters:
             sizes["chapters.json"] = dump("chapters.json", chapters)
+    except sqlite3.OperationalError:
+        pass
+
+    # wrong_links.json (A10): the links that go to the wrong man, see wrong_panel.pack
+    (OUT / "wrong_links.json").unlink(missing_ok=True)     # never the marks of an earlier export
+    try:
+        rows = con.execute("SELECT book, pos, chain, link, written, likely FROM wrong_links ORDER BY book, pos, chain, link").fetchall()
+        if rows:
+            stored = {(b, p): json.loads(c) for b, p, c in con.execute("SELECT book, pos, chains FROM units")}
+            sizes["wrong_links.json"] = dump("wrong_links.json", wrong_panel.pack(rows, stored))
     except sqlite3.OperationalError:
         pass
 

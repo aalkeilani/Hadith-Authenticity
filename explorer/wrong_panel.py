@@ -1,0 +1,91 @@
+"""A10: links that go to the wrong man (B10 audit, NOT canonical), for display.
+
+Reads docs/proposals/wrong_bindings_units.jsonl: for each hadith the links whose
+written name cannot be the name of the row they go to, and the row that is likely
+meant where only one fits. That row is shown only if its own entry opens with the
+written name (`opens_with`): some proposals of B10 are the client, a descendant or a
+namesake of the man, as Nufay', client of Umm Salama, for Umm Salama. The stored
+chains and scores stay as they are; the Explorer only marks these links. A link that
+is not listed can be wrong too. A line that does not fit the stored chains is left
+out and counted. Stdlib only.
+"""
+from __future__ import annotations
+
+import json
+import re
+from collections import Counter
+from itertools import groupby
+from pathlib import Path
+
+FILE = Path(__file__).resolve().parent.parent / "docs" / "proposals" / "wrong_bindings_units.jsonl"
+
+
+MARKS = re.compile("[\u064B-\u0670\u06D6-\u06ED\u0640]")
+FOLD = str.maketrans({"إ": "ا", "أ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ة": "ه", "ؤ": "و", "ئ": "ي"})
+SPEECH = {"قال", "قالت", "يقول", "تقول", "ان", "انه", "انها", "رضي", "يعني", "هو", "وهو", "عن", "في", "كان"}
+ONE = {"ابي": "ابو", "ابا": "ابو", "ابن": "بن", "ابنه": "بنت"}
+
+
+def words(text: str) -> list:
+    """The words of a name, spelling folded and without the article («الليث» and «ليث» are one name)."""
+    plain = re.sub("[^ء-ي ]", " ", MARKS.sub("", text).translate(FOLD))
+    return [w[2:] if w.startswith("ال") and len(w) > 4 else ONE.get(w, w) for w in plain.split()]
+
+
+def opens_with(header: str, written: str) -> bool:
+    """Is the written name the row's own: does the entry open with it, father included, and hold its other words?"""
+    start = header.split(":", 1)[1] if ":" in header[:40] else header
+    entry, name = words(start), []
+    for w in words(re.split("[-:«\"(﵀-﵏ﷺ]", written)[0]):
+        if w in SPEECH or w == "علي" and name and name[-1] != "بن":      # «على المنبر», but not «الحسين بن علي»
+            break
+        name.append(w)
+    n = 2 if name[:1] and name[0] in ("عبد", "ابو", "ام") else 1
+    if len(name) > n and name[n] in ("بن", "بنت"):
+        n += 3 if name[n + 1:n + 2] and name[n + 1] in ("عبد", "ابو", "ام") else 2
+    return len(name) >= n and entry[:n] == name[:n] and set(name) <= set(entry)
+
+
+def add(con, path: Path = FILE) -> dict:
+    """Fill the table wrong_links; -> counts for the index's meta table."""
+    if not path.exists():
+        return {"wrong_links": 0}
+    chains = {(b, p): json.loads(c) for b, p, c in con.execute("SELECT book, pos, chains FROM units")}
+    narrators = dict(con.execute("SELECT uid, header FROM narrators"))
+    kept, left_out, hidden = [], 0, 0
+    with path.open(encoding="utf-8") as fh:
+        for r in map(json.loads, fh):
+            stored = chains.get((r["book"], r["pos"]), [])
+            for c, i, written, likely in r["wrong"]:
+                uid = stored[c][i] if c < len(stored) and i < len(stored[c]) else None
+                if uid is None or likely == uid or (likely is not None and likely not in narrators):
+                    left_out += 1
+                    continue
+                if likely is not None and not opens_with(narrators[likely] or "", written):
+                    likely, hidden = None, hidden + 1
+                kept.append((r["book"], r["pos"], c, i, uid, written, likely))
+    con.executemany("INSERT INTO wrong_links VALUES (?,?,?,?,?,?,?)", kept)
+    return {"wrong_links": len(kept), "wrong_links_units": len({k[:2] for k in kept}), "wrong_links_left_out": left_out,
+            "wrong_links_likely": sum(k[6] is not None for k in kept), "wrong_links_likely_hidden": hidden}
+
+
+def pack(rows, chains: dict) -> dict:
+    """The table for the browser build. rows: (book, pos, chain, link, written, likely) in book and position
+    order; chains: {(book, pos): stored chains}.
+
+    -> {"t": [name or [name, likely row], ...], the most frequent first,
+        "b": {book: [[positions since the hadith before, card, place in t, card, place in t, ...], ...]}}
+    A card is counted through all chains of the hadith. `unpackWrong` in explorer/web/app.js reads this.
+    """
+    rows = list(rows)
+    table = [k for k, _ in Counter((r[4], r[5]) for r in rows).most_common()]
+    place = {k: n for n, k in enumerate(table)}
+    books: dict = {}
+    before: dict = {}
+    for (book, pos), links in groupby(rows, key=lambda r: r[:2]):
+        line = [pos - before.get(book, 0)]
+        before[book] = pos
+        for _, _, c, i, written, likely in links:
+            line += [sum(map(len, chains[book, pos][:c])) + i, place[written, likely]]
+        books.setdefault(book, []).append(line)
+    return {"t": [w if u is None else [w, u] for w, u in table], "b": books}

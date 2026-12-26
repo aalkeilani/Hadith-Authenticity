@@ -1,0 +1,184 @@
+"""A10: the marks on links that go to the wrong man (explorer/wrong_panel.py and both builds)."""
+import json
+import re
+import shutil
+import sqlite3
+import subprocess
+import sys
+import tempfile
+import unittest
+import unittest.mock
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path[:0] = [str(ROOT / "explorer"), str(ROOT / "tools" / "audits")]
+import build_index  # noqa: E402
+import wrong_panel as P  # noqa: E402
+
+JS = {b: (ROOT / "explorer" / b / "app.js").read_text(encoding="utf-8") for b in ("static", "web")}
+REPORT = json.loads((ROOT / "docs/proposals/wrong_bindings.json").read_text(encoding="utf-8"))["total"]
+
+
+def index(units, narrators):
+    con = sqlite3.connect(":memory:")
+    con.executescript(build_index.SCHEMA)
+    con.executemany("INSERT INTO units (book, pos, chains, fused) VALUES (?,?,?,?)", units)
+    con.executemany("INSERT INTO narrators (uid, header) VALUES (?,?)", narrators)
+    return con
+
+
+def shared(build):
+    js = JS[build]
+    return js[js.index("// A10: links that go to the wrong man"):js.index("// end A10\n")]
+
+
+def run_node(code, data):
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / "t.js").write_text(code, encoding="utf-8")
+        (Path(d) / "d.json").write_text(json.dumps(data), encoding="utf-8")
+        return json.loads(subprocess.run(["node", str(Path(d) / "t.js"), str(Path(d) / "d.json")],
+                                         capture_output=True, text=True, encoding="utf-8", check=True).stdout)
+
+
+class TestRealFile(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        units = []
+        for name in ("six_books_fused_v61.json", "item6_books_fused.json", "musnad_ahmad_scored_v4.json"):
+            for book, us in json.loads((build_index.CANON / name).read_text(encoding="utf-8"))["units"].items():
+                units += [(book, i, json.dumps(u.get("bound_chains") or []), u.get("fused")) for i, u in enumerate(us)]
+        with (build_index.CANON / "tahdhib_merged_v49ks.jsonl").open(encoding="utf-8") as fh:
+            headers = [json.loads(line)["header"] for line in fh if line.strip()]
+        cls.con = index(units, enumerate(headers))
+        cls.stats = P.add(cls.con)
+        cls.rows = cls.con.execute("SELECT book, pos, chain, link, written, likely FROM wrong_links "
+                                   "ORDER BY book, pos, chain, link").fetchall()
+        cls.chains = {(b, p): json.loads(c) for b, p, c, _ in units}
+        cls.fused = {(b, p): f for b, p, _, f in units}
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.con.close()
+
+    def test_every_link_fits_the_stored_chains(self):
+        with P.FILE.open(encoding="utf-8") as fh:
+            lines = [json.loads(line) for line in fh]
+        self.assertEqual({k: self.stats[k] for k in ("wrong_links", "wrong_links_units", "wrong_links_left_out")},
+                         {"wrong_links": sum(len(r["wrong"]) for r in lines), "wrong_links_units": len(lines), "wrong_links_left_out": 0})
+        self.assertEqual(self.stats["wrong_links_likely"] + self.stats["wrong_links_likely_hidden"],
+                         sum(w[3] is not None for r in lines for w in r["wrong"]))
+        self.assertEqual(self.stats["wrong_links"], 65228)
+
+    @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_browser_gives_every_link_back(self):
+        js = JS["web"]
+        code = js[js.index("function unpackWrong("):js.index("async function wrongLinks(")] + """
+const { file, chains, want } = JSON.parse(require("fs").readFileSync(process.argv[2], "utf8"));
+const got = [];
+for (const b of Object.keys(file.b)) for (const [p, ws] of unpackWrong(file, b, (x) => chains[b + ":" + x]))
+  for (const w of ws) got.push([b, p, w.chain, w.link, w.written, w.likely_uid, w.uid]);
+console.log(JSON.stringify([got.length, got.filter((g, i) => JSON.stringify(g) !== JSON.stringify(want[i])).length]));"""
+        file = P.pack(self.rows, self.chains)
+        want = [[*r, self.chains[r[0], r[1]][r[2]][r[3]]] for r in self.rows]
+        chains = {f"{b}:{p}": self.chains[b, p] for b, p, *_ in self.rows}
+        self.assertEqual(run_node(code, {"file": file, "chains": chains, "want": want}), [len(want), 0])
+
+    @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_which_links_enter_the_score(self):
+        # the page's own rule gives the number of scores in the report
+        units: dict = {}
+        for b, p, c, i, *_ in self.rows:
+            units.setdefault((b, p), []).append({"chain": c, "link": i})
+        code = shared("web") + """
+const units = JSON.parse(require("fs").readFileSync(process.argv[2], "utf8"));
+console.log(JSON.stringify(units.filter(([ws, chains, fused]) => wrongInScore(ws, chains, fused)).length));"""
+        got = run_node(code, [[ws, self.chains[k], self.fused[k]] for k, ws in units.items()])
+        self.assertEqual(got, REPORT["scored units with a wrong link"])
+
+
+class TestPanel(unittest.TestCase):
+    def test_a_link_that_does_not_fit_is_refused(self):
+        con = index([("b", 0, "[[1, null, 2], [3]]", 0.5)], [(n, "٣ - ع: زيد بن ثابت") for n in range(5)])
+        wrong = [[0, 0, "زيد", 4], [0, 1, "زيد", None], [0, 3, "زيد", None], [2, 0, "زيد", None],
+                 [1, 0, "زيد", 3], [1, 0, "زيد", 9]]
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "w.jsonl"
+            f.write_text("\n".join(map(json.dumps, [{"book": "b", "pos": 0, "wrong": wrong},
+                                                    {"book": "b", "pos": 7, "wrong": [[0, 0, "زيد", None]]}])), encoding="utf-8")
+            self.assertEqual(P.add(con, f), {"wrong_links": 1, "wrong_links_units": 1, "wrong_links_left_out": 6,
+                                             "wrong_links_likely": 1, "wrong_links_likely_hidden": 0})
+        self.assertEqual(con.execute("SELECT * FROM wrong_links").fetchall(), [("b", 0, 0, 0, 1, "زيد", 4)])
+        con.close()
+
+    def test_a_likely_man_must_carry_the_name_himself(self):
+        for header, written in ((" ٥٧٢٨ - ع: مالك بن أنس بن مالك", "مالك"), ("٥٠١٦ - ع: ليث بن سعد بن عبد الرحمن", "الليث بن سعد"),
+                                ("ع: عبد الله بن عمر بن الخطاب", "عبد الله بن عمر قال: نهى"), ("أبو الدرداء الأنصاري", "ابي الدرداء"),
+                                ("الحسين بن علي بن الوليد", "حسين بن علي"), ("ع: علي بن أبي طالب", "علي بن ابي طالب")):
+            self.assertTrue(P.opens_with(header, written), written)
+        for header, written in (("نفيع ، مكاتب أم سلمة زوج النبي", "أم سلمة"), ("ع: عمر بن عبد العزيز، وأمه بنت عاصم بن عمر بن الخطاب", "عمر بن الخطاب ﵁ علي المنبر"),
+                                ("الحسين بن عبد الله بن عبيد الله القرشي", "الحسين بن عبد الله القطان"), ("ع: زيد", ""), ("", "زيد")):
+            self.assertFalse(P.opens_with(header, written), written)
+
+    def test_nothing_is_said_without_the_audit(self):
+        import serve
+        con = index([("b", 0, "[[1, 2]]", 0.5)], [(1, "x"), (2, "y")])
+        con.row_factory = sqlite3.Row
+        with unittest.mock.patch.object(serve, "db", lambda: con):
+            self.assertIsNone(serve.wrong_links_for("b", 0))           # an empty table: not checked
+            con.execute("INSERT INTO wrong_links VALUES ('b', 3, 0, 0, 1, 'z', NULL)")
+            self.assertEqual(serve.wrong_links_for("b", 0), [])        # checked, nothing marked
+        con.close()
+
+    @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_one_name_on_a_marked_card(self):
+        # Bukhari 54: the row of Yahya b. Sa'id is linked twice, first for Malik and then rightly
+        js = JS["static"]
+        code = shared("static").replace("function wrongCard", "function _unused") + js[js.index("const KIN_LABEL"):js.index("// A1: per-hop")] + """
+const esc = String, pct = String, hopTable = () => "", chainHtml = (ch, b, raw) => "<" + raw.join("|") + ">";
+const y = { uid: 7 }, u = { fused: 1, chains_resolved: [[y, y]], wrong_links: [{ chain: 0, link: 0, written: "Malik" }],
+  candidate: { chains: [[5, 7]], names: [["Malik", "Yahya"]], chains_resolved: [], chain_check: {} } };
+console.log(JSON.stringify(compareHtml(u).includes("<Malik|Yahya>")));"""
+        self.assertTrue(run_node(code, 0))
+
+    def test_same_panel_in_both_builds(self):
+        self.assertEqual(shared("static"), shared("web"))
+
+    @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_what_the_page_says(self):
+        code = "const esc = (s) => String(s);\n" + shared("static") + """
+const ws = [{ chain: 0, link: 1, written: "X", likely_uid: 7, likely_name: "N" }, { chain: 1, link: 0, written: "Y", likely_uid: null }];
+const chains = [[1, 2, 3], [4, null, 5]], href = (u) => "#" + u;
+console.log(JSON.stringify([wrongLine(ws, chains, 0.5, null), wrongLine(ws.slice(1), chains, 0.5, null), wrongLine(ws, chains, null, null),
+  wrongLine([], chains, 0.5, {}), wrongLine(null, chains, 0.5, null), wrongScoreNote(ws, chains, 0.5),
+  wrongCard("CARD", ws[0], href), wrongCard("CARD", ws[1], href), wrongCard("CARD", undefined, href)]));"""
+        line, unused, unscored, clean, old, note, card, no_likely, right = run_node(code, 0)
+        self.assertIn("2 of 5 links", line)
+        self.assertIn("still uses the wrong rows", line)
+        self.assertIn("does not use the marked links", unused)     # its chain has a gap, so it is not scored
+        self.assertIn("no stored score", unscored)
+        self.assertIn("A link can still be wrong", clean)
+        self.assertIn("candidate chain was not checked", clean)
+        self.assertEqual(old, "")                                  # an index without the table says nothing
+        self.assertIn("<b>1</b>", note)
+        self.assertIn('href="#7"', card)
+        self.assertIn("Likely:", card)
+        self.assertNotIn("Likely:", no_likely)
+        self.assertEqual(right, "CARD")
+
+    @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_every_sentence_has_an_arabic_form(self):
+        js = JS["static"]
+        code = js[js.index("const AR_UI = {"):js.index("let UI_LANG")] + js[js.index("function trText("):js.index("function translateDom(")] + """
+const texts = JSON.parse(require("fs").readFileSync(process.argv[2], "utf8"));
+console.log(JSON.stringify(texts.filter((t) => trText(t) == null)));"""
+        body = shared("static")
+        texts = re.findall(r"<span(?: class=\"[^\"]*\")?>([^<$]*[A-Za-z][^<$]*)</span>", re.sub(r' title="[^"]*"', "", body))
+        texts += re.findall(r'[^=]"([A-Z][^"]*\.)"', body)
+        texts += ["2 of 5 links in the stored chains go to a person whose name does not fit the text.",
+                  "In 4,230 of the 5,012 hadiths linked to this row, at least one link to it is written with someone else's name."]
+        self.assertGreater(len(texts), 12)
+        self.assertEqual(run_node(code, texts), [])
+
+
+if __name__ == "__main__":
+    unittest.main()
