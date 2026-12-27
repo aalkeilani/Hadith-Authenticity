@@ -80,7 +80,81 @@ from his father goes to Ibn Sawwār 527, not to Ibn Abī al-Shaʿthāʾ 529.
 | six-book units scored | 26,221 | 26,364 |
 
 The gates barely move although some 1,150 chains changed a central narrator. They cannot see this kind of error (Q3).
-Not run yet: Musnad, Item 6, A2, clusters, Items D and G.
+The other books and layers were run once, on the final binder (C and A); see below.
+
+## Rule A as built (`engine/header_names1.py`, `engine/fusion_v49e17.py`)
+
+`header_names1.py` reads the end of a cut name from the entry text and keeps only the words with the article (nisba,
+laqab) and the man's kunya. It stops at kin, masters, offices and prose. 262 rows gain words
+(`header_names_v1.jsonl`). The binder adds them to the full-header match, never to the core. No narrator row is edited.
+
+| version | what counts | hops changed on top of C | sample of 30, read by Claude |
+|---|---|---|---|
+| A2 | every word of the name, ancestors dropped where «بن» marks them; 345 rows | 460 | about 26 right (seed 12904) |
+| A3 | nisba, laqab and kunya only | 550 | not scored: 113 hops of Abū al-Walīd al-Ṭayālisī 6024 went to other men |
+| **A4, built** | as A3, added after the alias map is built | **409** | **29 right, 1 wrong before and after (seed 12908)** |
+
+The A4 sample leaves out the 78 hops that go to al-Ḥumaydī 2863 and is drawn from the other 331. Its file is
+`round-134/sample_e17_ruleA30.txt`. The rule was revised after reading earlier samples from the same six books, so this is
+not an independent test.
+
+- **Wins:** al-Ḥumaydī 2863 gains 78 hops, Bukhārī 1 included; after him «سفيان» moves from al-Thawrī to Ibn ʿUyayna (45).
+  Abū Idrīs al-Khawlānī 2689 gains 53. Al-Nufaylī 3081, Abū Isḥāq al-Fazārī 249, Abū Qilāba 2871, Ḥanash 1447 and
+  Abū al-Ṭufayl 2686 are bound to their own rows. 149 unbound hops bind; 2 bound hops become unbound.
+- **Why A3 failed:** the restored «الطيالسي» of 3094 gave the pointer row 7297 «أبو الوليد الطيالسي» two possible owners,
+  so 6024 lost his alias. The aliases are now decided on the headers as they stand.
+- **Still wrong:** 10 hops of «أبو الطفيل» go to al-Barāʾ b. ʿĀzib 652 (they went to 2399 before, also wrong). Six hops of
+  Abū al-Dardāʾ move from one pointer row, 6779, to another, 8008; neither is his main row.
+
+## Rule B is rejected
+
+Tried on top of C and A2: no subset bonus for the bare-core rows 2573, 6985–6989, 8084 and 8219. 453 hops change. In 30
+random changes (seed 12905) about 16 are right and 14 wrong. Most of the 14 were wrong before, but two are real losses: Abū
+Hurayra 7302 → 7303 and Ibn ʿUmar 3482 → 5832. The magnets win because the right row does not match the mention (Ḥarmala
+b. Yaḥyā, Aḥmad b. ʿAbd Allāh b. Yūnus). Those rows are the next thing to repair, not the bonus.
+
+## Full build with rules C and A (g6, rank10, ent23 unchanged)
+
+| gate | e16 | e17 C | e17 C + A |
+|---|---|---|---|
+| Dāraquṭnī, of 92 (floor 74) | 79 / 78 / 79 | 79 / 78 / 79 | 79 / 78 / 79 |
+| ʿIlal Mode A, frozen Top-1; Top-2; category | 37; 71; 49 of 102 | 39; 72; 52 of 105 | 38; 73; 52 of 106 |
+| ʿIlal Mode B | 51/88 | 51/88 | 51/88 |
+| ʿIlal cases fully bound, of 269 | 168 | 173 | 174 |
+| binder golden | 48/50 | 48/50 | 48/50 (23 and 47 fail in all three) |
+| Tirmidhī blind ρ fused; AUC | 0.285; 0.703 (n = 2,210) | 0.283; 0.704 (n = 2,226) | 0.285; 0.706 (n = 2,229) |
+| A2 dev set, exact of 60; decided and right | not rerun | — | 50; 46 of 47 |
+
+| corpus | units scored, e16 → e17 | scored before, not now |
+|---|---|---|
+| Six Books | 26,221 → 26,425 | 3 |
+| Musnad | 21,317 → 21,450 | 2 |
+| Muwaṭṭaʾ, Dārimī, Ibn Khuzayma, Ibn Ḥibbān | 13,388 → 13,503 | 3 |
+
+Clusters 5,127 → 5,136. Two clusters still fuse below their best single chain, as before. Among scored clusters the mean
+gain falls from 0.1006 to 0.0997. A2 labels: 72,881 rows, 137 change; 126 leave UNRESOLVED and 7 enter it.
+
+**Narrators, all books:** al-Layth 4727 goes from 662 to 2,180 bound hops and his son Shuʿayb 8990 from 1,137 to 138.
+al-Muʿtamir b. Sulaymān 5591 gains 204 and Ḥajjāj b. Arṭāt 9825 gains 193. Some large losses are repairs: 96 hops of
+«الحجاج» left Shuʿba b. al-Ḥajjāj, and 51 of «المبارك» left Ibn al-Mubārak for Mubārak b. Faḍāla. Unbound hops fall from 16,529
+to 15,842.
+
+**Sample outside the six books.** The rules were shaped on the six books, so this sample comes from the Musnad and the other
+four books: 30 random changes (seed 13401), without those that go to al-Layth or al-Ḥumaydī, read by Claude
+(`round-134/sample_e17_outside30.txt`). **23 are right and 7 wrong, below the 90 % bar.** Of the 7:
+
+- one is a loss: ʿUqba b. ʿĀmir 9820 → ʿUqba b. al-Ḥārith 3856 (Ibn Khuzayma);
+- six were wrong before too. Four name men for whom no row was found by a header search, all at the collector's end of Ibn
+  Ḥibbān's chains (ʿUmar b. Muḥammad al-Hamdānī, Muḥammad b. Maḥmūd b. ʿAdī, Muḥammad b. Yazīd al-Zuraqī, Muḥammad b.
+  ʿAbd Allāh b. al-Junayd); they should be unbound;
+- «الحجاج بن محمد» goes to Ibn al-Minhāl 1057. His own row, 10035, is a synthesis row, and rule C reads only backbone rows
+  with the article.
+
+The sample could be drawn from 1,100 changed hops. Another 667 changed chains were left out, because the unit's name list and
+its bound chain differ in length.
+
+**Error corrected during the run:** the first gate run used the rule-C binder, because the staging script skipped files under
+100 KB. It gave the same figures as rule C. The figures above are from the rerun, with the binder's hash checked.
 
 ## For the reviewer
 
@@ -88,3 +162,7 @@ Not run yet: Musnad, Item 6, A2, clusters, Items D and G.
 - **Q2.** Finding 1 is in the stack that review 133 accepted, and in the e14 stack of PR #1. Claude's view: merge both as
   planned, since neither is worse than what it replaces, and put e17 in the next promotion. Agree?
 - **Q3.** Should the binder golden set gain cases for names with the article? It holds none that caught al-Layth.
+- **Q4.** e17 as a whole misses the 90 % bar outside the six books (23/30), but in that sample it repairs 23 hops and breaks
+  one. Is that enough to promote e17, or should it wait for the two gaps in Q5?
+- **Q5.** Next step: let rule C read synthesis rows too («الحجاج بن محمد»), and leave a collector-side teacher unbound when
+  no row carries his name. Agree, and in that order?
