@@ -196,7 +196,11 @@ Output: six_books_fused_v66.json.
 v49e17 (decision 129, rule C): the article on a man's first name. A mention that opens «الX» also reads as
 «X» for the backbone rows whose own name opens with X: «الليث بن سعد» is the row «ليث بن سعد» 4727, whom
 e16 missed for his son Shuʿayb b. al-Layth 8990. The reading is added per candidate, so a row headed «الX»
-matches as before. Everything else is e16.
+matches as before.
+Rule A: headers are cut at 120 characters (extract13.py), so a long name lost its nisba or kunya («الحميدي» of
+2863). header_names1.py reads the rest of the name from the entry text; it joins the full header (fulls,
+full_toks), never the core, and only after the alias map is built. Everything else is e16.
+New input: header_names_v1.jsonl.
 Output: six_books_fused_v67.json.
 """
 import json, re, sys, time, unicodedata
@@ -1198,6 +1202,14 @@ for _a, _t in sorted(ALIAS.items()):
         teachers_of.setdefault(_s, set()).add(_t); students_of[_t].add(_s)
     for _x in sorted(teachers_of.get(_a, ())):
         teachers_of.setdefault(_t, set()).add(_x); students_of[_x].add(_t)
+# v49e17 A: after the alias map, which is decided on the headers as they stand: a restored «الطيالسي» on 3094
+# made the pointer 7297 «أبو الوليد الطيالسي» ambiguous and cost 6024 his alias.
+for _l in open('header_names_v1.jsonl', encoding='utf-8'):   # v49e17 A: the end of the names cut at 120 characters
+    _r = json.loads(_l); _u = _r['uid']; _n = header_full(_r['name'])
+    fulls[_u] = fulls[_u] + ' ، ' + _n
+    for _t in {x.strip('.,؛:،') for x in _n.split()} - {''}:
+        full_toks[_u].add(_t)
+        tok2ent[_t].add(_u)
 _post_by_key = {}
 for _o in json.load(open('fit_pass1_ent19_posteriors.json', encoding='utf-8')):
     _post_by_key[_o['entry'] + '|' + _o['header'][:20]] = _o
