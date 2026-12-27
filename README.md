@@ -27,8 +27,8 @@ narrator widens the interval rather than zeroing the score.
   - Item A (binder terminal-repair) — **closed**: synthesis terminal
     captures fell 1,221 → 276; binder `fusion_v49e11` adopted.
   - Item A2 (marfuʿ/mawquf classifier) — **live** at the combined rescore:
-    `a2_labels_v4.jsonl` labels 72,881 chained units, a column beside the score.
-    Acceptance set (run by Antigravity): decided 54/55, headline 39/39 (review 132).
+    `a2_labels_v5.jsonl` labels 72,881 chained units, a column beside the score.
+    Acceptance set (run by Antigravity): decided 55/56, headline 40/40 (review 135).
   - Item D (Tahdhib-core sidecar) and Item G (Monte-Carlo score
     intervals) — **done**.
   - Item E (residue sweep: duplicate tombstones + identity bindings) —

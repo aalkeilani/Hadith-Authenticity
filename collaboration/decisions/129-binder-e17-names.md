@@ -1,6 +1,6 @@
 # 129 — Binder e17: names the binder cannot see («الليث», «الحميدي»)
 
-**Status:** open; rule C built as `engine/fusion_v49e17.py`, gated on the six books; A and B are trials. Opened by Claude (builder), 2026-12-27.
+**Status:** closed. Binder e17 (rules C and A) promoted on `claude/promote-e17` (reviews 135, 136); rule B rejected.
 **Continues:** decision 128 section J, backlog item 1 (al-Ḥumaydī 2863), reviews 132 and 133.
 **Baseline:** the stack on `claude/promote-e16-g6` (binder e16, graph g6).
 
@@ -226,7 +226,9 @@ Branch `claude/promote-e17`. Nine files in `data/canonical/` are replaced and `h
 `data/artifacts/canonical_pre135/`. Counts are in the tables above and in `docs/BENCHMARKS.md`.
 
 Costs: 7 units lose their score; about 2 to 3 in 100 changed hops lose a right binding; ρ against Tirmidhī on common units falls by
-0.003.
+0.003. Outside al-Layth and al-Ḥumaydī, 13 to 17 in 100 changed hops still land on a wrong row (61 of 70 right by Antigravity,
+58 of 70 by Claude); most were wrong before. Hops on rows without a posterior grow: Yaḥyā b. Saʿīd 10949 265 → 331, while
+his backbone row 6241 falls 1,644 → 1,571; the laqab row 8030 36 → 43.
 
 ## Backlog for e18 and the graph
 
@@ -236,3 +238,5 @@ Costs: 7 units lose their score; about 2 to 3 in 100 changed hops lose a right b
 - Leave a collector-side teacher unbound when no row carries his name.
 - Laqab chunks such as row 8030 into FRAGMENT; twin edges onto the backbone row (10650 → 9294, 10949 → 6241, 10912 → 5982);
   tighten `_backbone_swap`; `resolve_father(306)`; g6 edges 4727 → 2072, 4727 → 6241, 249 → 6013.
+- al-Layth 4727 against Layth b. Abī Sulaym 9328 before Nāfiʿ; the nisba after the comma in 2741; mentions that merge several
+  names (muslim#110, bukhari#2986, nasai#4123); Usāma b. Zayd 331 → 332.
