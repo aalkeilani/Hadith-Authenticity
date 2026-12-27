@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A12, B1–B6, C1, C2. R1–R17, C3, C4, B7–B12, D1–D6 done. Next: B13, B14, then D7.
+- Done: Track K (K1a–K10), A0–A12, B1–B6, C1, C2. R1–R17, C3, C4, B7–B13, D1–D6 done. Next: B14, B15, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (177 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `python3 -m unittest discover -s tests` (183 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -49,9 +49,9 @@ source of truth. This file holds what they do not say.
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12 and B12 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, B12 and B13 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A12 and B12; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `style.css` (R16, A10), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A12, B12 and B13; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `style.css` (R16, A10), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Commit messages carry no model name.
@@ -87,6 +87,9 @@ source of truth. This file holds what they do not say.
 - The binder resolves only father and grandfather, and only when the word stands alone. «عمه», «أمه», «أبيها», but also «ابيه و» and «ابيه انه», are looked up as names, 564 links; B10 and B11
   cannot see them (D6, B12, `tools/audits/kin_words.py`, half a minute). The Explorer marks them from `kin_words_units.jsonl` (A12). Do not pipe that tool into
   `Select-Object -First`: PowerShell then stops it early. `kin_word` refuses «امراته» (B10 marks it) and «رجل», «شيخ» (no relatives, B13).
+- The binder also looks up words that name nobody: «رجل», «شيخ من أهل المدينة», «ذلك», 747 links (B13, `tools/audits/no_name.py`, seconds once `written_names.jsonl` exists). Its word
+  lists are closed on purpose: «حكم», «سواء», «عسل» and «مسكين» look like words but are narrators there. `COULD_BE` holds five links that may be right.
+- `run_demo.ps1 -Check` runs the whole test suite in one go, about 3 minutes: start it in the background.
 - Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
   both books before and after any change and read every changed unit. The recension names «يونس» and «بشر» are also
@@ -175,6 +178,7 @@ source of truth. This file holds what they do not say.
 - D6: three questions in round A2f's report: may a later man's report about a Companion become MAWQUF (45 units), should the binder leave words of kinship
   unbound (564 links, B12), and may MURSAL be shown now that one in ten is wrong.
 - B10: should the binder refuse a row whose own name does not fit; and which rows to fix first (`docs/proposals/wrong_bindings.md`, «For Pax»).
+- B13: should the binder leave words that name nobody unbound, in every place of a chain (`docs/proposals/no_name.md`, «For Pax»).
 - B11: should the binder get a list of ten by-names (6,886 links), and should the Taqrib entries of rows such as 3482 be relinked before the next
   fit (`docs/proposals/namesake_bindings.md`, «For Pax»).
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads

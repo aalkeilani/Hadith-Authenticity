@@ -1,0 +1,709 @@
+{"book": "bukhari", "pos": 10, "wrong": [[0, 4, "الم", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 392, "wrong": [[0, 4, "في الصلاه شيء؟", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 429, "wrong": [[0, 4, "في المسجد", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 810, "wrong": [[0, 8, "امراه من قريش", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 1236, "wrong": [[0, 5, "ذلك", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 1508, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 1622, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 1930, "wrong": [[0, 8, "نفسه", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 2183, "wrong": [[0, 2, "هذا من", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 2477, "wrong": [[0, 5, "ذلك", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 2632, "wrong": [[0, 3, "احدا منهم ي", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 2717, "wrong": [[0, 2, "ذلك", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 2735, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 2849, "wrong": [[0, 4, "بعد", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 3099, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 3141, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 3367, "wrong": [[0, 3, "هذا الحديث من", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 3486, "wrong": [[0, 3, "شيء", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 3741, "wrong": [[0, 5, "نفسه", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 3782, "wrong": [[0, 3, "احدا منهم ي", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 4139, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 4166, "wrong": [[1, 1, "فلان", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 4531, "wrong": [[0, 5, "من ل", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 4625, "wrong": [[0, 3, "خطبه", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 4893, "wrong": [[0, 2, "ذلك", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 4939, "wrong": [[0, 2, "في المسجد", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 4973, "wrong": [[0, 4, "هذا من", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 5125, "wrong": [[0, 3, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 5502, "wrong": [[0, 8, "رجل -", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 5524, "wrong": [[0, 6, "من ل", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 5532, "wrong": [[0, 5, "من ل", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 5542, "wrong": [[0, 7, "من ل", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 6045, "wrong": [[0, 7, "هذا الحديث", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 6617, "wrong": [[0, 2, "رجل لم يسمه", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 6792, "wrong": [[0, 4, "- او", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 6849, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "bukhari", "pos": 7011, "wrong": [[0, 2, "كما", null, ["nobody"]]]}
+{"book": "muslim", "pos": 248, "wrong": [[0, 3, "ذلك", null, ["nobody"]]]}
+{"book": "muslim", "pos": 283, "wrong": [[0, 1, "هذا من", null, ["nobody"]]]}
+{"book": "muslim", "pos": 700, "wrong": [[0, 1, "ذلك", null, ["nobody"]]]}
+{"book": "muslim", "pos": 815, "wrong": [[0, 3, "في الصلاه شيء؟", null, ["nobody"]]]}
+{"book": "muslim", "pos": 914, "wrong": [[0, 1, "هذا من", null, ["nobody"]]]}
+{"book": "muslim", "pos": 915, "wrong": [[0, 2, "هذا من", null, ["nobody"]]]}
+{"book": "muslim", "pos": 1193, "wrong": [[0, 3, "غير واحد من اصحاب", null, ["nobody"]]]}
+{"book": "muslim", "pos": 1431, "wrong": [[0, 1, "هذا من", null, ["nobody"]]]}
+{"book": "muslim", "pos": 1508, "wrong": [[0, 1, "ذلك", null, ["nobody"]]]}
+{"book": "muslim", "pos": 1519, "wrong": [[0, 1, "هذا من", null, ["nobody"]]]}
+{"book": "muslim", "pos": 1527, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "muslim", "pos": 1957, "wrong": [[0, 5, "سبعه", null, ["nobody"]]]}
+{"book": "muslim", "pos": 2075, "wrong": [[0, 2, "حديث", null, ["nobody"]]]}
+{"book": "muslim", "pos": 2232, "wrong": [[0, 1, "ذلك", null, ["nobody"]]]}
+{"book": "muslim", "pos": 2361, "wrong": [[0, 1, "بعض عمومته", null, ["nobody"]]]}
+{"book": "muslim", "pos": 2382, "wrong": [[1, 0, "غير", null, ["nobody"]]]}
+{"book": "muslim", "pos": 2590, "wrong": [[0, 2, "رجل من اصحاب", null, ["nobody"]], [1, 2, "رجل من اصحاب", null, ["nobody"]], [2, 2, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "muslim", "pos": 2591, "wrong": [[0, 2, "ناس من الانصار", null, ["nobody"]]]}
+{"book": "muslim", "pos": 2721, "wrong": [[1, 1, "بذلك", null, ["nobody"]]]}
+{"book": "muslim", "pos": 2787, "wrong": [[0, 2, "بشيء", null, ["nobody"]]]}
+{"book": "muslim", "pos": 2817, "wrong": [[0, 4, "هذا من", null, ["nobody"]]]}
+{"book": "muslim", "pos": 2894, "wrong": [[0, 2, "رجل", null, ["nobody"]], [0, 4, "رجل", null, ["nobody"]]]}
+{"book": "muslim", "pos": 3239, "wrong": [[0, 4, "من ل", null, ["nobody"]]]}
+{"book": "muslim", "pos": 3273, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "muslim", "pos": 3368, "wrong": [[0, 3, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "muslim", "pos": 3479, "wrong": [[0, 2, "بشيء", null, ["nobody"]]]}
+{"book": "muslim", "pos": 3668, "wrong": [[0, 2, "ذلك من", null, ["nobody"]]]}
+{"book": "muslim", "pos": 3857, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "muslim", "pos": 4362, "wrong": [[0, 4, "هذا من", null, ["nobody"]]]}
+{"book": "muslim", "pos": 4416, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "muslim", "pos": 4571, "wrong": [[2, 1, "رجال من اصحاب", null, ["nobody"]]]}
+{"book": "muslim", "pos": 4600, "wrong": [[3, 4, "الطريق", null, ["nobody"]]]}
+{"book": "muslim", "pos": 4608, "wrong": [[3, 2, "عده من اصحابنا", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 13, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 66, "wrong": [[0, 8, "غير واحد", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 77, "wrong": [[0, 4, "ذلك", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 96, "wrong": [[0, 1, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 162, "wrong": [[0, 4, "رجل من ثقيف", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 198, "wrong": [[0, 9, "في الصلاه", null, ["nobody"]], [1, 9, "في الصلاه", null, ["nobody"]], [2, 9, "في الصلاه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 203, "wrong": [[0, 4, "حديث", null, ["nobody"]], [1, 4, "حديث", null, ["nobody"]], [2, 4, "حديث", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 320, "wrong": [[0, 1, "محدث", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 455, "wrong": [[0, 4, "رجل من بني زريق", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 475, "wrong": [[1, 4, "رجل من مزينه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 504, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 515, "wrong": [[0, 2, "رجل من اهل الشام", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 745, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 781, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 845, "wrong": [[0, 4, "رجل من بني سليط", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 850, "wrong": [[0, 2, "رجل من قومه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 854, "wrong": [[0, 3, "رجل من بني عبس", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1000, "wrong": [[0, 4, "في الصلاه شئ؟", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1036, "wrong": [[0, 3, "صاحب له", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1386, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1564, "wrong": [[0, 4, "مخبر", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1567, "wrong": [[0, 6, "هذا من", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1572, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1657, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1690, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1783, "wrong": [[0, 4, "غيره", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1810, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1840, "wrong": [[0, 5, "هذا من", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1880, "wrong": [[0, 4, "رجل من بني ضمره", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1881, "wrong": [[0, 3, "رجل من الحي", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 1978, "wrong": [[0, 3, "بعض اهله", null, ["nobody"]], [0, 4, "عنه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2162, "wrong": [[0, 4, "غير واحد", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2174, "wrong": [[0, 9, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2186, "wrong": [[0, 1, "محدث", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2328, "wrong": [[0, 5, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2330, "wrong": [[0, 3, "رجل من اصحابه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2365, "wrong": [[0, 4, "سنه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2428, "wrong": [[0, 3, "بشيء", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2489, "wrong": [[0, 7, "شيخ من بني سليم-", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2540, "wrong": [[0, 4, "رجل من قومه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2803, "wrong": [[0, 4, "شيخ من الانصار", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2875, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2903, "wrong": [[0, 4, "فيما", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2963, "wrong": [[0, 4, "بعض اهله", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2989, "wrong": [[0, 4, "رجل من بكر بن وائل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 2992, "wrong": [[0, 3, "رجل من ثقيف", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3003, "wrong": [[0, 1, "غير واحد", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3124, "wrong": [[0, 3, "نفر من اهل البصره", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3317, "wrong": [[0, 3, "الحي", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3319, "wrong": [[0, 3, "شيخ من اهل المدينه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3609, "wrong": [[0, 0, "شيخ من اهل واسط", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3625, "wrong": [[0, 4, "امراه من بني اسد", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3696, "wrong": [[0, 3, "رجل من اهل البصره", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3718, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3762, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3816, "wrong": [[0, 8, "الم", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3819, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3867, "wrong": [[0, 5, "حديثا", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3868, "wrong": [[0, 5, "حديثا", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3920, "wrong": [[0, 5, "رجل من الطفاوه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3936, "wrong": [[0, 2, "هذا من", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3969, "wrong": [[0, 4, "رجل من بني حارثه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 3978, "wrong": [[0, 3, "شيخ من اهل المدينه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 4061, "wrong": [[0, 4, "من ل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 4131, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 4138, "wrong": [[0, 5, "هذا من", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 4175, "wrong": [[0, 5, "صاحب له", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 4235, "wrong": [[0, 4, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 4459, "wrong": [[0, 6, "نفسه", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 4474, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 4561, "wrong": [[0, 0, "بمني", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 4562, "wrong": [[0, 4, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 4657, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 4680, "wrong": [[0, 3, "رجل من قومي", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 5033, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "abudawud", "pos": 5097, "wrong": [[0, 3, "رجل من ثقيف", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 165, "wrong": [[0, 4, "الصلاه", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 172, "wrong": [[0, 5, "غير واحد من اصحاب", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 182, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 328, "wrong": [[0, 8, "رجل من بني عامر", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 356, "wrong": [[0, 8, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 374, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 490, "wrong": [[0, 3, "رجل من اهل قباء", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 635, "wrong": [[0, 5, "بهذا", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 737, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 1096, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 1190, "wrong": [[0, 3, "قضاء", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 1270, "wrong": [[0, 11, "ذلك", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 1308, "wrong": [[0, 4, "ذلك", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 1346, "wrong": [[0, 3, "اناس من اهل حمص", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 1527, "wrong": [[0, 5, "وجه", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 1734, "wrong": [[0, 5, "غير واحد", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 1921, "wrong": [[0, 7, "رجل من مزينه", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 2028, "wrong": [[0, 7, "الطريق", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 2173, "wrong": [[0, 6, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 2185, "wrong": [[0, 1, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 2236, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 2270, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 2867, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 2889, "wrong": [[0, 7, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 2906, "wrong": [[0, 6, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 2933, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3256, "wrong": [[0, 4, "هذا", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3271, "wrong": [[0, 4, "رجل لم يسمه", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3280, "wrong": [[0, 4, "بعض اصحابه", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3298, "wrong": [[0, 5, "رجل من اهل مصر", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3443, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3476, "wrong": [[0, 2, "شيخ من اهل المدينه", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3544, "wrong": [[0, 5, "الذي", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3566, "wrong": [[0, 4, "رجل من اهل البصره", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3630, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3722, "wrong": [[0, 5, "عنه", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3950, "wrong": [[0, 2, "شيخ من بني زهره", null, ["nobody"]]]}
+{"book": "tirmidhi", "pos": 3994, "wrong": [[0, 5, "بهذا", null, ["nobody"]], [1, 5, "بهذا", null, ["nobody"]], [2, 5, "بهذا", null, ["nobody"]]]}
+{"book": "nasai", "pos": 50, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 244, "wrong": [[0, 4, "غسل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 560, "wrong": [[0, 6, "غير واحد من اصحاب", null, ["nobody"]]]}
+{"book": "nasai", "pos": 692, "wrong": [[0, 4, "حديث", null, ["nobody"]]]}
+{"book": "nasai", "pos": 992, "wrong": [[0, 8, "امراه", null, ["nobody"]]]}
+{"book": "nasai", "pos": 1065, "wrong": [[0, 5, "رجل من بني عبس", null, ["nobody"]]]}
+{"book": "nasai", "pos": 1072, "wrong": [[0, 8, "في القنوت", null, ["nobody"]]]}
+{"book": "nasai", "pos": 1239, "wrong": [[0, 2, "رجلا", null, ["nobody"]]]}
+{"book": "nasai", "pos": 1336, "wrong": [[0, 2, "بشيء", null, ["nobody"]]]}
+{"book": "nasai", "pos": 1363, "wrong": [[0, 6, "الجمعه", null, ["nobody"]]]}
+{"book": "nasai", "pos": 1628, "wrong": [[0, 4, "بعض اصحاب", null, ["nobody"]]]}
+{"book": "nasai", "pos": 1657, "wrong": [[0, 6, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2197, "wrong": [[0, 4, "بشيء", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2222, "wrong": [[0, 5, "اصحابنا", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2262, "wrong": [[0, 5, "شيخ من قشير", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2266, "wrong": [[0, 4, "رجل من بلحريش", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2267, "wrong": [[0, 5, "رجل من بلحريش", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2316, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2317, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2353, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2389, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2596, "wrong": [[0, 5, "ذلك", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2621, "wrong": [[0, 4, "الرجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2821, "wrong": [[0, 4, "ذلك", null, ["nobody"]]]}
+{"book": "nasai", "pos": 2880, "wrong": [[0, 4, "هذا من", null, ["nobody"]]]}
+{"book": "nasai", "pos": 3440, "wrong": [[0, 5, "ذلك", null, ["nobody"]]]}
+{"book": "nasai", "pos": 3465, "wrong": [[0, 4, "رجل من حضرموت", null, ["nobody"]]]}
+{"book": "nasai", "pos": 3491, "wrong": [[0, 3, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "nasai", "pos": 3522, "wrong": [[0, 1, "قضاء", null, ["nobody"]]]}
+{"book": "nasai", "pos": 3677, "wrong": [[0, 5, "رجل", null, ["nobody"]], [1, 5, "رجل", null, ["nobody"]], [2, 5, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 3911, "wrong": [[0, 5, "ذلك من", null, ["nobody"]]]}
+{"book": "nasai", "pos": 3948, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 4250, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "nasai", "pos": 4306, "wrong": [[0, 5, "بذلك", null, ["nobody"]]]}
+{"book": "nasai", "pos": 4723, "wrong": [[0, 5, "نفسه", null, ["nobody"]]]}
+{"book": "nasai", "pos": 4920, "wrong": [[0, 4, "رجل من قومه", null, ["nobody"]]]}
+{"book": "nasai", "pos": 5068, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 5074, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 5140, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 5203, "wrong": [[0, 7, "من ل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 5206, "wrong": [[0, 5, "من ل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 5567, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "nasai", "pos": 5592, "wrong": [[0, 4, "بشيء", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 367, "wrong": [[0, 5, "ذلك", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 979, "wrong": [[0, 6, "امر", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 1414, "wrong": [[0, 11, "رجل", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 1974, "wrong": [[0, 5, "من ل", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 2064, "wrong": [[0, 6, "كما", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 2068, "wrong": [[0, 4, "انها", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 2237, "wrong": [[0, 4, "بيع", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 2353, "wrong": [[0, 4, "رجل من اهل مصر", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 2402, "wrong": [[0, 6, "هذا من", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 2717, "wrong": [[0, 1, "هذا من", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 2745, "wrong": [[0, 4, "حديثا من", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 3201, "wrong": [[0, 4, "قتله", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 3344, "wrong": [[1, 4, "السمن", null, ["nobody"]]]}
+{"book": "ibnmajah", "pos": 3653, "wrong": [[0, 4, "الطريق", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 10, "wrong": [[0, 2, "رجل من بني ضمرة", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 62, "wrong": [[0, 2, "رجل من الأنصار", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 152, "wrong": [[2, 1, "غير واحد", null, ["nobody"]], [3, 1, "غير واحد", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 153, "wrong": [[0, 2, "مكاتب", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 166, "wrong": [[0, 2, "غير واحد من علمائهم", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 174, "wrong": [[0, 2, "رجل من الأنصار", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 188, "wrong": [[0, 1, "أهل العلم", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 193, "wrong": [[0, 1, "أهل العلم", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 223, "wrong": [[0, 4, "امرأتين من هذيل", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 369, "wrong": [[0, 2, "رجل من بني الديل", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 373, "wrong": [[0, 2, "غير", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 486, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 496, "wrong": [[0, 2, "رجل من بني أسد", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 525, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 541, "wrong": [[0, 1, "رجل من أهل الكوفة", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 570, "wrong": [[0, 1, "رجل", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 660, "wrong": [[0, 2, "غير", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 719, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 791, "wrong": [[0, 1, "مخبر", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 802, "wrong": [[0, 2, "غير واحد من أهله", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 846, "wrong": [[0, 3, "بعض", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 871, "wrong": [[0, 1, "غير واحد", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 872, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1024, "wrong": [[0, 1, "غير", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1032, "wrong": [[0, 2, "عامل", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1097, "wrong": [[0, 1, "أهل العلم", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1128, "wrong": [[0, 1, "أهل العلم", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1160, "wrong": [[0, 1, "أهل العلم", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1202, "wrong": [[0, 1, "بعض أهل العلم", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1401, "wrong": [[0, 1, "أهل العلم", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1415, "wrong": [[0, 2, "رجل من الأنصار", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1465, "wrong": [[0, 4, "رجل", null, ["nobody"]], [1, 4, "رجل", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1507, "wrong": [[0, 3, "رجل من المهاجرين", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1540, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1615, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1627, "wrong": [[0, 2, "بعض", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1697, "wrong": [[0, 1, "بعض أهل العلم", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1706, "wrong": [[0, 1, "بعض أهل العلم", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1746, "wrong": [[0, 1, "بعض أهل العلم", null, ["nobody"]]]}
+{"book": "muwatta", "pos": 1811, "wrong": [[0, 1, "أهل العلم", null, ["nobody"]]]}
+{"book": "darimi", "pos": 21, "wrong": [[0, 4, "رجل من مزينة", null, ["nobody"]]]}
+{"book": "darimi", "pos": 63, "wrong": [[0, 3, "رجل من بني حريش", null, ["nobody"]]]}
+{"book": "darimi", "pos": 72, "wrong": [[0, 4, "رجل من العرب", null, ["nobody"]]]}
+{"book": "darimi", "pos": 218, "wrong": [[0, 4, "امرأة", null, ["nobody"]]]}
+{"book": "darimi", "pos": 297, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 378, "wrong": [[0, 3, "من", null, ["nobody"]]]}
+{"book": "darimi", "pos": 502, "wrong": [[0, 5, "مخبر", null, ["nobody"]]]}
+{"book": "darimi", "pos": 570, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 678, "wrong": [[0, 4, "رجل من بني سليم", null, ["nobody"]]]}
+{"book": "darimi", "pos": 797, "wrong": [[0, 4, "امرأة", null, ["nobody"]]]}
+{"book": "darimi", "pos": 805, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 816, "wrong": [[0, 3, "رجل من حيه", null, ["nobody"]]]}
+{"book": "darimi", "pos": 867, "wrong": [[0, 2, "من", null, ["nobody"]]]}
+{"book": "darimi", "pos": 1054, "wrong": [[0, 5, "امرأة", null, ["nobody"]]]}
+{"book": "darimi", "pos": 1076, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 1145, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 1258, "wrong": [[0, 3, "صاحب", null, ["nobody"]]]}
+{"book": "darimi", "pos": 1503, "wrong": [[0, 6, "الحيرة", null, ["nobody"]]]}
+{"book": "darimi", "pos": 1617, "wrong": [[0, 5, "رجل من الشام", null, ["nobody"]]]}
+{"book": "darimi", "pos": 1618, "wrong": [[0, 5, "أعرابي", null, ["nobody"]]]}
+{"book": "darimi", "pos": 1669, "wrong": [[0, 5, "مصدق", null, ["nobody"]]]}
+{"book": "darimi", "pos": 2016, "wrong": [[0, 5, "بعير", null, ["nobody"]]]}
+{"book": "darimi", "pos": 2105, "wrong": [[0, 5, "رجل من ثقيف", null, ["nobody"]]]}
+{"book": "darimi", "pos": 2198, "wrong": [[0, 4, "بعض", null, ["nobody"]]]}
+{"book": "darimi", "pos": 2284, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 2349, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 2388, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 2425, "wrong": [[0, 5, "امرأتين من هذيل", null, ["nobody"]], [1, 5, "امرأتين من هذيل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 2825, "wrong": [[0, 5, "رجل من أهل بدر", null, ["nobody"]]]}
+{"book": "darimi", "pos": 2948, "wrong": [[0, 4, "رجل من مراد", null, ["nobody"]]]}
+{"book": "darimi", "pos": 2971, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 2998, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 3089, "wrong": [[0, 3, "بعض", null, ["nobody"]]]}
+{"book": "darimi", "pos": 3104, "wrong": [[0, 3, "بعضهم", null, ["nobody"]]]}
+{"book": "darimi", "pos": 3139, "wrong": [[0, 3, "رجل", null, ["nobody"]], [1, 3, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 3143, "wrong": [[0, 2, "من", null, ["nobody"]]]}
+{"book": "darimi", "pos": 3153, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 3262, "wrong": [[0, 3, "شيخ", null, ["nobody"]]]}
+{"book": "darimi", "pos": 3342, "wrong": [[0, 3, "غلام", null, ["nobody"]]]}
+{"book": "darimi", "pos": 3395, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 3413, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "darimi", "pos": 3493, "wrong": [[0, 7, "امرأة", null, ["nobody"]]]}
+{"book": "darimi", "pos": 3551, "wrong": [[0, 3, "بعض", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 429, "wrong": [[0, 6, "أعرابي", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 813, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 1267, "wrong": [[0, 5, "المسلمين", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 1732, "wrong": [[0, 3, "رجل من أهل الطائف", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 1783, "wrong": [[0, 5, "رجل من الأنصار", null, ["nobody"]], [1, 5, "رجل من الأنصار", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 1864, "wrong": [[0, 6, "غير", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 2415, "wrong": [[2, 0, "جماعة", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 2569, "wrong": [[2, 0, "جماعة", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 2622, "wrong": [[0, 8, "رجل", null, ["nobody"]], [1, 8, "رجل", null, ["nobody"]], [2, 8, "رجل", null, ["nobody"]], [3, 8, "رجل", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 2942, "wrong": [[0, 4, "رجل", null, ["nobody"]], [0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 2944, "wrong": [[0, 4, "رجل من أصحابنا", null, ["nobody"]], [0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 2946, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 3317, "wrong": [[0, 4, "حديث", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 3385, "wrong": [[1, 4, "رجل آخر سماه", null, ["nobody"]], [3, 4, "رجل آخر سماه", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 4110, "wrong": [[0, 6, "امرأة", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 4113, "wrong": [[0, 6, "الأنصار", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 4350, "wrong": [[0, 6, "شهد", null, ["nobody"]], [1, 6, "شهد", null, ["nobody"]]]}
+{"book": "ibn_khuzayma", "pos": 4534, "wrong": [[0, 5, "رجل من قريش", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 25, "wrong": [[0, 6, "رجل من الأنصار", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 155, "wrong": [[2, 0, "عدة", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 454, "wrong": [[0, 6, "أعرابي", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 550, "wrong": [[2, 0, "جماعة", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 757, "wrong": [[1, 0, "عدة", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 887, "wrong": [[1, 5, "امرأة من قريش", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 915, "wrong": [[0, 5, "رجل من جهينة", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 1400, "wrong": [[0, 7, "أعرابي", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 1478, "wrong": [[0, 4, "صاحب", null, ["nobody"]], [1, 4, "صاحب", null, ["nobody"]], [2, 4, "صاحب", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 1849, "wrong": [[0, 4, "من", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 2194, "wrong": [[1, 0, "الرافقة", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 2788, "wrong": [[0, 7, "رجل", null, ["nobody"]], [1, 7, "رجل", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 3662, "wrong": [[0, 4, "رجل من بني الحارث بن كعب", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 4305, "wrong": [[0, 6, "حديث", null, ["nobody"]], [1, 6, "حديث", null, ["nobody"]], [2, 6, "حديث", null, ["nobody"]], [3, 6, "حديث", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 4662, "wrong": [[0, 5, "غير", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 5317, "wrong": [[0, 6, "حديث", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 5414, "wrong": [[1, 3, "غير واحد", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 5502, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 5514, "wrong": [[1, 0, "عدة", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 5650, "wrong": [[0, 7, "رجل", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 5748, "wrong": [[0, 7, "نفر من بني هاشم", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 6059, "wrong": [[0, 6, "خادم", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 6167, "wrong": [[0, 5, "رجل", null, ["nobody"]], [1, 5, "رجل", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 6183, "wrong": [[0, 6, "امرأتين من هذيل", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 6296, "wrong": [[0, 7, "رجل", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 6493, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 6999, "wrong": [[0, 6, "وصف", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 7146, "wrong": [[0, 7, "شيء", null, ["nobody"]], [1, 7, "شيء", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 7276, "wrong": [[2, 0, "عدة", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 7310, "wrong": [[1, 0, "عدة", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 7377, "wrong": [[2, 0, "عدة", null, ["nobody"]]]}
+{"book": "ibn_hibban", "pos": 7445, "wrong": [[1, 0, "عدة", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19, "wrong": [[0, 2, "شيخ من قريش", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 76, "wrong": [[0, 3, "شيخ من قريش من بني تيم", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 100, "wrong": [[0, 3, "رجل من قريش من بني سهم", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 101, "wrong": [[0, 3, "رجل من بني سهم", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 250, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 426, "wrong": [[0, 3, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 468, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 528, "wrong": [[0, 3, "رجل قد سماه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 549, "wrong": [[0, 5, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 643, "wrong": [[0, 3, "بها", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 851, "wrong": [[0, 3, "رجل من عنزه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 911, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 1032, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 1099, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 1151, "wrong": [[0, 4, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 1284, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 1737, "wrong": [[0, 2, "شيخ من فهم", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 1809, "wrong": [[0, 4, "احدهما", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 1859, "wrong": [[0, 5, "رجال من الانصار من اصحاب", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 1882, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 2265, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 2301, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 2311, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 2338, "wrong": [[0, 4, "بعض اهله", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 2428, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 2433, "wrong": [[0, 4, "الذي", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 2466, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 2587, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 2873, "wrong": [[0, 1, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 2915, "wrong": [[0, 4, "احدهما", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 2975, "wrong": [[0, 3, "فلان", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 3010, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 3070, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 3086, "wrong": [[0, 4, "ذلك", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 3343, "wrong": [[0, 6, "صاحب له", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 3355, "wrong": [[0, 2, "بعض اصحابه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 3541, "wrong": [[0, 4, "في الصلاه شيء؟", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 3542, "wrong": [[0, 3, "رجل من قومه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 3696, "wrong": [[0, 4, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 3967, "wrong": [[0, 4, "في الصلاه شيء؟", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 4063, "wrong": [[0, 5, "من ل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 4175, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 4218, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 4275, "wrong": [[0, 4, "من ل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 4395, "wrong": [[1, 1, "غير", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 4684, "wrong": [[0, 2, "شيخ", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 4838, "wrong": [[0, 1, "شيخ من اهل نجران", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 4865, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 4877, "wrong": [[0, 4, "قبله", null, ["nobody"]], [1, 4, "قبله", null, ["nobody"]], [2, 4, "قبله", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 5091, "wrong": [[0, 3, "ما نهي عنه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 5188, "wrong": [[0, 3, "هذا من", null, ["nobody"]], [1, 3, "هذا من", null, ["nobody"]], [2, 3, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 5309, "wrong": [[0, 7, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 5350, "wrong": [[0, 3, "رجل", null, ["nobody"]], [0, 5, "الذي", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 6082, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 6097, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 6404, "wrong": [[0, 2, "هذا", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 6748, "wrong": [[0, 3, "الحديث", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 6805, "wrong": [[0, 3, "- يعني", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 7033, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 7425, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 7562, "wrong": [[0, 2, "رجل من بني غفار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 7593, "wrong": [[0, 3, "شيخ", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 7610, "wrong": [[1, 3, "رجل من مزينه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 7620, "wrong": [[0, 3, "رجل من بني ليث", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 7627, "wrong": [[0, 3, "احدهما", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 7657, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 7728, "wrong": [[0, 2, "رجل من قريش", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 7830, "wrong": [[0, 1, "احدهما", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 8131, "wrong": [[0, 3, "كل شيء", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 8573, "wrong": [[1, 0, "رجل - قد سماه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 8804, "wrong": [[0, 5, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 8821, "wrong": [[0, 3, "شيخ من اهل البصره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 8872, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 8900, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 8950, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 8957, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 9125, "wrong": [[0, 3, "شيخ من اهل البصره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 9156, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 9199, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 9321, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 9487, "wrong": [[0, 2, "شيخ من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 9854, "wrong": [[0, 3, "رجلا", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 10210, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 10212, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 10373, "wrong": [[0, 3, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 10534, "wrong": [[0, 3, "بشيء", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 10605, "wrong": [[0, 4, "رجل قد سماه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 11059, "wrong": [[0, 4, "غيره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 11547, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 11622, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 11647, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 11651, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 11688, "wrong": [[0, 5, "غيره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 11689, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 11948, "wrong": [[0, 2, "قراءه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 12016, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 12590, "wrong": [[0, 5, "عنه -", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 12697, "wrong": [[0, 2, "كما", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 12719, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 12813, "wrong": [[0, 2, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 13283, "wrong": [[0, 4, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 13357, "wrong": [[0, 3, "حديثا", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 13711, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 13766, "wrong": [[0, 6, "رجل من ثقيف", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 13915, "wrong": [[0, 2, "غير مره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 14602, "wrong": [[0, 2, "بعض اهله", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 14712, "wrong": [[0, 2, "ذلك", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 14755, "wrong": [[1, 3, "رجل من جهينه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 14767, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 14836, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 14889, "wrong": [[0, 3, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 14960, "wrong": [[0, 2, "رجل من بني سلمه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 15164, "wrong": [[0, 6, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 15219, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 15590, "wrong": [[0, 4, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 15599, "wrong": [[0, 3, "رجل من بكر بن وائل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 15603, "wrong": [[0, 4, "رجل من اصحاب بدر", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 15698, "wrong": [[0, 3, "صاحب له", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 15710, "wrong": [[0, 3, "حديثا", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 15738, "wrong": [[1, 4, "بعض", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 15746, "wrong": [[0, 3, "بعض بني ساعده", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 15773, "wrong": [[0, 5, "ذلك", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 15947, "wrong": [[0, 1, "هذا الحديث", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16010, "wrong": [[0, 3, "رجل من مزينه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16011, "wrong": [[0, 3, "رجل من مزينه", null, ["nobody"]], [1, 3, "رجل من مزينه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16154, "wrong": [[0, 1, "الصلاه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16262, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16266, "wrong": [[0, 3, "رجل من بني هلال", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16267, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16275, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16305, "wrong": [[0, 3, "رجل من ثقيف", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16309, "wrong": [[0, 4, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16336, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16337, "wrong": [[0, 3, "رجل من عنزه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16360, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16400, "wrong": [[0, 3, "غيره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16465, "wrong": [[0, 4, "بشيء", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16505, "wrong": [[0, 5, "بشيء", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16540, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16718, "wrong": [[0, 3, "حديث", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16778, "wrong": [[0, 7, "بشيء", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16804, "wrong": [[0, 6, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 16868, "wrong": [[1, 3, "بعض", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17023, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17031, "wrong": [[0, 2, "شيخ من معافر", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17101, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17105, "wrong": [[0, 11, "بعض اصحابه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17198, "wrong": [[0, 10, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17208, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17210, "wrong": [[0, 3, "رجل من بني سليم", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17330, "wrong": [[0, 2, "رجل من اهل مصر ي", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17331, "wrong": [[0, 3, "رجل من اهل مصر ي", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17493, "wrong": [[0, 5, "مؤذن", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17512, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17615, "wrong": [[0, 5, "رجل من جذام", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17619, "wrong": [[0, 4, "حديثا", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17668, "wrong": [[0, 3, "رجل من بني سالم", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17705, "wrong": [[1, 2, "رجل من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17717, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17844, "wrong": [[0, 4, "رجل من المهاجرين", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17850, "wrong": [[0, 2, "- او", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 17901, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18084, "wrong": [[0, 3, "ما نهي عنه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18429, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18430, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18433, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18437, "wrong": [[0, 3, "رجل من بكر بن وائل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18490, "wrong": [[0, 4, "حديثا", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18492, "wrong": [[0, 4, "حديثا", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18550, "wrong": [[0, 3, "مخبر", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18560, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18610, "wrong": [[0, 6, "خطبه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18634, "wrong": [[0, 2, "رجل من بجيله", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18661, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18669, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18728, "wrong": [[0, 5, "رجل -", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18851, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 18953, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19004, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19005, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19006, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19010, "wrong": [[0, 3, "رجل من اهل البصره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19031, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19062, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19220, "wrong": [[0, 4, "رجل من بني تميم", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19280, "wrong": [[0, 3, "بشيء", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19297, "wrong": [[0, 3, "رجل من اهل البصره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19335, "wrong": [[0, 2, "صاحب له", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19376, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19380, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19383, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19430, "wrong": [[0, 2, "شيخ من اهل البصره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19468, "wrong": [[0, 4, "شيخ من اهل البصره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19485, "wrong": [[0, 3, "ليله", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19556, "wrong": [[0, 4, "رجل قد سماه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19587, "wrong": [[0, 1, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19791, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 19993, "wrong": [[0, 3, "بشيء", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20025, "wrong": [[0, 4, "غيره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20068, "wrong": [[0, 2, "رجل من اهل الباديه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20071, "wrong": [[0, 6, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20078, "wrong": [[0, 2, "الاعرابي", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20081, "wrong": [[0, 3, "رجل من اهل البصره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20167, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20174, "wrong": [[0, 3, "فلان", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20218, "wrong": [[0, 3, "رجل من اهل الباديه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20219, "wrong": [[0, 4, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20220, "wrong": [[0, 4, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20246, "wrong": [[0, 2, "مخبر", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20282, "wrong": [[0, 3, "حديث", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20657, "wrong": [[0, 4, "بها", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20738, "wrong": [[0, 4, "رجل من عبد القيس", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20739, "wrong": [[0, 5, "رجل من الانصار - قال:", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20764, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20796, "wrong": [[0, 1, "اثنان", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20801, "wrong": [[0, 3, "حديثا", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20805, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20818, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20832, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20863, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20907, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 20999, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21080, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21098, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21151, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21301, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21330, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21363, "wrong": [[0, 5, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21368, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21395, "wrong": [[1, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21409, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21488, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21495, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21555, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21588, "wrong": [[0, 5, "قراءه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21596, "wrong": [[0, 2, "شيخ", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21625, "wrong": [[0, 3, "شيخ من اهل دمشق", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21626, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21635, "wrong": [[0, 2, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21637, "wrong": [[0, 7, "بهذا الاسناد", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21749, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21794, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21813, "wrong": [[0, 1, "شيخ", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21900, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 21907, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22368, "wrong": [[0, 2, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22498, "wrong": [[0, 3, "بعض اصحابه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22501, "wrong": [[0, 2, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22506, "wrong": [[0, 3, "الاعرابي", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22512, "wrong": [[0, 4, "شيخ من الانصار قال:", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22527, "wrong": [[0, 1, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22540, "wrong": [[0, 3, "رجل من بني نمير", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22544, "wrong": [[0, 4, "رجل من اهل بدر", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22570, "wrong": [[0, 3, "رجل من بني ضمره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22571, "wrong": [[0, 4, "رجل من جهينه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22606, "wrong": [[0, 3, "رجل من الانصار من اصحاب", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22611, "wrong": [[0, 4, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22615, "wrong": [[0, 5, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22619, "wrong": [[0, 3, "رجل من بني هلال", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22662, "wrong": [[0, 3, "رجل من ثقيف", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22666, "wrong": [[0, 4, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22695, "wrong": [[0, 3, "غيره -", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22788, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22808, "wrong": [[0, 3, "رجل من بني عبس", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22889, "wrong": [[0, 4, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22916, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22922, "wrong": [[0, 2, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22929, "wrong": [[0, 4, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22978, "wrong": [[0, 6, "امراه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22985, "wrong": [[0, 7, "امراه من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 22996, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23011, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23067, "wrong": [[0, 5, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23072, "wrong": [[0, 4, "رجل من قومه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23073, "wrong": [[0, 3, "رجل من بني ضمره", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23074, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23075, "wrong": [[0, 3, "رجل من بني سليم", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23078, "wrong": [[0, 4, "رجل من بني اسد", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23082, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23083, "wrong": [[0, 1, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23134, "wrong": [[0, 5, "رجل من اصحاب", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23144, "wrong": [[0, 1, "بهذا", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23164, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23207, "wrong": [[0, 4, "رجل من بني مازن", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23275, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23277, "wrong": [[0, 3, "سنه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23284, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23286, "wrong": [[0, 4, "بعض اهله", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23386, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23387, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23683, "wrong": [[0, 1, "غسل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23686, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23852, "wrong": [[0, 3, "غسل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23862, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23893, "wrong": [[0, 0, "المعني", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 23918, "wrong": [[0, 3, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 24527, "wrong": [[0, 3, "ذلك", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 24616, "wrong": [[0, 3, "رجل من بني سواءه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 24736, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 24785, "wrong": [[0, 2, "رجل من اهل الكوفه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 24824, "wrong": [[0, 3, "غسل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 24879, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 24915, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 24974, "wrong": [[0, 4, "عنه -", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 25233, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 25405, "wrong": [[0, 3, "هذه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 25510, "wrong": [[0, 4, "هذا الحديث من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 25693, "wrong": [[0, 2, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 25872, "wrong": [[0, 3, "قراءه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 25947, "wrong": [[0, 2, "انها", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26088, "wrong": [[0, 3, "صاحب له", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26099, "wrong": [[0, 4, "- ان", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26216, "wrong": [[0, 4, "سنه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26237, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26293, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26343, "wrong": [[0, 4, "بعضهم", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26408, "wrong": [[0, 7, "امراه من بني عبد القيس", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26546, "wrong": [[0, 4, "طريق", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26577, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26617, "wrong": [[0, 3, "رجل قد سماه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26626, "wrong": [[0, 5, "سنه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26635, "wrong": [[0, 0, "عنه", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26657, "wrong": [[0, 4, "انها", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26659, "wrong": [[0, 4, "انها", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26732, "wrong": [[0, 1, "قضاء", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26765, "wrong": [[0, 2, "رجل من الانصار", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26854, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26865, "wrong": [[0, 3, "اهل بيته", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26874, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26894, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26904, "wrong": [[0, 5, "شيخ", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26917, "wrong": [[0, 2, "هذا من", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26939, "wrong": [[0, 4, "رجل من اهل مصر", null, ["nobody"]]]}
+{"book": "ahmad", "pos": 26940, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}

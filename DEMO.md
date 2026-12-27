@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B12 «her father» and «his father and» marked as wrong links too (2026-12-27), `automation/demos/2026-12-27-0840-B12.md`. Each automated run adds a note under
+**Latest demo:** B13 links marked where the text names nobody, such as «a man» (2026-12-27), `automation/demos/2026-12-27-1143-B13.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -109,7 +109,8 @@ To check that everything works, run `./run_demo.sh --check`.
    *Wrong person:* in Bukhari 2 the text says Mālik, but the stored chain links to Yaḥyā b. Saʿīd. The mark under
    that card says so and offers the likely man. In position 6 (`#/hadith/bukhari/@5`) the text says al-Zuhrī, and the link goes to another
    man called al-Zuhrī. An amber «probably» marks the least certain cases. In position
-   177 (`#/hadith/bukhari/@176`) the text only says «his uncle», which the engine took for a name. A link without a mark can be wrong too.
+   177 (`#/hadith/bukhari/@176`) the text only says «his uncle», which the engine took for a name, and in
+   `#/hadith/bukhari/@6617` only «a man whom he did not name». A link without a mark can be wrong too.
    *Links:* open «Links» under a chain to see each hop's engine parameters. A
    highlighted row has no teacher–student edge in the graph, so the engine
    falls back to an era-gate estimate (Bukhari 2: ʿUrwa ← ʿĀʾisha).
@@ -148,6 +149,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B13 (2026-12-27):** a hadith page now also marks links where the text names nobody, only «a man», «a shaykh of Medina» or even «that»: 747 links on 709 pages, and
+  580 stored scores use one. Try `#/hadith/ahmad/@1859`, where «men of the Ansar» became Abu Hanifa, and `#/narrator/8211`. Scores are unchanged. The hosted copy does
+  not have this yet.
 - **B12 (2026-12-27):** 114 more links are marked where the text only names a relative: «her father», «his son», and «his father» with a loose word behind it,
   which the engine then no longer recognises. In all 564 links on 519 pages, and 436 stored scores use one. Try `#/hadith/tirmidhi/@24` and
   `#/narrator/9608`. Scores are unchanged. The hosted copy does not have this yet.
