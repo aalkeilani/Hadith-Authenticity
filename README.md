@@ -50,13 +50,13 @@ narrator widens the interval rather than zeroing the score.
     clusters (deterministic), A2 labels, Item D and Item G rebuilt. Gates: Daraqutni 77/92,
     Mode A 37/71/33, Mode B 50/89, binder golden 47/50, Tirmidhi blind ρ 0.240 (was 0.116).
     See `collaboration/decisions/124-rescore-a2-step7-gates.md` and `data/canonical/MANIFEST.md`.
-  - Binder e15 / e16 and graph g6 (decisions 126–128) — **accepted (review 132); promoted to
+  - Binder e15 / e16 and graph g6 (decisions 126–128) — **accepted (reviews 132, 133); promoted to
     `data/canonical/` on `claude/promote-e16-g6`, after PR #1**. Graph `graph_v49g6` (71,904 edges), Pass-2
     `rank10`, Layer-3 `ent23`, binder `fusion_v49e16`. Scores for 60,926 units (was 61,588), 5,127 clusters.
     Gates: Daraqutni 79/92, Mode B 51/88, binder golden 48/50, Tirmidhi blind ρ 0.285 (was 0.240);
     Mode A 37/102 (was 38/106). See `collaboration/decisions/128-g5-graph-v49g6.md` section K.
-  - B0 (bare Companion-count proxy test) — design open (decision 125); it runs on the promoted
-    stack once PR #1 is merged.
+  - B0 (bare Companion-count proxy test) — paused by its own precision bar (decision 125,
+    round 128); the next reading runs on graph g6.
   - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — round F1b
     accepted by Antigravity (dev 53/53, acceptance 39/52, no longer
     held out); a fresh acceptance sample is needed before promotion.
@@ -64,7 +64,7 @@ narrator widens the interval rather than zeroing the score.
 Frozen benchmarks: Spearman ρ 0.708 against held-out Taqrib grades
 (never used as features); Daraqutni agreement 74/92 (hard no-regression
 gate); Mode A / Mode B transfer suites in `docs/BENCHMARKS.md`. On the
-rescore stack: Pass-1 ρ 0.728 (ent21), Daraqutni 77/92.
+canonical stack: Pass-1 ρ 0.728 (ent21), Daraqutni 79/92.
 
 ## Repository layout
 

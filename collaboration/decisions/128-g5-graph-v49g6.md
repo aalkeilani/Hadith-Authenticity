@@ -379,8 +379,8 @@ al-Baṣrī 8664, and 4210 → 8664 is added (corrected in round 132; review 131
 | six-book units scored | 26,054 | 26,001 |
 | **six-book chains with no bound terminal** | 2,909 | **3,046** |
 
-Regression cases: Sufyān b. Ḥusayn → al-Zuhrī Δ −0.622. Pass-2 is unchanged, so the Qatāda neighbourhood
-is too, and there is no Maʿmar → al-Zuhrī record.
+Regression cases: Sufyān b. Ḥusayn → al-Zuhrī Δ −0.622. In Pass-2 only the records of 6013 and
+4210 changed, so the Qatāda neighbourhood is unchanged, and there is no Maʿmar → al-Zuhrī record.
 
 7,330 six-book units changed a chain. Median score changes per book are +0.005 to +0.014.
 
@@ -599,8 +599,19 @@ table, the Pass-1 posteriors and `pass2_bt_rank5.json`.
 | six-book units scored | 26,491 | 26,221 (496 lost, 226 gained) |
 | median interval width (Item G) | 0.099 | **0.109 (wider)** |
 
-**Costs.** Coverage falls by 1.1 %: e15 and e16 leave a terminal unbound where the evidence does not name one man
-(decisions 126 and 127), and g6 wins back part of it (26,054 → 26,221 in the six books). Intervals are wider. Mode A
+**Costs.** Coverage falls by 1.1 %: 1,208 units lost, 546 gained. Review 133 split the 1,208: 52 % lost an internal hop
+only, 45 % the terminal only, 3 % both. Most are fragment and kin rows that e15 stopped binding, but some are real
+narrators: 68 units lost «أبو إدريس الخولاني» (6780), whose kunya stands after the first comma of his header
+(decision 126, rule K). g6 wins back part of the loss (e16 on g4 60,527 → 60,926). Intervals are wider in step with
+the higher scores; the width relative to the score is flat (0.456). Mode A
 is 41/103 on e16 with g4, so its fall to 37 comes from the graph step; review 132 read the seven lost cases and found
 no bad edge. The stack carries the known wrong rebinds of section J (16 chains 331 → 332), and Bukhārī 1 still opens
 with 2573, not al-Ḥumaydī.
+
+## L. Ruling (review 133, 2026-12-27)
+
+**Accept the single promotion**, for merge after PR #1. Review 133 checked every canonical and archived hash, rebuilt
+the 13 promoted files from g6 (the three score files differ only in their timing fields), ran the binder from the
+manifest's staging table, and got every gate figure of section K. On the 2,183 Tirmidhī units scored in both stacks, ρ
+rises from 0.241 to 0.282, so the gain does not come from the change in coverage. Its four findings were in the
+documents (staging table, coverage wording, benchmark context, two stale sentences) and are fixed on this branch.

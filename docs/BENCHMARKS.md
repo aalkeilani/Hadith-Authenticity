@@ -262,10 +262,11 @@ This stack replaced the round-124 stack above in `data/canonical/`; that stack i
 
 - Graph `graph_v49g6` (71,904 edges, was 69,030; reciprocal 27,771, was 17,261), Pass-2 `rank10` (209 records), Layer-3 `ent23` (72,172).
 - Scored corpora (60,926 units, was 61,588): Six Books v66 (Bukhari 6,233 / p50 0.285, Muslim 4,331 / 0.286, Abu Dawud 3,757 / 0.249, Tirmidhi 3,484 / 0.216, Nasa'i 4,736 / 0.231, Ibn Majah 3,680 / 0.217); Musnad v9 21,317 / 0.291; Item-6 v6 (Muwatta 1,390 / 0.532, Darimi 3,174 / 0.281, Ibn Khuzayma 2,467 / 0.235, Ibn Hibban 6,357 / 0.132).
-- Tirmidhi blind (held out): ρ_fused 0.285 (was 0.240), strong / weak strata AUC 0.703 (was 0.675), n = 2,210.
+- Tirmidhi blind (held out): ρ_fused 0.285 (was 0.240), strong / weak strata AUC 0.703 (was 0.675), n = 2,210. On the 2,183 units scored in both stacks: 0.241 → 0.282. More attested links raise scores by themselves, so ρ is a consistency check, not proof of identity (decision 127 C).
 - Daraqutni base / div / mursal 79/78/79 of 92 (was 77/77/78). Sufyan ibn Husayn → al-Zuhri Δ −0.622.
-- 'Ilal, ent4 bindings: Mode A frozen Top-1 / Top-2 / category 37/71/49 of 102 (was 38/75/49 of 106); Mode B 51/88 (was 47/88). The Mode A fall is on record as a regression; review 132 found no bad graph edge behind it.
+- 'Ilal, ent4 bindings: Mode A frozen Top-1 / Top-2 / category 37/71/49 of 102 (was 38/75/49 of 106); Mode B 51/88 (was 47/88). The Mode A fall is on record as a regression. Review 132 audited the graph step only (41/103 on e16 with g4 → 37/102): none of its seven lost cases comes from a bad graph edge.
 - Binder golden 48/50 (was 47/50).
-- A2 labels (`a2_labels_v4.jsonl`, 72,881 chained units): MARFU_MUSNAD 47,288, MARFU_HUKMAN 653, MARFU_MURSAL 415, MAWQUF 1,599, MAQTU 1,109, UNRESOLVED 21,817. Acceptance set (run by Antigravity): exact 58/83, decided 54/55, headline 39/39.
-- Clusters `stem11`: 5,127 clusters; 4,332 fused; mean gain +0.101; 2 negative gains.
-- Item D v6: `gate_bad` 0. Item G v6: 7,479 rows, 0 inverted; median width 0.109 (was 0.099), p90 0.173.
+- A2 labels (`a2_labels_v4.jsonl`, 72,881 chained units): MARFU_MUSNAD 47,288, MARFU_HUKMAN 653, MARFU_MURSAL 415, MAWQUF 1,599, MAQTU 1,109, UNRESOLVED 21,817. Acceptance set (run by Antigravity): exact 58/83, decided 54/55, headline 39/39 without MARFU_MURSAL, 41/41 with it. The 40/40 above counts MARFU_MURSAL; without it the e14 figure is 38/38.
+- Clusters `stem11`: 5,127 clusters; 4,332 fused; mean gain +0.101; 2 negative gains. Muttafaq 245, fused median 0.487 (was 250, 0.473).
+- Known wrong binds carried: 16 chains of Usama b. Zayd the Companion (331) go to al-Laythi (332), and Bukhari 1 opens with 2573, not al-Humaydi (2863).
+- Item D v6: 5,092 core narrators, `gate_bad` 0. Item G v6: 7,479 rows, 0 NaN, 0 inverted, 6 zero-width (was 10); median width 0.109 (was 0.099), p90 0.173.

@@ -38,15 +38,17 @@ file into a scratch directory under the name the script opens. Never run a scrip
 
 | canonical file | staged as |
 |---|---|
-| `tahdhib_merged_v49ksc.jsonl` | `tahdhib_merged_v49ks.jsonl` |
+| `tahdhib_merged_v49ksc.jsonl` | `tahdhib_merged_v49ks.jsonl` for the binder and the scripts after it; the same name for `fit_pass2_rank9.py` and `layer3_build_ent22.py` |
 | `graph_v49g6.jsonl` | `graph_v49g2.jsonl` for the binder; `graph_v49g4.jsonl` for `fit_pass2_rank9.py` and `layer3_build_ent22.py` |
-| `fit_pass1_ent21_posteriors.json` | `fit_pass1_ent19_posteriors.json` for the binder |
+| `fit_pass1_ent21_posteriors.json` | `fit_pass1_ent19_posteriors.json` for the binder; the same name for `fit_pass2_rank9.py` and `layer3_build_ent22.py` |
 | `pass2_delta_pair_rank10.jsonl` | `pass2_delta_pair_rank5b.jsonl` for the binder; `pass2_delta_pair_rank9.jsonl` for `layer3_build_ent22.py` |
 | `layer3_edges_ent23.jsonl` | `layer3_edges_ent20h.jsonl` |
 | `six_books_fused_v66.json`, `musnad_ahmad_scored_v9.json`, `item6_books_fused_v6.json` | the same names for A2 (`a2_run4.py`), clusters, Item D and Item G |
 
 Other inputs, from the repo:
-- `data/artifacts/`: `tadlis_tiers_e4_flat.json`, `itemA_stub_audit.json`, `tirmidhi_grades.json`;
+- `data/artifacts/`: `tadlis_tiers_e4_flat.json`, `itemA_stub_audit.json`, `tirmidhi_grades.json`; also `fit_pass1_ent21_params.json`
+  for `fit_pass2_rank9.py` and `sama_e4.jsonl` for `layer3_build_ent22.py`;
+- `engine/`: `stemmer.py` beside `cluster_stem11.py`, `tirmidhi_validate_v62.py` beside `itemG_calibrate6.py`;
 - the Six Books texts: `data/artifacts/{bukhari,muslim,abudawud,tirmidhi,nasai,ibnmajah}.txt`;
 - `data/units/`: `musnad_units.jsonl` and the guard-on `item6_units_*_prod.jsonl`.
 Graph staging: `collaboration/claude_inbox/round-130/README.md`. Binder run order: `round-124/README.md`, with the e16 scripts above.
