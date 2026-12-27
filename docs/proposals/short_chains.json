@@ -1,0 +1,428 @@
+{
+ "books": {
+  "bukhari": {
+   "hadiths": 7064,
+   "hadiths with a score": 5834,
+   "chains": 7173,
+   "chains whole": 2089,
+   "chains with a name left out in the middle": 1090,
+   "chains short or with a name left out in the middle": 5471,
+   "short chains whose last man was set by Ahmad's section heading": 0,
+   "hadiths with a short chain": 4836,
+   "scored hadiths that use a short chain": 4519,
+   "hadiths with a swallowed name": 9,
+   "hadiths with a name left out in the middle": 1069,
+   "hadiths where every chain is short": 4826,
+   "chains short": 4900,
+   "cause: end of the name not seen": 4418,
+   "last name left out: a famous Companion": 2766,
+   "names left out: 1": 4399,
+   "last name left out: another name": 1607,
+   "chains no name": 173,
+   "cause: 30-letter rule": 458,
+   "names left out: 2": 452,
+   "last name left out: a relative («his father»)": 242,
+   "names left out: 3 or more": 49,
+   "last name left out: somebody unnamed": 20,
+   "last name left out: a Companion by the biographies": 265,
+   "cause: limit of 12 names or 1200 letters": 24,
+   "chains swallowed": 9,
+   "chains joins": 2
+  },
+  "muslim": {
+   "hadiths": 4638,
+   "hadiths with a score": 3649,
+   "chains": 5111,
+   "chains short": 3854,
+   "chains with a name left out in the middle": 1804,
+   "chains short or with a name left out in the middle": 4599,
+   "short chains whose last man was set by Ahmad's section heading": 0,
+   "cause: end of the name not seen": 3205,
+   "last name left out: a famous Companion": 2222,
+   "names left out: 2": 219,
+   "hadiths with a short chain": 3551,
+   "scored hadiths that use a short chain": 2922,
+   "hadiths with a swallowed name": 5,
+   "hadiths with a name left out in the middle": 1605,
+   "hadiths where every chain is short": 3458,
+   "names left out: 1": 3577,
+   "chains whole": 1075,
+   "last name left out: another name": 1169,
+   "cause: 30-letter rule": 623,
+   "chains no name": 170,
+   "last name left out: a Companion by the biographies": 248,
+   "last name left out: somebody unnamed": 9,
+   "names left out: 3 or more": 58,
+   "last name left out: a relative («his father»)": 206,
+   "cause: limit of 12 names or 1200 letters": 26,
+   "chains swallowed": 5,
+   "chains joins": 7
+  },
+  "abudawud": {
+   "hadiths": 5131,
+   "hadiths with a score": 4045,
+   "chains": 5257,
+   "chains short": 3728,
+   "chains with a name left out in the middle": 803,
+   "chains short or with a name left out in the middle": 4154,
+   "short chains whose last man was set by Ahmad's section heading": 0,
+   "cause: end of the name not seen": 3073,
+   "last name left out: a famous Companion": 1672,
+   "names left out: 1": 3602,
+   "hadiths with a short chain": 3646,
+   "scored hadiths that use a short chain": 3042,
+   "hadiths with a swallowed name": 56,
+   "hadiths with a name left out in the middle": 776,
+   "hadiths where every chain is short": 3642,
+   "last name left out: another name": 1316,
+   "chains no name": 141,
+   "chains whole": 1332,
+   "cause: 30-letter rule": 641,
+   "last name left out: a Companion by the biographies": 267,
+   "last name left out: a relative («his father»)": 418,
+   "cause: limit of 12 names or 1200 letters": 14,
+   "names left out: 2": 100,
+   "last name left out: somebody unnamed": 55,
+   "chains swallowed": 56,
+   "names left out: 3 or more": 26
+  },
+  "tirmidhi": {
+   "hadiths": 4216,
+   "hadiths with a score": 3603,
+   "chains": 4319,
+   "chains short": 3096,
+   "chains with a name left out in the middle": 926,
+   "chains short or with a name left out in the middle": 3535,
+   "short chains whose last man was set by Ahmad's section heading": 0,
+   "cause: end of the name not seen": 2512,
+   "last name left out: a relative («his father»)": 272,
+   "names left out: 1": 3001,
+   "hadiths with a short chain": 3031,
+   "scored hadiths that use a short chain": 2693,
+   "hadiths with a swallowed name": 17,
+   "hadiths with a name left out in the middle": 895,
+   "hadiths where every chain is short": 3029,
+   "chains no name": 89,
+   "chains whole": 1116,
+   "last name left out: a famous Companion": 1668,
+   "last name left out: another name": 916,
+   "last name left out: a Companion by the biographies": 220,
+   "cause: 30-letter rule": 552,
+   "cause: limit of 12 names or 1200 letters": 32,
+   "names left out: 2": 81,
+   "names left out: 3 or more": 14,
+   "chains swallowed": 17,
+   "last name left out: somebody unnamed": 20,
+   "chains joins": 1
+  },
+  "nasai": {
+   "hadiths": 5702,
+   "hadiths with a score": 4588,
+   "chains": 6284,
+   "chains short": 3590,
+   "chains with a name left out in the middle": 857,
+   "chains short or with a name left out in the middle": 4182,
+   "short chains whose last man was set by Ahmad's section heading": 0,
+   "cause: end of the name not seen": 2438,
+   "last name left out: a famous Companion": 1793,
+   "names left out: 1": 3356,
+   "hadiths with a short chain": 3264,
+   "scored hadiths that use a short chain": 2965,
+   "hadiths with a swallowed name": 125,
+   "hadiths with a name left out in the middle": 777,
+   "hadiths where every chain is short": 3261,
+   "cause: 30-letter rule": 1149,
+   "last name left out: another name": 1225,
+   "chains whole": 2370,
+   "last name left out: a relative («his father»)": 336,
+   "chains no name": 185,
+   "names left out: 2": 212,
+   "chains swallowed": 139,
+   "last name left out: a Companion by the biographies": 193,
+   "cause: limit of 12 names or 1200 letters": 3,
+   "last name left out: somebody unnamed": 43,
+   "names left out: 3 or more": 22
+  },
+  "ibnmajah": {
+   "hadiths": 4312,
+   "hadiths with a score": 3758,
+   "chains": 4343,
+   "chains short": 3466,
+   "chains with a name left out in the middle": 622,
+   "chains short or with a name left out in the middle": 3738,
+   "short chains whose last man was set by Ahmad's section heading": 0,
+   "cause: end of the name not seen": 2765,
+   "last name left out: a famous Companion": 2015,
+   "names left out: 1": 3371,
+   "hadiths with a short chain": 3441,
+   "scored hadiths that use a short chain": 3092,
+   "hadiths with a swallowed name": 31,
+   "hadiths with a name left out in the middle": 614,
+   "hadiths where every chain is short": 3440,
+   "last name left out: another name": 797,
+   "cause: 30-letter rule": 689,
+   "last name left out: a relative («his father»)": 338,
+   "last name left out: a Companion by the biographies": 313,
+   "names left out: 2": 79,
+   "chains whole": 753,
+   "cause: limit of 12 names or 1200 letters": 12,
+   "chains swallowed": 31,
+   "chains no name": 93,
+   "names left out: 3 or more": 16,
+   "last name left out: somebody unnamed": 3
+  },
+  "ahmad": {
+   "hadiths": 26125,
+   "hadiths with a score": 21999,
+   "chains": 26368,
+   "chains short": 17513,
+   "chains with a name left out in the middle": 3589,
+   "chains short or with a name left out in the middle": 19573,
+   "short chains whose last man was set by Ahmad's section heading": 70,
+   "cause: 30-letter rule": 3374,
+   "last name left out: a famous Companion": 9244,
+   "names left out: 1": 16540,
+   "hadiths with a short chain": 17379,
+   "scored hadiths that use a short chain": 15613,
+   "hadiths with a swallowed name": 84,
+   "hadiths with a name left out in the middle": 3545,
+   "hadiths where every chain is short": 17374,
+   "chains no name": 545,
+   "cause: end of the name not seen": 14104,
+   "last name left out: another name": 5364,
+   "last name left out: a relative («his father»)": 1433,
+   "chains whole": 8226,
+   "last name left out: somebody unnamed": 325,
+   "last name left out: a Companion by the biographies": 1147,
+   "names left out: 2": 880,
+   "names left out: 3 or more": 93,
+   "cause: limit of 12 names or 1200 letters": 35,
+   "chains swallowed": 84
+  }
+ },
+ "total": {
+  "hadiths": 57188,
+  "hadiths with a score": 47476,
+  "chains": 58855,
+  "chains whole": 16961,
+  "chains with a name left out in the middle": 9691,
+  "chains short or with a name left out in the middle": 45252,
+  "hadiths with a short chain": 39148,
+  "scored hadiths that use a short chain": 34846,
+  "hadiths with a swallowed name": 327,
+  "hadiths with a name left out in the middle": 9281,
+  "hadiths where every chain is short": 39030,
+  "chains short": 40147,
+  "cause: end of the name not seen": 32515,
+  "last name left out: a famous Companion": 21380,
+  "names left out: 1": 37846,
+  "last name left out: another name": 12394,
+  "chains no name": 1396,
+  "cause: 30-letter rule": 7486,
+  "names left out: 2": 2023,
+  "last name left out: a relative («his father»)": 3245,
+  "names left out: 3 or more": 278,
+  "last name left out: somebody unnamed": 475,
+  "last name left out: a Companion by the biographies": 2653,
+  "cause: limit of 12 names or 1200 letters": 146,
+  "chains swallowed": 341,
+  "chains joins": 10,
+  "short chains whose last man was set by Ahmad's section heading": 70
+ },
+ "Bukhari beside the K2 names": {
+  "joins here, ends there": 1,
+  "joins here, goes on": 1,
+  "no name here, goes on": 4,
+  "no name here, last name not found there": 163,
+  "short here, ends there": 149,
+  "short here, goes on": 4341,
+  "short here, last name not found there": 343,
+  "swallowed here, goes on": 7,
+  "swallowed here, last name not found there": 2,
+  "whole here, ends there": 1658,
+  "whole here, goes on": 63,
+  "whole here, last name not found there": 330
+ },
+ "Bukhari beside the hand-read chains (dev, dev2)": {
+  "no name here, last name not found there": 3,
+  "short here, ends there": 1,
+  "short here, goes on": 33,
+  "short here, last name not found there": 1,
+  "whole here, ends there": 20,
+  "whole here, last name not found there": 2
+ },
+ "hand-read chains that disagree": [
+  [
+   "3710",
+   "short",
+   "ابيه",
+   [
+    "ابي عثمان"
+   ],
+   []
+  ]
+ ],
+ "hadiths that stop at «his father» before «his grandfather» (B14 found 455)": 482,
+ "last names left out most often": [
+  [
+   "ابو هريره",
+   4271
+  ],
+  [
+   "عائشه",
+   3423
+  ],
+  [
+   "ابن عباس",
+   2447
+  ],
+  [
+   "ابيه",
+   2072
+  ],
+  [
+   "ابن عمر",
+   2002
+  ],
+  [
+   "انس",
+   1463
+  ],
+  [
+   "انس بن مالك",
+   1149
+  ],
+  [
+   "جابر",
+   958
+  ],
+  [
+   "عبد الله",
+   710
+  ],
+  [
+   "علي",
+   601
+  ],
+  [
+   "جابر بن عبد الله",
+   559
+  ],
+  [
+   "جده",
+   527
+  ],
+  [
+   "ابو سعيد الخدري",
+   486
+  ],
+  [
+   "عبد الله بن عمر",
+   365
+  ],
+  [
+   "عبد الله بن عمرو",
+   320
+  ],
+  [
+   "ام سلمه",
+   259
+  ],
+  [
+   "ابو ذر",
+   219
+  ],
+  [
+   "ابو سعيد",
+   217
+  ],
+  [
+   "ابو موسي",
+   204
+  ],
+  [
+   "حذيفه",
+   196
+  ],
+  [
+   "جابر بن سمره",
+   194
+  ],
+  [
+   "عبد الله بن مسعود",
+   178
+  ],
+  [
+   "البراء",
+   176
+  ],
+  [
+   "نافع",
+   167
+  ],
+  [
+   "ابن مسعود",
+   161
+  ],
+  [
+   "عمران بن حصين",
+   161
+  ],
+  [
+   "البراء بن عازب",
+   154
+  ],
+  [
+   "عمر",
+   144
+  ],
+  [
+   "ابو امامه",
+   142
+  ],
+  [
+   "ابن شهاب",
+   134
+  ],
+  [
+   "سهل بن سعد",
+   119
+  ],
+  [
+   "علي بن ابي طالب",
+   119
+  ],
+  [
+   "الزهري",
+   113
+  ],
+  [
+   "ابو بن كعب",
+   109
+  ],
+  [
+   "عمر بن الخطاب",
+   107
+  ],
+  [
+   "ابو قتاده",
+   100
+  ],
+  [
+   "النعمان بن بشير",
+   97
+  ],
+  [
+   "زيد بن ثابت",
+   96
+  ],
+  [
+   "عقبه بن عامر",
+   95
+  ],
+  [
+   "عروه بن الزبير",
+   95
+  ]
+ ]
+}

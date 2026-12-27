@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B15 links marked where the text says more than a name (2026-12-27), `automation/demos/2026-12-27-2045-B15.md`. Each automated run adds a note under
+**Latest demo:** B16 report on chains that stop too early (2026-12-27), `automation/demos/2026-12-27-2337-B16.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B16 (2026-12-27):** a report, nothing new on screen. In the Six Books and Aḥmad 68% of the stored chains stop before the last man of the isnad, often the Companion, and 73% of the
+  stored scores there use such a chain. Compare the text and the chain at `#/hadith/bukhari/@927`: the text goes on «from Ibn ʿUmar», the chain ends at Nāfiʿ. See
+  `docs/proposals/short_chains.md`. Scores are unchanged.
 - **B15 (2026-12-27):** a hadith page now also marks links where the text says more than a name, such as «a man called Daysam» or «ʿAlī, saying …», and the engine took someone
   else: 459 links on 440 pages, 138 with a likely person; 370 stored scores use one. Try `#/hadith/abudawud/@1563` and `#/hadith/bukhari/@2472`. Scores are unchanged. The
   hosted copy does not have this yet.
