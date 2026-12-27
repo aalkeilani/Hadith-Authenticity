@@ -194,13 +194,13 @@ v49e16 (decision 127) = v49e15 + a rescue of candidates cut by the ten-best prun
 Output: six_books_fused_v66.json.
 
 v49e17 (decision 129, rule C): the article on a man's first name. A mention that opens «الX» also reads as
-«X» for the backbone rows whose own name opens with X: «الليث بن سعد» is the row «ليث بن سعد» 4727, whom
+«X» for the rows whose own name opens with X: «الليث بن سعد» is the row «ليث بن سعد» 4727, whom
 e16 missed for his son Shuʿayb b. al-Layth 8990. The reading is added per candidate, so a row headed «الX»
 matches as before.
 Rule A: headers are cut at 120 characters (extract13.py), so a long name lost its nisba or kunya («الحميدي» of
-2863). header_names1.py reads the rest of the name from the entry text; it joins the full header (fulls,
+2863). header_names2.py reads the rest of the name from the entry text; it joins the full header (fulls,
 full_toks), never the core, and only after the alias map is built. Everything else is e16.
-New input: header_names_v1.jsonl.
+New input: header_names_v2.jsonl (header_names2.py; review 134 rejected v1, whose words were often not the man's own).
 Output: six_books_fused_v67.json.
 """
 import json, re, sys, time, unicodedata
@@ -853,9 +853,11 @@ def _head_ism(ci):
     while c and (not c[0] or c[0] in _SIGLA or any(ch.isdigit() for ch in c[0]) or len(c[0]) == 1):
         c = c[1:]
     return _acc_fold(c[0]) if c else ''
-ISM_ROWS = defaultdict(set)   # v49e17 C: backbone rows by the first word of their own name
-for _i in range(min(9831, len(rows))):
-    ISM_ROWS[_head_ism(_i)].add(_i)
+ISM_ROWS = defaultdict(set)   # v49e17 C: rows by the first word of their own name
+for _i in range(len(rows)):   # review 134: synthesis rows too («الحجاج بن محمد» is 10035), not fragments, the
+    # unnamed, or a second row of a man with a backbone row (10650 took «الفضيل بن عياض» from 9294)
+    if _i < 9831 or (_i not in FRAGMENT and _head_ism(_i) not in ANON_TERMINAL and _backbone_swap(_i) == _i):
+        ISM_ROWS[_head_ism(_i)].add(_i)
 ISM_ROWS.pop('', None)
 ISM_ROWS = dict(ISM_ROWS)
 def _bind_dp(mentions, ban=frozenset()):
@@ -1204,7 +1206,7 @@ for _a, _t in sorted(ALIAS.items()):
         teachers_of.setdefault(_t, set()).add(_x); students_of[_x].add(_t)
 # v49e17 A: after the alias map, which is decided on the headers as they stand: a restored «الطيالسي» on 3094
 # made the pointer 7297 «أبو الوليد الطيالسي» ambiguous and cost 6024 his alias.
-for _l in open('header_names_v1.jsonl', encoding='utf-8'):   # v49e17 A: the end of the names cut at 120 characters
+for _l in open('header_names_v2.jsonl', encoding='utf-8'):   # v49e17 A: the end of the names cut at 120 characters
     _r = json.loads(_l); _u = _r['uid']; _n = header_full(_r['name'])
     fulls[_u] = fulls[_u] + ' ، ' + _n
     for _t in {x.strip('.,؛:،') for x in _n.split()} - {''}:

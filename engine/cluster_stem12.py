@@ -1,5 +1,5 @@
 """cluster_stem12 (decision 129): cluster_stem11 on fusion_v49e17, i.e. with the names of decision 129 (a man headed «ليث» is also read as «الليث», and names cut at 120
-characters get their nisba and kunya back from header_names_v1.jsonl, a new input).
+characters get their nisba and kunya back from header_names_v2.jsonl, a new input).
 Method unchanged. Reads six_books_fused_v67, musnad_ahmad_scored_v10, item6_books_fused_v7. Outputs:
 eleven_books_clusters_stem12.json, item7_cluster_units_v7.jsonl.
 cluster_stem11 header:

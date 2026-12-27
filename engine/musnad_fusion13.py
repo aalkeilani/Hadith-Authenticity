@@ -1,5 +1,5 @@
 """musnad_fusion13 (decision 129): musnad_fusion12 on fusion_v49e17, i.e. with the names of decision 129 (a man headed «ليث» is also read as «الليث», and names cut at 120
-characters get their nisba and kunya back from header_names_v1.jsonl, a new input).
+characters get their nisba and kunya back from header_names_v2.jsonl, a new input).
 Method unchanged. Writes musnad_ahmad_scored_v10.json.
 musnad_fusion12 header:
 

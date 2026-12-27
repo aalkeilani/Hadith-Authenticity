@@ -132,7 +132,8 @@ b. Yaḥyā, Aḥmad b. ʿAbd Allāh b. Yūnus). Those rows are the next thing t
 | Muwaṭṭaʾ, Dārimī, Ibn Khuzayma, Ibn Ḥibbān | 13,388 → 13,503 | 3 |
 
 Clusters 5,127 → 5,136. Two clusters still fuse below their best single chain, as before. Among scored clusters the mean
-gain falls from 0.1006 to 0.0997. A2 labels: 72,881 rows, 137 change; 126 leave UNRESOLVED and 7 enter it.
+gain falls from 0.1006 to 0.0997. A2 labels: 72,881 rows, 136 change; 125 leave UNRESOLVED and 7 enter it (first
+written as 137 and 126, a miscount).
 
 **Narrators, all books:** al-Layth 4727 goes from 662 to 2,180 bound hops and his son Shuʿayb 8990 from 1,137 to 138.
 al-Muʿtamir b. Sulaymān 5591 gains 204 and Ḥajjāj b. Arṭāt 9825 gains 193. Some large losses are repairs: 96 hops of
@@ -166,3 +167,50 @@ its bound chain differ in length.
   one. Is that enough to promote e17, or should it wait for the two gaps in Q5?
 - **Q5.** Next step: let rule C read synthesis rows too («الحجاج بن محمد»), and leave a collector-side teacher unbound when
   no row carries his name. Agree, and in that order?
+
+## Review 134 and the revision
+
+Review 134 (`collaboration/reviews/134-antigravity.md`) held e17. It reproduced the build and the gates, and ruled: Q1 accept;
+Q2 merge PR #1 and `promote-e16-g6` as planned, e17 in the next promotion; Q3 a new chain-level golden set, labelled by the
+reviewer, never fitted; Q4 fix the two faults below, sample again, then promote; Q5 agreed, abstention goes to e18.
+
+Faults it found, both Claude's:
+
+- 105 of the 262 restored names held words that are not the man's own. `engine/header_names2.py` replaces `header_names1.py`:
+  260 rows, 685 words, all read by Claude. Output `header_names_v2.jsonl`.
+- `smp_oos.py` dropped the whole Musnad without saying so. `round-134/smp_all.py` samples all 11 books and drops nothing.
+
+Rule C now reads synthesis rows too. A second row of a man who has a backbone row is left out: in a first revision
+al-Fuḍayl b. ʿIyāḍ 9294 moved to his duplicate 10650 (11 hops). Leaving those rows out changed 21 hops in 13 units: 12 right
+(al-Fuḍayl back on 9294, one Layth b. Abī Sulaym), 5 move Qutayba 4584 to his own laqab row 8030, and 4 are worse
+(al-Fuḍayl → 1786, al-ʿAbbās b. ʿAbd Allāh 10240 → 4480, Hishām b. Ḥassān 6013 → 9596, al-Aʿmash 2296 → 9456).
+
+| corpus | units scored, e16 → e17 final | scored before, not now |
+|---|---|---|
+| Six Books | 26,221 → 26,435 | 3 |
+| Musnad | 21,317 → 21,452 | 2 |
+| Muwaṭṭaʾ, Dārimī, Ibn Khuzayma, Ibn Ḥibbān | 13,388 → 13,503 | 2 |
+
+Unbound hops fall from 16,529 to 15,825. al-Layth 662 → 2,180, al-Ḥumaydī 0 → 82, Abū al-Ṭufayl 2686 18 → 146, Abū Idrīs
+2689 9 → 136. Clusters 5,138, of which 4,343 fused; mean gain 0.0996; 2 negative.
+
+**Gates, final binder:** Dāraquṭnī 79/78/79 of 92; Mode A top-1 38, top-2 73, category 52 of 106; Mode B 51/88; ʿIlal fully
+bound 174/269; binder golden 48/50 (23 and 47 fail, as before); Tirmidhī ρ 0.285, AUC 0.706, n = 2,230.
+
+**Fresh samples, e16 → revised e17** (70 random changes, seeds 13501 and 13502, without al-Layth and al-Ḥumaydī, read by
+Claude; drawn before the 21-hop change above):
+
+| books | right | lost a right binding | wrong before too |
+|---|---|---|---|
+| Six Books | 29 of 35 | 1 (al-Maqburī 2072 → 8818) | 5 |
+| other five | 29 of 35 | 1 (al-ʿAbbās b. al-Walīd al-Narsī 10246 → 2757) | 5 |
+
+**58 of 70 (83 %), still below the 90 % bar.** The revision also made losses that the first e17 did not have. In one
+chain ʿĀṣim al-Aḥwal 9064 → 2658 and Anas b. Mālik 574 → 575: the old bindings leaned on a wrong neighbour that the cleaned
+names removed, and the graph has no edge to hold them.
+
+## For the reviewer, review 135
+
+- **Q6.** e17 repairs about 29 changed hops for each one it breaks, but misses the 90 % bar because it leaves or moves hops that
+  were wrong before. Promote now, or hold until e18 lets such names stay unbound?
+- **Q7.** Is the duplicate-row exclusion right, given its 4 worse hops of 21?

@@ -1,5 +1,5 @@
 """a2_run5 (decision 129): a2_run4 on fusion_v49e17, i.e. with the names of decision 129 (a man headed «ليث» is also read as «الليث», and names cut at 120
-characters get their nisba and kunya back from header_names_v1.jsonl, a new input).
+characters get their nisba and kunya back from header_names_v2.jsonl, a new input).
 Method unchanged. Classifier unchanged (a2_classify3). Reads six_books_fused_v67, musnad_ahmad_scored_v10,
 item6_books_fused_v7. Writes a2_labels_v5.jsonl and a2_stats_v5.json.
 a2_run4 header:

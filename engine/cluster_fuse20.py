@@ -1,5 +1,5 @@
 """cluster_fuse20 (decision 129): cluster_fuse19 on fusion_v49e17, i.e. with the names of decision 129 (a man headed «ليث» is also read as «الليث», and names cut at 120
-characters get their nisba and kunya back from header_names_v1.jsonl, a new input).
+characters get their nisba and kunya back from header_names_v2.jsonl, a new input).
 Method unchanged. Reads the e17 outputs and eleven_books_clusters_stem12.json. Output:
 eleven_books_clusters_fused_stem12.json.
 cluster_fuse19 header:

@@ -1,5 +1,5 @@
 """itemG_mc7 (decision 129): itemG_mc6 on fusion_v49e17, i.e. with the names of decision 129 (a man headed «ليث» is also read as «الليث», and names cut at 120
-characters get their nisba and kunya back from header_names_v1.jsonl, a new input).
+characters get their nisba and kunya back from header_names_v2.jsonl, a new input).
 Method unchanged. Output: report_layer_intervals_v7.jsonl.
 itemG_mc6 header:
 

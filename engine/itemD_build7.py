@@ -1,5 +1,5 @@
 """itemD_build7 (decision 129): itemD_build6 on fusion_v49e17, i.e. with the names of decision 129 (a man headed «ليث» is also read as «الليث», and names cut at 120
-characters get their nisba and kunya back from header_names_v1.jsonl, a new input).
+characters get their nisba and kunya back from header_names_v2.jsonl, a new input).
 Method unchanged. Columns and gate unchanged. Outputs: tahdhib_core_columns_v7.jsonl, itemD_stats_v7.json.
 itemD_build6 header:
 
