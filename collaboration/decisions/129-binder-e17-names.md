@@ -1,6 +1,6 @@
 # 129 — Binder e17: names the binder cannot see («الليث», «الحميدي»)
 
-**Status:** open; rule C built as `engine/fusion_v49e17.py`, not refitted or gated; A and B are trials. Opened by Claude (builder), 2026-12-27.
+**Status:** open; rule C built as `engine/fusion_v49e17.py`, gated on the six books; A and B are trials. Opened by Claude (builder), 2026-12-27.
 **Continues:** decision 128 section J, backlog item 1 (al-Ḥumaydī 2863), reviews 132 and 133.
 **Baseline:** the stack on `claude/promote-e16-g6` (binder e16, graph g6).
 
@@ -63,9 +63,24 @@ books it changes 2,218 hops: 1,158 go to al-Layth 4727, 201 unbound hops bind, 2
 
 30 random changes that do not go to al-Layth (seed 12902, read by Claude; `round-134/sample_e17_notlayth30.txt`): 21 new
 bindings are right, 8 are wrong, 1 is unbound. Of the 8, seven were wrong before as well, and one is a real loss:
-«سعيد المقبري» 2072 → 8818. So the changes outside al-Layth miss the 90 % bar at 21/30. The 1,158 al-Layth hops were
-not sampled. Known gaps: «الليث» goes to Layth b. Abī Sulaym 9328 in some chains (al-Layth from Nāfiʿ), and «الأشعث»
+«سعيد المقبري» 2072 → 8818. So the changes outside al-Layth miss the 90 % bar at 21/30. Of the 1,158
+al-Layth hops, 25 at random (seed 12903) are 25/25 right. Known gaps: «الليث» goes to Layth b. Abī Sulaym 9328 in some chains (al-Layth from Nāfiʿ), and «الأشعث»
 from his father goes to Ibn Sawwār 527, not to Ibn Abī al-Shaʿthāʾ 529.
+
+**Gates, e16 → e17 rule C (both on g6, rank10, ent23)**
+
+| gate | e16 | e17 C |
+|---|---|---|
+| Dāraquṭnī, of 92 (floor 74) | 79 / 78 / 79 | 79 / 78 / 79 |
+| ʿIlal Mode A, frozen Top-1; Top-2; category | 37; 71; 49 of 102 | 39; 72; 52 of 105 |
+| ʿIlal Mode B | 51/88 | 51/88 |
+| ʿIlal cases fully bound, of 269 | 168 | 173 |
+| binder golden | 48/50 | 48/50 (the same two fail) |
+| Tirmidhī blind ρ fused; AUC | 0.285; 0.703 (n = 2,210) | 0.283; 0.704 (n = 2,226) |
+| six-book units scored | 26,221 | 26,364 |
+
+The gates barely move although some 1,150 chains changed a central narrator. They cannot see this kind of error (Q3).
+Not run yet: Musnad, Item 6, A2, clusters, Items D and G.
 
 ## For the reviewer
 
