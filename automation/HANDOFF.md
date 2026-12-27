@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A12, B1–B6, C1, C2. R1–R17, C3, C4, B7–B13, D1–D6 done. Next: B14, B15, then D7.
+- Done: Track K (K1a–K10), A0–A12, B1–B6, C1, C2. R1–R17, C3, C4, B7–B14, D1–D6 done. Next: A13, B15, B16, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (183 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `python3 -m unittest discover -s tests` (190 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -89,6 +89,8 @@ source of truth. This file holds what they do not say.
   `Select-Object -First`: PowerShell then stops it early. `kin_word` refuses «امراته» (B10 marks it) and «رجل», «شيخ» (no relatives, B13).
 - The binder also looks up words that name nobody: «رجل», «شيخ من أهل المدينة», «ذلك», 747 links (B13, `tools/audits/no_name.py`, seconds once `written_names.jsonl` exists). Its word
   lists are closed on purpose: «حكم», «سواء», «عسل» and «مسكين» look like words but are narrators there. `COULD_BE` holds five links that may be right.
+- «جده» is right only behind «أبيه» (B14, `tools/audits/grandfather_links.py`, 10 seconds with `--texts`). Its `HAND` table holds every other case, read by hand; the tool stops if the
+  data hold one that is not there. Stored chains of the Six Books and Ahmad often stop one name before the end of the isnad: never take the last row for the last man of the text (B16).
 - `run_demo.ps1 -Check` runs the whole test suite in one go, about 3 minutes: start it in the background.
 - Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
@@ -179,6 +181,8 @@ source of truth. This file holds what they do not say.
   unbound (564 links, B12), and may MURSAL be shown now that one in ten is wrong.
 - B10: should the binder refuse a row whose own name does not fit; and which rows to fix first (`docs/proposals/wrong_bindings.md`, «For Pax»).
 - B13: should the binder leave words that name nobody unbound, in every place of a chain (`docs/proposals/no_name.md`, «For Pax»).
+- B14: who is ʿAmr b. Shuʿayb's grandfather (64 links now, 250 more hadiths once chains no longer stop early); should «جده» stay open where «أبيه» is not before it; should the reader's
+  30-character stop go (`docs/proposals/grandfather_links.md`, «For Pax»).
 - B11: should the binder get a list of ten by-names (6,886 links), and should the Taqrib entries of rows such as 3482 be relinked before the next
   fit (`docs/proposals/namesake_bindings.md`, «For Pax»).
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads

@@ -1,0 +1,402 @@
+{
+ "links": {
+  "behind anyone else, unbound": 56,
+  "behind «his father», unbound": 115,
+  "behind anyone else, bound": 14,
+  "behind «his father», bound": 114,
+  "behind anyone else, chosen by the section": 1,
+  "behind «his father», chosen by the section": 2
+ },
+ "behind «his father»: rows": [
+  [
+   5001,
+   64
+  ],
+  [
+   4168,
+   15
+  ],
+  [
+   5566,
+   10
+  ],
+  [
+   5660,
+   4
+  ],
+  [
+   8676,
+   3
+  ],
+  [
+   8974,
+   3
+  ],
+  [
+   5588,
+   2
+  ],
+  [
+   918,
+   2
+  ],
+  [
+   5114,
+   2
+  ],
+  [
+   3574,
+   1
+  ],
+  [
+   9817,
+   1
+  ],
+  [
+   6387,
+   1
+  ],
+  [
+   2322,
+   1
+  ],
+  [
+   2726,
+   1
+  ],
+  [
+   9322,
+   1
+  ],
+  [
+   2026,
+   1
+  ],
+  [
+   9114,
+   1
+  ],
+  [
+   6362,
+   1
+  ]
+ ],
+ "wrong": {
+  "links": 23,
+  "words": 16,
+  "hadiths": 16,
+  "scored hadiths that use one": 15,
+  "marked by B10 to B13 already": 1
+ },
+ "read by hand": [
+  [
+   "bukhari",
+   4889,
+   0,
+   4,
+   9148,
+   3603,
+   "another isnad begins here: Hajjaj b. Abi Mani' from his grandfather; read as if 'Urwa said it"
+  ],
+  [
+   "muslim",
+   1186,
+   0,
+   2,
+   9276,
+   3401,
+   "'Abd Allah b. 'Isa's grandfather 'Abd al-Rahman b. Abi Layla; the row is his father"
+  ],
+  [
+   "nasai",
+   4843,
+   0,
+   4,
+   8991,
+   null,
+   "the text has «عن أبيه. عن جده»; the reader lost «أبيه», so the row is the father (see ʿAmr b. Shuʿayb)"
+  ],
+  [
+   "ibnmajah",
+   961,
+   0,
+   5,
+   794,
+   null,
+   "the text has «عن أبيه … عن جده»; the reader lost «أبيه»; the row is another Thabit; critics differ on the name"
+  ],
+  [
+   "ibnmajah",
+   1634,
+   0,
+   3,
+   8872,
+   9327,
+   "'Abd Allah b. Sa'id al-Maqburi's grandfather Abu Sa'id; the man before is wrong too"
+  ],
+  [
+   "ibnmajah",
+   2430,
+   0,
+   3,
+   8872,
+   9327,
+   "as 1634"
+  ],
+  [
+   "ibnmajah",
+   3298,
+   0,
+   3,
+   8872,
+   9327,
+   "as 1634"
+  ],
+  [
+   "muwatta",
+   398,
+   0,
+   3,
+   5114,
+   8489,
+   "Ibn Bujayd's grandmother Umm Bujayd; the row is a man"
+  ],
+  [
+   "ibn_hibban",
+   386,
+   0,
+   2,
+   8159,
+   3921,
+   "the mother's father, 'Ali b. al-Husayn b. Waqid"
+  ],
+  [
+   "ibn_hibban",
+   5496,
+   0,
+   5,
+   7088,
+   null,
+   "«جدة له يقال لها كبشة», a woman; the row is a man"
+  ],
+  [
+   "ahmad",
+   4468,
+   0,
+   3,
+   3171,
+   3482,
+   "Abu Bakr b. 'Ubayd Allah's grandfather Ibn 'Umar; the row is his father"
+  ],
+  [
+   "ahmad",
+   15375,
+   0,
+   4,
+   2365,
+   5669,
+   "Zayd b. Sallam's grandfather Abu Sallam Mamtur; the row is his father"
+  ],
+  [
+   "ahmad",
+   19113,
+   0,
+   3,
+   574,
+   null,
+   "al-Rabi' b. Anas's two grandfathers Zayd and Ziyad (rows 1961, 1914); the row is Anas b. Malik"
+  ],
+  [
+   "ahmad",
+   20348,
+   1,
+   4,
+   3328,
+   834,
+   "Jabir b. Samura, named in the text; the engine looked the word up as a name (B10 marks it)"
+  ]
+ ],
+ "chosen by the section": [
+  [
+   "ahmad",
+   981,
+   0,
+   3,
+   "جدته",
+   3954
+  ],
+  [
+   "ahmad",
+   1432,
+   0,
+   5,
+   "جده",
+   8755
+  ],
+  [
+   "ahmad",
+   1450,
+   0,
+   6,
+   "جده",
+   8755
+  ]
+ ],
+ "'Amr b. Shu'ayb": {
+  "chains through his father": 387,
+  "stop at his father": 275,
+  "'Abd Allah b. 'Amr named without «his grandfather»": 11,
+  "«his grandfather», no name": 64,
+  "-> his grandfather Muhammad (5001)": 64,
+  "the chain ends there": 53,
+  "books": {
+   "abudawud": 11,
+   "tirmidhi": 6,
+   "nasai": 2,
+   "ibnmajah": 2,
+   "muwatta": 2,
+   "darimi": 5,
+   "ibn_khuzayma": 16,
+   "ahmad": 20
+  },
+  "scored hadiths that use 5001 for him": 51,
+  "text names the grandfather": {
+   "links": 9,
+   "to 'Abd Allah's row": 0,
+   "list": [
+    [
+     "abudawud",
+     1686,
+     "جده عبد الله بن عمرو بن العاص",
+     8991
+    ],
+    [
+     "abudawud",
+     2234,
+     "جده عبد الله بن عمرو: ان امراه قالت: يا",
+     2573
+    ],
+    [
+     "abudawud",
+     4278,
+     "جده عبد الله بن عمرو بن العاص",
+     8991
+    ],
+    [
+     "nasai",
+     4910,
+     "جده عبد الله بن عمرو",
+     8722
+    ],
+    [
+     "ibnmajah",
+     1811,
+     "جده عبد الله بن عمرو",
+     8722
+    ],
+    [
+     "ibnmajah",
+     1904,
+     "جده عبد الله بن عمرو",
+     8722
+    ],
+    [
+     "ibnmajah",
+     2715,
+     "جدي عبد الله بن عمرو: ان",
+     6989
+    ],
+    [
+     "ahmad",
+     6913,
+     "جده عبد الله بن عمرو: ان وفد هوازن اتوا",
+     2573
+    ],
+    [
+     "ahmad",
+     6968,
+     "جده عبد الله بن عمرو: سئل",
+     2573
+    ]
+   ]
+  },
+  "Ahmad: section after R13": {
+   "not changed by R13": 13,
+   "عبد الله بن عمرو بن العاص": 7
+  }
+ },
+ "text goes on with «his grandfather», chain does not": {
+  "bukhari": {
+   "hadiths": 11,
+   "by the 30-letter rule": 0,
+   "'Amr b. Shu'ayb": 0,
+   "scored": 5
+  },
+  "muslim": {
+   "hadiths": 5,
+   "by the 30-letter rule": 1,
+   "'Amr b. Shu'ayb": 0,
+   "scored": 3
+  },
+  "abudawud": {
+   "hadiths": 70,
+   "by the 30-letter rule": 16,
+   "'Amr b. Shu'ayb": 36,
+   "scored": 40
+  },
+  "tirmidhi": {
+   "hadiths": 44,
+   "by the 30-letter rule": 11,
+   "'Amr b. Shu'ayb": 16,
+   "scored": 28
+  },
+  "nasai": {
+   "hadiths": 29,
+   "by the 30-letter rule": 18,
+   "'Amr b. Shu'ayb": 22,
+   "scored": 24
+  },
+  "ibnmajah": {
+   "hadiths": 74,
+   "by the 30-letter rule": 35,
+   "'Amr b. Shu'ayb": 37,
+   "scored": 49
+  },
+  "muwatta": {
+   "hadiths": 0,
+   "by the 30-letter rule": 0,
+   "'Amr b. Shu'ayb": 0,
+   "scored": 0
+  },
+  "darimi": {
+   "hadiths": 0,
+   "by the 30-letter rule": 0,
+   "'Amr b. Shu'ayb": 0,
+   "scored": 0
+  },
+  "ibn_khuzayma": {
+   "hadiths": 0,
+   "by the 30-letter rule": 0,
+   "'Amr b. Shu'ayb": 0,
+   "scored": 0
+  },
+  "ibn_hibban": {
+   "hadiths": 0,
+   "by the 30-letter rule": 0,
+   "'Amr b. Shu'ayb": 0,
+   "scored": 0
+  },
+  "ahmad": {
+   "hadiths": 222,
+   "by the 30-letter rule": 125,
+   "'Amr b. Shu'ayb": 139,
+   "scored": 160
+  },
+  "total": {
+   "hadiths": 455,
+   "scored": 309,
+   "by the 30-letter rule": 206,
+   "'Amr b. Shu'ayb": 250
+  }
+ }
+}

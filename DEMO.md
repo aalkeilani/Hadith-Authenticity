@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B13 links marked where the text names nobody, such as «a man» (2026-12-27), `automation/demos/2026-12-27-1143-B13.md`. Each automated run adds a note under
+**Latest demo:** B14 a report on who «his grandfather» is in the chains (2026-12-27), `automation/demos/2026-12-27-1442-B14.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B14 (2026-12-27):** a report, nothing new on screen. Where a text says «from his grandfather» without «from his father», the engine always has the wrong person (14 of 14), and 455
+  chains lose the grandfather altogether. It also collects what the critics say about ʿAmr b. Shuʿayb's grandfather. See `docs/proposals/grandfather_links.md`; an example is
+  `#/hadith/ahmad/@15375`. Scores are unchanged.
 - **B13 (2026-12-27):** a hadith page now also marks links where the text names nobody, only «a man», «a shaykh of Medina» or even «that»: 747 links on 709 pages, and
   580 stored scores use one. Try `#/hadith/ahmad/@1859`, where «men of the Ansar» became Abu Hanifa, and `#/narrator/8211`. Scores are unchanged. The hosted copy does
   not have this yet.
