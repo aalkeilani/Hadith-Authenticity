@@ -55,8 +55,9 @@ function scoreBar(u) {
     <div class="lbl" style="left:${100 * f}%">${pct(f)}</div></div>`;
 }
 
-// A10: links that go to the wrong man (B10 and B11 audits, not canonical). Same code in both builds.
-// kind: "name" (the written name cannot be his, B10), "namesake" (it could, but another is meant, B11), "probable" (the same, less certain)
+// A10: links that go to the wrong man (B10, B11 and D6 audits, not canonical). Same code in both builds.
+// kind: "name" (the written name cannot be his, B10), "namesake" (it could, but another is meant, B11), "probable" (the same, less certain),
+// "kin" (the text has a word such as «his uncle», looked up as a name, D6)
 // Does link i of a chain enter the stored score? (`used_part` in tools/audits/companion_effect.py)
 function inScore(chain, i) {
   const from = chain.lastIndexOf(null) + 1, used = chain.slice(from);
@@ -67,6 +68,7 @@ const WRONG_WHY = {
   name: "; this row is someone else.",
   namesake: "; the name could fit this row, but another person is meant.",
   probable: "; the name could fit this row, but another person is probably meant.",
+  kin: "; that is a relative, not a name, but the engine looked the word up as a name.",
 };
 const wrongBadge = (probable) => (probable ? '<span class="badge warn">probably wrong person</span>' : '<span class="badge bad">wrong person</span>');
 function wrongCard(card, w, href) {
@@ -569,7 +571,7 @@ function viewAbout() {
   <li><b>Memory / honesty</b> — the two latent traits fitted from the critics' words (graded-response model). Values are on the model's latent scale; ± is the posterior standard deviation.</li>
   <li><b>Synthesis row</b> — a narrator reconstructed from Taqrib cross-references rather than a full Tahdhib biography; evidence is thinner.</li>
   <li><b>Companion</b> — the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 412 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.</li>
-  <li><b>Wrong person</b> — a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.</li>
+  <li><b>Wrong person</b> — a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11), or the text only says «his uncle», «his mother» or the like and the engine looked the word up as a name (audit D6). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.</li>
   <li><b>Taqrib grade</b> — shown for comparison only. It was held out and never used to fit the model, so it serves as an independent check.</li>
   <li><b>No ṣaḥīḥ/ḍaʿīf labels</b> — by design (round 112). Scores are evidence-weighted estimates, not rulings.</li></ul></div>`;
 }
@@ -698,6 +700,7 @@ const AR_UI = {
   "wrong person": "راوٍ آخر", "probably wrong person": "راوٍ آخر على الأرجح", "The text says": "في النص", "; this row is someone else.": "، وهذه الترجمة لغيره.",
   "; the name could fit this row, but another person is meant.": "، وقد يوافق الاسم هذه الترجمة، لكن المقصود غيره.",
   "; the name could fit this row, but another person is probably meant.": "، وقد يوافق الاسم هذه الترجمة، لكن المقصود غيره على الأرجح.", "Likely:": "المرجَّح:",
+  "; that is a relative, not a name, but the engine looked the word up as a name.": "، وهذه صلة قرابة أو ولاء لا اسم، لكن المحرّك بحث عن الكلمة كأنها اسم.",
   "Links in this score marked as going to the wrong person:": "روابط في هذه الدرجة معلَّمة بأنها تشير إلى راوٍ آخر:", "(marked in the isnad below)": "(معلَّمة في الإسناد أدناه)",
   "The candidate chain was not checked.": "لم يُفحص السند المقترح.",
   "No link here is marked as wrong. A link can still be wrong: the checks do not find every mistake.": "لم يُعلَّم هنا رابط خاطئ. وقد يكون فيها خطأ، لأن الفحوص لا تكشف كل خطأ.",

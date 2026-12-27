@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** D6 whose words a report is, checked label by label (2026-12-27), `automation/demos/2026-12-27-0245-D6.md`. Each automated run adds a note under
+**Latest demo:** A12 «his uncle» and «his mother» marked as wrong links (2026-12-27), `automation/demos/2026-12-27-0537-A12.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -108,7 +108,8 @@ To check that everything works, run `./run_demo.sh --check`.
    flag lists the names the canonical chain misses. Then open Bukhari 2.
    *Wrong person:* in Bukhari 2 the text says Mālik, but the stored chain links to Yaḥyā b. Saʿīd. The mark under
    that card says so and offers the likely man. In position 6 (`#/hadith/bukhari/@5`) the text says al-Zuhrī, and the link goes to another
-   man called al-Zuhrī. An amber «probably» marks the least certain cases. A link without a mark can be wrong too.
+   man called al-Zuhrī. An amber «probably» marks the least certain cases. In position
+   177 (`#/hadith/bukhari/@176`) the text only says «his uncle», which the engine took for a name. A link without a mark can be wrong too.
    *Links:* open «Links» under a chain to see each hop's engine parameters. A
    highlighted row has no teacher–student edge in the graph, so the engine
    falls back to an era-gate estimate (Bukhari 2: ʿUrwa ← ʿĀʾisha).
@@ -147,6 +148,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A12 (2026-12-27):** a hadith page now also marks the links behind «his uncle», «his mother», «his brother» and similar words, which the engine looked
+  up as names: 450 links on 426 pages, and 355 stored scores use one. Try `#/hadith/bukhari/@176` and `#/narrator/8538`. Scores are unchanged. The
+  hosted copy does not have this yet.
 - **D6 (2026-12-27):** nothing new to see. The proposed labels for whose words a report is were read label by label: the Prophet's words were right in all
   60 read, a later man's words went from 9 wrong of 40 to 4 of 60. Also found: «his uncle», «his mother» and «his brother» are looked up as names in
   all eleven books, 450 links. Try `#/narrator/8538`, the woman who receives almost every «his uncle».

@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A11, B1–B6, C1, C2. R1–R17, C3, C4, B7–B11, D1–D6 done. Next: A12, then D7.
+- Done: Track K (K1a–K10), A0–A12, B1–B6, C1, C2. R1–R17, C3, C4, B7–B11, D1–D6 done. Next: B12, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (175 tests; about 3 minutes in one go, or 45 seconds with one process per file and per class of
+  `python3 -m unittest discover -s tests` (176 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -49,9 +49,9 @@ source of truth. This file holds what they do not say.
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, B9, R12, R15, R16, R17, A10 and A11 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11 and A12 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 and A11; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `style.css` (R16, A10), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A12; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `style.css` (R16, A10), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Commit messages carry no model name.
@@ -85,6 +85,7 @@ source of truth. This file holds what they do not say.
 - D6 read every label: MUSNAD is sound, MAQTU was not. Any A2 rule that looks for a Companion's name must refuse «بن» after it («عمر بن عبد العزيز»), «يا» before it
   («يا أبا بكر» is said to Ibn Sirin) and «عليَّ» (`companion_name` in round-A2f). «قال عبد الله» late in a Darimi unit is al-Darimi himself.
 - The binder resolves only father and grandfather. «عمه», «أمه», «أخيه» and the like are looked up as names, 450 links; B10 and B11 cannot see them (D6, `tools/audits/kin_words.py`, 1 minute).
+  The Explorer marks them from `kin_words_units.jsonl` (A12). The list `KIN` there is not complete (B12).
 - Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
   both books before and after any change and read every changed unit. The recension names «يونس» and «بشر» are also

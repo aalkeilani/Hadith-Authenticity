@@ -150,7 +150,7 @@ def chapter_for(book, pos):
 
 
 def wrong_links_for(book, pos):
-    """A10: the links of this hadith that go to the wrong man (B10 and B11 audits, not canonical); None in an older index."""
+    """A10: the links of this hadith that go to the wrong man (B10, B11 and D6 audits, not canonical); None in an older index."""
     try:
         rows = db().execute("SELECT w.chain, w.link, w.uid, w.written, w.likely AS likely_uid, w.kind, n.header FROM wrong_links w "
                             "LEFT JOIN narrators n ON n.uid = w.likely WHERE w.book=? AND w.pos=? ORDER BY w.chain, w.link",
@@ -263,8 +263,9 @@ CARD_NOTE = ("Research instrument, not a ruling. The score is the engine's estim
              "transmitted the report faithfully under the stated model. It is not a sahih/da'if grade.")
 
 
-WRONG_STATUS = ("B10 and B11 checks, not canonical. kind «name»: the written name cannot be the name of the row it is linked to. "
-                "«namesake»: it could, but another person is meant. «probable»: the same, less certain. chain and link count from 0. "
+WRONG_STATUS = ("B10, B11 and D6 checks, not canonical. kind «name»: the written name cannot be the name of the row it is linked to. "
+                "«namesake»: it could, but another person is meant. «probable»: the same, less certain. "
+                "«kin»: a word such as «his uncle», looked up as a name. chain and link count from 0. "
                 "Links that are not listed can be wrong too; likely_uid is a proposal.")
 
 

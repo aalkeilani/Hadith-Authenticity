@@ -3,57 +3,79 @@
   "bukhari": {
    "links": 49,
    "bound": 49,
-   "to 8538": 9
+   "to 8538": 9,
+   "units": 48,
+   "units scored": 39
   },
   "muslim": {
    "links": 17,
    "bound": 17,
-   "to 8538": 3
+   "to 8538": 3,
+   "units": 16,
+   "units scored": 15
   },
   "abudawud": {
    "links": 23,
    "bound": 23,
-   "to 8538": 3
+   "to 8538": 3,
+   "units": 20,
+   "units scored": 15
   },
   "tirmidhi": {
    "links": 19,
    "bound": 19,
-   "to 8538": 3
+   "to 8538": 3,
+   "units": 18,
+   "units scored": 17
   },
   "nasai": {
    "links": 48,
    "bound": 48,
-   "to 8538": 7
+   "to 8538": 7,
+   "units": 44,
+   "units scored": 21
   },
   "ibnmajah": {
    "links": 21,
    "bound": 21,
-   "to 8538": 6
+   "to 8538": 6,
+   "units": 21,
+   "units scored": 20
   },
   "muwatta": {
    "links": 16,
    "bound": 16,
-   "to 8538": 3
+   "to 8538": 3,
+   "units": 15,
+   "units scored": 15
   },
   "darimi": {
    "links": 24,
    "bound": 24,
-   "to 8538": 12
+   "to 8538": 12,
+   "units": 24,
+   "units scored": 22
   },
   "ibn_khuzayma": {
    "links": 54,
    "bound": 54,
-   "to 8538": 32
+   "to 8538": 32,
+   "units": 45,
+   "units scored": 40
   },
   "ibn_hibban": {
    "links": 51,
    "bound": 51,
-   "to 8538": 23
+   "to 8538": 23,
+   "units": 48,
+   "units scored": 39
   },
   "ahmad": {
    "links": 130,
    "bound": 128,
    "to 8538": 47,
+   "units": 127,
+   "units scored": 112,
    "unbound": 2
   }
  },
