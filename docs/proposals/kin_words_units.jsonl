@@ -34,18 +34,21 @@
 {"book": "bukhari", "pos": 4536, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
 {"book": "bukhari", "pos": 4721, "wrong": [[0, 1, "اخي", null, ["kin"]]]}
 {"book": "bukhari", "pos": 4921, "wrong": [[0, 1, "اخيه", null, ["kin"]]]}
+{"book": "bukhari", "pos": 4998, "wrong": [[0, 2, "ابيه قال: و", null, ["kin"]]]}
 {"book": "bukhari", "pos": 4999, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "bukhari", "pos": 5185, "wrong": [[0, 1, "اخي", null, ["kin"]]]}
 {"book": "bukhari", "pos": 5737, "wrong": [[0, 3, "اخي", null, ["kin"]]]}
 {"book": "bukhari", "pos": 5791, "wrong": [[0, 4, "اخي", null, ["kin"]]]}
 {"book": "bukhari", "pos": 5803, "wrong": [[0, 3, "اخي", null, ["kin"]]]}
 {"book": "bukhari", "pos": 6101, "wrong": [[0, 1, "اخي", null, ["kin"]]]}
+{"book": "bukhari", "pos": 6121, "wrong": [[0, 3, "ابيه انه", null, ["kin"]]]}
 {"book": "bukhari", "pos": 6603, "wrong": [[1, 1, "اخي", null, ["kin"]]]}
 {"book": "bukhari", "pos": 6661, "wrong": [[1, 1, "اخي", null, ["kin"]]]}
 {"book": "bukhari", "pos": 6860, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "bukhari", "pos": 6943, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
 {"book": "bukhari", "pos": 6974, "wrong": [[0, 4, "اخي", null, ["kin"]]]}
 {"book": "bukhari", "pos": 7049, "wrong": [[0, 3, "امه", null, ["kin"]]]}
+{"book": "muslim", "pos": 23, "wrong": [[0, 3, "ابيه قال: و", null, ["kin"]]]}
 {"book": "muslim", "pos": 192, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
 {"book": "muslim", "pos": 364, "wrong": [[1, 2, "عمه", null, ["kin"]]]}
 {"book": "muslim", "pos": 419, "wrong": [[0, 2, "امه", null, ["kin"]]]}
@@ -61,19 +64,28 @@
 {"book": "muslim", "pos": 4261, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "muslim", "pos": 4340, "wrong": [[0, 2, "امه", null, ["kin"]]]}
 {"book": "muslim", "pos": 4341, "wrong": [[0, 3, "امه", null, ["kin"]]]}
+{"book": "muslim", "pos": 4627, "wrong": [[0, 11, "امهما", null, ["kin"]]]}
 {"book": "muslim", "pos": 4635, "wrong": [[1, 1, "عمه", null, ["kin"]]]}
 {"book": "abudawud", "pos": 11, "wrong": [[1, 4, "عمه", null, ["kin"]]]}
 {"book": "abudawud", "pos": 39, "wrong": [[0, 4, "امه", null, ["kin"]]]}
 {"book": "abudawud", "pos": 624, "wrong": [[0, 4, "امه", null, ["kin"]]]}
+{"book": "abudawud", "pos": 678, "wrong": [[0, 7, "ابيه او", null, ["kin"]]]}
+{"book": "abudawud", "pos": 706, "wrong": [[0, 5, "ابي انه", null, ["kin"]]]}
+{"book": "abudawud", "pos": 790, "wrong": [[0, 4, "ابيه انه", null, ["kin"]]]}
 {"book": "abudawud", "pos": 849, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
+{"book": "abudawud", "pos": 1018, "wrong": [[0, 3, "ابيه -", null, ["kin"]]]}
 {"book": "abudawud", "pos": 1164, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
 {"book": "abudawud", "pos": 1194, "wrong": [[0, 2, "اخيه", null, ["kin"]]]}
 {"book": "abudawud", "pos": 1254, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
 {"book": "abudawud", "pos": 1341, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
+{"book": "abudawud", "pos": 1498, "wrong": [[0, 4, "ابيه انه", null, ["kin"]]]}
 {"book": "abudawud", "pos": 1638, "wrong": [[1, 4, "عمه", null, ["kin"]]]}
+{"book": "abudawud", "pos": 1642, "wrong": [[0, 4, "ابيها", null, ["kin"]]]}
 {"book": "abudawud", "pos": 1995, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "abudawud", "pos": 1997, "wrong": [[0, 2, "خالي", null, ["kin"]]]}
+{"book": "abudawud", "pos": 2349, "wrong": [[0, 9, "ابيه -", null, ["kin"]]]}
 {"book": "abudawud", "pos": 2871, "wrong": [[0, 3, "اخيه", null, ["kin"]]]}
+{"book": "abudawud", "pos": 2919, "wrong": [[0, 4, "ابي انه سمع", null, ["kin"]]]}
 {"book": "abudawud", "pos": 3027, "wrong": [[0, 4, "عمه", null, ["kin"]], [0, 5, "عمي", null, ["kin"]]]}
 {"book": "abudawud", "pos": 3462, "wrong": [[0, 5, "امه", null, ["kin"]]]}
 {"book": "abudawud", "pos": 3559, "wrong": [[0, 1, "عمي", null, ["kin"]], [1, 1, "عمي", null, ["kin"]], [2, 1, "عمي", null, ["kin"]]]}
@@ -81,12 +93,16 @@
 {"book": "abudawud", "pos": 3854, "wrong": [[0, 4, "امه", null, ["kin"]]]}
 {"book": "abudawud", "pos": 3926, "wrong": [[0, 4, "امه", null, ["kin"]]]}
 {"book": "abudawud", "pos": 4021, "wrong": [[0, 4, "امه", null, ["kin"]]]}
+{"book": "abudawud", "pos": 4898, "wrong": [[0, 6, "ابيها", null, ["kin"]]]}
 {"book": "abudawud", "pos": 4990, "wrong": [[0, 3, "اخيه", null, ["kin"]]]}
+{"book": "tirmidhi", "pos": 24, "wrong": [[0, 6, "ابيها", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 254, "wrong": [[0, 3, "عمي", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 461, "wrong": [[0, 4, "امه", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 607, "wrong": [[0, 6, "امه", null, ["kin"]]]}
+{"book": "tirmidhi", "pos": 770, "wrong": [[0, 4, "مولاتها", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 865, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 920, "wrong": [[0, 10, "عمته", null, ["kin"]]]}
+{"book": "tirmidhi", "pos": 1094, "wrong": [[0, 3, "ابنه", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 1169, "wrong": [[0, 4, "امه", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 1199, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 1377, "wrong": [[0, 4, "عمته", null, ["kin"]]]}
@@ -96,6 +112,8 @@
 {"book": "tirmidhi", "pos": 1821, "wrong": [[0, 4, "امه", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 1936, "wrong": [[0, 4, "امه", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 2115, "wrong": [[0, 3, "امه", null, ["kin"]]]}
+{"book": "tirmidhi", "pos": 2144, "wrong": [[0, 5, "ابي: انه سمع", null, ["kin"]]]}
+{"book": "tirmidhi", "pos": 2750, "wrong": [[0, 3, "ابيه و", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 2800, "wrong": [[1, 4, "اخيه", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 2886, "wrong": [[0, 5, "امه", null, ["kin"]]]}
 {"book": "tirmidhi", "pos": 2893, "wrong": [[1, 4, "عمه", null, ["kin"]]]}
@@ -106,6 +124,9 @@
 {"book": "nasai", "pos": 346, "wrong": [[0, 5, "امه", null, ["kin"]]]}
 {"book": "nasai", "pos": 379, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "nasai", "pos": 478, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
+{"book": "nasai", "pos": 885, "wrong": [[1, 4, "ابي ان", null, ["kin"]]]}
+{"book": "nasai", "pos": 1183, "wrong": [[0, 2, "- ابي", null, ["kin"]]]}
+{"book": "nasai", "pos": 1263, "wrong": [[1, 4, "ابي ان", null, ["kin"]]]}
 {"book": "nasai", "pos": 1286, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
 {"book": "nasai", "pos": 1301, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
 {"book": "nasai", "pos": 1315, "wrong": [[1, 3, "عمه", null, ["kin"]]]}
@@ -130,16 +151,22 @@
 {"book": "nasai", "pos": 2859, "wrong": [[0, 7, "اخيه", null, ["kin"]]]}
 {"book": "nasai", "pos": 2972, "wrong": [[0, 4, "امه", null, ["kin"]]]}
 {"book": "nasai", "pos": 3111, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
+{"book": "nasai", "pos": 3290, "wrong": [[0, 1, "ابي [", null, ["kin"]]]}
 {"book": "nasai", "pos": 3354, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
 {"book": "nasai", "pos": 3472, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
+{"book": "nasai", "pos": 3738, "wrong": [[0, 5, "ابيه انه اخبره", null, ["kin"]], [1, 5, "ابيه انه اخبره", null, ["kin"]], [2, 5, "ابيه انه اخبره", null, ["kin"]]]}
 {"book": "nasai", "pos": 3782, "wrong": [[0, 4, "عمه", null, ["kin"]]]}
 {"book": "nasai", "pos": 3820, "wrong": [[0, 4, "عمه", null, ["kin"]]]}
 {"book": "nasai", "pos": 3862, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
 {"book": "nasai", "pos": 3911, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
+{"book": "nasai", "pos": 4047, "wrong": [[0, 9, "ابيه قال : و", null, ["kin"]]]}
 {"book": "nasai", "pos": 4126, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
+{"book": "nasai", "pos": 4192, "wrong": [[0, 7, "ابي انه", null, ["kin"]]]}
 {"book": "nasai", "pos": 4210, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
 {"book": "nasai", "pos": 4217, "wrong": [[0, 7, "امه", null, ["kin"]], [1, 7, "امه", null, ["kin"]], [2, 7, "امه", null, ["kin"]]]}
+{"book": "nasai", "pos": 4412, "wrong": [[0, 7, "جده - ان", null, ["kin"]]]}
 {"book": "nasai", "pos": 4414, "wrong": [[0, 6, "عمته", null, ["kin"]]]}
+{"book": "nasai", "pos": 4415, "wrong": [[0, 5, "عمه له", null, ["kin"]]]}
 {"book": "nasai", "pos": 4694, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
 {"book": "nasai", "pos": 4888, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
 {"book": "nasai", "pos": 4902, "wrong": [[0, 1, "عمي", null, ["kin"]]]}
@@ -150,22 +177,29 @@
 {"book": "ibnmajah", "pos": 880, "wrong": [[0, 9, "عمه", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 938, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 1119, "wrong": [[0, 2, "اخيه", null, ["kin"]]]}
+{"book": "ibnmajah", "pos": 1163, "wrong": [[0, 2, "ابيه]", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 1186, "wrong": [[0, 4, "امه", null, ["kin"]]]}
+{"book": "ibnmajah", "pos": 1316, "wrong": [[0, 6, "ابي ان", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 1385, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 1500, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 1588, "wrong": [[0, 3, "امه", null, ["kin"]]]}
+{"book": "ibnmajah", "pos": 1596, "wrong": [[0, 4, "ابيها", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 1605, "wrong": [[0, 4, "امه", null, ["kin"]]]}
+{"book": "ibnmajah", "pos": 1728, "wrong": [[0, 6, "ابيه او", null, ["kin"]]]}
+{"book": "ibnmajah", "pos": 1895, "wrong": [[0, 2, "ابنه", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 2109, "wrong": [[0, 4, "عمه", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 2273, "wrong": [[0, 4, "عمته", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 2574, "wrong": [[1, 5, "عمه", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 2575, "wrong": [[0, 2, "اخيه", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 2986, "wrong": [[0, 5, "امه", null, ["kin"]]]}
+{"book": "ibnmajah", "pos": 3125, "wrong": [[0, 4, "اهله", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 3403, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 3421, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 3550, "wrong": [[0, 4, "امه", null, ["kin"]]]}
 {"book": "ibnmajah", "pos": 3586, "wrong": [[0, 5, "امه", null, ["kin"]]]}
-{"book": "ibnmajah", "pos": 3782, "wrong": [[0, 5, "اخيه", null, ["kin"]]]}
+{"book": "ibnmajah", "pos": 3782, "wrong": [[0, 4, "ابيه او", null, ["kin"]], [0, 5, "اخيه", null, ["kin"]]]}
 {"book": "muwatta", "pos": 61, "wrong": [[0, 2, "عمته", null, ["kin"]]]}
+{"book": "muwatta", "pos": 220, "wrong": [[0, 3, "أبيها", null, ["kin"]]]}
 {"book": "muwatta", "pos": 308, "wrong": [[0, 2, "أمه", null, ["kin"]]]}
 {"book": "muwatta", "pos": 394, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "muwatta", "pos": 545, "wrong": [[0, 4, "عمة", null, ["kin"]]]}
@@ -195,12 +229,15 @@
 {"book": "darimi", "pos": 1726, "wrong": [[1, 3, "عمه", null, ["kin"]]]}
 {"book": "darimi", "pos": 1740, "wrong": [[0, 5, "عمها", null, ["kin"]]]}
 {"book": "darimi", "pos": 1765, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
+{"book": "darimi", "pos": 1901, "wrong": [[0, 5, "أبيها", null, ["kin"]]]}
 {"book": "darimi", "pos": 2026, "wrong": [[0, 4, "أمه", null, ["kin"]]]}
 {"book": "darimi", "pos": 2064, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
+{"book": "darimi", "pos": 2318, "wrong": [[0, 5, "زوجه", null, ["kin"]]]}
 {"book": "darimi", "pos": 2329, "wrong": [[0, 4, "أمها", null, ["kin"]]]}
 {"book": "darimi", "pos": 2448, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
 {"book": "darimi", "pos": 2575, "wrong": [[0, 4, "عمه", null, ["kin"]]]}
 {"book": "darimi", "pos": 2578, "wrong": [[0, 5, "عمته", null, ["kin"]]]}
+{"book": "darimi", "pos": 2656, "wrong": [[0, 5, "أبيها", null, ["kin"]]]}
 {"book": "darimi", "pos": 2699, "wrong": [[0, 4, "عمه", null, ["kin"]]]}
 {"book": "darimi", "pos": 3036, "wrong": [[0, 4, "عمة", null, ["kin"]]]}
 {"book": "darimi", "pos": 3492, "wrong": [[0, 4, "أمه", null, ["kin"]]]}
@@ -231,6 +268,7 @@
 {"book": "ibn_khuzayma", "pos": 2263, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 2434, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 2464, "wrong": [[0, 5, "عمه", null, ["kin"]]]}
+{"book": "ibn_khuzayma", "pos": 2484, "wrong": [[0, 4, "أبيها", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 2506, "wrong": [[0, 4, "عمته", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 2582, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 2603, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
@@ -239,9 +277,11 @@
 {"book": "ibn_khuzayma", "pos": 3064, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 3092, "wrong": [[0, 5, "عمها", null, ["kin"]], [1, 5, "عمها", null, ["kin"]], [2, 5, "عمها", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 3188, "wrong": [[0, 4, "مولاة", null, ["kin"]]]}
+{"book": "ibn_khuzayma", "pos": 3192, "wrong": [[0, 4, "مولاتها", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 3201, "wrong": [[0, 5, "أمه", null, ["kin"]], [1, 5, "أمه", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 3227, "wrong": [[0, 5, "أخته", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 3412, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
+{"book": "ibn_khuzayma", "pos": 3682, "wrong": [[0, 6, "أبيها", null, ["kin"]], [1, 6, "أبيها", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 3767, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 4008, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
 {"book": "ibn_khuzayma", "pos": 4012, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
@@ -252,9 +292,11 @@
 {"book": "ibn_hibban", "pos": 79, "wrong": [[0, 3, "أخيه", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 665, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 780, "wrong": [[0, 4, "أمه", null, ["kin"]]]}
+{"book": "ibn_hibban", "pos": 821, "wrong": [[0, 6, "أبيها", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 826, "wrong": [[0, 5, "جدتها", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 875, "wrong": [[1, 4, "عمه", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 947, "wrong": [[0, 5, "عمه", null, ["kin"]]]}
+{"book": "ibn_hibban", "pos": 1154, "wrong": [[0, 6, "زوج", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 1187, "wrong": [[0, 4, "أمه", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 1211, "wrong": [[0, 3, "أخيه", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 1225, "wrong": [[0, 3, "أخيه", null, ["kin"]]]}
@@ -275,6 +317,7 @@
 {"book": "ibn_hibban", "pos": 3558, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 3808, "wrong": [[0, 4, "أمه", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 4120, "wrong": [[0, 5, "عمته", null, ["kin"]]]}
+{"book": "ibn_hibban", "pos": 4345, "wrong": [[0, 6, "زوجه", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 4442, "wrong": [[0, 3, "أخيه", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 4462, "wrong": [[0, 6, "عمه", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 4555, "wrong": [[0, 6, "عمه", null, ["kin"]], [1, 6, "عمه", null, ["kin"]]]}
@@ -298,19 +341,30 @@
 {"book": "ibn_hibban", "pos": 7254, "wrong": [[0, 6, "أمه", null, ["kin"]], [1, 6, "أمه", null, ["kin"]], [2, 6, "أمه", null, ["kin"]]]}
 {"book": "ibn_hibban", "pos": 7329, "wrong": [[0, 5, "أخيه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 183, "wrong": [[0, 3, "اخي", null, ["kin"]]]}
+{"book": "ahmad", "pos": 534, "wrong": [[0, 2, "ابيه و", null, ["kin"]], [0, 3, "ابيه و", null, ["kin"]]]}
 {"book": "ahmad", "pos": 565, "wrong": [[0, 9, "عمي", null, ["kin"]]]}
+{"book": "ahmad", "pos": 677, "wrong": [[0, 3, "ابيه قال: كان", null, ["kin"]]]}
 {"book": "ahmad", "pos": 797, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 984, "wrong": [[0, 2, "اخي", null, ["kin"]]]}
+{"book": "ahmad", "pos": 1031, "wrong": [[0, 5, "ابيه -", null, ["kin"]]]}
+{"book": "ahmad", "pos": 1134, "wrong": [[0, 3, "ابيه]", null, ["kin"]]]}
+{"book": "ahmad", "pos": 1363, "wrong": [[0, 6, "ابيه و", null, ["kin"]]]}
 {"book": "ahmad", "pos": 1373, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 1713, "wrong": [[0, 1, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 1781, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 2092, "wrong": [[0, 4, "اخيه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 2327, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 2328, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 2439, "wrong": [[0, 2, "ابيه و", null, ["kin"]], [0, 3, "ابيه و", null, ["kin"]]]}
 {"book": "ahmad", "pos": 2661, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 2822, "wrong": [[0, 4, "اخيه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 3032, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 3301, "wrong": [[0, 5, "ابيه و", null, ["kin"]]]}
 {"book": "ahmad", "pos": 4546, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 4824, "wrong": [[0, 4, "ابيه و", null, ["kin"]]]}
+{"book": "ahmad", "pos": 4915, "wrong": [[0, 4, "ابيه قال: ان كان", null, ["kin"]]]}
+{"book": "ahmad", "pos": 5481, "wrong": [[0, 4, "ابيه و", null, ["kin"]], [0, 5, "ابيه و", null, ["kin"]]]}
+{"book": "ahmad", "pos": 5746, "wrong": [[0, 2, "ابي ان", null, ["kin"]]]}
 {"book": "ahmad", "pos": 6021, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 6026, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 6027, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
@@ -318,55 +372,90 @@
 {"book": "ahmad", "pos": 6055, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 6056, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 6057, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 6068, "wrong": [[0, 5, "ابيه انه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 6275, "wrong": [[1, 4, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 7242, "wrong": [[0, 3, "اخيه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 8157, "wrong": [[0, 3, "ابيه و", null, ["kin"]], [0, 4, "ابيه و", null, ["kin"]]]}
+{"book": "ahmad", "pos": 8318, "wrong": [[0, 3, "ابيه وغيره", null, ["kin"]]]}
+{"book": "ahmad", "pos": 9061, "wrong": [[0, 5, "ابيه و", null, ["kin"]], [0, 6, "ابيه و", null, ["kin"]], [1, 5, "ابيه و", null, ["kin"]], [1, 6, "ابيه و", null, ["kin"]], [2, 5, "ابيه و", null, ["kin"]], [2, 6, "ابيه و", null, ["kin"]]]}
 {"book": "ahmad", "pos": 9589, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 10424, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 10455, "wrong": [[0, 4, "ابيه و", null, ["kin"]], [0, 5, "ابيه و", null, ["kin"]]]}
 {"book": "ahmad", "pos": 11065, "wrong": [[1, 3, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 11112, "wrong": [[0, 4, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 11295, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 11520, "wrong": [[0, 4, "عمته", null, ["kin"]]]}
+{"book": "ahmad", "pos": 11688, "wrong": [[0, 4, "ابيه او", null, ["kin"]]]}
+{"book": "ahmad", "pos": 13052, "wrong": [[0, 0, "ابيه و", null, ["kin"]], [0, 1, "ابيه و", null, ["kin"]]]}
+{"book": "ahmad", "pos": 14315, "wrong": [[0, 3, "ابيه و", null, ["kin"]], [0, 4, "ابيه و", null, ["kin"]]]}
 {"book": "ahmad", "pos": 14598, "wrong": [[1, 4, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 14599, "wrong": [[1, 4, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 14600, "wrong": [[1, 4, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 15061, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 15157, "wrong": [[0, 3, "ابيه - او", null, ["kin"]]]}
 {"book": "ahmad", "pos": 15158, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 15203, "wrong": [[1, 4, "عمي", null, ["kin"]]]}
 {"book": "ahmad", "pos": 15204, "wrong": [[1, 4, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 15406, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 15415, "wrong": [[0, 2, "مولي", null, ["kin"]]]}
+{"book": "ahmad", "pos": 15439, "wrong": [[1, 4, "ابيه -", null, ["kin"]]]}
+{"book": "ahmad", "pos": 15581, "wrong": [[0, 2, "ابي انه سمع", null, ["kin"]]]}
+{"book": "ahmad", "pos": 15647, "wrong": [[0, 5, "ابيها", null, ["kin"]]]}
 {"book": "ahmad", "pos": 15777, "wrong": [[0, 4, "امه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 15992, "wrong": [[0, 3, "ابيه و", null, ["kin"]], [0, 4, "ابيه و", null, ["kin"]]]}
+{"book": "ahmad", "pos": 16116, "wrong": [[0, 3, "عمه ان", null, ["kin"]]]}
+{"book": "ahmad", "pos": 16125, "wrong": [[0, 1, "عمه ان", null, ["kin"]]]}
 {"book": "ahmad", "pos": 16258, "wrong": [[0, 4, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 16277, "wrong": [[0, 3, "ابيها", null, ["kin"]]]}
 {"book": "ahmad", "pos": 16300, "wrong": [[0, 6, "امي", null, ["kin"]]]}
 {"book": "ahmad", "pos": 16374, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 16483, "wrong": [[0, 3, "اخيه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 16737, "wrong": [[0, 2, "ابيها ان", null, ["kin"]]]}
+{"book": "ahmad", "pos": 16918, "wrong": [[0, 4, "ابيه و", null, ["kin"]], [0, 5, "ابيه و", null, ["kin"]]]}
+{"book": "ahmad", "pos": 17079, "wrong": [[0, 2, "ابيه قال: كان", null, ["kin"]]]}
 {"book": "ahmad", "pos": 17167, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
-{"book": "ahmad", "pos": 17912, "wrong": [[0, 4, "اخيه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 17232, "wrong": [[0, 3, "ابيه او", null, ["kin"]]]}
+{"book": "ahmad", "pos": 17912, "wrong": [[0, 3, "ابيه او", null, ["kin"]], [0, 4, "اخيه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 17936, "wrong": [[0, 3, "اخيه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 18259, "wrong": [[0, 2, "اخيه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 18524, "wrong": [[0, 6, "عمه له", null, ["kin"]]]}
 {"book": "ahmad", "pos": 18536, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 18557, "wrong": [[0, 3, "ابيه]", null, ["kin"]]]}
+{"book": "ahmad", "pos": 18978, "wrong": [[0, 3, "ابيه - او", null, ["kin"]]]}
 {"book": "ahmad", "pos": 19011, "wrong": [[0, 3, "اخيه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 19158, "wrong": [[0, 3, "ابي انه سمع", null, ["kin"]]]}
 {"book": "ahmad", "pos": 19186, "wrong": [[0, 3, "اخيه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 19640, "wrong": [[0, 1, "ابيه و", null, ["kin"]], [0, 2, "ابيه و", null, ["kin"]]]}
 {"book": "ahmad", "pos": 19955, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 20087, "wrong": [[0, 7, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 20089, "wrong": [[0, 5, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 20123, "wrong": [[0, 3, "امه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 20348, "wrong": [[1, 4, "جده -", null, ["kin"]]]}
 {"book": "ahmad", "pos": 20415, "wrong": [[0, 2, "عمي", null, ["kin"]]]}
 {"book": "ahmad", "pos": 20903, "wrong": [[0, 7, "اخيه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 21285, "wrong": [[0, 3, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 21552, "wrong": [[0, 5, "ابيه و", null, ["kin"]], [0, 6, "ابيه و", null, ["kin"]]]}
 {"book": "ahmad", "pos": 21771, "wrong": [[0, 2, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 21773, "wrong": [[0, 5, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 21951, "wrong": [[0, 4, "خاله", null, ["kin"]]]}
 {"book": "ahmad", "pos": 22359, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 22388, "wrong": [[0, 3, "ابيه - او", null, ["kin"]]]}
 {"book": "ahmad", "pos": 22522, "wrong": [[0, 3, "عمته", null, ["kin"]]]}
+{"book": "ahmad", "pos": 22636, "wrong": [[0, 4, "جدته انها قالت:", null, ["kin"]]]}
 {"book": "ahmad", "pos": 22653, "wrong": [[0, 5, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 22656, "wrong": [[0, 4, "امه", null, ["kin"]], [0, 6, "امي", null, ["kin"]]]}
+{"book": "ahmad", "pos": 22898, "wrong": [[0, 1, "ابي -", null, ["kin"]]]}
+{"book": "ahmad", "pos": 22910, "wrong": [[0, 3, "ابيها", null, ["kin"]]]}
 {"book": "ahmad", "pos": 23018, "wrong": [[0, 3, "اخيه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 23023, "wrong": [[0, 3, "اخيه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 23074, "wrong": [[0, 3, "ابيه او", null, ["kin"]]]}
 {"book": "ahmad", "pos": 23245, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 23287, "wrong": [[0, 3, "عمته", null, ["kin"]]]}
 {"book": "ahmad", "pos": 23298, "wrong": [[0, 2, "عمته", null, ["kin"]]]}
 {"book": "ahmad", "pos": 23458, "wrong": [[0, 6, "عمته", null, ["kin"]]]}
 {"book": "ahmad", "pos": 23461, "wrong": [[0, 2, "امه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 23561, "wrong": [[0, 4, "عمه له", null, ["kin"]]]}
+{"book": "ahmad", "pos": 23657, "wrong": [[0, 3, "ابي -", null, ["kin"]]]}
 {"book": "ahmad", "pos": 23874, "wrong": [[0, 2, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 23878, "wrong": [[0, 2, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 24032, "wrong": [[0, 3, "امه", null, ["kin"]]]}
@@ -396,11 +485,13 @@
 {"book": "ahmad", "pos": 24986, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 25024, "wrong": [[0, 5, "عمته", null, ["kin"]]]}
 {"book": "ahmad", "pos": 25042, "wrong": [[0, 3, "امه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 25067, "wrong": [[0, 4, "عمه له", null, ["kin"]]]}
 {"book": "ahmad", "pos": 25081, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 25096, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 25213, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 25258, "wrong": [[0, 5, "عمته", null, ["kin"]]]}
 {"book": "ahmad", "pos": 25639, "wrong": [[0, 1, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 25661, "wrong": [[0, 3, "ابيه و", null, ["kin"]]]}
 {"book": "ahmad", "pos": 25739, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 25742, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 25743, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
@@ -422,5 +513,7 @@
 {"book": "ahmad", "pos": 26356, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 26526, "wrong": [[0, 4, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 26580, "wrong": [[0, 3, "عمته", null, ["kin"]]]}
+{"book": "ahmad", "pos": 26604, "wrong": [[0, 2, "ابي انه سمع", null, ["kin"]]]}
 {"book": "ahmad", "pos": 26668, "wrong": [[0, 3, "امه", null, ["kin"]]]}
 {"book": "ahmad", "pos": 26801, "wrong": [[0, 2, "عمه", null, ["kin"]]]}
+{"book": "ahmad", "pos": 26838, "wrong": [[0, 4, "جدته انها قالت:", null, ["kin"]]]}

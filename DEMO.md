@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A12 «his uncle» and «his mother» marked as wrong links (2026-12-27), `automation/demos/2026-12-27-0537-A12.md`. Each automated run adds a note under
+**Latest demo:** B12 «her father» and «his father and» marked as wrong links too (2026-12-27), `automation/demos/2026-12-27-0840-B12.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -148,6 +148,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B12 (2026-12-27):** 114 more links are marked where the text only names a relative: «her father», «his son», and «his father» with a loose word behind it,
+  which the engine then no longer recognises. In all 564 links on 519 pages, and 436 stored scores use one. Try `#/hadith/tirmidhi/@24` and
+  `#/narrator/9608`. Scores are unchanged. The hosted copy does not have this yet.
 - **A12 (2026-12-27):** a hadith page now also marks the links behind «his uncle», «his mother», «his brother» and similar words, which the engine looked
   up as names: 450 links on 426 pages, and 355 stored scores use one. Try `#/hadith/bukhari/@176` and `#/narrator/8538`. Scores are unchanged. The
   hosted copy does not have this yet.

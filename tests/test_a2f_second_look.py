@@ -98,9 +98,21 @@ class TestDelivered(unittest.TestCase):
     def test_kinship_counts(self):
         kin = json.loads(KIN.read_text(encoding="utf-8"))
         total = sum((Counter(c) for c in kin["books"].values()), Counter())
-        self.assertEqual((total["links"], total["bound"], total["to 8538"], total["not reproduced"]), (452, 450, 148, 0))
-        self.assertEqual(sum(w["links"] for w in kin["words"].values()), 452)
+        self.assertEqual((total["links"], total["bound"], total["to 8538"], total["not reproduced"]), (647, 564, 148, 0))
+        self.assertEqual(sum(w["links"] for w in kin["words"].values()), 647)
         self.assertEqual(sum(kin["chains_with_8538"].values()), 157)
+
+    def test_which_words_are_kinship(self):
+        sys.path.insert(0, str(ROOT / "tools" / "audits"))
+        import kin_words
+        for written, word in (("عمه", "عمه"), ("أبيها", "ابيها"), ("ابيه و", "ابيه"), ("ابيه]", "ابيه"), ("- ابي", "ابي"),
+                              ("ابيه قال: و", "ابيه"), ("جدته انها قالت:", "جدته"), ("عمه له", "عمه")):
+            with self.subTest(written=written):
+                self.assertEqual(kin_words.kin_word(written), word)
+        # resolved by the engine, a kunya, a name behind the word, marked by B10, no relative
+        for written in ("ابيه", "أبي", "ابيه قال", "جده", "ابي هريره", "ابيه عروه", "عمه واسع بن حبان", "امراته", "رجل", ""):
+            with self.subTest(written=written):
+                self.assertIsNone(kin_words.kin_word(written))
 
 
 if __name__ == "__main__":

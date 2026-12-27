@@ -17,7 +17,8 @@ Unit numbers are `seq`, the position in the parsed file, not the printed hadith 
 2. **MAQTU was not.** 9 of 40 were wrong, mostly because a later man tells what a Companion said or did. After this round 4 of 60 are.
 3. **MAWQUF is mostly right.** 2 of 40 were wrong before, 3 of 40 after. That is no measurable change.
 4. **MURSAL**: 86 more labels are given up. I read all 221 that stay: 22 are wrong, about one in ten.
-5. **«عمه» is looked up as a name.** So are all words of kinship except father and grandfather: 450 links in eleven books.
+5. **«عمه» is looked up as a name.** So are all words of kinship except father and grandfather: 450 links in eleven books. *Correction (B12): 450 was too
+   low, it is 564; see part (c).*
 
 | label | A2e (before) | A2f |
 |---|---|---|
@@ -72,6 +73,9 @@ The binder (`fusion_v49e10.py`, `_pure_kin`) treats only the words for father an
   Tirmidhi 3, Muwatta 3. In 148 of them the text says «عمه».
 - All such words together: 452 links, 450 of them bound. The largest: «عمه» 156, «أمه» 141 (74 to a woman called Amat al-Wahid, 57 to al-Zuhri's row), «أخيه» 45, «عمي» 38,
   «أخي» 29, «عمته» 21. Every «أخيه» goes to Salama b. Ahmad al-Fawzi (row 2187).
+- **Correction (B12, 2026-12-27).** The word list was too short. It lacked «أبيها» (15 links, 14 of them to ʿAʾisha bt. Saʿd, row 8418) and a few others, and it did not see
+  that the binder knows even «ابيه» only when it stands alone: «ابيه و», «ابيه انه» and «ابيه -» are looked up as names too. The total is 564 bound links on 519 units, not 450.
+  The three figures above are from the first count; «عمه» is now 162 with «عمه له» and «عمه ان», «أمه» 140. `kin_words.json` holds the new count.
 - Audits B10 and B11 do not count these links: a word of kinship gives their name check nothing to compare.
 
 Repro: `tools/audits/kin_words.py`. It runs the engine's own code; the binder gave the stored chains for every unit it checked.
@@ -95,7 +99,7 @@ Repro: `tools/audits/kin_words.py`. It runs the engine's own code; the binder ga
 - The sample of 60 MAQTU was drawn before the last fix, which moved four units into MAQTU. The 40 MAWQUF were drawn after it.
 - MARFU_HUKMAN (55 units) was not sampled. The 9,565 UNRESOLVED were not read.
 - The Six Books and Ahmad: the classifier runs on four books only.
-- Whether any of the 450 kinship links is right by chance, and how scores would change without them.
+- Whether any of the first 450 kinship links is right by chance (none of B12's 114 looked right), and how scores would change without them.
 
 ## Reproduce
 

@@ -1,8 +1,9 @@
 """D6: which rows do «عمه», «أمه», «أخيه» … go to?  All eleven books, read-only over data/ and engine/.
 
-The binder (fusion_v49e10.py) resolves only the words for a father or grandfather as relations.  Every other
-word of kinship is looked up like a name, and with the final letters levelled «عمه» (his uncle) is the same
-word as «عمة» (aunt) in the heading «أم فروة عمة القاسم».
+The binder (fusion_v49e10.py) resolves only «ابي», «ابيه», «اباه» and four words for a grandparent as relations, and
+only when they stand alone.  Every other word of kinship, and also «ابيه و» with a loose word behind it (B12), is
+looked up like a name, and with the final letters levelled «عمه» (his uncle) is the same word as «عمة» (aunt) in the
+heading «أم فروة عمة القاسم».
 
     python tools/audits/kin_words.py --work DIR [--workers 8] [--out FILE.json] [--units FILE.jsonl]
 
@@ -21,16 +22,33 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import written_names as wn  # noqa: E402
 
-# the word alone; «ابيه», «جده» and their kind are resolved by the engine
-KIN = {"عمه", "عمها", "عمي", "عمته", "عمتها", "عمتي", "خاله", "خالها", "خالي", "خالته", "خالتها", "خالتي", "امه", "امها", "امي",
-       "اخيه", "اخيها", "اخي", "اخته", "اختها", "اختي", "جدتي", "جدتها", "زوجها", "زوجته", "مولاه", "مولاته", "مولاها", "مولاي"}
+# «ابيه», «جده» and their kind alone are resolved by the engine (KIN_ALL in fusion_v49e10.py) and are no fault; «ابيها» is not in its
+# list (B12).  «امراته» is left out: B10 marks its links.  «صاحب», «رجل», «شيخ» and the like are no names either, but no relatives.
+KIN = {"عمه", "عمها", "عمي", "عمته", "عمتها", "عمتي", "خاله", "خالها", "خالي", "خالته", "خالتها", "خالتي", "امه", "امها", "امي", "امهما",
+       "اخيه", "اخيها", "اخي", "اخته", "اختها", "اختي", "جدتي", "جدتها", "زوجها", "زوجته", "زوجه", "زوج", "مولاه", "مولاته", "مولاها",
+       "مولاتها", "مولاي", "مولي", "ابيها", "ابنه", "ابنها", "ابنته", "ابنتها", "اهله", "اهلها", "اهلي"}
+RESOLVED = {"ابي", "ابيه", "اباه", "جدي", "جده", "جدته", "جدها"}
+SPEECH = {"قال", "يقول", "حدثنا", "اخبرنا"}                # the engine allows one of these after the word, and nothing else
+LOOSE = SPEECH | {"و", "او", "ان", "انه", "انها", "قالت", "سمع", "له", "لها", "كان", "اخبره", "وغيره"}
 FOLD = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ى": "ي", "ة": "ه"})
 
 
 def kin_word(written):
-    """The kinship word a written name consists of, or None."""
-    word = "".join(c for c in written if not "ً" <= c <= "ْ" and c != "ـ").translate(FOLD).strip(" ،,.:")
-    return word if word in KIN else None
+    """The word of kinship a written name consists of, or None.  Loose words after it («ابيه و», «ابيه انه») are no
+    name; with them the engine no longer sees even «ابيه» as a relation (B12)."""
+    plain = "".join(c for c in written if not "ً" <= c <= "ْ" and c != "ـ").translate(FOLD)
+    raw = plain.strip(" ،.").split()
+    if raw and raw[0] in RESOLVED and (len(raw) == 1 or len(raw) == 2 and raw[1] in SPEECH):
+        return None
+    word, *rest = [w for w in (r.strip("،,.:؛-[]()") for r in plain.split()) if w] or [None]
+    return word if (word in KIN or word in RESOLVED) and set(rest) <= LOOSE else None
+
+
+def marked_before():
+    """The links B10 and B11 mark already: {(book, pos, chain, link)}."""
+    docs = Path(__file__).resolve().parents[2] / "docs" / "proposals"
+    return {(r["book"], r["pos"], w[0], w[1]) for name in ("wrong_bindings", "namesake_bindings")
+            for r in map(json.loads, (docs / f"{name}_units.jsonl").read_text(encoding="utf-8").splitlines()) for w in r["wrong"]}
 
 
 def main():
@@ -58,7 +76,7 @@ def main():
     wn.load_engine(folder)
     rows = defaultdict(Counter)
     count = defaultdict(Counter)
-    lines = []
+    lines, before = [], marked_before()
     for book, pos in wanted:
         chains, section = books[book][pos]
         clamp_with = (lambda b, c=companion.get(section): wn.clamp(b, c)) if book == "ahmad" else None
@@ -71,7 +89,11 @@ def main():
             used = scored_part(chain) if saved[book][pos]["fused"] is not None else ()
             for i, (written, uid, clamped) in enumerate(chain):
                 word = kin_word(written)
-                if word and not clamped:
+                if word and not clamped and (book, pos, c, i) in before:
+                    count[book]["marked by B10 or B11"] += 1
+                elif word and not clamped:
+                    if wn.MUS.fus._pure_kin(written) is not None:
+                        raise ValueError(f"the engine resolves {written!r}")
                     rows[word][uid] += 1
                     count[book]["links"] += 1
                     count[book]["unbound" if uid is None else "bound"] += 1
