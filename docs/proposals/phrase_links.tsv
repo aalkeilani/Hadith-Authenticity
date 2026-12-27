@@ -1,0 +1,605 @@
+group	book	pos	chain	link	written	row	verdict	likely
+opens	abudawud	277	0	2	امراه تسال عائشه	7053	name	
+opens	abudawud	293	0	4	امراه مسروق	8446	right	
+opens	abudawud	475	0	4	رجل من مزينه ونحن عند سعيد بن المسيب	8870	name	
+opens	abudawud	1114	0	5	امراه ت	8168	nobody	
+opens	abudawud	1114	0	6	امراه اخري قالت: قيل: يا	7538	nobody	
+opens	abudawud	1149	0	4	من راي	1208	nobody	
+opens	abudawud	1265	0	3	احد انه راي	9470	nobody	
+opens	abudawud	1271	0	5	رجل كانت له صحبه يرون انه عبد الله بن عمرو قال: قال لي	2573	name	9717
+opens	abudawud	1301	0	8	من ناجيت يا	2464	nobody	
+opens	abudawud	1418	0	4	من صلي مع	8826	open	
+opens	abudawud	1557	0	4	من سار - مع مصدق	3482	open	
+opens	abudawud	1563	0	3	رجل يقال له: ديسم - وقال ابن عبيد: من بني سدوس -	9437	name	1694
+opens	abudawud	1563	1	3	رجل يقال له: ديسم -	1384	name	1694
+opens	abudawud	1645	0	5	امراه يقال لها: بهيسه	1342	name	8335
+opens	abudawud	1763	0	3	من سمع عطاء بن ابي رباح	9811	name	
+opens	abudawud	2160	0	3	بعض بني ابي رافع مولي	5824	nobody	
+opens	abudawud	2171	0	5	بعض بني ابي رافع	9266	nobody	
+opens	abudawud	2544	0	4	من سمع	9020	nobody	
+opens	abudawud	2679	0	3	رجل من ال ابي عمره	9380	nobody	
+opens	abudawud	2704	0	3	شيخ من اشجع يقال له: سعد بن طارق	3491	name	2013
+opens	abudawud	3027	0	3	رجل من اهل الشام يقال له: ابو منظور	9437	name	7255
+opens	abudawud	3367	0	4	من سمع جابر بن عبد الله يقول:	2573	name	
+opens	abudawud	3411	0	5	امراه يقال لها بهيسه	1342	name	8335
+opens	abudawud	3412	0	3	رجل من قرن (ح) و	9580	nobody	
+opens	abudawud	3522	0	5	ناس من اصحاب معاذ	2637	open	
+opens	abudawud	3614	0	8	رجل كان من الوفد الذين وفدوا الي	2599	nobody	
+opens	abudawud	3614	1	8	رجل كان من الوفد الذين وفدوا الي	2599	nobody	
+opens	abudawud	3614	2	8	رجل كان من الوفد الذين وفدوا الي	2599	nobody	
+opens	abudawud	3682	0	5	امراه منهم يقال لها: ام كلثوم	1342	name	8544
+opens	abudawud	4154	0	4	رجل يقال له: زياد	1917	name	8777
+opens	abudawud	4235	0	3	من سمع	9020	nobody	
+opens	abudawud	4495	0	2	رجل قد سقاه غير ابن كثير	7472	name	
+opens	abudawud	5020	0	4	بعض بني رافع بن مكيث	9266	nobody	
+opens	abudawud	5035	0	4	رجل من بني عامر استاذن علي	9459	nobody	
+opens	ahmad	9	0	2	من ارضي من اهل العلم بالقران يقول: الحكمه:	9152	open	
+opens	ahmad	310	0	3	بعض بني يعلي	8826	nobody	
+opens	ahmad	352	0	5	رجال - قال شعبه: احسبه قال: من اصحاب	9437	nobody	
+opens	ahmad	782	0	3	رجل من بني سدوس يقال له جري بن كليب	5824	name	883
+opens	ahmad	925	0	4	رجل من همدان يقال له: ابو افلح	8652	name	6574
+opens	ahmad	1131	0	4	من سمع عليا يقول: لما بعثني	2594	name	
+opens	ahmad	1191	0	2	شيخ لهم يقال له: سالم	2125	name	
+opens	ahmad	1419	0	3	من سمع الزبير بن العوام يقول: كنا نصلي مع	9596	name	
+opens	ahmad	1453	0	2	رجل من بني تيم يقال له: معاذ	9580	name	
+opens	ahmad	1465	0	2	بعض ال سعد	8826	nobody	
+opens	ahmad	2415	0	2	من سمع ابن عباس يقول: لم ينزل	9152	open	
+opens	ahmad	2491	0	2	من هو اعلم به منهم - يعني عبد الله بن عباس - ان	3034	name	9106
+opens	ahmad	2513	0	1	من سمع ابن عباس يقول: لم ينزل	9152	open	
+opens	ahmad	2659	0	4	من سمع ابن عباس يقول:	9152	open	
+opens	ahmad	3075	0	4	من مر مع	3482	name	9106
+opens	ahmad	3221	0	1	من سمع ابن عباس يقول:	9152	open	
+opens	ahmad	4395	0	1	غير واحد وابن عون	8755	name	9719
+opens	ahmad	4395	2	1	احد وابن عون	10287	name	9719
+opens	ahmad	5786	0	0	من يحيي بن سعيد هذا الحديث فلم اكتبه	2072	name	9637
+opens	ahmad	6560	0	5	رجلا من مزينه يسال	1030	nobody	
+opens	ahmad	6685	0	3	شيخ يكني ابا موسي	3551	name	
+opens	ahmad	6687	0	3	رجل: يزيد او ابي ايوب	125	name	
+opens	ahmad	7610	0	3	رجل من مزينه ونحن عند ابن المسيب: ان	8826	name	
+opens	ahmad	7619	0	3	رجل يقال له: ابو اسحاق	401	open	
+opens	ahmad	8202	0	4	من سمع انس بن مالك يقول: ما رايت احدا اشبه صلاه بصلاه	9459	name	
+opens	ahmad	8358	0	3	من سمع ابا هريره يقول:	2464	name	
+opens	ahmad	8407	0	3	رجل يقال له: معروف	5600	open	
+opens	ahmad	8573	0	0	رجل - قد سماه وهو عبد الله بن يزيد -	6384	name	
+opens	ahmad	8732	0	3	من سمع ابا هريره يقول: رايت	2464	name	
+opens	ahmad	8832	0	3	من سمع ابا هريره يقول:	2464	name	
+opens	ahmad	9792	0	5	رجل - قال حماد: اظنه جندب بن عبد الله البجلي -	2573	name	
+opens	ahmad	10120	0	2	من خليلك شيئا ت	9371	nobody	
+opens	ahmad	10462	0	1	من سمع من ابي الزبير يقول:	9437	name	
+opens	ahmad	10561	0	3	من سمع ابا هريره يقول:	2464	name	
+opens	ahmad	11607	0	5	من لقي الوفد الذين قدموا علي	9414	open	
+opens	ahmad	13462	0	4	بعض من لا اتهمه من اصحاب	8826	open	
+opens	ahmad	13953	0	2	من سمع - جابر بن عبد الله يقول:	3034	name	
+opens	ahmad	14580	0	4	من راي	1208	nobody	
+opens	ahmad	14643	0	3	رجل احسبه الحسن	8157	open	
+opens	ahmad	14755	0	3	رجل من جهينه ونحن مع ابي سلمه بن عبد الرحمن	4428	name	
+opens	ahmad	14915	0	3	رجل ثقه من بني سلمه	1376	nobody	
+opens	ahmad	15421	0	0	رجل من مزينه يقال له: ابن عصام	8652	name	7451
+opens	ahmad	15507	0	4	من راي	1208	nobody	
+opens	ahmad	15598	0	4	من سمع	2594	nobody	
+opens	ahmad	15605	0	3	نفر من اهل البصره منهم الحسن	9152	name	8664
+opens	ahmad	15640	0	4	الاعرابي الذي سمع	183	nobody	
+opens	ahmad	15732	0	3	رجل سمعه من	11011	nobody	
+opens	ahmad	15738	0	4	بعض ولد عبد الله بن حديث ابي اسيد الساعدي	2573	nobody	
+opens	ahmad	15767	0	3	بعض بني رافع بن مكيث	9266	nobody	
+opens	ahmad	15903	0	4	من راي	1208	nobody	
+opens	ahmad	16088	0	3	من راي	9338	nobody	
+opens	ahmad	16257	0	4	من شهد	9087	open	
+opens	ahmad	16264	0	3	من سمع	9020	nobody	
+opens	ahmad	16272	0	2	فلان ان	7381	nobody	
+opens	ahmad	16293	0	4	من سمع	9020	nobody	
+opens	ahmad	16296	0	5	اعرابي انه سمع	3103	nobody	
+opens	ahmad	16303	0	4	امراه منهم قالت: دخل علي	4003	nobody	
+opens	ahmad	16424	0	5	رجل: انه لما قال: حي علي الصلاه	2935	nobody	
+opens	ahmad	16572	0	2	امراه منهم يقال لها: فسيله انها قالت:	1342	name	
+opens	ahmad	16643	0	4	رجل من الحي: انه دخل علي	9811	nobody	
+opens	ahmad	16647	0	3	من في	2237	nobody	
+opens	ahmad	16819	0	3	رجل من مزينه انه قالت له امه: الا تنطلق فتسال	8880	nobody	
+opens	ahmad	16868	0	3	بعض ولد رافع بن خديج	9737	nobody	
+opens	ahmad	17046	0	2	امراه منهم يقال لها فسيله قالت:	1342	name	
+opens	ahmad	17119	0	3	شيخ من الانصار يقال له: ابو ابراهيم	2765	name	39
+opens	ahmad	17143	0	2	رجل يقال له: عبد الله بن حفص	2573	name	2829
+opens	ahmad	17184	0	3	فلان بن عمرو بن اميه	3750	nobody	
+opens	ahmad	17225	0	2	من سمعه	7393	nobody	
+opens	ahmad	17233	0	4	من سمع	2594	nobody	
+opens	ahmad	17393	0	3	احد الوفد الذين وفدوا علي	9807	nobody	
+opens	ahmad	17511	0	3	بعض بني يعلي بن اميه	8826	nobody	
+opens	ahmad	17515	0	2	بعض بني يعلي بن اميه	8826	nobody	
+opens	ahmad	17631	0	3	من راي	1208	nobody	
+opens	ahmad	17670	0	4	بعض بني كعب بن عجره	2008	open	
+opens	ahmad	17705	0	2	رجل من ولد المغيره بن شعبه	9530	nobody	
+opens	ahmad	17743	0	1	غير واحد منهم مغيره	7472	name	5642
+opens	ahmad	17839	0	4	من سمعه من	7393	nobody	
+opens	ahmad	17903	0	2	رجل من الانصار من ال النعمان بن بشير	5895	nobody	
+opens	ahmad	18270	0	3	من سمع عمرو بن حريث قال: رايت	8870	open	
+opens	ahmad	18553	0	1	رجل يسلم عليه وهو غير متوضئ ف	3482	nobody	
+opens	ahmad	19254	0	3	من سمع حطان بن عبد الله ي	7351	name	
+opens	ahmad	19550	0	2	من سمع الاعرابي قال: رايت	2237	nobody	
+opens	ahmad	19551	0	1	من سمع الاعرابي قال: رايت	9020	nobody	
+opens	ahmad	19553	0	2	رجل من بني تميم - واحسن الثناء عليه -	8826	nobody	
+opens	ahmad	19573	0	1	شيخ من بني قشير - قال روح:	9437	nobody	
+opens	ahmad	19589	0	0	من عباد بن عباد يخبر به	9828	name	9075
+opens	ahmad	19769	0	3	رجل من بني سليط: انه مر علي	9811	nobody	
+opens	ahmad	19803	0	2	رجل - هو الحسن ان شاء الله -	8664	right	
+opens	ahmad	19898	0	3	رجل اخر وهو في نفسي افضل من عبد الرحمن بن ابي بكره	4428	name	
+opens	ahmad	19963	0	2	من سمع الحسن ي	9608	open	
+opens	ahmad	20066	0	4	اعرابي: انه راي علي	2935	nobody	
+opens	ahmad	20069	0	2	من سمع	9020	nobody	
+opens	ahmad	20088	0	3	رجل منهم يقال له: خالد بن عمير - فقال ابو نعامه:	1593	name	1531
+opens	ahmad	20089	0	3	رجل - قال ايوب: اراه خالد بن عمير -	10764	name	1531
+opens	ahmad	20113	0	4	رجل من بلهجيم قال: قلت: يا	2464	nobody	
+opens	ahmad	20116	0	2	شيخ في مجلس ابي عثمان	9459	name	
+opens	ahmad	20165	0	3	شيخ من بني سليط قال: اتيت	9437	nobody	
+opens	ahmad	20166	0	4	رجل من بني سليط قال: اتيت	9437	nobody	
+opens	ahmad	20226	0	2	رجل ان نبي الله صلي الله عليه وسلم	8826	nobody	
+opens	ahmad	20263	0	3	شيخ من بني سدوس يقال له: ديسم	9437	name	1694
+opens	ahmad	20533	0	3	رجل من عبد القيس كان مع الخوارج ثم فارقهم	5824	nobody	
+opens	ahmad	20574	0	4	بعض من ارضي	8826	open	
+opens	ahmad	20766	0	4	رجل من بني قشير قال: كنت اعزب	9459	nobody	
+opens	ahmad	20909	0	3	من انت يرحمك الله؟ قال: انا ابو ذر صاحب	9227	name	6783
+opens	ahmad	20937	0	2	رجل من ثقيف يقال له: فلان بن عبد الواحد	8652	nobody	
+opens	ahmad	20969	0	4	من سمع ابا ذر يقول: ناجيت	2464	name	
+opens	ahmad	21184	0	3	شيخ يكني ابا عبد الصمد	3551	name	
+opens	ahmad	21395	0	2	رجل و عمر بن حديث عمرو بن الحمق الخزاعي	9596	name	
+opens	ahmad	21443	0	3	من غرائب حديث	2237	nobody	
+opens	ahmad	21457	0	4	ناس من اصحاب معاذ من اهل حمص	9580	nobody	
+opens	ahmad	21507	0	3	من غرائب حديث	2237	nobody	
+opens	ahmad	21509	0	3	من شهد معاذا حين حضرته الوفاه يقول: اكشفوا عني سجف القبه ا	9152	name	
+opens	ahmad	21548	0	4	ناس من اصحاب معاذ من اهل حمص	9580	nobody	
+opens	ahmad	21648	0	3	رجل - اظنه ابا خلف -	3199	name	
+opens	ahmad	21906	0	3	رجل رده الي سعيد الصراف	8865	name	
+opens	ahmad	21907	0	6	غير مره ولا مرتين يقول:	9238	nobody	
+opens	ahmad	21948	0	4	من سمع	2594	nobody	
+opens	ahmad	22224	0	4	رجل في مجلس يحيي بن ابي كثير	9645	name	
+opens	ahmad	22232	0	4	من لا اتهم من اهل الشام	9437	open	
+opens	ahmad	22323	0	3	رجل من قومه - قال خالد: احسبه عمرو بن بجدان -	9437	name	4155
+opens	ahmad	22418	0	2	شيخ لهم يقال له: حجير بن عبد الله الكندي	1067	right	
+opens	ahmad	22520	0	4	بعض اصحاب محمد صلي الله عليه وسلم قال: انما نهي	8826	open	
+opens	ahmad	22531	0	3	رجل من جهينه قال: سالت	4345	nobody	
+opens	ahmad	22537	0	4	صاحب لي: ان	8826	open	
+opens	ahmad	22538	0	4	من راي	1208	nobody	
+opens	ahmad	22560	0	4	رجل منهم: انه سال	7128	open	
+opens	ahmad	22610	0	4	من شهد	9087	open	
+opens	ahmad	22617	0	3	من سمع	9020	nobody	
+opens	ahmad	22625	0	2	فلان ان	7381	nobody	
+opens	ahmad	22647	0	4	من سمع	9020	nobody	
+opens	ahmad	22650	0	5	اعرابي انه سمع	3103	nobody	
+opens	ahmad	22660	0	4	امراه منهم قالت: دخل علي	4003	nobody	
+opens	ahmad	22665	0	3	رجل من بني سليط: انه مر علي	9811	nobody	
+opens	ahmad	22708	0	4	من لم يكذبني - يعني حذيفه - قال: لقي	426	name	
+opens	ahmad	22710	0	2	شيخ يقال له: هلال	2125	name	
+opens	ahmad	22726	0	3	من ذلك شيئا اسره الي لم يكن	2479	nobody	
+opens	ahmad	22741	0	5	صاحب هذا السرير يقول: ما بي باس ما	9339	nobody	
+opens	ahmad	22759	0	4	رجل [انه] ينم الحديث	1040	nobody	
+opens	ahmad	22843	0	4	من لم يكذبني - قال: وكان اذا	426	nobody	
+opens	ahmad	22851	0	2	شيخ يقال له: هلال	2125	name	
+opens	ahmad	22898	0	5	رجل من الانصار قال: خرجنا مع	3482	nobody	
+opens	ahmad	22913	0	5	رجل من اصحاب محمد قال:	5187	nobody	
+opens	ahmad	22914	0	3	من كان يقرئنا من اصحاب	9152	nobody	
+opens	ahmad	22924	0	3	رجل من الاعراب قال: جلبت جلوبه الي المدينه في حياه	9787	nobody	
+opens	ahmad	23052	0	4	من راي	1208	nobody	
+opens	ahmad	23083	0	2	شيخ في مجلس ابي عثمان -	1475	name	
+opens	ahmad	23165	0	2	من سمع خالد بن معدان ي	9380	name	
+opens	ahmad	23281	0	4	رجل من ال خالد بن عرفطه	9380	nobody	
+opens	ahmad	23430	0	2	صاحب لنا - اظنه ابا المليح الهذلي -	7041	right	
+opens	ahmad	24078	0	4	امراه ابن عمر	11042	right	
+opens	ahmad	24392	0	7	من يحيي بن ايوب هذا الحديث غير مره	634	name	6211
+opens	ahmad	24481	0	2	امراه من قريش يقال لها: ام كلثوم	1342	name	
+opens	ahmad	24705	0	3	رجل من قريش من بني تيم يقال له: طلحه	9459	name	9055
+opens	ahmad	24946	0	2	رجل من ولد الزبير	9437	nobody	
+opens	ahmad	24951	0	3	رجل من قريش يقال له: طلحه	3491	name	9055
+opens	ahmad	25146	0	4	امراه يقال لها ام كلثوم	9159	name	8544
+opens	ahmad	25192	0	2	رجل من ولد الزبير	9437	nobody	
+opens	ahmad	25460	0	2	رجل قال: سئلت عائشه: ما كان	2599	name	
+opens	ahmad	25478	0	3	رجل من بني تميم لا نكذبه قال: اخبرت عائشه ان ابن عمر يقول:	8826	name	
+opens	ahmad	25499	0	4	امراه منهم يقال لها: ام كلثوم	607	name	8544
+opens	ahmad	25575	0	3	رجل منذ ثلاثين سنه	95	nobody	
+opens	ahmad	26296	0	3	احد انه راي	9470	nobody	
+opens	ahmad	26297	0	2	احد منهم انه راي	9580	nobody	
+opens	ahmad	26487	0	3	رجل من ال ابي حثمه	11011	nobody	
+opens	ahmad	26489	0	3	رجل من ال ابي حثمه	11011	nobody	
+opens	ahmad	26529	0	5	امراه من بني غفار - وقد سماها لي - قالت: اتيت	9437	nobody	
+opens	ahmad	26530	0	1	امراه يقال لها: عقيله	8728	name	8425
+opens	ahmad	26532	0	4	من ام كرز الكعبيه التي ت	9371	name	8540
+opens	ahmad	26593	0	2	شيخ - يقال له: ابو عمرو -	1384	name	
+opens	ahmad	26842	0	4	امراه من بني عبد الاشهل انها قالت: قلت ل	11042	right	
+opens	ahmad	26862	0	3	امراه يقال لها: ليلي	1342	name	8461
+opens	ahmad	27006	0	4	رجل قبل امراته وهو صائم ؟	8680	nobody	
+opens	bukhari	499	0	2	صاحب هذه الدار - واشار الي دار عبد الله - قال: سالت	3034	name	9114
+opens	bukhari	817	0	5	من مر مع	3482	name	9106
+opens	bukhari	1117	0	4	احد انه راي	9470	nobody	
+opens	bukhari	1251	0	4	من شهد	9087	name	9106
+opens	bukhari	1265	0	4	من مر مع	3482	name	9106
+opens	bukhari	2419	0	6	رجل من قريش ورجل من الموالي	9459	nobody	
+opens	bukhari	3907	0	8	من شهد مع	1074	open	
+opens	bukhari	3979	0	4	احد انه راي	9580	nobody	
+opens	bukhari	4166	0	1	فلان وحيوه بن شريح	1475	open	
+opens	bukhari	6045	0	2	غير واحد منهم: مغيره وفلان ورجل ثالث ايضا	9219	name	5642
+opens	bukhari	6612	0	5	رجل اخر - هو افضل في نفسي من عبد الرحمن بن ابي بكره	3260	name	
+opens	bukhari	6707	0	5	من لا يعلم في الامراء حديثا	6971	nobody	
+opens	darimi	169	0	4	ناس من أهل حمص من أصحاب معاذ	9580	nobody	
+opens	darimi	3401	0	3	شيخ يكنى أبو عمر	9711	name	
+opens	ibn_hibban	3106	0	5	من صلى	9990	name	9106
+opens	ibn_khuzayma	2247	1	4	رجل منهم يكنى أبو عطية	7434	name	7046
+opens	ibn_khuzayma	3261	0	4	فلان بن عبد الله بن خبيب	3034	nobody	
+opens	ibn_khuzayma	3489	0	3	رجل من آل أبي رافع	9536	right	
+opens	ibn_khuzayma	3693	0	4	من سعيد بن المسيب	2072	name	8870
+opens	ibn_khuzayma	3693	1	4	من سعيد بن المسيب	2072	name	8870
+opens	ibnmajah	230	0	5	رجل اخر هو افضل في نفسي من عبد الرحمن بن ابي بكره	3260	name	
+opens	ibnmajah	716	0	4	من في	2237	nobody	
+opens	ibnmajah	974	0	3	امراه يقال لها: عقيله	8728	name	8425
+opens	ibnmajah	1458	0	1	من ابي معيد حفص بن غيلان	1313	right	
+opens	ibnmajah	1735	0	3	امراه يقال لها: ليلي	1342	name	8461
+opens	ibnmajah	2884	0	4	الحي اذا لم يستطع	2126	nobody	
+opens	ibnmajah	3293	0	3	رجل - اراه موسي-	8254	name	
+opens	ibnmajah	3391	0	5	امراه ابن عمر	11042	right	
+opens	ibnmajah	3422	0	3	امراه من قريش يقال لها: كلثم	1342	name	
+opens	ibnmajah	3519	0	3	رجل من ال الشريد يقال له: عمرو	2765	name	4195
+opens	muslim	24	0	2	من لقي الوفد الذين قدموا علي	9414	open	
+opens	muslim	64	0	3	غير المعروفين ولا تكتب	9219	nobody	
+opens	muslim	127	0	1	صاحب هذه الدار (واشار الي دار عبد الله) قال: سالت	9459	name	9114
+opens	muslim	150	0	5	امراه ابي موسي	11042	name	8526
+opens	muslim	384	0	5	من ابن المغيره: ان	6123	name	
+opens	muslim	1402	1	0	من سمع حجاجا الاعور (واللفظ له) قال: ⦗٦٧٠⦘	9020	name	
+opens	muslim	2382	0	0	غير واحد من اصحابنا قالوا:	8674	nobody	
+opens	muslim	2382	2	0	احد من اصحابنا قالوا:	8987	nobody	
+opens	muslim	2447	0	2	احد انه راي	9470	nobody	
+opens	muslim	3092	0	2	من اصدق (حسبته يريد عائشه) ان الشمس انكسفت علي عهد	5202	name	8417
+opens	muslim	4234	0	2	رجل هذا الحديث	7472	nobody	
+opens	muwatta	19	0	3	رجل عنده رضا	11014	right	
+opens	muwatta	318	0	2	رجل من آل خالد بن أسيد	9380	nobody	
+opens	muwatta	780	0	3	رجل يسأل عبد الله بن عباس	2573	name	
+opens	muwatta	1465	1	3	رجل يسأله	6796	nobody	
+opens	nasai	6	0	3	من ارضي من اهل العلم بالقران يقول: الحكمه سنه	9152	open	
+opens	nasai	583	0	2	من ابي الزبير	9437	name	5189
+opens	nasai	608	0	5	صاحب هذه الدار - واشار الي دار عبد الله - قال: سالت	3034	name	9114
+opens	nasai	797	0	3	غلام لجده يقال له مسعود فقال: مر بي	9106	name	5446
+opens	nasai	853	0	3	رجل من بني الديل يقال له: بسر بن محجن	9437	name	
+opens	nasai	1068	0	4	بعض من صلي مع	8826	open	
+opens	nasai	1338	0	4	غير واحد منهم المغيره	7472	name	5642
+opens	nasai	2011	0	2	من راي	1208	name	9106
+opens	nasai	2359	0	4	من سمع عبد الله بن عمر يقول:	2573	name	
+opens	nasai	2361	0	5	من سمع عبد الله بن عمرو بن العاص قال:	2573	name	
+opens	nasai	2393	0	5	رجل قال ابو ذر:	3607	name	
+opens	nasai	2413	0	4	رجل يقال له: عبد الملك ي	3561	name	3546
+opens	nasai	2585	0	5	امراه توفي عنها زوجها فخافوا علي عينها: اتكتحل؟ ف	4003	nobody	
+opens	nasai	2617	0	4	الرجل الذي لا يستطيع	10073	nobody	
+opens	nasai	2976	0	6	رجل منهم يقال له عبد الرحمن بن معاذ قال: خطبنا	4428	name	
+opens	nasai	3675	0	3	بعض من ادرك	8826	nobody	
+opens	nasai	3814	0	5	رجل من اهل البصره قال: صحبت عمران بن حصين	9152	name	
+opens	nasai	4147	0	3	رجل من ال الشريد يقال له: عمرو	2765	name	4195
+opens	nasai	4797	0	4	رجل من بني يربوع قال: اتينا	2599	nobody	
+opens	nasai	5096	0	4	رجل من همدان يقال له: ابو افلح	8652	name	6574
+opens	nasai	5097	0	6	رجل من همدان يقال له: افلح	8652	name	6574
+opens	nasai	5132	0	4	بعض موالي العباس	6210	nobody	
+opens	tirmidhi	60	0	5	رجل من بني غفار قال: نهي	2599	nobody	
+opens	tirmidhi	464	0	4	احد انه راي	9470	nobody	
+opens	tirmidhi	534	0	5	رجل من ال سراقه	11011	nobody	
+opens	tirmidhi	555	0	10	بعض اهل العل	3957	nobody	
+opens	tirmidhi	720	0	9	بعض من سال عائشه	8826	open	
+opens	tirmidhi	1032	0	4	من راي	1208	name	9106
+opens	tirmidhi	1345	0	5	رجال من اصحاب معاذ	2637	open	
+opens	tirmidhi	2588	0	5	من سمع علي بن ابي طالب يقول: خرجت في يوم شات من بيت	9811	name	
+opens	tirmidhi	2591	0	5	من سمع علي بن ابي طالب يقول: انا لجلوس مع	3954	name	
+opens	tirmidhi	2617	0	4	غير واحد من اصحاب معاذ	2637	open	
+opens	tirmidhi	3049	0	6	من جابر يذكر هذا الحديث؟ فقال ابو الزبير: انما	5187	name	8647
+opens	tirmidhi	3055	0	7	امراه ابي ايوب	11034	open	
+opens	tirmidhi	3079	0	4	من شهد خطبه	1820	open	
+opens	tirmidhi	3205	0	3	رجل من ولد ام سلمه	11011	nobody	
+pieces	abudawud	329	0	5	به بعد حفظا	9099	nobody	
+pieces	abudawud	354	0	6	دم الحيض يكون في الثوب	2442	nobody	
+pieces	abudawud	549	0	2	ذلك وقال: ان	9187	nobody	
+pieces	abudawud	679	0	2	الممر بين يديه	37	nobody	
+pieces	abudawud	689	0	3	به ما	1049	nobody	
+pieces	abudawud	993	0	4	بهذا الخبر سعيد بن المسيب	9507	name	8870
+pieces	abudawud	1080	0	5	اختها قالت: ما اخذت قاف الا من في	2237	name	
+pieces	abudawud	1134	0	4	عمومه له من اصحاب	9618	nobody	
+pieces	abudawud	1220	0	7	بذلك مسلم بن ابراهيم	5447	right	
+pieces	abudawud	1835	0	2	بعد ذلك امرا﴾ [الطلاق: ١] قالت: فاي امر ي	8995	nobody	
+pieces	abudawud	1976	0	4	شيء قدم او اخر الا	9227	nobody	
+pieces	abudawud	1997	0	4	الاسلميه تقول: قلت لعثمان: ما قال لك	2464	name	
+pieces	abudawud	2001	0	5	حدثا او اوي م	9227	nobody	
+pieces	abudawud	2131	0	3	خالته ميمونه بنت الحارث: ان	8826	name	8471
+pieces	abudawud	2201	0	9	به احمد بن ابراهيم	51	open	
+pieces	abudawud	2531	0	3	عمته قريبه بنت عبد الله بن وهب	2573	name	8445
+pieces	abudawud	2926	0	6	عليا يقول: اجتمعت انا والعباس وفاطمه وزيد بن حارثه عند	4160	name	3954
+pieces	abudawud	2981	0	4	دينهم ما لم ي	7030	nobody	
+pieces	abudawud	3007	0	4	ببعضه ولم ي	313	nobody	
+pieces	abudawud	3737	0	3	حدثا او اوي م	9227	nobody	
+pieces	abudawud	3739	0	1	وحدثنا حيوه بن شريح	1477	right	
+pieces	abudawud	3767	0	4	مولاه عبيد الله بن علي بن ابي رافع	3648	name	3621
+pieces	abudawud	4047	0	5	الصور يوم الاول؟ فقال عبيد الله: الم ثسمعه حين	3482	nobody	
+pieces	abudawud	4052	0	3	انا وانت حديثا من	499	nobody	
+pieces	abudawud	4723	0	1	بنحو ذلك عبد الرحمن بن ابي عمرو	9760	name	
+pieces	abudawud	5072	0	4	حديث من حديث	6760	nobody	
+pieces	abudawud	5112	0	3	انه سمع ابا سعيد الخدري يقول:	7286	name	8826
+pieces	ahmad	16	0	3	ذلك بعد	8995	nobody	
+pieces	ahmad	89	0	3	الصلاه؟ فقال الرجل: ما هو الا ان	1924	nobody	
+pieces	ahmad	258	0	3	- فيما اظن -	2037	nobody	
+pieces	ahmad	352	0	3	رفيعا ابا العاليه ي	807	name	1796
+pieces	ahmad	492	0	5	انه راي	9580	nobody	
+pieces	ahmad	528	0	5	بذلك عثمان	7899	name	
+pieces	ahmad	701	0	3	عليا يقول: ما	7030	name	3954
+pieces	ahmad	953	0	3	انه شهد عليا في الرحبه قال: انشد الله رجلا سمع	2935	name	
+pieces	ahmad	1340	0	3	عليا يقول: ما	7030	name	3954
+pieces	ahmad	1518	0	2	انه سمع اسامه بن زيد ي	1364	name	331
+pieces	ahmad	1654	0	4	قاص اهل فلسطين	3673	nobody	
+pieces	ahmad	2629	0	7	قتل اطفال المشركين؟ فقال ابن عباس: لولا ان ارده	1924	name	
+pieces	ahmad	2751	0	0	به وكيع في " المصنف "	6123	right	
+pieces	ahmad	2938	0	4	الحج كل عام؟ ف	22	nobody	
+pieces	ahmad	4943	0	3	انه سمع ابن عمر ي	9811	name	3482
+pieces	ahmad	5372	0	0	- يعني يزيد -	3164	name	
+pieces	ahmad	5388	0	2	- او قال: انما اقتص لك الحديث - كان	9760	nobody	
+pieces	ahmad	5682	0	3	القراءه فيما يجهر به	1542	nobody	
+pieces	ahmad	6911	0	1	- يعني اباه -	516	name	
+pieces	ahmad	7535	0	5	حديث سعيد بن المسيب	8870	right	
+pieces	ahmad	7853	0	0	قراءه الامام في الصلوات	8684	nobody	
+pieces	ahmad	8239	0	3	الليله خشف نعليك بين يدي في الجنه " قال: ما عملت يا	9339	nobody	
+pieces	ahmad	8355	0	1	- يعني ابان العطار -	6332	name	171
+pieces	ahmad	8699	0	4	انه سمع ابا هريره يقول:	3103	name	7302
+pieces	ahmad	8807	0	4	انه سمع ابا هريره يقول:	3103	name	7302
+pieces	ahmad	9056	0	3	انه سمع ابا هريره يقول:	3103	name	7302
+pieces	ahmad	9103	0	4	انه سمع ابا هريره يقول:	3103	name	7302
+pieces	ahmad	9195	0	2	انه سمع ابا هريره	3103	name	7302
+pieces	ahmad	10140	0	1	الاناء يلغ فيه الكلب -	9757	nobody	
+pieces	ahmad	10467	0	1	بهذا الحديث محمد بن سيرين وخلاس كلاهما	9380	right	
+pieces	ahmad	10556	0	1	- يعني - هشام	6032	name	
+pieces	ahmad	11290	0	1	انه سمع ابا سعيد الخدري ي	8880	name	8826
+pieces	ahmad	11572	0	3	انه قيل ل	5591	nobody	
+pieces	ahmad	12010	0	4	به انس بن مالك	574	right	
+pieces	ahmad	13052	0	2	بعد ذلك بهذا الحديث: ان	2037	nobody	
+pieces	ahmad	13691	0	1	انه سمع انس بن مالك قال: ان	9459	name	574
+pieces	ahmad	14305	0	2	انه سمع جابر بن عبد الله ي	2573	name	8647
+pieces	ahmad	14736	0	2	بحديث شهدته من	2429	nobody	
+pieces	ahmad	15005	0	4	شماله	882	nobody	
+pieces	ahmad	15017	0	2	حديث ابي سلمه بن عبد الرحمن بن عوف	6869	right	
+pieces	ahmad	15438	0	4	حديث حجاج الاسلمي	10031	open	
+pieces	ahmad	15579	0	2	به يزيد بواسط وبغداد قال: سمع	8999	name	6423
+pieces	ahmad	15857	0	1	به عبد الرحمن بن يزيد بن جابر	3443	right	
+pieces	ahmad	15909	0	3	عمها سلمان بن عامر الضبي	2184	right	
+pieces	ahmad	16074	0	3	انه مر علي	2935	nobody	
+pieces	ahmad	16377	0	3	انسانا لا احفظ اسمه ي	9676	nobody	
+pieces	ahmad	16484	0	3	هذه الاحرف من	8082	nobody	
+pieces	ahmad	16545	0	0	به عبد الرحمن بن يزيد بن جابر	3443	right	
+pieces	ahmad	16960	0	3	شيء حتي ا	26	nobody	
+pieces	ahmad	17200	0	1	- يعني - ابن جابر: يقول:	516	name	3443
+pieces	ahmad	17434	0	3	عمها سلمان بن عامر الضبي	2184	right	
+pieces	ahmad	17534	0	4	حديث محمد بن مسلمه الانصاري	5195	right	
+pieces	ahmad	17861	0	3	- او ما بلغك - ان	3592	nobody	
+pieces	ahmad	18053	0	3	انه سمع عبد الله بن يزيد الانصاري يخطب ف	2573	name	
+pieces	ahmad	18117	0	4	انه سمع	3103	nobody	
+pieces	ahmad	18311	0	3	جدهم صخر بن عيله ان قوما من بني سليم فروا	8826	name	2520
+pieces	ahmad	18345	0	2	انه شهد	820	nobody	
+pieces	ahmad	18424	0	3	انه كان مع	9722	nobody	
+pieces	ahmad	18600	0	3	انه حضر	7440	nobody	
+pieces	ahmad	18615	0	3	وقت الصلاه؟ " قال الرجل: انا يا	2464	nobody	
+pieces	ahmad	18944	0	3	اخر سمعه منه غيرك ؟ قال: نعم	1247	nobody	
+pieces	ahmad	19116	0	4	ذلك امراته ما	6698	nobody	
+pieces	ahmad	20063	0	3	عمومه لي من الانصار من اصحاب	9580	nobody	
+pieces	ahmad	20260	0	3	ذلك الرجل: ان امراه اتت	9187	nobody	
+pieces	ahmad	20565	0	1	حديث سهل بن سعد	2322	right	
+pieces	ahmad	20903	0	9	كل شيء حتي سالته	8510	nobody	
+pieces	ahmad	21249	0	3	انه سمع اسامه بن زيد ي	9086	name	331
+pieces	ahmad	21855	0	4	حديثا ينفعنا الله به	9828	nobody	
+pieces	ahmad	21973	0	1	به نصر بن علي	9339	name	9574
+pieces	ahmad	21987	0	3	انه سمع	3103	nobody	
+pieces	ahmad	22288	0	2	ذلك يا عاصم	9101	name	
+pieces	ahmad	22523	0	3	عمته رهم	11031	right	
+pieces	ahmad	22807	0	4	لبس الحرير والديباج و	6781	nobody	
+pieces	ahmad	22813	0	5	اخت حذيفه قالت: خطبنا	8440	right	
+pieces	ahmad	22851	0	3	كل شيء حتي	8510	nobody	
+pieces	ahmad	23365	0	4	انه سمع فضاله بن عبيد صاحب	9287	right	
+pieces	ahmad	24076	0	3	ذلك عائشه؟ فقالت: احروريه انت؟ لقد كنا نحيض علي عهد	9049	name	8417
+pieces	ahmad	24104	0	3	ذلك عائشه؟ فقالت: كان	9187	name	8417
+pieces	ahmad	25036	0	3	كل واحد منهم الحديث الذي	7472	nobody	
+pieces	ahmad	25037	0	4	كل رجل منهم الحديث الذي	7472	nobody	
+pieces	ahmad	25155	0	2	عمته عائشه بنت طلحه	8420	right	
+pieces	ahmad	25818	0	3	جدتها فاطمه بنت	5080	name	
+pieces	ahmad	25840	0	3	الركعتين بعد الفجر قبل الصبح - نافع	73	name	5837
+pieces	ahmad	26170	0	1	- يعني اباه -	516	name	
+pieces	ahmad	26203	0	4	خالتي ميمونه بنت الحارث زوج	8471	right	
+pieces	ahmad	26342	0	3	مولاه لاسماء بنت ابي بكر	9437	nobody	
+pieces	ahmad	26408	0	8	اخت عبد الله بن رواحه الانصاري	3034	name	
+pieces	ahmad	26482	0	3	جدتها يسيره - وكانت من المهاجرات - قالت: قال لنا	9437	name	
+pieces	ahmad	26531	0	2	مولاه لهم يقال لها عقيله حديث ام كرز الكعبيه	8652	name	
+pieces	ahmad	26823	0	4	زوج دره بنت ابي لهب	8691	name	
+pieces	ahmad	26828	0	3	عمتي - تقول: وكانت حجت مع	2412	name	8329
+pieces	ahmad	26861	0	3	مولاه لهم يقال لها: ليلي ت	4665	name	8461
+pieces	ahmad	26925	0	1	حديث معدان بن ابي طلحه اليعمري	5593	right	
+pieces	ahmad	26925	0	2	حديث ابي الدرداء يرويه	2350	name	9260
+pieces	ahmad	26999	0	4	عمته سلمي قالت: ما اشتكي احد الي	6640	name	8393
+pieces	bukhari	373	0	5	خالتي ميمونه زوج	2285	name	8471
+pieces	bukhari	489	0	2	الصلاه يقطعها شيء؟ فقال : لا يقطعها شيء	2256	nobody	
+pieces	bukhari	964	0	1	اباه	9092	right	
+pieces	bukhari	1059	0	3	صلاه الرجل وهو قاعد؟ ف	1705	nobody	
+pieces	bukhari	2132	0	5	كيف صنعتما حين سريت مع	9636	nobody	
+pieces	bukhari	2190	0	1	- يعني: ابن عباس ﵄ - ان	2752	name	9106
+pieces	bukhari	2472	0	4	عليا ﵁ يقول: بعثني	882	name	3954
+pieces	bukhari	2543	0	4	ذلك ولم ننه	7983	nobody	
+pieces	bukhari	2619	0	5	دينه بعد ان يدخل ف	2037	nobody	
+pieces	bukhari	2661	0	3	انه سمع ابا هريره ﵁ يقول:	3103	name	7302
+pieces	bukhari	2779	0	3	شيء حتي ا	26	nobody	
+pieces	bukhari	2789	0	4	شيء حتي ا	26	nobody	
+pieces	bukhari	2805	0	5	عليا ﵁ يقول: بعثني	882	name	3954
+pieces	bukhari	2843	0	3	اهل الذمه ولا يسترقون	8988	nobody	
+pieces	bukhari	2960	0	6	حدثا او اوي م	9227	nobody	
+pieces	bukhari	3203	0	5	عليا ﵁ يقول:	882	name	3954
+pieces	bukhari	3559	0	5	عليا ﵁ يقول:	882	name	3954
+pieces	bukhari	3738	0	1	حديث محمود بن الربيع	5368	right	
+pieces	bukhari	3780	0	4	عليا ﵁ يقول: ما	882	name	3954
+pieces	bukhari	3856	0	4	كل رجل منهم الحديث الذي	7472	nobody	
+pieces	bukhari	4020	0	5	اشربه تصنع بها ف	579	nobody	
+pieces	bukhari	4348	0	3	حديث الشفاعه؟ ف	5824	nobody	
+pieces	bukhari	4535	0	3	عليا ﵁ يقول: بعثني	882	name	3954
+pieces	bukhari	4556	0	3	انه قال: مكثت سنه اريد ان اسال عمر بن الخطاب	9596	name	
+pieces	bukhari	4864	0	4	ابنته في الغيره والانصاف	5511	nobody	
+pieces	bukhari	5576	0	3	بعمل يدخلني الجنه؟ فقال القوم: ما له! ما له! ف	8722	nobody	
+pieces	bukhari	5852	0	4	- والله - ابو ذر بالربذه قال: كنت امشي مع	5824	name	6783
+pieces	bukhari	6500	0	6	بما فرض الله علي من الزكاه؟ قال: فاخبره	9152	nobody	
+pieces	bukhari	6592	0	5	بحديث ينفعك الله به	9099	nobody	
+pieces	bukhari	6658	0	3	به انه	9099	nobody	
+pieces	bukhari	6816	0	5	به كنحو ما	1049	nobody	
+pieces	darimi	728	0	4	وافد بني المنتفق	8447	name	4723
+pieces	darimi	797	0	3	جدتها أسماء بنت أبي بكر	9099	name	11021
+pieces	darimi	2336	0	5	زوج بريرة	8331	name	
+pieces	darimi	3346	0	2	ابنيه عبد الله	2573	name	
+pieces	ibn_hibban	4211	0	5	أبيهما نبيه بن وهب	5846	right	
+pieces	ibn_hibban	4368	0	6	زوج بريرة	8331	name	
+pieces	ibn_hibban	4865	0	5	زرعن عبد الله	2573	name	
+pieces	ibn_khuzayma	2240	0	4	حديث عباد بن زياد	2699	right	
+pieces	ibn_khuzayma	2395	0	0	بذلك محمد بن بشار	4780	right	
+pieces	ibn_khuzayma	3902	1	2	ثن سلم بن جنادة	6834	right	
+pieces	ibn_khuzayma	4472	1	1	رواه يزيد بن هارون	6423	right	
+pieces	ibnmajah	79	0	2	عمته عائشه بنت طلحه	8420	right	
+pieces	ibnmajah	336	0	6	الاجتماع علي الخلاء والحديث عنده	8170	nobody	
+pieces	ibnmajah	393	0	4	اباها سعيد بن زيد يقول:	6241	name	8842
+pieces	ibnmajah	1310	0	3	انه سمع ابن عمر ي	9811	name	3482
+pieces	ibnmajah	1599	0	4	الاجتماع الي اهل الميت وصنعه الطعام	9093	nobody	
+pieces	ibnmajah	1622	0	1	خالي محمد بن ابراهيم بن المطلب بن السائب بن ابي وداعه السهمي	4740	right	
+pieces	ibnmajah	2170	0	3	بيع ما ليس عندك و	639	nobody	
+pieces	ibnmajah	2170	0	4	ربح ما لم يضمن	7030	nobody	
+pieces	ibnmajah	2179	0	4	شراء ما في بطون الانعام وضروعها وضربه الغائص	6352	nobody	
+pieces	ibnmajah	2197	0	4	بيع الثمار قبل ان يبدو صلاحها	1924	nobody	
+pieces	ibnmajah	2209	0	4	بيع الطعام قبل ان يقبض	1924	nobody	
+pieces	ibnmajah	2515	0	4	دينه	1076	nobody	
+pieces	ibnmajah	3022	0	1	خالي محمد وابو معاويه وابو اسامه	9362	open	
+pieces	ibnmajah	3124	0	3	انه سمع عليا ي	3103	name	3954
+pieces	ibnmajah	3478	0	2	مولاي عبيد الله	3619	name	3621
+pieces	ibnmajah	3829	0	4	انه سمع غيلان بن انس ي	9285	right	
+pieces	ibnmajah	3903	0	4	بطنه فعلمت ما في قلبه؟ قال: يا	2237	nobody	
+pieces	muslim	64	0	1	انه راي	9580	nobody	
+pieces	muslim	682	0	6	قراءه القران في الركوع والسجود	7134	nobody	
+pieces	muslim	996	0	2	قصر الصلاه؟ فقال: كان	7296	nobody	
+pieces	muslim	1056	0	2	ذلك عائشه؟ فقالت: كان	9187	name	8417
+pieces	muslim	1362	0	4	به انس بن مالك	574	right	
+pieces	muslim	1658	0	2	عمته عائشه بنت طلحه	8420	right	
+pieces	muslim	2227	0	2	ذلك؟ فقال له	8722	nobody	
+pieces	muslim	2587	0	2	عمن ادرك من اصحاب	5677	open	
+pieces	muslim	2772	0	4	اليتيم متي ينقطع عنه اليتم؟ و	1049	nobody	
+pieces	muslim	3496	1	1	ايضا عمرو بن دينار ⦗١٨٠٧⦘ ي	9214	right	
+pieces	muslim	3625	0	2	عليا يقول: ما جمع	7030	name	3954
+pieces	muslim	3723	0	1	عليا ﵁ وهو يقول: بعثنا	882	name	3954
+pieces	muslim	4424	0	2	بذلك عثمان	7899	name	
+pieces	muwatta	1047	0	2	مولاة لصفية بنت أبي عبيد	8486	nobody	
+pieces	muwatta	1594	0	2	مولاة عائشة أم المؤمنين	8512	open	
+pieces	muwatta	1703	0	3	أباهم عبد الله بن عمر	2573	name	3482
+pieces	muwatta	1703	1	3	أباهم عبد الله بن عمر	2573	name	3482
+pieces	muwatta	1704	0	3	مولاة لأسماء بنت أبي بكر	9829	nobody	
+pieces	nasai	12	0	2	يوم يوسف بن صهيب	6498	right	
+pieces	nasai	638	0	4	عمته انيسه قالت:	8330	name	8329
+pieces	nasai	673	0	6	هكذا معاويه بن ابي سفيان	5569	right	
+pieces	nasai	676	0	2	انه سمع عبد الله بن عمرو يقول:	4220	name	9717
+pieces	nasai	1141	0	4	بهذا الحديث غير رباح	7472	name	
+pieces	nasai	1209	0	5	ابليس والتعوذ بالله منه في الصلاه	10138	nobody	
+pieces	nasai	1532	0	4	انه صلي صلاه الخوف مع	3482	right	
+pieces	nasai	1576	0	4	المنبر قبل فراغه من الخطبه	9127	nobody	
+pieces	nasai	1682	0	2	- ثم ذكر - كلمه معناها - شعبه	212	name	2432
+pieces	nasai	1749	0	3	انه سمع عائشه قالت: كان	5591	name	8417
+pieces	nasai	1935	0	3	عمته عائشه بنت طلحه	8420	right	
+pieces	nasai	1935	0	4	خالتها ام المؤمنين عائشه قالت: اتي	9748	name	8417
+pieces	nasai	2024	0	4	قالت: الا ا	4407	nobody	
+pieces	nasai	2077	0	5	بما افترض الله علي من الصيام؟	9152	nobody	
+pieces	nasai	2077	0	6	بما افترض الله علي من الزكاه؟ فاخبره	9152	nobody	
+pieces	nasai	2077	1	5	بما افترض الله علي من الصيام؟	9152	nobody	
+pieces	nasai	2077	1	6	بما افترض الله علي من الزكاه؟ فاخبره	9152	nobody	
+pieces	nasai	2077	2	5	بما افترض الله علي من الصيام؟	9152	nobody	
+pieces	nasai	2077	2	6	بما افترض الله علي من الزكاه؟ فاخبره	9152	nobody	
+pieces	nasai	2229	0	6	به القوم الا من اجلي لاني كنت ا	9828	nobody	
+pieces	nasai	2314	0	3	عمته عائشه بنت طلحه	8420	right	
+pieces	nasai	2650	0	3	لبس السراويل في الاحرام	6781	nobody	
+pieces	nasai	2654	0	3	لبس البرانس في الاحرام	6781	nobody	
+pieces	nasai	2658	0	4	لبس الخفين في الاحرام	6781	nobody	
+pieces	nasai	2891	0	4	عمته صفيه بنت شيبه قالت:	8755	name	8406
+pieces	nasai	2899	0	3	١٣٥ - الكلام في الطواف	431	nobody	
+pieces	nasai	2953	0	3	انه سمع جابرا	3103	name	8647
+pieces	nasai	3403	0	6	ابناء قريظه انهم عرضوا علي	10711	nobody	
+pieces	nasai	3407	0	3	امتي كل شيء	8510	nobody	
+pieces	nasai	3494	0	4	ذلك من ابي السنابل جئت	9187	name	
+pieces	nasai	3503	0	5	عمته زينب بنت كعب	8755	name	8381
+pieces	nasai	3612	0	1	حديث عبد الوهاب	3577	right	
+pieces	nasai	3931	0	4	قالت: الا ا	4407	nobody	
+pieces	nasai	3979	0	5	حديث عبيد بن عمير انه	2299	name	3673
+pieces	nasai	4047	0	11	بهذا الحديث قال: جاء رجل الي	9760	nobody	
+pieces	nasai	4228	0	5	اكل ما لم يذكر اسم الله عليه	3482	nobody	
+pieces	nasai	4566	0	4	بيع ما اشتري من الطعام بكيل حتي يستوفي	9807	nobody	
+pieces	nasai	4860	0	3	انه سمع ابا هريره يقول:	3103	name	7302
+pieces	nasai	4906	0	4	به عبد الملك	9775	open	
+pieces	nasai	5028	0	2	به ابي	10259	open	
+pieces	nasai	5088	0	8	اخت حذيفه قالت: خطبنا	8440	right	
+pieces	nasai	5089	0	5	اخت حذيفه قالت: خطبنا	8440	right	
+pieces	nasai	5106	0	4	حديث يحيي بن ابي كثير	9645	right	
+pieces	tirmidhi	55	0	8	به اسحاق بن موسي الانصاري	390	right	
+pieces	tirmidhi	55	0	11	به موسي بن حزام	5736	right	
+pieces	tirmidhi	56	0	4	به احمد بن عبده الاملي	106	right	
+pieces	tirmidhi	56	0	9	به ابو الوليد المكي	7327	right	
+pieces	tirmidhi	56	1	4	به احمد بن عبده الاملي	106	right	
+pieces	tirmidhi	56	1	9	به ابو الوليد المكي	7327	right	
+pieces	tirmidhi	57	0	0	بذلك الحسين بن حريث المروزي	8674	right	
+pieces	tirmidhi	78	0	0	بذلك اسحاق بن منصور	389	namesake	388
+pieces	tirmidhi	79	0	0	بذلك علي بن حجر	3908	right	
+pieces	tirmidhi	244	0	0	بذلك احمد بن عبده الاملي	106	right	
+pieces	tirmidhi	306	0	0	بذلك قتيبه بن سعيد	4584	right	
+pieces	tirmidhi	398	0	3	بذلك ابو الوليد المكي	7327	right	
+pieces	tirmidhi	416	0	6	اختي ام حبيبه زوج	1945	name	8374
+pieces	tirmidhi	432	0	0	بذلك محمود بن غيلان	9475	right	
+pieces	tirmidhi	479	0	1	وراي بعض اهل العلم من اصحاب	9580	nobody	
+pieces	tirmidhi	483	0	0	بذلك محمد بن ابان	9330	right	
+pieces	tirmidhi	545	0	2	القراءه حين سمعوا ذلك من	9152	nobody	
+pieces	tirmidhi	635	0	3	بهذا!! فقال له سفيان: وما لحكيم لا ي	8722	name	
+pieces	tirmidhi	718	0	3	عمته عائشه ابنه طلحه	8420	right	
+pieces	tirmidhi	721	0	0	بهذا علي بن عيسي بن يزيد البغدادي	1159	name	3977
+pieces	tirmidhi	772	0	4	مولاه لهم يقال لها: ليلي	7177	name	8461
+pieces	tirmidhi	779	0	0	بذلك عبد بن حميد	3582	right	
+pieces	tirmidhi	804	0	0	بذلك سعيد بن عبد الرحمن المخزمي	2094	name	8855
+pieces	tirmidhi	851	0	6	عمها سلمان بن عامر	4454	name	2184
+pieces	tirmidhi	967	0	0	بذلك علي بن حجر	3908	right	
+pieces	tirmidhi	1058	0	2	انه سمع ابن عباس ي	6799	name	9106
+pieces	tirmidhi	1070	0	2	والله محمد بن سوقه	4933	right	
+pieces	tirmidhi	1137	0	0	بذلك عبد بن حميد	3582	right	
+pieces	tirmidhi	1198	0	0	بذلك محمد بن بشار	4780	right	
+pieces	tirmidhi	1307	0	3	البيع علي بيع اخيه	7497	nobody	
+pieces	tirmidhi	1315	0	0	بذلك محمد بن بشار	4780	right	
+pieces	tirmidhi	1365	0	0	بذلك الحسن بن علي الخلال	8670	right	
+pieces	tirmidhi	1458	0	0	بذلك الحسن بن علي الخلال	8670	right	
+pieces	tirmidhi	1470	0	0	بذلك ابو سعيد الاشج	2889	right	
+pieces	tirmidhi	1488	0	0	بذلك محمد بن بشار	4780	right	
+pieces	tirmidhi	1526	0	0	بذلك اسحاق بن منصور	388	right	
+pieces	tirmidhi	1542	0	0	بذلك محمد بن بشار	4780	right	
+pieces	tirmidhi	1604	0	0	بذلك علي بن خشرم	3932	right	
+pieces	tirmidhi	1607	0	0	بذلك قتيبه بن سعيد	4584	right	
+pieces	tirmidhi	1654	0	0	بذلك محمود بن غيلان	9475	right	
+pieces	tirmidhi	1663	0	0	بذلك علي بن عيسي	3977	right	
+pieces	tirmidhi	1682	0	0	بذلك زياد بن ايوب	8770	right	
+pieces	tirmidhi	1887	0	0	بذلك محمد بن بشار	4780	right	
+pieces	tirmidhi	1939	0	0	بذلك احمد بن منيع	44	name	143
+pieces	tirmidhi	2002	0	3	بذلك اسحاق بن منصور	389	namesake	388
+pieces	tirmidhi	2116	0	0	بذلك الحسين الحريري	10063	right	
+pieces	tirmidhi	2134	0	2	مولاه عبيد الله بن علي	3648	name	3621
+pieces	tirmidhi	2141	0	0	بذلك الحسن بن علي الخلال	8670	right	
+pieces	tirmidhi	2174	0	0	بذلك الحسين بن حريث	8674	right	
+pieces	tirmidhi	2365	0	0	بذلك محمد بن اسماعيل الواسطي	9340	right	
+pieces	tirmidhi	2580	0	7	الثقات ولا تاخذوا	4868	nobody	
+pieces	tirmidhi	2675	0	0	بذلك ابو كريب محمد بن العلاء	5133	right	
+pieces	tirmidhi	2885	0	0	بذلك احمد بن الحكم البصري	65	right	
+pieces	tirmidhi	2959	0	0	بذلك محمود بن غيلان	9475	right	
+pieces	tirmidhi	2975	0	0	بذلك علي بن حجر	3908	right	
+pieces	tirmidhi	2981	0	0	بذلك قتيبه بن سعيد	4584	right	
+pieces	tirmidhi	2994	0	0	بذلك الحسن بن علي الخلال	8670	right	
+pieces	tirmidhi	3069	0	0	بذلك محمد بن بشار	4780	right	
+pieces	tirmidhi	3075	0	0	بذلك اسحاق بن منصور	389	namesake	388
+pieces	tirmidhi	3128	0	0	بذلك محمد بن عبد الملك بن ابي الشوارب	5053	right	
+pieces	tirmidhi	3129	0	0	بذلك ابو كريب محمد بن العلاء	5133	right	
+pieces	tirmidhi	3238	0	0	بذلك محمد بن بشار	4780	right	
+pieces	tirmidhi	3336	0	0	بذلك علي بن حجر	3908	right	
+pieces	tirmidhi	3362	0	3	قول الله ﷿ ﴿وان منكم الا واردها﴾ [مريم: ٧١] ف	2299	nobody	
+pieces	tirmidhi	3415	0	4	ابيهما طلحه: ان اصحاب	1013	name	2610
+pieces	tirmidhi	3415	1	4	ابيهما طلحه: ان اصحاب	1013	name	2610
+pieces	tirmidhi	3415	2	4	ابيهما طلحه: ان اصحاب	1013	name	2610
+pieces	tirmidhi	3438	0	0	بذلك الحسين بن حريث	8674	right	
+pieces	tirmidhi	3586	0	5	هذه الايه ﴿اذا جاء نصر الله والفتح﴾ فقلت: انما هو اجل	9152	nobody	
+pieces	tirmidhi	3654	0	0	بذلك احمد بن عبده الضبي	105	open	
+pieces	tirmidhi	3656	0	0	بذلك محمد بن بشار	4780	right	
+pieces	tirmidhi	3785	0	0	بذلك محمد بن اسماعيل	4767	open	
+pieces	tirmidhi	3890	0	0	بذلك احمد بن خالد الخلال	69	right	
+pieces	tirmidhi	3917	0	0	بذلك محمد بن بشار	4780	right	
+pieces	tirmidhi	4007	0	0	بذلك محمود بن غيلان	9475	right	

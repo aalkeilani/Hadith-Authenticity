@@ -173,7 +173,6 @@
 {"book": "tirmidhi", "pos": 3256, "wrong": [[0, 4, "هذا", null, ["nobody"]]]}
 {"book": "tirmidhi", "pos": 3271, "wrong": [[0, 4, "رجل لم يسمه", null, ["nobody"]]]}
 {"book": "tirmidhi", "pos": 3280, "wrong": [[0, 4, "بعض اصحابه", null, ["nobody"]]]}
-{"book": "tirmidhi", "pos": 3298, "wrong": [[0, 5, "رجل من اهل مصر", null, ["nobody"]]]}
 {"book": "tirmidhi", "pos": 3443, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}
 {"book": "tirmidhi", "pos": 3476, "wrong": [[0, 2, "شيخ من اهل المدينه", null, ["nobody"]]]}
 {"book": "tirmidhi", "pos": 3544, "wrong": [[0, 5, "الذي", null, ["nobody"]]]}
@@ -299,7 +298,6 @@
 {"book": "darimi", "pos": 1503, "wrong": [[0, 6, "الحيرة", null, ["nobody"]]]}
 {"book": "darimi", "pos": 1617, "wrong": [[0, 5, "رجل من الشام", null, ["nobody"]]]}
 {"book": "darimi", "pos": 1618, "wrong": [[0, 5, "أعرابي", null, ["nobody"]]]}
-{"book": "darimi", "pos": 1669, "wrong": [[0, 5, "مصدق", null, ["nobody"]]]}
 {"book": "darimi", "pos": 2016, "wrong": [[0, 5, "بعير", null, ["nobody"]]]}
 {"book": "darimi", "pos": 2105, "wrong": [[0, 5, "رجل من ثقيف", null, ["nobody"]]]}
 {"book": "darimi", "pos": 2198, "wrong": [[0, 4, "بعض", null, ["nobody"]]]}
@@ -705,5 +703,4 @@
 {"book": "ahmad", "pos": 26894, "wrong": [[0, 4, "رجل", null, ["nobody"]]]}
 {"book": "ahmad", "pos": 26904, "wrong": [[0, 5, "شيخ", null, ["nobody"]]]}
 {"book": "ahmad", "pos": 26917, "wrong": [[0, 2, "هذا من", null, ["nobody"]]]}
-{"book": "ahmad", "pos": 26939, "wrong": [[0, 4, "رجل من اهل مصر", null, ["nobody"]]]}
 {"book": "ahmad", "pos": 26940, "wrong": [[0, 3, "رجل", null, ["nobody"]]]}

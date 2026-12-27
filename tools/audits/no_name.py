@@ -12,7 +12,8 @@ B11 or B12 mark are left out and counted.  --sample prints N random links of eac
 
 The word lists are closed: a phrase counts only if every word of it is known here.  A phrase that holds a name
 («رجل يقال له ديسم», «من سمع أبا هريرة») is not judged: the row could belong to that name.  They are counted as «names someone».
-Five links where the row could be the unnamed man (`COULD_BE`) are not marked either."""
+Eight links where the row could be the unnamed man (`COULD_BE`) or is his entry (`HIS_ENTRY`) are not marked either.
+B15 (phrase_links.py) judges the phrases that hold a name."""
 import argparse
 import json
 import random
@@ -44,6 +45,8 @@ PAIRS = {"غير", "غير واحد"}                                        # �
 # The row's own man belongs to the group and lived at the right time, so he could be the man the text does not name.  Not marked.
 COULD_BE = {("رجل من سواءه بن عامر", 9618), ("رجل من بني سواءه بن عامر", 9618), ("شيخ من بني تميم", 4210),
             ("رجل من اهل المدينه", 9152), ("شيخ من اهل المدينه", 9152)}
+# The row is the biographies' own entry for this unnamed person: «عطاء بن يسار … عن رجل من أهل مصر», «سويد بن غفلة عن مصدق النبي» (found in B15).  Not marked.
+HIS_ENTRY = {("tirmidhi", 3298, 0, 5), ("ahmad", 26939, 0, 4), ("darimi", 1669, 0, 5)}
 SOMEBODY_SAYS = {"قال", "قالت", "ي", "ف", "انه", "انها"}           # loose words the chain reader leaves at the end
 
 
@@ -117,7 +120,7 @@ def main():
                     count[book]["unbound"] += 1
                 elif (book, pos, c, i) in before:
                     count[book]["marked by B10, B11 or B12"] += 1
-                elif (" ".join(words(written)), uid) in COULD_BE:
+                elif (" ".join(words(written)), uid) in COULD_BE or (book, pos, c, i) in HIS_ENTRY:
                     count[book]["could be him"] += 1
                 else:
                     count[book]["bound"] += 1

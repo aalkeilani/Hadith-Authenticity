@@ -269,9 +269,9 @@ function scoreBar(u) {
   const band = u.s05 != null ? `<div class="band" style="left:${100 * u.s05}%;width:${100 * (u.s95 - u.s05)}%" title="90% Monte-Carlo interval"></div>` : "";
   return `<div class="scorebar">${band}<div class="pin" style="left:calc(${100 * u.fused}% - 2px)"></div><div class="lbl" style="left:${100 * u.fused}%">${pct(u.fused)}</div></div>`;
 }
-// A10: links that go to the wrong man (B10, B11, D6, B13 and B14 audits, not canonical). Same code in both builds.
+// A10: links that go to the wrong man (B10, B11, D6, B13, B14 and B15 audits, not canonical). Same code in both builds.
 // kind: "name" (the written name cannot be his, B10), "namesake" (it could, but another is meant, B11), "probable" (the same, less certain),
-// "kin" (the text has a word such as «his uncle», looked up as a name, D6), "nobody" (it has «a man», «that» or the like, B13),
+// "kin" (the text has a word such as «his uncle», looked up as a name, D6), "nobody" (it has «a man», «that» or a piece of a sentence, B13, B15),
 // "grandfather" (it has «his grandfather» or «his grandmother», and the row is another relative or a stranger, B14)
 // Does link i of a chain enter the stored score? (`used_part` in tools/audits/companion_effect.py)
 function inScore(chain, i) {
@@ -400,7 +400,7 @@ function bindCard(getCard, permalink, slugName) {
   el("card-md").onclick = async () => { const c = await getCard(); downloadText(`${slugName}.md`, cardMarkdown(c), "text/markdown"); msg("Markdown card downloaded."); };
 }
 const CARD_NOTE = "Research instrument, not a ruling. The score is the engine's estimate that the chain transmitted the report faithfully under the stated model. It is not a sahih/da'if grade.";
-const WRONG_STATUS = "B10, B11, D6, B13 and B14 checks, not canonical. kind «name»: the written name cannot be the name of the row it is linked to. «namesake»: it could, but another person is meant. «probable»: the same, less certain. «kin»: a word such as «his uncle», looked up as a name. «nobody»: the same for words that name nobody, such as «a man» or «that». «grandfather»: the text says «his grandfather» or «his grandmother», and the row is someone else. chain and link count from 0. Links that are not listed can be wrong too; likely_uid is a proposal.";
+const WRONG_STATUS = "B10, B11, D6, B13, B14 and B15 checks, not canonical. kind «name»: the written name cannot be the name of the row it is linked to. «namesake»: it could, but another person is meant. «probable»: the same, less certain. «kin»: a word such as «his uncle», looked up as a name. «nobody»: the same for words that name nobody, such as «a man», «that» or a piece of a sentence. «grandfather»: the text says «his grandfather» or «his grandmother», and the row is someone else. chain and link count from 0. Links that are not listed can be wrong too; likely_uid is a proposal.";
 async function cardNarrator(uid) {
   if (uid == null) return null;
   const n = narrator(uid); if (!n) return null;
@@ -821,7 +821,7 @@ function viewAbout() {
   <li><b>Memory / honesty</b>: two latent traits fitted from the critics' words (graded-response model), on the model's latent scale; ± is the posterior standard deviation.</li>
   <li><b>Synthesis row</b>: a narrator rebuilt from Taqrib cross-references rather than a full Tahdhib biography. Evidence is thinner.</li>
   <li><b>Companion</b>: the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 412 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.</li>
-  <li><b>Wrong person</b>: a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11), or the text only says «his uncle», «his mother» or the like and the engine looked the word up as a name (audit D6), or it names nobody there, only «a man», «that» or the like (audit B13), or it says «his grandfather» or «his grandmother» and the engine took someone else (audit B14). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.</li>
+  <li><b>Wrong person</b>: a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11), or the text only says «his uncle», «his mother» or the like and the engine looked the word up as a name (audit D6), or it names nobody there, only «a man», «that» or a piece of a sentence (audits B13 and B15), or it says «his grandfather» or «his grandmother» and the engine took someone else (audit B14). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.</li>
   <li><b>Taqrib grade</b>: shown for comparison only. It was held out and never used to fit the model, so it is an independent check.</li>
   <li><b>No ṣaḥīḥ/ḍaʿīf labels</b>: by design (round 112). Scores are evidence-weighted estimates, not rulings.</li>
   <li><b>Known data issues</b> are listed in docs/IMPROVEMENT_PLAN.md (for example, Bukhari 1's text runs into the editor's introduction, and Muslim's numbers restart per chapter).</li></ul></div>`;

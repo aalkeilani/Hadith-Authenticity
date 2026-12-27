@@ -1,0 +1,77 @@
+{
+ "read": 604,
+ "total": {
+  "links": 459,
+  "hadiths": 440,
+  "scored": 370
+ },
+ "books": {
+  "abudawud": {
+   "links": 54,
+   "hadiths": 50,
+   "scored": 34
+  },
+  "ahmad": {
+   "links": 224,
+   "hadiths": 221,
+   "scored": 187
+  },
+  "bukhari": {
+   "links": 39,
+   "hadiths": 39,
+   "scored": 34
+  },
+  "darimi": {
+   "links": 6,
+   "hadiths": 6,
+   "scored": 6
+  },
+  "ibn_hibban": {
+   "links": 3,
+   "hadiths": 3,
+   "scored": 3
+  },
+  "ibn_khuzayma": {
+   "links": 4,
+   "hadiths": 3,
+   "scored": 3
+  },
+  "ibnmajah": {
+   "links": 21,
+   "hadiths": 20,
+   "scored": 17
+  },
+  "muslim": {
+   "links": 19,
+   "hadiths": 17,
+   "scored": 14
+  },
+  "muwatta": {
+   "links": 7,
+   "hadiths": 6,
+   "scored": 5
+  },
+  "nasai": {
+   "links": 52,
+   "hadiths": 47,
+   "scored": 42
+  },
+  "tirmidhi": {
+   "links": 30,
+   "hadiths": 28,
+   "scored": 25
+  }
+ },
+ "verdicts": {
+  "likely row": 138,
+  "opens, name": 120,
+  "opens, nobody": 124,
+  "opens, open": 33,
+  "opens, right": 10,
+  "pieces, name": 100,
+  "pieces, namesake": 3,
+  "pieces, nobody": 112,
+  "pieces, open": 9,
+  "pieces, right": 93
+ }
+}

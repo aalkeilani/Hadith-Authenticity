@@ -448,7 +448,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "unit texts matched by position from docs/proposals/unit_texts (NOT canonical); "
         "rebuilt clusters from docs/proposals/clusters (NOT canonical); "
         "Companion badge from docs/proposals/companion_flag_rows.jsonl (NOT canonical); "
-        "wrong links marked from docs/proposals/wrong_bindings_units.jsonl, namesake_bindings_units.jsonl, kin_words_units.jsonl, no_name_units.jsonl and grandfather_links_units.jsonl (NOT canonical)",))
+        "wrong links marked from docs/proposals/wrong_bindings_units.jsonl, namesake_bindings_units.jsonl, kin_words_units.jsonl, no_name_units.jsonl, grandfather_links_units.jsonl and phrase_links_units.jsonl (NOT canonical)",))
     con.commit()
     con.close()
     return stats

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A13 links marked where «his grandfather» became someone else (2026-12-27), `automation/demos/2026-12-27-1734-A13.md`. Each automated run adds a note under
+**Latest demo:** B15 links marked where the text says more than a name (2026-12-27), `automation/demos/2026-12-27-2045-B15.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,14 +149,17 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B15 (2026-12-27):** a hadith page now also marks links where the text says more than a name, such as «a man called Daysam» or «ʿAlī, saying …», and the engine took someone
+  else: 459 links on 440 pages, 138 with a likely person; 370 stored scores use one. Try `#/hadith/abudawud/@1563` and `#/hadith/bukhari/@2472`. Scores are unchanged. The
+  hosted copy does not have this yet.
 - **A13 (2026-12-27):** a hadith page now also marks the links where the text says «his grandfather» or «his grandmother» and the engine has someone else: 22 links on 15
   pages, with the men before them who are wrong too. 14 stored scores use one. Try `#/hadith/ahmad/@15375` and `#/hadith/muwatta/@398`. Scores are unchanged. The
   hosted copy does not have this yet.
 - **B14 (2026-12-27):** a report, nothing new on screen. Where a text says «from his grandfather» without «from his father», the engine always has the wrong person (14 of 14), and 455
   chains lose the grandfather altogether. It also collects what the critics say about ʿAmr b. Shuʿayb's grandfather. See `docs/proposals/grandfather_links.md`; an example is
   `#/hadith/ahmad/@15375`. Scores are unchanged.
-- **B13 (2026-12-27):** a hadith page now also marks links where the text names nobody, only «a man», «a shaykh of Medina» or even «that»: 747 links on 709 pages, and
-  580 stored scores use one. Try `#/hadith/ahmad/@1859`, where «men of the Ansar» became Abu Hanifa, and `#/narrator/8211`. Scores are unchanged. The hosted copy does
+- **B13 (2026-12-27):** a hadith page now also marks links where the text names nobody, only «a man», «a shaykh of Medina» or even «that»: 744 links on 706 pages, and
+  578 stored scores use one. Try `#/hadith/ahmad/@1859`, where «men of the Ansar» became Abu Hanifa, and `#/narrator/8211`. Scores are unchanged. The hosted copy does
   not have this yet.
 - **B12 (2026-12-27):** 114 more links are marked where the text only names a relative: «her father», «his son», and «his father» with a loose word behind it,
   which the engine then no longer recognises. In all 564 links on 519 pages, and 436 stored scores use one. Try `#/hadith/tirmidhi/@24` and

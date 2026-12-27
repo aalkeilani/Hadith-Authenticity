@@ -1,4 +1,4 @@
-"""A10, A11, A12, B13, A13: the marks on links that go to the wrong man (explorer/wrong_panel.py and both builds)."""
+"""A10, A11, A12, B13, A13, B15: the marks on links that go to the wrong man (explorer/wrong_panel.py and both builds)."""
 import json
 import re
 import shutil
@@ -21,6 +21,9 @@ KIN = json.loads((ROOT / "docs/proposals/kin_words.json").read_text(encoding="ut
 NOBODY = json.loads((ROOT / "docs/proposals/no_name.json").read_text(encoding="utf-8"))["total"]
 GRAND = {(r["book"], r["pos"], *w[:2]): w for r in map(json.loads, (ROOT / "docs/proposals/grandfather_links_units.jsonl").read_text(encoding="utf-8").splitlines())
          for w in r["wrong"]}
+PHRASES = json.loads((ROOT / "docs/proposals/phrase_links.json").read_text(encoding="utf-8"))
+PHRASE = {(r["book"], r["pos"], *w[:2]): w for r in map(json.loads, (ROOT / "docs/proposals/phrase_links_units.jsonl").read_text(encoding="utf-8").splitlines())
+          for w in r["wrong"]}
 
 
 def index(units, narrators):
@@ -71,10 +74,10 @@ class TestRealFile(unittest.TestCase):
                          {"wrong_links": sum(len(r["wrong"]) for r in lines), "wrong_links_units": len(units), "wrong_links_left_out": 0})
         self.assertEqual(self.stats["wrong_links_likely"] + self.stats["wrong_links_likely_hidden"],
                          sum(w[3] is not None for r in lines for w in r["wrong"]))
-        self.assertEqual((self.stats["wrong_links"], self.stats["wrong_links_units"]), (65228 + 10550 + 564 + 747 + 22, REPORT["units: any"] + 147 + 284 + 5))
+        self.assertEqual((self.stats["wrong_links"], self.stats["wrong_links_units"]), (65228 + 10550 + 564 + 744 + 22 + 459, REPORT["units: any"] + 147 + 283 + 5 + 179))
         self.assertEqual(self.stats["wrong_links_kin"], sum(b["bound"] for b in KIN.values()))
-        self.assertEqual(self.stats["wrong_links_nobody"], NOBODY["bound"])
-        self.assertEqual(self.stats["wrong_links_namesake"] + self.stats["wrong_links_probable"], REPORT["wrong"] + 7)      # 7 men before a grandfather (B14)
+        self.assertEqual(self.stats["wrong_links_nobody"], NOBODY["bound"] + 124 + 112)       # B13 and B15
+        self.assertEqual(self.stats["wrong_links_namesake"] + self.stats["wrong_links_probable"], REPORT["wrong"] + 7 + 3)  # 7 men before a grandfather (B14), 3 of B15
         self.assertEqual(self.stats["wrong_links_grandfather"], 15)
         self.assertEqual(self.stats["wrong_links_probable"], 778 + 670)
         self.assertEqual(len({r[:4] for r in self.rows}), len(self.rows))        # no link is marked twice
@@ -92,10 +95,17 @@ class TestRealFile(unittest.TestCase):
 
     def test_words_that_name_nobody_have_no_likely_man(self):
         import no_name
-        rows = [r for r in self.rows if r[6] == "nobody"]
+        rows = [r for r in self.rows if r[6] == "nobody" and r[:4] not in PHRASE]
         self.assertEqual([r for r in rows if r[5] is not None or not no_name.no_name(r[4])], [])
         self.assertIn(("ahmad", 1859, 0, 5, "رجال من الانصار من اصحاب", None, "nobody"), rows)
         self.assertEqual(self.chains["ahmad", 1859][0][5], 9580)                # Abu Hanifa
+
+    def test_the_phrases_keep_their_likely_rows(self):
+        rows = {r[:4]: r for r in self.rows if r[:4] in PHRASE}
+        self.assertEqual(len(rows), 459)
+        for key, (_, _, written, likely, checks) in PHRASE.items():              # chosen by hand: none is held back
+            self.assertEqual(rows[key][4:], (written, likely, *checks))
+        self.assertIn(("abudawud", 1563, 0, 3, "رجل يقال له: ديسم - وقال ابن عبيد: من بني سدوس -", 1694, "name"), rows.values())
 
     def test_the_grandfathers_keep_their_likely_rows(self):
         rows = {r[:4]: r for r in self.rows if r[:4] in GRAND}
@@ -126,14 +136,15 @@ console.log(JSON.stringify([got.length, got.filter((g, i) => JSON.stringify(g) !
         # the page's own rule gives the numbers of scores in the two reports
         units: dict = {}
         for b, p, c, i, *_, kind in self.rows:
-            group = "grand" if (b, p, c, i) in GRAND else kind if kind in ("kin", "nobody") else ""
+            group = "grand" if (b, p, c, i) in GRAND else "phrase" if (b, p, c, i) in PHRASE else kind if kind in ("kin", "nobody") else ""
             units.setdefault((group, b, p), []).append({"chain": c, "link": i})
         code = shared("web") + """
 const units = JSON.parse(require("fs").readFileSync(process.argv[2], "utf8"));
 const scored = units.filter(([ws, chains, fused]) => wrongInScore(ws, chains, fused));
-console.log(JSON.stringify(["", "kin", "nobody", "grand"].map((kind) => scored.filter((u) => u[3] === kind).length)));"""
+console.log(JSON.stringify(["", "kin", "nobody", "grand", "phrase"].map((kind) => scored.filter((u) => u[3] === kind).length)));"""
         got = run_node(code, [[ws, self.chains[b, p], self.fused[b, p], kind] for (kind, b, p), ws in units.items()])
-        self.assertEqual(got, [REPORT["units: any scored"], sum(b["units scored"] for b in KIN.values()), NOBODY["units scored"], 14])     # B14 counts 15: one is B10's
+        self.assertEqual(got, [REPORT["units: any scored"], sum(b["units scored"] for b in KIN.values()), NOBODY["units scored"], 14,      # B14 counts 15: one is B10's
+                               PHRASES["total"]["scored"]])
 
 
 class TestPanel(unittest.TestCase):
@@ -154,8 +165,8 @@ class TestPanel(unittest.TestCase):
 
     def test_the_kind_comes_from_the_checks(self):
         self.assertEqual([P.kind_of(), P.kind_of(["by-name"]), P.kind_of(["neighbour"]), P.kind_of(["neighbour", "too young"]),
-                          P.kind_of(["kin"]), P.kind_of(["nobody"]), P.kind_of(["grandfather"]), P.kind_of(["chain"])],
-                         ["name", "namesake", "probable", "namesake", "kin", "nobody", "grandfather", "namesake"])
+                          P.kind_of(["kin"]), P.kind_of(["nobody"]), P.kind_of(["grandfather"]), P.kind_of(["chain"]), P.kind_of(["name"])],
+                         ["name", "namesake", "probable", "namesake", "kin", "nobody", "grandfather", "namesake", "name"])
 
     def test_the_narrator_page_counts_the_probable_ones(self):
         import serve

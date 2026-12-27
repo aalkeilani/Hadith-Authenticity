@@ -36,7 +36,7 @@ class TestDelivered(unittest.TestCase):
     def test_counts(self):
         total = REPORT["total"]
         self.assertEqual({k: total[k] for k in ("bound", "bound, person", "bound, thing", "units", "units scored", "could be him", "names someone")},
-                         {"bound": 747, "bound, person": 533, "bound, thing": 214, "units": 709, "units scored": 580, "could be him": 5, "names someone": 287})
+                         {"bound": 744, "bound, person": 530, "bound, thing": 214, "units": 706, "units scored": 578, "could be him": 8, "names someone": 287})
         self.assertEqual((sum(len(r["wrong"]) for r in LINES), len(LINES)), (total["bound"], total["units"]))
         self.assertEqual(sum(n for words in REPORT["words"].values() for n, _ in words.values()), total["bound"])
 
