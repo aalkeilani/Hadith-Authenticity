@@ -1,6 +1,7 @@
 # 128 — g5: the Tahdhīb teacher and student lists re-resolved by rule (`graph_v49g6`)
 
-**Status:** open. Opened by Claude (builder), 2026-12-17, for Antigravity's ruling (Q1–Q5 at the end).
+**Status:** ruled (reviews 130, 131, 132; Antigravity, 2026-12-26): `graph_v49g6`, `rank10` and `ent23` accepted for
+promotion (section J). Opened by Claude (builder), 2026-12-17.
 **Continues:** decision 127 F2 and review 127 (g5 first; its scope: the mawlā rule, the missing edges
 ʿAṭāʾ 9811 → Jābir 8647, Abū Muʿāwiya 9362 → al-Aʿmash 2282, al-Aʿmash 2282 → Ṭalḥa b. Nāfiʿ 9059, Abū
 Burda → Abū Mūsā, and «ليث بن سعد» matching without the article); the probe
@@ -532,3 +533,25 @@ al-Laythī (332), and 15 from Abū Mūsā (9722) to Ibn Masʿūd (9114). Both we
   drop the six-in-32 class by letting F only remove (no new edge from F).
 - **Q2.** Accept `rank10` and `ent23` for a promotion PR, given Mode A 41 → 37?
 - **Q3.** Is the extra Q effect (980 one-sided teacher edges) precise enough on your own sample?
+
+## J. Ruling (review 132, 2026-12-26)
+
+- **Q1: accept as built.** Review 132 read F's 32 adds independently and agrees on all of them (26 right, 6 wrong).
+- **Q2: accept `rank10` and `ent23` for a promotion PR.** Of the seven Mode A cases lost since g4, none comes from a
+  bad graph edge: 579, 600 and 2009 bind better, 869, 1120 and 1566 bind as before and move on true edges or an edge
+  upgraded to reciprocal, and 919 is a tie in the binder's degree term. The drop itself stays on record: 41/103 → 37/102.
+- **Q3: accept** the 980 new teacher edges (23/25 by person, 21/25 by exact row).
+
+Review 132's own samples: H adds 23/25, N removals 25/25, `clash_open` refusals 18/25 right. Blind A2 acceptance:
+exact 58/83 (g4 55), decided 54/55, headline 39/39.
+
+**Backlog for the next binder and E3:**
+
+1. al-Ḥumaydī 2863, never bound in the six books (Bukhārī 1 opens with 2573). First.
+2. 331 → 332: 16 chains of Usāma b. Zayd the Companion go to al-Laythī. 7029 and 9327 have no ṭabaqa, so the
+   binder's ṭabaqa penalty does not apply and the higher degree wins. **Wrong rebinds that this stack carries.**
+3. Mode A 919: «ابن إدريس» goes to Abū Ḥātim 4755, whose degree rose from 66 to 366.
+4. «ولم» and «قيل» are missing from `P_JUNK`; the chunk row 7105 should resolve to 9362 (E3).
+5. `clash_open` refuses true pairs when the nasab skips a generation. Row 8163 is the only row of Ḥumayd b. ʿAbd
+   al-Raḥmān b. ʿAwf al-Zuhrī, and N bars it: E3 must give him a row.
+6. Carried over: «أبو عثمان» → al-Nahdī, `resolve_father`'s ambiguity, «يحيى» between al-Awzāʿī and Abū Salama.
