@@ -1,6 +1,6 @@
 # 129 — Binder e17: names the binder cannot see («الليث», «الحميدي»)
 
-**Status:** open; measured on trial patches, not built. Opened by Claude (builder), 2026-12-27.
+**Status:** open; rule C built as `engine/fusion_v49e17.py`, not refitted or gated; A and B are trials. Opened by Claude (builder), 2026-12-27.
 **Continues:** decision 128 section J, backlog item 1 (al-Ḥumaydī 2863), reviews 132 and 133.
 **Baseline:** the stack on `claude/promote-e16-g6` (binder e16, graph g6).
 
@@ -39,8 +39,8 @@ al-Ḥumaydī 1.00. Row 2573 holds 309 six-book bindings. 4428 (145) and 6985 (6
   unbinds al-Ashʿath b. Qays (535, headed «الأشعث»; 5 hops); «الحجاج بن منهال» goes to a wrong row (5); «يحيى بن سعيد»
   moves to his synthesis twin 10949 (57).
 - **A** binds al-Ḥumaydī in 73 of his 75 Bukhārī mentions, Bukhārī 1 included, and brings back Abū Idrīs al-Khawlānī
-  (2689; 41 + 9 hops). **Harm:** the restored text runs past the name. «الليث» goes to 3291, whose text ends «مولى
-  الليث بن سعد» (over 160 hops), and «قتيبة» goes to the laqab row 8030 (61).
+  (2689; 44 + 12 hops). **Harm:** the restored text runs past the name. «الليث» goes to 3291, whose text ends «مولى
+  الليث بن سعد» (about 240 hops), and «قتيبة» goes to the laqab row 8030 (70).
 - **B** takes chains from 2573, 4428, 6985 and 7055, but several land on another wrong row, because the man named has a
   header the mention does not match («أحمد بن عبد الله بن يونس» → 4988).
 
@@ -55,6 +55,17 @@ The counts are of first-pass bindings. Precision was read from the most frequent
 
 Build order: C alone, then A, then B, each with a random sample of 25 changed bindings (bar 90 %) and the usual gates.
 C comes first: it is the largest and cleanest. The graph is unchanged, so Pass-2 and Layer 3 stay as they are.
+
+## Rule C as built (`engine/fusion_v49e17.py`)
+
+The article reading is added per candidate, only for backbone rows whose own name opens with X. Against e16 on the six
+books it changes 2,218 hops: 1,158 go to al-Layth 4727, 201 unbound hops bind, 2 hops become unbound.
+
+30 random changes that do not go to al-Layth (seed 12902, read by Claude; `round-134/sample_e17_notlayth30.txt`): 21 new
+bindings are right, 8 are wrong, 1 is unbound. Of the 8, seven were wrong before as well, and one is a real loss:
+«سعيد المقبري» 2072 → 8818. So the changes outside al-Layth miss the 90 % bar at 21/30. The 1,158 al-Layth hops were
+not sampled. Known gaps: «الليث» goes to Layth b. Abī Sulaym 9328 in some chains (al-Layth from Nāfiʿ), and «الأشعث»
+from his father goes to Ibn Sawwār 527, not to Ibn Abī al-Shaʿthāʾ 529.
 
 ## For the reviewer
 
