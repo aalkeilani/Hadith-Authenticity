@@ -270,3 +270,15 @@ This stack replaced the round-124 stack above in `data/canonical/`; that stack i
 - Clusters `stem11`: 5,127 clusters; 4,332 fused; mean gain +0.101; 2 negative gains. Muttafaq 245, fused median 0.487 (was 250, 0.473).
 - Known wrong binds carried: 16 chains of Usama b. Zayd the Companion (331) go to al-Laythi (332), and Bukhari 1 opens with 2573, not al-Humaydi (2863).
 - Item D v6: 5,092 core narrators, `gate_bad` 0. Item G v6: 7,479 rows, 0 NaN, 0 inverted, 6 zero-width (was 10); median width 0.109 (was 0.099), p90 0.173.
+
+## Canonical stack of 2026-12-27: binder e17 on graph g6 (decision 129; reviews 134, 135)
+
+This stack replaced the e16 stack above; that stack is in `data/artifacts/canonical_pre135/`. Only the binder changed, so the Pass-1, Pass-2, Layer-3 and graph figures above still hold.
+
+- Scored corpora (61,390 units, was 60,926; 471 units gain a score, 7 lose it): Six Books v67 (Bukhari 6,253 / 0.286, Muslim 4,364 / 0.285, Abu Dawud 3,795 / 0.250, Tirmidhi 3,518 / 0.216, Nasa'i 4,778 / 0.230, Ibn Majah 3,727 / 0.216); Musnad v10 21,452 / 0.291; Item-6 v7 (Muwatta 1,393 / 0.531, Darimi 3,190 / 0.282, Ibn Khuzayma 2,504 / 0.237, Ibn Hibban 6,416 / 0.133).
+- Tirmidhi blind (held out): ρ_fused 0.285, AUC 0.706 (was 0.703), n = 2,230 (was 2,210). On the 2,210 units scored in both stacks ρ falls slightly, 0.2851 → 0.2822; AUC is 0.703 in both.
+- Daraqutni base / div / mursal 79/78/79 of 92, unchanged. 'Ilal: 174 of 269 cases fully bound (was 168); Mode A frozen 38/73/52 of 106 (was 37/71/49 of 102); Mode B 51/88, unchanged. Binder golden 48/50, unchanged.
+- A2 labels (`a2_labels_v5.jsonl`, 72,881 chained units): MARFU_MUSNAD 47,398, MARFU_HUKMAN 654, MARFU_MURSAL 414, MAWQUF 1,599, MAQTU 1,119, UNRESOLVED 21,697. Acceptance set (run by Antigravity): exact 59/83 (was 58), decided 55/56, headline 40/40 without MARFU_MURSAL, 42/42 with it.
+- Clusters `stem12`: 5,138 clusters; 4,343 fused; mean gain +0.100; 2 negative gains.
+- Random changed bindings, e16 → e17, read by hand. Antigravity, weighted over all changes: 91.9% the right row, 94.5% the right person. Without al-Layth and al-Humaydi: Antigravity 61 of 70 right row, 64 of 70 right person; Claude 58 of 70. Each reader found 2 right bindings lost in 70.
+- Bukhari 1 now opens with al-Humaydi (2863) and binds all six men. Known faults carried: names written «X، هو: ابن Y» are dropped from the chain (Bukhari 308 loses Zayd b. Aslam), and some Bukhari texts are cut because the source file has pages out of order.

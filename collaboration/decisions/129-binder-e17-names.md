@@ -214,3 +214,25 @@ names removed, and the graph has no edge to hold them.
 - **Q6.** e17 repairs about 29 changed hops for each one it breaks, but misses the 90 % bar because it leaves or moves hops that
   were wrong before. Promote now, or hold until e18 lets such names stay unbound?
 - **Q7.** Is the duplicate-row exclusion right, given its 4 worse hops of 21?
+
+## Rulings of review 135
+
+Promote e17 now (Q6). Keep the duplicate-row exclusion (Q7). Claude sends an unlabelled candidate list of 80–100 chains for the new
+golden set; the labels are Antigravity's (Q3).
+
+## Promotion
+
+Branch `claude/promote-e17`. Nine files in `data/canonical/` are replaced and `header_names_v2.jsonl` is added; the old nine are in
+`data/artifacts/canonical_pre135/`. Counts are in the tables above and in `docs/BENCHMARKS.md`.
+
+Costs: 7 units lose their score; about 2 to 3 in 100 changed hops lose a right binding; ρ against Tirmidhī on common units falls by
+0.003.
+
+## Backlog for e18 and the graph
+
+- Names written «زيد، هو: ابن أسلم» are dropped by the extractor (found on Bukhārī 308 by the director). A regex finds 119 such
+  mentions missing from the six books' name lists; they have not been read.
+- Bukhārī's source text has pages out of order; 904 units have a proposed repair on `claude/eloquent-fermi-z300ek`.
+- Leave a collector-side teacher unbound when no row carries his name.
+- Laqab chunks such as row 8030 into FRAGMENT; twin edges onto the backbone row (10650 → 9294, 10949 → 6241, 10912 → 5982);
+  tighten `_backbone_swap`; `resolve_father(306)`; g6 edges 4727 → 2072, 4727 → 6241, 249 → 6013.

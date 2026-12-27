@@ -55,6 +55,9 @@ narrator widens the interval rather than zeroing the score.
     `rank10`, Layer-3 `ent23`, binder `fusion_v49e16`. Scores for 60,926 units (was 61,588), 5,127 clusters.
     Gates: Daraqutni 79/92, Mode B 51/88, binder golden 48/50, Tirmidhi blind ρ 0.285 (was 0.240);
     Mode A 37/102 (was 38/106). See `collaboration/decisions/128-g5-graph-v49g6.md` section K.
+  - Binder e17, names the binder could not see (decision 129) — **accepted (review 135); promoted to `data/canonical/` on
+    `claude/promote-e17`, after `claude/promote-e16-g6`**. al-Layth 662 → 2,180 bound hops, al-Humaydi 0 → 82; scores for
+    61,390 units (was 60,926), 5,138 clusters. Gates hold or improve; Tirmidhi blind ρ on common units 0.2851 → 0.2822.
   - B0 (bare Companion-count proxy test) — paused by its own precision bar (decision 125,
     round 128); the next reading runs on graph g6.
   - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — round F1b
@@ -74,8 +77,8 @@ canonical stack: Pass-1 ρ 0.728 (ent21), Daraqutni 79/92.
 | `docs/` | Design docs (DESIGN, PIPELINE, DATA, BENCHMARKS, GLOSSARY, ROADMAP, CLAUDE_ROLE, ONBOARDING, AUDIT_STEP0) + all round reports, specs and item notes from the working directory |
 | `docs/design-record/` | `GOAL.md` — the complete design record, rounds 1–116, plus the goal workspace files |
 | `library/` | The Phase-1 library: `pipeline.py`, the book catalog (`Hadith_Library_Catalog.csv`, `catalog_rows.jsonl`), collection state, and `data/` |
-| `engine/` | All engine code (450+ Python files): parsers, the chain binder (`fusion_v49e16.py` is the adopted binder; it built the canonical stack), graph rebuilds, scoring passes, evaluators. File names are preserved exactly as worked — scripts reference each other by these names |
-| `data/canonical/` | The frozen canonical stack (binder e16 on graph g6, decision 128): `tahdhib_merged_v49ksc.jsonl`, `graph_v49g6.jsonl` (+ edges), `layer3_edges_ent23.jsonl`, `fit_pass1_ent21_posteriors.json`, the Pass-2 files, the fused score files (`six_books_fused_v66`, `musnad_ahmad_scored_v9`, `item6_books_fused_v6`), A2 labels, cluster files, the Item-D sidecar and Item-G intervals. `MANIFEST.md` gives hashes and staging names; the stacks it replaced are in `data/artifacts/canonical_pre132/` and `canonical_pre124/` |
+| `engine/` | All engine code (450+ Python files): parsers, the chain binder (`fusion_v49e17.py` is the adopted binder; it built the canonical stack), graph rebuilds, scoring passes, evaluators. File names are preserved exactly as worked — scripts reference each other by these names |
+| `data/canonical/` | The frozen canonical stack (binder e17 on graph g6, decision 129): `tahdhib_merged_v49ksc.jsonl`, `graph_v49g6.jsonl` (+ edges), `layer3_edges_ent23.jsonl`, `fit_pass1_ent21_posteriors.json`, the Pass-2 files, the fused score files (`six_books_fused_v67`, `musnad_ahmad_scored_v10`, `item6_books_fused_v7`), A2 labels, cluster files, the Item-D sidecar and Item-G intervals. `MANIFEST.md` gives hashes and staging names; the stacks it replaced are in `data/artifacts/canonical_pre135/`, `canonical_pre132/` and `canonical_pre124/` |
 | `data/texts/` | Raw book texts as parsed (Musnad Ahmad, Tayalisi, Humaydi, Tahdhib assembly…) |
 | `data/units/` | Parsed per-book unit files and cluster-unit files |
 | `data/artifacts/` | Every other working artifact: intermediate passes, shard outputs (`*_shards/`, `stage2_*`, `phrase_pass_*`, `relay/`), audits, diagnostics |
