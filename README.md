@@ -27,8 +27,8 @@ narrator widens the interval rather than zeroing the score.
   - Item A (binder terminal-repair) — **closed**: synthesis terminal
     captures fell 1,221 → 276; binder `fusion_v49e11` adopted.
   - Item A2 (marfuʿ/mawquf classifier) — **live** at the combined rescore:
-    `a2_labels_v2.jsonl` labels 72,881 chained units, a column beside the score.
-    Acceptance set (run by Antigravity): decided 52/53, headline 40/40 (review 124).
+    `a2_labels_v4.jsonl` labels 72,881 chained units, a column beside the score.
+    Acceptance set (run by Antigravity): decided 54/55, headline 39/39 (review 132).
   - Item D (Tahdhib-core sidecar) and Item G (Monte-Carlo score
     intervals) — **done**.
   - Item E (residue sweep: duplicate tombstones + identity bindings) —
@@ -50,6 +50,11 @@ narrator widens the interval rather than zeroing the score.
     clusters (deterministic), A2 labels, Item D and Item G rebuilt. Gates: Daraqutni 77/92,
     Mode A 37/71/33, Mode B 50/89, binder golden 47/50, Tirmidhi blind ρ 0.240 (was 0.116).
     See `collaboration/decisions/124-rescore-a2-step7-gates.md` and `data/canonical/MANIFEST.md`.
+  - Binder e15 / e16 and graph g6 (decisions 126–128) — **accepted (review 132); promoted to
+    `data/canonical/` on `claude/promote-e16-g6`, after PR #1**. Graph `graph_v49g6` (71,904 edges), Pass-2
+    `rank10`, Layer-3 `ent23`, binder `fusion_v49e16`. Scores for 60,926 units (was 61,588), 5,127 clusters.
+    Gates: Daraqutni 79/92, Mode B 51/88, binder golden 48/50, Tirmidhi blind ρ 0.285 (was 0.240);
+    Mode A 37/102 (was 38/106). See `collaboration/decisions/128-g5-graph-v49g6.md` section K.
   - B0 (bare Companion-count proxy test) — design open (decision 125); it runs on the promoted
     stack once PR #1 is merged.
   - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — round F1b
@@ -69,8 +74,8 @@ rescore stack: Pass-1 ρ 0.728 (ent21), Daraqutni 77/92.
 | `docs/` | Design docs (DESIGN, PIPELINE, DATA, BENCHMARKS, GLOSSARY, ROADMAP, CLAUDE_ROLE, ONBOARDING, AUDIT_STEP0) + all round reports, specs and item notes from the working directory |
 | `docs/design-record/` | `GOAL.md` — the complete design record, rounds 1–116, plus the goal workspace files |
 | `library/` | The Phase-1 library: `pipeline.py`, the book catalog (`Hadith_Library_Catalog.csv`, `catalog_rows.jsonl`), collection state, and `data/` |
-| `engine/` | All engine code (450+ Python files): parsers, the chain binder (`fusion_v49e14.py` is the adopted binder; it built the canonical rescore stack), graph rebuilds, scoring passes, evaluators. File names are preserved exactly as worked — scripts reference each other by these names |
-| `data/canonical/` | The frozen canonical stack (round-124 rescore): `tahdhib_merged_v49ksc.jsonl`, `graph_v49g4.jsonl` (+ edges), `layer3_edges_ent22.jsonl`, `fit_pass1_ent21_posteriors.json`, the Pass-2 files, the fused score files (`six_books_fused_v64`, `musnad_ahmad_scored_v7`, `item6_books_fused_v4`), A2 labels, cluster files, the Item-D sidecar and Item-G intervals. `MANIFEST.md` gives hashes and staging names; the stack it replaced is in `data/artifacts/canonical_pre124/` |
+| `engine/` | All engine code (450+ Python files): parsers, the chain binder (`fusion_v49e16.py` is the adopted binder; it built the canonical stack), graph rebuilds, scoring passes, evaluators. File names are preserved exactly as worked — scripts reference each other by these names |
+| `data/canonical/` | The frozen canonical stack (binder e16 on graph g6, decision 128): `tahdhib_merged_v49ksc.jsonl`, `graph_v49g6.jsonl` (+ edges), `layer3_edges_ent23.jsonl`, `fit_pass1_ent21_posteriors.json`, the Pass-2 files, the fused score files (`six_books_fused_v66`, `musnad_ahmad_scored_v9`, `item6_books_fused_v6`), A2 labels, cluster files, the Item-D sidecar and Item-G intervals. `MANIFEST.md` gives hashes and staging names; the stacks it replaced are in `data/artifacts/canonical_pre132/` and `canonical_pre124/` |
 | `data/texts/` | Raw book texts as parsed (Musnad Ahmad, Tayalisi, Humaydi, Tahdhib assembly…) |
 | `data/units/` | Parsed per-book unit files and cluster-unit files |
 | `data/artifacts/` | Every other working artifact: intermediate passes, shard outputs (`*_shards/`, `stage2_*`, `phrase_pass_*`, `relay/`), audits, diagnostics |

@@ -555,3 +555,52 @@ exact 58/83 (g4 55), decided 54/55, headline 39/39.
 5. `clash_open` refuses true pairs when the nasab skips a generation. Row 8163 is the only row of Ḥumayd b. ʿAbd
    al-Raḥmān b. ʿAwf al-Zuhrī, and N bars it: E3 must give him a row.
 6. Carried over: «أبو عثمان» → al-Nahdī, `resolve_father`'s ambiguity, «يحيى» between al-Awzāʿī and Abū Salama.
+
+## K. Promotion (Claude, 2026-12-26)
+
+One promotion carries decisions 126 (e15), 127 (e16) and 128 (g6), on the branch `claude/promote-e16-g6`, stacked on
+PR #1. The rulings planned two: e15 / e16 first, then g6. The e16 scores that reviews 131 and 132 gated were made on
+g6, and promoting e16 on g4 first would put a stack in `data/canonical/` only to replace it at once.
+
+`data/canonical/MANIFEST.md` lists every file with its hash, script and staging name. The replaced files were moved
+with `git mv` to `data/artifacts/canonical_pre132/`, byte for byte, with their manifest. Three files stay: the narrator
+table, the Pass-1 posteriors and `pass2_bt_rank5.json`.
+
+**Before / after counts**
+
+| canonical (before) | before | replacement (after) | after |
+|---|---|---|---|
+| `graph_v49g4.jsonl` | 11,047 rows | `graph_v49g6.jsonl` | 11,047 rows |
+| `graph_v49g4_edges.jsonl` | 69,030 rows | `graph_v49g6_edges.jsonl` | 71,904 rows |
+| `pass2_delta_pair_rank9.jsonl` | 208 rows | `pass2_delta_pair_rank10.jsonl` | 209 rows |
+| `layer3_edges_ent22.jsonl` | 69,305 rows | `layer3_edges_ent23.jsonl` | 72,172 rows |
+| `six_books_fused_v64.json` | bukhari 6,318 / p50 0.264; muslim 4,376 / p50 0.255; abudawud 3,808 / p50 0.223; tirmidhi 3,509 / p50 0.191; nasai 4,767 / p50 0.210; ibnmajah 3,713 / p50 0.178 | `six_books_fused_v66.json` | bukhari 6,233 / p50 0.285; muslim 4,331 / p50 0.286; abudawud 3,757 / p50 0.249; tirmidhi 3,484 / p50 0.216; nasai 4,736 / p50 0.231; ibnmajah 3,680 / p50 0.217 |
+| `musnad_ahmad_scored_v7.json` | ahmad 21,603 / p50 0.263 | `musnad_ahmad_scored_v9.json` | ahmad 21,317 / p50 0.291 |
+| `item6_books_fused_v4.json` | muwatta 1,406 / p50 0.527; darimi 3,201 / p50 0.248; ibn_khuzayma 2,503 / p50 0.213; ibn_hibban 6,384 / p50 0.114 | `item6_books_fused_v6.json` | muwatta 1,390 / p50 0.532; darimi 3,174 / p50 0.281; ibn_khuzayma 2,467 / p50 0.235; ibn_hibban 6,357 / p50 0.132 |
+| `a2_labels_v2.jsonl` | 72,881 rows | `a2_labels_v4.jsonl` | 72,881 rows |
+| `eleven_books_clusters_stem9.json` | 5,091 clusters | `eleven_books_clusters_stem11.json` | 5,127 clusters |
+| `item7_cluster_units_v4.jsonl` | 76,145 rows | `item7_cluster_units_v6.jsonl` | 76,145 rows |
+| `eleven_books_clusters_fused_stem9.json` | 4,348 clusters, 4,348 fused | `eleven_books_clusters_fused_stem11.json` | 4,332 clusters, 4,332 fused |
+| `tahdhib_core_columns_v4.jsonl` | 61,588 rows | `tahdhib_core_columns_v6.jsonl` | 60,926 rows |
+| `report_layer_intervals_v4.jsonl` | 7,489 rows | `report_layer_intervals_v6.jsonl` | 7,479 rows |
+
+**Against the canonical stack (e14 on g4)**
+
+| measure | before | after |
+|---|---|---|
+| Tirmidhī blind, ρ fused (held out) | 0.240 (n = 2,218) | **0.285** (n = 2,210) |
+| Tirmidhī strong / weak AUC | 0.675 | 0.703 |
+| Dāraquṭnī, of 92 (floor 74) | 77 / 77 / 78 | 79 / 78 / 79 |
+| ʿIlal Mode A, frozen Top-1 (ent4 bindings) | 38/106 | 37/102 |
+| ʿIlal Mode B (ent4 bindings) | 47/88 | 51/88 |
+| binder golden | 47/50 | 48/50 |
+| A2 UNRESOLVED | 22,919 | 21,817 |
+| **scored units, 11 books** | 61,588 | **60,926 (−662)** |
+| six-book units scored | 26,491 | 26,221 (496 lost, 226 gained) |
+| median interval width (Item G) | 0.099 | **0.109 (wider)** |
+
+**Costs.** Coverage falls by 1.1 %: e15 and e16 leave a terminal unbound where the evidence does not name one man
+(decisions 126 and 127), and g6 wins back part of it (26,054 → 26,221 in the six books). Intervals are wider. Mode A
+is 41/103 on e16 with g4, so its fall to 37 comes from the graph step; review 132 read the seven lost cases and found
+no bad edge. The stack carries the known wrong rebinds of section J (16 chains 331 → 332), and Bukhārī 1 still opens
+with 2573, not al-Ḥumaydī.
