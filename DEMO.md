@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A11 links to another man of the same name, marked on the hadith page (2026-12-26), `automation/demos/2026-12-26-2334-A11.md`. Each automated run adds a note under
+**Latest demo:** D6 whose words a report is, checked label by label (2026-12-27), `automation/demos/2026-12-27-0245-D6.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -147,6 +147,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **D6 (2026-12-27):** nothing new to see. The proposed labels for whose words a report is were read label by label: the Prophet's words were right in all
+  60 read, a later man's words went from 9 wrong of 40 to 4 of 60. Also found: «his uncle», «his mother» and «his brother» are looked up as names in
+  all eleven books, 450 links. Try `#/narrator/8538`, the woman who receives almost every «his uncle».
 - **A11 (2026-12-26):** a hadith page now also marks links that go to another man of the same name, 10,550 of them, most often «al-Zuhri». The
   card says that the name could fit but someone else is meant, and offers the likely man where one is known. Less certain cases say «probably».
   Try `#/hadith/bukhari/@5` and `#/narrator/6869`. Scores are unchanged. The hosted copy does not have this yet.
