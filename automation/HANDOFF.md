@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A12, B1–B6, C1, C2. R1–R17, C3, C4, B7–B14, D1–D6 done. Next: A13, B15, B16, then D7.
+- Done: Track K (K1a–K10), A0–A13, B1–B6, C1, C2. R1–R17, C3, C4, B7–B14, D1–D6 done. Next: B15, B16, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (190 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `python3 -m unittest discover -s tests` (191 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -43,15 +43,15 @@ source of truth. This file holds what they do not say.
   `python3 explorer/export_static.py`, then update it with the
   claude-artifacts tools (`guide` topic pages, `list_files`, `get_artifact`
   for the base version, `publish_files` with only the changed files). Data
-  total is 65.73 MB; the limit is 64 MiB (67.11 MB), so about 1.26 MB is left (`app.js` and the other page files included, A11). A
+  total is 65.75 MB; the limit is 64 MiB (67.11 MB), so about 1.24 MB is left (`app.js` and the other page files included, A11). A
   corrected-text panel for another book must be packed (explorer/recut_panel.py `pack_book`): `PACKED` where the stored text is the
   proposal's old text (R12), `NUMBERED` where it is only the matn (R17).
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, B12 and B13 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, B12 and B13 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A12, B12 and B13; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `style.css` (R16, A10), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12 and B13; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `style.css` (R16, A10), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Commit messages carry no model name.
@@ -90,7 +90,7 @@ source of truth. This file holds what they do not say.
 - The binder also looks up words that name nobody: «رجل», «شيخ من أهل المدينة», «ذلك», 747 links (B13, `tools/audits/no_name.py`, seconds once `written_names.jsonl` exists). Its word
   lists are closed on purpose: «حكم», «سواء», «عسل» and «مسكين» look like words but are narrators there. `COULD_BE` holds five links that may be right.
 - «جده» is right only behind «أبيه» (B14, `tools/audits/grandfather_links.py`, 10 seconds with `--texts`). Its `HAND` table holds every other case, read by hand; the tool stops if the
-  data hold one that is not there. Stored chains of the Six Books and Ahmad often stop one name before the end of the isnad: never take the last row for the last man of the text (B16).
+  data hold one that is not there. The Explorer marks 22 links from `grandfather_links_units.jsonl` (A13); their likely rows were chosen by hand. Stored chains of the Six Books and Ahmad often stop one name before the end of the isnad: never take the last row for the last man of the text (B16).
 - `run_demo.ps1 -Check` runs the whole test suite in one go, about 3 minutes: start it in the background.
 - Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of

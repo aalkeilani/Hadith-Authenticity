@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B14 a report on who «his grandfather» is in the chains (2026-12-27), `automation/demos/2026-12-27-1442-B14.md`. Each automated run adds a note under
+**Latest demo:** A13 links marked where «his grandfather» became someone else (2026-12-27), `automation/demos/2026-12-27-1734-A13.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -110,7 +110,7 @@ To check that everything works, run `./run_demo.sh --check`.
    that card says so and offers the likely man. In position 6 (`#/hadith/bukhari/@5`) the text says al-Zuhrī, and the link goes to another
    man called al-Zuhrī. An amber «probably» marks the least certain cases. In position
    177 (`#/hadith/bukhari/@176`) the text only says «his uncle», which the engine took for a name, and in
-   `#/hadith/bukhari/@6617` only «a man whom he did not name». A link without a mark can be wrong too.
+   `#/hadith/bukhari/@6617` only «a man whom he did not name». In `#/hadith/ahmad/@15375` «his grandfather» became the father. A link without a mark can be wrong too.
    *Links:* open «Links» under a chain to see each hop's engine parameters. A
    highlighted row has no teacher–student edge in the graph, so the engine
    falls back to an era-gate estimate (Bukhari 2: ʿUrwa ← ʿĀʾisha).
@@ -149,6 +149,9 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A13 (2026-12-27):** a hadith page now also marks the links where the text says «his grandfather» or «his grandmother» and the engine has someone else: 22 links on 15
+  pages, with the men before them who are wrong too. 14 stored scores use one. Try `#/hadith/ahmad/@15375` and `#/hadith/muwatta/@398`. Scores are unchanged. The
+  hosted copy does not have this yet.
 - **B14 (2026-12-27):** a report, nothing new on screen. Where a text says «from his grandfather» without «from his father», the engine always has the wrong person (14 of 14), and 455
   chains lose the grandfather altogether. It also collects what the critics say about ʿAmr b. Shuʿayb's grandfather. See `docs/proposals/grandfather_links.md`; an example is
   `#/hadith/ahmad/@15375`. Scores are unchanged.

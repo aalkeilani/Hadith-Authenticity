@@ -114,7 +114,7 @@ In 455 hadiths of seven books a stored chain ends at «his father», and the tex
 | File | Content |
 |---|---|
 | `grandfather_links.json` | all counts, the 14 links with the reason, the nine named grandfathers |
-| `grandfather_links_units.jsonl` | the 22 wrong links that no earlier file marks, with the likely row where one is known |
+| `grandfather_links_units.jsonl` | the 22 wrong links that no earlier file marks, with the likely row where one is known; the Explorer marks them (A13) |
 
 ## Reproduce
 
