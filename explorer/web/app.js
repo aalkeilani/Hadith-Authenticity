@@ -884,7 +884,7 @@ function viewAbout() {
   <li><b>Chain ends too early</b>: a mark behind a stored chain that stops before the isnad does (audit B16, Six Books and Musnad Aḥmad only). The names the text goes on with stand behind the last card; they are no cards, because the engine never looked them up. That is so in 68% of these chains, and 73% of the scored hadiths there use one, so their scores leave out at least one step, often the Companion. Names left out in the middle of a chain are not shown.</li>
   <li><b>Taqrib grade</b>: shown for comparison only. It was held out and never used to fit the model, so it is an independent check.</li>
   <li><b>No ṣaḥīḥ/ḍaʿīf labels</b>: by design (round 112). Scores are evidence-weighted estimates, not rulings.</li>
-  <li><b>Known data issues</b> are listed in docs/IMPROVEMENT_PLAN.md (for example, Bukhari 1's text runs into the editor's introduction, and Muslim's numbers restart per chapter).</li></ul></div>`;
+  <li><b>Known data issues</b> are listed in docs/IMPROVEMENT_PLAN.md (for example, Bukhari 1's text runs into the editor's introduction, and Muslim's numbers restart in each kitāb).</li></ul></div>`;
 }
 
 function route() {
@@ -1044,8 +1044,38 @@ const AR_UI = {
   "The rebuilt list gives the same group and the same score.": "تعطي القائمة المعاد بناؤها المجموعة نفسها والدرجة نفسها.",
   "The engine read part of the marked hadith's chain from another hadith's text. Do not rely on the score of this group.": "قرأ المحرّك جزءًا من سند الحديث المعلَّم من نص حديث آخر، فلا يُعتمد على درجة هذه المجموعة.",
   "Matched on each hadith's own text, comparing every pair with the same Companion. A proposal for Pax to adopt or reject; not canonical.": "طوبق كل حديث بنصه هو، مع مقارنة كل حديثين لهما الصحابي نفسه. اقتراح لم يُعتمد بعد.",
+  // A18: the page «How to read this» and the legend under the network graph
+  "Chain score": "درجة السند",
+  ": the engine's probability that the chain transmitted the report faithfully, fusing every route it could bind. It is isnad-only; the firewalled matn layer is not shown.": ": احتمال أن السند نقل الخبر بأمانة، كما يقدّره المحرّك بدمج كل طريق استطاع ربطه. وهي مبنية على الإسناد وحده، أما طبقة المتن فمعزولة ولا تُعرض هنا.",
+  "Interval": "النطاق",
+  ": a 90% band from Monte-Carlo draws over narrator parameters (Item G). A narrow band means consistent evidence; a wide band means thin or conflicting biography evidence.": ": نطاق 90% من سحوبات مونت كارلو لمعاملات الرواة (البند G). النطاق الضيّق يعني أن الأدلة متّسقة، والواسع يعني أن أدلة التراجم قليلة أو متعارضة.",
+  "Chain low point": "أدنى نقطة تراكمية",
+  ": the narrator with the lowest cumulative reliability in the chain. It is the collector's shaykh by construction, so it does not single him out as weak. The": ": الراوي صاحب أدنى موثوقية تراكمية في السند. وهو شيخ المصنِّف بحكم طريقة الحساب، فلا يدل ذلك على ضعفه خاصة. أما",
+  "costliest hop": "الحلقة الأشد خفضًا للدرجة",
+  "in the «Links» table is the single step that lowers the score most.": "في جدول «الروابط» فهي الخطوة الواحدة التي تخفض الدرجة أكثر من غيرها.",
+  "Memory / honesty": "الضبط / العدالة",
+  ": two latent traits fitted from the critics' words (graded-response model), on the model's latent scale; ± is the posterior standard deviation.": ": سمتان كامنتان مقدَّرتان من ألفاظ النقاد (نموذج الاستجابة المتدرّجة)، على مقياس النموذج الكامن. وما بعد ± هو الانحراف المعياري للتقدير.",
+  "Synthesis row": "صف مركّب",
+  ": a narrator rebuilt from Taqrib cross-references rather than a full Tahdhib biography. Evidence is thinner.": ": راوٍ أُعيد بناؤه من إحالات التقريب، لا من ترجمة كاملة في تهذيب الكمال. وأدلته أقل.",
+  ": the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 412 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.": ": تتبع الشارة كتب التراجم (الفحص B7)، لا علامة المحرّك، فهي خاطئة عند 412 راويًا على الأقل، وناقصة عند 237 على الأقل. وحيث يختلفان تذكر صفحة الراوي ذلك. وما زالت الدرجات المخزّنة تستعمل علامة المحرّك. وغياب الشارة يعني أنه لم يوجد نص صريح، لا أنه ليس صحابيًّا.",
+  "Wrong person": "راوٍ آخر",
+  ": a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11), or the text only says «his uncle», «his mother» or the like and the engine looked the word up as a name (audit D6), or it names nobody there, only «a man», «that» or a piece of a sentence (audits B13 and B15), or it says «his grandfather» or «his grandmother» and the engine took someone else (audit B14). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.": ": علامة على رابط يشير إلى غير من يقصده النص: فإما أن الاسم المكتوب لا يمكن أن يكون لهذا الراوي (الفحص B10)، أو أنه يمكن لكن المقصود شخص آخر بهذا الاسم أو اللقب (الفحص B11)، أو أن النص يقول فقط «عمه» أو «أمه» أو نحو ذلك فبحث المحرّك عن الكلمة كأنها اسم (الفحص D6)، أو أنه لا يسمّي أحدًا هناك، بل فيه «رجل» أو «ذلك» أو جزء من جملة (الفحصان B13 وB15)، أو أنه يقول «جده» أو «جدته» فأخذ المحرّك شخصًا آخر (الفحص B14). ومجموع ذلك قريب من رابط من كل أربعة. وعبارة «على الأرجح» لأقل الفحوص يقينًا، وقد تكون فيه نحو علامة من كل خمس عشرة خاطئة. وإذا دخل رابط كهذا في درجة، فالدرجة المخزّنة ما زالت تستعمل ذلك الراوي. وقد يكون رابط بلا علامة خاطئًا أيضًا.",
+  "Chain ends too early": "السند ينتهي قبل تمامه",
+  ": a mark behind a stored chain that stops before the isnad does (audit B16, Six Books and Musnad Aḥmad only). The names the text goes on with stand behind the last card; they are no cards, because the engine never looked them up. That is so in 68% of these chains, and 73% of the scored hadiths there use one, so their scores leave out at least one step, often the Companion. Names left out in the middle of a chain are not shown.": ": علامة بعد سند مخزَّن يقف قبل نهاية الإسناد (الفحص B16، في الكتب الستة ومسند أحمد فقط). والأسماء التي يتابع بها النص مذكورة بعد البطاقة الأخيرة، وليست بطاقات لأن المحرّك لم يبحث عنها أصلًا. وهذا حال 68% من هذه الأسانيد، و73% من الأحاديث ذات الدرجة في هذه الكتب تستعمل واحدًا منها، فدرجاتها تترك خطوة على الأقل، هي الصحابي في كثير من الأحيان. ولا تُذكر الأسماء الساقطة من وسط السند.",
+  "Taqrib grade": "مرتبة التقريب",
+  ": shown for comparison only. It was held out and never used to fit the model, so it is an independent check.": ": تُعرض للمقارنة فقط. حُجبت عن النموذج ولم تُستعمل في بنائه قط، فهي فحص مستقل.",
+  "No ṣaḥīḥ/ḍaʿīf labels": "لا أحكام بالصحة أو الضعف",
+  ": by design (round 112). Scores are evidence-weighted estimates, not rulings.": ": هذا مقصود (الجولة 112). فالدرجات تقديرات موزونة بالأدلة، وليست أحكامًا.",
+  "Known data issues": "عيوب معروفة في البيانات",
+  "are listed in docs/IMPROVEMENT_PLAN.md (for example, Bukhari 1's text runs into the editor's introduction, and Muslim's numbers restart in each kitāb).": "مذكورة في docs/IMPROVEMENT_PLAN.md (مثلًا: يختلط نص الحديث الأول في البخاري بمقدمة المحقِّق، وتبدأ أرقام صحيح مسلم من جديد في كل كتاب من كتبه).",
+  "Node colour: memory posterior (red weak → green strong; grey = no posterior). Edge colour: graph provenance —": "لون الدائرة: تقدير الضبط (الأحمر ضعيف، والأخضر قوي، والرمادي بلا تقدير). ولون الخط: مصدر رابطة الشبكة:",
+  ". Most-used = appears in most chains.": ". والأكثر استعمالًا (most-used) هو الوارد في أكثر الأسانيد.",
 };
 const AR_RX = [
+  [/^costliest hop (×[\d.]+)$/, "الحلقة الأشد خفضًا للدرجة $1"],
+  [/^P_link, fidelity and honesty are the engine's Layer-3 edge parameters .* tadlis tier instead\. The costliest hop is the one [^;]* is lowest\.$/, "قيم P_link والأمانة والعدالة هي معاملات الروابط في الطبقة 3 من المحرّك (ent20h). وحيث لا رابطة في الطبقة 3 يحسب المحرّك الحلقة من فحص تعاصر الراويين ومرتبة التدليس. والحلقة الأشد خفضًا للدرجة هي التي حاصل ضرب قيمها الثلاث هو الأدنى."],
+  [/^P_link, fidelity and honesty are the engine's Layer-3 edge parameters .* tadlis tier instead\. The costliest hop is the one .* is lowest; (\d+) hop\(s\) .* not compared\.$/, "قيم P_link والأمانة والعدالة هي معاملات الروابط في الطبقة 3 من المحرّك (ent20h). وحيث لا رابطة في الطبقة 3 يحسب المحرّك الحلقة من فحص تعاصر الراويين ومرتبة التدليس. والحلقة الأشد خفضًا للدرجة هي التي حاصل ضرب قيمها الثلاث هو الأدنى. ولم تدخل في المقارنة حلقات بلا قيم في الطبقة 3، وعددها $1."],
+  [/^P_link, fidelity and honesty are the engine's Layer-3 edge parameters .* tadlis tier instead\. No hop here has Layer-3 values, so no costliest hop is marked\.$/, "قيم P_link والأمانة والعدالة هي معاملات الروابط في الطبقة 3 من المحرّك (ent20h). وحيث لا رابطة في الطبقة 3 يحسب المحرّك الحلقة من فحص تعاصر الراويين ومرتبة التدليس. وليس هنا حلقة لها قيم في الطبقة 3، فلم تُعلَّم حلقة."],
   [/^(\d+) word\(s\)$/, "$1 كلمة"],
   [/^(\d+) of (\d+) links in the stored chains go to the wrong person\.$/, "$1 من $2 من روابط الأسانيد المخزّنة تشير إلى راوٍ غير المقصود."],
   [/^(\d+) of (\d+) links in the stored chains probably go to the wrong person\.$/, "$1 من $2 من روابط الأسانيد المخزّنة تشير على الأرجح إلى راوٍ غير المقصود."],
@@ -1102,6 +1132,14 @@ function ltrNumbers(s) {
   return s.replace(NUM_RX, (m) => (/^[\d.,]+$/.test(m) ? m : "\u2066" + m + "\u2069"));
 }
 // end A17
+// A18: a label inside a paragraph whose own sentence has no translation stays English, so that the paragraph is
+// in one language and runs one way. Same code in both builds.
+function inEnglishParagraph(pe) {
+  const block = pe.closest("p, li");
+  if (!block || block === pe) return false;
+  return [...block.childNodes].some((n) => n.nodeType === 3 && /[A-Za-z]{2,}(?:[ ,]+[A-Za-z]{2,}){2}/.test(n.nodeValue) && !/[\u0621-\u064a]/.test(n.nodeValue) && trText(n.nodeValue) == null);
+}
+// end A18
 function translateDom(root) {
   if (UI_LANG !== "ar" || !root) return;
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
@@ -1113,7 +1151,7 @@ function translateDom(root) {
       return NodeFilter.FILTER_ACCEPT;
     } });
   const todo = [];
-  while (w.nextNode()) { const v = w.currentNode.nodeValue, r = ltrNumbers(trText(v) ?? v); if (r !== v) todo.push([w.currentNode, r]); }
+  while (w.nextNode()) { const v = w.currentNode.nodeValue, r = ltrNumbers((inEnglishParagraph(w.currentNode.parentElement) ? null : trText(v)) ?? v); if (r !== v) todo.push([w.currentNode, r]); }
   todo.forEach(([n, r]) => { n.nodeValue = r; });
   if (root.querySelectorAll) root.querySelectorAll("option").forEach((o) => { const r = trText(o.textContent); if (r != null) o.textContent = r; });
 }

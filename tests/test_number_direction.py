@@ -67,7 +67,7 @@ console.log(JSON.stringify(cases.map((s) => [ltrNumbers(s), ltrNumbers(ltrNumber
     def test_the_translation_uses_it(self):
         for build in BUILDS:
             with self.subTest(build=build):
-                self.assertIn("ltrNumbers(trText(v) ?? v)", source(build, "app.js"))
+                self.assertRegex(source(build, "app.js"), r"r = ltrNumbers\(.*trText\(v\).* \?\? v\);")
 
     def test_a_value_and_its_spread_are_one_piece(self):
         # they are two text nodes, so each alone would be set from right to left
