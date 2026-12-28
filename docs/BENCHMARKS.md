@@ -321,3 +321,15 @@ Seven files changed; the ones they replaced are in `data/artifacts/canonical_pre
   pairs of a Bukhari and a Muslim unit 163 are gained and 10 real ones lost.
 - Item D v10: `gate_bad` 0. Item G v10: 7,557 rows, 0 inverted, 2 zero-width; median width 0.109, p90 0.172.
 - Known faults: three A2 labels are lost to the closing phrase "or as he said"; 62 of Muslim's records have no unit; nested hawala markers can misplace a head.
+
+## Canonical stack of decision 135: skipped narrators (binder e20; ruling 148, review 150)
+
+Eight files changed; the ones they replaced are in `data/artifacts/canonical_pre150/`. The Item-6 books keep their scores. Counts, samples and losses: decision 135.
+
+- Scored units: 63,089 (was 62,723). Bukhari 6,373, Muslim 4,860, Abu Dawud 4,084, Tirmidhi 3,641, Nasai 4,825, Ibn Majah 3,739 (10 fewer), Ahmad 22,030. 422 scores are lost, 788 gained. Medians fall by 0.001 to 0.013.
+- Tirmidhi blind: n 2,286, rho 0.287 fused, 0.288 single, AUC 0.709 (was 2,263, 0.288, 0.286, 0.710). 'Ilal binding (bytes), Mode A and B, Daraqutni 79/78/79 and the binder golden: unchanged.
+- A2 labels (`a2_labels_v9.jsonl`, 73,603 chained units): MARFU_MUSNAD 51,218, MARFU_HUKMAN 708, MARFU_MURSAL 424, MAWQUF 1,613, MAQTU 1,074, UNRESOLVED 18,566.
+- Clusters `stem16`: 6,269 (was 6,094); 5,300 fused; mean gain +0.101; 5 negative gains (was 5). Muttafaq 368 fused, median 0.506 (was 342, 0.510). Of the pairs of a Bukhari and a Muslim unit 52 are gained and 12 lost.
+- Item D v11: `gate_bad` 0. Item G v11: 7,569 rows, 0 inverted, 1 zero-width; median width 0.107, p90 0.170.
+- Chain auditor (`round-150/audit_chains.py`), Six Books and Musnad: ends lost 3,081 to 539, men skipped 2,641 to 1,184 (most of what is left is a second route).
+- Known faults: about 300 chains still end before their last man; 58 labels leave MARFU_MUSNAD; four units have no chain any more.
