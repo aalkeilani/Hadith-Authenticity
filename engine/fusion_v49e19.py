@@ -30,7 +30,8 @@ v49e19 (decision 133, ruling 144) = v49e18 + Muslim's records read one by one (m
   shared narrator before its end («عن شعبة، بهذا الإسناد»). The rest stay out: a chain cut at a shaykh would make him a
   source. A chain that would hold one man twice, or that goes on with «بلغنا», stays out too.
 - Units, their order and their numbers are those of e18. The other five books are read as before.
-- A Muslim unit also carries «n_own» (its own chains, first in the list) and «attached» (the others, with their record).
+- fused_units(book, out) gives the text and the chains of every output row, for the scripts that need them.
+- A Muslim unit also carries «unit» (its index in load_units), «n_own» (its own chains, first in the list) and «attached» (the others, with their record).
 Output: six_books_fused_v69.json.
 
 v49e18 (decision 130) = v49e17 + rule D, a name explained by «هو» or «يعني»:
@@ -1635,6 +1636,22 @@ def attached_chains(own, own_bound, records):
             out.append((rec, full, bound, how))
     return out
 
+def fused_units(book, out):
+    """v49e19: (number, own text, chains) of every row that run_book wrote, in its order, by replaying the reader and the
+    extractor. The attached chains of Muslim are taken from the row. Every number and chain count is checked."""
+    units = load_units(book)
+    if book == 'muslim':
+        sel = [(*units[u['unit']], extract_all_chains(units[u['unit']][1]), u) for u in out]
+        for num, _, own, u in sel:
+            assert len(own) == u['n_own'], (book, num)
+        sel = [(num, body, own + [x['chain'] for x in u['attached']]) for num, body, own, u in sel]
+    else:
+        sel = [(num, body, ch) for num, body in units for ch in [extract_all_chains(body)] if ch]
+    assert len(sel) == len(out), (book, len(sel), len(out))
+    for (num, _, ch), u in zip(sel, out):
+        assert num == u['num'] and len(ch) == u['n_chains'], (book, num)
+    return sel
+
 def run_book(book):
     units = load_units(book)
     t0 = time.time()
@@ -1647,7 +1664,7 @@ def run_book(book):
         extra = {}
         if book == 'muslim':  # v49e19
             more = attached_chains(chains, bound_chains, ROUTES.get(k, ()))
-            extra = {'n_own': len(chains), 'attached': [
+            extra = {'unit': k, 'n_own': len(chains), 'attached': [
                 {'page': r.page, 'serials': r.serials, 'chain': c, 'how': how} for r, c, _, how in more]}
             chains = chains + [c for _, c, _, _ in more]
             bound_chains = bound_chains + [b for _, _, b, _ in more]

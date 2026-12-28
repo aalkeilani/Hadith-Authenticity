@@ -1,6 +1,6 @@
 # 133: Muslim's records without a number of their own
 
-Status: ruled, 2026-12-28 (Antigravity, review 144): option C, with the rules below. Binder built (`engine/fusion_v49e19.py`, `engine/muslim_attach.py`); downstream files and code review are open.
+Status: ruled, 2026-12-28 (Antigravity, review 144): option C, with the rules below. Binder built (`engine/fusion_v49e19.py`, `engine/muslim_attach.py`); downstream files built; code review is open (review 145).
 
 **Correction.** The table under Measurements is wrong: the script read the number of a chapter heading, «(B) باب», as a hadith serial
 (669 units and 23 other records). Corrected, with the records in page order: 1,154 attached records share the unit's serial, 479 have another
@@ -88,4 +88,18 @@ serial has no unit, 108 without a serial (six slashed or misprinted serials are 
 - Hand reading, author's own seeds: 62 joined chains, 59 right. The three faults gave three rules («بلغنا», «بهذا الحديث عن», the marker); after
   them 7 units changed, all for the better.
 - Known limits: nested markers («جميعا عن الثوري. كلاهما عن منصور») can put a head behind the wrong one (N 116, serial 1434; unit 3845). Five units
-  score lower than under A, where an attached chain gives a Companion a teacher. Not measured yet: clusters, A2, Items D and G, other books.
+  score lower than under A, where an attached chain gives a Companion a teacher.
+
+## Downstream files (`round-145/build_e19_133.py`, 11 minutes)
+
+- **Other books:** the outputs of Bukhari, Abu Dawud, Tirmidhi, Nasai and Ibn Majah equal v68 row by row; A2 labels and Item D rows of the ten other books too.
+- **Clusters:** 5,902 before, 6,094 after; Muslim units in a cluster 1,419 to 1,842. With Bukhari and Muslim: 256 to 366 (fused 239 to 342, median
+  0.494 to 0.510). Pairs of a Bukhari and a Muslim unit: 163 gained, 10 lost. 16 gained pairs read, all 16 the same hadith. **The 10 lost pairs, all read, are
+  real matches too**: a cost of the changed word frequencies.
+- **Negative gains 5 (was 3; the ruling asked for at most 3).** The two new ones hold units 2251 and 3481, where one book gives the
+  Companion a teacher (Hafsa for Ibn Umar), so he is no longer a source.
+- **A2:** 73,135 rows (was 73,138). In Muslim 48 UNRESOLVED become MARFU_MUSNAD, 23 go the other way. Most of the 23 stood on another
+  hadith's Companion. Three (1022, 3197, 4844) are a fault of the label rule: it reads the closing «أو كما قال» as a missing matn.
+- **Item D:** gate_bad 0. **Item G:** 0 inverted, 1 zero width, median width 0.110, p90 0.172. Tirmidhi AUC 0.710. The Item G sample of Abu Dawud differs in 28 of
+  500 rows, because the draw follows Muslim's; rows in both samples are equal.
+- **Text:** no unit lost text of its own. Of 108 records without a serial 56 are headings and nearly all the rest Muslim's introduction. Unit 189 ends at «قال:» in the export.
