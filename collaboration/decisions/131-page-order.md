@@ -1,6 +1,6 @@
 # 131 — Page order of the source texts, and the sections of the Musnad
 
-**Status:** accepted. Review 139 asked for three fixes, review 140 rules PROMOTE.
+**Status:** accepted. Review 139 asked for three fixes, review 140 rules PROMOTE. Promoted with decision 130 on `claude/promote-e18`.
 **Continues:** decision 130. The director's question about Bukhārī 323, which stops in mid-sentence, found the defect.
 **Baseline:** binder e18 (decision 130) on graph g6. The binder, graph, posteriors and constants are the same in both builds.
 
@@ -97,6 +97,12 @@ on a chain cut at the page break, or on a clamp that skipped a narrator.
 - The heading of the next section can stay at the end of a unit's body, as before.
 - Muslim is not repaired: his export has one mark per hadith, not per page. The page order of the Item-6 books is not checked here.
 - `tirmidhi_grades.json` was extracted from the old text. It stays frozen, because it is held out.
+
+## Promotion
+
+Branch `claude/promote-e18`. Nine files in `data/canonical/` are replaced; the old nine are in `data/artifacts/canonical_pre141/`. The ordered
+texts and Musnad units are in `data/artifacts/ordered_131/`. `round-141/build_e18.py` built the files from the repository alone: the
+content of all ten equals the build of review 140 (three score files differ only in the run times they record).
 
 ## For the reviewer
 

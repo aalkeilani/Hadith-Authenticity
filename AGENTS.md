@@ -56,10 +56,10 @@ Hand-off protocol:
   repo that tree is **`engine/`** (`engine/extraction`, `entities`, `model`,
   `benchmark`, `library` = curated canonical pipeline).
 - `engine/*.py` at the top level are the flat working scripts (~450). Versioned
-  names (`fit_pass1_ent2` … `ent21`, `fusion_v49e3` … `e17`) are the history of
+  names (`fit_pass1_ent2` … `ent21`, `fusion_v49e3` … `e18`) are the history of
   one stage. The **highest/adopted version is the live one**. Notably,
-  `engine/fusion_v49e17.py` is the adopted binder: it built the canonical
-  stack (decisions 126–129). `engine/working/` is
+  `engine/fusion_v49e18.py` is the adopted binder: it built the canonical
+  stack (decisions 126–131). `engine/working/` is
   the unabridged prototype script set kept for provenance.
 - Scripts reference each other and their artifacts **by exact filename**. Do not
   rename files.
@@ -90,9 +90,9 @@ way. Parsers must be deterministic and give identical output for CR/LF and LF
 input.
 
 **Pipeline/model scripts** read and write **hard-coded artifact filenames in
-the current working directory** (e.g. `fusion_v49e17.py` opens
+the current working directory** (e.g. `fusion_v49e18.py` opens
 `tahdhib_merged_v49ks.jsonl`, `graph_v49g2.jsonl`,
-`fit_pass1_ent19_posteriors.json` …, and writes `six_books_fused_v67.json`). To
+`fit_pass1_ent19_posteriors.json` …, and writes `six_books_fused_v68.json`). To
 run one, stage the inputs it names (from `data/canonical/`, `data/artifacts/`,
 `data/units/`, `golden/`) into a scratch directory and run it from there. The
 names it opens are often older than the canonical files:

@@ -1,6 +1,6 @@
 # 130 — Binder e18: a name explained by «هو» or «يعني»
 
-**Status:** accepted (review 138: PROMOTE). Promotion waits for decision 131, so that the canonical files are replaced once. Nothing in `data/canonical/` has changed.
+**Status:** accepted (review 138: PROMOTE). Promoted with decision 131 on `claude/promote-e18`.
 **Continues:** decision 129. The director's check of Bukhārī 308 found the defect.
 **Baseline:** binder e17 on graph g6 (`claude/promote-e17`), same graph, posteriors and constants.
 

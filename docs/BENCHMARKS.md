@@ -283,3 +283,16 @@ This stack replaced the e16 stack above; that stack is in `data/artifacts/canoni
 - Item D v7: 5,092 core narrators, `gate_bad` 0. Item G v7: 7,510 rows, 0 NaN, 0 inverted, 2 zero-width (was 6); median width 0.110 (was 0.109), p90 0.173.
 - Random changed bindings, e16 → e17, read by hand. Antigravity, weighted over all changes: 91.9% the right row, 94.5% the right person. Without al-Layth and al-Humaydi: Antigravity 61 of 70 right row, 64 of 70 right person; Claude 58 of 70. Each reader found 2 right bindings lost in 70.
 - Bukhari 1 now opens with al-Humaydi (2863) and binds all six men; Yahya b. Saʿid there is still his synthesis row 10949, which has no posterior, not the backbone row 6241. Known faults carried: that split grows (10949 265 → 331 hops, 6241 1,644 → 1,571); 16 chains of Usama b. Zayd the Companion (331) go to al-Laythi (332); names written «X، هو: ابن Y» are dropped from the chain (Bukhari 308 loses Zayd b. Aslam), and some Bukhari texts are cut because the source file has pages out of order.
+
+## Canonical stack of 2026-12-27 (second): binder e18, texts in page order (decisions 130, 131; reviews 137–140)
+
+This stack replaced the e17 stack above; that stack is in `data/artifacts/canonical_pre141/`. The binder, five source texts, the Musnad units and the Musnad section clamp changed. The Pass-1, Pass-2, Layer-3 and graph figures above still hold.
+
+- Scored corpora (62,637 units, was 61,390): the binder gains 612 and loses 48, the page order and sections gain 895 and lose 212. Six Books v68 (Bukhari 6,304 / 0.285, Muslim 4,681 / 0.284, Abu Dawud 3,991 / 0.247, Tirmidhi 3,580 / 0.214, Nasa'i 4,820 / 0.225, Ibn Majah 3,749 / 0.215); Musnad v11 22,009 / 0.289; Item-6 v8 unchanged (13,503).
+- Tirmidhi blind (held out): ρ_fused 0.288 (was 0.285), AUC 0.710 (was 0.706), n = 2,263 (was 2,230).
+- Daraqutni base / div / mursal 79/78/79 of 92, 'Ilal Mode A 38/73/52 of 106, Mode B 51/88, binder golden 48/50: all unchanged. These gates read their own frozen inputs, so the page order does not touch them.
+- A2 labels (`a2_labels_v6.jsonl`, 73,136 chained units): MARFU_MUSNAD 48,848, MARFU_HUKMAN 665, MARFU_MURSAL 414, MAWQUF 1,543, MAQTU 1,074, UNRESOLVED 20,592. Acceptance set (run by Antigravity): unchanged, exact 59/83, decided 55/56.
+- Clusters `stem13`: 5,809 clusters (was 5,138); 4,881 fused; mean gain +0.100; 3 negative gains (was 2). Muttafaq 239 (was 245), fused median 0.492.
+- Item D v8: 5,092 core narrators, `gate_bad` 0. Item G v8: 7,557 rows, 0 NaN or inverted, 3 zero-width; median width 0.110, p90 0.172.
+- Musnad section clamp, all 501 read by Antigravity: 494 name the right man.
+- Known faults carried: 104 units have one usable chain and score above it, because the chain names a man twice (older than this stack); 39 scores the first build of decision 131 had right are not given; Muslim's and the Item-6 books' page order is not repaired.
