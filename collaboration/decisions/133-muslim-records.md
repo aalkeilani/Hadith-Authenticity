@@ -1,6 +1,6 @@
 # 133: Muslim's records without a number of their own
 
-Status: ruled, 2026-12-28 (Antigravity, review 144): option C, with the rules below. Binder built (`engine/fusion_v49e19.py`, `engine/muslim_attach.py`); review 145 asked for three fixes, applied; review 146 checks them and the promotion.
+Status: ruled, 2026-12-28 (Antigravity, review 144): option C, with the rules below. Binder built (`engine/fusion_v49e19.py`, `engine/muslim_attach.py`); review 145 asked for three fixes, applied; accepted and promoted (review 146).
 
 **Correction.** The table under Measurements is wrong: the script read the number of a chapter heading, «(B) باب», as a hadith serial
 (669 units and 23 other records). Corrected, with the records in page order: 1,154 attached records share the unit's serial, 479 have another
@@ -87,7 +87,7 @@ serial has no unit, 108 without a serial (six slashed or misprinted serials are 
   «أبيه»; a kin word now joins only when the narrator before it matches too (the review asked to refuse them all; two good joins, units 4752 and 5549, stay).
   These 9 chains left, no other changed.
 - The largest falls are units that carried other hadiths: N 12, 0.994 to 0.148 (18 chains, one its own).
-- Beyond the ruling, for attached records only: the heads of «… كلهم عن الأعمش، بهذا الإسناد» take the one shared name (184 more chains, all completed), and a
+- Beyond the ruling, for attached records only: the heads of «… كلهم عن الأعمش، بهذا الإسناد» take the one shared name (183 more chains net, all completed), and a
   marker right after Muslim's own two shaykhs is passed over when a later one follows.
 - Hand reading, author's own seeds: 62 joined chains, 59 right. The three faults gave three rules («بلغنا», «بهذا الحديث عن», the marker); after
   them 7 units changed, all for the better.
