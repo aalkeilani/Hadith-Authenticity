@@ -37,7 +37,8 @@ v49e20 (decision 135, ruling 148) = v49e19 + a reader (extract_all_chains) that 
   The same man met twice in a row («شعبة، وحجاج، عن شعبة») stays one man when H read him.
 - K: «ان» counts only as a word of its own (e19 read «عثمان بن حكيم … أخبره» as «عثم»); it may follow a colon («حدثني ابن جريج: أن أبا الزبير أخبره»),
   and the name after it may have 60 letters but no deed («أن عمر كان لا يأخذ … حتى أخبره»). «سمعا الشعبي» and «أنهما حدثاه عن» are read, and
-  «ثوبان مولى رسول الله ﷺ». «قالا» no longer hides a second route after a full stop. No link over «قلت لسعيد: بلغني أن جابرا كان يقول».
+  «ثوبان مولى رسول الله ﷺ». «قالا» no longer hides a second route after a full stop. No link over «قلت لسعيد: بلغني أن جابرا كان يقول»,
+  and none to the man of the story in «سمعت رجلا يستغفر لأبويه», «وسألناه عن رجل قدم معتمرا», «أن عبد الله بن أبي قال».
 - J: Muslim's bracket «(قال إسحاق: أخبرنا. وقال الآخرون: حدثنا) معاذ بن هشام» is read as «حدثنا معاذ بن هشام».
 - I: «سمعان» is a name, not the verb «سمع»: «النواس بن سمعان», «سعيد بن سمعان». «سمعت أبا القاسم» is the Prophet.
 - F (WAVE2): «عن عروة أن عائشة قالت», «أن أبا هريرة كان يقول», «أن ابن عمر سئل»: the person is the source and is added, when the
@@ -405,7 +406,7 @@ _SAID = (r'(?:(?:كان|كانت|كانوا)\s+(?:يقول|تقول|يقولون
          r'|(?=(?:سمعت|سمعا|سمع)\s+(?:رسول الله|النبي|نبي الله|(?:' + _ONE + r'(?:\s+(?:بن|ابن)\s+' + _ONE + r'){0,4})\s*[،]?\s*' + _HONX + r'(?:يقول|تقول|قال|يحدث))))(?=[\s:،؛."“]|$|سمع)')
 _SAID_RE = re.compile(_LEAD + _XNAME + r'\s*،?' + _HONX + r'،?\s*(?P<v4>' + _SAID + r')'
                       r'(?P<c4>[:\s،"“]*(?:(?:انه|انها)\s+)?(?=(?:(?:و?' + _VB + r')\s+(?!ب|عن\s|يا\s|رسول|النبي|نبي)|عن\s+(?!رسول|النبي|نبي))))?')
-_ADDRESSED = re.compile(r'[:\s،"“]*(?:(?![وف]?(?:قلت|قلنا|قال|سال|سئل|جاء))[^\s]+\s+){0,5}?يا (?:رسول|نبي) الله|\s+ل(?!(?:ما|م|ا|قد|و|ولا|ئن|يس|عن|ي|نا|يت|عل|يله)[\s:،])\S+'
+_ADDRESSED = re.compile(r'[^"“.]{0,70}-\s*(?:قال|قالت)[:\s]*يا (?:رسول|نبي) الله|[:\s،"“]*(?:(?![وف]?(?:قلت|قلنا|قال|سال|سئل|جاء))[^\s]+\s+){0,5}?يا (?:رسول|نبي) الله|\s+ل(?!(?:ما|م|ا|قد|و|ولا|ئن|يس|عن|ي|نا|يت|عل|يله)[\s:،])\S+'
                         r'|\s+(?:في|عند|يوم)\s[^:]{0,80}?(?:هل|انشدك|انشدكم)\s')
 _HEARD_OF = re.compile(r'(?:^|\s)(?:بلغ(?:ني|نا|ه|ها|هم)|يقال|زعموا|ذكروا|قلت|قلنا)(?:\s|$)')
 _ONWARD = re.compile(r'\sف(?:حدثه|حدثته|اخبره|اخبرته|حدثهم|اخبرهم)\s')
@@ -443,6 +444,9 @@ def _hole(seg, end, start, first):
         on = None
     if first and not on:
         return None
+    if not on and (w[-1] == 'رجلا' and re.match(r'\s+(?:يستغفر|يقرا|سال|يسال|يدعو|يلبي)\s', seg[end:end + 12])
+                   or w[-1] == 'رجل' and re.search(r'سال(?:ت|نا|ه)\S*\s+عن\s+$', seg[:h.start('n4')])):  # «سمعت رجلا يستغفر», «وسألناه عن رجل»: a man of the story
+        return None
     return n, h.start('n4'), end, on.end() if on else None
 _HOLE_NOT = re.compile(r'(?:غير|احد|بعض|اصحاب|اصحابه|اصحابنا|خليلي|حبي|حبيبي|الصادق|الحبيب|ببعض|بمعناه|انه|انها|حديثا|صلاه|الصلاه|المضاجع|البقره|الغسل|الوتر|المسلمون|وكان|دخل|الجراد|نبيذ|المصمت|ثلاث|رويا|صوم|ركوب|اذناي|اذني|ذلك|هذا|هذه|كل|بيع|حديث|هولاء|رسول|النبي|نبي|الله|جماعه|عده|ناس|بهذا|مثل|نحو|يوم|شيء|مثله|نحوه|من|ما)(?:\s|$)')
 def _said_match(seg, m):
@@ -451,6 +455,8 @@ def _said_match(seg, m):
         return None
     n, v = x['n4'], x['v4']
     if (_X_NOT.match(n) and not _X_NAMED.match(n)) or (_X_KIN.match(n) and len((_X_KIN.match(n)['who'] or '').split()) < 2):
+        return None
+    if re.search(r'(?:بن|ابن) ابي$', n):  # Ibn Ubayy: the saying he is blamed for
         return None
     if v in ('قال', 'قالت', 'قالا', 'قالوا', 'يقول', 'تقول') and _ADDRESSED.match(seg, x.end('v4')):
         return None
