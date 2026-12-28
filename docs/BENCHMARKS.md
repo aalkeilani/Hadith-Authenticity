@@ -344,3 +344,14 @@ Seven files changed; the ones they replaced are in `data/artifacts/canonical_pre
 - Item D v12: 63,195 rows, `gate_bad` 0. Item G v12: 7,569 rows, 0 inverted, 0 zero-width; median width 0.108, p90 0.172. Tirmidhi AUC 0.709 fused, 0.710 median.
 - Item-6 dev golden 95/100 (was 99): three men of the story the golden keeps, one golden labelled on a cut chain, one that differed before.
 - Known faults: 96 units hold a chain that joins two routes (was 92); about 45 chains still end before a remark; Companions who speak only after a scene are left out (of 50 dropped men read blind, 36 were rightly dropped); 55 Muwatta labels leave MAWQUF.
+
+## Canonical stack of decision 137: joined routes (review 153)
+
+Seven files changed; the ones they replaced are in `data/artifacts/canonical_pre153/`. The Six Books and the Musnad keep their scores, byte for byte, so the benchmarks above that read them stand. Counts, checks and losses: decision 137.
+
+- Scored Item-6 units: 13,653 (was 13,643). Muwatta 1,401, Darimi 3,191, Ibn Khuzayma 2,523, Ibn Hibban 6,538. 10 gained, none lost. 107 units have changed chains.
+- A2 labels (`a2_labels_v11.jsonl`, 73,605 chained units): MARFU_MUSNAD 51,974, MARFU_HUKMAN 715, MARFU_MURSAL 420, MAWQUF 1,583, MAQTU 1,083, UNRESOLVED 17,830.
+- Clusters `stem18`: 6,797 (was 6,793); 5,798 fused; 5 negative gains (was 5).
+- Item D v13: 63,205 rows, `gate_bad` 0. Item G v13: 7,569 rows, 0 inverted, 2 zero-width (newly sampled, scores unchanged); median width 0.108, p90 0.171. Tirmidhi AUC 0.709 fused, 0.710 median.
+- Item-6 dev golden 95/100, the same misses. Planted joined routes, 600, seed 777: both routes right 76%, second left out 15%, wrong 9%.
+- Known faults: 12 second routes are left out because the book does not show their teacher; Darimi 1034, 1117 and 3050 are still joined in part, likewise Ibn Hibban 2620 and Ibn Khuzayma 136.
