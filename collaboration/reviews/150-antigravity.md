@@ -123,4 +123,20 @@ Full pools across all 7 books (no 9,000-unit Ahmad cap):
 
 None of the five listed items (`~300` remaining early ends, `زيد بن حباب` without article, unsplit pairs, `Nasai 3170`, `Nasai 5722` `شراب`) must be fixed before merge. Defer all five — together with the ~22 corpus edge cases from §1 (`bukhari 6345`/`ahmad 27140`/`4364`/`21152`, `ahmad 16212` `نحو`, `ahmad 7644` `[^:]`, `ahmad 23661` `ابا جهل`, `5` `هشام بن حكيم يقرا`, `muslim 42` `_WORDING` before `_b0`, `muslim 316` `بشر بن الحكم`) — to `e21` backlog after Wave 3.
 
+---
+
+## Follow-up
+
+Reviewed: commit `588666e` (`git diff b8041e2 HEAD`: `collaboration/decisions/135-skipped-narrators.md`, `docs/BENCHMARKS.md`, `collaboration/claude_inbox/round-150/class_counts_units.py`; zero engine or canonical data changes) against the four Verdict items above.
+
+**Final Verdict: MERGE**
+
+All four doc fixes are resolved, and the extra additions check out:
+
+1. **Four units lost all chains, not two:** Fixed in `collaboration/decisions/135-skipped-narrators.md:112` (lists `Muslim 42 (unit 4138)`, `Ibn Majah 1234 (unit 1226)`, `Ahmad 7266`, `Ahmad 13014`, noting `losses.py` misses Musnad empty rows) and `docs/BENCHMARKS.md:335` (`four units have no chain any more`).
+2. **`muslim 312` (`unit=316`) and `cluster 7339` (`muslim 316 + 317`):** Fixed in `135-skipped-narrators.md:116-119`. Records `2` dropped old cases (`units 2888, 3220`) and `9` new (`8` right, noting unparsed `(قال أبو بكر: عن أبي سنان)` in `units 3733, 5666` with `unit 5666` `0.525 -> 0.002`; ninth `unit 316 / Muslim 312` carries pre-existing `e19` false terminal `Bishr b. al-Hakam` above `al-Mughira`), and attributes negative cluster `Muslim 316 + 317` to that false end.
+3. **Item-6 `MARFU_MUSNAD` demotions:** Fixed in `135-skipped-narrators.md:114-115`. Splits the four unchanged-chain Item-6 units into three Decision 134 heading removals (`Darimi seq 498`, `Ibn Khuzayma seq 524, 4439`) and `Darimi seq 1876` (same text/chain; `a2_run9`'s corpus-derived Companions list now holds Sawda).
+4. **`E20_BYFORM=0` conflates Rule H and Rule J; Rule M count:** Fixed in `135-skipped-narrators.md:61-63, 78, 95-96`. Labels the ablation column and `3,485`-unit sample as Rules H and J (`3,301` via H, `184` via J alone), states `E20_BYFORM=0` switches both off together, and updates Rule M count to `43`.
+5. **Other additions in `588666e`:** `## Review 150: the reviewer's own checks` (`135-skipped-narrators.md:123-131`) matches Review 150's fresh blind sample (`15077`), hero/A2/golden results, `e21` backlog, and `audit_chains.py` pre-Wave-3 fixes. `collaboration/claude_inbox/round-150/class_counts_units.py` parses cleanly and resolves the missing helper import noted above. `Status` updated to `adopted`.
+
 STATUS: DONE
