@@ -34,6 +34,8 @@ v49e20 (decision 135, ruling 148) = v49e19 + a reader (extract_all_chains) that 
   form of his name when the words after him are unknown to the reader. The chain goes on past a remark («مولى أبي قلابة»،
   «وكان قد أدرك النبي ﷺ») when a transmission word follows it. A name directly followed by the blessing is the Prophet, not a
   narrator. A second route beside the man («أو عن», «وعن») is left as it was. If no chain is left, the text is read without H.
+  The same man met twice in a row («شعبة، وحجاج، عن شعبة») stays one man when H read him.
+- I: «سمعان» is a name, not the verb «سمع»: «النواس بن سمعان», «سعيد بن سمعان». «سمعت أبا القاسم» is the Prophet.
 - F (WAVE2): «عن عروة أن عائشة قالت», «أن أبا هريرة كان يقول», «أن ابن عمر سئل»: the person is the source and is added, when the
   words before «أن» are clean, the name has the form of a name and the verb is one of speech, question or hearing.
   Environment E20_WAVE2=0 switches F off, for the separate measurement only.
@@ -299,7 +301,7 @@ VERBS = r'(?:حدثنا|حدثني|اخبرنا|اخبرني|انبانا|حدث
 #   «قال/يقول/أن/أنه …» that no transmission verb follows. A mention before TERM closes the chain;
 #   a lone first mention before TERM is dropped instead (e11 never captured it either);
 # - «سمع», «قرأت على», «قرئ على» introduce a name like the verbs, and «أن X حدثه/أخبره» names X.
-_VB = (r'(?<![^\s،:؛.,\-و"“(«])(?:حدثنا|حدثني|اخبرنا|اخبرني|انبانا|حدثتني|حدثتنا|اخبرتني|اخبرتنا|حدث(?!ان)(?!\s+ايضا)|سمعت'
+_VB = (r'(?<![^\s،:؛.,\-و"“(«])(?!سمعان(?=[\s،.:؛]|$))(?:حدثنا|حدثني|اخبرنا|اخبرني|انبانا|حدثتني|حدثتنا|اخبرتني|اخبرتنا|حدث(?!ان)(?!\s+ايضا)|سمعت'
        r'|سمع|قرات علي|قرئ علي)')  # «الحدثان» is a name; «أخبرتني عمرة»; a verb starts a word or follows
 # «و»: «يحدثنا» / «يحدث» are not «حدثنا» / «حدث»
 _HON = r'[\ufd40-\ufd4f\ufdfa\ufdfb]'
@@ -385,7 +387,7 @@ _TOK = r'(?!(?:بن|ابن|بنت|شاء|قال|كان|عن|ان|من|في|ال�
 _ONE = r'(?:(?:' + _KUN + r'){0,2}(?:عبي?د\s+(?:الله|ال' + _TOK + r')|عبد\s+' + _TOK + r'|' + _TOK + r'))'
 _KIN_W = r'اباه|ابيه|ابوه|اباها|ابيها|امه|امها|جده|جدها|جدته|عمه|عمها|عمته|خاله|خالته|زوجها|امراته|اخاه|اخته|اخيه|ابنه|ابنته|مولاه|مولاته'
 _XNAME = (r'(?P<n4>(?:(?:' + _KIN_W + r')\s+)?' + _ONE + r'(?:\s+(?:بن|ابن|بنت|ابنه)\s+' + _ONE + r'){0,5}(?:\s+ال[^\s،.؛:()]+){0,2}'
-          r'(?:\s*،?\s*(?:(?:﵂\s*،?\s*|رضي الله عنها\s*،?\s*)?زوج\s+(?:النبي|رسول الله|نبي الله)(?:\s*(?:صلي الله عليه وسلم|ﷺ))?|ام المؤمنين|مولي\s+(?:(?:ال|بني)\s+)?' + _ONE + r')){0,2})')
+          r'(?:\s*،?\s*(?:(?:﵂\s*،?\s*|رضي الله عنها\s*،?\s*)?زوج\s+(?:النبي|رسول الله|نبي الله)(?:\s*(?:صلي الله عليه وسلم|ﷺ))?|ام المؤمنين|مولي\s+(?:(?:ال|بني)\s+)?' + _ONE + r'(?:\s+(?:بن|ابن)\s+' + _ONE + r'){0,4})){0,2})')
 _X_NOT = re.compile(r'^(?:(?:رسول|النبي|نبي|الله|محمدا|القاسم|رجل|رجلا|رجلين|رجال|رجالا|امراه|امراتين|اعرابي|اعرابيا|يهودي|يهوديا|يهوديه|يهوديين|يهود|اليهود|نصراني|نصرانيا'
                     r'|النصاري|غلام|غلاما|فتي|شيخ|شيخا|جاريه|قوم|قوما|ناس|ناسا|الناس|اناس|اناسا|نفر|نفرا|رهط|رهطا|نسوه|نساء|قريش|قريشا|الانصار|المهاجرين|المشركين|المسلمين|اهل|بعض|احد'
                     r'|احدكم|احدهم|احدهما|اصحاب|ازواج|بني|بنو|وفد|جبريل|الملك|ملكا|الملائكه|ابليس|الشيطان|نوح|نوحا|ادم|لقمان|هرقل|الشمس|تلبيه|الصلوات|يوم|الذي|التي|الرب|ربكم|ربي|المؤمن'
@@ -409,15 +411,15 @@ _HOLE_ANNA = re.compile(_HONX + r'[\s،.؛:]*(?:' + _ANNA + r'[\s،؛:]*)?ان\s
 _REMARK_ON = re.compile(r'(?P<r>[^"“«﴿]{0,110}?)[\s،.)\-:]\s*(?:(?:قال|قالا|قالوا)[:\s،]*)?(?=(?:' + _VB + r'|عن)\s+(?!رسول|النبي|نبي)|ان\s+(?:[^\s،.:]+\s+){1,8}?(?:حدثه|حدثهم|حدثته|حدثهما|حدثها|اخبره|اخبرهم|اخبرته|اخبرهما|اخبرها)[\s،:])')
 # words that end the isnad, and words that begin another route beside this one
 _REMARK_END = re.compile(r'(?:^|[\s،.:(\-])(?:و?نحوه|و?مثله|بمثله|بنحوه|بهذا|باسناده|بمعناه|و?ف?ذكره?|حين|لما|كان|كانت|كنا|في(?!\s+(?:حديثه|هذا الحديث|غير هذا))|ان|رايت|مره|يا|النبي|رسول|ثم|اذا|قلت|عجبت|نهي|مثل|قوله|و(?:' + _HV + r'))(?=[\s،.:]|$)')
-_REMARK_OTHER = re.compile(r'(?:^|[\s،.:(\-])(?:او|وعن|ام|احدهما)(?=\s|$)')
+_REMARK_OTHER = re.compile(r'(?:^|[\s،.:(\-])(?:او|و\s?عن|ام|احدهما|وقال(?!\s+الاخر))(?=\s|$)')  # «وقال الآخران: حدثنا» is wording, not a route
 _LAQAB = {'الاعرج', 'الاعمش', 'الازرق', 'الاحول', 'الاكبر', 'الاصغر', 'الطويل', 'الحذاء', 'القطان', 'الاسود', 'الاحمر', 'السمان', 'الاشجع', 'البناني'}
 _REMARK_ASIDE = re.compile(r'(?:^|(?<=\s))ثم (?=من |ال\S+ي\b|احد )|و?ذكر (?:اخر|رجلا اخر|كلمه)|(?:ادرك|راي|صحب|خدم|خادم|صاحب|اصحاب|مولي|مع|زوج)\s+(?:النبي|رسول الله|نبي الله)')
-_ASKED = re.compile(r'(?:سال|يسال|سئل|تسال|سالته|سالت|يسئل|نهي|ينهي)\s*$')
+_ASKED = re.compile(r'(?:سال|يسال|سئل|تسال|سالته|سالت|يسئل|نهي|ينهي)(?:\s+[^\s،.:؛]+){0,5}\s*$')
 _BLESSED = re.compile(r'[\s،\-(]*(?:صلي الله عليه|صلوات الله|ﷺ|﷿)')
 def _hole(seg, end, start, first):
     """The man introduced directly at `end`, before CHAIN_RE's next mention at `start`: (name, end of name, reading goes on at) or None."""
     h = _HOLE.match(seg, end) or _HOLE_ANNA.match(seg, end)
-    if not h or h.start('n4') >= start or _ASKED.search(seg[max(0, end - 8):end]):
+    if not h or h.start('n4') >= start or _ASKED.search(seg[max(0, end - 45):h.start('n4')].rsplit('عن', 1)[0]):
         return None
     n, end = _said_name(h), h.end()
     w = n.split()
@@ -428,7 +430,7 @@ def _hole(seg, end, start, first):
     if _BLESSED.match(seg, end) or re.search('[﴿﴾؟!]', n):  # «سمعت أبا القاسم ﷺ», «سمعت الصادق المصدوق ﷺ»: the Prophet himself
         return None
     on = _REMARK_ON.match(seg, end)
-    if on and _REMARK_OTHER.search(on['r'] + ' ' + seg[on.end():on.end() + 1]) or _REMARK_OTHER.match(seg, end) or seg[end:end + 8].lstrip(' ،').startswith(('او ', 'وعن ')):
+    if on and _REMARK_OTHER.search(on['r'] + ' ' + seg[on.end():on.end() + 1]) or _REMARK_OTHER.match(seg, end) or seg[end:end + 8].lstrip(' ،').startswith(('او ', 'وعن ', 'و عن ')) or re.match(r'[\s،.]*وقال (?!الاخر)', seg[end:end + 14]):
         return None  # «عن أبي سعيد، أو عن أبي الهيثم عن أبي سعيد»: read as before
     if on and _REMARK_END.search(_REMARK_ASIDE.sub(' ', on['r']) + ' '):
         on = None
@@ -591,8 +593,11 @@ _JOINT_AND = re.compile(r'(?<!\sابو)(?<!^ابو)(?<!\sابا)(?<!^ابا)(?<!
 # v49e20 A (decision 135): «شبابة», «خباب», «لبابة» hold the letters «باب», «النبيل» holds «النبي»; «زر» and «ذر» have two
 # letters. The words are now compared whole, and a mention of two letters is dropped only when it is a particle.
 _FROM_BOOK = re.compile(r'\s+(?:من|في)\s+كتابه?\s*:?$')
-_NOT_NAME_WORD = re.compile(r'(?:^|\s)(?:[وفبل]?(?:رسول|النبي|باب|كتاب)|نبي الله|صلي الله عليه وسلم)(?=\s|$)')
+_NOT_NAME_WORD = re.compile(r'^ابا القاسم[\s\-]*$|(?:^|\s)طائفه(?=\s|$)|(?:^|\s)(?:[وفبل]?(?:رسول|النبي|باب|كتاب)|نبي الله|صلي الله عليه وسلم)(?=\s|$)')
 _PARTICLE = {'من', 'عن', 'ما', 'ان', 'لا', 'لم', 'قد', 'هو', 'هي', 'في', 'ثم', 'كم', 'او', 'اي', 'يا', 'به', 'له', 'لو', 'اذ', 'بن', 'ام', 'بل', 'هل', 'نا', 'ح', 'كل', 'ذا', 'ذي'}
+def _same_man(a, b):
+    f = lambda n: re.sub(r'^اب[ياو] ', 'ابو ', re.sub(r'\s*[(\-].*$', '', n).strip())
+    return f(a) == f(b)
 def _is_name(name):
     return len(name) >= 2 and name not in _PARTICLE and not _NOT_NAME_WORD.search(name)
 def extract_all_chains(body, route=None, joint=True, by_form=True):
@@ -619,16 +624,16 @@ def extract_all_chains(body, route=None, joint=True, by_form=True):
         _en = []  # v49e13 F3b: mention ends
         _c0 = len(chains)
         seg = seg[:1200]
-        _pos = 0
+        _pos = _form = 0  # _form: the last man was read by form
         while _pos is not None:
             _from, _pos = _pos, None
             for m in itertools.chain(CHAIN_RE.finditer(seg, _from), (None,)):  # None: nothing more was found
-                h = by_form and (mentions or not _from) and _hole(seg, _end, m.start() if m else len(seg), not mentions)
+                h = by_form and (mentions or not _from) and _hole(seg, max(_end, _from), m.start() if m else len(seg), not mentions)  # after a remark: from its end
                 if h:  # v49e20 H
                     if mentions and h[0] == mentions[-1]:  # «حدثنا مالك، وإسحاق - يعني ابن عيسى -، أخبرني مالك»: one man
                         _end = _en[-1] = h[2]
                     else:
-                        mentions.append(h[0]); _st.append(h[1]); _end = h[2]; _en.append(_end)
+                        mentions.append(h[0]); _st.append(h[1]); _end = h[2]; _en.append(_end); _form = len(mentions)
                     E13_STATS['by form'] += 1
                     _pos = h[3]
                     break
@@ -640,13 +645,15 @@ def extract_all_chains(body, route=None, joint=True, by_form=True):
                     E13_STATS['gap_cap_break'] += 1
                     break
                 name = _FROM_BOOK.sub('', name)
-                if _is_name(name):  # v49e20 (e13 F5 looked for the letters «باب», «كتاب», «النبي» inside a word)
+                if _form and _form == len(mentions) and _same_man(name, mentions[-1]):  # «شعبة، وحجاج، عن شعبة»: one man, read by form first
+                    _end = _en[-1] = m.end()
+                elif _is_name(name):  # v49e20 (e13 F5 looked for the letters «باب», «كتاب», «النبي» inside a word)
                     mentions.append(name)
                     _st.append(m.start()); _end = m.end(); _en.append(m.end())
                 elif by_form and mentions:  # v49e20 H: «عن أم سلمة زوج النبي ﷺ» was one name with «النبي» in it
-                    h = _hole(seg, _end, m.end(), False)
+                    h = _hole(seg, max(_end, _from), m.end(), False)
                     if h and h[0] != mentions[-1]:
-                        mentions.append(h[0]); _st.append(h[1]); _end = h[2]; _en.append(_end)
+                        mentions.append(h[0]); _st.append(h[1]); _end = h[2]; _en.append(_end); _form = len(mentions)
                         E13_STATS['by form'] += 1
                         _pos = h[3]
                         break
@@ -666,10 +673,10 @@ def extract_all_chains(body, route=None, joint=True, by_form=True):
                     _en = []
                     continue
                 if _prophet_next(seg, m):  # v49e12 D11 (e11: any «رسول الله» within 30 characters)
-                    h = by_form and mentions and _hole(seg, _end, len(seg), False)  # v49e20 H: «عن أم سلمة زوج النبي»
+                    h = by_form and mentions and _hole(seg, max(_end, _from), len(seg), False)  # v49e20 H: «عن أم سلمة زوج النبي»
                     if h and h[0] != mentions[-1]:
                         mentions[-1] = _trim_terminal(mentions[-1])
-                        mentions.append(h[0]); _st.append(h[1]); _end = h[2]; _en.append(_end)
+                        mentions.append(h[0]); _st.append(h[1]); _end = h[2]; _en.append(_end); _form = len(mentions)
                         E13_STATS['by form'] += 1
                         _pos = h[3]
                     break
