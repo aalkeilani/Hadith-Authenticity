@@ -74,4 +74,22 @@ Table counts, A2 flips, cluster/fused/negative-gain totals, Muwatta long chapter
 
 Agreed. Zero `data/canonical/` or `data/units/` files touched; storing regenerated units under `data/artifacts/headings_134/` matches `ordered_131` and `ordered_132` in `data/canonical/MANIFEST.md`. Promoting `a2_labels` and clusters once in Decision 135's shared rebuild avoids double canonical churn while preserving Decision 134's isolated before/after record here.
 
+---
+
+## Follow-up
+
+Reviewed: commit `a320896` (`collaboration/decisions/134-section-labels.md` only) against §4.
+
+**Final Verdict: MERGE**
+
+All five §4 items are resolved:
+
+1. **Lost pairs & `Darimi pos 1404`:** Fixed (`21 real, 1 false`; `16` rarest-word shifts, `5` `_CHAIN_RE9` cuts across `Ibn Khuzayma pos 475` [4 pairs] and `Darimi pos 1404` [1 pair, `مثله` route of `1403`], both logged as backlog; `1` false).
+2. **`Ibn Khuzayma pos 4251/4273` mechanism:** Fixed (`pos 4273` `بمثل حصى الخذف` misread as ihala reference, taking `4251`'s words only because its heading gave it enough words).
+3. **Ibn Khuzayma last unit heading count:** Fixed (`704` heading lines, not `703`).
+4. **`seq` vs `pos` labeling:** Fixed (explicitly marks lost-pairs numbers as cluster `pos` = `seq - 1`, elsewhere `seq`).
+5. **`heading lines left: 0` clarification:** Fixed (defines heading-initial lines and notes the `6` Muwatta units keeping continuation lines of `8` wrapped bare-`باب` headings with zero downstream impact).
+
+Non-blocking formatting nit: line 41 dropped the newline before `- Scores and chains do not change, so the Six Books, Musnad and Item-6 score files stay.` (joined onto the `pos 4273` sub-bullet). Fine to split before merge without re-review or leave as-is.
+
 STATUS: DONE
