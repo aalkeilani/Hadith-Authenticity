@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A16 the «Links» table reads one way (2026-12-28), `automation/demos/2026-12-28-0834-A16.md`. Each automated run adds a note under
+**Latest demo:** A17 numbers read the right way in Arabic (2026-12-28), `automation/demos/2026-12-28-1135-A17.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,8 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A17 (2026-12-28):** in Arabic, numbers with a sign, a percent sign, a spread or a range now read from left to right, as in English. Before, «-0.42±0.45» showed as «0.45±0.42-».
+  Open `#/hadith/abudawud/@10` and press «العربية». Scores are unchanged. The hosted copy does not have this yet.
 - **A16 (2026-12-28):** in English the heading of the «Links» table now reads «teacher ← student», with the student on the right, as in the rows below it. Before, heading and rows ran opposite ways.
   Open «Links» under the chain at `#/hadith/abudawud/@10`. Scores are unchanged. The hosted copy does not have this yet.
 - **A15 (2026-12-28):** in Arabic the isnad now runs from right to left, as its arrows do, with the collector's shaykh on the right. Before, the cards ran the other way.

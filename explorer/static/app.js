@@ -10,7 +10,7 @@ function latentBar(mean, sd) {
   // Posterior means live on the model's latent scale (roughly −3…+3).
   if (mean == null) return '<span class="badge warn">no posterior</span>';
   const w = Math.max(2, Math.min(100, ((mean + 3) / 6) * 100));
-  return `<span class="mini" title="mean ${num(mean)} ± ${num(sd)}"><i style="width:${w}%"></i></span> ${num(mean)}<span class="muted">±${num(sd)}</span>`;
+  return `<span class="mini" title="mean ${num(mean)} ± ${num(sd)}"><i style="width:${w}%"></i></span> <bdi dir="ltr">${num(mean)}<span class="muted">±${num(sd)}</span></bdi>`;
 }
 
 // B8: the Companion badge follows the biographies (B7 audit), not the engine's mark. Same code in both builds.
@@ -828,6 +828,14 @@ function trText(s) {
 }
 const BOOK_SHORT = ["Bukhari", "Muslim", "Abu Dawud", "Tirmidhi", "Nasa'i", "Ibn Majah", "Ahmad", "Muwatta", "Darimi", "Ibn Khuzayma", "Ibn Hibban"];
 function bookNamesAr(x) { return BOOK_SHORT.reduce((a, b) => a.split(b + " ").join(AR_UI[b] + " "), x); }
+// A17: on the Arabic page a number with a sign, "%", "±", "×", a range or a fraction must still read from left to right.
+// Each one is wrapped in a left-to-right isolate (U+2066 … U+2069). Text that is still English is left alone. Same code in both builds.
+const NUM_RX = /(?:p\d\d )?(?:(?<![\w.,])[-−+±×])?\d+(?:[.,]\d+)*[%٪]?(?:\s*[-−–→…/±×]\s*[-−+±]?\d+(?:[.,]\d+)*[%٪]?)*/g;
+function ltrNumbers(s) {
+  if (s.includes("\u2066") || (/[A-Za-z]/.test(s) && !/[\u0621-\u064a]/.test(s))) return s;
+  return s.replace(NUM_RX, (m) => (/^[\d.,]+$/.test(m) ? m : "\u2066" + m + "\u2069"));
+}
+// end A17
 function translateDom(root) {
   if (UI_LANG !== "ar" || !root) return;
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
@@ -839,7 +847,7 @@ function translateDom(root) {
       return NodeFilter.FILTER_ACCEPT;
     } });
   const todo = [];
-  while (w.nextNode()) { const r = trText(w.currentNode.nodeValue); if (r != null) todo.push([w.currentNode, r]); }
+  while (w.nextNode()) { const v = w.currentNode.nodeValue, r = ltrNumbers(trText(v) ?? v); if (r !== v) todo.push([w.currentNode, r]); }
   todo.forEach(([n, r]) => { n.nodeValue = r; });
   if (root.querySelectorAll) root.querySelectorAll("option").forEach((o) => { const r = trText(o.textContent); if (r != null) o.textContent = r; });
 }
