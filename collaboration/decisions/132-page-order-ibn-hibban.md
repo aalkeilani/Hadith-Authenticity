@@ -42,7 +42,7 @@ raw text.
 - Largest fall: 2986, 0.827 to 0.004. The stored chain ended after two names («أبو سعيد»); the whole one reaches Abu Said al-Khudri.
 - 40 page joins drawn at random (seed 1320) were read: all 40 read on correctly.
 - 12 openings still follow a text that stops at a comma or inside an isnad. The 9 of them that a stricter test finds were
-  read: 4 are stray commas after a finished text, the others lack their end in the export (1764, 7414 among them).
+  read: 5 are stray commas after a finished text, 4 lack their end in the export (1764, 7414 among them).
 - Cross-check: another session wrote a rule for this book independently (`docs/proposals/ibn_hibban` on its own branch).
   Of our 715 new chains, 713 equal its chains; in the other two (6008, 6491) and in 7414 its chain ends in hadith text or a
   person of the story («ناقة», «تدرون من …»). The two rules share their main idea, so this checks the code more than the idea.
