@@ -107,4 +107,30 @@ Matches author's figures within single-seed variance.
   - Six Books (`A020BB9DFA882754`) and Musnad (`5FD1F4C3A40057F3`) byte-identical -> frozen Taqrib `ρ = 0.708`, Daraqutni `74/92` (`79/78/79`), ʿIlal Mode A/B unchanged.
   - `7/7` new engine scripts (`item6_fusion11`, `a2_run11`, `cluster_stem18`, `cluster_fuse26`, `itemD_build13`, `itemG_mc13`, `itemG_calibrate13`): verified pure filename/header bumps (`0` method changes).
 
+---
+
+## 7. Second look (`fdd6e80..c784872`)
+
+### Verdict
+
+**MERGE** — all four required parser fixes, both non-blocking hygiene notes, the rebuilt `routes_137/` and canonical stack (`b153g`), and all document/manifest corrections are verified.
+
+1. **Parsers and shared core (`fdd6e80..c784872`):**
+   - Exact **2,032-line** shared block (`4477AC5C4B6E14A4`) identical across `parse_{muwatta,darimi,ibn_khuzayma,ibn_hibban}.py`; zero edits outside the shared block.
+   - All 4 fixes + 2 hygiene items verified: `IH 746` (`رجل يقرأ` guard -> `score None -> 0.064`, `A2 UNRESOLVED -> MARFU_MUSNAD`), `IK 325` (`again = True` when `sb[0]` is `None` -> `'الزرقي'` / `UID 7215` removed from all 3 routes, `score 0.216 -> 0.404`), `IK 1658` (`akey(a) not in KIN_NAMES` in `complete()` -> reverted to exact 6 full chains of decision 136, spurious `0.559` score removed), `new_teacher` (`FIRST[akey(nm)] > 0`), and `read_twice` (`try...finally` verified on forced exception to clear `NEXT, LASTS, INNER, FIRST`).
+   - **Group-word filter (`جماعة`) judgment on `IK 168, 1630, 1731` and `IH 530` (plus `IK 1956`): 5/5 clean wins.** In all five units `وَجَمَاعَةٌ` / `وَجَمَاعَةٌ غَيْرَهُمْ` is an unnamed collective beside named co-shaykhs; all named co-shaykhs stay intact, one unbound route drops (`IK 168`), and four phantom `UID 7549` (Sahabi list row) misbindings vanish (`IK 1630, 1731, 1956; IH 530`). *(Non-blocking notes: `akey(x).split()[:1] != ['جماعة']` would guard against an empty string if `finish_name` ever returned `''` inside a multi-name level, though none occur on this corpus; pre-existing definite `الجماعة` in `IK 150` -> `UID 945` is unchanged from decision 136.)*
+2. **Units (`make_units.py` vs `routes_137/` vs first build):**
+   - `round-151/make_units.py` into `rev153b/units` matches `data/artifacts/routes_137/` byte-for-byte (`CR/LF == LF` on all four): Muwatta `037FBDC3FA9EEA26`, Darimi `BF775C808490EE3A`, Ibn Khuzayma `9E8E8EDFE77BDFC6`, Ibn Hibban `35874320B2BA8889`.
+   - Exactly **8 units** differ in `chains` from `fdd6e80` (`IK 168, 325, 1630, 1658, 1731, 1956`; `IH 530, 746`; `0` in Muwatta/Darimi). One extra JSONL line (`IK 2753`, `seq=4097`) adds only the `by_depth` note while keeping identical `chains`, bindings, score (`0.550`), and A2 label (benign). Against `skipped_136`: `107` units change (`102 - 1 + 6`).
+3. **Goldens (aggregates only for acceptance, terminal pairs, A2) — ALL PASS:**
+   - `golden_item6_dev.jsonl`: `95/100` (`24/24/24/23`), `0` diffs vs `v10`/`fdd6e80`.
+   - `golden_item6_acceptance.jsonl` (agg.): **`96/100`** (`24/25/24/23`), `0` diffs vs `v10`/`fdd6e80`.
+   - `golden_terminal_pairs.jsonl` (agg.): **`44/50`**, `0` UID diffs vs `v10`/`fdd6e80`, `0` chain diffs vs `fdd6e80`.
+   - `golden_a2_labels.jsonl` (IH remapped, agg.): matched `83`, exact **`63/83`**, decided **`62/66`**, headline **`58/58`**, `0` flips vs `v10`/`fdd6e80`.
+4. **Canonical stack vs `b153g` and `MANIFEST.md`:**
+   - All `7/7` rebuilt canonical files in `data/canonical/` are byte-identical (full SHA-256) to `b153g`; `10/10` `*.err` logs are `0` B, `10/10` `*.log` finish clean, and all `16/16` staged scripts + `22/22` staged inputs match the repo byte-for-byte.
+   - `data/canonical/MANIFEST.md`: **`25/25`** hashes exact (`17/17` table + `8/8` inline, `0` mismatches).
+5. **Docs (`collaboration/decisions/137-joined-routes.md`, `README.md`, `docs/BENCHMARKS.md`):**
+   - Every table, count, score move, A2 flip (`14`: `6` up to `MARFU_MUSNAD`, `2` to `MAQTU`, `6` down to `UNRESOLVED`), cluster count (`6,797`, `5,798` fused, `+23/0` Item-6 pairs), Item D (`63,205`, `gate_bad 0`), Item G (`7,569`, median `0.108`, p90 `0.171`, `2` zero-width `Dar 779, 971`, exact 3 Darimi units at `0.3926`), planted joins (`seed 777` re-run: `457 / 87 / 56`), Six Books + Musnad bound repeat counts (`7/0/1/2/2/1/24`), and auditor counts (`audit_routes.py` `+13` skipped = `2` dropped routes + `11` deduplicated-name false alarms; `audit_ends.py` `3/40/75/44`) independently reproduced exact. *(Minor non-blocking wording nit: `137-joined-routes.md:76` says "(below)" where the label counts appear above in `## Scores`.)*
+
 STATUS: DONE
