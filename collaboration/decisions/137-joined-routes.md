@@ -73,7 +73,7 @@ Ibn Khuzayma 342 is back at 0.620 (0.089 in decision 136). The one large fall is
 ## Regressions and limits
 
 - **Second routes left out.** Where the book itself never shows the second route's teacher, it is dropped: Ibn Hibban 307, 1018, 2777, 2929, 4317, 4338, 4924, 5075; Ibn Khuzayma 223, 1467, 1561, 1765. The first route is right in all of them. Before,
-  the units held a false chain. Eight labels change with them (below).
+  the units held a false chain. Eight labels change with them (see Scores).
 - **Still joined.** Darimi 1034 («عن عطاء، وحماد، عن إبراهيم، وسعيد بن جبير») and 3050 («عن الحسن، ومحمد بن سالم، عن الشعبي»): too little in the book to show the break. Darimi 1117 («مغيرة، عن إبراهيم، ويونس، عن الحسن، وعبد الملك، عن عطاء», three routes) is split once and should be split twice. The first two were found by a search for silent joins, in which no man comes twice; there may be a few more.
 - **Ibn Hibban 2620** (four routes, «كلهم عن ابن عمر»): only the fourth is right; the first three still read al-Zuhri > Salim > Tawus and lose Ibn ʿUmar. **Ibn Khuzayma 136:** the routes with Husayn are joined to Mansur, and Abu Waʾil and Hudhayfa are missing from all six;
   the chain broke there before this round too. 678, 713 and 1714 of the same book also read their convergence wrongly.
