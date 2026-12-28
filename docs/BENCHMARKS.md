@@ -296,3 +296,16 @@ This stack replaced the e17 stack above; that stack is in `data/artifacts/canoni
 - Item D v8: 5,092 core narrators, `gate_bad` 0. Item G v8: 7,557 rows, 0 NaN or inverted, 3 zero-width; median width 0.110, p90 0.172.
 - Musnad section clamp, all 501 read by Antigravity: 494 name the right man.
 - Known faults carried: 104 units have one usable chain and score above it, because the chain names a man twice (older than this stack); 39 scores the first build of decision 131 had right are not given; Muslim's and the Item-6 books' page order is not repaired.
+
+## Canonical stack of 2026-12-28: Ibn Hibban in page order (decision 132; reviews 142, 143)
+
+Seven files changed; the ones they replaced are in `data/artifacts/canonical_pre143/`. The binder, the narrator table, the graph, the Six Books and the Musnad are those of the stack above, and so are their figures.
+
+- Scored corpora (62,671 units, was 62,637): Item-6 v9, Ibn Hibban 6,450 / 0.127 (was 6,416 / 0.133; +76 / -42, 549 scores change, 531 of them down). Muwatta, Darimi and Ibn Khuzayma unchanged.
+- Of the changed scores, 58 were above 0.5, and 2 are now: their chains had been cut after a name or two.
+- Tirmidhi blind, Daraqutni, 'Ilal Mode A and B, binder golden: unchanged, none reads Ibn Hibban.
+- A2 labels (`a2_labels_v7.jsonl`, 73,138 chained units): MARFU_MUSNAD 49,480, MARFU_HUKMAN 678, MARFU_MURSAL 411, MAWQUF 1,541, MAQTU 1,039, UNRESOLVED 19,989. Acceptance set (run by Antigravity in review 142): exact 59/83, decided 57/58 (was 55/56).
+- Item-6 acceptance set, Ibn Hibban (run by Antigravity in review 142): chains 22/25 (was 23/25). The one difference is a chain the golden recorded from the cut text, now 8 links instead of 7.
+- Clusters `stem14`: 5,902 clusters (was 5,809); 4,961 fused; mean gain +0.099; 3 negative gains. Muttafaq 239, fused median 0.494.
+- Item D v9: `gate_bad` 0. Item G v9: 7,557 rows, 0 NaN or inverted, 1 zero-width; median width 0.109, p90 0.172.
+- Known faults carried: those of the stack above except this book's page order; 6146 and 6847 stay cut; Muslim's records without a number of their own are glued to the unit before them.

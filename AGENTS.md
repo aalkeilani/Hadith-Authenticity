@@ -59,7 +59,7 @@ Hand-off protocol:
   names (`fit_pass1_ent2` … `ent21`, `fusion_v49e3` … `e18`) are the history of
   one stage. The **highest/adopted version is the live one**. Notably,
   `engine/fusion_v49e18.py` is the adopted binder: it built the canonical
-  stack (decisions 126–131). `engine/working/` is
+  stack (decisions 126–132). `engine/working/` is
   the unabridged prototype script set kept for provenance.
 - Scripts reference each other and their artifacts **by exact filename**. Do not
   rename files.
