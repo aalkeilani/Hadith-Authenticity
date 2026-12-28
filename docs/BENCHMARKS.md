@@ -332,4 +332,4 @@ Eight files changed; the ones they replaced are in `data/artifacts/canonical_pre
 - Clusters `stem16`: 6,269 (was 6,094); 5,300 fused; mean gain +0.101; 5 negative gains (was 5). Muttafaq 368 fused, median 0.506 (was 342, 0.510). Of the pairs of a Bukhari and a Muslim unit 52 are gained and 12 lost.
 - Item D v11: `gate_bad` 0. Item G v11: 7,569 rows, 0 inverted, 1 zero-width; median width 0.107, p90 0.170.
 - Chain auditor (`round-150/audit_chains.py`), Six Books and Musnad: ends lost 3,081 to 539, men skipped 2,641 to 1,184 (most of what is left is a second route).
-- Known faults: about 300 chains still end before their last man; 58 labels leave MARFU_MUSNAD; two units have no chain any more.
+- Known faults: about 300 chains still end before their last man; 58 labels leave MARFU_MUSNAD; four units have no chain any more.
