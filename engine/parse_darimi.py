@@ -18,6 +18,8 @@ Round 13: KIN_BLOCK_NAMED=False as installed; additive an_subject side field (th
 Round 13b proposal: TERMINAL_GUARD (default False = round-13 output byte-for-byte);
 set True to drop non-name chain terminals (see item6_round13b_report.md).
 
+Decision 134: heading lines after a hadith are left out of its body (chains, seq, num and section unchanged).
+
 Contract: parse(text) -> list[dict] with keys book, seq, num, section, body, chains,
 balagha, an_subject (+ optional notes).  stdlib only, deterministic, no network.  Name strings
 are harakat-stripped, as in golden_item6_dev.jsonl.
@@ -1603,13 +1605,27 @@ def unit_chains(u, info=None):
     return chains, False, notes
 
 
+# decision 134: a heading of its own line («باب …», «بَابٌ: …», «جماع أبواب …», «٢ - كتاب …») printed after a hadith is no
+# part of its text, whatever its length; a line that also holds a numbered hadith stays
+HEADING_RE = re.compile(r'^\[?(?:[٠-٩0-9]+\s*[-–]\s*)?\(?(?:و?من\s+)?(?:هذا\s+)?(?:باب|كتاب|جماع|أبواب|ابواب|فصل)(?=[\s:]|$)')
+NUMBERED_RE = re.compile(r'[٠-٩0-9]+\s*-\s')
+
+
+def strip_headings(body):
+    """The body without the heading lines after its first line; a body without one is returned unchanged."""
+    lines = body.split('\n')
+    keep = [ln for i, ln in enumerate(lines)
+            if not i or not HEADING_RE.match(strip_h(ln).strip()) or NUMBERED_RE.search(strip_h(ln).strip(), 5)]
+    return body if len(keep) == len(lines) else '\n'.join(keep).rstrip()
+
+
 def parse(text):
     res = []
     for u in split_units(text):
         info = {}
         chains, bal, notes = unit_chains(u, info)
         d = {'book': BOOK, 'seq': u['seq'], 'num': u['num'], 'section': u['section'],
-             'body': body_of(u), 'chains': chains, 'balagha': bal,
+             'body': strip_headings(body_of(u)), 'chains': chains, 'balagha': bal,
              'an_subject': info.get('an_subject') if chains else None}
         if notes:
             d['notes'] = '; '.join(notes)
