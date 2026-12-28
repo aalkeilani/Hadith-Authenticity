@@ -54,7 +54,7 @@ for js in (list(GROUPS), ['musnad_fusion15'], ['a2_run9', 'cluster_stem16', 'ite
     if js[0] == 'musnad_fusion15' and '0' in (os.environ.get('E20_WAVE2'), os.environ.get('E20_BYFORM')): sys.exit('scores without all the rules built')
 print(f'built in {time.time() - T0:.0f}s')
 h = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()[:16].upper()
-for n in ('six_books_fused_v70.json', 'a2_labels_v9.jsonl', 'eleven_books_clusters_stem16.json', 'item7_cluster_units_v11.jsonl', 'eleven_books_clusters_fused_stem16.json',
+for n in ('six_books_fused_v70.json', 'musnad_ahmad_scored_v12.json', 'a2_labels_v9.jsonl', 'eleven_books_clusters_stem16.json', 'item7_cluster_units_v11.jsonl', 'eleven_books_clusters_fused_stem16.json',
           'tahdhib_core_columns_v11.jsonl', 'report_layer_intervals_v11.jsonl'):
     p = next((x for x in (f'{R}/{C}{n}',) if os.path.exists(x)), None)
     print(n, h(f'{W}/{n}'), 'canonical bytes equal' if p and h(p) == h(f'{W}/{n}') else 'differs from canonical' if p else 'not in the repository yet')
