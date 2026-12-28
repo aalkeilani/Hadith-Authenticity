@@ -1,6 +1,6 @@
 # 131 — Page order of the source texts, and the sections of the Musnad
 
-**Status:** revised after review 139 (REVISE, three defects, all fixed); review 140 pending. Nothing in `data/canonical/` or `data/units/` has changed.
+**Status:** accepted. Review 139 asked for three fixes, review 140 rules PROMOTE.
 **Continues:** decision 130. The director's question about Bukhārī 323, which stops in mid-sentence, found the defect.
 **Baseline:** binder e18 (decision 130) on graph g6. The binder, graph, posteriors and constants are the same in both builds.
 
@@ -48,7 +48,7 @@ Cross-check: another session repaired the page order separately (`docs/proposals
 
 Units are paired by sequence. In Abū Dāwūd 38 moved units cannot be paired, so they count as lost and gained; one more is only in the
 old text and three only in the new. Muslim and the four Item-6 books do not change. Of the 1,466 Musnad changes, 922 come from the text
-and 544 from the sections and the clamp (+380 / −86 scores). Clamped units: 165 → 501.
+and 544 from the sections and the clamp (+380 / −86 scores). Clamped chains: 501, in 474 units (before: 165).
 
 - With the new resolver, 19,644 hadiths stand under a section that names a known Companion (345 sections). With the old headings the same
   resolver gives 4,733 (14 sections).
@@ -73,14 +73,20 @@ on a chain cut at the page break, or on a clamp that skipped a narrator.
 | 27 preface pages stay in Bukhārī and make two false units; the front cut drops the opening of the Tafsīr | the cut is for volume 1 only and skips the examples «مثل: • [n]» | units 6,986 → 6,984, volume 6 page 5 is back |
 | 15 clamps put a man after himself | refused | 0 |
 | 72 clamps go to a pointer row, a list fragment or a namesake; «عبد الله» sections lose the word «الله» | the rule for who the section names | the listed sections resolve to the right man or to nobody, except row 969 |
-| four headings missed, kin clamps with «عبيد» and «أم» refused | read | three of the four headings open a section; «بشر الخثعمي» does not |
+| four headings missed, kin clamps with «عبيد» and «أم» refused | read | all four headings are read; «بشر الخثعمي» gets no hadith, because hadith 18957 is printed «* 18957 -» and stays inside 18956 |
 
 ## Costs and limits
 
 - A few refused clamps had the right Companion with a narrator missing before him (Musnad 647, 713). They now have no score.
 - Row 969 mixes two men: its heading is al-Ḥārith b. Ziyād the Syrian, its Taqrīb record the Companion al-Sāʿidī. The section
   «الحارث بن زياد» resolves to it (one clamp, Musnad 17937). The table needs the repair.
-- 51 of 502 clamps are in sections where the binder never finds the man itself. I tried to refuse them all: 49 are right, so I did not.
+- 51 of 501 clamps are in sections where the binder never finds the man itself. I tried to refuse them all: 49 are right, so I did not.
+- Review 140 read all 501 clamps: 494 right. Wrong besides row 969: three bare «عمه» (21882, 21883, 23751), two names split at «و» inside
+  a gloss (13708, 21885), one client of the Mahrīs taken for Abū Saʿīd al-Khudrī (11554).
+- It read all 345 sections: 340 right. Four wrong or broken rows cause no clamp: «أبي طريف» 9806, «أم حكيم» 8508, «أم العلاء الأنصارية» 8534,
+  «أوس بن أوس» 585. One real Companion, 5422, is out by the generation rule; he heads no section.
+- The stricter rules cost 39 scores that the first build had right: 18 Companions without a flag (Yaʿlā b. Umayya, Ḥudhayfa, …), 15 nisbas that
+  the shortened header lacks, 5 ties between double rows, 1 in the kin rule. No wrong name replaces them.
 - Large sections still name nobody because the heading is worded unlike the table: ʿĀʾisha (2,379 hadiths), Jābir b. Samura, Ḥudhayfa,
   Saʿd, Abū Umāma. They get no clamp.
 - Older than this decision: 104 units in the eleven books have one usable chain and still score above it, because that chain names a
