@@ -6,7 +6,8 @@ that crosses a page break runs into a foreign page: Bukhari 323 stops in mid-sen
 Rule, by the page marks alone («########## الجزء N ##########», «--- [صفحة N] ---»):
   1. gather each volume's pages wherever they are printed; back-to-back repeats of one mark are one page;
   2. leave out the volume labelled as the introduction («مقدمة»), and each volume's copyright page with the pages before it;
-  3. Bukhari only: leave out the pages before the volume's first hadith bullet «• [n]» («مثل: • [n]» is an example);
+  3. Bukhari volume 1 only: leave out the preface, the pages before the first hadith bullet «• [n]» («مثل: • [n]» is an
+     example in the preface). The later volumes have no preface: volume 6 opens with a heading and a report;
      Musnad only: leave out pages without a letter (rows of dots), and the pages before the volume's first hadith (title,
      manuscripts, preface) unless a short page there opens a section («مسند X»). The title «مسند الإمام أحمد» was read as
      a section;
@@ -32,7 +33,7 @@ AHMAD_UNIT = re.compile(r'(?m)(?:^|•)\s*[٠-٩\d]{1,5}\s*-\s+(?=(?:قال|حد
                         r'|وأخبرنا|قرأت|سمعت|أملى|كتب))')
 AHMAD_SECTION = re.compile(r'(?m)^\s*مسند\s+(?!الإ?مام)')
 LETTER = re.compile('[ء-ي]')
-BULLET = re.compile(r'(?<!مثل:)(?<!مثل: )•\s*\[')
+BULLET = re.compile(r'(مثل:\s*)?•\s*\[')     # an example in the preface has group 1
 
 
 def split_pages(txt):
@@ -78,8 +79,8 @@ def order(txt, book):
         if any(UNIT.search(HARAKAT.sub('', t)) for _, t in pg[:cut]):
             raise SystemExit(f'{book} volume {v}: a title page holds a hadith')
         st['title'] += cut
-        if book == 'bukhari':
-            first = next((i for i, (_, t) in enumerate(pg) if BULLET.search(t)), cut)
+        if book == 'bukhari' and v == '1':
+            first = next((i for i, (_, t) in enumerate(pg) if any(not m[1] for m in BULLET.finditer(t))), cut)
             st['front'] += max(0, first - cut)
             cut = max(cut, first)
         if book == 'ahmad':
