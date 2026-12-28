@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A15 chains run the right way in Arabic (2026-12-28), `automation/demos/2026-12-28-0534-A15.md`. Each automated run adds a note under
+**Latest demo:** A16 the «Links» table reads one way (2026-12-28), `automation/demos/2026-12-28-0834-A16.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,8 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A16 (2026-12-28):** in English the heading of the «Links» table now reads «teacher ← student», with the student on the right, as in the rows below it. Before, heading and rows ran opposite ways.
+  Open «Links» under the chain at `#/hadith/abudawud/@10`. Scores are unchanged. The hosted copy does not have this yet.
 - **A15 (2026-12-28):** in Arabic the isnad now runs from right to left, as its arrows do, with the collector's shaykh on the right. Before, the cards ran the other way.
   Press «العربية» and open `#/hadith/ahmad/@15375`. Scores are unchanged. The hosted copy does not have this yet.
 - **A14 (2026-12-27):** a hadith page now says when the stored chain stops before the isnad does, and shows behind the last card the names the text goes on with, often the

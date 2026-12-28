@@ -602,7 +602,8 @@ function corroHtml(c, p, link) {
     <div><h4>Rebuilt group (proposal)</h4>${p ? proposedHtml(p, link) : none("The rebuilt list has no group for this hadith.")}</div></div>`;
 }
 // end R10
-// A1: per-hop link panel (student ← teacher), Layer-3 parameters + graph provenance
+// A1: per-hop link panel, Layer-3 parameters + graph provenance. A16: the rows are right-to-left (student on
+// the right, arrow to his teacher), so the English heading names the teacher first.
 function hopTable(chain) {
   if (!D.l3 || chain.length < 2) return "";
   const hops = hopsOf(chain);
@@ -620,7 +621,7 @@ function hopTable(chain) {
       <td>${noEdge ? '<span class="badge warn" title="No teacher–student edge in the graph: the engine falls back to an era-gate estimate of the link">no graph edge</span>' : esc(h.graph_prov.join(", "))}</td></tr>`;
   }).join("");
   return `<details class="hops"><summary>Links: ${hops.length} hop(s)${missing ? `, <b>${missing} without a graph edge</b>` : ", all with a graph edge"}</summary>
-    <table><tr><th>student ← teacher</th><th title="probability the student really heard this teacher">P_link</th><th title="hop fidelity">fidelity</th><th>honesty</th><th>graph edge provenance</th></tr>${rows}</table>
+    <table><tr><th class="pair">teacher ← student</th><th title="probability the student really heard this teacher">P_link</th><th title="hop fidelity">fidelity</th><th>honesty</th><th>graph edge provenance</th></tr>${rows}</table>
     <p class="muted">P_link, fidelity and honesty are the engine's Layer-3 edge parameters (ent20h). Where there is no Layer-3 edge, the engine scores the hop from an era gate and tadlis tier instead.
     ${costly >= 0 ? `The costliest hop is the one whose own factor (P_link × fidelity × honesty) is lowest${withVal < hops.length ? `; ${hops.length - withVal} hop(s) without Layer-3 values are not compared` : ""}.` : "No hop here has Layer-3 values, so no costliest hop is marked."}</p></details>`;
 }
@@ -935,7 +936,7 @@ const AR_UI = {
   "unbound link — name not resolved to a narrator": "حلقة غير مربوطة: لم يُعرَّف الاسم براوٍ", "unbound link: name not resolved to a narrator": "حلقة غير مربوطة: لم يُعرَّف الاسم براوٍ",
   "No chain bound.": "لا سند مربوط.", "Two readings of this isnad.": "قراءتان لهذا الإسناد.", "chain check": "فحص السند", "unresolved": "غير محلول",
   "Every name the text gives is in the canonical chain.": "كل اسم في النص موجود في السند المعتمد.",
-  "student ← teacher": "التلميذ ← الشيخ", "fidelity": "الأمانة", "graph edge provenance": "مصدر رابطة الشبكة", "no graph edge": "لا رابطة في الشبكة",
+  "teacher ← student": "التلميذ ← الشيخ", "fidelity": "الأمانة", "graph edge provenance": "مصدر رابطة الشبكة", "no graph edge": "لا رابطة في الشبكة",
   "Name": "الاسم", "Died (AH)": "الوفاة (هـ)", "Units in chains": "وحدات في الأسانيد", "In chains": "في الأسانيد",
   "Memory (ḍabṭ) posterior": "تقدير الضبط", "Honesty (ʿadāla) posterior": "تقدير العدالة", "Critic observations": "أقوال النقاد المرصودة",
   "Weakest link in": "أضعف حلقة في", "units": "وحدة", "Death (AH)": "الوفاة (هـ)", "Ibn Ḥajar's Taqrīb grade": "مرتبة ابن حجر في التقريب",
