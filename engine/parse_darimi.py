@@ -27,8 +27,11 @@ Contract: parse(text) -> list[dict] with keys book, seq, num, section, body, cha
 balagha, an_subject (+ optional notes).  stdlib only, deterministic, no network.  Name strings
 are harakat-stripped, as in golden_item6_dev.jsonl.
 The part between «# --- segmentation» and «# Book-specific layer» is the same text in the four Item-6 parsers.
+Decision 137: the text is read three times (read_twice): the first readings show who stands behind whom in this book, the last one uses it to
+split two routes that are printed as one line («عن الأعرج، عن أبي هريرة، وابن عجلان، عن أبيه، عن أبي هريرة»). See split_routes, complete, unfold.
 """
 import re
+from collections import Counter
 
 
 HARAKAT_RE = re.compile('[\u064B-\u0652\u0670\u0640]')
@@ -246,7 +249,7 @@ def tokenize(s):
 FRAMES_ALL = {'حدثنا', 'حدثني', 'حدثناه', 'حدثنيه', 'اخبرنا', 'اخبرني', 'اخبرناه',
               'انبانا', 'انباني', 'نبانا', 'سمعت', 'سمعنا', 'عن', 'ثنا', 'ثناه',
               'حدثانا', 'اخبرانا', 'اخبرا', 'قراتعلي', 'قرئعلي', 'كتبالي', 'سمعهمن', 'حفظتهمن',
-              'حدثتني', 'اخبرتني', 'حدثتنا', 'اخبرتنا'}
+              'حدثتني', 'اخبرتني', 'حدثتنا', 'اخبرتنا', 'ثن'}
 FRAMES_ABBR = {'نا', 'انا', 'ناه'}
 PUNCT = set('،,:؛;.')
 STOPWORDS = {'قال', 'قالت', 'قالا', 'قالتا', 'كانا', 'كانتا', 'قالوا', 'يقول', 'تقول', 'يقولان', 'يقولون',
@@ -264,7 +267,7 @@ STOPWORDS = {'قال', 'قالت', 'قالا', 'قالتا', 'كانا', 'كان
              'فذكرت', 'ونحن', 'نحن', 'فحدثت', 'حدثت', 'منذ', 'كتابه', 'كتابي', 'الذي', 'التي', 'يقال', 'لامها', 'لامه', 'لابيه',
              'اخبراهم', 'حدثاهم', 'اخبرتاه', 'حدثتاه'}
 STOPWORDS = {akey(w) for w in STOPWORDS} - {'علي'}
-STOPWORDS |= {'اخبرته', 'حدثته', 'اخبرتها', 'حدثتها', 'اخبرتهم', 'حدثتهم', 'اخبراه', 'حدثاه',
+STOPWORDS |= {'ولقبه', 'وكنيته', 'اخبرته', 'حدثته', 'اخبرتها', 'حدثتها', 'اخبرتهم', 'حدثتهم', 'اخبراه', 'حدثاه',
               'اخبروه', 'حدثوه', 'يحدثونه', 'يحدثانه', 'يخبره', 'يخبرانه', 'يخبرونه', 'يحدثه',
               'حدثهما', 'اخبرهما', 'تحدث', 'تخبر', 'انباه', 'انباته', 'انباهم', 'سئلت', 'استفتيت', 'زعمت'}
 JOIN_WORDS = {'يعني', 'هو', 'وهو'}
@@ -446,7 +449,7 @@ def is_conj_token(t):
     k = akey(t)
     if len(k) < 3 or not k.startswith('و') or not is_word(t) or k in SKIP_WORDS:
         return False
-    if k in WAW_NAMES or k in STOPWORDS:
+    if k in WAW_NAMES or k in STOPWORDS or k == 'وقراه':
         return False
     if k[1:] in STOPWORDS or k[1:] in FRAMES_ALL or k[1:] in FRAMES_ABBR:
         return False
@@ -589,7 +592,7 @@ def read_descriptor(tokens, j, cfg):
     gloss = akey(d[0]) in ('وهو', 'هو') and (len(d) < 2 or d[1] not in ('ابن', 'بن'))
     if nk in ('قال', 'قالت') and frame_of(tok(tokens, skip_p(tokens, k2 + 1)), cfg) == 'F':
         return ([] if gloss else d), k          # "، مولى ثقيف، قال: حدثنا"
-    if frame_of(tok(tokens, k2), cfg) == 'F' or nk in NONFRAME_TELL or \
+    if frame_of(tok(tokens, k2), cfg) == 'F' or nk in NONFRAME_TELL or nk in CONV_WORDS or \
             (nk == 'انه' and akey(tok(tokens, k2 + 1)) in NONFRAME_TELL) or \
             (gloss and nk in ('قال', 'قالت')):
         if gloss:
@@ -599,9 +602,16 @@ def read_descriptor(tokens, j, cfg):
 
 
 def conj_valid(tokens, j, cfg, depth=0):
+    d, jd = read_descriptor(tokens, j, cfg)
+    if d and akey(tok(tokens, skip_p(tokens, jd))) in CONV_WORDS:       # «ومحمد بن الوليد، مولى آل الزبير، كلاهما»
+        return True
     j = skip_p(tokens, j)
     t = tok(tokens, j)
     k = akey(t)
+    if k.startswith('ب') and akey(tok(tokens, skip_p(tokens, j + 1))) in DUAL_SAID:      # «والحسين بن إدريس بهراة، قالا»
+        return True
+    if k == 'قال' and akey(tok(tokens, skip_p(tokens, j + 1))) in GLOSS_FRAMES - {'عن'}:      # «وسعيد بن عبد الرحمن قال: ثنا»
+        return True
     if frame_of(t, cfg) == 'F' or k in DUAL_SAID or k in CONV_WORDS or t == 'ح' \
             or k in ('يقولان', 'يقولون'):
         return True
@@ -981,6 +991,8 @@ def said_by(tokens, j, cfg, cur, routes):
     if not w or not is_named(w) or trim_terminal(' '.join(w)) != ' '.join(w):
         return None
     nm = finish_name(w, 'tell')
+    if ' '.join(akey(nm).split()[:2]) in AUTHOR_KUNYA:       # «قال: أبو محمد هو أبو سعد الصاغاني»: the author's remark
+        return None
     if len(nm) < 2 or akey(w[0]) in {'بلغني', 'بلغنا', 'سالته', 'سالتها', 'سالناه', 'حفظناه', 'حفظته', 'سمعته', 'سمعناه'}:
         return None                        # «قال: بلغني عن», «قال: سألته عن المرأة»: a verb, no man
     q = skip_p(tokens, j2)
@@ -1160,7 +1172,7 @@ PROPHET_KUNYA = {'ابو القاسم', 'خليلي ابو القاسم', 'خل�
 SCAN_BAD_PREV = {'ما', 'حين', 'لولا', 'اما', 'بني', 'تعال', 'لا', 'لم', 'لن', 'اذا', 'كما', 'مما',
                  'حتي', 'لما', 'كيف', 'هل', 'متي', 'ان', 'فلما', 'وما', 'فما', 'الا', 'لو', 'ولو'}
 HEARD_THINGS = {'الاقامة', 'الموذن', 'المؤذن', 'النداء', 'الاذان', 'صوت', 'بخسف', 'ابنا', 'ذلك', 'هذا'}
-SCAN_NOT_NAMES = {'منك', 'منه', 'منها', 'منهم', 'فيمن', 'النداء', 'الاذان', 'الاقامة', 'اعجب', 'قريب',
+SCAN_NOT_NAMES = {'رجل', 'رجلا', 'منك', 'منه', 'منها', 'منهم', 'فيمن', 'النداء', 'الاذان', 'الاقامة', 'اعجب', 'قريب',
                   'هل', 'من', 'ما', 'انت', 'انا', 'هو', 'هي', 'نحن', 'انتم', 'صوت', 'كلام', 'قول', 'بكذا',
                   'به', 'بها', 'بمثله', 'بنحوه', 'بشيء', 'فلان', 'فلانا', 'خليلي', 'حبيبي', 'صاحبكم'}
 
@@ -1268,6 +1280,7 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
     first = True
     prev_key = ''
     used_attr = False
+    again = False
     last_end = i
     scans = 0
     tell_frame = False
@@ -1299,7 +1312,9 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                     break
                 if f == 'FF' and cur and prev_key != 'قراتعلي':
                     break
-                if f == 'WF' and cur and not cont and akey(t) != 'وعن':
+                if (f == 'WF' and cur and akey(t) != 'وعن' and (not cont or new_teacher(tokens, i, cfg))
+                        or f == 'F' and len(cur) > 1 and (akey(t) in ('ناه', 'ثناه', 'حدثناه', 'اخبرناه')
+                                                            or akey(t) in ('حدثنا', 'ثنا', 'نا', 'اخبرنا') and new_teacher(tokens, i, cfg, sure=True))):
                     routes.append((cur, conv))
                     cur, conv = [], None
                 ctx = frame_ctx(t)
@@ -1308,7 +1323,10 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
             if not resume:
                 first = False
                 cont = False
-                level, i = read_level(tokens, i, cfg, ctx)
+                level, i = read_level(tokens, skip_p(tokens, i) if tok(tokens, i) == ':' else i, cfg, ctx)      # «حدثنا: يعقوب»
+                if level and cur and prev_key in ('سمعت', 'سمعنا') and akey(level[0]) == 'رجل' and \
+                        akey(tok(tokens, skip_p(tokens, i))) == 'يقرا':       # «سمعت رجلا يقرأ آية»: heard in the story
+                    break
                 if not level:
                     j = i
                     lac = False
@@ -1340,7 +1358,14 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                 if any(is_prophet(nm.split(), 0) for nm in level) or (
                         tok(tokens, i) == 'ﷺ' and any(akey(nm) in PROPHET_KUNYA for nm in level)):
                     break
-                cur.append(level)
+                if again and cur and len(level) == 1 and any(same_name(level[0], x) or any(      # «قال وكيع: عن الزرقي»
+                        akey(level[0]) in akey(y).split()[2:] and akey(y).split()[:3] == akey(x).split()[:3]
+                        for r_ in routes for l_ in r_[0] for y in l_) for x in cur[-1]):
+                    if len(cur[-1]) == 1 and len(level[0]) > len(cur[-1][0]):       # «قال بشر: ثنا عمرو، وقال الآخران: عن عمرو بن دينار»
+                        cur[-1] = level
+                else:
+                    cur.append(level)
+                again = False
                 last_end = i
                 speech_stop = False
                 if level[0] in cfg.root_names:
@@ -1439,10 +1464,14 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                     cont = True
                     continue
                 break
+            if k == 'قال' and past_author(tokens, j, cfg) != j:
+                i = past_author(tokens, j, cfg)
+                cont = True
+                continue
             if k in ('قال', 'وقال'):
                 jv = skip_variant(tokens, j, cfg, cur)
                 if jv is not None:
-                    used_attr = True
+                    used_attr = again = True
                     i = jv
                     j = skip_p(tokens, i)
                     if frame_of(tok(tokens, j), cfg) or tok(tokens, j) == 'ح':
@@ -1454,7 +1483,7 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                     break
                 ja = attribution(tokens, j, cfg, cur)
                 if ja is not None and (frame_of(tok(tokens, skip_p(tokens, ja)), cfg) or said_by(tokens, j, cfg, cur, routes) is None):
-                    used_attr = True
+                    used_attr = again = True
                     i = ja
                     cont = True
                     continue
@@ -1771,6 +1800,183 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
     return chains, notes
 
 
+# decision 137: what the book itself shows in its units of one plain chain, counted by a first reading (read_twice)
+NEXT, LASTS, INNER, FIRST = Counter(), Counter(), Counter(), Counter()
+KIN_NAMES = {'ابيه', 'جده', 'عمه', 'امه', 'ابي', 'اخيه', 'جدته', 'خاله', 'رجل'}
+
+
+def new_teacher(tokens, i, cfg, sure=False):
+    """«أن مالكا حدثه، وحدثنا أبو موسى»: a route of the author begins at tokens[i]; «قال: وأخبرني عبد الله بن دينار» goes on.
+    sure: no «و» stands before it («أخبرنا عباد، ثنا يوسف بن موسى»), so only a man known as the author's teacher counts,
+    and only before a word of convergence («جميعا عن عاصم»)."""
+    p = i - 1
+    while p > 0 and tokens[p] in SKIP_PUNCT:
+        p -= 1
+    w, _ = read_name(tokens, i + 1, cfg)
+    nm = finish_name(w, 'tell') if w else ''
+    if sure:
+        return any(akey(x) in CONV_WORDS for x in tokens[i:i + 25]) and FIRST[akey(nm)] >= 5 and FIRST[akey(nm)] > 4 * (INNER[akey(nm)] - FIRST[akey(nm)])
+    if akey(tok(tokens, p)) in NONFRAME_TELL:      # but «أن ابن وهب أخبرهم، وأخبرني أنس بن عياض» goes on
+        return 2 * FIRST[akey(nm)] >= INNER[akey(nm)]
+    return opens_chains(nm)
+
+
+def past_author(tokens, j, cfg):
+    """«محمد بن أبي زكريا، قال: أبو محمد هو أبو سعد الصاغاني، عن سفيان»: the author says who the man is; the index behind it, or j."""
+    j2 = skip_p(tokens, j + 1)
+    if akey(tok(tokens, j2)) + ' ' + akey(tok(tokens, j2 + 1)) in AUTHOR_KUNYA and akey(tok(tokens, j2 + 2)) == 'هو':
+        w, j3 = read_name(tokens, j2 + 3, cfg)
+        if w and frame_of(tok(tokens, skip_p(tokens, j3)), cfg) == 'F':
+            return skip_p(tokens, j3)
+    return j
+
+
+def read_twice(read):
+    """read() gives the units. First reading: who stands behind whom, at the end, at the head, in the units of one chain. Second:
+    who stands behind whom in all units, now that the plain cases are split. Third: the result."""
+    for c in (NEXT, LASTS, INNER, FIRST):
+        c.clear()
+    for u in read():
+        if len(u['chains']) == 1 and len(u['chains'][0]) > 2:
+            c = [akey(x) for x in u['chains'][0]]
+            FIRST[c[0]] += 1
+            LASTS[c[-1]] += 1
+            INNER.update(c[:-1])
+            NEXT.update(zip(c, c[1:]))
+    pairs = Counter()
+    for u in read():
+        if 'joined to the shared suffix by depth' not in u.get('notes', ''):
+            pairs.update({(akey(x), akey(y)) for c in u['chains'] for x, y in zip(c, c[1:])})
+    NEXT.clear()
+    NEXT.update(pairs)
+    units = read()
+    for c in (NEXT, LASTS, INNER, FIRST):
+        c.clear()
+    return units
+
+
+def same_name(a, b):
+    """The same man in a longer or shorter form, also «عمرو» for «عمرو بن دينار»."""
+    a, b = akey(a).split(), akey(b).split()
+    m = min(len(a), len(b))
+    return m > 0 and a[:m] == b[:m]
+
+
+def opens_chains(nm):
+    """A teacher of the author: he stands at the head more often than anywhere else."""
+    return FIRST[akey(nm)] >= 1 and 2 * FIRST[akey(nm)] > INNER[akey(nm)]
+
+
+def alike(a, b):
+    """«عبد العزيز بن عبد الله بن أبي سلمة» and «عبد العزيز بن أبي سلمة»"""
+    x, y = akey(a).split(), akey(b).split()
+    return same_name(a, b) or len(x) > 3 and len(y) > 3 and x[:2] == y[:2] and x[-2:] == y[-2:]
+
+
+def ends_chains(nm):
+    return LASTS[akey(nm)] >= 3 and LASTS[akey(nm)] > 4 * INNER[akey(nm)]
+
+
+def attested(a, b):
+    """How often b stands directly behind a in the book, a also in a longer or shorter form."""
+    if akey(a) in KIN_NAMES:
+        return 0
+    k = akey(a)
+    return sum(n for (x, y), n in NEXT.items() if y == akey(b) and (
+        x == k or name_match(x, k) and not (k.startswith('عبد ') and min(len(x.split()), len(k.split())) < 4)
+        or min(len(x.split()), len(k.split())) == 1 and same_name(x, k)))
+
+
+def split_routes(levels, near=frozenset()):
+    """«سفيان، عن أبي الزناد، عن الأعرج، عن أبي هريرة، وابن عجلان، عن أبيه، عن أبي هريرة»: «وابن عجلان» opens a second route and is no
+    companion of Abu Hurayra. Returns the complete routes; one route when there is nothing to split. The teacher of the second
+    route is the man named before («وهشام، عن ابن سيرين»), else the one before him in the unit's other routes (near), else
+    the one before him elsewhere in the book; when none of these tells, the second route is left out."""
+    for i in range(2, len(levels) - 1):
+        lv = levels[i]
+        for t in range(1, len(lv)):
+            a, b = lv[t - 1], lv[t]
+            rep = next((p for p in range(i - 1, 0, -1) if any(akey(b) == akey(x) for x in levels[p])), None)
+            again = None if akey(a) in KIN_NAMES else next(
+                (r for r in range(i + 1, len(levels)) if any(name_match(a, x) for x in levels[r])), None)
+            ends = (all(ends_chains(x) for x in lv[:t]) and not ends_chains(b)
+                    and any(NEXT[akey(x), akey(a)] for x in levels[i - 1]) and not any(attested(x, b) for x in levels[i - 1]))
+            if not ends and i > 1 and t == 1 and not any(attested(x, b) for x in levels[i - 1]):      # b belongs to an earlier man, and only b to the next
+                ends = (any(len(l) == 1 and attested(l[0], b) for l in levels[:i - 1])
+                        and any(attested(b, y) for y in levels[i + 1]) and not any(attested(a, y) for y in levels[i + 1]))
+            if rep is None and again is None and not ends:
+                continue
+            head = None
+            if rep is not None:
+                head = levels[:rep]
+            else:
+                p = next((p for p in reversed(range(i)) if any((akey(x), akey(b)) in near for x in levels[p])), None)
+                if p is None:              # a level of two men is no place to branch off
+                    n, p = max((max(attested(levels[p][0], y) for y in lv[t:]) if len(levels[p]) == 1 else 0, p) for p in range(i))
+                    p = p if n else None
+                if p is not None:
+                    head = levels[:p + 1]
+            first = levels[:i] + [lv[:t]]
+            if t == 1 and again is not None and len(levels[again]) == 1:      # «عن سعيد بن المسيب، ومنصور، عن الزهري، عن سعيد بن المسيب، عن أبي هريرة»
+                first += levels[again + 1:]
+            elif again is None and len(levels[-1]) == 1 and ends_chains(levels[-1][0]) and all(
+                    LASTS[akey(x)] <= INNER[akey(x)] and attested(x, levels[-1][0]) for x in lv[:t]):
+                first.append(levels[-1])        # «عن مسروق، وعن إبراهيم، عن الأسود، كلاهما، عن عائشة»: the last man belongs to both
+            return [first] + (split_routes(head + [lv[t:]] + levels[i + 1:], near) if head else [])
+    for i in range(3, len(levels) - 1):                    # «عن ابن أم مكتوم، ناه محمد بن الحسن»: a teacher of the author behind a Companion
+        if len(levels[i]) == 1 and opens_chains(levels[i][0]) and (
+                all(ends_chains(x) for x in levels[i - 1]) or not any(same_name(x, y) for x in levels[i - 1] for lv in levels[i + 1:] for y in lv)
+                and any(name_match(x, y) for l2 in levels[1:i - 1] for x in l2 for lv in levels[i + 1:] for y in lv)):
+            return [levels[:i]] + split_routes(levels[i:], near)
+    return [levels]
+
+
+def complete(levels, final, fconv):
+    """A partial route with the rest of the final one behind the man where they meet; and whether they met by depth only."""
+    last = set(levels[-1])
+    idx = None
+    for p, lv in enumerate(final):
+        if last & set(lv) and (not all(akey(x) in KIN_NAMES for x in last)          # «عن أبيه» is another man after another son
+                               or p and len(levels) > 1 and any(same_name(a, b) for a in levels[-2] for b in final[p - 1])):
+            idx = p
+    if idx is None:                  # decision 136: the same man in a longer or shorter form
+        idx = next((p for p in reversed(range(len(final))) if any(name_match(a, b) for a in last for b in final[p])), None)
+    if fconv is not None:
+        if idx is None and any(same_name(a, b) for a in last for b in final[fconv]):
+            return levels[:-1] + [max(levels[-1], final[fconv], key=lambda lv: max(map(len, lv)))
+                                  if len(levels[-1]) == len(final[fconv]) == 1 else levels[-1]] + final[fconv + 1:], False      # «حصين بن عبد الرحمن … كلهم عن حصين»
+        if idx is not None and idx >= fconv:               # «ثنا الأعمش، ح … جميعا عن الأعمش»
+            return levels + final[idx + 1:], False
+        for p in range(fconv, len(final) - 1):             # «عمرو بن دينار، عن جابر، ح … كلهم عن عمرو بن دينار، عن جابر بن عبد الله»
+            if len(levels) > 1 and set(levels[-2]) & set(final[p]) and any(alike(a, b) for a in last for b in final[p + 1]):
+                return levels[:-1] + final[p + 1:], False
+        return levels + final[fconv:], False
+    if idx is None or idx == 0:
+        for p in range(1, len(final) - 1):
+            if len(levels) > 1 and set(levels[-2]) & set(final[p]) and any(alike(a, b) for a in last for b in final[p + 1]):
+                return levels + final[p + 2:], False
+    if idx is not None:
+        return levels + final[idx + 1:], False
+    return levels + final[len(levels):], True
+
+
+def unfold(chain):
+    """«عن مسعر، حدثنا علي بن خشرم، أخبرنا ابن يونس، عن مسعر، عن المقدام»: a teacher of the author behind a man who comes again."""
+    # printed twice; «خالد، عن خالد» are two men, «الشعبي … سمعت الشعبي» is one
+    chain = [x for p, x in enumerate(chain) if not (p and x == chain[p - 1] and (len(x.split()) > 1 or x[:2] == 'ال' and x[-1] == 'ي'))]
+    for p in range(len(chain) - 5):
+        q = next((q for q in range(p + 3, len(chain) - 2) if chain[p:p + 3] == chain[q:q + 3]), None)
+        if q is not None:            # three men in a row come again: the printer's repetition
+            chain = chain[:q] if q + 3 == len(chain) else chain[:p] + chain[q:]
+            break
+    for a in range(1, len(chain) - 3):
+        if opens_chains(chain[a + 1]) and akey(chain[a]) not in KIN_NAMES:
+            c = next((c for c in range(a + 2, len(chain)) if same_name(chain[c], chain[a])), None)
+            if c is not None:
+                return [chain[:a + 1] + chain[c + 1:], chain[a + 1:]]
+    return [chain]
+
+
 def expand(routes):
     """routes: list of (levels, conv). Partial routes (closed by ح or و+frame) are
     completed with the final route's suffix below the join; same-level alternatives
@@ -1778,35 +1984,33 @@ def expand(routes):
     if not routes:
         return [], False
     final, fconv = routes[-1]
+    near = {(akey(x), akey(y)) for lv, _ in routes[:-1] for p, q in zip(lv, lv[1:]) for x in p for y in q}
+    parts = split_routes(final, near)
+    if fconv is not None and fconv >= len(parts[0]):
+        fconv = None
     full = []
     by_depth = False
     for levels, conv in routes[:-1]:
-        if fconv is not None:
-            suffix = final[fconv:]
-        else:
-            last = set(levels[-1])
-            idx = None
-            for p, lv in enumerate(final):
-                if last & set(lv):
-                    idx = p
-            if idx is None:              # decision 136: the same man in a longer or shorter form
-                idx = next((p for p in reversed(range(len(final))) if any(name_match(a, b) for a in last for b in final[p])), None)
-            if idx is not None:
-                suffix = final[idx + 1:]
-            else:
-                suffix = final[len(levels):]
-                by_depth = True
-        full.append(levels + suffix)
-    full.append(final)
+        own = split_routes(levels, near)
+        full += own[:-1]
+        done, depth = complete(own[-1], parts[0], fconv)
+        for q in parts[1:] if depth else ():
+            d2, dp2 = complete(own[-1], q, None)
+            if not dp2:
+                done, depth = d2, False
+                break
+        by_depth |= depth
+        full.append(done)
+    full += parts
     chains = []
     for levels in full:
         acc = [[]]
         for lv in levels:
             acc = [a + [nm] for a in acc for nm in lv]
         for a in acc:
-            a = [x for x in a if x]
-            if a and a not in chains:
-                chains.append(a)
+            for c in unfold([x for x in a if x]):
+                if c and c not in chains:
+                    chains.append(c)
     return chains, by_depth
 
 
@@ -1914,6 +2118,10 @@ def strip_headings(body):
 
 
 def parse(text):
+    return read_twice(lambda: read_units(text))
+
+
+def read_units(text):
     res = []
     for u in split_units(text):
         info = {}
