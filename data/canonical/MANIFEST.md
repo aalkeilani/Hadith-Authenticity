@@ -1,11 +1,10 @@
-# data/canonical — the frozen stack: binder e20 on graph g6, source texts in page order (decisions 126–137)
+# data/canonical — the frozen stack: binder e21 on graph g6, source texts in page order (decisions 126–138)
 
-Promotion of decision 137 (`collaboration/decisions/137-joined-routes.md`, with before/after counts), under review 153: the parsers of the Muwatta, Darimi, Ibn Khuzayma and Ibn Hibban split two
-routes that are printed as one. It changes seven files; the Six Books, the Musnad, the narrator table, graph g6, Pass-1, Pass-2 and Layer-3 are the files of the stack of decision 135.
-The seven files it replaced are archived, byte for byte, in `data/artifacts/canonical_pre153/`, with their manifest; older stacks are in `canonical_pre151/`, `canonical_pre150/`,
+Promotion of decision 138 (`collaboration/decisions/138-binder-e21.md`, with before/after counts), under review 154: the reader of the Six Books and the Musnad knows more second routes and more ways
+of introducing a man. It changes nine files (`item6_books_fused_v12.json` has the bytes of v11); the narrator table, graph g6, Pass-1, Pass-2 and Layer-3 are the files of the stack of decision 135.
+The nine files it replaced are archived, byte for byte, in `data/artifacts/canonical_pre154/`, with their manifest; older stacks are in `canonical_pre153/`, `canonical_pre151/`, `canonical_pre150/`,
 `canonical_pre146/`, `canonical_pre143/`, `canonical_pre141/` (e17, decision 129), `canonical_pre135/`, `canonical_pre132/` and `canonical_pre124/`.
-`collaboration/claude_inbox/round-153/build_137.py` rebuilds those seven files from this repository; `round-150/build_e20_135.py` the Six Books and the Musnad
-(at the commit of its own promotion, whose canonical files it reads).
+`collaboration/claude_inbox/round-154/build_138.py` rebuilds all nine from this repository.
 
 Scores are evidence-weighted estimates with intervals, not rulings.
 
@@ -21,15 +20,15 @@ Scores are evidence-weighted estimates with intervals, not rulings.
 | `pass2_delta_pair_rank10.jsonl` | Pass-2 pair deltas, rank10 | `engine/fit_pass2_rank9.py` on g6 | `727817B562CD8FFE` |
 | `pass2_bt_rank5.json` | Pass-2 Bradley-Terry comparatives; unchanged | pre-124 stack | `803494F5EFC3782F` |
 | `layer3_edges_ent23.jsonl` | Layer-3 P_link edges, ent23 | `engine/layer3_build_ent22.py` on g6 | `A66E45768209825B` |
-| `six_books_fused_v70.json` | Six Books scores; Muslim rows also carry `unit`, `n_own`, `attached` | `engine/fusion_v49e20.py` | `A020BB9DFA882754` |
-| `musnad_ahmad_scored_v12.json` | Musnad Aḥmad scores | `engine/musnad_fusion15.py` | `5FD1F4C3A40057F3` |
-| `item6_books_fused_v11.json` | Muwaṭṭaʾ, Dārimī, Ibn Khuzayma, Ibn Ḥibbān scores | `engine/item6_fusion11.py` | `0100168FF7E75830` |
-| `a2_labels_v11.jsonl` | A2 terminal labels (MARFU_MUSNAD … UNRESOLVED), a column beside the score | `engine/a2_run11.py` + `a2_classify3.py` | `B27DFF7A9490EB14` |
-| `eleven_books_clusters_stem18.json` | matn clusters (6,797), deterministic | `engine/cluster_stem18.py` | `45D41EE91685B5C2` |
-| `item7_cluster_units_v13.jsonl` | per-unit stem signatures and Companion anchors | `engine/cluster_stem18.py` | `9BEE1D711FC4B7A3` |
-| `eleven_books_clusters_fused_stem18.json` | cluster-level fused scores | `engine/cluster_fuse26.py` | `AF1B55B373952C3B` |
-| `tahdhib_core_columns_v13.jsonl` | Item D core columns | `engine/itemD_build13.py` | `44B6BAA70021D927` |
-| `report_layer_intervals_v13.jsonl` | Item G Monte Carlo intervals (S_05 / S_50 / S_95) | `engine/itemG_mc13.py` | `464A0E3F4B6FE307` |
+| `six_books_fused_v71.json` | Six Books scores; Muslim rows also carry `unit`, `n_own`, `attached` | `engine/fusion_v49e21.py` | `0FDDFB887511C1E4` |
+| `musnad_ahmad_scored_v13.json` | Musnad Aḥmad scores | `engine/musnad_fusion16.py` | `9F3C1830B49913BE` |
+| `item6_books_fused_v12.json` | Muwaṭṭaʾ, Dārimī, Ibn Khuzayma, Ibn Ḥibbān scores | `engine/item6_fusion12.py` | `0100168FF7E75830` |
+| `a2_labels_v12.jsonl` | A2 terminal labels (MARFU_MUSNAD … UNRESOLVED), a column beside the score | `engine/a2_run12.py` + `a2_classify3.py` | `AF3F7FFA66B62B7D` |
+| `eleven_books_clusters_stem19.json` | matn clusters (6,848), deterministic | `engine/cluster_stem19.py` | `5E53CBC87260E65E` |
+| `item7_cluster_units_v14.jsonl` | per-unit stem signatures and Companion anchors | `engine/cluster_stem19.py` | `ABEFA22E3B96A8B1` |
+| `eleven_books_clusters_fused_stem19.json` | cluster-level fused scores | `engine/cluster_fuse27.py` | `22C25AA390531AC0` |
+| `tahdhib_core_columns_v14.jsonl` | Item D core columns | `engine/itemD_build14.py` | `041E41EDC80E7FE7` |
+| `report_layer_intervals_v14.jsonl` | Item G Monte Carlo intervals (S_05 / S_50 / S_95) | `engine/itemG_mc14.py` | `55192C690FE2B13E` |
 
 The hashes are of the bytes as stored. `.gitattributes` keeps `data/**` free of end-of-line
 conversion, so a checkout gives the same hashes.
@@ -48,12 +47,12 @@ file into a scratch directory under the name the script opens. Never run a scrip
 | `pass2_delta_pair_rank10.jsonl` | `pass2_delta_pair_rank5b.jsonl` for the binder; `pass2_delta_pair_rank9.jsonl` for `layer3_build_ent22.py` |
 | `layer3_edges_ent23.jsonl` | `layer3_edges_ent20h.jsonl` |
 | `header_names_v2.jsonl` | the same name for the binder |
-| `six_books_fused_v70.json`, `musnad_ahmad_scored_v12.json`, `item6_books_fused_v11.json` | the same names for A2 (`a2_run11.py`), clusters, Item D and Item G |
+| `six_books_fused_v71.json`, `musnad_ahmad_scored_v13.json`, `item6_books_fused_v12.json` | the same names for A2 (`a2_run12.py`), clusters, Item D and Item G |
 
 Other inputs, from the repo:
 - `data/artifacts/`: `tadlis_tiers_e4_flat.json`, `itemA_stub_audit.json`, `tirmidhi_grades.json`; also `fit_pass1_ent21_params.json`
   for `fit_pass2_rank9.py` and `sama_e4.jsonl` for `layer3_build_ent22.py`;
-- `engine/`: `muslim_attach.py` beside `fusion_v49e20.py`, that binder beside `musnad_fusion15.py`, `stemmer.py` beside `cluster_stem18.py`, `tirmidhi_validate_v62.py` beside `itemG_calibrate13.py`;
+- `engine/`: `muslim_attach.py` beside `fusion_v49e21.py`, that binder beside `musnad_fusion16.py`, `stemmer.py` beside `cluster_stem19.py`, `tirmidhi_validate_v62.py` beside `itemG_calibrate14.py`;
 - the Six Books texts in page order: `data/artifacts/ordered_131/{bukhari,abudawud,tirmidhi,nasai,ibnmajah}.txt`, made by `engine/page_order.py`
   from the files of the same name in `data/artifacts/`; `data/artifacts/muslim.txt` as it is;
 - `data/artifacts/ordered_131/musnad_units.jsonl` (`B3079D650E63600F`), made from `data/texts/musnad_ahmad_raw.txt` by `page_order.py ahmad` and `engine/musnad_segment2.py`. It replaces
@@ -65,5 +64,5 @@ Graph staging: `collaboration/claude_inbox/round-130/README.md`. Binder run orde
 ## Provenance kept beside the stack (`data/artifacts/`)
 
 `fit_pass1_ent21_params.json` (`CA71AF7AF564DF3A`), `pass2_rank10_resolutions.jsonl`
-(`4503217190EB4078`), `ilal_bound_ent4_e17.jsonl` (`C3DB8C03B2EF3D4E`: the ʿIlal cases bound by e17 on g6; e18 gives the same bytes;
+(`4503217190EB4078`), `ilal_bound_ent4_e17.jsonl` (`C3DB8C03B2EF3D4E`: the ʿIlal cases bound by e17 on g6; e18, e20 and e21 give the same bytes;
 stage it as `ilal_bound_ent4.jsonl`), `ilal_bound_ent4_g6.jsonl` (the same cases bound by e16).
