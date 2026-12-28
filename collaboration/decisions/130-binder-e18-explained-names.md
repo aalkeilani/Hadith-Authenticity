@@ -1,6 +1,6 @@
 # 130 — Binder e18: a name explained by «هو» or «يعني»
 
-**Status:** revised after review 137 (REVISE), review 138 pending. Nothing in `data/canonical/` has changed.
+**Status:** accepted (review 138: PROMOTE). Promotion waits for decision 131, so that the canonical files are replaced once. Nothing in `data/canonical/` has changed.
 **Continues:** decision 129. The director's check of Bukhārī 308 found the defect.
 **Baseline:** binder e17 on graph g6 (`claude/promote-e17`), same graph, posteriors and constants.
 
@@ -85,10 +85,13 @@ units.
 
 - The 48 lost units. I read all of them except those review 137 had traced. In most, the old chain held a row that does
   not match the name written (516 «أسي», 1786, 4160, 9277, 259); the place is now empty. One right binding is lost with
-  its score: Nasāʾī 2458, Hārūn b. Zayd 9592 to 1937, his father.
+  its score: Nasāʾī 2458, Hārūn b. Zayd 9592 to 1937, his father. Review 138 found a second wrong loss, Tirmidhī 2202:
+  e17 reached the right ʿĪsā (9276) only through the false «وهو» split, and a bare «وهو» without dashes is not read yet.
 - A title pulls some men to index rows or namesakes. Counted before the last correction: al-Shāfiʿī 4754 to 7610 (5 hops),
   ʿImrān al-Qaṭṭān 4276 to 4297 (3), Saʿīd al-Maqburī 2072 to 8818 (5).
 - Review 137: Abū Bakr b. ʿAyyāsh 6632 to 11002 (7 hops, Musnad).
+- Review 138, whole corpus: the wider D2 gains 243 right bindings and loses 14. Three hops of Abū Dāwūd al-Ḥafarī move
+  from 9188 to his second row 10589.
 - One more cluster scores below its best single unit (3, was 2).
 
 ## Backlog
@@ -97,7 +100,8 @@ units.
   داور. تقدم.» (4297), and the junk rows 516, 1786, 2573, 3034, 4160, 4428 and 5184 that catch many names.
 - The article: «حسين المعلم» does not reach 1217 «الحسين», nor «علي بن مبارك» 3983, «بشر بن مفضل» 699, «الزبير بن خريت»
   8752. «زكرياء» against «زكريا» (1855) is the same kind. «إسحاق الأزرق» stays unbound.
-- 6632 and 11002; 440 split from 439; 9951 and 9952; 1238 and 5030.
+- Index rows 7915 («الرشك») and 7615 («الصغاني»); a bare «عيسى وهو ابن …»; «أبي وجزة:» with a colon (Musnad 16331).
+- 6632 and 11002; 9188 and 10589; 440 split from 439; 9951 and 9952; 1238 and 5030.
 - Decision 129's backlog is unchanged.
 
 ## Review 137
@@ -106,6 +110,12 @@ Review 137 (`collaboration/reviews/137-antigravity.md`) asked for three fixes an
 (+517 / −23, not +516 / −22). All three are in: rule E, the limits on D1, and D2 for kunyas, nisbas and longer names. My
 first version of E also kept «أبي وحفص» together and lost five units; that is corrected. The first build's own tables
 are in commit b49f358.
+
+## Review 138
+
+PROMOTE (`collaboration/reviews/138-antigravity.md`). Its own samples: 70 of 80 exact rows, 75 of 80 right person or right
+abstention, no right binding lost; 89.8 % exact when weighted by book size. Blind A2 acceptance: no change.
+46 of the 48 lost scores are right losses.
 
 ## For the reviewer
 
