@@ -96,10 +96,15 @@ class TestReport(unittest.TestCase):
         kinds = ("short", "whole", "no name", "swallowed", "joins")
         self.assertEqual(sum(total["chains " + k] for k in kinds), total["chains"])
 
+    def test_chains_that_end_with_the_section_heading(self):
+        marked = [r["book"] for r in LINES for s in r["short"] if s[3:]]
+        self.assertEqual(marked, ["ahmad"] * REPORT["total"]["short chains whose last man was set by Ahmad's section heading"])
+
     def test_every_line_names_somebody(self):
         self.assertEqual(len({(r["book"], r["pos"]) for r in LINES}), len(LINES))
         for r in LINES:
-            for _, cause, lost in r["short"]:
+            for _, cause, lost, *more in r["short"]:
+                self.assertIn(more, ([], ["heading"]))
                 self.assertIn(cause, ("rule", "unseen", "limit", "joins"))
                 self.assertTrue(lost and all(lost))
 

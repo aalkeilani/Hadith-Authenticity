@@ -106,7 +106,7 @@ estimate (queued as B19). In 341 chains two men were read as one name («ناف�
 | File | Content |
 |---|---|
 | `short_chains.json` | all counts per book, the comparisons, the 40 names left out most often |
-| `short_chains_units.jsonl` | one line per hadith: `{"book", "pos", "short": [[chain, cause, [names left out]], ...]}` |
+| `short_chains_units.jsonl` | one line per hadith: `{"book", "pos", "short": [[chain, cause, [names left out]], ...]}`, with `"heading"` as a fourth item in the 70 chains of Aḥmad whose last row the section heading chose (A14) |
 
 ## Reproduce
 

@@ -124,6 +124,7 @@ def api_unit(q):
     u["recut"] = recut_for(book, u["pos"])
     u["chapter"] = chapter_for(book, u["pos"])
     u["wrong_links"] = wrong_links_for(book, u["pos"])
+    u["short_chains"] = short_chains_for(book, u["pos"])
     if u["fused"] is not None:
         below = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused < ?", (book, u["fused"])).fetchone()[0]
         total = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused IS NOT NULL", (book,)).fetchone()[0]
@@ -161,6 +162,17 @@ def wrong_links_for(book, pos):
         return None
     return [{k: r[k] for k in ("chain", "link", "uid", "written", "likely_uid", "kind")} |
             {"likely_name": short_name(r["header"]) if r["header"] else None} for r in rows]
+
+
+def short_chains_for(book, pos):
+    """A14: the stored chains that end before the isnad of the text does (B16 audit, not canonical); None in an older index."""
+    try:
+        rows = db().execute("SELECT chain, names, heading FROM short_chains WHERE book=? AND pos=? ORDER BY chain", (book, pos)).fetchall()
+        if not rows and db().execute("SELECT 1 FROM short_chains LIMIT 1").fetchone() is None:
+            return None                # built without the audit: nothing was checked
+    except sqlite3.OperationalError:   # index built before A14
+        return None
+    return [{"chain": r["chain"], "names": json.loads(r["names"]), "from_heading": bool(r["heading"])} for r in rows]
 
 
 def wrong_links_to(uid):
@@ -270,6 +282,12 @@ WRONG_STATUS = ("B10, B11, D6, B13, B14 and B15 checks, not canonical. kind «na
                 "Links that are not listed can be wrong too; likely_uid is a proposal.")
 
 
+SHORT_STATUS = ("B16 audit, not canonical. The stored chain stops there; names: the names the text goes on with, found by a program, spelling "
+                "simplified. from_heading: the last person of the stored chain comes from the section heading of the Musnad, not from the name read "
+                "there, so one of the names may be in the chain after all. chain counts from 0. Names left out in the middle of a chain are not "
+                "listed, and a chain that is not listed can be too short as well.")
+
+
 def card_narrator(uid):
     """Narrator as shown on an evidence card: identity, posteriors, critics' words."""
     if not isinstance(uid, int):
@@ -316,6 +334,8 @@ def api_card(q):
                                     "chapter": ch["chapter"], "place_inferred": ch["chapter"] is not None and not ch["sure"]}
     if u.get("wrong_links"):
         card["wrong_links"] = {"status": WRONG_STATUS, "links": u["wrong_links"]}
+    if u.get("short_chains"):
+        card["short_chains"] = {"status": SHORT_STATUS, "chains": u["short_chains"]}
     cl = u.get("cluster")
     if cl and not cl.get("ambiguous"):
         card["corroboration"] = {"cluster": cl["cluster"], "cluster_score": cl.get("fused"),

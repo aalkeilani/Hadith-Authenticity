@@ -106,7 +106,39 @@ function wrongSummary(w, units) {
 }
 // end A10
 
-function chainHtml(chain, bottleneck, raw, wrong) {
+// A14: stored chains that end before the isnad of the text does (B16 audit, not canonical). Same code in both builds.
+// s: { chain, names, from_heading }. The other four books were not checked.
+const SHORT_BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ahmad"];
+const shortAt = (ss, chain) => (ss || []).find((s) => s.chain === chain);
+const SHORT_BADGE = '<span class="badge warn">chain ends too early</span>';
+const SHORT_HEADING = "The last card comes from the section heading, not from the name read there, so one of these names may be in the chain after all.";
+const chainEnd = (s) => (s && !s.from_heading ? "last name the engine read" : "Companion");
+function shortEnd(s) {
+  if (!s) return "";
+  return `<span class="arrow">←</span><div class="shortend">${SHORT_BADGE} <span>The text goes on:</span> ${s.names.map((n) => `<b class="ar" dir="rtl">«${esc(n)}»</b>`).join("، ")}. <span>The engine stopped here.</span>${s.from_heading ? ` <span class="muted">${SHORT_HEADING}</span>` : ""}</div>`;
+}
+// the short chains that the stored score uses
+function shortInScore(ss, chains, fused) {
+  return fused == null ? [] : (ss || []).filter((s) => inScore(chains[s.chain], chains[s.chain].length - 1));
+}
+// the names a score leaves out, each once; not the last one where the section heading may have supplied him
+function shortNames(ss, chains, fused) {
+  return [...new Set(shortInScore(ss, chains, fused).flatMap((s) => (s.from_heading ? s.names.slice(0, -1) : s.names)))];
+}
+function shortScoreNote(ss, chains, fused) {
+  const n = shortNames(ss, chains, fused).length;
+  return n ? `<li><span>Names at the end of the isnad that this score leaves out:</span> <b>${n}</b> <span class="muted">(shown at the end of the chain below)</span></li>` : "";
+}
+function shortLine(ss, chains, book) {
+  if (!ss || !chains.length) return "";
+  if (!SHORT_BOOKS.includes(book)) return '<p class="muted"><span>Whether a chain ends too early was not checked for this book.</span></p>';
+  const rest = '<span class="muted">Names left out in the middle of a chain are not shown, and a chain without this mark can be too short as well.</span>';
+  if (!ss.length) return `<p class="muted"><span>No chain here is marked as ending too early.</span> ${rest}</p>`;
+  return `<p>${SHORT_BADGE} <b>${ss.length} of ${chains.length} stored chains stop before the isnad in the text does.</b> ${rest}</p>`;
+}
+// end A14
+
+function chainHtml(chain, bottleneck, raw, wrong, short) {
   const rawLine = (i) => (raw ? `<div class="raw ar" dir="rtl" title="name as read in the text">${esc(raw[i] || "—")}</div>` : "");
   const parts = chain.map((n, i) => {
     if (!n) return `<div class="node unbound"><div class="nm">?</div>${rawLine(i)}<div class="meta">unbound link — name not resolved to a narrator</div></div>`;
@@ -118,7 +150,7 @@ function chainHtml(chain, bottleneck, raw, wrong) {
         ${n.death ? "d. " + esc(n.death) + " AH" : ""} ${narratorBadges(n)}</div></div>`;
     return wrongCard(card, wrong && wrong(i), (x) => `#/narrator/${x}`);
   });
-  return `<div class="chain">${parts.join('<span class="arrow">←</span>')}</div>`;
+  return `<div class="chain">${parts.join('<span class="arrow">←</span>')}${shortEnd(short)}</div>`;
 }
 
 // R8: the Text box shows the unit's own text where the stored file has another hadith's. Same code in both builds.
@@ -192,7 +224,7 @@ function compareHtml(u) {
   const c = u.candidate, ck = c.chain_check || {};
   const nameOf = {};
   (c.chains || []).forEach((ch, i) => ch.forEach((x, j) => { if (x != null && !(x in nameOf)) nameOf[x] = (c.names[i] || [])[j]; }));
-  const canon = u.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((n, j) => (n ? (wrongAt(u.wrong_links, i, j) || {}).written || rawName(nameOf[n.uid]) || "—" : "—")), (j) => wrongAt(u.wrong_links, i, j))}${hopTable((u.hops || [])[i], ch)}`).join("") || '<p class="muted">No chain bound.</p>';
+  const canon = u.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((n, j) => (n ? (wrongAt(u.wrong_links, i, j) || {}).written || rawName(nameOf[n.uid]) || "—" : "—")), (j) => wrongAt(u.wrong_links, i, j), shortAt(u.short_chains, i))}${hopTable((u.hops || [])[i], ch)}`).join("") || '<p class="muted">No chain bound.</p>';
   const cand = c.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, c.bottleneck, (c.names[i] || []).map(rawName))}${hopTable((c.hops || [])[i], ch)}`).join("") || '<p class="muted">No chain extracted.</p>';
   const flag = [];
   if ((ck.missing_canon || []).length) flag.push(`<li><span class="badge bad">chain check</span> The text names ${ck.missing_canon.length} narrator(s) that the canonical chain does not carry (missing, or bound to someone else): <span class="ar" dir="rtl">${ck.missing_canon.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
@@ -358,6 +390,7 @@ function cardMarkdown(c) {
   if (c.corroboration) L.push(`- **Corroboration:** cluster ${c.corroboration.cluster}, cluster score ${p(c.corroboration.cluster_score)} vs best single book ${p(c.corroboration.best_single_book)}; ${c.corroboration.members.map((m) => `${m.book} ${m.printed_number}`).join(", ")}`);
   if (c.corroboration_proposal) { const k = c.corroboration_proposal; L.push(`- **Rebuilt corroboration (proposal, not canonical):** cluster score ${p(k.cluster_score)} vs best single book ${p(k.best_single_book)}; ${k.members.map((m) => `${m.book} ${m.printed_number}${m.chains_suspect ? " (chain in doubt)" : ""}`).join(", ")}`); }
   if (c.wrong_links) L.push(`- **Links to the wrong person:** ${c.wrong_links.links.length} (marked below; other links can be wrong too). The stored chains and scores are unchanged.`);
+  if (c.short_chains) L.push(`- **Chains that end too early:** ${c.short_chains.chains.length} of ${c.chains.length} (the names left out stand below the chain; names left out in its middle are not listed). The stored chains and scores are unchanged.`);
   L.push(`- **Permalink:** ${c.permalink}`, "");
   const cp = c.chapter_proposal, badChapter = cp && (cp.stored_chapter === "page_order" || cp.stored_chapter === "heading_not_read");
   if (cp && CHAPTER_OTHER[cp.stored_chapter]) L.push(`> ${CHAPTER_OTHER[cp.stored_chapter]}`, "");
@@ -376,6 +409,8 @@ function cardMarkdown(c) {
       (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}`));
       if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
     });
+    const sh = shortAt((c.short_chains || {}).chains, i);
+    if (sh) L.push("", `**The stored chain stops here; the text goes on:** ${sh.names.map((x) => `«${x}»`).join("، ")}.${sh.from_heading ? " " + SHORT_HEADING : ""}`);
     L.push("");
   });
   if (c.candidate_chain_proposal) {
@@ -451,7 +486,7 @@ async function viewHadith(book, n) {
   let body;
   if (u.error) body = `<p class="muted">${esc(u.error)} — numbering follows the printed edition; some numbers are absent.</p>`;
   else {
-    const chains = u.chains_resolved.map((c, i) => `<div class="muted">Chain ${i + 1}${u.chains_resolved.length > 1 ? "" : ""} (collector's shaykh → Companion)</div>${chainHtml(c, u.bottleneck, null, (j) => wrongAt(u.wrong_links, i, j))}${hopTable((u.hops || [])[i], c)}`).join("");
+    const chains = u.chains_resolved.map((c, i) => `<div class="muted">Chain ${i + 1}${u.chains_resolved.length > 1 ? "" : ""} (collector's shaykh → ${chainEnd(shortAt(u.short_chains, i))})</div>${chainHtml(c, u.bottleneck, null, (j) => wrongAt(u.wrong_links, i, j), shortAt(u.short_chains, i))}${hopTable((u.hops || [])[i], c)}`).join("");
     const bn = u.bottleneck_narrator;
     const dup = u.matches && u.matches.length > 1 ? `<div class="card" style="margin:.8rem 0"><b>${u.matches.length} units carry the printed number ${esc(u.num)}</b> in this edition (numbering restarts per chapter). Showing position ${u.pos + 1}. Others:
       ${u.matches.map((m) => `<a href="#/hadith/${book}/@${m.pos}">#${m.pos + 1}</a>`).join(" · ")}</div>` : "";
@@ -465,13 +500,14 @@ async function viewHadith(book, n) {
         ${bn ? `<li>Chain low point: <a href="#/narrator/${bn.uid}"><span class="ar">${esc(bn.name)}</span></a> <span class="muted">(lowest cumulative reliability; the collector's shaykh by construction, not a judgement on him)</span></li>` : ""}
         ${recutScoreNote(u.recut)}
         ${wrongScoreNote(u.wrong_links, u.chains, u.fused)}
+        ${shortScoreNote(u.short_chains, u.chains, u.fused)}
         ${u.balagha ? "<li>Balagha (no connected chain stated).</li>" : ""}
       </ul></div>
       <div><h3>Text ${chapterTitle(u.section, u.chapter)}</h3>
       <div class="text ar" dir="rtl">${esc(u.body || "(text not available for this unit)")}</div>${textNote(u.text_note)}${chapterHtml(u.chapter, u.section)}</div></div>
       ${recutHtml(u.recut, book, (u.chapter || {}).state)}
       ${corroHtml(u.cluster, u.proposed_cluster, (b, p) => `#/hadith/${b}/@${p}`)}
-      <h3>Isnad</h3>${wrongLine(u.wrong_links, u.chains, u.fused, u.candidate)}${u.candidate ? compareHtml(u) : (chains || '<p class="muted">No chain bound.</p>')}`;
+      <h3>Isnad</h3>${shortLine(u.short_chains, u.chains, u.book)}${wrongLine(u.wrong_links, u.chains, u.fused, u.candidate)}${u.candidate ? compareHtml(u) : (chains || '<p class="muted">No chain bound.</p>')}`;
   }
   $app.innerHTML = `<h2>Look up a hadith</h2>${form}${body}`;
   const go = (d) => {
@@ -575,6 +611,7 @@ function viewAbout() {
   <li><b>Synthesis row</b> — a narrator reconstructed from Taqrib cross-references rather than a full Tahdhib biography; evidence is thinner.</li>
   <li><b>Companion</b> — the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 412 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.</li>
   <li><b>Wrong person</b> — a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11), or the text only says «his uncle», «his mother» or the like and the engine looked the word up as a name (audit D6), or it names nobody there, only «a man», «that» or a piece of a sentence (audits B13 and B15), or it says «his grandfather» or «his grandmother» and the engine took someone else (audit B14). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.</li>
+  <li><b>Chain ends too early</b> — a mark behind a stored chain that stops before the isnad does (audit B16, Six Books and Musnad Aḥmad only). The names the text goes on with stand behind the last card; they are no cards, because the engine never looked them up. That is so in 68% of these chains, and 73% of the scored hadiths there use one, so their scores leave out at least one step, often the Companion. Names left out in the middle of a chain are not shown.</li>
   <li><b>Taqrib grade</b> — shown for comparison only. It was held out and never used to fit the model, so it serves as an independent check.</li>
   <li><b>No ṣaḥīḥ/ḍaʿīf labels</b> — by design (round 112). Scores are evidence-weighted estimates, not rulings.</li></ul></div>`;
 }
@@ -706,6 +743,12 @@ const AR_UI = {
   "; that is a relative, not a name, but the engine looked the word up as a name.": "، وهذه صلة قرابة أو ولاء لا اسم، لكن المحرّك بحث عن الكلمة كأنها اسم.",
   "; that names nobody, but the engine looked the words up as a name.": "، وهذا لا يسمّي أحدًا، لكن المحرّك بحث عن الكلمات كأنها اسم.",
   "; this row is not the grandfather or grandmother meant there.": "، وليس صاحب هذه الترجمة الجدَّ المقصود أو الجدّة المقصودة.",
+  "chain ends too early": "السند ينتهي قبل تمامه", "The text goes on:": "ويتابع النص:", "The engine stopped here.": "وتوقّف المحرّك هنا.",
+  "The last card comes from the section heading, not from the name read there, so one of these names may be in the chain after all.": "البطاقة الأخيرة مأخوذة من عنوان المسند لا من الاسم المقروء في موضعها، فقد يكون أحد هذه الأسماء في السند فعلًا.",
+  "Names at the end of the isnad that this score leaves out:": "أسماء في آخر الإسناد لا تحسبها هذه الدرجة:", "(shown at the end of the chain below)": "(مذكورة في آخر السند أدناه)",
+  "Whether a chain ends too early was not checked for this book.": "لم يُفحص في هذا الكتاب هل ينتهي السند قبل تمامه.",
+  "Names left out in the middle of a chain are not shown, and a chain without this mark can be too short as well.": "ولا تُذكر الأسماء الساقطة من وسط السند، وقد يكون سند بلا هذه العلامة ناقصًا أيضًا.",
+  "No chain here is marked as ending too early.": "لم يُعلَّم هنا سند ينتهي قبل تمامه.",
   "Links in this score marked as going to the wrong person:": "روابط في هذه الدرجة معلَّمة بأنها تشير إلى راوٍ آخر:", "(marked in the isnad below)": "(معلَّمة في الإسناد أدناه)",
   "The candidate chain was not checked.": "لم يُفحص السند المقترح.",
   "No link here is marked as wrong. A link can still be wrong: the checks do not find every mistake.": "لم يُعلَّم هنا رابط خاطئ. وقد يكون فيها خطأ، لأن الفحوص لا تكشف كل خطأ.",
@@ -745,6 +788,8 @@ const AR_RX = [
   [/^Chain score: (.+)$/, "درجة السند: $1"],
   [/^\(higher than ([\d.]+)% of this book\)$/, "(أعلى من $1٪ من هذا الكتاب)"],
   [/^(\d+) chain\(s\) found, (\d+) used in the fusion\.?$/, "وُجد $1 طريق، واستُعمل $2 في الدمج."],
+  [/^(\d+) of (\d+) stored chains stop before the isnad in the text does\.$/, "$1 من $2 من الأسانيد المخزّنة تقف قبل نهاية الإسناد في النص."],
+  [/^Chain (\d+).*last name the engine read.*$/, "الطريق $1 (من شيخ المصنِّف إلى آخر اسم قرأه المحرّك)"],
   [/^Chain (\d+).*$/, "الطريق $1 (من شيخ المصنِّف إلى الصحابي)"], [/^Route (\d+)$/, "الطريق $1"],
   [/^Teachers \((\d+)\)$/, "الشيوخ ($1)"], [/^Students \((\d+)\)$/, "التلاميذ ($1)"],
   [/^d\. ([\d.]+) AH$/, "ت $1 هـ"],

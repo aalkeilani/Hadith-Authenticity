@@ -21837,7 +21837,7 @@
 {"book": "ahmad", "pos": 91, "short": [[0, "unseen", ["ابو الاسود", "محمد بن عبد الرحمن ابن لبيبه", "ابي سنان الدؤلي"]]]}
 {"book": "ahmad", "pos": 92, "short": [[0, "rule", ["ابيه"]]]}
 {"book": "ahmad", "pos": 93, "short": [[0, "unseen", ["عمر بن الخطاب"]]]}
-{"book": "ahmad", "pos": 94, "short": [[0, "unseen", ["ابن اسحاق"]]]}
+{"book": "ahmad", "pos": 94, "short": [[0, "unseen", ["ابن اسحاق"], "heading"]]}
 {"book": "ahmad", "pos": 96, "short": [[0, "unseen", ["مجاهد"]]]}
 {"book": "ahmad", "pos": 97, "short": [[0, "unseen", ["عابس بن ربيعه"]]]}
 {"book": "ahmad", "pos": 98, "short": [[0, "unseen", ["السائب بن يزيد ابن اخت نمر"]]]}
@@ -21878,7 +21878,7 @@
 {"book": "ahmad", "pos": 142, "short": [[0, "rule", ["عمر"]]]}
 {"book": "ahmad", "pos": 143, "short": [[0, "unseen", ["عمر"]]]}
 {"book": "ahmad", "pos": 145, "short": [[0, "rule", ["جده", "عمر"]]]}
-{"book": "ahmad", "pos": 147, "short": [[0, "unseen", ["عمر بن الخطاب"]]]}
+{"book": "ahmad", "pos": 147, "short": [[0, "unseen", ["عمر بن الخطاب"], "heading"]]}
 {"book": "ahmad", "pos": 150, "short": [[0, "unseen", ["جابر", "عمر بن الخطاب"]]]}
 {"book": "ahmad", "pos": 151, "short": [[0, "unseen", ["قيس"]]]}
 {"book": "ahmad", "pos": 152, "short": [[0, "rule", ["عمر"]]]}
@@ -21893,7 +21893,7 @@
 {"book": "ahmad", "pos": 165, "short": [[0, "unseen", ["عبد الله بن عامر بن ربيعه", "عمر"]]]}
 {"book": "ahmad", "pos": 168, "short": [[0, "unseen", ["ابن عباس"]]]}
 {"book": "ahmad", "pos": 170, "short": [[0, "unseen", ["عمر"]]]}
-{"book": "ahmad", "pos": 171, "short": [[0, "unseen", ["عمر بن الخطاب"]]]}
+{"book": "ahmad", "pos": 171, "short": [[0, "unseen", ["عمر بن الخطاب"], "heading"]]}
 {"book": "ahmad", "pos": 172, "short": [[0, "unseen", ["عبد الله بن بابيه", "يعلي بن اميه"]]]}
 {"book": "ahmad", "pos": 174, "short": [[0, "unseen", ["عابس بن ربيعه"]]]}
 {"book": "ahmad", "pos": 175, "short": [[0, "unseen", ["جابر بن سمره"]]]}
@@ -21921,12 +21921,12 @@
 {"book": "ahmad", "pos": 203, "short": [[0, "unseen", ["بكر بن عمرو", "عبد الله بن هبيره", "ابا تميم الجيشاني", "عمر بن الخطاب"]]]}
 {"book": "ahmad", "pos": 205, "short": [[0, "unseen", ["ابن السمط"]]]}
 {"book": "ahmad", "pos": 206, "short": [[0, "unseen", ["عمر بن الخطاب"]]]}
-{"book": "ahmad", "pos": 207, "short": [[0, "unseen", ["عمر بن الخطاب"]]]}
+{"book": "ahmad", "pos": 207, "short": [[0, "unseen", ["عمر بن الخطاب"], "heading"]]}
 {"book": "ahmad", "pos": 208, "short": [[0, "unseen", ["ابن الحوتكيه"]]]}
 {"book": "ahmad", "pos": 209, "short": [[0, "unseen", ["مسروق بن الاجدع"]]]}
-{"book": "ahmad", "pos": 211, "short": [[0, "unseen", ["عمر"]]]}
+{"book": "ahmad", "pos": 211, "short": [[0, "unseen", ["عمر"], "heading"]]}
 {"book": "ahmad", "pos": 213, "short": [[0, "unseen", ["عمر"]]]}
-{"book": "ahmad", "pos": 214, "short": [[0, "rule", ["عمر"]]]}
+{"book": "ahmad", "pos": 214, "short": [[0, "rule", ["عمر"], "heading"]]}
 {"book": "ahmad", "pos": 217, "short": [[0, "unseen", ["جابر بن عبد الله", "عمر بن الخطاب"]]]}
 {"book": "ahmad", "pos": 219, "short": [[0, "unseen", ["عمر"]]]}
 {"book": "ahmad", "pos": 220, "short": [[0, "unseen", ["عبيد الله بن عبد الله بن ابي ثور"]]]}
@@ -21958,7 +21958,7 @@
 {"book": "ahmad", "pos": 253, "short": [[0, "unseen", ["عمر"]]]}
 {"book": "ahmad", "pos": 254, "short": [[0, "unseen", ["صبي بن معبد التغلبي"]]]}
 {"book": "ahmad", "pos": 255, "short": [[0, "unseen", ["عمر"]]]}
-{"book": "ahmad", "pos": 256, "short": [[0, "unseen", ["عمر"]]]}
+{"book": "ahmad", "pos": 256, "short": [[0, "unseen", ["عمر"], "heading"]]}
 {"book": "ahmad", "pos": 257, "short": [[0, "unseen", ["قيس"]]]}
 {"book": "ahmad", "pos": 258, "short": [[0, "unseen", ["عمر"]]]}
 {"book": "ahmad", "pos": 259, "short": [[0, "unseen", ["عمر بن الخطاب"]]]}
@@ -21979,7 +21979,7 @@
 {"book": "ahmad", "pos": 276, "short": [[0, "unseen", ["المسور بن مخرمه وعبد الرحمن بن عبد القاري", "عمر"]]]}
 {"book": "ahmad", "pos": 277, "short": [[0, "unseen", ["عبد الله بن السعدي"]]]}
 {"book": "ahmad", "pos": 278, "short": [[0, "unseen", ["السائب بن يزيد"]]]}
-{"book": "ahmad", "pos": 279, "short": [[0, "unseen", ["عمر بن الخطاب"]]]}
+{"book": "ahmad", "pos": 279, "short": [[0, "unseen", ["عمر بن الخطاب"], "heading"]]}
 {"book": "ahmad", "pos": 280, "short": [[0, "unseen", ["ابي عبيد مولي ابن ازهر"]]]}
 {"book": "ahmad", "pos": 281, "short": [[0, "rule", ["سالم بن عبد الله"]]]}
 {"book": "ahmad", "pos": 282, "short": [[0, "unseen", ["قيس بن مروان"]]]}
@@ -21990,10 +21990,10 @@
 {"book": "ahmad", "pos": 287, "short": [[0, "unseen", ["عبد الله بن ابي مليكه"]]]}
 {"book": "ahmad", "pos": 288, "short": [[0, "unseen", ["ابن ابي مليكه"]]]}
 {"book": "ahmad", "pos": 291, "short": [[0, "unseen", ["ابو المخارق زهير بن سالم"]]]}
-{"book": "ahmad", "pos": 292, "short": [[0, "unseen", ["صالح"]]]}
+{"book": "ahmad", "pos": 292, "short": [[0, "unseen", ["صالح"], "heading"]]}
 {"book": "ahmad", "pos": 293, "short": [[0, "unseen", ["عمر بن الخطاب"]]]}
 {"book": "ahmad", "pos": 294, "short": [[0, "unseen", ["المسور بن مخرمه وعبد الرحمن بن عبد القاري", "عمر"]]]}
-{"book": "ahmad", "pos": 296, "short": [[0, "unseen", ["ابن عباس"]]]}
+{"book": "ahmad", "pos": 296, "short": [[0, "unseen", ["ابن عباس"], "heading"]]}
 {"book": "ahmad", "pos": 297, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 299, "short": [[0, "unseen", ["عمر بن الخطاب"]]]}
 {"book": "ahmad", "pos": 300, "short": [[0, "unseen", ["سعيد بن المسيب", "عمر بن الخطاب"]]]}
@@ -22005,7 +22005,7 @@
 {"book": "ahmad", "pos": 310, "short": [[0, "unseen", ["يعلي بن اميه"]]]}
 {"book": "ahmad", "pos": 312, "short": [[0, "unseen", ["سعيد بن المسيب", "عمر"]]]}
 {"book": "ahmad", "pos": 313, "short": [[0, "unseen", ["عدي بن حاتم"]]]}
-{"book": "ahmad", "pos": 314, "short": [[0, "unseen", ["عمر بن الخطاب"]]]}
+{"book": "ahmad", "pos": 314, "short": [[0, "unseen", ["عمر بن الخطاب"], "heading"]]}
 {"book": "ahmad", "pos": 315, "short": [[0, "unseen", ["ابي الاسود الديلي"]]]}
 {"book": "ahmad", "pos": 316, "short": [[0, "unseen", ["عمر بن الخطاب"]]]}
 {"book": "ahmad", "pos": 317, "short": [[0, "unseen", ["ابو سلمه", "ابا هريره"]]]}
@@ -22058,13 +22058,13 @@
 {"book": "ahmad", "pos": 378, "short": [[0, "unseen", ["ابيه"]]]}
 {"book": "ahmad", "pos": 379, "short": [[0, "unseen", ["سويد بن غفله"]]]}
 {"book": "ahmad", "pos": 380, "short": [[0, "rule", ["ابيه"]]]}
-{"book": "ahmad", "pos": 381, "short": [[0, "rule", ["عمر"]]]}
+{"book": "ahmad", "pos": 381, "short": [[0, "rule", ["عمر"], "heading"]]}
 {"book": "ahmad", "pos": 382, "short": [[0, "unseen", ["عمر"]]]}
 {"book": "ahmad", "pos": 383, "short": [[0, "unseen", ["ابن ابي مليكه", "ابن عباس"]]]}
 {"book": "ahmad", "pos": 384, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 385, "short": [[0, "unseen", ["عمر"]]]}
 {"book": "ahmad", "pos": 386, "short": [[0, "unseen", ["عبد الله بن بريده"]]]}
-{"book": "ahmad", "pos": 387, "short": [[0, "unseen", ["عبايه بن رفاعه"]]]}
+{"book": "ahmad", "pos": 387, "short": [[0, "unseen", ["عبايه بن رفاعه"], "heading"]]}
 {"book": "ahmad", "pos": 388, "short": [[0, "unseen", ["عبيد الله بن عبد الله بن عتبه بن"]]]}
 {"book": "ahmad", "pos": 389, "short": [[0, "unseen", ["يحيي بن سعيد", "انس بن مالك"]]]}
 {"book": "ahmad", "pos": 390, "short": [[0, "unseen", ["ابن عمر"]]]}
@@ -22088,7 +22088,7 @@
 {"book": "ahmad", "pos": 414, "short": [[0, "unseen", ["رباح"]]]}
 {"book": "ahmad", "pos": 415, "short": [[0, "unseen", ["حمران"]]]}
 {"book": "ahmad", "pos": 416, "short": [[0, "unseen", ["حمران مولي عثمان"]]]}
-{"book": "ahmad", "pos": 417, "short": [[0, "unseen", ["ابي سلمه بن عبد الرحمن"]]]}
+{"book": "ahmad", "pos": 417, "short": [[0, "unseen", ["ابي سلمه بن عبد الرحمن"], "heading"]]}
 {"book": "ahmad", "pos": 418, "short": [[0, "unseen", ["حمران بن ابان"]]]}
 {"book": "ahmad", "pos": 420, "short": [[0, "unseen", ["عثمان بن عفان"]]]}
 {"book": "ahmad", "pos": 421, "short": [[0, "unseen", ["سعيد بن المسيب"]]]}
@@ -22103,7 +22103,7 @@
 {"book": "ahmad", "pos": 434, "short": [[0, "unseen", ["ابي امامه بن سهل"]]]}
 {"book": "ahmad", "pos": 435, "short": [[0, "unseen", ["ابو امامه بن سهل بن حنيف"]]]}
 {"book": "ahmad", "pos": 436, "short": [[0, "unseen", ["سالم بن ابي الجعد"]]]}
-{"book": "ahmad", "pos": 437, "short": [[0, "unseen", ["عثمان بن عفان"]]]}
+{"book": "ahmad", "pos": 437, "short": [[0, "unseen", ["عثمان بن عفان"], "heading"]]}
 {"book": "ahmad", "pos": 438, "short": [[0, "unseen", ["شيخ من ثقيف ذكره حميد بصلاح"]]]}
 {"book": "ahmad", "pos": 439, "short": [[0, "unseen", ["ابي صالح مولي عثمان", "عثمان"]]]}
 {"book": "ahmad", "pos": 441, "short": [[0, "unseen", ["سعيد بن المسيب", "عثمان يخطب"]]]}
@@ -22162,14 +22162,14 @@
 {"book": "ahmad", "pos": 509, "short": [[0, "unseen", ["عبد الله بن بابيه", "بعض بني يعلي بن اميه"]]]}
 {"book": "ahmad", "pos": 510, "short": [[0, "unseen", ["ابو عقيل", "الحارث مولي عثمان"]]]}
 {"book": "ahmad", "pos": 511, "short": [[0, "unseen", ["يحيي بن سعيد بن العاص"]]]}
-{"book": "ahmad", "pos": 512, "short": [[0, "unseen", ["صالح"]]]}
+{"book": "ahmad", "pos": 512, "short": [[0, "unseen", ["صالح"], "heading"]]}
 {"book": "ahmad", "pos": 514, "short": [[0, "unseen", ["عثمان بن عفان"]]]}
 {"book": "ahmad", "pos": 515, "short": [[0, "rule", ["عثمان"]]]}
 {"book": "ahmad", "pos": 516, "short": [[0, "unseen", ["الحسن"]]]}
 {"book": "ahmad", "pos": 517, "short": [[0, "unseen", ["ام موسي"]]]}
 {"book": "ahmad", "pos": 518, "short": [[0, "unseen", ["ابيه"]]]}
 {"book": "ahmad", "pos": 519, "short": [[0, "unseen", ["ابيه"]]]}
-{"book": "ahmad", "pos": 521, "short": [[0, "unseen", ["مسلم ابي سعيد مولي عثمان بن عفان"]]]}
+{"book": "ahmad", "pos": 521, "short": [[0, "unseen", ["مسلم ابي سعيد مولي عثمان بن عفان"], "heading"]]}
 {"book": "ahmad", "pos": 522, "short": [[0, "unseen", ["عثمان"]]]}
 {"book": "ahmad", "pos": 523, "short": [[0, "unseen", ["عثمان"]]]}
 {"book": "ahmad", "pos": 524, "short": [[0, "unseen", ["ابان بن عثمان"]]]}
@@ -22196,7 +22196,7 @@
 {"book": "ahmad", "pos": 554, "short": [[0, "unseen", ["عثمان يخطب"]]]}
 {"book": "ahmad", "pos": 555, "short": [[0, "unseen", ["عروه بن الزبير"]]]}
 {"book": "ahmad", "pos": 556, "short": [[0, "unseen", ["علي بن ابي طالب"]]]}
-{"book": "ahmad", "pos": 557, "short": [[0, "rule", ["علي"]]]}
+{"book": "ahmad", "pos": 557, "short": [[0, "rule", ["علي"], "heading"]]}
 {"book": "ahmad", "pos": 558, "short": [[0, "unseen", ["عبيد الله بن ابي رافع"]]]}
 {"book": "ahmad", "pos": 559, "short": [[0, "unseen", ["ابيهما", "عليا"]]]}
 {"book": "ahmad", "pos": 560, "short": [[0, "rule", ["علي"]]]}
@@ -22225,16 +22225,16 @@
 {"book": "ahmad", "pos": 587, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 588, "short": [[0, "unseen", ["زيد بن اثيع"]]]}
 {"book": "ahmad", "pos": 589, "short": [[0, "unseen", ["علي"]]]}
-{"book": "ahmad", "pos": 590, "short": [[0, "unseen", ["علي"]]]}
+{"book": "ahmad", "pos": 590, "short": [[0, "unseen", ["علي"], "heading"]]}
 {"book": "ahmad", "pos": 593, "short": [[0, "unseen", ["ابي جحيفه"]]]}
 {"book": "ahmad", "pos": 594, "short": [[0, "unseen", ["عبيد الله بن ابي رافع", "عليا"]]]}
 {"book": "ahmad", "pos": 595, "short": [[0, "unseen", ["موسي بن سالم ابي جهضم"]]]}
-{"book": "ahmad", "pos": 596, "short": [[0, "rule", ["جده"]]]}
-{"book": "ahmad", "pos": 597, "short": [[0, "unseen", ["رجل", "عليا"]]]}
+{"book": "ahmad", "pos": 596, "short": [[0, "rule", ["جده"], "heading"]]}
+{"book": "ahmad", "pos": 597, "short": [[0, "unseen", ["رجل", "عليا"], "heading"]]}
 {"book": "ahmad", "pos": 598, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 599, "short": [[0, "rule", ["ابيه"]]]}
 {"book": "ahmad", "pos": 600, "short": [[0, "unseen", ["علي"]]]}
-{"book": "ahmad", "pos": 601, "short": [[0, "rule", ["علي"]]]}
+{"book": "ahmad", "pos": 601, "short": [[0, "rule", ["علي"], "heading"]]}
 {"book": "ahmad", "pos": 604, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 605, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 606, "short": [[0, "unseen", ["عبد الرحمن بن ابي ليلي"]]]}
@@ -22262,7 +22262,7 @@
 {"book": "ahmad", "pos": 633, "short": [[0, "unseen", ["عبد الله بن سلمه"]]]}
 {"book": "ahmad", "pos": 634, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 636, "short": [[0, "unseen", ["علي بن ابي طالب"]]]}
-{"book": "ahmad", "pos": 637, "short": [[0, "rule", ["علي"]]]}
+{"book": "ahmad", "pos": 637, "short": [[0, "rule", ["علي"], "heading"]]}
 {"book": "ahmad", "pos": 639, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 640, "short": [[0, "unseen", ["امير المؤمنين عليا"]]]}
 {"book": "ahmad", "pos": 641, "short": [[0, "unseen", ["ابيه"]]]}
@@ -22296,7 +22296,7 @@
 {"book": "ahmad", "pos": 679, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 680, "short": [[0, "unseen", ["مجاهد"]]]}
 {"book": "ahmad", "pos": 681, "short": [[0, "unseen", ["علي"]]]}
-{"book": "ahmad", "pos": 682, "short": [[0, "unseen", ["عبد الله بن ابي الهذيل", "رجل من بني اسد"]]]}
+{"book": "ahmad", "pos": 682, "short": [[0, "unseen", ["عبد الله بن ابي الهذيل", "رجل من بني اسد"], "heading"]]}
 {"book": "ahmad", "pos": 683, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 684, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 685, "short": [[0, "rule", ["علي"]]]}
@@ -22307,19 +22307,19 @@
 {"book": "ahmad", "pos": 693, "short": [[0, "unseen", ["حبه العرني"]]]}
 {"book": "ahmad", "pos": 694, "short": [[0, "unseen", ["ابيه"]]]}
 {"book": "ahmad", "pos": 696, "short": [[0, "unseen", ["الحارث بن عبد الله الاعور"]]]}
-{"book": "ahmad", "pos": 697, "short": [[0, "unseen", ["جده"]]]}
+{"book": "ahmad", "pos": 697, "short": [[0, "unseen", ["جده"], "heading"]]}
 {"book": "ahmad", "pos": 698, "short": [[0, "unseen", ["زيد بن وهب"]]]}
-{"book": "ahmad", "pos": 699, "short": [[0, "unseen", ["عبد الله بن الزبير"]]]}
+{"book": "ahmad", "pos": 699, "short": [[0, "unseen", ["عبد الله بن الزبير"], "heading"]]}
 {"book": "ahmad", "pos": 703, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 704, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 705, "short": [[0, "unseen", ["ابي تحيي"]]]}
 {"book": "ahmad", "pos": 706, "short": [[0, "unseen", ["نعيم بن دجاجه"]]]}
-{"book": "ahmad", "pos": 707, "short": [[0, "rule", ["علي"]]]}
-{"book": "ahmad", "pos": 708, "short": [[0, "unseen", ["الشعبي"]]]}
+{"book": "ahmad", "pos": 707, "short": [[0, "rule", ["علي"], "heading"]]}
+{"book": "ahmad", "pos": 708, "short": [[0, "unseen", ["الشعبي"], "heading"]]}
 {"book": "ahmad", "pos": 710, "short": [[0, "unseen", ["نعيم بن دجاجه"]]]}
 {"book": "ahmad", "pos": 712, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 713, "short": [[0, "rule", ["علي"]]]}
-{"book": "ahmad", "pos": 714, "short": [[0, "rule", ["عليا"]]]}
+{"book": "ahmad", "pos": 714, "short": [[0, "rule", ["عليا"], "heading"]]}
 {"book": "ahmad", "pos": 716, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 717, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 720, "short": [[0, "unseen", ["ابيه"]]]}
@@ -22332,7 +22332,7 @@
 {"book": "ahmad", "pos": 730, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 731, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 733, "short": [[0, "unseen", ["ابي الهياج الاسدي"]]]}
-{"book": "ahmad", "pos": 734, "short": [[0, "rule", ["علي"]]]}
+{"book": "ahmad", "pos": 734, "short": [[0, "rule", ["علي"], "heading"]]}
 {"book": "ahmad", "pos": 735, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 736, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 737, "short": [[0, "rule", ["علي"]]]}
@@ -22370,7 +22370,7 @@
 {"book": "ahmad", "pos": 785, "short": [[0, "unseen", ["زاذان"]]]}
 {"book": "ahmad", "pos": 786, "short": [[0, "unseen", ["زاذان"]]]}
 {"book": "ahmad", "pos": 787, "short": [[0, "rule", ["ابيه"]]]}
-{"book": "ahmad", "pos": 788, "short": [[0, "unseen", ["ربعي بن حراش"]]]}
+{"book": "ahmad", "pos": 788, "short": [[0, "unseen", ["ربعي بن حراش"], "heading"]]}
 {"book": "ahmad", "pos": 789, "short": [[0, "unseen", ["طارق"]]]}
 {"book": "ahmad", "pos": 790, "short": [[0, "unseen", ["زر بن حبيش"]]]}
 {"book": "ahmad", "pos": 791, "short": [[0, "unseen", ["علي"]]]}
@@ -22387,7 +22387,7 @@
 {"book": "ahmad", "pos": 804, "short": [[0, "unseen", ["زر"]]]}
 {"book": "ahmad", "pos": 805, "short": [[0, "unseen", ["عبد الله بن الحارث بن نوفل"]]]}
 {"book": "ahmad", "pos": 808, "short": [[0, "rule", ["علي"]]]}
-{"book": "ahmad", "pos": 810, "short": [[0, "rule", ["علي"]]]}
+{"book": "ahmad", "pos": 810, "short": [[0, "rule", ["علي"], "heading"]]}
 {"book": "ahmad", "pos": 811, "short": [[0, "unseen", ["ابيه"]]]}
 {"book": "ahmad", "pos": 812, "short": [[0, "unseen", ["امه"]]]}
 {"book": "ahmad", "pos": 813, "short": [[0, "unseen", ["علي"]]]}
@@ -22404,8 +22404,8 @@
 {"book": "ahmad", "pos": 824, "short": [[0, "rule", ["الشعبي"]]]}
 {"book": "ahmad", "pos": 825, "short": [[0, "unseen", ["ابو جحيفه"]]]}
 {"book": "ahmad", "pos": 826, "short": [[0, "unseen", ["ابي جحيفه"]]]}
-{"book": "ahmad", "pos": 827, "short": [[0, "unseen", ["عون بن ابي جحيفه"]]]}
-{"book": "ahmad", "pos": 828, "short": [[0, "rule", ["علي"]]]}
+{"book": "ahmad", "pos": 827, "short": [[0, "unseen", ["عون بن ابي جحيفه"], "heading"]]}
+{"book": "ahmad", "pos": 828, "short": [[0, "rule", ["علي"], "heading"]]}
 {"book": "ahmad", "pos": 829, "short": [[0, "unseen", ["الشعبي"]]]}
 {"book": "ahmad", "pos": 830, "short": [[0, "unseen", ["عبد الله بن سلمه"]]]}
 {"book": "ahmad", "pos": 831, "short": [[0, "unseen", ["علي بن ابي طالب"]]]}
@@ -22418,14 +22418,14 @@
 {"book": "ahmad", "pos": 840, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 841, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 842, "short": [[0, "rule", ["علي"]]]}
-{"book": "ahmad", "pos": 843, "short": [[0, "rule", ["علي"]]]}
+{"book": "ahmad", "pos": 843, "short": [[0, "rule", ["علي"], "heading"]]}
 {"book": "ahmad", "pos": 844, "short": [[0, "unseen", ["هانئ بن هانئ"]]]}
 {"book": "ahmad", "pos": 846, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 847, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 849, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 850, "short": [[0, "unseen", ["رجل من بني اسد"]]]}
 {"book": "ahmad", "pos": 851, "short": [[0, "unseen", ["رجل من بني اسد"]]]}
-{"book": "ahmad", "pos": 852, "short": [[0, "unseen", ["عبد الله بن ابي الهذيل العنزي", "رجل من بني اسد"]]]}
+{"book": "ahmad", "pos": 852, "short": [[0, "unseen", ["عبد الله بن ابي الهذيل العنزي", "رجل من بني اسد"], "heading"]]}
 {"book": "ahmad", "pos": 853, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 855, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 856, "short": [[0, "unseen", ["ابن عمر"]]]}
@@ -22446,7 +22446,7 @@
 {"book": "ahmad", "pos": 873, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 874, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 875, "short": [[0, "rule", ["علي"]]]}
-{"book": "ahmad", "pos": 878, "short": [[0, "unseen", ["جده بين يديها"]]]}
+{"book": "ahmad", "pos": 878, "short": [[0, "unseen", ["جده بين يديها"], "heading"]]}
 {"book": "ahmad", "pos": 879, "short": [[0, "unseen", ["ابيه", "عليا"]]]}
 {"book": "ahmad", "pos": 880, "short": [[0, "unseen", ["عليا"]]]}
 {"book": "ahmad", "pos": 881, "short": [[0, "unseen", ["علي"]]]}
@@ -22459,7 +22459,7 @@
 {"book": "ahmad", "pos": 888, "short": [[0, "unseen", ["ابن ابي مليكه", "ابن عباس"]]]}
 {"book": "ahmad", "pos": 889, "short": [[0, "unseen", ["ابي امامه"]]]}
 {"book": "ahmad", "pos": 890, "short": [[0, "unseen", ["علي بن حسين"]]]}
-{"book": "ahmad", "pos": 891, "short": [[0, "unseen", ["صالح"]]]}
+{"book": "ahmad", "pos": 891, "short": [[0, "unseen", ["صالح"], "heading"]]}
 {"book": "ahmad", "pos": 892, "short": [[0, "unseen", ["علي بن ابي طالب"]]]}
 {"book": "ahmad", "pos": 893, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 894, "short": [[0, "unseen", ["عبيده"]]]}
@@ -22485,7 +22485,7 @@
 {"book": "ahmad", "pos": 918, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 919, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 920, "short": [[0, "unseen", ["علي بن ربيعه"]]]}
-{"book": "ahmad", "pos": 921, "short": [[0, "unseen", ["علي"]]]}
+{"book": "ahmad", "pos": 921, "short": [[0, "unseen", ["علي"], "heading"]]}
 {"book": "ahmad", "pos": 922, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 923, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 924, "short": [[0, "unseen", ["علي"]]]}
@@ -22516,7 +22516,7 @@
 {"book": "ahmad", "pos": 955, "short": [[0, "unseen", ["شريح بن هانئ"]]]}
 {"book": "ahmad", "pos": 958, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 959, "short": [[0, "unseen", ["علي"]]]}
-{"book": "ahmad", "pos": 960, "short": [[0, "unseen", ["حجيه بن عدي"]]]}
+{"book": "ahmad", "pos": 960, "short": [[0, "unseen", ["حجيه بن عدي"], "heading"]]}
 {"book": "ahmad", "pos": 961, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 962, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 963, "short": [[0, "unseen", ["عبد خير"]]]}
@@ -22524,7 +22524,7 @@
 {"book": "ahmad", "pos": 965, "short": [[0, "unseen", ["عبد الله بن نافع"]]]}
 {"book": "ahmad", "pos": 966, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 967, "short": [[0, "unseen", ["عامر"]]]}
-{"book": "ahmad", "pos": 968, "short": [[0, "unseen", ["عمه"]]]}
+{"book": "ahmad", "pos": 968, "short": [[0, "unseen", ["عمه"], "heading"]]}
 {"book": "ahmad", "pos": 970, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 971, "short": [[0, "unseen", ["عبيده"]]]}
 {"book": "ahmad", "pos": 972, "short": [[0, "unseen", ["عبيده"]]]}
@@ -22681,7 +22681,7 @@
 {"book": "ahmad", "pos": 1159, "short": [[0, "unseen", ["عليا"]]]}
 {"book": "ahmad", "pos": 1160, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 1162, "short": [[0, "unseen", ["رجل من اهل البصره"]]]}
-{"book": "ahmad", "pos": 1163, "short": [[0, "unseen", ["عبد خير"]]]}
+{"book": "ahmad", "pos": 1163, "short": [[0, "unseen", ["عبد خير"], "heading"]]}
 {"book": "ahmad", "pos": 1164, "short": [[0, "unseen", ["ابي الوضيء"]]]}
 {"book": "ahmad", "pos": 1165, "short": [[0, "rule", ["علي"]]]}
 {"book": "ahmad", "pos": 1167, "short": [[0, "unseen", ["علي"]]]}
@@ -22694,7 +22694,7 @@
 {"book": "ahmad", "pos": 1175, "short": [[0, "unseen", ["الشعبي", "عليا"]]]}
 {"book": "ahmad", "pos": 1178, "short": [[0, "unseen", ["ابي عبيد مولي عبد الرحمن بن عوف"]]]}
 {"book": "ahmad", "pos": 1180, "short": [[0, "unseen", ["علي"]]]}
-{"book": "ahmad", "pos": 1181, "short": [[0, "unseen", ["محمد بن"]]]}
+{"book": "ahmad", "pos": 1181, "short": [[0, "unseen", ["محمد بن"], "heading"]]}
 {"book": "ahmad", "pos": 1182, "short": [[0, "unseen", ["يزيد بن ابي صالح"]]]}
 {"book": "ahmad", "pos": 1183, "short": [[0, "unseen", ["عبد خير"]]]}
 {"book": "ahmad", "pos": 1184, "short": [[0, "unseen", ["عبد خير"]]]}
@@ -22821,7 +22821,7 @@
 {"book": "ahmad", "pos": 1333, "short": [[0, "unseen", ["ابي حيه الوادعي"]]]}
 {"book": "ahmad", "pos": 1334, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 1335, "short": [[0, "unseen", ["ابي حيه"]]]}
-{"book": "ahmad", "pos": 1336, "short": [[0, "unseen", ["ابو مطر البصري"]]]}
+{"book": "ahmad", "pos": 1336, "short": [[0, "unseen", ["ابو مطر البصري"], "heading"]]}
 {"book": "ahmad", "pos": 1337, "short": [[0, "unseen", ["ابي حيه الهمداني"]]]}
 {"book": "ahmad", "pos": 1341, "short": [[0, "unseen", ["علي"]]]}
 {"book": "ahmad", "pos": 1342, "short": [[0, "unseen", ["علي بن ابي طالب"]]]}
@@ -22894,7 +22894,7 @@
 {"book": "ahmad", "pos": 1428, "short": [[0, "rule", ["جده"]]]}
 {"book": "ahmad", "pos": 1430, "short": [[0, "rule", ["سعد"]]]}
 {"book": "ahmad", "pos": 1433, "short": [[0, "unseen", ["سعد"]]]}
-{"book": "ahmad", "pos": 1434, "short": [[0, "unseen", ["سعد"]]]}
+{"book": "ahmad", "pos": 1434, "short": [[0, "unseen", ["سعد"], "heading"]]}
 {"book": "ahmad", "pos": 1435, "short": [[0, "unseen", ["سعد بن ابي وقاص"]]]}
 {"book": "ahmad", "pos": 1438, "short": [[0, "unseen", ["ابيه"]]]}
 {"book": "ahmad", "pos": 1439, "short": [[0, "rule", ["جده"]]]}
@@ -22904,7 +22904,7 @@
 {"book": "ahmad", "pos": 1443, "short": [[0, "unseen", ["سليمان بن ابي عبد الله"]]]}
 {"book": "ahmad", "pos": 1446, "short": [[0, "unseen", ["ابيها"]]]}
 {"book": "ahmad", "pos": 1449, "short": [[0, "unseen", ["سعد بن ابي وقاص"]]]}
-{"book": "ahmad", "pos": 1455, "short": [[0, "unseen", ["عبد الحميد بن عبد الرحمن بن زيد"]]]}
+{"book": "ahmad", "pos": 1455, "short": [[0, "unseen", ["عبد الحميد بن عبد الرحمن بن زيد"], "heading"]]}
 {"book": "ahmad", "pos": 1456, "short": [[0, "unseen", ["محمد بن ابي سفيان بن جاريه"]]]}
 {"book": "ahmad", "pos": 1457, "short": [[0, "unseen", ["عائشه بنت سعد"]]]}
 {"book": "ahmad", "pos": 1458, "short": [[0, "unseen", ["عبد الله بن ابي سلمه"]]]}
@@ -22920,7 +22920,7 @@
 {"book": "ahmad", "pos": 1469, "short": [[0, "unseen", ["ابيه"]]]}
 {"book": "ahmad", "pos": 1470, "short": [[0, "rule", ["ابيه"]]]}
 {"book": "ahmad", "pos": 1471, "short": [[0, "unseen", ["ابيه"]]]}
-{"book": "ahmad", "pos": 1472, "short": [[0, "unseen", ["سعد"]]]}
+{"book": "ahmad", "pos": 1472, "short": [[0, "unseen", ["سعد"], "heading"]]}
 {"book": "ahmad", "pos": 1473, "short": [[0, "unseen", ["سعيد بن المسيب"]]]}
 {"book": "ahmad", "pos": 1474, "short": [[0, "unseen", ["ابيه"]]]}
 {"book": "ahmad", "pos": 1475, "short": [[0, "rule", ["ابيه"]]]}
@@ -22930,7 +22930,7 @@
 {"book": "ahmad", "pos": 1479, "short": [[0, "rule", ["سعد"]]]}
 {"book": "ahmad", "pos": 1480, "short": [[0, "unseen", ["سعدا"]]]}
 {"book": "ahmad", "pos": 1481, "short": [[0, "unseen", ["قيس بن ابي حازم"]]]}
-{"book": "ahmad", "pos": 1483, "short": [[0, "unseen", ["جده"]]]}
+{"book": "ahmad", "pos": 1483, "short": [[0, "unseen", ["جده"], "heading"]]}
 {"book": "ahmad", "pos": 1484, "short": [[0, "unseen", ["ابي عبد الرحمن السلمي"]]]}
 {"book": "ahmad", "pos": 1485, "short": [[0, "rule", ["سعد بن مالك"]]]}
 {"book": "ahmad", "pos": 1486, "short": [[0, "unseen", ["محمد بن عبد الله بن الحارث بن نوفل"]]]}
@@ -25961,7 +25961,7 @@
 {"book": "ahmad", "pos": 5491, "short": [[0, "unseen", ["سعد بن عبيده"]]]}
 {"book": "ahmad", "pos": 5497, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5498, "short": [[0, "unseen", ["ابن عمر"]]]}
-{"book": "ahmad", "pos": 5500, "short": [[0, "unseen", ["ابي غالب"]]]}
+{"book": "ahmad", "pos": 5500, "short": [[0, "unseen", ["ابي غالب"], "heading"]]}
 {"book": "ahmad", "pos": 5503, "short": [[0, "unseen", ["عبد الله بن عمر"]]]}
 {"book": "ahmad", "pos": 5504, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5508, "short": [[0, "rule", ["ابن عمر"]]]}
@@ -26003,7 +26003,7 @@
 {"book": "ahmad", "pos": 5557, "short": [[0, "rule", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5558, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5560, "short": [[0, "rule", ["ابن عمر"]]]}
-{"book": "ahmad", "pos": 5561, "short": [[0, "unseen", ["ابن عمر"]]]}
+{"book": "ahmad", "pos": 5561, "short": [[0, "unseen", ["ابن عمر"], "heading"]]}
 {"book": "ahmad", "pos": 5562, "short": [[0, "unseen", ["عبد الله بن عمر"]]]}
 {"book": "ahmad", "pos": 5563, "short": [[0, "unseen", ["عبد الله بن عمر"]]]}
 {"book": "ahmad", "pos": 5564, "short": [[0, "unseen", ["ابن عمر"]]]}
@@ -26039,11 +26039,11 @@
 {"book": "ahmad", "pos": 5602, "short": [[0, "unseen", ["عبد الرحمن بن سميره"]]]}
 {"book": "ahmad", "pos": 5603, "short": [[0, "unseen", ["نافع"]]]}
 {"book": "ahmad", "pos": 5604, "short": [[0, "unseen", ["خالد الحذاء"]]]}
-{"book": "ahmad", "pos": 5605, "short": [[0, "rule", ["ابن عمر"]]]}
+{"book": "ahmad", "pos": 5605, "short": [[0, "rule", ["ابن عمر"], "heading"]]}
 {"book": "ahmad", "pos": 5608, "short": [[0, "unseen", ["ابن عمر"]]]}
-{"book": "ahmad", "pos": 5609, "short": [[0, "unseen", ["عبد الله بن عمر"]]]}
+{"book": "ahmad", "pos": 5609, "short": [[0, "unseen", ["عبد الله بن عمر"], "heading"]]}
 {"book": "ahmad", "pos": 5610, "short": [[0, "unseen", ["ابيه"]]]}
-{"book": "ahmad", "pos": 5611, "short": [[0, "unseen", ["ابن عمر"]]]}
+{"book": "ahmad", "pos": 5611, "short": [[0, "unseen", ["ابن عمر"], "heading"]]}
 {"book": "ahmad", "pos": 5612, "short": [[0, "unseen", ["زيد بن اسلم"]]]}
 {"book": "ahmad", "pos": 5613, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5614, "short": [[0, "unseen", ["ابراهيم بن صالح"]]]}
@@ -26077,7 +26077,7 @@
 {"book": "ahmad", "pos": 5654, "short": [[0, "unseen", ["نافعا يزعم", "ابن عمر"]]]}
 {"book": "ahmad", "pos": 5655, "short": [[0, "rule", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5656, "short": [[0, "rule", ["ابيه"]]]}
-{"book": "ahmad", "pos": 5657, "short": [[0, "rule", ["ابن عمر"]]]}
+{"book": "ahmad", "pos": 5657, "short": [[0, "rule", ["ابن عمر"], "heading"]]}
 {"book": "ahmad", "pos": 5661, "short": [[0, "rule", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5663, "short": [[0, "rule", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5665, "short": [[0, "unseen", ["عثمان بن عبد الله بن موهب"]]]}
@@ -26093,7 +26093,7 @@
 {"book": "ahmad", "pos": 5676, "short": [[0, "rule", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5677, "short": [[0, "rule", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5678, "short": [[0, "rule", ["ابن عمر"]]]}
-{"book": "ahmad", "pos": 5679, "short": [[0, "rule", ["ابن عمر"]]]}
+{"book": "ahmad", "pos": 5679, "short": [[0, "rule", ["ابن عمر"], "heading"]]}
 {"book": "ahmad", "pos": 5680, "short": [[0, "rule", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5681, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5683, "short": [[0, "unseen", ["ابن عمر"]]]}
@@ -26117,7 +26117,7 @@
 {"book": "ahmad", "pos": 5708, "short": [[0, "rule", ["عبد الله"]]]}
 {"book": "ahmad", "pos": 5711, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5712, "short": [[0, "unseen", ["ابن عمر"]]]}
-{"book": "ahmad", "pos": 5713, "short": [[0, "rule", ["ابن عمر"]]]}
+{"book": "ahmad", "pos": 5713, "short": [[0, "rule", ["ابن عمر"], "heading"]]}
 {"book": "ahmad", "pos": 5715, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5716, "short": [[0, "unseen", ["نافع", "عبد الله بن عمر"]]]}
 {"book": "ahmad", "pos": 5717, "short": [[0, "unseen", ["ابي هريره"]]]}
@@ -26125,7 +26125,7 @@
 {"book": "ahmad", "pos": 5719, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5720, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5721, "short": [[0, "unseen", ["ابي الشعثاء"]]]}
-{"book": "ahmad", "pos": 5722, "short": [[0, "rule", ["عبد الله"]]]}
+{"book": "ahmad", "pos": 5722, "short": [[0, "rule", ["عبد الله"], "heading"]]}
 {"book": "ahmad", "pos": 5723, "short": [[0, "unseen", ["عبد الله بن عمر"]]]}
 {"book": "ahmad", "pos": 5725, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5726, "short": [[0, "unseen", ["ابن عمر"]]]}
@@ -26156,7 +26156,7 @@
 {"book": "ahmad", "pos": 5764, "short": [[0, "unseen", ["ابن عون"]]]}
 {"book": "ahmad", "pos": 5765, "short": [[0, "unseen", ["عبد الله بن دينار"]]]}
 {"book": "ahmad", "pos": 5767, "short": [[0, "unseen", ["ابي هريره"]]]}
-{"book": "ahmad", "pos": 5769, "short": [[0, "unseen", ["عبد الله بن عمر"]]]}
+{"book": "ahmad", "pos": 5769, "short": [[0, "unseen", ["عبد الله بن عمر"], "heading"]]}
 {"book": "ahmad", "pos": 5771, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5772, "short": [[0, "unseen", ["محمد بن عمرو بن عطاء بن علقمه"]]]}
 {"book": "ahmad", "pos": 5773, "short": [[0, "unseen", ["ابن شهاب", "حمزه بن عبد الله بن عمر", "ابن عمر"]]]}
@@ -26167,7 +26167,7 @@
 {"book": "ahmad", "pos": 5783, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5786, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5790, "short": [[0, "unseen", ["سالم"]]]}
-{"book": "ahmad", "pos": 5791, "short": [[0, "unseen", ["ابن عمر"]]]}
+{"book": "ahmad", "pos": 5791, "short": [[0, "unseen", ["ابن عمر"], "heading"]]}
 {"book": "ahmad", "pos": 5795, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5799, "short": [[0, "unseen", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5800, "short": [[0, "unseen", ["ابن عمر"]]]}
@@ -26223,7 +26223,7 @@
 {"book": "ahmad", "pos": 5855, "short": [[0, "unseen", ["سالم بن عبد الله"]]]}
 {"book": "ahmad", "pos": 5856, "short": [[0, "unseen", ["نافع", "عبد الله بن عمر"]]]}
 {"book": "ahmad", "pos": 5860, "short": [[0, "unseen", ["المغيره بن سلمان"]]]}
-{"book": "ahmad", "pos": 5861, "short": [[0, "rule", ["ابن عمر"]]]}
+{"book": "ahmad", "pos": 5861, "short": [[0, "rule", ["ابن عمر"], "heading"]]}
 {"book": "ahmad", "pos": 5863, "short": [[0, "unseen", ["سعيد بن عمرو"]]]}
 {"book": "ahmad", "pos": 5865, "short": [[0, "rule", ["ابن عمر"]]]}
 {"book": "ahmad", "pos": 5866, "short": [[0, "unseen", ["ابن عمر"]]]}
@@ -29054,9 +29054,9 @@
 {"book": "ahmad", "pos": 10772, "short": [[0, "unseen", ["رجل"]]]}
 {"book": "ahmad", "pos": 10773, "short": [[0, "unseen", ["شبيب ابي روح"]]]}
 {"book": "ahmad", "pos": 10778, "short": [[0, "unseen", ["ابي هريره"]]]}
-{"book": "ahmad", "pos": 10781, "short": [[0, "unseen", ["ابي الصديق"]]]}
+{"book": "ahmad", "pos": 10781, "short": [[0, "unseen", ["ابي الصديق"], "heading"]]}
 {"book": "ahmad", "pos": 10784, "short": [[0, "unseen", ["ابي سعيد"]]]}
-{"book": "ahmad", "pos": 10787, "short": [[0, "unseen", ["ابي سعيد"]]]}
+{"book": "ahmad", "pos": 10787, "short": [[0, "unseen", ["ابي سعيد"], "heading"]]}
 {"book": "ahmad", "pos": 10793, "short": [[0, "unseen", ["ابي سعيد"]]]}
 {"book": "ahmad", "pos": 10794, "short": [[0, "unseen", ["ابي سعيد الخدري"]]]}
 {"book": "ahmad", "pos": 10796, "short": [[0, "unseen", ["ابي سعيد"]]]}
@@ -29083,7 +29083,7 @@
 {"book": "ahmad", "pos": 10848, "short": [[0, "unseen", ["عبد الله بن خباب"]]]}
 {"book": "ahmad", "pos": 10849, "short": [[0, "unseen", ["جابر"]]]}
 {"book": "ahmad", "pos": 10852, "short": [[0, "unseen", ["ابي يعقوب الحناط"]]]}
-{"book": "ahmad", "pos": 10855, "short": [[0, "unseen", ["ابي سعيد الخدري"]]]}
+{"book": "ahmad", "pos": 10855, "short": [[0, "unseen", ["ابي سعيد الخدري"], "heading"]]}
 {"book": "ahmad", "pos": 10856, "short": [[0, "unseen", ["ابي سعيد الخدري"]]]}
 {"book": "ahmad", "pos": 10860, "short": [[0, "unseen", ["ابي سعيد الخدري"]]]}
 {"book": "ahmad", "pos": 10862, "short": [[0, "unseen", ["ابي سعيد الخدري"]]]}
@@ -29100,7 +29100,7 @@
 {"book": "ahmad", "pos": 10884, "short": [[0, "unseen", ["ابي هريره"]]]}
 {"book": "ahmad", "pos": 10885, "short": [[0, "unseen", ["ابي سعيد الخدري"]]]}
 {"book": "ahmad", "pos": 10886, "short": [[0, "unseen", ["ابي سعيد الخدري"]]]}
-{"book": "ahmad", "pos": 10887, "short": [[0, "unseen", ["ابي سعيد الخدري"]]]}
+{"book": "ahmad", "pos": 10887, "short": [[0, "unseen", ["ابي سعيد الخدري"], "heading"]]}
 {"book": "ahmad", "pos": 10889, "short": [[0, "unseen", ["ابي نضره العوقي", "ابا سعيد الخدري"]]]}
 {"book": "ahmad", "pos": 10893, "short": [[0, "unseen", ["ابي سعيد الخدري اراه"]]]}
 {"book": "ahmad", "pos": 10897, "short": [[0, "unseen", ["ابي سعيد الخدري"]]]}
@@ -29433,7 +29433,7 @@
 {"book": "ahmad", "pos": 11700, "short": [[0, "unseen", ["انس"]]]}
 {"book": "ahmad", "pos": 11701, "short": [[0, "rule", ["انس"]]]}
 {"book": "ahmad", "pos": 11704, "short": [[0, "rule", ["انس"]]]}
-{"book": "ahmad", "pos": 11708, "short": [[0, "rule", ["انس بن مالك"]]]}
+{"book": "ahmad", "pos": 11708, "short": [[0, "rule", ["انس بن مالك"], "heading"]]}
 {"book": "ahmad", "pos": 11710, "short": [[0, "unseen", ["انس بن مالك"]]]}
 {"book": "ahmad", "pos": 11711, "short": [[0, "rule", ["انس بن مالك"]]]}
 {"book": "ahmad", "pos": 11717, "short": [[0, "rule", ["انس"]]]}
@@ -29449,7 +29449,7 @@
 {"book": "ahmad", "pos": 11744, "short": [[0, "unseen", ["انس"]]]}
 {"book": "ahmad", "pos": 11745, "short": [[0, "unseen", ["انس بن مالك"]]]}
 {"book": "ahmad", "pos": 11746, "short": [[0, "rule", ["انس"]]]}
-{"book": "ahmad", "pos": 11749, "short": [[0, "rule", ["انس"]]]}
+{"book": "ahmad", "pos": 11749, "short": [[0, "rule", ["انس"], "heading"]]}
 {"book": "ahmad", "pos": 11753, "short": [[0, "unseen", ["العلاء بن عبد الرحمن"]]]}
 {"book": "ahmad", "pos": 11754, "short": [[0, "unseen", ["انس بن مالك"]]]}
 {"book": "ahmad", "pos": 11755, "short": [[0, "unseen", ["انس بن مالك"]]]}
@@ -30736,12 +30736,12 @@
 {"book": "ahmad", "pos": 14013, "short": [[0, "rule", ["جابر"]]]}
 {"book": "ahmad", "pos": 14014, "short": [[0, "rule", ["جابر"]]]}
 {"book": "ahmad", "pos": 14015, "short": [[0, "rule", ["جابر"]]]}
-{"book": "ahmad", "pos": 14017, "short": [[0, "rule", ["جابر"]]]}
+{"book": "ahmad", "pos": 14017, "short": [[0, "rule", ["جابر"], "heading"]]}
 {"book": "ahmad", "pos": 14020, "short": [[0, "rule", ["جابر"]]]}
 {"book": "ahmad", "pos": 14021, "short": [[0, "rule", ["جابر"]]]}
 {"book": "ahmad", "pos": 14024, "short": [[0, "rule", ["جابر"]]]}
 {"book": "ahmad", "pos": 14026, "short": [[0, "unseen", ["يحيي بن ابي كثير"]]]}
-{"book": "ahmad", "pos": 14027, "short": [[0, "unseen", ["يحيي بن ابي كثير"]]]}
+{"book": "ahmad", "pos": 14027, "short": [[0, "unseen", ["يحيي بن ابي كثير"], "heading"]]}
 {"book": "ahmad", "pos": 14029, "short": [[0, "unseen", ["جابر"]]]}
 {"book": "ahmad", "pos": 14032, "short": [[0, "unseen", ["جابر"]]]}
 {"book": "ahmad", "pos": 14038, "short": [[0, "unseen", ["جابر"]]]}
@@ -30752,7 +30752,7 @@
 {"book": "ahmad", "pos": 14059, "short": [[0, "unseen", ["سليمان بن عتيق"]]]}
 {"book": "ahmad", "pos": 14064, "short": [[0, "unseen", ["جابر بن عبد الله الانصاري"]]]}
 {"book": "ahmad", "pos": 14068, "short": [[0, "unseen", ["الذيال بن حرمله امرت"]]]}
-{"book": "ahmad", "pos": 14069, "short": [[0, "rule", ["جابر"]]]}
+{"book": "ahmad", "pos": 14069, "short": [[0, "rule", ["جابر"], "heading"]]}
 {"book": "ahmad", "pos": 14070, "short": [[0, "unseen", ["جابر بن عبد الله"]]]}
 {"book": "ahmad", "pos": 14071, "short": [[0, "unseen", ["ابو الزبير", "جابر بن عبد الله"]]]}
 {"book": "ahmad", "pos": 14072, "short": [[0, "rule", ["جابر"]]]}
@@ -30887,7 +30887,7 @@
 {"book": "ahmad", "pos": 14267, "short": [[0, "unseen", ["جابر بن عبد الله"]]]}
 {"book": "ahmad", "pos": 14268, "short": [[0, "unseen", ["طلق بن حبيب"]]]}
 {"book": "ahmad", "pos": 14272, "short": [[0, "unseen", ["جابر بن عبد الله"]]]}
-{"book": "ahmad", "pos": 14273, "short": [[0, "unseen", ["جابر"]]]}
+{"book": "ahmad", "pos": 14273, "short": [[0, "unseen", ["جابر"], "heading"]]}
 {"book": "ahmad", "pos": 14274, "short": [[0, "unseen", ["جابر"]]]}
 {"book": "ahmad", "pos": 14277, "short": [[0, "rule", ["جابر"]]]}
 {"book": "ahmad", "pos": 14279, "short": [[0, "rule", ["جابر"]]]}

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B16 report on chains that stop too early (2026-12-27), `automation/demos/2026-12-27-2337-B16.md`. Each automated run adds a note under
+**Latest demo:** A14 marks on chains that end too early (2026-12-27), `automation/demos/2026-12-28-0245-A14.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -148,6 +148,9 @@ To check that everything works, run `./run_demo.sh --check`.
 8. **How to read this** explains every number on screen.
 
 ## What's new
+
+- **A14 (2026-12-27):** a hadith page now says when the stored chain stops before the isnad does, and shows behind the last card the names the text goes on with, often the
+  Companion. Beside the score it says how many names the score leaves out. 39,148 pages of the Six Books and Musnad Aḥmad have this. No score changed.
 
 - **B16 (2026-12-27):** a report, nothing new on screen. In the Six Books and Aḥmad 68% of the stored chains stop before the last man of the isnad, often the Companion, and 73% of the
   stored scores there use such a chain. Compare the text and the chain at `#/hadith/bukhari/@927`: the text goes on «from Ibn ʿUmar», the chain ends at Nāfiʿ. See

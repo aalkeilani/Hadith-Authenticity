@@ -206,7 +206,7 @@ class TestPanel(unittest.TestCase):
         # Bukhari 54: the row of Yahya b. Sa'id is linked twice, first for Malik and then rightly
         js = JS["static"]
         code = shared("static").replace("function wrongCard", "function _unused") + js[js.index("const KIN_LABEL"):js.index("// A1: per-hop")] + """
-const esc = String, pct = String, hopTable = () => "", chainHtml = (ch, b, raw) => "<" + raw.join("|") + ">";
+const esc = String, pct = String, shortAt = () => undefined, hopTable = () => "", chainHtml = (ch, b, raw) => "<" + raw.join("|") + ">";
 const y = { uid: 7 }, u = { fused: 1, chains_resolved: [[y, y]], wrong_links: [{ chain: 0, link: 0, written: "Malik", kind: "name" }],
   candidate: { chains: [[5, 7]], names: [["Malik", "Yahya"]], chains_resolved: [], chain_check: {} } };
 console.log(JSON.stringify(compareHtml(u).includes("<Malik|Yahya>")));"""

@@ -93,6 +93,7 @@ CREATE TABLE candidate (book TEXT, num_ascii TEXT, chains TEXT, names TEXT, fuse
 CREATE TABLE recut (book TEXT, pos INTEGER, kinds TEXT, segs TEXT, names TEXT, scores TEXT, sections TEXT, PRIMARY KEY (book, pos));
 CREATE TABLE chapter (book TEXT, pos INTEGER, state TEXT, chapter TEXT, sure INTEGER, PRIMARY KEY (book, pos));
 CREATE TABLE wrong_links (book TEXT, pos INTEGER, chain INTEGER, link INTEGER, uid INTEGER, written TEXT, likely INTEGER, kind TEXT);
+CREATE TABLE short_chains (book TEXT, pos INTEGER, chain INTEGER, names TEXT, heading INTEGER, PRIMARY KEY (book, pos, chain));
 CREATE TABLE cluster_members (cluster INTEGER, unit_id INTEGER, book TEXT, num TEXT, status TEXT);
 CREATE TABLE clusters (cluster INTEGER PRIMARY KEY, books TEXT, n_units INTEGER,
     fused REAL, best_single REAL, bottleneck INTEGER, book_scores TEXT);
@@ -431,6 +432,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
 
     import wrong_panel   # A10: links that go to the wrong man (B10, B11, D6, B13 and B14 audits, not canonical)
     stats.update(wrong_panel.add(con))
+    import short_panel   # A14: chains that end before the isnad does (B16 audit, not canonical)
+    stats.update(short_panel.add(con))
 
     con.executescript(INDEXES)
     con.execute(
@@ -448,7 +451,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "unit texts matched by position from docs/proposals/unit_texts (NOT canonical); "
         "rebuilt clusters from docs/proposals/clusters (NOT canonical); "
         "Companion badge from docs/proposals/companion_flag_rows.jsonl (NOT canonical); "
-        "wrong links marked from docs/proposals/wrong_bindings_units.jsonl, namesake_bindings_units.jsonl, kin_words_units.jsonl, no_name_units.jsonl, grandfather_links_units.jsonl and phrase_links_units.jsonl (NOT canonical)",))
+        "wrong links marked from docs/proposals/wrong_bindings_units.jsonl, namesake_bindings_units.jsonl, kin_words_units.jsonl, no_name_units.jsonl, grandfather_links_units.jsonl and phrase_links_units.jsonl (NOT canonical); "
+        "chains that end too early marked from docs/proposals/short_chains_units.jsonl (NOT canonical)",))
     con.commit()
     con.close()
     return stats

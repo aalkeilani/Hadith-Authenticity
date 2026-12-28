@@ -11,7 +11,8 @@ The reader is run again here step by step, to know where in the text each stored
 the text says directly after that place.  A chain is called short only if the next words are a link word and a name.
 
 --write fills docs/proposals/short_chains.json (counts) and short_chains_units.jsonl, one line per hadith:
-{"book", "pos", "short": [[chain, cause, [the names left out]], ...]}.  --sample prints N random short chains (with --whole:
+{"book", "pos", "short": [[chain, cause, [the names left out]], ...]}, with "heading" as a fourth item where Ahmad's section heading
+chose the last row.  --sample prints N random short chains (with --whole:
 chains called whole) and their text.  About a minute; needs numpy and scipy, because it loads the engine's own reader."""
 import argparse
 import json
@@ -251,7 +252,7 @@ def count_all(units, texts, reader, fused):
                 count[f"last name left out: {role}"] += 1
                 count["names left out: " + ("1" if len(lost) == 1 else "2" if len(lost) == 2 else "3 or more")] += 1
             chains.append({"book": book, "pos": pos, "chain": c, "verdict": verdict, "why": why, "written": written,
-                           "lost": [" ".join(w) for w, _ in lost], "kinds": [k for _, k in lost], "tail": src[2], "scored": in_score, "holes": holes})
+                           "lost": [" ".join(w) for w, _ in lost], "kinds": [k for _, k in lost], "heading": chain[-1][2], "tail": src[2], "scored": in_score, "holes": holes})
         for key, label in (("short", "hadiths with a short chain"), ("scored short", "scored hadiths that use a short chain"),
                            ("swallowed", "hadiths with a swallowed name"), ("hole", "hadiths with a name left out in the middle")):
             count[label] += bool(hit[key])
@@ -352,7 +353,7 @@ def main():
         cause = {RULE: "rule", UNSEEN: "unseen", LIMIT: "limit", JOINS: "joins"}
         for ch in chains:
             if ch["verdict"] == "short":
-                lines[ch["book"], ch["pos"]].append([ch["chain"], cause[ch["why"]], ch["lost"]])
+                lines[ch["book"], ch["pos"]].append([ch["chain"], cause[ch["why"]], ch["lost"], *(["heading"] if ch["heading"] else [])])
         (DOCS / "short_chains_units.jsonl").write_text("".join(
             json.dumps({"book": b, "pos": p, "short": s}, ensure_ascii=False) + "\n" for (b, p), s in lines.items()), encoding="utf-8", newline="\n")
 

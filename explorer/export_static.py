@@ -17,6 +17,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import chapter_panel  # noqa: E402
 import recut_panel  # noqa: E402
+import short_panel  # noqa: E402
 import wrong_panel  # noqa: E402
 from build_index import DEFAULT_DB, build  # noqa: E402
 
@@ -132,6 +133,15 @@ def main():
         if rows:
             stored = {(b, p): json.loads(c) for b, p, c in con.execute("SELECT book, pos, chains FROM units")}
             sizes["wrong_links.json"] = dump("wrong_links.json", wrong_panel.pack(rows, stored))
+    except sqlite3.OperationalError:
+        pass
+
+    # short_chains.json (A14): the chains that end too early, see short_panel.pack
+    (OUT / "short_chains.json").unlink(missing_ok=True)
+    try:
+        rows = con.execute("SELECT book, pos, chain, names, heading FROM short_chains ORDER BY book, pos, chain").fetchall()
+        if rows:
+            sizes["short_chains.json"] = dump("short_chains.json", short_panel.pack(rows))
     except sqlite3.OperationalError:
         pass
 
