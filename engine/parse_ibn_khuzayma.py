@@ -174,7 +174,7 @@ def clean_head(raw):
     # dash asides: "- وهذا حديث المخزومي -", "- يعني -"
     s = re.sub(r'[-–—][ \t]*((?:[' + AR + r']+[ \t:]+){0,11}[' + AR + r']+)[ \t:]*[-–—]', ' ', s)
     s = s.replace('…', ' . ')
-    s = re.sub(r'قرأت على|قرات على', ' قراتعلى ', s)
+    s = re.sub(r'قرأت على|قرات على|قرأنا على', ' قراتعلى ', s)
     s = re.sub(r'قرئ على', ' قرئعلى ', s)
     s = re.sub(r'كل هؤلاء', ' كلهم ', s)
     s = re.sub(r'(?<![' + AR + r'])مرة أخرى(?![' + AR + r'])', ' ', s)
@@ -183,10 +183,10 @@ def clean_head(raw):
     s = re.sub(r'(?<![' + AR + r'])(ثنا|نا|حدثنا|أخبرنا|حدثني|أخبرني|أنبأنا)\s+به(?![' + AR + r'])', r'\1', s)
     s = re.sub(r'كتب إلي(?![' + AR + r'])', ' كتبإلي ', s)
     s = re.sub(r'سمعه من(?![' + AR + r'])', ' سمعهمن ', s)
-    s = re.sub(r'سمعته من(?![' + AR + r'])', ' سمعهمن ', s)
-    s = re.sub(r'حفظته\s+(?:عن|من)(?![' + AR + r'])', ' حفظتهمن ', s)     # حفظته عن/من X (rule b)
-    s = re.sub(r'[،,]?\s*وهذا\s*[،,]?\s*(?:حديث|لفظ)(?:\s+(?!(?:ثنا|نا|حدثنا|أخبرنا|قالا|قالوا|قال)(?![' + AR
-               + r']))[' + AR + r']+){1,2}', ' ', s)
+    s = re.sub(r'سمعته (?:من|عن)(?![' + AR + r'])', ' سمعهمن ', s)
+    s = re.sub(r'حفظ(?:ته|ناه)\s+(?:عن|من)(?![' + AR + r'])', ' حفظتهمن ', s)     # حفظته عن/من X (rule b)
+    s = re.sub(r'[،,]?\s*وهذا\s*[،,]?\s*(?:حديث|لفظ)(?:\s+(?!(?:ثنا|نا|حدثنا|أخبرنا|قالا|قالوا|قال|بن)(?![' + AR
+               + r']))[' + AR + r']+){1,2}(?:\s+بن\s+[' + AR + r']+)*', ' ', s)
     s = re.sub(r'[،,]?\s*وأنا أسمع', ' ', s)
     s = re.sub(r'"\s*[\u0660-\u06690-9]+\s*"', ' ', s)          # " ١ " footnote marks
     s = re.sub(r'\[\s*([' + AR + r' ،,]+?)\s*\]', r' \1 ', s)       # [ خالد ], [حدثنا سفيان، عن] editorial supply
@@ -217,6 +217,7 @@ def clean_head(raw):
     s = re.sub(r'(?<![' + AR + r'])بن(?=أ|إ|ال|عبد)', 'بن ', s)
     s = re.sub(r'(?<=[' + AR + r']{3})(عن|ذكر|حدثنا|أخبرنا)(?=\s)', r' \1', s)
     s = s.replace('اللهبن', 'الله بن')
+    s = re.sub(r'(?<=قال )خبرنا(?=\s+(?!عن)[' + AR + r']+ بن\s)', 'أخبرنا', s)      # «قال خبرنا معتمر بن سليمان»
     s = re.sub(r'(?<![' + AR + r'])بن(?=ذكر)', 'بن ', s)
     s = re.sub(r'\s(?:من أصل كتابه|من كتابه|في كتابه|إملاء من حفظه|إملاء)(?=\s*[،,:]?\s*(?:قال|قالا|قالوا|حدثنا|أخبرنا|ثنا|نا)(?![' + AR + r']))', ' ', s)
     s = re.sub(r'\s+(هو|يعني)\s*:\s*', r' \1 ', s)
@@ -485,7 +486,7 @@ def read_mubham(tokens, i, cfg):
     return (words, j) if len(words) > 1 else None
 
 
-STOPWORDS |= {'علمه', 'علمها', 'علمهم', 'يسال', 'تسال'}      # decision 136: verbs, never part of a name
+STOPWORDS |= {'حجة', 'اصله', 'علمه', 'علمها', 'علمهم', 'يسال', 'تسال'}      # decision 136: verbs, never part of a name
 
 
 def read_name(tokens, i, cfg):
@@ -926,6 +927,81 @@ def names_prophet(body):
     return PROPHET_REF_RE.search(HIS_KIN_RE.sub(' ', ' '.join(part))) is not None
 
 
+GLOSS_VERBS = {'يسكن', 'يسمي', 'ينزل', 'يقال', 'يكني'}
+ISMS_YT = {'يزيد', 'يحيي', 'يعقوب', 'يونس', 'يوسف', 'يسار', 'تميم'}
+GLOSS_FRAMES = {'عن', 'حدثنا', 'حدثني', 'اخبرنا', 'اخبرني', 'انبانا', 'ثنا', 'نا'}
+
+
+def past_gloss(tokens, j, cfg):
+    """The next transmission word after «وهو أبو بشر، عن», «وكان من أعلم الأنصار، حدثني», «يعني عن»; j itself when the words
+    after the man are something he did («كان ينهى عن», «وهو يسأل عن»)."""
+    k = akey(tok(tokens, j))
+    if k not in ('وهو', 'هو', 'وهي', 'هي', 'يعني', 'وكان', 'وكانت'):
+        return j
+    k1 = akey(tok(tokens, j + 1))
+    if (k1[:1] in ('ي', 'ت') and k1 not in GLOSS_VERBS | ISMS_YT) or k1 in ('اذا', 'لا', 'ربما', 'سئل', 'سال', 'نهي', 'علي', 'في'):
+        return j
+    for q in range(j + 1, min(len(tokens), j + 13)):
+        if frame_of(tokens[q], cfg) or akey(tokens[q]) in CONV_WORDS:
+            return q if akey(tokens[q]).lstrip('و') in GLOSS_FRAMES or akey(tokens[q]) in CONV_WORDS else j
+        if akey(tokens[q]) in ('قال', 'قالت') and akey(tok(tokens, skip_p(tokens, q + 1))) in GLOSS_FRAMES - {'عن'}:
+            return q
+        if not (is_word(tokens[q]) or tokens[q] in ('،', ',')) or akey(tokens[q]) in ('ان', 'انه', 'انها', 'قال', 'قالت') \
+                or is_prophet(tokens, q):
+            break
+    return j
+
+
+TOLD_US = {'حدثنا', 'حدثني', 'اخبرنا', 'اخبرني', 'انبانا', 'ثنا', 'نا'}
+STORY = {'ان', 'انه', 'انها', 'سالت', 'سالته', 'سال', 'سئل', 'قلت', 'رايت', 'كان', 'كنا', 'كنت', 'اتيت', 'لقيت', 'دخلت', 'جاء', 'ح', 'سمع', 'سمعت',
+         'مثل', 'مثله', 'بمثله', 'نحو', 'نحوه', 'بنحوه', 'هكذا'}
+
+
+def past_remark(tokens, j, cfg):
+    """The «حدثنا» after a remark of place, office, time or kin, or after a second man («ببيت المقدس، قال: حدثنا», «إمام مسجد
+    الجامع بأنطاكية، قال: حدثنا», «وعبد الواحد بن غياث، قال: حدثنا»); j itself when the words are a story."""
+    remark = akey(tok(tokens, j)) in ('وكان', 'وكانت')
+    for q in range(j, min(len(tokens), j + 14)):
+        k = akey(tokens[q])
+        if k in ('قال', 'قالا', 'قالوا', 'فقال', 'قا', 'قالك'):
+            q2 = skip_p(tokens, q + 1)
+            return q2 if akey(tok(tokens, q2)) in TOLD_US and not is_prophet(tokens, q2 + 1) else j
+        if k in TOLD_US:
+            return q if not is_prophet(tokens, q + 1) else j
+        if not (is_word(tokens[q]) or tokens[q] in ('،', ',')) or frame_of(tokens[q], cfg) or k in STORY or is_prophet(tokens, q) \
+                or (k[:1] in ('ي', 'ت') and k not in ISMS_YT | GLOSS_VERBS and not remark):
+            break
+    return j
+
+
+def said_by(tokens, j, cfg, cur, routes):
+    """«شعبة، قال واقد: أخبرني عن أبيه», «قال القعنبي عن مالك», «وقال عيسى: عن عمرو» after a man of the chain.
+    Returns (the new man or None, where to go on), or None when it is no such clause."""
+    w, j2 = read_name(tokens, skip_p(tokens, j + 1), cfg)
+    if not w or not is_named(w) or trim_terminal(' '.join(w)) != ' '.join(w):
+        return None
+    nm = finish_name(w, 'tell')
+    if len(nm) < 2 or akey(w[0]) in {'بلغني', 'بلغنا', 'سالته', 'سالتها', 'سالناه', 'حفظناه', 'حفظته', 'سمعته', 'سمعناه'}:
+        return None                        # «قال: بلغني عن», «قال: سألته عن المرأة»: a verb, no man
+    q = skip_p(tokens, j2)
+    while tok(tokens, q) == ':':
+        q = skip_p(tokens, q + 1)
+    if akey(tok(tokens, q)) in ('يعني', 'اراه'):
+        q = next((x for x in range(q + 1, min(len(tokens), q + 8)) if frame_of(tokens[x], cfg)), q)
+    if akey(tok(tokens, q)) not in GLOSS_FRAMES:
+        return None
+    known = any(name_match(nm, a) or (len(akey(nm).split()) == 1 and akey(nm) in akey(a).split())
+                for r_ in [cur] + [x[0] for x in routes] for lv in r_ for a in lv)
+    w3, j3 = read_name(tokens, skip_p(tokens, q + 1), cfg)
+    if w3 and any(name_match(finish_name(w3, 'an'), a) for a in cur[-1]):      # «وقال عيسى: عن عمرو بن الحارث»: the same man again
+        return None, j3
+    if known:
+        return (None, q) if akey(tok(tokens, q)) == 'عن' and akey(tok(tokens, j)) == 'قال' else None
+    if akey(tok(tokens, j)) != 'قال' or not cur or is_prophet(tokens, skip_p(tokens, j + 1)):
+        return None
+    return nm, q
+
+
 def past_aside(tokens, j, cfg):
     """Where «أخبره» stands after an aside («وكان من أصحاب رسول الله ﷺ», «الذي يقال له سيف الله»); j itself when it does not come."""
     for jq in range(j + 1, min(len(tokens), j + 12)):
@@ -1280,6 +1356,11 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                     i = j2
                     continue
                 break
+            jg = past_gloss(tokens, j, cfg)
+            if jg != j:
+                j = jg
+                t = tok(tokens, j)
+                k = akey(t)
             ja1 = skip_p(tokens, j + 1)
             ka1 = akey(tok(tokens, ja1)) if k in ANNA_PRON else ''
             if ka1 in ('قال', 'قالت', 'قالا', 'قالوا'):      # "أنه قال: سمعت X"
@@ -1363,12 +1444,24 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                     if frame_of(tok(tokens, j), cfg) or tok(tokens, j) == 'ح':
                         i = j
                         continue
+                    if akey(tok(tokens, j)) == 'ان':       # «وقال عيسى: عن عمرو بن الحارث أن بكيرا، حدثه»
+                        resume = True
+                        continue
                     break
                 ja = attribution(tokens, j, cfg, cur)
-                if ja is not None:
+                if ja is not None and (frame_of(tok(tokens, skip_p(tokens, ja)), cfg) or said_by(tokens, j, cfg, cur, routes) is None):
                     used_attr = True
                     i = ja
                     cont = True
+                    continue
+                sb = said_by(tokens, j, cfg, cur, routes) if cur else None
+                if sb is not None:
+                    if sb[0]:
+                        cur.append([sb[0]])
+                    last_end = i = sb[1]
+                    cont = True
+                    if not frame_of(tok(tokens, i), cfg):
+                        resume = True
                     continue
             if k in ENC_ALA or k in ENC_DIRECT:          # "… دخلنا على X" (rule b)
                 enc = encounter(tokens, j, cfg)
@@ -1633,6 +1726,11 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                 if nxt is None:
                     break
                 i = nxt
+                cont = True
+                continue
+            jr = past_remark(tokens, j, cfg)
+            if jr != j:
+                i = jr
                 cont = True
                 continue
             break
