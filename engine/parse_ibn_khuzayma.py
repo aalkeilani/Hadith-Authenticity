@@ -1325,9 +1325,10 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                 first = False
                 cont = False
                 level, i = read_level(tokens, skip_p(tokens, i) if tok(tokens, i) == ':' else i, cfg, ctx)      # «حدثنا: يعقوب»
-                if level and cur and prev_key in ('سمعت', 'سمعنا') and akey(level[0]) == 'رجل' and \
-                        akey(tok(tokens, skip_p(tokens, i))) == 'يقرا':       # «سمعت رجلا يقرأ آية»: heard in the story
-                    break
+                if level and cur and prev_key in ('سمعت', 'سمعنا') and akey(level[0]).split()[:2] == ['رجل', 'يقرا']:
+                    break                                   # «سمعت رجلا يقرأ آية»: heard in the story
+                if len(level) > 1:                          # «والحسين بن عيسى البسطامي وجماعة»: nobody by name
+                    level = [x for x in level if akey(x).split()[0] != 'جماعة'] or level
                 if not level:
                     j = i
                     lac = False
@@ -1492,6 +1493,8 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                 if sb is not None:
                     if sb[0]:
                         cur.append([sb[0]])
+                    else:                                   # «قال وكيع: عن الزرقي»: perhaps the man before, by his nisba
+                        again = True
                     last_end = i = sb[1]
                     cont = True
                     if not frame_of(tok(tokens, i), cfg):
@@ -1818,7 +1821,7 @@ def new_teacher(tokens, i, cfg, sure=False):
     if sure:
         return any(akey(x) in CONV_WORDS for x in tokens[i:i + 25]) and FIRST[akey(nm)] >= 5 and FIRST[akey(nm)] > 4 * (INNER[akey(nm)] - FIRST[akey(nm)])
     if akey(tok(tokens, p)) in NONFRAME_TELL:      # but «أن ابن وهب أخبرهم، وأخبرني أنس بن عياض» goes on
-        return 2 * FIRST[akey(nm)] >= INNER[akey(nm)]
+        return FIRST[akey(nm)] > 0 and 2 * FIRST[akey(nm)] >= INNER[akey(nm)]
     return opens_chains(nm)
 
 
@@ -1837,23 +1840,24 @@ def read_twice(read):
     who stands behind whom in all units, now that the plain cases are split. Third: the result."""
     for c in (NEXT, LASTS, INNER, FIRST):
         c.clear()
-    for u in read():
-        if len(u['chains']) == 1 and len(u['chains'][0]) > 2:
-            c = [akey(x) for x in u['chains'][0]]
-            FIRST[c[0]] += 1
-            LASTS[c[-1]] += 1
-            INNER.update(c[:-1])
-            NEXT.update(zip(c, c[1:]))
-    pairs = Counter()
-    for u in read():
-        if 'joined to the shared suffix by depth' not in u.get('notes', ''):
-            pairs.update({(akey(x), akey(y)) for c in u['chains'] for x, y in zip(c, c[1:])})
-    NEXT.clear()
-    NEXT.update(pairs)
-    units = read()
-    for c in (NEXT, LASTS, INNER, FIRST):
-        c.clear()
-    return units
+    try:
+        for u in read():
+            if len(u['chains']) == 1 and len(u['chains'][0]) > 2:
+                c = [akey(x) for x in u['chains'][0]]
+                FIRST[c[0]] += 1
+                LASTS[c[-1]] += 1
+                INNER.update(c[:-1])
+                NEXT.update(zip(c, c[1:]))
+        pairs = Counter()
+        for u in read():
+            if 'joined to the shared suffix by depth' not in u.get('notes', ''):
+                pairs.update({(akey(x), akey(y)) for c in u['chains'] for x, y in zip(c, c[1:])})
+        NEXT.clear()
+        NEXT.update(pairs)
+        return read()
+    finally:
+        for c in (NEXT, LASTS, INNER, FIRST):
+            c.clear()
 
 
 def same_name(a, b):
@@ -1941,7 +1945,7 @@ def complete(levels, final, fconv):
                                or p and len(levels) > 1 and any(same_name(a, b) for a in levels[-2] for b in final[p - 1])):
             idx = p
     if idx is None:                  # decision 136: the same man in a longer or shorter form
-        idx = next((p for p in reversed(range(len(final))) if any(name_match(a, b) for a in last for b in final[p])), None)
+        idx = next((p for p in reversed(range(len(final))) if any(name_match(a, b) and akey(a) not in KIN_NAMES for a in last for b in final[p])), None)
     if fconv is not None:
         if idx is None and any(same_name(a, b) for a in last for b in final[fconv]):
             return levels[:-1] + [max(levels[-1], final[fconv], key=lambda lv: max(map(len, lv)))

@@ -76,7 +76,7 @@ narrator widens the interval rather than zeroing the score.
     more units carry the label MARFU_MUSNAD. Scores for 63,089 units. See `collaboration/decisions/135-skipped-narrators.md`.
   - Item-6 parsers (decision 136) — **promoted to `data/canonical/` on `claude/136-item6-skipped` (ruling 151, review 152)**. The parsers of the Muwatta, Darimi, Ibn Khuzayma and Ibn Hibban read chains to
     their end and leave out men of the story. 13,643 of these units have a score (was 13,537); clusters 6,793 (was 6,269). See `collaboration/decisions/136-item6-parsers.md`.
-  - Joined routes (decision 137) — **promoted to `data/canonical/` on `claude/137-joined-routes` (review 153)**. The same four parsers split two routes that the books print as one line; 102 units change,
+  - Joined routes (decision 137) — **promoted to `data/canonical/` on `claude/137-joined-routes` (review 153)**. The same four parsers split two routes that the books print as one line; 107 units change,
     13,653 have a score (was 13,643), none is lost. See `collaboration/decisions/137-joined-routes.md`.
 
 Frozen benchmarks: Spearman ρ 0.708 against held-out Taqrib grades

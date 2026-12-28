@@ -23,13 +23,13 @@ Scores are evidence-weighted estimates with intervals, not rulings.
 | `layer3_edges_ent23.jsonl` | Layer-3 P_link edges, ent23 | `engine/layer3_build_ent22.py` on g6 | `A66E45768209825B` |
 | `six_books_fused_v70.json` | Six Books scores; Muslim rows also carry `unit`, `n_own`, `attached` | `engine/fusion_v49e20.py` | `A020BB9DFA882754` |
 | `musnad_ahmad_scored_v12.json` | Musnad Aḥmad scores | `engine/musnad_fusion15.py` | `5FD1F4C3A40057F3` |
-| `item6_books_fused_v11.json` | Muwaṭṭaʾ, Dārimī, Ibn Khuzayma, Ibn Ḥibbān scores | `engine/item6_fusion11.py` | `D0AD4D6E3F933E49` |
-| `a2_labels_v11.jsonl` | A2 terminal labels (MARFU_MUSNAD … UNRESOLVED), a column beside the score | `engine/a2_run11.py` + `a2_classify3.py` | `6CDBCB548F0BCD1D` |
+| `item6_books_fused_v11.json` | Muwaṭṭaʾ, Dārimī, Ibn Khuzayma, Ibn Ḥibbān scores | `engine/item6_fusion11.py` | `0100168FF7E75830` |
+| `a2_labels_v11.jsonl` | A2 terminal labels (MARFU_MUSNAD … UNRESOLVED), a column beside the score | `engine/a2_run11.py` + `a2_classify3.py` | `B27DFF7A9490EB14` |
 | `eleven_books_clusters_stem18.json` | matn clusters (6,797), deterministic | `engine/cluster_stem18.py` | `45D41EE91685B5C2` |
-| `item7_cluster_units_v13.jsonl` | per-unit stem signatures and Companion anchors | `engine/cluster_stem18.py` | `A8DA107DD6EEA8F5` |
-| `eleven_books_clusters_fused_stem18.json` | cluster-level fused scores | `engine/cluster_fuse26.py` | `89A8DE1E602F14B9` |
-| `tahdhib_core_columns_v13.jsonl` | Item D core columns | `engine/itemD_build13.py` | `AE1E9CB4BAE8B7DC` |
-| `report_layer_intervals_v13.jsonl` | Item G Monte Carlo intervals (S_05 / S_50 / S_95) | `engine/itemG_mc13.py` | `6D4DDC222293689D` |
+| `item7_cluster_units_v13.jsonl` | per-unit stem signatures and Companion anchors | `engine/cluster_stem18.py` | `9BEE1D711FC4B7A3` |
+| `eleven_books_clusters_fused_stem18.json` | cluster-level fused scores | `engine/cluster_fuse26.py` | `AF1B55B373952C3B` |
+| `tahdhib_core_columns_v13.jsonl` | Item D core columns | `engine/itemD_build13.py` | `44B6BAA70021D927` |
+| `report_layer_intervals_v13.jsonl` | Item G Monte Carlo intervals (S_05 / S_50 / S_95) | `engine/itemG_mc13.py` | `464A0E3F4B6FE307` |
 
 The hashes are of the bytes as stored. `.gitattributes` keeps `data/**` free of end-of-line
 conversion, so a checkout gives the same hashes.
@@ -58,7 +58,7 @@ Other inputs, from the repo:
   from the files of the same name in `data/artifacts/`; `data/artifacts/muslim.txt` as it is;
 - `data/artifacts/ordered_131/musnad_units.jsonl` (`B3079D650E63600F`), made from `data/texts/musnad_ahmad_raw.txt` by `page_order.py ahmad` and `engine/musnad_segment2.py`. It replaces
   `data/units/musnad_units.jsonl`, which stays for the older stacks;
-- `data/artifacts/routes_137/`: `item6_units_*_prod.jsonl` of the four Item-6 books (`037FBDC3FA9EEA26` Muwatta, `BF775C808490EE3A` Darimi, `D3869A31CFEE019C` Ibn Khuzayma, `F753331480D91FA9` Ibn Hibban),
+- `data/artifacts/routes_137/`: `item6_units_*_prod.jsonl` of the four Item-6 books (`037FBDC3FA9EEA26` Muwatta, `BF775C808490EE3A` Darimi, `9E8E8EDFE77BDFC6` Ibn Khuzayma, `35874320B2BA8889` Ibn Hibban),
   made from `data/texts/` by `round-151/make_units.py`. They replace the files of the same names in `skipped_136/`, `headings_134/`, `ordered_132/` and `data/units/`, which stay for the older stacks.
 Graph staging: `collaboration/claude_inbox/round-130/README.md`. Binder run order: `round-124/README.md`, with the scripts above, or the three build scripts.
 

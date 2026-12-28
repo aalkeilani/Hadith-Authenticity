@@ -54285,7 +54285,7 @@
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 234, "pos": 233, "num": "164", "fused": 0.20633046683731138, "score_tahdhib_core": 0.20633046683731138, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 237, "pos": 236, "num": "166", "fused": 0.33573076509840893, "score_tahdhib_core": 0.33573076509840893, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 238, "pos": 237, "num": "167", "fused": 0.2938753387867794, "score_tahdhib_core": 0.2938753387867794, "n_post_horizon_hops": 0}
-{"corpus": "item6", "book": "ibn_khuzayma", "key": 240, "pos": 239, "num": "168", "fused": 0.3897811250604124, "score_tahdhib_core": 0.3897811250604124, "n_post_horizon_hops": 0}
+{"corpus": "item6", "book": "ibn_khuzayma", "key": 240, "pos": 239, "num": "168", "fused": 0.37763379688061827, "score_tahdhib_core": 0.37763379688061827, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 242, "pos": 241, "num": "170", "fused": 0.3508449833473035, "score_tahdhib_core": 0.3508449833473035, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 243, "pos": 242, "num": "171", "fused": 0.2948850028626706, "score_tahdhib_core": 0.2948850028626706, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 246, "pos": 245, "num": "173", "fused": 0.2602451658894178, "score_tahdhib_core": 0.2602451658894178, "n_post_horizon_hops": 0}
@@ -54419,7 +54419,7 @@
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 463, "pos": 462, "num": "322", "fused": 0.3382794685797288, "score_tahdhib_core": 0.3382794685797288, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 464, "pos": 463, "num": "323", "fused": 0.3966220578735985, "score_tahdhib_core": 0.40759428451612734, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 465, "pos": 464, "num": "324", "fused": 0.21729084646910068, "score_tahdhib_core": 0.21729084646910068, "n_post_horizon_hops": 0}
-{"corpus": "item6", "book": "ibn_khuzayma", "key": 466, "pos": 465, "num": "325", "fused": 0.21597962845945684, "score_tahdhib_core": 0.21597962845945684, "n_post_horizon_hops": 0}
+{"corpus": "item6", "book": "ibn_khuzayma", "key": 466, "pos": 465, "num": "325", "fused": 0.40433074061147345, "score_tahdhib_core": 0.40433074061147345, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 468, "pos": 467, "num": "326", "fused": 0.21472851311488306, "score_tahdhib_core": 0.21472851311488306, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 469, "pos": 468, "num": "327", "fused": 0.14817014742371393, "score_tahdhib_core": 0.14817014742371393, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 470, "pos": 469, "num": "328", "fused": 0.2208127362397465, "score_tahdhib_core": 0.2208127362397465, "n_post_horizon_hops": 0}
@@ -55520,7 +55520,7 @@
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2412, "pos": 2411, "num": "1627", "fused": 0.6758120181572872, "score_tahdhib_core": 0.7240850410664041, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2414, "pos": 2413, "num": "1628", "fused": 0.12523966080139926, "score_tahdhib_core": 0.12523966080139926, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2415, "pos": 2414, "num": "1629", "fused": 0.8381331051200036, "score_tahdhib_core": 0.8381331051200036, "n_post_horizon_hops": 0}
-{"corpus": "item6", "book": "ibn_khuzayma", "key": 2416, "pos": 2415, "num": "1630", "fused": 0.24465972183571816, "score_tahdhib_core": 0.25441166895290057, "n_post_horizon_hops": 0}
+{"corpus": "item6", "book": "ibn_khuzayma", "key": 2416, "pos": 2415, "num": "1630", "fused": 0.23164927238230515, "score_tahdhib_core": 0.23164927238230515, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2418, "pos": 2417, "num": "1632", "fused": 0.22456809405468658, "score_tahdhib_core": 0.22456809405468658, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2420, "pos": 2419, "num": "1633", "fused": 0.2629080342144021, "score_tahdhib_core": 0.2629080342144021, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2422, "pos": 2421, "num": "1634", "fused": 0.22222054265954738, "score_tahdhib_core": 0.22222054265954738, "n_post_horizon_hops": 0}
@@ -55542,7 +55542,6 @@
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2454, "pos": 2453, "num": "1655", "fused": 0.7864680859833096, "score_tahdhib_core": 0.7864680859833096, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2455, "pos": 2454, "num": "1656", "fused": 0.27791415270098163, "score_tahdhib_core": 0.27791415270098163, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2457, "pos": 2456, "num": "1657", "fused": 0.1282749304796149, "score_tahdhib_core": 0.1282749304796149, "n_post_horizon_hops": 0}
-{"corpus": "item6", "book": "ibn_khuzayma", "key": 2459, "pos": 2458, "num": "1658", "fused": 0.5585336954852022, "score_tahdhib_core": 0.5585336954852022, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2461, "pos": 2460, "num": "1659", "fused": 0.2235961187994513, "score_tahdhib_core": 0.2235961187994513, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2462, "pos": 2461, "num": "1660", "fused": 0.24668806564777046, "score_tahdhib_core": 0.24668806564777046, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2464, "pos": 2463, "num": "1661", "fused": 0.5046227572916366, "score_tahdhib_core": 0.5046227572916366, "n_post_horizon_hops": 0}
@@ -55606,7 +55605,7 @@
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2562, "pos": 2561, "num": "1727", "fused": 0.5102012187853263, "score_tahdhib_core": 0.5559676974120057, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2566, "pos": 2565, "num": "1729", "fused": 0.1090730722616613, "score_tahdhib_core": 0.1090730722616613, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2568, "pos": 2567, "num": "1730", "fused": 0.13687382146495208, "score_tahdhib_core": 0.13687382146495208, "n_post_horizon_hops": 0}
-{"corpus": "item6", "book": "ibn_khuzayma", "key": 2570, "pos": 2569, "num": "1731", "fused": 0.09953854156182695, "score_tahdhib_core": 0.17583365141884477, "n_post_horizon_hops": 0}
+{"corpus": "item6", "book": "ibn_khuzayma", "key": 2570, "pos": 2569, "num": "1731", "fused": 0.09445005380196492, "score_tahdhib_core": 0.09445005380196492, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2571, "pos": 2570, "num": "1732", "fused": 0.055278620211537954, "score_tahdhib_core": 0.055278620211537954, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2573, "pos": 2572, "num": "1733", "fused": 0.2539080060377522, "score_tahdhib_core": 0.2539080060377522, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2575, "pos": 2574, "num": "1734", "fused": 0.24075227528260967, "score_tahdhib_core": 0.24075227528260967, "n_post_horizon_hops": 0}
@@ -55788,7 +55787,7 @@
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2901, "pos": 2900, "num": "1951", "fused": 0.3084332490353767, "score_tahdhib_core": 0.3084332490353767, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2904, "pos": 2903, "num": "1953", "fused": 0.2897106924603589, "score_tahdhib_core": 0.2897106924603589, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2905, "pos": 2904, "num": "1954", "fused": 0.19809070065373768, "score_tahdhib_core": 0.19809070065373768, "n_post_horizon_hops": 0}
-{"corpus": "item6", "book": "ibn_khuzayma", "key": 2908, "pos": 2907, "num": "1956", "fused": 0.0011159546481180893, "score_tahdhib_core": 0.0011192499354254482, "n_post_horizon_hops": 0}
+{"corpus": "item6", "book": "ibn_khuzayma", "key": 2908, "pos": 2907, "num": "1956", "fused": 0.0011115582779950284, "score_tahdhib_core": 0.0011115582779950284, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2911, "pos": 2910, "num": "1958", "fused": 0.0008159377473545559, "score_tahdhib_core": 0.0015880055257295744, "n_post_horizon_hops": 1}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2915, "pos": 2914, "num": "1960", "fused": 0.34206198993795867, "score_tahdhib_core": 0.34206198993795867, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_khuzayma", "key": 2919, "pos": 2918, "num": "1962", "fused": 0.027205148370491927, "score_tahdhib_core": 0.049517018261661216, "n_post_horizon_hops": 1}
@@ -57131,7 +57130,7 @@
 {"corpus": "item6", "book": "ibn_hibban", "key": 551, "pos": 550, "num": "527", "fused": 0.16910412464799252, "score_tahdhib_core": 0.16910412464799252, "n_post_horizon_hops": 1}
 {"corpus": "item6", "book": "ibn_hibban", "key": 552, "pos": 551, "num": "528", "fused": 0.08688788313268725, "score_tahdhib_core": 0.16910412464799252, "n_post_horizon_hops": 1}
 {"corpus": "item6", "book": "ibn_hibban", "key": 553, "pos": 552, "num": "529", "fused": 0.07033860976540562, "score_tahdhib_core": 0.07033860976540562, "n_post_horizon_hops": 0}
-{"corpus": "item6", "book": "ibn_hibban", "key": 554, "pos": 553, "num": "530", "fused": 0.001683289445741032, "score_tahdhib_core": 0.007086720527185397, "n_post_horizon_hops": 3}
+{"corpus": "item6", "book": "ibn_hibban", "key": 554, "pos": 553, "num": "530", "fused": 0.0012120448423522667, "score_tahdhib_core": 0.007086720527185397, "n_post_horizon_hops": 3}
 {"corpus": "item6", "book": "ibn_hibban", "key": 556, "pos": 555, "num": "532", "fused": 0.08902158858511178, "score_tahdhib_core": 0.1732568140654327, "n_post_horizon_hops": 1}
 {"corpus": "item6", "book": "ibn_hibban", "key": 557, "pos": 556, "num": "534", "fused": 0.061813112639185874, "score_tahdhib_core": 0.1203027617631639, "n_post_horizon_hops": 1}
 {"corpus": "item6", "book": "ibn_hibban", "key": 558, "pos": 557, "num": "535", "fused": 0.09462046189545337, "score_tahdhib_core": 0.372186913604454, "n_post_horizon_hops": 2}
@@ -57272,6 +57271,7 @@
 {"corpus": "item6", "book": "ibn_hibban", "key": 730, "pos": 729, "num": "742", "fused": 0.1937294743504555, "score_tahdhib_core": 0.37704282803760714, "n_post_horizon_hops": 1}
 {"corpus": "item6", "book": "ibn_hibban", "key": 731, "pos": 730, "num": "743", "fused": 0.2282908207608878, "score_tahdhib_core": 0.2282908207608878, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_hibban", "key": 732, "pos": 731, "num": "744", "fused": 0.21952112694169768, "score_tahdhib_core": 0.21952112694169768, "n_post_horizon_hops": 0}
+{"corpus": "item6", "book": "ibn_hibban", "key": 734, "pos": 733, "num": "746", "fused": 0.06391401862239621, "score_tahdhib_core": 0.06391401862239621, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_hibban", "key": 737, "pos": 736, "num": "749", "fused": 0.07164279326380674, "score_tahdhib_core": 0.24616790692336799, "n_post_horizon_hops": 1}
 {"corpus": "item6", "book": "ibn_hibban", "key": 739, "pos": 738, "num": "751", "fused": 0.23123066405099746, "score_tahdhib_core": 0.23123066405099746, "n_post_horizon_hops": 0}
 {"corpus": "item6", "book": "ibn_hibban", "key": 740, "pos": 739, "num": "752", "fused": 0.177960089326468, "score_tahdhib_core": 0.177960089326468, "n_post_horizon_hops": 0}
