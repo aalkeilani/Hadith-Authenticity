@@ -17,7 +17,8 @@ design record (rounds 1–116) is `docs/design-record/GOAL.md`.
 
 ## Roles and hand-off (supersedes the old Pax/Claude/Gemini split)
 
-- **Abdulwahab** — director. Sets goals and merges pull requests. Keep messages to
+- **Abdulwahab** — director. Sets goals. Since 2026-12-28 Claude merges its own pull
+  requests once Antigravity's review says MERGE and the gates pass (his instruction). Keep messages to
   him short; ask only direct questions.
 - **Claude Code** — builder. Writes and runs code, rebuilds data, runs the gates
   and benchmarks, keeps the docs and design record current, opens PRs.
