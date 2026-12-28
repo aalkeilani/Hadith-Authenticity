@@ -39,6 +39,7 @@ v49e20 (decision 135, ruling 148) = v49e19 + a reader (extract_all_chains) that 
   and the name after it may have 60 letters but no deed («أن عمر كان لا يأخذ … حتى أخبره»). «سمعا الشعبي» and «أنهما حدثاه عن» are read, and
   «ثوبان مولى رسول الله ﷺ». «قالا» no longer hides a second route after a full stop. No link over «قلت لسعيد: بلغني أن جابرا كان يقول»,
   and none to the man of the story in «سمعت رجلا يستغفر لأبويه», «وسألناه عن رجل قدم معتمرا», «أن عبد الله بن أبي قال».
+- L: «قالا: سمعنا قيسا يقول: سمعت خبابا» is read; so is «سمع عمرو جابرا يقول», which was one man, «عمرو جابرا».
 - J: Muslim's bracket «(قال إسحاق: أخبرنا. وقال الآخرون: حدثنا) معاذ بن هشام» is read as «حدثنا معاذ بن هشام».
 - I: «سمعان» is a name, not the verb «سمع»: «النواس بن سمعان», «سعيد بن سمعان». «سمعت أبا القاسم» is the Prophet.
 - F (WAVE2): «عن عروة أن عائشة قالت», «أن أبا هريرة كان يقول», «أن ابن عمر سئل»: the person is the source and is added, when the
@@ -610,6 +611,10 @@ _NOT_NAME_WORD = re.compile(r'^ابا القاسم[\s\-]*$|^ليله(?=\s|$)|(?:
 _PARTICLE = {'من', 'عن', 'ما', 'ان', 'لا', 'لم', 'قد', 'هو', 'هي', 'في', 'ثم', 'كم', 'او', 'اي', 'يا', 'به', 'له', 'لو', 'اذ', 'بن', 'ام', 'بل', 'هل', 'نا', 'ح', 'كل', 'ذا', 'ذي'}
 # v49e20 J: «حدثنا يحيى وقتيبة (قال يحيى: أخبرنا. وقال الآخران: حدثنا أبو عوانة) عن قتادة», «… وقال الآخرون: حدثنا) معاذ بن هشام»: the
 # bracket only tells who said «حدثنا» and who «أخبرنا»; the last verb stands for all
+# «قالا: سمعنا قيسا يقول» is «سمعت قيسا»; «سمع عمرو جابرا يقول» (Sufyan's way of speaking of his shaykhs) is «عن عمرو، سمع جابرا»
+_WE_HEARD = re.compile(r'(?<=[\s:،])سمعنا\s+(?!رسول|النبي|نبي|من\s|ان\s)(?=[^\s،.:؛]+(?:\s[^\s،.:؛]+){0,6}\s*،?\s*(?:يقول|يحدث|يذكر|قال)[\s:،])')
+_THEY_SAY = re.compile(r'\s*،?\s*يقولان:?\s+(?=سمعت\s)')
+_HE_HEARD = re.compile(r'(?<![^\s:،.])سمع\s+(?P<x>عمرو|الزهري|ابن المنكدر|ابو الزبير)\s+(?!(?:بن|ابن\s+دينار|من|ان|عن|وهو|هو|يقول|يحدث|هذا|بهذا|قال|و\S+)[\s:،])(?=[^\s،.:؛])')
 _WORDING = re.compile(r'\(\s*(?:قال\s+[^():]{2,45}:\s*' + _HV + r'[\s.،]*)(?:و?قال\s+[^():]{2,45}:\s*' + _HV + r'[\s.،]*)*و?قال\s+[^():]{2,45}?:?\s*(?P<v>' + _HV + r')(?P<n>[^():]{0,70})\)')
 def _same_man(a, b):
     f = lambda n: re.sub(r'^اب[ياو] ', 'ابو ', re.sub(r'\s*[(\-].*$', '', n).strip())
@@ -624,6 +629,7 @@ def extract_all_chains(body, route=None, joint=True, by_form=True):
     body = _DOTS.sub(' ', body)  # v49e12 D11: page-gap dots inside a name (Musnad text)
     body = _HAWALA_PAREN.sub(' ح ', body)  # v49e12 D11: «(ح)» is the hawala mark
     body = _REMARK.sub(' ', body)  # v49e20 E
+    body = _HE_HEARD.sub(r'عن \g<x>، سمع ', _THEY_SAY.sub('، ', _WE_HEARD.sub('سمعت ', body)))  # v49e20 L
     if by_form:
         body = _WORDING.sub(r' \g<v>\g<n> ', body)  # v49e20 J
     body = _THAT_COMMA.sub(_that_comma, body)  # v49e18 D1
