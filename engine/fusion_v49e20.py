@@ -40,6 +40,7 @@ v49e20 (decision 135, ruling 148) = v49e19 + a reader (extract_all_chains) that 
   «ثوبان مولى رسول الله ﷺ». «قالا» no longer hides a second route after a full stop. No link over «قلت لسعيد: بلغني أن جابرا كان يقول»,
   and none to the man of the story in «سمعت رجلا يستغفر لأبويه», «وسألناه عن رجل قدم معتمرا», «أن عبد الله بن أبي قال».
 - L: «قالا: سمعنا قيسا يقول: سمعت خبابا» is read; so is «سمع عمرو جابرا يقول», which was one man, «عمرو جابرا».
+- M: a remark after a man is stepped over: «سمعت عون بن أبي جحيفة، ذكر عن أبيه», «- ثم اتفقا - عن», «- وكان يتيما في حجر عروة - عن عروة».
 - J: Muslim's bracket «(قال إسحاق: أخبرنا. وقال الآخرون: حدثنا) معاذ بن هشام» is read as «حدثنا معاذ بن هشام».
 - I: «سمعان» is a name, not the verb «سمع»: «النواس بن سمعان», «سعيد بن سمعان». «سمعت أبا القاسم» is the Prophet.
 - F (WAVE2): «عن عروة أن عائشة قالت», «أن أبا هريرة كان يقول», «أن ابن عمر سئل»: the person is the source and is added, when the
@@ -455,6 +456,9 @@ def _said_match(seg, m):
     if not x or _HEARD_OF.search(seg[m.start():m.end()]):
         return None
     n, v = x['n4'], x['v4']
+    p, q = (re.sub(r'\bاب[اي]\s', 'ابو ', z) for z in (seg[m.start():m.end()], n))
+    if q.startswith('ابو ') and ' بن ' not in p and ' مولي ' not in p and f'{q} ' in p + ' ':
+        return None  # «عن أبي برزة الأسلمي؛ أن أبا برزة قال»: one man
     if (_X_NOT.match(n) and not _X_NAMED.match(n)) or (_X_KIN.match(n) and len((_X_KIN.match(n)['who'] or '').split()) < 2):
         return None
     if re.search(r'(?:بن|ابن) ابي$', n):  # Ibn Ubayy: the saying he is blamed for
@@ -611,6 +615,16 @@ _NOT_NAME_WORD = re.compile(r'^ابا القاسم[\s\-]*$|^ليله(?=\s|$)|(?:
 _PARTICLE = {'من', 'عن', 'ما', 'ان', 'لا', 'لم', 'قد', 'هو', 'هي', 'في', 'ثم', 'كم', 'او', 'اي', 'يا', 'به', 'له', 'لو', 'اذ', 'بن', 'ام', 'بل', 'هل', 'نا', 'ح', 'كل', 'ذا', 'ذي'}
 # v49e20 J: «حدثنا يحيى وقتيبة (قال يحيى: أخبرنا. وقال الآخران: حدثنا أبو عوانة) عن قتادة», «… وقال الآخرون: حدثنا) معاذ بن هشام»: the
 # bracket only tells who said «حدثنا» and who «أخبرنا»; the last verb stands for all
+# v49e20 M: remarks after a man, between him and his shaykh. The chain ended there once he was read, and lost the men behind the remark.
+_ASIDES = [(re.compile(a), b) for a, b in (
+    (r'\[\[|\]\]', ' '),  # the editor's additions, «[[عن أبي أيوب الأنصاري]]»
+    (r'\s-\s?[^\-"“]{0,90}?ثم اتفق(?:ا|وا)\s?-\s*(?=عن\s)', '، '),  # «ثنا مسدد وموسى … - ثم اتفقا - عن أبيه»
+    (r'\s-\s?(?:وكان(?:ت)?\s|دخل حديث)[^\-"“]{3,60}-\s*(?=عن\s)', '، '),  # «- وكان يتيما في حجر عروة بن الزبير - عن عروة»
+    (r'،\s*(?:ذكر\s+(?=عن\s)|ذكر\s+(?=ان\s+[^\s،.:]+(?:\s[^\s،.:]+){0,5}\s+(?:اخبره|حدثه)\s))', '، '),  # «سمعت عون بن أبي جحيفة، ذكر عن أبيه»
+    (r'،\s*مما حدثه\s+(?=[^\s،]+ [^،.]{2,40}،)', '، عن '), (r'،\s*مما ذكر\s+(?=انه سمع\s)', '، '),  # «حدثني أبو الزناد، مما حدثه عبد الرحمن الأعرج، مما ذكر أنه سمع أبا هريرة»
+    (r'،\s*في مرضه الذي (?:مات|قبض) فيه[^:"“]{0,40}?(?=قال[:\s]+سمعت\s)', '، '),
+    (r'،\s*(?:في (?:مسجد|مجلس|حلقه)\s+[^\s،.:]+(?:\s[^\s،.:]+){0,3}|مؤذنا كان يؤذن لهم)\s*[،:]?\s*(?=عن\s|(?:قال[:\s]+)?(?:حدثني|سمعت)\s)', '، '),
+    (r'(?<=\sانهما)،\s*(?=سمعا\s)', ' '), (r'(?<=\s)سمعت?\s+(?=خطبه\s)', 'شهد '))]
 # «قالا: سمعنا قيسا يقول» is «سمعت قيسا»; «سمع عمرو جابرا يقول» (Sufyan's way of speaking of his shaykhs) is «عن عمرو، سمع جابرا»
 _WE_HEARD = re.compile(r'(?<=[\s:،])سمعنا\s+(?!رسول|النبي|نبي|من\s|ان\s)(?=[^\s،.:؛]+(?:\s[^\s،.:؛]+){0,6}\s*،?\s*(?:يقول|يحدث|يذكر|قال)[\s:،])')
 _THEY_SAY = re.compile(r'\s*،?\s*يقولان:?\s+(?=سمعت\s)')
@@ -629,6 +643,8 @@ def extract_all_chains(body, route=None, joint=True, by_form=True):
     body = _DOTS.sub(' ', body)  # v49e12 D11: page-gap dots inside a name (Musnad text)
     body = _HAWALA_PAREN.sub(' ح ', body)  # v49e12 D11: «(ح)» is the hawala mark
     body = _REMARK.sub(' ', body)  # v49e20 E
+    for _p, _q in _ASIDES:  # v49e20 M
+        body = _p.sub(_q, body)
     body = _HE_HEARD.sub(r'عن \g<x>، سمع ', _THEY_SAY.sub('، ', _WE_HEARD.sub('سمعت ', body)))  # v49e20 L
     if by_form:
         body = _WORDING.sub(r' \g<v>\g<n> ', body)  # v49e20 J
