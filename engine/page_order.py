@@ -1,4 +1,4 @@
-"""Page order of the source texts of the Six Books and the Musnad (decision 131, proposed).
+"""Page order of the source texts of the Six Books and the Musnad (decision 131).
 
 The Shamela exports print the pages of a volume out of order and mix the editor's introduction into them, so a hadith
 that crosses a page break runs into a foreign page: Bukhari 323 stops in mid-sentence, Bukhari 1 holds the preface.

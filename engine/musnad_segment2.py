@@ -1,4 +1,4 @@
-"""Musnad Ahmad unit segmentation, second version (decision 131, proposed).
+"""Musnad Ahmad unit segmentation, second version (decision 131).
 
 musnad_segment.py with one change: whose section a hadith stands in. The first version knew only the headings «مسند X».
 Most Companions are headed «حديث X», so their hadiths stayed in the section of the last «مسند», and the title pages

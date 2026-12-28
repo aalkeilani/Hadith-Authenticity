@@ -55,7 +55,7 @@ Other inputs, from the repo:
 - `engine/`: `stemmer.py` beside `cluster_stem13.py`, `tirmidhi_validate_v62.py` beside `itemG_calibrate8.py`;
 - the Six Books texts in page order: `data/artifacts/ordered_131/{bukhari,abudawud,tirmidhi,nasai,ibnmajah}.txt`, made by `engine/page_order.py`
   from the files of the same name in `data/artifacts/`; `data/artifacts/muslim.txt` as it is;
-- `data/artifacts/ordered_131/musnad_units.jsonl` (`B3079D650E63600F`), made by `page_order.py ahmad` and `engine/musnad_segment2.py`. It replaces
+- `data/artifacts/ordered_131/musnad_units.jsonl` (`B3079D650E63600F`), made from `data/texts/musnad_ahmad_raw.txt` by `page_order.py ahmad` and `engine/musnad_segment2.py`. It replaces
   `data/units/musnad_units.jsonl`, which stays for the older stacks;
 - `data/units/`: the guard-on `item6_units_*_prod.jsonl`.
 Graph staging: `collaboration/claude_inbox/round-130/README.md`. Binder run order: `round-124/README.md`, with the e18 scripts above, or `round-141/build_e18.py`.
