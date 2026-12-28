@@ -1,6 +1,6 @@
 # 130 — Binder e18: a name explained by «هو» or «يعني»
 
-**Status:** built, review 137 pending. Nothing in `data/canonical/` has changed.
+**Status:** revised after review 137 (REVISE), review 138 pending. Nothing in `data/canonical/` has changed.
 **Continues:** decision 129. The director's check of Bukhārī 308 found the defect.
 **Baseline:** binder e17 on graph g6 (`claude/promote-e17`), same graph, posteriors and constants.
 
@@ -17,28 +17,47 @@ How should the binder read these?
    then often unbound or bound to an unrelated row. The table's text holds 2,766 such chains (Musnad 1,309, Muslim 653,
    Nasāʾī 424, Abū Dāwūd 348, Tirmidhī 24, Ibn Mājah 5, Bukhārī 3).
 
-## Rule D as built (`engine/fusion_v49e18.py`)
+## Rules as built (`engine/fusion_v49e18.py`, after review 137)
 
 - **D1** (in `extract_all_chains`): between two transmission words, «X، هو: ابن Y» becomes «X بن Y». When X already has a
-  father, or the explanation is a kunya or nisba, the dashed form is written instead, which the extractor accepts.
-- **D2** (in `bind_chain`): a mention of the form «X - وهو ابن Y -» or «X (يعني ابن Y)» is matched as «X بن Y». A name
-  that already has a father is left alone. The printed text of the mention does not change.
+  father, or the explanation is a kunya or nisba, the dashed form is written, which the extractor accepts. The rule runs
+  after «(ح)» is read, stops at a bracket, a dash or «ح», and never crosses a second transmission word.
+- **D2** (in `bind_chain`): «X - وهو ابن Y -» and «X (يعني ابن Y)» are matched as «X بن Y», and «سفيان (يعني الثوري)» as
+  «سفيان الثوري». In «ابن عم نبيكم - يعني ابن عباس -» only the explanation is a name. Kin words («أبيه») are left alone.
+  The printed text of the mention does not change.
+- **E** (joint mentions): the و of «وهو» no longer counts as «and». This defect is older than e18 and is in the canonical
+  stack: one man became two extra parallel chains, and his hadith gained support it does not have. Names that begin
+  with و after a kunya or «ابن» («أبي وائل», «ابن وهب») are kept whole too. «أبي وحفص بن غياث» is still two men.
 
-No constant changes and no row is edited. D1 was tried in two forms on 239 units: the dashed form and the joined form.
-They bound 190 of 227 comparable units alike. In most of the 37 others the joined form gave the right man, so it was kept.
+No constant changes and no row is edited.
 
 ## Full build
 
 | Units scored | e17 | e18 | gained | lost |
 |---|---|---|---|---|
-| Six Books | 26,435 | 26,904 | 474 | 5 |
-| Musnad | 21,452 | 21,477 | 42 | 17 |
+| Bukhārī | 6,253 | 6,260 | 10 | 3 |
+| Muslim | 4,364 | 4,681 | 318 | 1 |
+| Abū Dāwūd | 3,795 | 3,971 | 179 | 3 |
+| Tirmidhī | 3,518 | 3,520 | 3 | 1 |
+| Nasāʾī | 4,778 | 4,806 | 40 | 12 |
+| Ibn Mājah | 3,727 | 3,732 | 5 | 0 |
+| Musnad | 21,452 | 21,481 | 57 | 28 |
 | Other four | 13,503 | 13,503 | 0 | 0 |
-| Total | 61,390 | 61,884 | 516 | 22 |
+| Total | 61,390 | 61,954 | 612 | 48 |
 
-Unbound hops fall in Muslim (2,262 to 1,734), Abū Dāwūd (1,618 to 1,395), Nasāʾī (1,065 to 1,026) and slightly in
-Bukhārī (802 to 798), the Musnad (5,977 to 5,966) and Ibn Mājah (678 to 676). 1,521 units change (Six Books 1,024,
-Musnad 497). Bukhārī 308 is now 8834, 4804, 8788, 9269, 8826, all right.
+Bound chains change in 2,000 units. Bukhārī 308 is 8834, 4804, 8788, 9269, 8826, all right.
+
+| | Unbound hops, e17 | e18 | Units scored above their best chain, e17 | e18 |
+|---|---|---|---|---|
+| Bukhārī | 802 | 797 | 110 | 110 |
+| Muslim | 2,262 | 1,646 | 708 | 756 |
+| Abū Dāwūd | 1,618 | 1,364 | 187 | 188 |
+| Tirmidhī | 754 | 741 | 150 | 132 |
+| Nasāʾī | 1,065 | 947 | 283 | 84 |
+| Ibn Mājah | 678 | 672 | 122 | 121 |
+| Musnad | 5,977 | 5,948 | 799 | 786 |
+
+The fall in Nasāʾī is rule E: most of that support was one man read as two.
 
 | Gate | e17 | e18 |
 |---|---|---|
@@ -47,36 +66,47 @@ Musnad 497). Bukhārī 308 is now 8834, 4804, 8788, 9269, 8826, all right.
 | ʿIlal Mode B | 51/88 | 51/88 |
 | ʿIlal fully bound | 174/269 | 174/269 |
 | Binder golden | 48/50 | 48/50 (23 and 47 fail, as before) |
-| Tirmidhī ρ / AUC (n 2,230) | 0.285 / 0.706 | 0.285 / 0.706 |
+| Tirmidhī ρ / AUC | 0.285 / 0.706 (n 2,230) | 0.288 / 0.709 (n 2,233) |
 | A2 development | 50/60, 46/47 decided | 50/60, 46/47 decided |
-| Clusters / fused / negative gain | 5,138 / 4,343 / 2 | 5,146 / 4,347 / 2 |
+| Clusters / fused / fused below best single | 5,138 / 4,343 / 2 | 5,146 / 4,342 / 3 |
 
-A2 labels: MARFU_MUSNAD 47,398 to 47,421, UNRESOLVED 21,697 to 21,682.
+A2 rows 72,881 to 72,893: MARFU_MUSNAD 47,398 to 47,428, UNRESOLVED 21,697 to 21,675, MAQTU +3, MAWQUF +1.
 
 ## Samples (author's reading, provisional)
 
-`smp_that.py` draws new bindings at random (seeds 13801 and 13802, 40 each). I read 68 of 80 as right (85 %), 10 as
-wrong and 2 as newly unbound. The counts are 35 of 40 in the Six Books and 33 of 40 in the Musnad.
+`smp_that.py`, seeds 13831 and 13832, 40 new bindings each, against e17. I read 71 of 80 as right (89 %; Six Books 38,
+Musnad 33), 8 as wrong and 1 as newly unbound. The sample was drawn before the last correction of rule E, which moved 18
+units.
 
-- Wrong: Abū Dāwūd 4091 (11002, should be 6632), Muslim 136 (2573), Muslim 137 (8285), Bukhārī 6420 (2072, should be
-  Saʿīd b. Abī Hind), Bukhārī 6512 (3089), Musnad 7533, 17150, 24305, 26002 and 27198.
-- At least one right binding is lost: Shurayḥ b. Hāniʾ in Musnad 24305 (2423 to 2424). There the name before him changed.
+- Wrong: Muslim 3 (Ḥasan b. ʿAlī al-Ḥulwānī 8670 to 3361, a right binding lost), Nasāʾī 1822 (1055), Musnad 2470 (6024),
+  6717 (4755), 12955 (4990), 14563 (3347), 17150 (6932) and 19244 (5030).
 
 ## Costs
 
-The 22 units that lost their score:
-- In 12 the old chain held 4160, 516 or 9277, rows that do not match the name written. The place is now empty, so the
-  chain no longer reaches the scoring threshold.
-- Bukhārī 3399 and 4609 gain a final «ابن عم نبيكم - يعني ابن عباس -», which does not bind. Bukhārī 5143 gains
-  «زكرياء بن أبي زائدة», which does not bind either.
-- The other 7 were not traced (Nasāʾī 3863; Musnad 1600, 5112, 19982, 21920, 24698, 25803).
+- The 48 lost units. I read all of them except those review 137 had traced. In most, the old chain held a row that does
+  not match the name written (516 «أسي», 1786, 4160, 9277, 259); the place is now empty. One right binding is lost with
+  its score: Nasāʾī 2458, Hārūn b. Zayd 9592 to 1937, his father.
+- A title pulls some men to index rows or namesakes. Counted before the last correction: al-Shāfiʿī 4754 to 7610 (5 hops),
+  ʿImrān al-Qaṭṭān 4276 to 4297 (3), Saʿīd al-Maqburī 2072 to 8818 (5).
+- Review 137: Abū Bakr b. ʿAyyāsh 6632 to 11002 (7 hops, Musnad).
+- One more cluster scores below its best single unit (3, was 2).
 
 ## Backlog
 
-- The article inside a lineage: «علي بن مبارك» does not reach 3983 «علي بن المبارك», nor «الزبير بن خريت» 8752. «زكرياء» against «زكريا» (1855) is the same kind.
-- «ابن عم نبيكم - يعني ابن عباس -» and other explanations of a name that has no ism.
+- Index rows as entries: lines such as «الشافعي: محمد بن إدريس الشافعي، وابن عمه …» (7610) and «عمران القطان، هو: ابن
+  داور. تقدم.» (4297), and the junk rows 516, 1786, 2573, 3034, 4160, 4428 and 5184 that catch many names.
+- The article: «حسين المعلم» does not reach 1217 «الحسين», nor «علي بن مبارك» 3983, «بشر بن مفضل» 699, «الزبير بن خريت»
+  8752. «زكرياء» against «زكريا» (1855) is the same kind. «إسحاق الأزرق» stays unbound.
+- 6632 and 11002; 440 split from 439; 9951 and 9952; 1238 and 5030.
 - Decision 129's backlog is unchanged.
+
+## Review 137
+
+Review 137 (`collaboration/reviews/137-antigravity.md`) asked for three fixes and corrected the first build's figures
+(+517 / −23, not +516 / −22). All three are in: rule E, the limits on D1, and D2 for kunyas, nisbas and longer names. My
+first version of E also kept «أبي وحفص» together and lost five units; that is corrected. The first build's own tables
+are in commit b49f358.
 
 ## For the reviewer
 
-`collaboration/claude_inbox/round-137/BRIEF.md`.
+`collaboration/claude_inbox/round-138/BRIEF.md`.

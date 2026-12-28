@@ -27,7 +27,9 @@ v49e18 (decision 130) = v49e17 + rule D, a name explained by «هو» or «يع�
 - D1: «زيد، هو: ابن أسلم، عن» was skipped, because the extractor ends a name at a comma that no transmission word follows.
   Between two transmission words it is now read as «زيد بن أسلم».
 - D2: «حماد - وهو ابن زيد -» and «سليمان (يعني ابن بلال)» were extracted but bound with the dashes and «يعني» as name words.
-  A mention of this shape is bound as «حماد بن زيد». Only the text given to the matcher changes; no row is edited.
+  A mention of this shape is bound as «حماد بن زيد», and «سفيان (يعني الثوري)» as «سفيان الثوري». Only the text given to
+  the matcher changes; no row is edited.
+- E (review 137): the و of «وهو» no longer counts as «and». It split one man into two extra parallel chains.
 
 v49e12 (decisions 122-123, Phase-4 combined rescore) = v49e11 + D3 + D8 + D9 + D10 + D11 + D12 + D13:
 - D9 (decision 123, for ruling), kin resolution through synthesis twins. resolve_father(u) looks
@@ -412,26 +414,40 @@ def _join_hawala(segc):
 
 # v49e18 D (decision 130): «زيد، هو: ابن أسلم» and «زيد - هو ابن أسلم -» name one man, «زيد بن أسلم»
 _THAT_V = r'(?:حدثنا|حدثني|اخبرنا|اخبرني|انبانا|سمعت|عن)'
+_THAT_WORD = r'(?!' + _THAT_V + r'\s)[^\s،.؛:()]+'  # one word of a name; never the next transmission word
 _THAT_COMMA = re.compile(
-    r'(?<![^\s،:؛.])(' + _THAT_V + r'\s+(?:[^\s،.؛:]+\s+){0,4}?[^\s،.؛:]+)\s*،\s*(و?هو|يعني)\s*:?\s*'
-    r'((?:ابن|بن|ابو|ابي|ابا|ال)[^،.؛:]{1,45}?)\s*[،:]?\s*(?=(?:(?:قال|قالا|انه)[:\s،]*)?(?:و?' + _THAT_V + r')\s)')
-_THAT_NAME = re.compile(r'^([^-()]{2,40}?)\s*[-(–]\s*(?:و?هو|يعني)\s*:?\s*(?:ابن|بن)\s+([^-()–]{2,40}?)\s*[-)–]*\s*$')
+    r'(?<![^\s،:؛.])(و?' + _THAT_V + r'\s+(?:' + _THAT_WORD + r'\s+){0,4}?' + _THAT_WORD + r')\s*،\s*(و?هو|يعني)\s*:?\s*'
+    r'((?:ابن|بن|ابو|ابي|ابا|ال)[^،.؛:()–-]{1,45}?)[-–)،:\s]*(?=(?:ح\.?\s+)?(?:(?:قال|قالا|انه)[:\s،]*)?(?:و?' + _THAT_V + r')\s)')
+_THAT_NAME = re.compile(r'^([^-()–]{2,40}?)\s*[-(–]\s*(?:و?هو|يعني)\s*:?\s*'
+                        r'((?:ابن|بن|ابو|ابي|ابا)\s+[^-()–]{2,40}?|ال(?!ذي\s|تي\s)[^-()–]{2,40}?)\s*[-)–]*\s*$')
 _NASAB_WORD = re.compile(r'(?:^|\s)(?:بن|ابن)\s')
+_THAT_KIN = re.compile(r'^(?:ابي|ابيه|ابيها|ابوه|امه|جده|جدته|عمه|عمته|عمها|خاله|خالته|اخيه|اخوه|اخي|مولاه|رجل|امراه)$')
 def _that_comma(m):
-    """D1: join the explained name; a kunya or nisba keeps the dashed form, which the extractor accepts."""
+    """D1: join the explained name; other explanations keep a dashed form, which the extractor accepts."""
+    if re.search('[-–]', m[1]):  # «عثمان - يعني ابن المغيره، وهو الاعشي -»: the first explanation is enough
+        return f'{m[1]} - '
     rest = re.sub(r'^(?:ابن|بن)\s+', '', m[3])
     if rest != m[3] and not _NASAB_WORD.search(m[1]):
         return f'{m[1]} بن {rest}، '
     return f'{m[1]} - {m[2]} {m[3]} - '
 def _that_name(name):
-    """D2: «حماد - وهو ابن زيد -» -> «حماد بن زيد»; a name that already has a father is left alone."""
+    """D2: «حماد - وهو ابن زيد -» -> «حماد بن زيد»; «سفيان (يعني الثوري)» -> «سفيان الثوري»."""
     m = _THAT_NAME.match(name)
-    return f'{m[1]} بن {m[2]}' if m and not _NASAB_WORD.search(m[1]) else name
+    if not m or _THAT_KIN.match(m[1]):
+        return name
+    if m[1].startswith('ابن عم '):  # «ابن عم نبيكم - يعني ابن عباس -»: only the explanation is a name
+        return m[2]
+    rest = re.sub(r'^(?:ابن|بن)\s+', '', m[2])
+    return f'{m[1]} بن {rest}' if rest != m[2] else f'{m[1]} {rest}'
+# v49e18 E (review 137): the و of «وهو», or of a name such as «ابي وائل» or «ابن وهب», joins no second man.
+# «ابي وحفص بن غياث» («my father and Hafs») does, so after «ابي» only the names that begin with و are kept whole.
+_JOINT_AND = re.compile(r'(?<!\sابو)(?<!^ابو)(?<!\sابا)(?<!^ابا)(?<!\sابن)(?<!^ابن)(?<!\sبن)'
+                        r'(?!(?:(?<=\sابي)|(?<=^ابي)) (?:وائل|واقد|وهب|وجزه|وداعه|وقاص|وكيع|واصل|وردان)(?:\s|$)) و(?!ه[وي]\s)')
 def extract_all_chains(body):
     body = norm(body)
-    body = _THAT_COMMA.sub(_that_comma, body)  # v49e18 D1
     body = _DOTS.sub(' ', body)  # v49e12 D11: page-gap dots inside a name (Musnad text)
     body = _HAWALA_PAREN.sub(' ح ', body)  # v49e12 D11: «(ح)» is the hawala mark
+    body = _THAT_COMMA.sub(_that_comma, body)  # v49e18 D1
     body = _par_shaykh(body)  # v49e12 D11: «… شعبة. وحجاج، أخبرني شعبة» is a hawala
     body, _nq = _ALL_QALA.subn(lambda m: m.group('keep'), body)  # v49e13 F2a
     E13_STATS['all_qala_cut'] += _nq
@@ -480,8 +496,8 @@ def extract_all_chains(body):
             # side 1) and side 2 must carry a patronymic.
             for j, mtxt in enumerate(mentions):
                 base = re.sub(r'\s+(?:قالا|قال)\s*:?$', '', mtxt)
-                if ' و' not in base: continue
-                s1, s2 = base.split(' و', 1)
+                if not _JOINT_AND.search(base): continue  # v49e18 E
+                s1, s2 = _JOINT_AND.split(base, maxsplit=1)
                 s1, s2 = s1.strip(), s2.strip()
                 if (len(s1) >= 3 and len(s2) >= 4 and 'بن' not in s1
                         and ('بن' in s2 or 'ابن' in s2)
