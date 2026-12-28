@@ -343,4 +343,4 @@ Seven files changed; the ones they replaced are in `data/artifacts/canonical_pre
 - Clusters `stem17`: 6,793 (was 6,269); 5,794 fused; 5 negative gains (was 5).
 - Item D v12: 63,195 rows, `gate_bad` 0. Item G v12: 7,569 rows, 0 inverted, 0 zero-width; median width 0.108, p90 0.172. Tirmidhi AUC 0.709 fused, 0.710 median.
 - Item-6 dev golden 95/100 (was 99): three men of the story the golden keeps, one golden labelled on a cut chain, one that differed before.
-- Known faults: 96 units hold a chain that joins two routes (was 92); about 45 chains still end before a remark; Companions who speak only after a scene are left out; 54 Muwatta labels leave MAWQUF.
+- Known faults: 96 units hold a chain that joins two routes (was 92); about 45 chains still end before a remark; Companions who speak only after a scene are left out (of 50 dropped men read blind, 36 were rightly dropped); 55 Muwatta labels leave MAWQUF.
