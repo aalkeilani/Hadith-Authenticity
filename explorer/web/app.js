@@ -509,7 +509,7 @@ function calibrationHtml(cal) {
   <div class="tblwrap"><table><tr><th>Taqrīb rank</th><th>graded</th><th>with posterior</th><th>median</th><th>memory posterior (−3 … +3)</th></tr>
   ${t.ranks.map((r) => `<tr><td dir="rtl" class="ar">${r.rank}. ${esc(r.label)}</td><td>${r.n_graded}</td><td>${r.n_posterior}</td><td>${num(r.p50)}</td><td>${box(r)}</td></tr>`).join("")}</table></div>
   <p>Spearman correlation between rank (2 = strongest … 12 = weakest) and memory posterior: <b>${num(t.spearman_rank_vs_memory, 3)}</b> over ${t.pairs.toLocaleString()} narrators. Negative means agreement.</p>
-  <p class="muted">This is every graded narrator with a posterior, not the frozen benchmark cohort (results/frozen_cohort_keys.json) behind the project's 0.708 headline. The two numbers are not comparable. Re-measured from the stored files, the headline is 0.708 over 1,391 well-documented narrators (docs/proposals/taqrib_spearman.md). ${t.unranked} of ${t.graded.toLocaleString()} grade phrases fit no rank and are left out. Companions (rank 1) are shown but not in the correlation. These are narrator grades, not hadith grades: no ṣaḥīḥ/ḍaʿīf label is implied.</p>`;
+  <p class="muted"><span>This is every graded narrator with a posterior, not the frozen benchmark cohort (results/frozen_cohort_keys.json) behind the project's 0.708 headline. The two numbers are not comparable. Re-measured from the stored files, the headline is 0.708 over 1,391 well-documented narrators (docs/proposals/taqrib_spearman.md).</span> <span>${t.unranked} of ${t.graded.toLocaleString()} grade phrases fit no rank and are left out.</span> <span>Companions (rank 1) are shown but not in the correlation. These are narrator grades, not hadith grades: no ṣaḥīḥ/ḍaʿīf label is implied.</span></p>`;
 }
 
 // A4: narrator ego-network (teachers right, students left), plain SVG, no libraries.
@@ -625,6 +625,13 @@ function hopTable(chain) {
     <p class="muted">P_link, fidelity and honesty are the engine's Layer-3 edge parameters (ent20h). Where there is no Layer-3 edge, the engine scores the hop from an era gate and tadlis tier instead.
     ${costly >= 0 ? `The costliest hop is the one whose own factor (P_link × fidelity × honesty) is lowest${withVal < hops.length ? `; ${hops.length - withVal} hop(s) without Layer-3 values are not compared` : ""}.` : "No hop here has Layer-3 values, so no costliest hop is marked."}</p></details>`;
 }
+// A19: several hadiths under one printed number. Why it repeats is said only for the two books where it is known. Same code in both builds.
+const NUM_RESTART = { muslim: "in this edition, because its numbers restart in each kitāb.", muwatta: "in this edition, because its numbers restart in each chapter." };
+function dupNote(book, count, num, pos, links) {
+  return `<div class="card" style="margin:.8rem 0"><b>${count} units carry the printed number ${esc(num)}</b> <span>${NUM_RESTART[book] || "in this edition."}</span> <span>Showing position ${pos + 1}. All of them:</span> ${links.map(([href, p]) => `<a href="${href}"><bdi dir="ltr">#${p + 1}</bdi></a>`).join(" · ")}</div>`;
+}
+const textOrNote = (body) => (body ? esc(body) : '<span class="ui">(text not available for this unit)</span>');
+// end A19 note
 // R8: the Text box shows the unit's own text where the stored file has another hadith's. Same code in both builds.
 const TEXT_NOTE = { other_hadith: "The project's text file holds another hadith with the same printed number here. This is the unit's own text, matched by position.",
   ran_on: "In the project's text file this text runs on into other hadiths. Here it ends with its own hadith." };
@@ -745,7 +752,7 @@ async function viewHadith(book, key) {
   await layer3();
   const clu = await clusterOf(book, pos), prop = await proposedOf(book, pos);
   const bn = u.bottleneck != null ? narrator(u.bottleneck) : null;
-  const dup = matches.length > 1 ? `<div class="card" style="margin:.8rem 0"><b>${matches.length} units carry the printed number ${esc(u.num)}</b> in this edition (numbering restarts per chapter). Showing position ${pos + 1}. Others: ${matches.map((m) => `<a href="#hadith-${slug(book)}-p${m}">#${m + 1}</a>`).join(" · ")}</div>` : "";
+  const dup = matches.length > 1 ? dupNote(book, matches.length, u.num, pos, matches.map((m) => [`#hadith-${slug(book)}-p${m}`, m])) : "";
   $app.innerHTML = `<h2>Look up a hadith</h2>${form}
    <div class="muted" style="margin-top:.4rem">${esc(bookName(book))} · printed no. ${esc(u.num)} · position ${pos + 1} of ${u.size}</div>${CARD_BAR}${dup}
    <div class="two"><div>
@@ -762,7 +769,7 @@ async function viewHadith(book, key) {
      ${u.balagha ? "<li>Balagha: no connected chain stated.</li>" : ""}
     </ul></div>
     <div><h3>Text ${chapterTitle(section, chap)}</h3>
-     <div class="text ar" dir="rtl">${esc(body || "(text not available for this unit)")}</div>${textNote(note)}${chapterHtml(chap, section)}</div></div>
+     <div class="text ar" dir="rtl">${textOrNote(body)}</div>${textNote(note)}${chapterHtml(chap, section)}</div></div>
    ${recutHtml(rec, book, (chap || {}).state)}
    ${corroHtml(clu, prop, (b, p) => `#hadith-${slug(b)}-p${p}`)}
    <h3>Isnad</h3>${shortLine(ss, u.chains, book)}${wrongLine(ws, u.chains, u.fused, cand)}${cand ? compareHtml(u, cand, ws, ss) : u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to ${chainEnd(shortAt(ss, i))} (left)</div>${chainHtml(c, u.bottleneck, null, (j) => wrongAt(ws, i, j), shortAt(ss, i))}${hopTable(c)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
@@ -948,7 +955,7 @@ const AR_UI = {
   "All eleven books": "الكتب الأحد عشر كلها", "all books": "كل الكتب", "Search the texts": "ابحث في المتون",
   "Narrators who most often limit a chain's score. These are where better biographical evidence would move the most scores.": "الرواة الذين يحدّون درجة السند أكثر من غيرهم. تحسين الأدلة في تراجمهم يغيّر أكبر عدد من الدرجات.",
   "Calibration & benchmark": "المعايرة والمقارنة المرجعية", "How wide are the score intervals? (Item G)": "ما اتساع نطاقات الدرجات؟ (البند G)",
-  "median width": "الوسيط", "p10 – p90 (dot = median)": "p10 – p90 (العلامة = الوسيط)", "median |S_50 − score|": "وسيط |S_50 − الدرجة|",
+  "median width": "وسيط الاتساع", "p10 – p90 (dot = median)": "p10 – p90 (العلامة = الوسيط)", "median |S_50 − score|": "وسيط |S_50 − الدرجة|",
   "Memory posterior vs Ibn Ḥajar's Taqrīb grade": "تقدير الضبط مقابل مرتبة ابن حجر في التقريب", "Taqrīb rank": "مرتبة التقريب", "graded": "لهم مرتبة",
   "with posterior": "لهم تقدير", "memory posterior (−3 … +3)": "تقدير الضبط (−3 … +3)",
   "Sahih al-Bukhari": "صحيح البخاري", "Sahih Muslim": "صحيح مسلم", "Sunan Abi Dawud": "سنن أبي داود", "Jami' al-Tirmidhi": "جامع الترمذي",
@@ -1069,9 +1076,84 @@ const AR_UI = {
   "Known data issues": "عيوب معروفة في البيانات",
   "are listed in docs/IMPROVEMENT_PLAN.md (for example, Bukhari 1's text runs into the editor's introduction, and Muslim's numbers restart in each kitāb).": "مذكورة في docs/IMPROVEMENT_PLAN.md (مثلًا: يختلط نص الحديث الأول في البخاري بمقدمة المحقِّق، وتبدأ أرقام صحيح مسلم من جديد في كل كتاب من كتبه).",
   "Node colour: memory posterior (red weak → green strong; grey = no posterior). Edge colour: graph provenance —": "لون الدائرة: تقدير الضبط (الأحمر ضعيف، والأخضر قوي، والرمادي بلا تقدير). ولون الخط: مصدر رابطة الشبكة:",
-  ". Most-used = appears in most chains.": ". والأكثر استعمالًا (most-used) هو الوارد في أكثر الأسانيد.",
+  ". Most-used = appears in most chains.": ". والأكثر استعمالًا هو الوارد في أكثر الأسانيد.",
+  // A19: sentences that were still English, then the tooltips
+  "Loading…": "جارٍ التحميل…",
+  "Loading the canonical stack…": "جارٍ تحميل البيانات المعتمدة…",
+  "Starting": "بدء التحميل",
+  "Read-only presentation of the frozen canonical stack (data/canonical).": "عرض للقراءة فقط للبيانات المعتمدة المجمَّدة (data/canonical).",
+  "For a stratified sample of units, the engine re-scored each chain 200 times, drawing every narrator's parameters from their posteriors. The 90% band (S_05 to S_95) shows how much the score depends on uncertain narrator evidence. Wide bands mean thin or conflicting biographies.": "في عيّنة طبقية من الوحدات أعاد المحرّك حساب درجة كل سند 200 مرة، وسحب في كل مرة معاملات كل راوٍ من توزيع تقديرها. ويبيّن نطاق 90% (من S_05 إلى S_95) مقدار اعتماد الدرجة على أدلة غير يقينية في الرواة. والنطاق الواسع يعني أن أدلة التراجم قليلة أو متعارضة.",
+  "The Taqrīb grade was": "مرتبة التقريب",
+  "never used to fit the model": "لم تُستعمل في بناء النموذج قط",
+  ", so it is an independent check. Each row groups narrators by Ibn Ḥajar's rank and shows the spread of the engine's memory (ḍabṭ) posterior: whiskers p10–p90, box p25–p75, line = median, dashed line = 0 on the latent scale (−3…+3). If the engine agrees with Ibn Ḥajar, the boxes move left down the table.": "، فهي فحص مستقل. يجمع كل صف الرواة بحسب مرتبتهم عند ابن حجر، ويبيّن توزّع تقدير الضبط في المحرّك: الخط الأفقي من p10 إلى p90، والصندوق من p25 إلى p75، والخط العمودي هو الوسيط، والخط المتقطع هو الصفر على المقياس الكامن (−3…+3). فإن وافق المحرّك ابنَ حجر مالت الصناديق إلى اليسار كلما نزلنا في الجدول.",
+  "Spearman correlation between rank (2 = strongest … 12 = weakest) and memory posterior:": "معامل ارتباط سبيرمان بين المرتبة (2 = الأقوى … 12 = الأضعف) وتقدير الضبط:",
+  "This is every graded narrator with a posterior, not the frozen benchmark cohort (results/frozen_cohort_keys.json) behind the project's 0.708 headline. The two numbers are not comparable. Re-measured from the stored files, the headline is 0.708 over 1,391 well-documented narrators (docs/proposals/taqrib_spearman.md).": "يشمل هذا كل راوٍ له مرتبة وتقدير، لا مجموعة المقارنة المجمَّدة (results/frozen_cohort_keys.json) التي بُني عليها رقم المشروع المعلن 0.708. ولا يُقارَن أحد الرقمين بالآخر. وعند إعادة القياس من الملفات المخزّنة كان الرقم المعلن 0.708، وعدد الرواة فيه 1,391 ممن أدلتهم وافية (docs/proposals/taqrib_spearman.md).",
+  "Companions (rank 1) are shown but not in the correlation. These are narrator grades, not hadith grades: no ṣaḥīḥ/ḍaʿīf label is implied.": "ويظهر الصحابة (المرتبة 1) في الجدول ولا يدخلون في الارتباط. وهذه مراتب رواة لا مراتب أحاديث، فلا يُفهم منها حكم بالصحة أو الضعف.",
+  "Rebuild the index to see this page (explorer/build_index.py).": "أعد بناء الفهرس لترى هذه الصفحة (explorer/build_index.py).",
+  "For each chain the engine records the narrator with the lowest": "يسجّل المحرّك لكل سند الراوي صاحب أدنى موثوقية",
+  "cumulative": "تراكمية",
+  "reliability, counted from the Companion's side. Along a single chain that value can only fall, so the low point is the collector's own shaykh in 99.2% of single-chain units (audit B4). This list therefore shows the": "محسوبةً من جهة الصحابي. وهذه القيمة لا يمكن إلا أن تنخفض على امتداد السند الواحد، فأدنى نقطة هي شيخ المصنِّف نفسه في 99.2% من الوحدات ذات السند الواحد (الفحص B4). فما تعرضه هذه القائمة هو",
+  "most-used first links": "أكثر الحلقات الأولى استعمالًا",
+  ". It does not rank narrators by weakness. For the step that costs a chain most, open «Links» under any chain and look for the costliest hop.": ". وهي لا ترتّب الرواة بحسب الضعف. ولمعرفة الخطوة التي تخفض درجة السند أكثر من غيرها، افتح «الروابط» تحت أي سند وابحث عن الحلقة الأشد خفضًا للدرجة.",
+  "Matches ignore harakat and alef / ya / ta-marbuta spelling differences.": "لا يتأثر البحث بالحركات ولا باختلاف رسم الألف والياء والتاء المربوطة.",
+  "Matches ignore harakat and alef/ya/ta-marbuta spelling differences.": "لا يتأثر البحث بالحركات ولا باختلاف رسم الألف والياء والتاء المربوطة.",
+  "Substring match that ignores harakat, tatweel and alef / ya / ta-marbuta spelling differences, in every book.": "يبحث عن أي جزء من النص في كل كتاب، ولا يتأثر بالحركات والتطويل ولا باختلاف رسم الألف والياء والتاء المربوطة.",
+  "Matches ignore harakat and common spelling variants. Each book's text loads the first time you search it.": "لا يتأثر البحث بالحركات ولا باختلافات الرسم الشائعة. ويُحمَّل نص كل كتاب عند أول بحث فيه.",
+  "All books (loads ~46 MB)": "كل الكتب (يُحمَّل نحو 46 ميغابايت)",
+  "This unit has no fused score (chain could not be fully bound or is a non-isnad unit).": "ليس لهذه الوحدة درجة مدمجة: إما أن سندها لم يُربط كاملًا، أو أنها ليست وحدة ذات إسناد.",
+  "This unit has no fused score: its chain could not be fully bound, or it is not an isnad unit.": "ليس لهذه الوحدة درجة مدمجة: إما أن سندها لم يُربط كاملًا، أو أنها ليست وحدة ذات إسناد.",
+  "No extracted verdicts — this narrator's score rests on priors, which is why the uncertainty is wide.": "لم تُستخرج أقوال للنقاد في هذا الراوي. فدرجته مبنية على القيم الأولية للنموذج، ولذلك كان نطاق عدم اليقين واسعًا.",
+  "No extracted verdicts. This narrator's score rests on priors, which is why the uncertainty is wide.": "لم تُستخرج أقوال للنقاد في هذا الراوي. فدرجته مبنية على القيم الأولية للنموذج، ولذلك كان نطاق عدم اليقين واسعًا.",
+  "unbound link: no hop parameters": "حلقة غير مربوطة: لا معاملات لها",
+  "No chain extracted.": "لم يُستخرج سند.",
+  "(text not available for this unit)": "(النص غير متاح لهذه الوحدة)",
+  "in this edition.": "في هذه الطبعة.",
+  "in this edition, because its numbers restart in each kitāb.": "في هذه الطبعة، لأن الترقيم يبدأ فيه من جديد في كل كتاب من كتبه.",
+  "in this edition, because its numbers restart in each chapter.": "في هذه الطبعة، لأن الترقيم يبدأ فيه من جديد في كل باب.",
+  "This printed number is listed in a matn cluster, but it repeats in this book, so which unit belongs to the cluster cannot be told. Not shown.": "هذا الرقم المطبوع مذكور في مجموعة متن، لكنه يتكرر في هذا الكتاب، فلا يُعرف أي وحدة هي المقصودة في المجموعة. ولذلك لا تُعرض.",
+  "Showing 80: units where this narrator is the chain low point first, then lowest scores.": "تظهر 80 وحدة: أولًا ما كان هذا الراوي أدنى نقطة تراكمية فيه، ثم الأدنى درجة.",
+  "Switch the interface language": "غيّر لغة الواجهة",
+  "number": "الرقم",
+  "teacher and student network": "شبكة الشيوخ والتلاميذ",
+  "Copy a permanent link to this exact unit": "انسخ رابطًا دائمًا إلى هذه الوحدة بعينها",
+  "90% Monte-Carlo interval": "نطاق مونت كارلو 90%",
+  "name as read in the text": "الاسم كما قُرئ في النص",
+  "Row synthesised from Taqrib cross-references (uid > 9830), thinner evidence": "صف مركّب من إحالات التقريب (uid > 9830)، وأدلته أقل",
+  "Row synthesised from Taqrib cross-references (uid > 9830): thinner evidence": "صف مركّب من إحالات التقريب (uid > 9830)، وأدلته أقل",
+  "Posterior key entry|header[:20] collides across rows": "مفتاح التقدير (entry|header[:20]) مشترك بين أكثر من صف",
+  "Lowest cumulative reliability in the chain. This is the collector's shaykh by construction (audit B4), not a judgement on the narrator.": "أدنى موثوقية تراكمية في السند. وهو شيخ المصنِّف بحكم طريقة الحساب (الفحص B4)، وليس حكمًا على الراوي.",
+  "The man known by this name, the only row that fits it, or the only one that is a known teacher or student of his neighbours in the chain. A proposal, not confirmed.": "هو المشهور بهذا الاسم، أو صاحب الترجمة الوحيدة التي توافقه، أو الوحيد المعروف بأنه شيخ لمن يجاوره في السند أو تلميذ له. وهذا اقتراح لم يُتحقَّق منه.",
+  "Lowest p_link × fidelity × honesty among this chain's hops that have Layer-3 values": "أدنى حاصل ضرب P_link والأمانة والعدالة بين حلقات هذا السند التي لها قيم في الطبقة 3",
+  "No teacher–student edge in the graph: the engine falls back to an era-gate estimate of the link": "لا رابطة في الشبكة بين هذا الشيخ وهذا التلميذ، فيقدّر المحرّك الرابط من فحص تعاصر الراويين",
+  "probability the student really heard this teacher": "احتمال أن التلميذ سمع من هذا الشيخ فعلًا",
+  "hop fidelity": "أمانة النقل في الحلقة",
+  "The printed number repeats in this book; this may be the wrong unit of that number": "يتكرر الرقم المطبوع في هذا الكتاب، فقد تكون هذه وحدة أخرى لها الرقم نفسه",
+  "Held-out benchmark: never used to fit the model": "مقياس محجوب: لم يُستعمل في بناء النموذج قط",
 };
 const AR_RX = [
+  [/^(\d+) chain\(s\) found, (\d+) used in the fusion(?:\.| —) [Cc]orroboration across routes lifted the score from the best single route \((.+)\)\.$/, "وُجد $1 طريق، واستُعمل $2 في الدمج. ورفع تعدد الطرق الدرجة عن درجة أفضل طريق منفرد ($3)."],
+  [/^Tahdhib-core score \([^)]*\): ([\d.]+%), after trimming (\d+) post-horizon hop\(s\)\.$/, "درجة تهذيب الكمال (الرواة الموثَّقة أدلتهم فقط): $1، بعد حذف حلقات خارج نطاق تهذيب الكمال، وعددها $2."],
+  [/^over (\S+) narrators\. Negative means agreement\.$/, "وعدد الرواة $1. والقيمة السالبة تعني الاتفاق."],
+  [/^(\S+) of (\S+) grade phrases fit no rank and are left out\.$/, "ولم توافق $1 من $2 من عبارات المراتب أي مرتبة، فتُركت."],
+  [/^(\d+) units carry the printed number (.+)$/, "الوحدات ذات الرقم المطبوع $2 عددها $1"],
+  [/^Showing position (\d+)\. All of them:$/, "وتظهر هنا الوحدة في الموضع $1. وهذه مواضعها كلها:"],
+  [/^No unit numbered (\S+) in (.+)\. Numbering follows the printed edition; some numbers are absent\.$/, "لا وحدة برقم $1 في $2. والترقيم هو ترقيم الطبعة، وبعض الأرقام غير موجود فيها."],
+  [/^[Nn]o narrator (\S+?)\.?$/, "لا راوي برقم $1."],
+  [/^(\S+ \S+) · not found in the index$/, "$1 · غير موجود في الفهرس"],
+  [/^(\d+\+?) match\(es\)\.$/, "عدد النتائج: $1."],
+  [/^(\d+) match\(es\), showing the 60 who appear in most chains\.$/, "عدد النتائج: $1، ويظهر منها 60 راويًا هم الأكثر ورودًا في الأسانيد."],
+  [/^Searching (.+)…$/, "يجري البحث في $1…"],
+  [/^Canonical stack: (.+)$/, "البيانات المعتمدة: $1"],
+  [/^Index built from data\/canonical in ([\d.]+)s · read-only presentation layer$/, "بُني الفهرس من data/canonical في $1 ثانية · طبقة عرض للقراءة فقط"],
+  [/^(\S+) narrators · (\S+) units · read-only presentation of the frozen canonical stack$/, "الرواة: $1 · الوحدات: $2 · عرض للقراءة فقط للبيانات المعتمدة المجمَّدة"],
+  [/^([\d.]+) MB received$/, "وصل $1 ميغابايت"],
+  [/^Could not load the data: (.+)$/, "تعذّر تحميل البيانات: $1"],
+  [/^mean (\S+) ± (\S+)$/, "المتوسط $1 ± $2"],
+  [/^memory (\S+)$/, "الضبط $1"],
+  [/^teachers \((\d+)\)$/, "الشيوخ ($1)"],
+  [/^students \((\d+)\)$/, "التلاميذ ($1)"],
+  [/^teachers \((\d+), (\d+) most-used shown\)$/, "الشيوخ ($1، يظهر منهم $2 الأكثر استعمالًا)"],
+  [/^students \((\d+), (\d+) most-used shown\)$/, "التلاميذ ($1، يظهر منهم $2 الأكثر استعمالًا)"],
   [/^costliest hop (×[\d.]+)$/, "الحلقة الأشد خفضًا للدرجة $1"],
   [/^P_link, fidelity and honesty are the engine's Layer-3 edge parameters .* tadlis tier instead\. The costliest hop is the one [^;]* is lowest\.$/, "قيم P_link والأمانة والعدالة هي معاملات الروابط في الطبقة 3 من المحرّك (ent20h). وحيث لا رابطة في الطبقة 3 يحسب المحرّك الحلقة من فحص تعاصر الراويين ومرتبة التدليس. والحلقة الأشد خفضًا للدرجة هي التي حاصل ضرب قيمها الثلاث هو الأدنى."],
   [/^P_link, fidelity and honesty are the engine's Layer-3 edge parameters .* tadlis tier instead\. The costliest hop is the one .* is lowest; (\d+) hop\(s\) .* not compared\.$/, "قيم P_link والأمانة والعدالة هي معاملات الروابط في الطبقة 3 من المحرّك (ent20h). وحيث لا رابطة في الطبقة 3 يحسب المحرّك الحلقة من فحص تعاصر الراويين ومرتبة التدليس. والحلقة الأشد خفضًا للدرجة هي التي حاصل ضرب قيمها الثلاث هو الأدنى. ولم تدخل في المقارنة حلقات بلا قيم في الطبقة 3، وعددها $1."],
@@ -1123,7 +1205,11 @@ function trText(s) {
   return null;
 }
 const BOOK_SHORT = ["Bukhari", "Muslim", "Abu Dawud", "Tirmidhi", "Nasa'i", "Ibn Majah", "Ahmad", "Muwatta", "Darimi", "Ibn Khuzayma", "Ibn Hibban"];
-function bookNamesAr(x) { return BOOK_SHORT.reduce((a, b) => a.split(b + " ").join(AR_UI[b] + " "), x); }
+const BOOK_FULL = ["Sahih al-Bukhari", "Sahih Muslim", "Sunan Abi Dawud", "Jami' al-Tirmidhi", "Sunan al-Nasa'i", "Sunan Ibn Majah", "Musnad Ahmad", "Muwatta Malik", "Sunan al-Darimi", "Sahih Ibn Khuzayma", "Sahih Ibn Hibban"];
+function bookNamesAr(x) {   // full names first (A19), or «Sahih al-Bukhari» would become «Sahih al-البخاري»
+  const full = BOOK_FULL.reduce((a, b) => a.split(b).join(AR_UI[b]), x);
+  return BOOK_SHORT.reduce((a, b) => a.split(b + " ").join(AR_UI[b] + " "), full);
+}
 // A17: on the Arabic page a number with a sign, "%", "±", "×", a range or a fraction must still read from left to right.
 // Each one is wrapped in a left-to-right isolate (U+2066 … U+2069). Text that is still English is left alone. Same code in both builds.
 const NUM_RX = /(?:p\d\d )?(?:(?<![\w.,])[-−+±×])?\d+(?:[.,]\d+)*[%٪]?(?:\s*[-−–→…/±×]\s*[-−+±]?\d+(?:[.,]\d+)*[%٪]?)*/g;
@@ -1140,12 +1226,28 @@ function inEnglishParagraph(pe) {
   return [...block.childNodes].some((n) => n.nodeType === 3 && /[A-Za-z]{2,}(?:[ ,]+[A-Za-z]{2,}){2}/.test(n.nodeValue) && !/[\u0621-\u064a]/.test(n.nodeValue) && trText(n.nodeValue) == null);
 }
 // end A18
+// A19: tooltips, placeholders and the labels of the network graph use the same tables. A tooltip such as
+// «name · Companion · memory 0.93 · list_resolved» is translated piece by piece. Same code in both builds.
+function trTip(v) {
+  return ltrNumbers(trText(v) ?? v.split(" · ").map((p) => trText(p) ?? p).join(" · "));
+}
+function translateAttrs(root) {
+  const names = ["title", "placeholder", "aria-label"], sel = names.map((a) => `[${a}]`).join();
+  [...(root.matches(sel) ? [root] : []), ...root.querySelectorAll(sel)].forEach((e) => names.forEach((a) => {
+    const v = e.getAttribute(a), r = v && trTip(v);
+    if (r && r !== v) e.setAttribute(a, r);
+  }));
+  root.querySelectorAll("svg title").forEach((e) => { e.textContent = trTip(e.textContent); });
+}
+// end A19
 function translateDom(root) {
   if (UI_LANG !== "ar" || !root) return;
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
     acceptNode: (n) => {
       const pe = n.parentElement;
-      if (!pe || pe.closest(".ar, script, style, svg, .raw")) return NodeFilter.FILTER_REJECT;
+      if (!pe || pe.closest("script, style, title")) return NodeFilter.FILTER_REJECT;   // <title>: see translateAttrs
+      if (pe.closest(".ui")) return NodeFilter.FILTER_ACCEPT;          // our own words in an Arabic text box
+      if (pe.closest(".ar, .raw")) return NodeFilter.FILTER_REJECT;
       // Arabic data cells are left alone, except the UI badges inside them
       if (pe.closest("[dir=rtl]:not(html)") && !pe.closest(".badge")) return NodeFilter.FILTER_REJECT;
       return NodeFilter.FILTER_ACCEPT;
@@ -1153,6 +1255,7 @@ function translateDom(root) {
   const todo = [];
   while (w.nextNode()) { const v = w.currentNode.nodeValue, r = ltrNumbers((inEnglishParagraph(w.currentNode.parentElement) ? null : trText(v)) ?? v); if (r !== v) todo.push([w.currentNode, r]); }
   todo.forEach(([n, r]) => { n.nodeValue = r; });
+  translateAttrs(root);
   if (root.querySelectorAll) root.querySelectorAll("option").forEach((o) => { const r = trText(o.textContent); if (r != null) o.textContent = r; });
 }
 function initLang() {
@@ -1164,9 +1267,8 @@ function initLang() {
   if (UI_LANG !== "ar") return;
   document.documentElement.lang = "ar"; document.documentElement.dir = "rtl";
   translateDom(document.querySelector("header")); translateDom(document.querySelector(".disclaimer"));
-  const app = document.getElementById("app");
-  new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => translateDom(n.nodeType === 1 ? n : n.parentElement)))).observe(app, { childList: true, subtree: true });
-  translateDom(app);
+  const seen = new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => translateDom(n.nodeType === 1 ? n : n.parentElement))));
+  ["app", "foot"].map((id) => document.getElementById(id)).forEach((el) => { seen.observe(el, { childList: true, subtree: true }); translateDom(el); });
 }
 initLang();
 

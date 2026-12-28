@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A18 «How to read this» in Arabic (2026-12-28), `automation/demos/2026-12-28-1436-A18.md`. Each automated run adds a note under
+**Latest demo:** A19 the last English sentences on the Arabic page (2026-12-28), `automation/demos/2026-12-28-1736-A19.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -119,7 +119,7 @@ To check that everything works, run `./run_demo.sh --check`.
    48.0% for the best single book. Where the rebuilt list (a proposal) differs, it is
    shown beside the stored group: open Muslim position 4600 (`#/hadith/muslim/@4599`).
 3. **Look up Muslim 2.** The banner says 43 units share the printed number
-   2, because Muslim's numbering restarts per chapter. Use the position
+   2, because Muslim's numbering restarts in each kitāb. Use the position
    links to step through them. This ambiguity was found while building the
    demo (findings F-1 to F-3).
    *Corrected text:* open position 60 (`#/hadith/muslim/@59`). The panel strikes
@@ -149,6 +149,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A19 (2026-12-28):** the sentences and tooltips that were still English on the Arabic page are now Arabic, on the calibration and search pages above all. The note on repeated printed numbers no longer gives a wrong reason. The wording has not been checked by a reader yet.
 - **A18 (2026-12-28):** the page «How to read this» is now in Arabic when the interface is, and so are the note and red tag of the «Links» table and the legend under the network graph. The wording has not been checked by a reader yet.
 
 - **A17 (2026-12-28):** in Arabic, numbers with a sign, a percent sign, a spread or a range now read from left to right, as in English. Before, «-0.42±0.45» showed as «0.45±0.42-».
