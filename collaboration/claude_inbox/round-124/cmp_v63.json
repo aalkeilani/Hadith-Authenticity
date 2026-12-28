@@ -1,0 +1,186 @@
+{
+ "books": {
+  "bukhari": {
+   "units": 7320,
+   "chained_R": 6963,
+   "chained_e13": 6947,
+   "chain_new": 2,
+   "chain_lost": 18,
+   "scored_R": 6305,
+   "scored_e13": 6318,
+   "lost_vs_R": 13,
+   "gained_vs_R": 26,
+   "p50_R": 0.273,
+   "p50_RB": 0.263,
+   "p50_e13": 0.264,
+   "both_vs_RB_median_delta": 0.0,
+   "same_bound_chains_vs_RB": 6228,
+   "same_chains_max_abs_delta": 0.0,
+   "changed_chains_vs_RB": 64,
+   "d12": {
+    "dropped_short": 246,
+    "joined_by_name": 39,
+    "head_unjoined": 17,
+    "shares_terminal": 15
+   },
+   "e13": {
+    "all_qala_cut": 0,
+    "gap_cap_break": 76
+   }
+  },
+  "muslim": {
+   "units": 5752,
+   "chained_R": 5315,
+   "chained_e13": 5540,
+   "chain_new": 237,
+   "chain_lost": 12,
+   "scored_R": 4146,
+   "scored_e13": 4376,
+   "lost_vs_R": 18,
+   "gained_vs_R": 248,
+   "p50_R": 0.271,
+   "p50_RB": 0.256,
+   "p50_e13": 0.254,
+   "both_vs_RB_median_delta": 0.0,
+   "same_bound_chains_vs_RB": 3882,
+   "same_chains_max_abs_delta": 0.0,
+   "changed_chains_vs_RB": 246,
+   "d12": {
+    "joined_by_name": 345,
+    "dropped_short": 586,
+    "head_unjoined": 503,
+    "shares_terminal": 128,
+    "joined_by_marker": 305,
+    "marker_tail_one_name": 182
+   },
+   "e13": {
+    "all_qala_cut": 265,
+    "gap_cap_break": 114,
+    "marker_rejected": 2
+   }
+  },
+  "abudawud": {
+   "units": 5206,
+   "chained_R": 5046,
+   "chained_e13": 5035,
+   "chain_new": 0,
+   "chain_lost": 11,
+   "scored_R": 3800,
+   "scored_e13": 3808,
+   "lost_vs_R": 14,
+   "gained_vs_R": 22,
+   "p50_R": 0.24,
+   "p50_RB": 0.222,
+   "p50_e13": 0.223,
+   "both_vs_RB_median_delta": 0.0,
+   "same_bound_chains_vs_RB": 3756,
+   "same_chains_max_abs_delta": 0.0,
+   "changed_chains_vs_RB": 30,
+   "d12": {
+    "dropped_short": 267,
+    "head_unjoined": 138,
+    "joined_by_name": 68,
+    "joined_by_marker": 38,
+    "shares_terminal": 13
+   },
+   "e13": {
+    "all_qala_cut": 0,
+    "gap_cap_break": 77
+   }
+  },
+  "tirmidhi": {
+   "units": 4249,
+   "chained_R": 4138,
+   "chained_e13": 4113,
+   "chain_new": 4,
+   "chain_lost": 29,
+   "scored_R": 3516,
+   "scored_e13": 3509,
+   "lost_vs_R": 24,
+   "gained_vs_R": 17,
+   "p50_R": 0.2,
+   "p50_RB": 0.19,
+   "p50_e13": 0.191,
+   "both_vs_RB_median_delta": 0.0,
+   "same_bound_chains_vs_RB": 3456,
+   "same_chains_max_abs_delta": 0.0,
+   "changed_chains_vs_RB": 36,
+   "d12": {
+    "joined_by_name": 56,
+    "dropped_short": 119,
+    "head_unjoined": 10,
+    "shares_terminal": 3
+   },
+   "e13": {
+    "all_qala_cut": 0,
+    "gap_cap_break": 85
+   }
+  },
+  "nasai": {
+   "units": 5718,
+   "chained_R": 5610,
+   "chained_e13": 5608,
+   "chain_new": 0,
+   "chain_lost": 2,
+   "scored_R": 4754,
+   "scored_e13": 4767,
+   "lost_vs_R": 2,
+   "gained_vs_R": 15,
+   "p50_R": 0.225,
+   "p50_RB": 0.21,
+   "p50_e13": 0.21,
+   "both_vs_RB_median_delta": 0.0,
+   "same_bound_chains_vs_RB": 4719,
+   "same_chains_max_abs_delta": 0.0,
+   "changed_chains_vs_RB": 33,
+   "d12": {
+    "dropped_short": 116,
+    "head_unjoined": 10,
+    "joined_by_name": 12,
+    "shares_terminal": 7
+   },
+   "e13": {
+    "all_qala_cut": 0,
+    "gap_cap_break": 41
+   }
+  },
+  "ibnmajah": {
+   "units": 4324,
+   "chained_R": 4301,
+   "chained_e13": 4296,
+   "chain_new": 0,
+   "chain_lost": 5,
+   "scored_R": 3709,
+   "scored_e13": 3713,
+   "lost_vs_R": 6,
+   "gained_vs_R": 10,
+   "p50_R": 0.186,
+   "p50_RB": 0.177,
+   "p50_e13": 0.178,
+   "both_vs_RB_median_delta": 0.0,
+   "same_bound_chains_vs_RB": 3688,
+   "same_chains_max_abs_delta": 0.0,
+   "changed_chains_vs_RB": 15,
+   "d12": {
+    "dropped_short": 107,
+    "head_unjoined": 93,
+    "joined_by_name": 41,
+    "joined_by_marker": 55,
+    "shares_terminal": 20,
+    "marker_tail_one_name": 1
+   },
+   "e13": {
+    "all_qala_cut": 0,
+    "gap_cap_break": 35
+   }
+  }
+ },
+ "total": {
+  "scored_R": 26230,
+  "scored_e13": 26491,
+  "lost_vs_R": 77,
+  "gained_vs_R": 338,
+  "chain_new": 243,
+  "chain_lost": 77
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "e12": {
+  "d3_aliases": 19,
+  "twins_bb": 207,
+  "twins_syn": 231,
+  "units_with_bracket_gloss": 1017,
+  "chained_units": 31373,
+  "d12": {
+   "dropped_short": 1555,
+   "joined_by_name": 544,
+   "head_unjoined": 630,
+   "shares_terminal": 181,
+   "joined_by_marker": 516
+  },
+  "e13": {}
+ },
+ "e13": {
+  "d3_aliases": 15,
+  "twins_bb": 137,
+  "twins_syn": 142,
+  "units_with_bracket_gloss": 0,
+  "chained_units": 31539,
+  "d12": {
+   "dropped_short": 1441,
+   "joined_by_name": 561,
+   "head_unjoined": 771,
+   "shares_terminal": 186,
+   "joined_by_marker": 398,
+   "marker_tail_one_name": 183
+  },
+  "e13": {
+   "all_qala_cut": 265,
+   "gap_cap_break": 428,
+   "marker_rejected": 2
+  }
+ }
+}

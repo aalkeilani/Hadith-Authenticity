@@ -1,0 +1,5 @@
+﻿sama pairs (live uids): 379 | pos-majority: 245 | neg-majority: 127 | contested ties (no clamp): 7
+sama union added 270 non-graph edges
+{'edges': 72180, 'sama_pos_clamp': 245, 'sama_neg_clamp': 127}
+P_link mean: 0.856 | <0.1 share: 0.002
+layer3_edges_ent22.jsonl written

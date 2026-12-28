@@ -1,0 +1,45 @@
+{
+ "units_file": "b0_units_v1.jsonl",
+ "eligible_units": 40554,
+ "pairs": 106078,
+ "prefix_capped_units": 12835,
+ "bins": {
+  "[0.5, 0.6)": {
+   "pairs": 55614,
+   "units": 21904,
+   "same_book": 11126
+  },
+  "[0.6, 0.7)": {
+   "pairs": 24105,
+   "units": 14189,
+   "same_book": 5186
+  },
+  "[0.7, 0.8)": {
+   "pairs": 11318,
+   "units": 8778,
+   "same_book": 2576
+  },
+  "[0.8, 0.9)": {
+   "pairs": 9415,
+   "units": 7033,
+   "same_book": 2182
+  },
+  "[0.9, 1.0]": {
+   "pairs": 5626,
+   "units": 4337,
+   "same_book": 1330
+  }
+ },
+ "cumulative": {
+  ">= 0.5": 106078,
+  ">= 0.6": 50464,
+  ">= 0.7": 26359,
+  ">= 0.8": 15041,
+  ">= 0.9": 5626
+ },
+ "sample_per_bin": 40,
+ "sample": 200,
+ "seed": 1271,
+ "blind_seed": 12710,
+ "blind": 60
+}

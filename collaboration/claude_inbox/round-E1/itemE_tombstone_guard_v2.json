@@ -1,0 +1,1872 @@
+[
+ {
+  "synth": 9876,
+  "target": 121,
+  "synth_core": "احمد بن محمد",
+  "target_core": "احمد بن محمد بن ابراهيم الابلي",
+  "shared_n": 1,
+  "rare_n": 0,
+  "nasab_synth": [
+   "احمد",
+   "محمد"
+  ],
+  "nasab_target": [
+   "احمد",
+   "محمد",
+   "ابراهيم"
+  ],
+  "conflict": [],
+  "death": [
+   275,
+   278
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 9882,
+  "target": 178,
+  "synth_core": "ابراهيم بن اسماعيل اليشكري ويقال هو التبان",
+  "target_core": "ابراهيم بن اسماعيل اليشكري",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "ابراهيم",
+   "اسماعيل"
+  ],
+  "nasab_target": [
+   "ابراهيم",
+   "اسماعيل"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 9915,
+  "target": 445,
+  "synth_core": "اسماعيل بن حماد بن ابي سليمان الاشعري مولاهم الكوفي",
+  "target_core": "اسماعيل بن حماد بن ابي سليمان الاشعري",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "اسماعيل",
+   "حماد",
+   "ابي سليمان"
+  ],
+  "nasab_target": [
+   "اسماعيل",
+   "حماد",
+   "ابي سليمان"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 9932,
+  "target": 483,
+  "synth_core": "اسماعيل بن مسلم الطائي",
+  "target_core": "اسماعيل بن مسلم العبدي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "اسماعيل",
+   "مسلم"
+  ],
+  "nasab_target": [
+   "اسماعيل",
+   "مسلم"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 9947,
+  "target": 9846,
+  "synth_core": "اوفي بن دلهم العدوي البصري",
+  "target_core": "اوفي بن دلهم العدوي البصري .",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "اوفي",
+   "دلهم"
+  ],
+  "nasab_target": [
+   "اوفي",
+   "دلهم"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 9961,
+  "target": 707,
+  "synth_core": "بشير بن ثابت الانصاري مولاهم بصري",
+  "target_core": "بشير بن ثابت الانصاري",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "بشير",
+   "ثابت"
+  ],
+  "nasab_target": [
+   "بشير",
+   "ثابت"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10019,
+  "target": 1014,
+  "synth_core": "حبان بن موسي بن سوار السلمي ابو محمد المروزي",
+  "target_core": "حبان بن موسي بن سوار السلمي",
+  "shared_n": 5,
+  "rare_n": 1,
+  "nasab_synth": [
+   "حبان",
+   "موسي",
+   "سوار"
+  ],
+  "nasab_target": [
+   "حبان",
+   "موسي",
+   "سوار"
+  ],
+  "conflict": [],
+  "death": [
+   233,
+   233
+  ],
+  "proposed": true,
+  "held_reason": []
+ },
+ {
+  "synth": 10055,
+  "target": 1205,
+  "synth_core": "الحسين بن اسحاق الواسطي",
+  "target_core": "الحسين بن اسحاق الواسطي .",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "الحسين",
+   "اسحاق"
+  ],
+  "nasab_target": [
+   "الحسين",
+   "اسحاق"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10082,
+  "target": 1421,
+  "synth_core": "حميد بن زياد الاصبحي",
+  "target_core": "حميد بن زياد",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "حميد",
+   "زياد"
+  ],
+  "nasab_target": [
+   "حميد",
+   "زياد"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10100,
+  "target": 1544,
+  "synth_core": "خالد بن محمد الثقفي الدمشقي نزيل حمص",
+  "target_core": "خالد بن محمد الثقفي الشامي الدمشقي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "خالد",
+   "محمد"
+  ],
+  "nasab_target": [
+   "خالد",
+   "محمد"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10123,
+  "target": 1769,
+  "synth_core": "رجاء بن ابي رجاء",
+  "target_core": "رجاء بن ابي سلمه",
+  "shared_n": 1,
+  "rare_n": 1,
+  "nasab_synth": [
+   "رجاء",
+   "ابي رجاء"
+  ],
+  "nasab_target": [
+   "رجاء",
+   "ابي سلمه"
+  ],
+  "conflict": [
+   [
+    1,
+    "ابي رجاء",
+    "ابي سلمه"
+   ]
+  ],
+  "death": [
+   null,
+   161
+  ],
+  "proposed": false,
+  "held_reason": [
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10169,
+  "target": 2124,
+  "synth_core": "سعيد بن المغيره الصياد ابو عثمان المصيصي",
+  "target_core": "سعيد بن المغيره الصياد",
+  "shared_n": 1,
+  "rare_n": 0,
+  "nasab_synth": [
+   "سعيد",
+   "المغيره"
+  ],
+  "nasab_target": [
+   "سعيد",
+   "المغيره"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10187,
+  "target": 2252,
+  "synth_core": "سليمان بن صالح الليثي مولاهم ابو صالح المروزي",
+  "target_core": "سليمان بن صالح الليثي",
+  "shared_n": 1,
+  "rare_n": 1,
+  "nasab_synth": [
+   "سليمان",
+   "صالح"
+  ],
+  "nasab_target": [
+   "سليمان",
+   "صالح"
+  ],
+  "conflict": [],
+  "death": [
+   210,
+   210
+  ],
+  "proposed": true,
+  "held_reason": []
+ },
+ {
+  "synth": 10189,
+  "target": 2260,
+  "synth_core": "سليمان بن عبد الحميد بن عبد العزيز الحمصي",
+  "target_core": "سليمان بن عبد الحميد بن رافع",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "سليمان",
+   "عبد الحميد",
+   "عبد العزيز"
+  ],
+  "nasab_target": [
+   "سليمان",
+   "عبد الحميد",
+   "رافع"
+  ],
+  "conflict": [
+   [
+    2,
+    "عبد العزيز",
+    "رافع"
+   ]
+  ],
+  "death": [
+   null,
+   274
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10195,
+  "target": 8950,
+  "synth_core": "سهل بن صالح بن حكيم الانطاكي ابو سعيد البزار",
+  "target_core": "سهل بن صالح بن حكيم الانطاكي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "سهل",
+   "صالح",
+   "حكيم"
+  ],
+  "nasab_target": [
+   "سهل",
+   "صالح",
+   "حكيم"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10258,
+  "target": 2807,
+  "synth_core": "عبد الله بن جعفر بن ابي طالب الهاشمي احد الاجواد",
+  "target_core": "عبد الله بن جعفر بن ابي طالب القرشي الهاشمي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الله",
+   "جعفر",
+   "ابي طالب"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "جعفر",
+   "ابي طالب"
+  ],
+  "conflict": [],
+  "death": [
+   80,
+   80
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10263,
+  "target": 3089,
+  "synth_core": "عبد الله بن الحارث بن محمد بن عمرو",
+  "target_core": "عبد الله بن محمد",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الله",
+   "الحارث",
+   "محمد",
+   "عمرو"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "محمد"
+  ],
+  "conflict": [
+   [
+    1,
+    "الحارث",
+    "محمد"
+   ]
+  ],
+  "death": [
+   null,
+   236
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10264,
+  "target": 3082,
+  "synth_core": "عبد الله بن الحسن بن الحسن بن علي بن ابي طالب الهاشمي المدني",
+  "target_core": "عبد الله بن محمد بن عمر بن علي بن ابي طالب",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الله",
+   "الحسن",
+   "الحسن",
+   "علي",
+   "ابي طالب"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "محمد",
+   "عمر",
+   "علي",
+   "ابي طالب"
+  ],
+  "conflict": [
+   [
+    1,
+    "الحسن",
+    "محمد"
+   ],
+   [
+    2,
+    "الحسن",
+    "عمر"
+   ]
+  ],
+  "death": [
+   145,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10267,
+  "target": 2848,
+  "synth_core": "عبد الله بن راشد الخزاعي",
+  "target_core": "عبد الله بن راشد الزوفي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الله",
+   "راشد"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "راشد"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10280,
+  "target": 2896,
+  "synth_core": "عبد الله بن ابي سفيان مولي بن ابي احمد مدني",
+  "target_core": "عبد الله بن ابي سفيان",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الله",
+   "ابي سفيان"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "ابي سفيان"
+  ],
+  "conflict": [],
+  "death": [
+   139,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10281,
+  "target": 2898,
+  "synth_core": "عبد الله بن سلمه بكسر اللام المرادي الكوفي",
+  "target_core": "عبد الله بن سلمه - بكسر اللام - المرادي الكوفي.",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الله",
+   "سلمه"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "سلمه"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10282,
+  "target": 2903,
+  "synth_core": "عبد الله بن سليمان النوفلي",
+  "target_core": "عبد الله بن سليمان بن زرعه الحميري",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الله",
+   "سليمان"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "سليمان",
+   "زرعه"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   136
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10306,
+  "target": 2977,
+  "synth_core": "عبد الله بن ابي عتبه البصري مولي انس",
+  "target_core": "عبد الله بن ابي عتبه الانصاري البصري مولي انس بن مالك .",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الله",
+   "ابي عتبه"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "ابي عتبه"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   95
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10330,
+  "target": 3046,
+  "synth_core": "عبد الله بن كثير الداري المكي ابو معبد القاريء",
+  "target_core": "عبد الله بن كثير الداري المكي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الله",
+   "كثير"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "كثير"
+  ],
+  "conflict": [],
+  "death": [
+   120,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10347,
+  "target": 3086,
+  "synth_core": "عبد الله بن محمد بن يحيي الخشاب الرملي",
+  "target_core": "عبد الله بن محمد بن يحيي الخشاب",
+  "shared_n": 1,
+  "rare_n": 1,
+  "nasab_synth": [
+   "عبد الله",
+   "محمد",
+   "يحيي"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "محمد",
+   "يحيي"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": true,
+  "held_reason": []
+ },
+ {
+  "synth": 10363,
+  "target": 2974,
+  "synth_core": "عبد الله بن هارون او بن ابي هارون حجازي",
+  "target_core": "عبد الله بن ابي عتاب حجازي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الله",
+   "هارون"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "ابي عتاب"
+  ],
+  "conflict": [
+   [
+    1,
+    "هارون",
+    "ابي عتاب"
+   ]
+  ],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10373,
+  "target": 2817,
+  "synth_core": "عبد الله بن يزيد بن وديعه الانصاري",
+  "target_core": "عبد الله بن الحارث الانصاري",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الله",
+   "يزيد",
+   "وديعه"
+  ],
+  "nasab_target": [
+   "عبد الله",
+   "الحارث"
+  ],
+  "conflict": [
+   [
+    1,
+    "يزيد",
+    "الحارث"
+   ]
+  ],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10402,
+  "target": 3351,
+  "synth_core": "عبد الرحمن بن عبد الله بن عبد ربه",
+  "target_core": "عبد الرحمن بن عبد الله الغافقي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الرحمن",
+   "عبد الله",
+   "عبد ربه"
+  ],
+  "nasab_target": [
+   "عبد الرحمن",
+   "عبد الله"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10407,
+  "target": 3356,
+  "synth_core": "عبد الرحمن بن عبد المجيد السهمي",
+  "target_core": "عبد الرحمن بن عبد المجيد السهمي .",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الرحمن",
+   "عبد المجيد"
+  ],
+  "nasab_target": [
+   "عبد الرحمن",
+   "عبد المجيد"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   162
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10415,
+  "target": 3283,
+  "synth_core": "عبد الرحمن بن عدي الكندي الكوفي",
+  "target_core": "عبد الرحمن بن حرمله الكوفي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الرحمن",
+   "عدي"
+  ],
+  "nasab_target": [
+   "عبد الرحمن",
+   "حرمله"
+  ],
+  "conflict": [
+   [
+    1,
+    "عدي",
+    "حرمله"
+   ]
+  ],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10417,
+  "target": 3370,
+  "synth_core": "عبد الرحمن بن عطاء بن كعب المدني",
+  "target_core": "عبد الرحمن بن عطاء القرشي",
+  "shared_n": 2,
+  "rare_n": 1,
+  "nasab_synth": [
+   "عبد الرحمن",
+   "عطاء",
+   "كعب"
+  ],
+  "nasab_target": [
+   "عبد الرحمن",
+   "عطاء"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   143
+  ],
+  "proposed": true,
+  "held_reason": []
+ },
+ {
+  "synth": 10431,
+  "target": 3255,
+  "synth_core": "عبد الرحمن بن واقد العطار البصري",
+  "target_core": "عبد الرحمن بن بحر البصري",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الرحمن",
+   "واقد"
+  ],
+  "nasab_target": [
+   "عبد الرحمن",
+   "بحر"
+  ],
+  "conflict": [
+   [
+    1,
+    "واقد",
+    "بحر"
+   ]
+  ],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10445,
+  "target": 9767,
+  "synth_core": "عبد العزيز بن ابي رواد بفتح الراء وتشديد الواو",
+  "target_core": "عبد العزيز بن ابي رواد",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد العزيز",
+   "ابي رواد"
+  ],
+  "nasab_target": [
+   "عبد العزيز",
+   "ابي رواد"
+  ],
+  "conflict": [],
+  "death": [
+   159,
+   159
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10464,
+  "target": 3534,
+  "synth_core": "عبد الملك بن حبيب المصيصي ابو مروان البزاز",
+  "target_core": "عبد الملك بن حبيب المصيصي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الملك",
+   "حبيب"
+  ],
+  "nasab_target": [
+   "عبد الملك",
+   "حبيب"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   239
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10468,
+  "target": 3531,
+  "synth_core": "عبد الملك بن سعيد بن سويد الانصاري المدني",
+  "target_core": "عبد الملك بن جابر بن عتيك الانصاري المدني",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الملك",
+   "سعيد",
+   "سويد"
+  ],
+  "nasab_target": [
+   "عبد الملك",
+   "جابر",
+   "عتيك"
+  ],
+  "conflict": [
+   [
+    1,
+    "سعيد",
+    "جابر"
+   ],
+   [
+    2,
+    "سويد",
+    "عتيك"
+   ]
+  ],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10480,
+  "target": 3061,
+  "synth_core": "عبد الملك بن ابي نضره العبدي البصري",
+  "target_core": "عبد الملك بن ابي بشير البصري",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبد الملك",
+   "ابي نضره"
+  ],
+  "nasab_target": [
+   "عبد الملك",
+   "ابي بشير"
+  ],
+  "conflict": [
+   [
+    1,
+    "ابي نضره",
+    "ابي بشير"
+   ]
+  ],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10492,
+  "target": 9138,
+  "synth_core": "عبيد الله بن عبد الله بن عبد الله بن الاصم العامري",
+  "target_core": "عبيد الله بن عبد الله",
+  "shared_n": 1,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبيد"
+  ],
+  "nasab_target": [
+   "عبيد"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10502,
+  "target": 3626,
+  "synth_core": "عبيد الله بن فضاله بن ابراهيم النسائي ابو قديد",
+  "target_core": "عبيد الله بن فضاله بن ابراهيم النسائي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبيد"
+  ],
+  "nasab_target": [
+   "عبيد"
+  ],
+  "conflict": [],
+  "death": [
+   241,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10508,
+  "target": 3639,
+  "synth_core": "عبيد الله بن موسي",
+  "target_core": "عبيد الله بن موسي بن ابي المختار",
+  "shared_n": 2,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عبيد"
+  ],
+  "nasab_target": [
+   "عبيد"
+  ],
+  "conflict": [],
+  "death": [
+   213,
+   213.5
+  ],
+  "proposed": true,
+  "held_reason": []
+ },
+ {
+  "synth": 10526,
+  "target": 3750,
+  "synth_core": "عثمان بن سعيد بن مره القرشي",
+  "target_core": "عثمان بن سعيد بن كثير بن دينار القرشي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عثمان",
+   "سعيد",
+   "مره"
+  ],
+  "nasab_target": [
+   "عثمان",
+   "سعيد",
+   "كثير",
+   "دينار"
+  ],
+  "conflict": [
+   [
+    2,
+    "مره",
+    "كثير"
+   ]
+  ],
+  "death": [
+   null,
+   209
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10532,
+  "target": 9797,
+  "synth_core": "عثمان بن عطاء بن ابي مسلم الخراساني ابو مسعود المقدسي",
+  "target_core": "عثمان بن عطاء بن ابي مسلم الخراساني",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عثمان",
+   "عطاء",
+   "ابي مسلم"
+  ],
+  "nasab_target": [
+   "عثمان",
+   "عطاء",
+   "ابي مسلم"
+  ],
+  "conflict": [],
+  "death": [
+   156,
+   153
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10535,
+  "target": 9834,
+  "synth_core": "عثمان بن مره البصري مولي قريش",
+  "target_core": "عثمان بن مره البصري",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "عثمان",
+   "مره"
+  ],
+  "nasab_target": [
+   "عثمان",
+   "مره"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10637,
+  "target": 9266,
+  "synth_core": "العلاء بن المسيب بن رافع الكاهلي ويقال التغلبي",
+  "target_core": "العلاء بن المسيب بن رافع الاسدي الكاهلي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "العلاء",
+   "المسيب",
+   "رافع"
+  ],
+  "nasab_target": [
+   "العلاء",
+   "المسيب",
+   "رافع"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10669,
+  "target": 4629,
+  "synth_core": "قيس بن رافع القيسي الاشجعي المصري",
+  "target_core": "قيس بن رافع القيسي الاشجعي ابو رافع",
+  "shared_n": 3,
+  "rare_n": 2,
+  "nasab_synth": [
+   "قيس",
+   "رافع"
+  ],
+  "nasab_target": [
+   "قيس",
+   "رافع"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": true,
+  "held_reason": []
+ },
+ {
+  "synth": 10670,
+  "target": 9310,
+  "synth_core": "قيس بن الربيع الاسدي ابو محمد الكوفي",
+  "target_core": "قيس بن الربيع الاسدي",
+  "shared_n": 1,
+  "rare_n": 0,
+  "nasab_synth": [
+   "قيس",
+   "الربيع"
+  ],
+  "nasab_target": [
+   "قيس",
+   "الربيع"
+  ],
+  "conflict": [],
+  "death": [
+   163,
+   166.5
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10678,
+  "target": 4697,
+  "synth_core": "كلثوم بن جبر البصري",
+  "target_core": "كلثوم بن جبر",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "كلثوم",
+   "جبر"
+  ],
+  "nasab_target": [
+   "كلثوم",
+   "جبر"
+  ],
+  "conflict": [],
+  "death": [
+   130,
+   130
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10687,
+  "target": 9336,
+  "synth_core": "محمد بن ادم بن سليمان الجهني",
+  "target_core": "محمد بن ادم بن سليمان الجهني المصيصي.",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "ادم",
+   "سليمان"
+  ],
+  "nasab_target": [
+   "محمد",
+   "ادم",
+   "سليمان"
+  ],
+  "conflict": [],
+  "death": [
+   250,
+   250
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10718,
+  "target": 4924,
+  "synth_core": "محمد بن سماعه بكسر المهمله والتخفيف الرملي",
+  "target_core": "محمد بن سماعه الرملي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "سماعه"
+  ],
+  "nasab_target": [
+   "محمد",
+   "سماعه"
+  ],
+  "conflict": [],
+  "death": [
+   238,
+   238
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10728,
+  "target": 4952,
+  "synth_core": "محمد بن صالح بن دينار التمار المدني مولي الانصار",
+  "target_core": "محمد بن صالح بن دينار التمار",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "صالح",
+   "دينار"
+  ],
+  "nasab_target": [
+   "محمد",
+   "صالح",
+   "دينار"
+  ],
+  "conflict": [],
+  "death": [
+   168,
+   168
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10745,
+  "target": 4997,
+  "synth_core": "محمد بن عبد الله بن السائب المخزومي",
+  "target_core": "محمد بن عبد الله بن عبد الرحمن بن عبد",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "عبد الله",
+   "السائب"
+  ],
+  "nasab_target": [
+   "محمد",
+   "عبد الله",
+   "عبد الرحمن",
+   "عبد"
+  ],
+  "conflict": [
+   [
+    2,
+    "السائب",
+    "عبد الرحمن"
+   ]
+  ],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ },
+ {
+  "synth": 10776,
+  "target": 5054,
+  "synth_core": "محمد بن عبيد بن عبد الملك الاسدي الهمذاني بالتحريك الجلاب با",
+  "target_core": "محمد بن عبيد بن عبد الملك الاسدي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "عبيد",
+   "عبد الملك"
+  ],
+  "nasab_target": [
+   "محمد",
+   "عبيد",
+   "عبد الملك"
+  ],
+  "conflict": [],
+  "death": [
+   249,
+   248
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10779,
+  "target": 9405,
+  "synth_core": "محمد بن عبيد اخو سعيد",
+  "target_core": "محمد بن عبيد الله بن سعيد",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "عبيد"
+  ],
+  "nasab_target": [
+   "محمد",
+   "عبيد"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10797,
+  "target": 5143,
+  "synth_core": "محمد بن الفرخان الرافقي",
+  "target_core": "محمد بن الفرخان الرافقي .",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "الفرخان"
+  ],
+  "nasab_target": [
+   "محمد",
+   "الفرخان"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10798,
+  "target": 9428,
+  "synth_core": "محمد بن الفضل بن عطيه بن عمر العبدي",
+  "target_core": "محمد بن الفضل بن عطيه بن عمر بن خالد العبسي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "الفضل",
+   "عطيه",
+   "عمر"
+  ],
+  "nasab_target": [
+   "محمد",
+   "الفضل",
+   "عطيه",
+   "عمر",
+   "خالد"
+  ],
+  "conflict": [],
+  "death": [
+   180,
+   180
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10805,
+  "target": 5159,
+  "synth_core": "محمد بن قيس المدني القاص",
+  "target_core": "محمد بن قيس المدني",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "قيس"
+  ],
+  "nasab_target": [
+   "محمد",
+   "قيس"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10813,
+  "target": 5178,
+  "synth_core": "محمد بن محمد بن النعمان البصري",
+  "target_core": "محمد بن محمد بن النعمان البصري المقرئ .",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "محمد",
+   "النعمان"
+  ],
+  "nasab_target": [
+   "محمد",
+   "محمد",
+   "النعمان"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10826,
+  "target": 5209,
+  "synth_core": "محمد بن مقاتل الرازي",
+  "target_core": "محمد بن مقاتل المروزي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "مقاتل"
+  ],
+  "nasab_target": [
+   "محمد",
+   "مقاتل"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   226
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10843,
+  "target": 9455,
+  "synth_core": "محمد بن يزيد بن محمد بن كثير العجلي ابو هشام الرفاعي الكوفي ",
+  "target_core": "محمد بن يزيد بن محمد بن كثير بن رفاعه بن سماعه العجلي ابو هش",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "محمد",
+   "يزيد",
+   "محمد",
+   "كثير"
+  ],
+  "nasab_target": [
+   "محمد",
+   "يزيد",
+   "محمد",
+   "كثير",
+   "رفاعه",
+   "سماعه"
+  ],
+  "conflict": [],
+  "death": [
+   248,
+   248.5
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10865,
+  "target": 9501,
+  "synth_core": "مسلم بن مخراق العبدي القري بضم القاف وتشديد الراء",
+  "target_core": "مسلم بن مخراق العبدي القري",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "مسلم",
+   "مخراق"
+  ],
+  "nasab_target": [
+   "مسلم",
+   "مخراق"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10883,
+  "target": 5653,
+  "synth_core": "المفضل بن يونس الجعفي ابو يونس الكوفي",
+  "target_core": "المفضل بن يونس الجعفي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "المفضل",
+   "يونس"
+  ],
+  "nasab_target": [
+   "المفضل",
+   "يونس"
+  ],
+  "conflict": [],
+  "death": [
+   178,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10890,
+  "target": 5765,
+  "synth_core": "موسي بن ابي عثمان الكوفي",
+  "target_core": "موسي بن ابي عثمان التبان المدني",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "موسي",
+   "ابي عثمان"
+  ],
+  "nasab_target": [
+   "موسي",
+   "ابي عثمان"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   141.5
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10892,
+  "target": 5784,
+  "synth_core": "موسي بن نافع مدني",
+  "target_core": "موسي بن نافع الاسدي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "موسي",
+   "نافع"
+  ],
+  "nasab_target": [
+   "موسي",
+   "نافع"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10921,
+  "target": 6066,
+  "synth_core": "هلال بن ابي هلال المدني",
+  "target_core": "هلال بن ابي هلال",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "هلال",
+   "ابي هلال"
+  ],
+  "nasab_target": [
+   "هلال",
+   "ابي هلال"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10941,
+  "target": 6212,
+  "synth_core": "يحيي بن بشر بن كثير الحريري بفتح المهمله الكوفي",
+  "target_core": "يحيي بن بشر بن كثير الحريري الاسدي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "يحيي",
+   "بشر",
+   "كثير"
+  ],
+  "nasab_target": [
+   "يحيي",
+   "بشر",
+   "كثير"
+  ],
+  "conflict": [],
+  "death": [
+   227,
+   228
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10951,
+  "target": 6255,
+  "synth_core": "يحيي بن عباد السعدي",
+  "target_core": "يحيي بن عباد الضبعي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "يحيي",
+   "عباد"
+  ],
+  "nasab_target": [
+   "يحيي",
+   "عباد"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   198
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10966,
+  "target": 6307,
+  "synth_core": "يحيي بن مسلم البصري",
+  "target_core": "يحيي بن مسلم",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "يحيي",
+   "مسلم"
+  ],
+  "nasab_target": [
+   "يحيي",
+   "مسلم"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   130
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10968,
+  "target": 6307,
+  "synth_core": "يحيي بن مسلم بصري",
+  "target_core": "يحيي بن مسلم",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "يحيي",
+   "مسلم"
+  ],
+  "nasab_target": [
+   "يحيي",
+   "مسلم"
+  ],
+  "conflict": [],
+  "death": [
+   null,
+   130
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 10982,
+  "target": 6425,
+  "synth_core": "يزيد بن يزيد بن جابر الازدي الدمشقي",
+  "target_core": "يزيد بن يزيد بن جابر الازدي الشامي الدمشقي",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "يزيد",
+   "يزيد",
+   "جابر"
+  ],
+  "nasab_target": [
+   "يزيد",
+   "يزيد",
+   "جابر"
+  ],
+  "conflict": [],
+  "death": [
+   134,
+   133.5
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours"
+  ]
+ },
+ {
+  "synth": 11001,
+  "target": 6614,
+  "synth_core": "ابو بكر بن عبيد الله بن عبد الله بن عمر بن الخطاب",
+  "target_core": "ابو بكر بن سالم بن عبد الله بن عمر بن الخطاب القرشي العدوي ا",
+  "shared_n": 0,
+  "rare_n": 0,
+  "nasab_synth": [
+   "ابي بكر",
+   "عبيد"
+  ],
+  "nasab_target": [
+   "ابي بكر",
+   "سالم",
+   "عبد الله",
+   "عمر",
+   "الخطاب"
+  ],
+  "conflict": [
+   [
+    1,
+    "عبيد",
+    "سالم"
+   ]
+  ],
+  "death": [
+   null,
+   null
+  ],
+  "proposed": false,
+  "held_reason": [
+   "8b_neighbours",
+   "nasab_conflict"
+  ]
+ }
+]

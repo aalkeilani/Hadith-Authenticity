@@ -1,0 +1,1850 @@
+{
+ "is|zero": {
+  "hon_ho_ll": -4625.375977835861,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -24230.621176287677,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    1.0,
+    1.0
+   ],
+   "1": [
+    1.0,
+    1.0
+   ],
+   "2": [
+    1.0,
+    1.0
+   ],
+   "3": [
+    1.0,
+    1.0
+   ],
+   "4": [
+    1.0,
+    1.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 1.0,
+    "abar": 1.1451646270824685,
+    "neg_mll_calib": -4487.143260726417,
+    "iters": 72,
+    "beta_sd": 0.0,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 1.0,
+    "abar": 1.942498026026182,
+    "neg_mll_calib": 12383.651109254111,
+    "iters": 60,
+    "beta_sd": 0.0,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5829,
+  "spearman_n3": 0.6594,
+  "fpe": 0
+ },
+ "is|free": {
+  "hon_ho_ll": -5493.57234308521,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -29632.312720420334,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 176,
+  "cv_sigma_beta": {
+   "0": [
+    0.0,
+    0.0
+   ],
+   "1": [
+    0.0,
+    0.0
+   ],
+   "2": [
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.0,
+    0.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 1.3763501812861547e-08,
+    "abar": 5.367649375828173,
+    "neg_mll_calib": -9184.709704073299,
+    "iters": 74,
+    "beta_sd": 4.819034817161919e-13,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 3.527507130921326e-09,
+    "abar": 3.1108167636356434,
+    "neg_mll_calib": 5949.581311650101,
+    "iters": 118,
+    "beta_sd": 2.405786058371608e-14,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5786,
+  "spearman_n3": 0.6446,
+  "fpe": 0
+ },
+ "is|box": {
+  "hon_ho_ll": -4619.8725037014865,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -23995.587083211838,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.0498,
+    0.0498
+   ],
+   "1": [
+    0.0498,
+    0.0498
+   ],
+   "2": [
+    0.0498,
+    0.0498
+   ],
+   "3": [
+    0.0498,
+    0.0498
+   ],
+   "4": [
+    0.0498,
+    0.0498
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.049787068367863944,
+    "abar": 1.1433839294800794,
+    "neg_mll_calib": -5858.259073558003,
+    "iters": 75,
+    "beta_sd": 0.005795417502827646,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.049787068367863944,
+    "abar": 1.8292039152528312,
+    "neg_mll_calib": 10660.926440011675,
+    "iters": 71,
+    "beta_sd": 0.030170335333936336,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5827,
+  "spearman_n3": 0.6601,
+  "fpe": 0
+ },
+ "is|fixed0.05": {
+  "hon_ho_ll": -4619.893546310673,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -23994.43503034453,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.05,
+    0.05
+   ],
+   "1": [
+    0.05,
+    0.05
+   ],
+   "2": [
+    0.05,
+    0.05
+   ],
+   "3": [
+    0.05,
+    0.05
+   ],
+   "4": [
+    0.05,
+    0.05
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.05000000000000001,
+    "abar": 1.1434208976704818,
+    "neg_mll_calib": -5856.339426309168,
+    "iters": 75,
+    "beta_sd": 0.005845249129783981,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.05000000000000001,
+    "abar": 1.8284365066657207,
+    "neg_mll_calib": 10662.34004957301,
+    "iters": 66,
+    "beta_sd": 0.030358660926729703,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5827,
+  "spearman_n3": 0.6601,
+  "fpe": 0
+ },
+ "is|fixed0.1": {
+  "hon_ho_ll": -4604.0971530924335,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -23706.814672955516,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.1,
+    0.1
+   ],
+   "1": [
+    0.1,
+    0.1
+   ],
+   "2": [
+    0.1,
+    0.1
+   ],
+   "3": [
+    0.1,
+    0.1
+   ],
+   "4": [
+    0.1,
+    0.1
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.10000000000000002,
+    "abar": 1.1384643036784365,
+    "neg_mll_calib": -5549.3954362523045,
+    "iters": 66,
+    "beta_sd": 0.02286496599699953,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.10000000000000002,
+    "abar": 1.6556565375870607,
+    "neg_mll_calib": 10815.729034391381,
+    "iters": 55,
+    "beta_sd": 0.09173975635155662,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.584,
+  "spearman_n3": 0.6592,
+  "fpe": 0
+ },
+ "is|fixed0.2": {
+  "hon_ho_ll": -4546.816645068302,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -23300.848956569378,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.2,
+    0.2
+   ],
+   "1": [
+    0.2,
+    0.2
+   ],
+   "2": [
+    0.2,
+    0.2
+   ],
+   "3": [
+    0.2,
+    0.2
+   ],
+   "4": [
+    0.2,
+    0.2
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.2,
+    "abar": 1.1209259750529055,
+    "neg_mll_calib": -5267.06838572127,
+    "iters": 73,
+    "beta_sd": 0.08670691013286208,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.2,
+    "abar": 1.5115012427070236,
+    "neg_mll_calib": 10818.68519773052,
+    "iters": 67,
+    "beta_sd": 0.2058761111979779,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5743,
+  "spearman_n3": 0.6482,
+  "fpe": 0
+ },
+ "is|fixed0.35": {
+  "hon_ho_ll": -4430.53421668598,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -23067.205545347977,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.35,
+    0.35
+   ],
+   "1": [
+    0.35,
+    0.35
+   ],
+   "2": [
+    0.35,
+    0.35
+   ],
+   "3": [
+    0.35,
+    0.35
+   ],
+   "4": [
+    0.35,
+    0.35
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.3499999999999999,
+    "abar": 1.0943325144887384,
+    "neg_mll_calib": -5086.494364257978,
+    "iters": 71,
+    "beta_sd": 0.21836127183198165,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.3499999999999999,
+    "abar": 1.447803400427295,
+    "neg_mll_calib": 10817.747382260948,
+    "iters": 103,
+    "beta_sd": 0.33348879850803936,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5658,
+  "spearman_n3": 0.6395,
+  "fpe": 0
+ },
+ "is|fixed0.5": {
+  "hon_ho_ll": -4347.003428348034,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -22981.49421096605,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.5,
+    0.5
+   ],
+   "1": [
+    0.5,
+    0.5
+   ],
+   "2": [
+    0.5,
+    0.5
+   ],
+   "3": [
+    0.5,
+    0.5
+   ],
+   "4": [
+    0.5,
+    0.5
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.5,
+    "abar": 1.0835783253379518,
+    "neg_mll_calib": -4992.119822463082,
+    "iters": 84,
+    "beta_sd": 0.3305438283748555,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.5,
+    "abar": 1.434303890257605,
+    "neg_mll_calib": 10849.968256692056,
+    "iters": 147,
+    "beta_sd": 0.43248043776019773,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5621,
+  "spearman_n3": 0.6356,
+  "fpe": 0
+ },
+ "is|fixed0.75": {
+  "hon_ho_ll": -4272.717337850055,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -22929.874016199843,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.75,
+    0.75
+   ],
+   "1": [
+    0.75,
+    0.75
+   ],
+   "2": [
+    0.75,
+    0.75
+   ],
+   "3": [
+    0.75,
+    0.75
+   ],
+   "4": [
+    0.75,
+    0.75
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.75,
+    "abar": 1.0768962294542204,
+    "neg_mll_calib": -4887.15303200564,
+    "iters": 111,
+    "beta_sd": 0.48483310311389394,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.75,
+    "abar": 1.4300707013226768,
+    "neg_mll_calib": 10919.752028880706,
+    "iters": 207,
+    "beta_sd": 0.5827746050266386,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5593,
+  "spearman_n3": 0.6324,
+  "fpe": 0
+ },
+ "is|fixed1.0": {
+  "hon_ho_ll": -4236.026415462494,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -22913.150741914033,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    1.0,
+    1.0
+   ],
+   "1": [
+    1.0,
+    1.0
+   ],
+   "2": [
+    1.0,
+    1.0
+   ],
+   "3": [
+    1.0,
+    1.0
+   ],
+   "4": [
+    1.0,
+    1.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 1.0,
+    "abar": 1.074964251065563,
+    "neg_mll_calib": -4808.3675148587745,
+    "iters": 163,
+    "beta_sd": 0.6157201055494625,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 1.0,
+    "abar": 1.4298344255960984,
+    "neg_mll_calib": 10984.977379130922,
+    "iters": 271,
+    "beta_sd": 0.7307090887484079,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5575,
+  "spearman_n3": 0.631,
+  "fpe": 0
+ },
+ "is|fixed1.5": {
+  "hon_ho_ll": -4204.858651064103,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -22911.45454242113,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    1.5,
+    1.5
+   ],
+   "1": [
+    1.5,
+    1.5
+   ],
+   "2": [
+    1.5,
+    1.5
+   ],
+   "3": [
+    1.5,
+    1.5
+   ],
+   "4": [
+    1.5,
+    1.5
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 1.5,
+    "abar": 1.0737932798637866,
+    "neg_mll_calib": -4687.964167514651,
+    "iters": 252,
+    "beta_sd": 0.8495191902732679,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 1.5,
+    "abar": 1.4327225790949882,
+    "neg_mll_calib": 11091.737751952953,
+    "iters": 423,
+    "beta_sd": 1.0217217398809522,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5559,
+  "spearman_n3": 0.6295,
+  "fpe": 0
+ },
+ "is|fixed2.0": {
+  "hon_ho_ll": -4194.0327252806055,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -22922.760267885045,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    2.0,
+    2.0
+   ],
+   "1": [
+    2.0,
+    2.0
+   ],
+   "2": [
+    2.0,
+    2.0
+   ],
+   "3": [
+    2.0,
+    2.0
+   ],
+   "4": [
+    2.0,
+    2.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 2.0,
+    "abar": 1.0734377760463292,
+    "neg_mll_calib": -4596.539743380841,
+    "iters": 315,
+    "beta_sd": 1.068239051679246,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 2.0,
+    "abar": 1.437694230419965,
+    "neg_mll_calib": 11175.916114736085,
+    "iters": 500,
+    "beta_sd": 1.2974959760767315,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+   }
+  },
+  "spearman_all": 0.555,
+  "spearman_n3": 0.6287,
+  "fpe": 0
+ },
+ "is|fixed3.0": {
+  "hon_ho_ll": -4189.237940918924,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -22948.062789096177,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    3.0,
+    3.0
+   ],
+   "1": [
+    3.0,
+    3.0
+   ],
+   "2": [
+    3.0,
+    3.0
+   ],
+   "3": [
+    3.0,
+    3.0
+   ],
+   "4": [
+    3.0,
+    3.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 3.0000000000000004,
+    "abar": 1.0741452638764206,
+    "neg_mll_calib": -4458.769063923219,
+    "iters": 400,
+    "beta_sd": 1.4136233351447312,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 3.0000000000000004,
+    "abar": 1.4513142563496901,
+    "neg_mll_calib": 11308.278102624048,
+    "iters": 500,
+    "beta_sd": 1.7304473927688047,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+   }
+  },
+  "spearman_all": 0.5542,
+  "spearman_n3": 0.6278,
+  "fpe": 0
+ },
+ "is|fixed5.0": {
+  "hon_ho_ll": -4193.416462125164,
+  "hon_ho_w": 14133.8875,
+  "mem_ho_ll": -22982.463014830973,
+  "mem_ho_w": 18390.05216666667,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    5.0,
+    5.0
+   ],
+   "1": [
+    5.0,
+    5.0
+   ],
+   "2": [
+    5.0,
+    5.0
+   ],
+   "3": [
+    5.0,
+    5.0
+   ],
+   "4": [
+    5.0,
+    5.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 4.999999999999999,
+    "abar": 1.076258204168468,
+    "neg_mll_calib": -4267.512461428776,
+    "iters": 454,
+    "beta_sd": 1.8515889374073602,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 4.999999999999999,
+    "abar": 1.4745545882846525,
+    "neg_mll_calib": 11506.238414220537,
+    "iters": 500,
+    "beta_sd": 2.2831269247827324,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+   }
+  },
+  "spearman_all": 0.5532,
+  "spearman_n3": 0.6268,
+  "fpe": 0
+ },
+ "ksc|zero": {
+  "hon_ho_ll": -4659.58349377291,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -24303.4174833228,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    1.0,
+    1.0
+   ],
+   "1": [
+    1.0,
+    1.0
+   ],
+   "2": [
+    1.0,
+    1.0
+   ],
+   "3": [
+    1.0,
+    1.0
+   ],
+   "4": [
+    1.0,
+    1.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 1.0,
+    "abar": 1.1497518686693504,
+    "neg_mll_calib": -4356.50040761937,
+    "iters": 78,
+    "beta_sd": 0.0,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 1.0,
+    "abar": 1.9481348494800388,
+    "neg_mll_calib": 12544.957255036801,
+    "iters": 61,
+    "beta_sd": 0.0,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.6023,
+  "spearman_n3": 0.6673,
+  "fpe": 0
+ },
+ "ksc|free": {
+  "hon_ho_ll": -5680.899786805141,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -28886.990084351193,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 7,
+  "cv_sigma_beta": {
+   "0": [
+    0.0,
+    0.0
+   ],
+   "1": [
+    0.0,
+    0.0
+   ],
+   "2": [
+    0.0,
+    0.0
+   ],
+   "3": [
+    0.0,
+    0.0
+   ],
+   "4": [
+    0.0,
+    0.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 3.6126031459084283e-09,
+    "abar": 1.0438444264905653,
+    "neg_mll_calib": -12521.589943149394,
+    "iters": 78,
+    "beta_sd": 1.1811135845109578e-15,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 2.7554861684833135e-07,
+    "abar": 3.495455342237411,
+    "neg_mll_calib": 8310.110986854386,
+    "iters": 85,
+    "beta_sd": 1.694930956194939e-12,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5852,
+  "spearman_n3": 0.6429,
+  "fpe": 0
+ },
+ "ksc|box": {
+  "hon_ho_ll": -4654.135222264,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -24029.65424389978,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.0498,
+    0.0498
+   ],
+   "1": [
+    0.0498,
+    0.0498
+   ],
+   "2": [
+    0.0498,
+    0.0498
+   ],
+   "3": [
+    0.0498,
+    0.0498
+   ],
+   "4": [
+    0.0498,
+    0.0498
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.049787068367863944,
+    "abar": 1.1480142065608845,
+    "neg_mll_calib": -5727.6388122761,
+    "iters": 80,
+    "beta_sd": 0.005812911427217288,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.049787068367863944,
+    "abar": 1.8162198911785974,
+    "neg_mll_calib": 10800.328433856876,
+    "iters": 67,
+    "beta_sd": 0.032739968506286785,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.6037,
+  "spearman_n3": 0.6694,
+  "fpe": 0
+ },
+ "ksc|fixed0.05": {
+  "hon_ho_ll": -4654.116074011317,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -24028.215041024916,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.05,
+    0.05
+   ],
+   "1": [
+    0.05,
+    0.05
+   ],
+   "2": [
+    0.05,
+    0.05
+   ],
+   "3": [
+    0.05,
+    0.05
+   ],
+   "4": [
+    0.05,
+    0.05
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.05000000000000001,
+    "abar": 1.1479778691070965,
+    "neg_mll_calib": -5725.719370685933,
+    "iters": 81,
+    "beta_sd": 0.005863669769011346,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.05000000000000001,
+    "abar": 1.8153566793918876,
+    "neg_mll_calib": 10801.595343372397,
+    "iters": 61,
+    "beta_sd": 0.032961038036103806,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.6036,
+  "spearman_n3": 0.6694,
+  "fpe": 0
+ },
+ "ksc|fixed0.1": {
+  "hon_ho_ll": -4638.41038591795,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -23664.08333930289,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.1,
+    0.1
+   ],
+   "1": [
+    0.1,
+    0.1
+   ],
+   "2": [
+    0.1,
+    0.1
+   ],
+   "3": [
+    0.1,
+    0.1
+   ],
+   "4": [
+    0.1,
+    0.1
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.10000000000000002,
+    "abar": 1.1426879290184742,
+    "neg_mll_calib": -5418.826972405241,
+    "iters": 76,
+    "beta_sd": 0.02292109235062207,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.10000000000000002,
+    "abar": 1.6546383685659978,
+    "neg_mll_calib": 10915.714119712604,
+    "iters": 61,
+    "beta_sd": 0.09598803509697007,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.6033,
+  "spearman_n3": 0.6672,
+  "fpe": 0
+ },
+ "ksc|fixed0.2": {
+  "hon_ho_ll": -4582.10379535932,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -23230.671335517683,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.2,
+    0.2
+   ],
+   "1": [
+    0.2,
+    0.2
+   ],
+   "2": [
+    0.2,
+    0.2
+   ],
+   "3": [
+    0.2,
+    0.2
+   ],
+   "4": [
+    0.2,
+    0.2
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.2,
+    "abar": 1.124222900978666,
+    "neg_mll_calib": -5136.560793709893,
+    "iters": 79,
+    "beta_sd": 0.08671722104230029,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.2,
+    "abar": 1.524003057981582,
+    "neg_mll_calib": 10903.072415119,
+    "iters": 68,
+    "beta_sd": 0.2087843471678363,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5913,
+  "spearman_n3": 0.6561,
+  "fpe": 0
+ },
+ "ksc|fixed0.35": {
+  "hon_ho_ll": -4468.455438566525,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -22981.162825172923,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.35,
+    0.35
+   ],
+   "1": [
+    0.35,
+    0.35
+   ],
+   "2": [
+    0.35,
+    0.35
+   ],
+   "3": [
+    0.35,
+    0.35
+   ],
+   "4": [
+    0.35,
+    0.35
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.3499999999999999,
+    "abar": 1.0969900770923724,
+    "neg_mll_calib": -4955.980773758309,
+    "iters": 73,
+    "beta_sd": 0.21805190472481262,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.3499999999999999,
+    "abar": 1.4589448067352204,
+    "neg_mll_calib": 10893.775770051188,
+    "iters": 107,
+    "beta_sd": 0.3380057225272246,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5816,
+  "spearman_n3": 0.6472,
+  "fpe": 0
+ },
+ "ksc|fixed0.5": {
+  "hon_ho_ll": -4386.876671496525,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -22889.99321730852,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.5,
+    0.5
+   ],
+   "1": [
+    0.5,
+    0.5
+   ],
+   "2": [
+    0.5,
+    0.5
+   ],
+   "3": [
+    0.5,
+    0.5
+   ],
+   "4": [
+    0.5,
+    0.5
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.5,
+    "abar": 1.085994015947036,
+    "neg_mll_calib": -4861.3491366224725,
+    "iters": 87,
+    "beta_sd": 0.32993026223529615,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.5,
+    "abar": 1.44630221834853,
+    "neg_mll_calib": 10921.875541597545,
+    "iters": 143,
+    "beta_sd": 0.4381932301779146,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5775,
+  "spearman_n3": 0.6434,
+  "fpe": 0
+ },
+ "ksc|fixed0.75": {
+  "hon_ho_ll": -4312.885655469834,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -22833.373293591918,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    0.75,
+    0.75
+   ],
+   "1": [
+    0.75,
+    0.75
+   ],
+   "2": [
+    0.75,
+    0.75
+   ],
+   "3": [
+    0.75,
+    0.75
+   ],
+   "4": [
+    0.75,
+    0.75
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 0.75,
+    "abar": 1.07878909505414,
+    "neg_mll_calib": -4756.107147945395,
+    "iters": 127,
+    "beta_sd": 0.484106759911051,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.75,
+    "abar": 1.4431471657974828,
+    "neg_mll_calib": 10988.016832930998,
+    "iters": 210,
+    "beta_sd": 0.590250162393081,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5741,
+  "spearman_n3": 0.6401,
+  "fpe": 0
+ },
+ "ksc|fixed1.0": {
+  "hon_ho_ll": -4276.8744235790045,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -22813.310617088864,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    1.0,
+    1.0
+   ],
+   "1": [
+    1.0,
+    1.0
+   ],
+   "2": [
+    1.0,
+    1.0
+   ],
+   "3": [
+    1.0,
+    1.0
+   ],
+   "4": [
+    1.0,
+    1.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 1.0,
+    "abar": 1.0764107602533224,
+    "neg_mll_calib": -4677.209522669765,
+    "iters": 172,
+    "beta_sd": 0.6151524149760481,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 1.0,
+    "abar": 1.4428555560768572,
+    "neg_mll_calib": 11051.062154753032,
+    "iters": 267,
+    "beta_sd": 0.7402606287995575,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5723,
+  "spearman_n3": 0.6385,
+  "fpe": 0
+ },
+ "ksc|fixed1.5": {
+  "hon_ho_ll": -4248.990411758506,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -22807.222447307227,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    1.5,
+    1.5
+   ],
+   "1": [
+    1.5,
+    1.5
+   ],
+   "2": [
+    1.5,
+    1.5
+   ],
+   "3": [
+    1.5,
+    1.5
+   ],
+   "4": [
+    1.5,
+    1.5
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 1.5,
+    "abar": 1.075063451390261,
+    "neg_mll_calib": -4556.758483610212,
+    "iters": 263,
+    "beta_sd": 0.8490236610770725,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 1.5,
+    "abar": 1.4455393847182887,
+    "neg_mll_calib": 11155.11287054756,
+    "iters": 426,
+    "beta_sd": 1.0341639085985443,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5705,
+  "spearman_n3": 0.6369,
+  "fpe": 0
+ },
+ "ksc|fixed2.0": {
+  "hon_ho_ll": -4241.729684895996,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -22816.4979749286,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    2.0,
+    2.0
+   ],
+   "1": [
+    2.0,
+    2.0
+   ],
+   "2": [
+    2.0,
+    2.0
+   ],
+   "3": [
+    2.0,
+    2.0
+   ],
+   "4": [
+    2.0,
+    2.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 2.0,
+    "abar": 1.0746089465032347,
+    "neg_mll_calib": -4465.334202694356,
+    "iters": 302,
+    "beta_sd": 1.0678426338324365,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 2.0,
+    "abar": 1.4509049469070043,
+    "neg_mll_calib": 11237.694281327835,
+    "iters": 500,
+    "beta_sd": 1.308890709520289,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+   }
+  },
+  "spearman_all": 0.5691,
+  "spearman_n3": 0.6359,
+  "fpe": 0
+ },
+ "ksc|fixed3.0": {
+  "hon_ho_ll": -4242.881899993665,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -22840.28496711893,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    3.0,
+    3.0
+   ],
+   "1": [
+    3.0,
+    3.0
+   ],
+   "2": [
+    3.0,
+    3.0
+   ],
+   "3": [
+    3.0,
+    3.0
+   ],
+   "4": [
+    3.0,
+    3.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 3.0000000000000004,
+    "abar": 1.0752232004189952,
+    "neg_mll_calib": -4327.571436894004,
+    "iters": 388,
+    "beta_sd": 1.4135729151405965,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 3.0000000000000004,
+    "abar": 1.4616061058699172,
+    "neg_mll_calib": 11368.631546830507,
+    "iters": 500,
+    "beta_sd": 1.7191979288265757,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+   }
+  },
+  "spearman_all": 0.5683,
+  "spearman_n3": 0.6346,
+  "fpe": 0
+ },
+ "ksc|fixed5.0": {
+  "hon_ho_ll": -4254.386228160585,
+  "hon_ho_w": 14048.021533333333,
+  "mem_ho_ll": -22873.787829551242,
+  "mem_ho_w": 18269.8529,
+  "folds": 5,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {
+   "0": [
+    5.0,
+    5.0
+   ],
+   "1": [
+    5.0,
+    5.0
+   ],
+   "2": [
+    5.0,
+    5.0
+   ],
+   "3": [
+    5.0,
+    5.0
+   ],
+   "4": [
+    5.0,
+    5.0
+   ]
+  },
+  "full": {
+   "hon": {
+    "sigma_beta": 4.999999999999999,
+    "abar": 1.077307768804631,
+    "neg_mll_calib": -4136.335473598636,
+    "iters": 500,
+    "beta_sd": 1.8581560314824288,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+   },
+   "mem": {
+    "sigma_beta": 4.999999999999999,
+    "abar": 1.485338223789539,
+    "neg_mll_calib": 11564.942569625375,
+    "iters": 500,
+    "beta_sd": 2.2585270100705177,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+   }
+  },
+  "spearman_all": 0.567,
+  "spearman_n3": 0.6335,
+  "fpe": 0
+ },
+ "ks|zero": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 1.0,
+    "abar": 1.1451817691507507,
+    "neg_mll_calib": -4469.834801991629,
+    "iters": 71,
+    "beta_sd": 0.0,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 1.0,
+    "abar": 1.9319740506149075,
+    "neg_mll_calib": 12427.047787491245,
+    "iters": 58,
+    "beta_sd": 0.0,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5861,
+  "spearman_n3": 0.6637,
+  "fpe": 0
+ },
+ "ks|free": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 1.9504365443976437e-09,
+    "abar": 1.1107424648640156,
+    "neg_mll_calib": -12940.160446297785,
+    "iters": 129,
+    "beta_sd": 7.382571967249219e-14,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 1.688282479161496e-09,
+    "abar": 8.500060491918015,
+    "neg_mll_calib": 6877.403237768718,
+    "iters": 109,
+    "beta_sd": 7.084254211412633e-10,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5693,
+  "spearman_n3": 0.6332,
+  "fpe": 4
+ },
+ "ks|box": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 0.049787068367863944,
+    "abar": 1.1435917214591274,
+    "neg_mll_calib": -5840.931395937864,
+    "iters": 70,
+    "beta_sd": 0.005774500757329334,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.049787068367863944,
+    "abar": 1.8163749721786377,
+    "neg_mll_calib": 10703.540676382327,
+    "iters": 67,
+    "beta_sd": 0.030317866544281227,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.586,
+  "spearman_n3": 0.6643,
+  "fpe": 0
+ },
+ "ks|fixed0.05": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 0.05000000000000001,
+    "abar": 1.1434809230337386,
+    "neg_mll_calib": -5839.011694645576,
+    "iters": 77,
+    "beta_sd": 0.005825855413598843,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.05000000000000001,
+    "abar": 1.8157263050599757,
+    "neg_mll_calib": 10704.945861570557,
+    "iters": 68,
+    "beta_sd": 0.03051513837488863,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5861,
+  "spearman_n3": 0.6644,
+  "fpe": 0
+ },
+ "ks|fixed0.1": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 0.10000000000000002,
+    "abar": 1.1386309315747858,
+    "neg_mll_calib": -5532.0123821918305,
+    "iters": 74,
+    "beta_sd": 0.022798944256249416,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.10000000000000002,
+    "abar": 1.6413824607490184,
+    "neg_mll_calib": 10855.037937402505,
+    "iters": 60,
+    "beta_sd": 0.09237848714603376,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5872,
+  "spearman_n3": 0.6632,
+  "fpe": 0
+ },
+ "ks|fixed0.2": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 0.2,
+    "abar": 1.1213081178204791,
+    "neg_mll_calib": -5249.47694327002,
+    "iters": 73,
+    "beta_sd": 0.08642406860050487,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.2,
+    "abar": 1.4992771334819395,
+    "neg_mll_calib": 10854.712676300463,
+    "iters": 70,
+    "beta_sd": 0.2065174811176483,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5771,
+  "spearman_n3": 0.6518,
+  "fpe": 0
+ },
+ "ks|fixed0.35": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 0.3499999999999999,
+    "abar": 1.094575789015565,
+    "neg_mll_calib": -5068.446403315626,
+    "iters": 73,
+    "beta_sd": 0.2177314207372262,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.3499999999999999,
+    "abar": 1.436577011227933,
+    "neg_mll_calib": 10852.489138864154,
+    "iters": 102,
+    "beta_sd": 0.333983000627039,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5686,
+  "spearman_n3": 0.643,
+  "fpe": 0
+ },
+ "ks|fixed0.5": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 0.5,
+    "abar": 1.0837122305017746,
+    "neg_mll_calib": -4973.743328369936,
+    "iters": 73,
+    "beta_sd": 0.3299002052376069,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.5,
+    "abar": 1.423377020576145,
+    "neg_mll_calib": 10884.260154391337,
+    "iters": 140,
+    "beta_sd": 0.43321036252754536,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5648,
+  "spearman_n3": 0.6391,
+  "fpe": 0
+ },
+ "ks|fixed0.75": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 0.75,
+    "abar": 1.0771776178526378,
+    "neg_mll_calib": -4868.441809645376,
+    "iters": 109,
+    "beta_sd": 0.48376699069633095,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 0.75,
+    "abar": 1.4191016862518064,
+    "neg_mll_calib": 10953.652232326363,
+    "iters": 200,
+    "beta_sd": 0.5837433145651079,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5616,
+  "spearman_n3": 0.636,
+  "fpe": 0
+ },
+ "ks|fixed1.0": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 1.0,
+    "abar": 1.0750481263604255,
+    "neg_mll_calib": -4789.447797782417,
+    "iters": 168,
+    "beta_sd": 0.6144180178012844,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 1.0,
+    "abar": 1.4189372064356058,
+    "neg_mll_calib": 11018.652346555524,
+    "iters": 262,
+    "beta_sd": 0.7324783725382265,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5599,
+  "spearman_n3": 0.6344,
+  "fpe": 0
+ },
+ "ks|fixed1.5": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 1.5,
+    "abar": 1.0737800309783097,
+    "neg_mll_calib": -4668.804930447734,
+    "iters": 259,
+    "beta_sd": 0.8478377975970465,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 1.5,
+    "abar": 1.4218042184065507,
+    "neg_mll_calib": 11125.174563942348,
+    "iters": 420,
+    "beta_sd": 1.0232780268359365,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   }
+  },
+  "spearman_all": 0.5583,
+  "spearman_n3": 0.6329,
+  "fpe": 0
+ },
+ "ks|fixed2.0": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 2.0,
+    "abar": 1.0734605341298957,
+    "neg_mll_calib": -4577.24308344124,
+    "iters": 313,
+    "beta_sd": 1.0661701882526684,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 2.0,
+    "abar": 1.4262295323146514,
+    "neg_mll_calib": 11209.22658367735,
+    "iters": 500,
+    "beta_sd": 1.2939789212690531,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+   }
+  },
+  "spearman_all": 0.5575,
+  "spearman_n3": 0.632,
+  "fpe": 0
+ },
+ "ks|fixed3.0": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 3.0000000000000004,
+    "abar": 1.074045242571773,
+    "neg_mll_calib": -4439.3129711937345,
+    "iters": 366,
+    "beta_sd": 1.4112210393445916,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 3.0000000000000004,
+    "abar": 1.4394063821377656,
+    "neg_mll_calib": 11341.523279987776,
+    "iters": 500,
+    "beta_sd": 1.716131207013,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+   }
+  },
+  "spearman_all": 0.5562,
+  "spearman_n3": 0.6309,
+  "fpe": 0
+ },
+ "ks|fixed5.0": {
+  "hon_ho_ll": 0,
+  "hon_ho_w": 0,
+  "mem_ho_ll": 0,
+  "mem_ho_w": 0,
+  "folds": 0,
+  "cv_fpe": 0,
+  "cv_sigma_beta": {},
+  "full": {
+   "hon": {
+    "sigma_beta": 4.999999999999999,
+    "abar": 1.0759320118966984,
+    "neg_mll_calib": -4247.916388931854,
+    "iters": 477,
+    "beta_sd": 1.850490530931893,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+   },
+   "mem": {
+    "sigma_beta": 4.999999999999999,
+    "abar": 1.4611513520875339,
+    "neg_mll_calib": 11539.076468640811,
+    "iters": 500,
+    "beta_sd": 2.2477631792393886,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT"
+   }
+  },
+  "spearman_all": 0.5555,
+  "spearman_n3": 0.6301,
+  "fpe": 0
+ }
+}

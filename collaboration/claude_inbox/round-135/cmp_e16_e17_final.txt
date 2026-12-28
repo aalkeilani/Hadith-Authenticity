@@ -1,0 +1,39 @@
+﻿bukhari       units   6947 chains changed   485 terminal   25 | scored 6233 -> 6253 (new 21, lost 1) | changed 410 up 295 down 115 |d|>0.1 127 median +0.0063
+muslim        units   5540 chains changed   241 terminal   33 | scored 4331 -> 4364 (new 34, lost 1) | changed 179 up 69 down 110 |d|>0.1 50 median -0.0192
+abudawud      units   5035 chains changed   271 terminal   30 | scored 3757 -> 3795 (new 38, lost 0) | changed 174 up 99 down 75 |d|>0.1 36 median +0.0198
+tirmidhi      units   4113 chains changed   269 terminal   17 | scored 3484 -> 3518 (new 34, lost 0) | changed 213 up 81 down 132 |d|>0.1 31 median -0.0058
+nasai         units   5608 chains changed   416 terminal   27 | scored 4736 -> 4778 (new 42, lost 0) | changed 317 up 139 down 178 |d|>0.1 77 median -0.0007
+ibnmajah      units   4296 chains changed   254 terminal   24 | scored 3680 -> 3727 (new 48, lost 1) | changed 187 up 75 down 112 |d|>0.1 29 median -0.0008
+ahmad         units  27028 chains changed   633 terminal   99 | scored 21317 -> 21452 (new 137, lost 2) | changed 394 up 289 down 105 |d|>0.1 99 median +0.0344
+muwatta       units   1893 chains changed    14 terminal    2 | scored 1390 -> 1393 (new 3, lost 0) | changed 9 up 3 down 6 |d|>0.1 1 median -0.0057
+darimi        units   3565 chains changed   169 terminal   30 | scored 3174 -> 3190 (new 18, lost 2) | changed 141 up 105 down 36 |d|>0.1 54 median +0.0371
+ibn_khuzayma  units   4559 chains changed   189 terminal   17 | scored 2467 -> 2504 (new 37, lost 0) | changed 124 up 102 down 22 |d|>0.1 25 median +0.0293
+ibn_hibban    units   7699 chains changed   360 terminal   34 | scored 6357 -> 6416 (new 59, lost 0) | changed 251 up 180 down 71 |d|>0.1 42 median +0.0289
+largest moves in bound hops, all books:
+     662 ->   2180 (+1518) 4727  ٥٠١٦ - ع: ليث بن سعد بن عبد الرحمن الفه
+    1137 ->    138 (-999) 8990  ٢٧٥٥ - م د س: شعيب بن الليث بن سعد بن ع
+   16529 ->  15825 (-704) None
+     412 ->     98 (-314) 2918 ٣٣٣٦ - خت د ت ق: عبد الله بن صالح بن محم
+     274 ->    478 (+204) 5591  ٦٠٨٠ - ع: معتمر بن سليمان بن طرخان التي
+     202 ->    395 (+193) 9825 حجاج بن أرطاة بن ثور بن هبيرة بن شراحيل 
+     131 ->      0 (-131) 9640  ٦٨٦٠ - خ: يحيى بن عبد الله بن زياد بن ش
+      18 ->    146 (+128) 2686 ٣٠٦٤ - ع: عامر بن واثلة بن عبد الله بن ع
+       9 ->    136 (+127) 2689  ٣٠٦٨ - ع: عائد الله بن عبد الله بن عمرو
+     119 ->      4 (-115) 2399  ٢٦٩٧ - بخ: شبيل بن عوف بن أبي حية الأحم
+     116 ->      3 (-113) 7235  ٧٦٣٨ - د ق: أبو المعتمر بن عمرو بن رافع
+    6724 ->   6628 (-96) 2432  ٢٧٣٩ - ع: شعبة بن الحجاج بن الورد العتك
+       0 ->     82 (+82) 2863 ٣٢٧٠ - خ مق د ت س فق: عبد الله بن الزبير
+      83 ->      4 (-79) 2044 سعيد الهمداني والربيع بن سليمان المرادي،
+      88 ->    162 (+74) 9467  ٥٧٦٦ - خت د ت ق: مبارك بن فضالة بن أبي 
+    1644 ->   1571 (-73) 6241  ٦٨٣٦ - ع: يحيى بن سعيد بن قيس بن عمرو ب
+     265 ->    331 (+66) 10949 يحيى ابن سعيد ابن قيس الأنصاري المدني أب
+       2 ->     65 (+63) 249  ٢٢٥- ع: إبراهيم بن محمد بن الحارث بن أس
+    1236 ->   1186 (-50) 9723  ٣٥٢٠ - ع: عبد الله بن المبارك بن واضح ا
+     263 ->    311 (+48) 5022  ٥٣٨٥ - م قد ت س ق: محمد بن عبد الاعلى ا
+      48 ->      0 (-48) 7390  ٧٧١٨ - مد: ابن الحجاج الطائي. رفعه، قال
+    2869 ->   2916 (+47) 8883  ٢٤١٣ - ع: سفيان بن عيينة بن أبي عمران ،
+    4637 ->   4591 (-46) 8880  ٢٤٠٧ - ع: سفيان بن سعيد بن مسروق الثوري
+     101 ->    146 (+45) 529 أشعث بن أبي الشعثاء، واسمه: سليم بن أسود
+      72 ->     27 (-45) 4996  ٥٣٥٣ - س: محمد بن عبد الله بن عبد الاعل
+      43 ->     87 (+44) 1054 حجاج بن أبي عثمان الصواف أبو الصلت ، ويق
+A2 rows 72881 72881 | moves [(('UNRESOLVED', 'MARFU_MUSNAD'), 113), (('UNRESOLVED', 'MAQTU'), 10), (('MARFU_MUSNAD', 'UNRESOLVED'), 4), (('MAWQUF', 'MAQTU'), 2), (('UNRESOLVED', 'MAWQUF'), 2), (('MAQTU', 'MAWQUF'), 1), (('MARFU_MURSAL', 'MARFU_MUSNAD'), 1), (('UNRESOLVED', 'MARFU_HUKMAN'), 1), (('MARFU_MURSAL', 'UNRESOLVED'), 1), (('MAQTU', 'UNRESOLVED'), 1), (('UNRESOLVED', 'MARFU_MURSAL'), 1), (('MAWQUF', 'UNRESOLVED'), 1)]

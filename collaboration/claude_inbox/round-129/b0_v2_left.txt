@@ -1,0 +1,39 @@
+﻿#3 v1 0.556 v2 0.00 | ibn_khuzayma 908 vs bukhari ٨٦ | B is Bukhārī's riwāya apparatus (al-Yūnīnī), not cut
+#10 v1 0.5 v2 0.25 | muslim ٢ vs ibn_hibban 5190 | B: "aḥaqqu bihi" bankrupt buyer plus a merged tail "ṣūmū li-ruʾyatihi"
+#11 v1 0.562 v2 0.40 | muslim ٢٢ vs darimi 1889 | A ends with Muslim's unnumbered heading «باب أمر أهل المدينة بالإحرام من عند مسجد ذي الحليفة»
+#23 v1 0.571 v2 0.57 | ahmad 21557 vs ahmad 207 | B: Ibn al-Simṭ with ʿUmar, then a merged tail of the camel-zakāt schedule
+#27 v1 0.5 v2 0.50 | ibn_khuzayma 312 vs abudawud ٢٩٦ | wuḍūʾ of the junub before sleep vs Asmāʾ bint ʿUmays's istiḥāḍa with a merged tail
+#29 v1 0.591 v2 0.07 | ibn_hibban 5000 vs ibnmajah ١٨٤٢ | A's own matn is Ibn ʿAmr's hijra hadith; the charity hadith (Abū Hurayra) is the next unit merged into it, and matn_of_v2 starts at its frame
+#32 v1 0.5 v2 0.00 | ahmad 7713 vs bukhari ٥٢ | B carries Bukhārī's riwāya apparatus (Abū Dharr al-Harawī)
+#38 v1 0.545 v2 0.55 | ibnmajah ٢٥١٨ vs ahmad 5955 | B: Ahmad 5955 (the palm tree) holds a merged piece of "thalātha ḥaqq ʿalā Allāh ʿawnuhum"
+#40 v1 0.5 v2 0.50 | ahmad 745 vs tirmidhi ١٣٤٦ | ʿAlī on judging vs ʿarāyā with a merged tail (Ibn Jubayr on the liʿān)
+#42 v1 0.6 v2 0.00 | ahmad 16739 vs ahmad 13263 | B: Ahmad 13263 (Anas, dyeing) carries Ahmad 16760 (Jubayr b. Muṭʿim's istiftāḥ) merged in: A and B are both Jubayr's
+#48 v1 0.667 v2 0.17 | ahmad 10999 vs ibn_hibban 7672 | B: Ibn Ḥibbān 7672, ribā with a merged apparatus tail
+#53 v1 0.619 v2 0.05 | ibn_hibban 7073 vs ibn_hibban 7672 | A keeps an Ibn Ḥibbān «ذكر بعض …» heading; B is the 7672 apparatus tail
+#60 v1 0.667 v2 0.67 | bukhari ٦٥٠٩ vs ahmad 20516 | B: al-Ḥasan on the Prophet's back, with a merged ʿĀʾisha tail
+#63 v1 0.667 v2 0.67 | ahmad 742 vs ahmad 10861 | B: the Turks, with a merged fragment (Abū al-Zubayr on Sabbiḥ)
+#67 v1 0.69 v2 0.69 | ahmad 12589 vs ahmad 9694 | B: Ahmad 9694 (waswasa, "ṣarīḥ al-īmān") holds a merged piece of the "ṣalāt raghba wa-rahba" hadith; A is Anas b. Mālik's, bound to Anas al-Qushayrī 5
+#70 v1 0.636 v2 0.64 | bukhari ٧٤٦٤ vs ahmad 18858 | B: Ahmad 18858 (Wāʾil's prayer) carries a merged piece of the bayʿa hadith
+#100 v1 0.7 v2 0.70 | ibn_hibban 781 vs ahmad 22486 | B: Ahmad 22486 (ʿAmr b. Umayya, masḥ) holds a merged piece of ʿĀʾisha's "he recited in my lap while I was menstruating"
+#110 v1 0.714 v2 0.00 | bukhari ٢٩٠٩ vs ahmad 11882 | B: Ahmad 11882 is the darajāt hadith; the "rawḥa … mawḍiʿ sawṭ" text after the splice and Sahl's 15567 are merged in
+#112 v1 0.778 v2 0.78 | bukhari ١٢٤٧ vs ahmad 20009 | B: ʿImrān's six slaves, with a merged ʿAwf b. Mālik hadith that holds "man māta lā yushrik"
+#114 v1 0.716 v2 0.10 | ibn_hibban 6527 vs muslim ٣٤ | A: ʿĀʾisha's bedding, with a merged piece of ʿUmar's īlāʾ story, which B (Muslim) is
+#116 v1 0.75 v2 0.38 | ahmad 9576 vs muslim ٣٦٠ | B: Abū Ṭālib in the shallow fire, plus Muslim's trailing heading «باب أهون أهل النار عذابا», which supplies the shared words
+#119 v1 0.714 v2 0.71 | ahmad 6346 vs nasai ٩٢٩ | B: the amīn hadith, with a merged piece of Ḥudhayfa's night prayer
+#121 v1 0.889 v2 0.10 | ibn_hibban 2238 vs ahmad 21533 | A: Ibn Ḥibbān 2238's own hadith is al-Miswar's (the missed verse); the abridged "ʿan Abī Hurayra … abridū" entry after it is merged in and taken as th
+#133 v1 0.846 v2 0.85 | muwatta 1239 vs ibn_khuzayma 2342 | A: Muwaṭṭaʾ 1239's own hadith is ʿĀʾisha's (leaving the talbiya); the "idhā ammana al-imām" hadith of Abū Hurayra after it is merged in and taken as t
+#142 v1 0.8 v2 0.80 | bukhari ٨ vs bukhari ٢٣١ | B: Bukhārī 231's own hadith is Asmāʾ's (menstrual blood); the Wafd ʿAbd al-Qays text after it is merged in
+#144 v1 0.833 v2 0.00 | ahmad 5431 vs ibn_hibban 5719 | B: al-Mughīra's "ʿuqūq al-ummahāt" with a merged tail of Ibn ʿUmar's iḥrām-clothing hadith, which is what matched
+#152 v1 0.833 v2 0.83 | ahmad 527 vs ibn_hibban 1536 | B: Ibn ʿAbbās's late ʿIshāʾ with a merged piece of Ḥumrān's ʿUthmān wuḍūʾ hadith, which is what matched
+#158 v1 0.833 v2 0.83 | ahmad 5698 vs ahmad 5757 | B: Ahmad 5757's own hadith is "we will stop at Khayf Banī Kināna"; the two-rakʿa travel text after it is merged in
+#162 v1 0.938 v2 0.94 | ahmad 6521 vs ahmad 9844 | A: Ahmad 6521 (Ibn ʿAmr) has Abū Hurayra's "I had ordered you to burn so-and-so" spliced in after a page break; B is that Abū Hurayra hadith
+#176 v1 1.0 v2 0.00 | ahmad 12000 vs ibn_hibban 6982 | B: Ibn Ḥibbān 6982 (the stone and the Jew) with Anas's Umm Sulaym hadith merged after it; A is Anas's
+#181 v1 1.0 v2 0.11 | ahmad 10246 vs ibnmajah ٤١٤١ | B: Ibn Mājah 4141 with 4142 (Abū Hurayra, "look at those below you") merged in; A is Abū Hurayra's
+#184 v1 1.0 v2 1.00 | abudawud ٣٨٨٧ vs tirmidhi ١٤٣٢ | A: Abū Dāwūd 3887's own hadith is al-Shifāʾ's ruqyat al-namla; the Abū Hurayra ʿajmāʾ text is spliced in from another page; B is Tirmidhī's Mālik comm
+#187 v1 0.905 v2 0.90 | nasai ٢٤٣٧ vs ibn_hibban 1292 | B: Ibn Ḥibbān 1292 (Abū Hurayra, the dog's licking) with Abū Mālik's "isbāgh al-wuḍūʾ" merged after it; A is Abū Mālik's
+#191 v1 1.0 v2 1.00 | ahmad 10216 vs ahmad 7108 | B: Ahmad 7108 is Abū Rimtha's; "ʿan Abī Hurayra yarfaʿuhu: lā yaznī al-zānī …" is a merged block inside it
+#193 v1 1.0 v2 1.00 | ibnmajah ٢٧٥٧ vs ahmad 18473 | B: Ahmad 18473 is al-Barāʾ's description of the Prophet; the "ḥanīfiyya samḥa … ghadwa aw rawḥa" text is a merged block (Abū Umāma's)
+#196 v1 1.0 v2 1.00 | ibnmajah ٣٥٦٩ vs ahmad 3430 | B: Ahmad 3430 is Ibn ʿAbbās's palm-trunk hadith; Ibn ʿUmar's "who drags his garment" is a merged block inside it
+#197 v1 1.0 v2 0.07 | abudawud ١٥٣١ vs nasai ١١٠١ | B: Nasāʾī 1101's own hadith is Abū Ḥumayd's sujūd; Aws b. Aws's Friday hadith is spliced in at a juzʾ break; A is Aws's
+#198 v1 1.0 v2 1.00 | nasai ٢٢٠ vs ibn_hibban 1859 | B: Ibn Ḥibbān 1859's own hadith is Wāʾil's prayer description; the abridged Abū Hurayra entry after it is merged in
+#200 v1 1.0 v2 1.00 | ahmad 5197 vs ibnmajah ٢٧٠١ | B: Ibn Mājah 2701 (Jābir, dying with a will) with 2702 (Ibn ʿUmar, "mā ḥaqq imriʾ") merged in; A is Ibn ʿUmar's

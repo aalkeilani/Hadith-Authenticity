@@ -1,0 +1,20 @@
+G12 rules: A,B,C,E,F,H,J,K,L,M,Q,S,T,V | outputs: graph_v49g6_x1
+assembly (c): 13337945 | normalized: 13431859
+spans_c boundaries: 8180
+entry heads in assembly (c): 10641
+spans assigned on entry heads: 8286/11047
+B: numberless sigla heads that now end a span: 1072
+rows with lists: 8286 | teacher items: 69659 | student items: 90084 | H markers: {'colon': 7692, 'fallback': 71, 'fallback_misprint': 3, 'fallback_students_only': 24, 'misprint': 34, 'students_only': 332, 'teacher_no_colon': 34}
+binding stats: {'rejected': 47887, 'tierA': 52499, 'unbound': 16192, 'rejected_s_part': 5866, 'tierB': 35113, 'kin': 2045, 'kin_open': 141} | edges so far: 61513 | item prep: {'renamed': 10205, 'kunya_head': 15032, 'mawla_filtered': 822, 'mawla_fallback': 838} | kin pick (F): {'to_base_twin': 10, 'pool>1': 419, 'open': 382, 'era_fallback_open': 223, 'walid': 37, 'her_masc': 26}
+edges after carry: 71408
+5D resolution pass: {'A_name_in_student_list_unbound': 273, 'B_name_only_in_teacher_students_unresolved': 115, 'A_name_in_student_list_unbound_unresolved': 256, 'B_name_only_in_teacher_students': 128, 'D_student_spanless_unresolved': 37, 'E_teacher_spanless': 66, 'D_student_spanless': 35, 'E_teacher_spanless_unresolved': 52}
+E1 identity bindings added: 0
+provenance: {'reciprocal': 27142, 'teachers_only': 15684, 'students_only': 17245, 'kin_resolved': 1442, 'legacy_carry': 9694, 'surgical_patch': 201, 'list_resolved': 502}
+empty students (students_n>0): 826 (was 1668) | empty teachers (teachers_n>0): 962 (was 1230)
+era plausibility (dated edges): 33825/33921 = 0.997 (legacy union ~0.85, target >0.95)
+canary Malik -> al-Zuhri : reciprocal
+canary Hisham -> 'Urwah : kin_resolved
+canary Ibn 'Uyayna -> al-Zuhri : reciprocal
+canary Shu'ba -> Qatada : reciprocal
+al-Zuhri students in v49g: 148
+>=5 co-transmission worklist vs v49g: 2872 (was 3717 vs v49f union)

@@ -1,0 +1,5 @@
+# Scripts, bundles and data are checked by sha256 (round READMEs, manifests, reviews), so every
+# checkout must give the bytes that were hashed: text files always LF, data files as stored.
+* text=auto eol=lf
+data/** -text
+library/Hadith_Library_Catalog.csv -text

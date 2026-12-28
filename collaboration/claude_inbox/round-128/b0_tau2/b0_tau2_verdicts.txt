@@ -1,0 +1,203 @@
+Claude's verdicts on b0_tau2_sample.txt (round 128). Rubric: the sheet header (Y / N / ?; PARSE counts N;
+TERM and DUP are flags). One line per pair: id verdict [flags] note. Written before reading Antigravity's
+blind lines.
+1 Y | five animals killed in ihram (ʿĀʾisha / Ibn ʿUmar)
+2 Y | Barīra, "al-walāʾ li-man aʿtaqa" (Ibn ʿUmar / ʿĀʾisha)
+3 N PARSE | B is Bukhārī's riwāya apparatus (al-Yūnīnī), not cut
+4 Y | "Aslam sālamahā Allāh, wa-Ghifār ghafara Allāh lahā"
+5 N | Saʿd entering vs ʿUmar's Saqīfa speech; A keeps an Ibn Ḥibbān «ذكر الآي» heading the word list misses
+6 N | Rifāʿa (30-odd angels, at rising from rukūʿ) vs Anas (12 angels, man out of breath): two incidents
+7 N | the hour on Friday vs the hour in every night
+8 N | same event, opposite reports (Maymūna married while muḥrim vs ḥalāl): no corroboration
+9 Y | sins leave with the water of wuḍūʾ (ʿAmr b. ʿAbasa / Abū Hurayra)
+10 N PARSE | B: "aḥaqqu bihi" bankrupt buyer plus a merged tail "ṣūmū li-ruʾyatihi"
+11 N PARSE | A ends with Muslim's unnumbered heading «باب أمر أهل المدينة بالإحرام من عند مسجد ذي الحليفة»
+12 N | the four refuges after tashahhud vs ʿĀʾisha's longer duʿāʾ: two supplications
+13 N | prayer in my mosque vs "lā tushaddu al-riḥāl"
+14 Y TERM | "man saʾala wa-lahu mā yughnīhi … khumūsh": Ibn Masʿūd's (Ḥakīm b. Jubayr); B's bare «عبد الله» bound to Ibn ʿUmar
+15 N | fitna of the Dajjāl vs Friday the best day
+16 Y | the tashahhud (Ibn ʿUmar / Ibn Masʿūd)
+17 N | Anas: silver ring with an Abyssinian stone vs Ibn ʿUmar: gold ring thrown away
+18 N | two different reports on the rising from rukūʿ
+19 Y | the greatest major sins, shahādat al-zūr (Anas / Abū Bakra)
+20 Y | "al-khayl maʿqūd fī nawāṣīhā al-khayr" (ʿUrwa al-Bāriqī / Asmāʾ bint Yazīd)
+21 Y | eating before going out on ʿĪd al-Fiṭr (Burayda / Anas)
+22 Y | domestic donkeys forbidden at Khaybar (Jābir / ʿAlī); B carries a merged tail (ruqya)
+23 N PARSE | B: Ibn al-Simṭ with ʿUmar, then a merged tail of the camel-zakāt schedule
+24 N | Jews' greeting vs fat forbidden to the Jews, plus a merged tail (the Mahdī)
+25 N | raising the hands only at the opening (al-Barāʾ) vs at rukūʿ too (Ibn ʿUmar): opposite reports
+26 N | the palm tree vs Saʿd on ʿAlī's virtues
+27 N PARSE | wuḍūʾ of the junub before sleep vs Asmāʾ bint ʿUmays's istiḥāḍa with a merged tail
+28 N | prayer after Fajr / ʿAṣr vs the departure from ʿArafa
+29 N PARSE | A's own matn is Ibn ʿAmr's hijra hadith; the charity hadith (Abū Hurayra) is the next unit merged into it, and matn_of_v2 starts at its frame
+30 N | repeating a saying three times vs Ḥudaybiya
+31 N | gifts from Kisrā vs ʿUmar and the ilāʾ
+32 N PARSE | B carries Bukhārī's riwāya apparatus (Abū Dharr al-Harawī)
+33 N | wuḍūʾ after ḥadath vs no talk in prayer (Ibn Masʿūd), with a merged istisqāʾ tail
+34 Y | "two shall not converse apart from the third" (Ibn ʿUmar / Ibn Masʿūd)
+35 Y | the eclipse prayer and sermon (Maḥmūd b. Labīd / ʿĀʾisha)
+36 N | the opening duʿāʾ (Abū Hurayra) vs ʿĀʾisha's taʿawwudh duʿāʾ: shared phrases, two supplications
+37 N | ʿIshāʾ and Fajr in congregation vs the prayer times
+38 N PARSE | B: Ahmad 5955 (the palm tree) holds a merged piece of "thalātha ḥaqq ʿalā Allāh ʿawnuhum"
+39 N | "subḥān Allāh … aḥabb ilayya" vs "man qāla … kuffirat dhunūbuhu"
+40 N PARSE | ʿAlī on judging vs ʿarāyā with a merged tail (Ibn Jubayr on the liʿān)
+41 N PARSE | B: Ahmad 11717-11719 merged (three Abū Saʿīd units)
+42 N PARSE | B: Ahmad 13263 (Anas, dyeing) carries Ahmad 16760 (Jubayr b. Muṭʿim's istiftāḥ) merged in: A and B are both Jubayr's
+43 Y | the martyrs besides the slain: plague, belly, childbirth (ʿUbāda / Jābir b. ʿAtīk); borderline, two occasions, one teaching
+44 Y | the eclipse sermon (al-Mughīra / Ibn ʿAbbās)
+45 N PARSE | B: garlic and the mosque, with a merged tail (Anas, the khalāʾ duʿāʾ)
+46 N | the Mahdī vs the ḥajj of tamattuʿ
+47 Y | one ṭawāf for ḥajj and ʿumra (Jābir / Ibn ʿUmar)
+48 N PARSE | B: Ibn Ḥibbān 7672, ribā with a merged apparatus tail
+49 Y | the six rights of a Muslim (Abū Hurayra / ʿAlī)
+50 N | the four best words vs ṣalāt al-tasbīḥ
+51 Y | "who meets Allah associating nothing enters Paradise" (Jābir / Ibn Masʿūd)
+52 N | "the fitna of my umma is wealth" vs the Dajjāl sermon
+53 N PARSE | A keeps an Ibn Ḥibbān «ذكر بعض …» heading; B is the 7672 apparatus tail
+54 N | the adhān of Abū Maḥdhūra vs the raid stopped on hearing an adhān
+55 Y TERM | the angels and the image (Busr, Zayd b. Khālid, Abū Ṭalḥa): B Ahmad 16345 is the same hadith, bound to ʿAmr b. Murra al-Juhanī
+56 N | resurrection under rain vs barefoot and naked
+57 Y | ʿumrā and ruqbā (A, Jābir b. ʿAbd Allāh bound to Jābir b. ʿUmayr / Ibn ʿUmar); cross-Companion either way
+58 Y | the ʿĪd prayer before the sermon, without adhān or iqāma (Ibn ʿAbbās / Jābir)
+59 Y TERM | Muʿādh on the donkey, "the right of Allah over His servants": A Ahmad 22058 is Anas from Muʿādh, terminal Anas
+60 N PARSE | B: al-Ḥasan on the Prophet's back, with a merged ʿĀʾisha tail
+61 Y | "you will follow the ways of those before you" (Abū Saʿīd / Abū Hurayra)
+62 N | the adhān heard on a raid vs "whoever testifies … enters by any gate"
+63 N PARSE | B: the Turks, with a merged fragment (Abū al-Zubayr on Sabbiḥ)
+64 Y | "the two parties to a sale have the option until they part" (Samura / Ibn ʿUmar's hadith in Ahmad 6006, bound to Abū Hurayra)
+65 N | two different signs of the Hour
+66 N | the wife's spending vs the liʿān with Mālik's note
+67 N PARSE | B: Ahmad 9694 (waswasa, "ṣarīḥ al-īmān") holds a merged piece of the "ṣalāt raghba wa-rahba" hadith; A is Anas b. Mālik's, bound to Anas al-Qushayrī 575
+68 N | the adhān vs the tashahhud
+69 N | the market dhikr vs the hundredfold tahlīl
+70 N PARSE | B: Ahmad 18858 (Wāʾil's prayer) carries a merged piece of the bayʿa hadith
+71 Y | "the pen is lifted from three" (ʿĀʾisha / ʿAlī's saying in Ibn ʿAbbās's report)
+72 Y | the tashahhud (Ibn ʿAbbās / Ibn Masʿūd)
+73 N | the dhikr that expiates vs the wuḍūʾ and the five prayers
+74 Y | "seek refuge from the punishment of the Fire, the grave … the Dajjāl" (Abū Hurayra / Zayd b. Thābit's graves report)
+75 Y | "I was about to order a man to lead, then burn the houses" (Ibn Masʿūd, Jumuʿa; A bound to Ibn ʿUmar via a wrong Abū al-Aḥwaṣ / Abū Hurayra)
+76 Y | "O Allah, forgive those who shave" (Abū Hurayra / Ibn ʿUmar)
+77 N | two different signs of the Hour
+78 N | the istiftāḥ "wajjahtu" vs fasting on the journey of the conquest
+79 Y | the greatest major sins (Abū Bakra / Anas)
+80 N | "al-ʿajz wa-l-kasal" vs the four refuges
+81 Y | "the best of people is my generation" (Ibn Masʿūd / al-Nuʿmān b. Bashīr)
+82 Y | the tashahhud (Ibn Masʿūd / Ibn ʿAbbās)
+83 Y | zakāt al-fiṭr, a ṣāʿ of grain (Ibn ʿAbbās / Ibn ʿUmar)
+84 Y | "two shall not converse apart from the third" (Ibn ʿUmar / Ibn Masʿūd); B's merged palm-tree tail is not what matched
+85 Y | "who meets Allah associating nothing enters Paradise" (Jābir / ʿUqba b. ʿĀmir, who adds "no forbidden blood")
+86 Y | "abridū", the heat is from the breath of Hell (Abū Saʿīd / Abū Hurayra)
+87 Y | the seventy thousand without reckoning and ʿUkkāsha (Abū Hurayra / Ibn Masʿūd's longer version)
+88 Y | the ṣalāt ʿalā al-nabī formula (Abū Saʿīd / Kaʿb b. ʿUjra)
+89 Y | opening the recitation with al-ḥamd lillāh (Abū Hurayra / ʿĀʾisha's prayer description, which contains it)
+90 Y | "your salām is charity … removing harm is charity" (Abū Hurayra / Abū Dharr)
+91 Y | "were I to take a khalīl I would take Abū Bakr" (Ibn Masʿūd / Ibn ʿAbbās)
+92 Y | a day's fast in the path of Allah, seventy autumns from the Fire (Abū Saʿīd / Abū Hurayra)
+93 Y | "hal min mazīd … qaṭ qaṭ" (Anas / Abū Hurayra)
+94 Y | angels guard Madīna from the Dajjāl and plague (Abū Hurayra / Anas)
+95 N | "of the fiṭra: shaving, nails, moustache" vs Anas's forty-night limit: two sayings
+96 Y | a hundred degrees in Paradise, al-Firdaws the highest (ʿUbāda / Abū Hurayra)
+97 Y | "say what the muʾadhdhin says" (Abū Saʿīd / Ibn ʿAmr, who adds the ṣalāt and the wasīla)
+98 Y | the ṣammāʾ and the iḥtibāʾ in one garment (Abū Hurayra / Jābir)
+99 Y | "anta minnī wa-ana minka" to ʿAlī, Jaʿfar and Zayd (ʿAlī / al-Barāʾ's ʿUmrat al-Qaḍāʾ, which ends with the same scene)
+100 N PARSE | B: Ahmad 22486 (ʿAmr b. Umayya, masḥ) holds a merged piece of ʿĀʾisha's "he recited in my lap while I was menstruating"
+101 Y TERM | B's matched part is ʿĀʾisha's own report (junub at dawn, then fasting) nested in the Abū Hurayra story: one Companion
+102 Y | praying at night beside his wife while she menstruates (ʿĀʾisha / Maymūna)
+103 N | "when the imam says samiʿa Allāh … say rabbanā" vs the eclipse prayer
+104 Y | the wine drinker's prayer not accepted forty nights (Ibn ʿAmr / Abū Dharr)
+105 N | "two prayers after which no prayer" vs ʿAmr b. ʿAbasa's islām story
+106 Y | "who catches a sajda of Fajr or ʿAṣr has caught it" (Abū Hurayra / ʿĀʾisha)
+107 N | the Prophet's "do not sell food before taking it" (Ibn ʿUmar) vs ʿUmar's own ruling on Ḥakīm b. Ḥizām (mawqūf)
+108 Y | "who says to his brother: O kāfir" (Ibn ʿUmar / Abū Hurayra)
+109 Y | "whoever seeks refuge by Allah, give him refuge" (Ibn ʿAbbās / Ibn ʿUmar)
+110 N PARSE | B: Ahmad 11882 is the darajāt hadith; the "rawḥa … mawḍiʿ sawṭ" text after the splice and Sahl's 15567 are merged in
+111 Y TERM | al-Faḍl's talbiya until the jamra: Ahmad 1820's own matn resumes after an interleaved merged block ("qāla Ibn ʿAbbās: wa-akhbaranī al-Faḍl … lam yazal yulabbī"), and the shared stems are there; one Companion, al-Faḍl
+112 N PARSE | B: ʿImrān's six slaves, with a merged ʿAwf b. Mālik hadith that holds "man māta lā yushrik"
+113 Y TERM | Ramaḍān and the gates (Abū Hurayra): B is Anas b. Abī Anas's father from Abū Hurayra, bound to Anas b. Mālik
+114 N PARSE | A: ʿĀʾisha's bedding, with a merged piece of ʿUmar's īlāʾ story, which B (Muslim) is
+115 Y | prayer in my mosque better than a thousand (Abū Hurayra / Ibn ʿUmar)
+116 N PARSE | B: Abū Ṭālib in the shallow fire, plus Muslim's trailing heading «باب أهون أهل النار عذابا», which supplies the shared words
+117 N | sitting after Fajr until sunrise vs Jābir's ḥajj hadith
+118 Y | "a woman shall not travel except with a maḥram" (Abū Hurayra, a day / Ibn ʿAmr's sermon, three)
+119 N PARSE | B: the amīn hadith, with a merged piece of Ḥudhayfa's night prayer
+120 Y | one rakʿa of Fajr or ʿAṣr before the sun (Abū Hurayra / ʿĀʾisha)
+121 N PARSE | A: Ibn Ḥibbān 2238's own hadith is al-Miswar's (the missed verse); the abridged "ʿan Abī Hurayra … abridū" entry after it is merged in and taken as the matn
+122 Y | the seventy thousand and ʿUkkāsha (Abū Hurayra / Ibn Masʿūd)
+123 Y | the good dream is a forty-sixth part of prophethood (Abū Hurayra / Anas); B's Abū Hurayra follow-on ("bi-mithl dhālika") escaped the cut but did not make the match
+124 Y TERM | Ramaḍān and the gates: B is the father of Anas b. Abī Anas from Abū Hurayra, bound to Anas b. Mālik; A is Abū Hurayra
+125 Y | the betrayer's banner on the Day of Judgement (Ibn ʿUmar / Ibn Masʿūd)
+126 Y | the curse on the one who eats ribā, his agent, witnesses, scribe (Ibn Masʿūd / Jābir)
+127 Y | "when you are told a hadith from the Messenger, think of him the most fitting" (Ibn Masʿūd, bound to his nephew ʿAbd Allāh b. ʿUtba / ʿAlī): two Companions' sayings
+128 Y | "abridū bi-l-ẓuhr" (Abū Saʿīd / Abū Hurayra)
+129 Y | "do not turn after me into kuffār striking each other's necks" (Ibn ʿAbbās / al-Ṣunābiḥī)
+130 Y | "good is tied to the forelocks of horses" (ʿUrwa al-Bāriqī / Abū Hurayra)
+131 N | Ibn Masʿūd (the Prophet's "dies associating … the Fire", then his own inference) vs Abū Dharr (Jibrīl's tidings, "even if he commits zinā"): two hadiths
+132 Y TERM | ʿUmar's waqf at Khaybar: both are Ibn ʿUmar's report; B bound to ʿUmar
+133 N PARSE | A: Muwaṭṭaʾ 1239's own hadith is ʿĀʾisha's (leaving the talbiya); the "idhā ammana al-imām" hadith of Abū Hurayra after it is merged in and taken as the matn
+134 Y | the dream a forty-sixth part (ʿUbāda / Anas)
+135 Y | the curse on effeminate men and masculine women (Ibn ʿAbbās / Ibn ʿUmar via Mujāhid)
+136 Y | "a woman shall not travel three days except with a maḥram" (Ibn ʿUmar / Abū Saʿīd)
+137 N PARSE | both are the Musnad editor's statistics note ("satʾtī iḥṣāʾiyyat …")
+138 Y | the angels at the mosque doors on Friday (Abū Umāma / Abū Hurayra)
+139 Y | raml three rounds, walking four (Ibn ʿUmar / Jābir)
+140 Y | "lā ḥawla wa-lā quwwata illā bi-llāh, a door of Paradise" (Muʿādh / Qays b. Saʿd)
+141 Y TERM | the tashahhud, both Ibn Masʿūd's: A "ʿan ʿAbd Allāh" bound to ʿAbd Allāh b. Zamʿa; B (Abū al-Aḥwaṣ ʿan ʿAbd Allāh) bound to Ibn ʿUmar via the Ḥimṣī Abū al-Aḥwaṣ 6543
+142 N PARSE | B: Bukhārī 231's own hadith is Asmāʾ's (menstrual blood); the Wafd ʿAbd al-Qays text after it is merged in
+143 Y | "whoever buys food shall not sell it until he takes it" (Ibn ʿUmar / Ibn ʿAbbās)
+144 N PARSE | B: al-Mughīra's "ʿuqūq al-ummahāt" with a merged tail of Ibn ʿUmar's iḥrām-clothing hadith, which is what matched
+145 Y TERM | "no vow in anger; its expiation is an oath's": both ʿImrān's; B bound to Ḥabīb b. ʿUbayd
+146 Y TERM | "no one with a mustard seed of pride enters Paradise": both Ibn Masʿūd's; B (Yaḥyā b. Jaʿda ʿan ʿAbd Allāh b. Masʿūd) bound to ʿAbd Allāh b. ʿUtba
+147 Y | "domestic or wild? … turn them over" (Abū Saʿīd / al-Barāʾ)
+148 Y | "when you dispute over a road, leave seven cubits" (Abū Hurayra / Ibn ʿAbbās)
+149 Y | "if you knew what I know you would laugh little" (Anas / Abū Hurayra)
+150 Y | "every prophet has one answered prayer; I kept mine as intercession" (Anas / Ibn ʿUmar)
+151 Y TERM | al-Faḍl's talbiya until the jamra: same as 111 (B's real tail is Ibn ʿAbbās from al-Faḍl)
+152 N PARSE | B: Ibn ʿAbbās's late ʿIshāʾ with a merged piece of Ḥumrān's ʿUthmān wuḍūʾ hadith, which is what matched
+153 Y | "rabbanā laka al-ḥamd milʾ al-samāwāt …" after rukūʿ (Ibn ʿAbbās / ʿAlī's prayer hadith, which contains it)
+154 Y | the duʿāʾ on lying down and waking (al-Barāʾ / Abū Dharr)
+155 Y | "do not spread the forearms like a dog" (Anas / Jābir)
+156 Y | "when the imam says samiʿa Allāh … say rabbanā laka al-ḥamd" (Anas / Abū Mūsā's teaching, B bound to Kaʿb b. Mālik)
+157 Y TERM | the tashahhud, both Ibn Masʿūd's: A (Abū al-Aḥwaṣ ʿan ʿAbd Allāh) bound to Ibn ʿUmar via 6543; B bound to ʿAbd Allāh b. Zamʿa
+158 N PARSE | B: Ahmad 5757's own hadith is "we will stop at Khayf Banī Kināna"; the two-rakʿa travel text after it is merged in
+159 Y | raml three rounds, walking four (Ibn ʿUmar / Jābir's ḥajj hadith, which contains it)
+160 N | Ibn Masʿūd's "dies associating … the Fire" plus his own inference vs Abū Dharr's Jibrīl tidings: as 131
+161 N PARSE | B: Ibn Ḥibbān 7433's own hadith is ʿUmar's Jābiya sermon; the abridged Abū Qatāda salab entry after it is merged in and taken as the matn
+162 N PARSE | A: Ahmad 6521 (Ibn ʿAmr) has Abū Hurayra's "I had ordered you to burn so-and-so" spliced in after a page break; B is that Abū Hurayra hadith
+163 N PARSE | A: Ibn Ḥibbān 7153 "man lā yarḥam" with Zayd b. Khālid's "man jahhaza ghāziyan" merged after it; B is Zayd's
+164 Y | "do not aim your prayer at sunrise or sunset" (ʿĀʾisha / Ibn ʿUmar)
+165 Y TERM | "take it from me … the thayyib and the bikr": both ʿUbāda's; B Ahmad 22734 took the merged ʿAbd Allāh b. Busr chain as its own
+166 Y | "the excellence of ʿĀʾisha over women is as tharīd over food" (Anas / Abū Mūsā)
+167 N | Sabbiḥ and al-Ghāshiya in the two ʿĪds (al-Nuʿmān) vs in Jumuʿa (Samura): two practices
+168 N | as 167 (Ibn Ḥibbān's copy of al-Nuʿmān's ʿĪd report vs Samura's Jumuʿa)
+169 Y TERM | "who sleeps past his ḥizb": both ʿUmar's; B bound to his transmitter ʿAbd al-Raḥmān b. ʿAbd al-Qārī
+170 Y | "eat with your right hand … Satan eats with his left" (Abū Hurayra / Ibn ʿUmar)
+171 Y TERM | "when the iqāma is made, no prayer but the prescribed one": A Ahmad 10874 is ʿAṭāʾ b. Yasār ʿan Abī Hurayra, bound to Ibn ʿAmr through merged text; B is Abū Hurayra
+172 Y | "when Kisrā perishes there is no Kisrā after him" (Abū Hurayra / Jābir b. Samura)
+173 Y | "who sees me in a dream has seen me" (Abū Hurayra / Ibn Masʿūd, B bound to Ibn ʿUmar via 6543)
+174 Y | the talbiya (Ibn ʿUmar / Jābir's ḥajj hadith)
+175 Y | "Islam is built on five" (Jarīr / Ibn ʿUmar in Abū Suwayd's story, B bound to Abū Hurayra)
+176 N PARSE | B: Ibn Ḥibbān 6982 (the stone and the Jew) with Anas's Umm Sulaym hadith merged after it; A is Anas's
+177 Y | Alif Lām Mīm Tanzīl and Hal atā on Friday Fajr (Saʿd / Ibn ʿAbbās)
+178 Y TERM | "gold for silver is ribā except hand to hand": both ʿUmar's; B bound to his transmitter Mālik b. Aws
+179 Y TERM | "the creation of each of you is gathered forty days": both Ibn Masʿūd's (Zayd b. Wahb ʿan ʿAbd Allāh); A bound to Abū Mūsā
+180 Y | "the intensity of heat is from Hell, so delay" (Ibn ʿUmar / Abū Hurayra)
+181 N PARSE | B: Ibn Mājah 4141 with 4142 (Abū Hurayra, "look at those below you") merged in; A is Abū Hurayra's
+182 Y | "the intensity of heat is from Hell, so delay" (Ibn ʿUmar / Abū Dharr)
+183 N PARSE | B: Ahmad 319 (ʿUmar, the missed ḥizb) with a merged piece of ʿUmar's Friday-sermon incident, which holds "idhā rāḥa aḥadukum ilā al-jumuʿa"
+184 N PARSE | A: Abū Dāwūd 3887's own hadith is al-Shifāʾ's ruqyat al-namla; the Abū Hurayra ʿajmāʾ text is spliced in from another page; B is Tirmidhī's Mālik commentary, not a matn
+185 Y | "who catches a rakʿa of ʿAṣr or Ṣubḥ has caught it" (Abū Hurayra / ʿĀʾisha via ʿUrwa)
+186 Y | "use kuḥl and stones in odd numbers" (Abū Hurayra / ʿUqba b. ʿĀmir)
+187 N PARSE | B: Ibn Ḥibbān 1292 (Abū Hurayra, the dog's licking) with Abū Mālik's "isbāgh al-wuḍūʾ" merged after it; A is Abū Mālik's
+188 N | the Prophet's own "rabbanā wa-laka al-ḥamd" after samiʿa (Abū Hurayra) vs "the imam is to be followed … say rabbanā" (Anas): two hadiths
+189 Y | "charity is not lawful for the rich or the able-bodied" (Abū Hurayra / Ibn ʿAmr)
+190 Y | "hospitality is three days; beyond that it is charity" (Abū Saʿīd / Abū Shurayḥ)
+191 N PARSE | B: Ahmad 7108 is Abū Rimtha's; "ʿan Abī Hurayra yarfaʿuhu: lā yaznī al-zānī …" is a merged block inside it
+192 Y | "a woman shall not travel two days except with her husband or a maḥram" (Ibn ʿAmr / Abū Saʿīd)
+193 N PARSE | B: Ahmad 18473 is al-Barāʾ's description of the Prophet; the "ḥanīfiyya samḥa … ghadwa aw rawḥa" text is a merged block (Abū Umāma's)
+194 Y | "the excellence of ʿĀʾisha over women is as tharīd" (ʿĀʾisha / Abū Mūsā)
+195 Y TERM | "take it … what comes to you without asking": ʿUmar's hadith in both; B bound to his transmitter Ibn al-Saʿdī
+196 N PARSE | B: Ahmad 3430 is Ibn ʿAbbās's palm-trunk hadith; Ibn ʿUmar's "who drags his garment" is a merged block inside it
+197 N PARSE | B: Nasāʾī 1101's own hadith is Abū Ḥumayd's sujūd; Aws b. Aws's Friday hadith is spliced in at a juzʾ break; A is Aws's
+198 N PARSE | B: Ibn Ḥibbān 1859's own hadith is Wāʾil's prayer description; the abridged Abū Hurayra entry after it is merged in
+199 Y | "were it not that you would stop burying, I would ask Allah to let you hear the punishment of the grave" (Anas / Zayd b. Thābit)
+200 N PARSE | B: Ibn Mājah 2701 (Jābir, dying with a will) with 2702 (Ibn ʿUmar, "mā ḥaqq imriʾ") merged in; A is Ibn ʿUmar's

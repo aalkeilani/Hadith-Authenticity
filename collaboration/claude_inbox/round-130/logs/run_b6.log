@@ -1,0 +1,19 @@
+G12 rules: A,C,E,J,K,L,M,S,T | outputs: graph_v49g6_b6
+assembly (c): 13337945 | normalized: 13431859
+spans_c boundaries: 8180
+entry heads in assembly (c): 10641
+spans assigned on entry heads: 8286/11047
+rows with lists: 8286 | teacher items: 72528 | student items: 97328
+binding stats: {'rejected': 55572, 'tierA': 51620, 'unbound': 21663, 'tierB': 38316, 'kin': 2685} | edges so far: 64767 | item prep: {'renamed': 10239, 'kunya_head': 15248, 'mawla_filtered': 830, 'mawla_fallback': 878}
+edges after carry: 74674
+5D resolution pass: {'A_name_in_student_list_unbound': 271, 'B_name_only_in_teacher_students_unresolved': 115, 'A_name_in_student_list_unbound_unresolved': 260, 'B_name_only_in_teacher_students': 128, 'D_student_spanless_unresolved': 38, 'E_teacher_spanless': 66, 'D_student_spanless': 35, 'E_teacher_spanless_unresolved': 52}
+E1 identity bindings added: 0
+provenance: {'reciprocal': 26682, 'teachers_only': 16902, 'students_only': 19105, 'kin_resolved': 2078, 'legacy_carry': 9707, 'surgical_patch': 200, 'list_resolved': 500}
+empty students (students_n>0): 679 (was 1668) | empty teachers (teachers_n>0): 889 (was 1230)
+era plausibility (dated edges): 34902/34998 = 0.997 (legacy union ~0.85, target >0.95)
+canary Malik -> al-Zuhri : reciprocal
+canary Hisham -> 'Urwah : kin_resolved
+canary Ibn 'Uyayna -> al-Zuhri : reciprocal
+canary Shu'ba -> Qatada : reciprocal
+al-Zuhri students in v49g: 150
+>=5 co-transmission worklist vs v49g: 2876 (was 3717 vs v49f union)

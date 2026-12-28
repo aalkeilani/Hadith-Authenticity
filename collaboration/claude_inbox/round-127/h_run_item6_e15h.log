@@ -1,0 +1,5 @@
+{"book": "muwatta", "units": 1893, "multi_chain_units": 35, "scored_units": 1386, "balagha_units": 190, "sludge_units": 1, "fused_p10": 0.2808918091990503, "fused_p50": 0.528886089678119, "fused_p90": 0.6646094238028549, "median_gain": 0.0, "seconds": 61.3}
+{"book": "darimi", "units": 3565, "multi_chain_units": 198, "scored_units": 3160, "balagha_units": 0, "sludge_units": 0, "fused_p10": 0.09717653455082333, "fused_p50": 0.2676885861451973, "fused_p90": 0.448385434684674, "median_gain": 0.0, "seconds": 102.9}
+{"book": "ibn_khuzayma", "units": 4559, "multi_chain_units": 801, "scored_units": 2441, "balagha_units": 0, "sludge_units": 1, "fused_p10": 0.08580291869562173, "fused_p50": 0.22909520849526077, "fused_p90": 0.44888437311692064, "median_gain": 2.7755575615628914e-17, "seconds": 152.2}
+{"book": "ibn_hibban", "units": 7699, "multi_chain_units": 427, "scored_units": 6288, "balagha_units": 0, "sludge_units": 4, "fused_p10": 0.03574382908911977, "fused_p50": 0.12290924908073442, "fused_p90": 0.2587112054146871, "median_gain": 0.0, "seconds": 273.4}
+WROTE item6_books_fused_v5.json

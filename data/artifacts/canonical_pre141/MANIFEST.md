@@ -1,0 +1,63 @@
+# data/canonical — the frozen stack: binder e17 on graph g6 (decisions 126–129)
+
+Promotion of 2026-12-27, after review 135. Before/after counts: `collaboration/decisions/129-binder-e17-names.md`, sections
+"Review 134 and the revision" and "Promotion". Only the binder changed: the narrator table, graph g6, Pass-1, Pass-2 and
+Layer-3 are the files of the e16 stack. The files it replaced (e16 on g6, decision 128) are archived, byte for byte, in
+`data/artifacts/canonical_pre135/`, with their manifest; older stacks are in `canonical_pre132/` and `canonical_pre124/`.
+
+Scores are evidence-weighted estimates with intervals, not rulings.
+
+## Files
+
+| file | what | built by | sha256 (first 16) |
+|---|---|---|---|
+| `tahdhib_merged_v49ksc.jsonl` | narrator table, E2 (11,047 rows; uid = row); unchanged | decisions 119–120 (E2) | `E5493CCE6E50253D` |
+| `header_names_v2.jsonl` | names the 120-character header cut lost (260 rows), read by the binder | `engine/header_names2.py` (decision 129) | `00C1F58E6FA6C1A5` |
+| `graph_v49g6.jsonl` | transmission graph g6 (one row per narrator) | `engine/graph_rebuild_g12.py` (decision 128) | `32986B2B1F06A942` |
+| `graph_v49g6_edges.jsonl` | g6 edge list (71,904 edges) | `engine/graph_rebuild_g12.py` (decision 128) | `BD1ACFC1F6EA3DCF` |
+| `fit_pass1_ent21_posteriors.json` | Pass-1 posteriors, ent21; unchanged (Pass 1 does not read the graph) | decision 121 | `60DD93941350C435` |
+| `pass2_delta_pair_rank10.jsonl` | Pass-2 pair deltas, rank10 | `engine/fit_pass2_rank9.py` on g6 | `727817B562CD8FFE` |
+| `pass2_bt_rank5.json` | Pass-2 Bradley-Terry comparatives; unchanged | pre-124 stack | `803494F5EFC3782F` |
+| `layer3_edges_ent23.jsonl` | Layer-3 P_link edges, ent23 | `engine/layer3_build_ent22.py` on g6 | `A66E45768209825B` |
+| `six_books_fused_v67.json` | Six Books scores | `engine/fusion_v49e17.py` | `62B3676DC06D0C00` |
+| `musnad_ahmad_scored_v10.json` | Musnad Aḥmad scores | `engine/musnad_fusion13.py` | `3DA03EE4EFE204D3` |
+| `item6_books_fused_v7.json` | Muwaṭṭaʾ, Dārimī, Ibn Khuzayma, Ibn Ḥibbān scores | `engine/item6_fusion7.py` | `D0D7D266744FE5F6` |
+| `a2_labels_v5.jsonl` | A2 terminal labels (MARFU_MUSNAD … UNRESOLVED), a column beside the score | `engine/a2_run5.py` + `a2_classify3.py` | `EE176626B94F252E` |
+| `eleven_books_clusters_stem12.json` | matn clusters (5,138), deterministic | `engine/cluster_stem12.py` | `0AF7C854A5DCF037` |
+| `item7_cluster_units_v7.jsonl` | per-unit stem signatures and Companion anchors | `engine/cluster_stem12.py` | `3F0B3E86DB67397B` |
+| `eleven_books_clusters_fused_stem12.json` | cluster-level fused scores | `engine/cluster_fuse20.py` | `27C7547208A0365E` |
+| `tahdhib_core_columns_v7.jsonl` | Item D core columns | `engine/itemD_build7.py` | `6D1153947FCDAF53` |
+| `report_layer_intervals_v7.jsonl` | Item G Monte Carlo intervals (S_05 / S_50 / S_95) | `engine/itemG_mc7.py` | `568DC8EEC781F503` |
+
+The hashes are of the bytes as stored. `.gitattributes` keeps `data/**` free of end-of-line
+conversion, so a checkout gives the same hashes.
+
+## Staging: the names the scripts open
+
+The scripts open fixed filenames in their working directory, often older ones. Copy each canonical
+file into a scratch directory under the name the script opens. Never run a script inside
+`data/canonical/`.
+
+| canonical file | staged as |
+|---|---|
+| `tahdhib_merged_v49ksc.jsonl` | `tahdhib_merged_v49ks.jsonl` for the binder and the scripts after it; the same name for `fit_pass2_rank9.py` and `layer3_build_ent22.py` |
+| `graph_v49g6.jsonl` | `graph_v49g2.jsonl` for the binder; `graph_v49g4.jsonl` for `fit_pass2_rank9.py` and `layer3_build_ent22.py` |
+| `fit_pass1_ent21_posteriors.json` | `fit_pass1_ent19_posteriors.json` for the binder; the same name for `fit_pass2_rank9.py` and `layer3_build_ent22.py` |
+| `pass2_delta_pair_rank10.jsonl` | `pass2_delta_pair_rank5b.jsonl` for the binder; `pass2_delta_pair_rank9.jsonl` for `layer3_build_ent22.py` |
+| `layer3_edges_ent23.jsonl` | `layer3_edges_ent20h.jsonl` |
+| `header_names_v2.jsonl` | the same name for the binder |
+| `six_books_fused_v67.json`, `musnad_ahmad_scored_v10.json`, `item6_books_fused_v7.json` | the same names for A2 (`a2_run5.py`), clusters, Item D and Item G |
+
+Other inputs, from the repo:
+- `data/artifacts/`: `tadlis_tiers_e4_flat.json`, `itemA_stub_audit.json`, `tirmidhi_grades.json`; also `fit_pass1_ent21_params.json`
+  for `fit_pass2_rank9.py` and `sama_e4.jsonl` for `layer3_build_ent22.py`;
+- `engine/`: `stemmer.py` beside `cluster_stem12.py`, `tirmidhi_validate_v62.py` beside `itemG_calibrate7.py`;
+- the Six Books texts: `data/artifacts/{bukhari,muslim,abudawud,tirmidhi,nasai,ibnmajah}.txt`;
+- `data/units/`: `musnad_units.jsonl` and the guard-on `item6_units_*_prod.jsonl`.
+Graph staging: `collaboration/claude_inbox/round-130/README.md`. Binder run order: `round-124/README.md`, with the e17 scripts above.
+
+## Provenance kept beside the stack (`data/artifacts/`)
+
+`fit_pass1_ent21_params.json` (`CA71AF7AF564DF3A`), `pass2_rank10_resolutions.jsonl`
+(`4503217190EB4078`), `ilal_bound_ent4_e17.jsonl` (`C3DB8C03B2EF3D4E`: the ʿIlal cases bound by e17 on g6;
+stage it as `ilal_bound_ent4.jsonl`), `ilal_bound_ent4_g6.jsonl` (the same cases bound by e16).

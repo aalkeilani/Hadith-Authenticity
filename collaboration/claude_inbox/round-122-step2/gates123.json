@@ -1,0 +1,285 @@
+{
+ "can3": {
+  "stack": "dq0",
+  "bindings": "ilal_bound_ent3.jsonl",
+  "daraqutni_base_div_mursal": [
+   "74/92 = 0.804",
+   "75/92 = 0.815",
+   "76/92 = 0.826"
+  ],
+  "modeA_cases": [
+   "Mode A cases: 95",
+   "Mode A cases: 95"
+  ],
+  "modeA_frozen_-0.5_1.0": {
+   "top1": 38,
+   "top2": 0,
+   "cat": 0,
+   "n": 95,
+   "top1_by_category": {
+    "HONESTY": "1/4",
+    "LINK_BREAK": "8/22",
+    "MEMORY": "29/69"
+   }
+  },
+  "modeA_grid_best": [
+   "BEST: -0.5 1.0 {'scored': 95, 'top1': 38, 'top2': 68, 'cat_ok': 35, 'cat_n': 95, 'fired': 66, 'tier1': 2, 'flips_in': 10, 'flips_out': 4}",
+   "BEST: -0.5 1.0 {'scored': 95, 'top1': 38, 'top2': 68, 'cat_ok': 35, 'cat_n': 95, 'fired': 66, 'tier1': 2, 'flips_in': 10, 'flips_out': 4}"
+  ],
+  "modeB": [
+   "Mode B branch-side accuracy: 50/89 = 0.56"
+  ],
+  "hit1_cases": [
+   40,
+   108,
+   187,
+   205,
+   230,
+   234,
+   244,
+   264,
+   281,
+   337,
+   386,
+   394,
+   443,
+   455,
+   457,
+   499,
+   512,
+   564,
+   683,
+   731,
+   742,
+   971,
+   1006,
+   1036,
+   1091,
+   1143,
+   1163,
+   1223,
+   1306,
+   1421,
+   1482,
+   1537,
+   1572,
+   1650,
+   1790,
+   2010,
+   2119,
+   2122
+  ]
+ },
+ "can4": {
+  "stack": "dq0",
+  "bindings": "ilal_bound_ent4.jsonl",
+  "daraqutni_base_div_mursal": [
+   "74/92 = 0.804",
+   "75/92 = 0.815",
+   "76/92 = 0.826"
+  ],
+  "modeA_cases": [
+   "Mode A cases: 106",
+   "Mode A cases: 106"
+  ],
+  "modeA_frozen_-0.5_1.0": {
+   "top1": 38,
+   "top2": 0,
+   "cat": 0,
+   "n": 106,
+   "top1_by_category": {
+    "HONESTY": "4/7",
+    "LINK_BREAK": "6/27",
+    "MEMORY": "28/72"
+   }
+  },
+  "modeA_grid_best": [
+   "BEST: 0.0 0.5 {'scored': 106, 'top1': 40, 'top2': 77, 'cat_ok': 50, 'cat_n': 106, 'fired': 48, 'tier1': 7, 'flips_in': 8, 'flips_out': 4}",
+   "BEST: -0.5 1.0 {'scored': 106, 'top1': 38, 'top2': 73, 'cat_ok': 50, 'cat_n': 106, 'fired': 49, 'tier1': 7, 'flips_in': 7, 'flips_out': 5}"
+  ],
+  "modeB": [
+   "Mode B branch-side accuracy: 50/88 = 0.57"
+  ],
+  "hit1_cases": [
+   7,
+   27,
+   40,
+   52,
+   108,
+   112,
+   197,
+   205,
+   232,
+   244,
+   278,
+   283,
+   356,
+   443,
+   500,
+   513,
+   564,
+   568,
+   579,
+   596,
+   600,
+   611,
+   742,
+   1036,
+   1120,
+   1223,
+   1566,
+   1650,
+   1737,
+   1790,
+   1886,
+   2009,
+   2010,
+   2117,
+   2119,
+   2122,
+   2210,
+   2697
+  ]
+ },
+ "res3": {
+  "stack": "dq6",
+  "bindings": "ilal_bound_ent3.jsonl",
+  "daraqutni_base_div_mursal": [
+   "77/92 = 0.837",
+   "77/92 = 0.837",
+   "78/92 = 0.848"
+  ],
+  "modeA_cases": [
+   "Mode A cases: 95",
+   "Mode A cases: 95"
+  ],
+  "modeA_frozen_-0.5_1.0": {
+   "top1": 37,
+   "top2": 0,
+   "cat": 0,
+   "n": 95,
+   "top1_by_category": {
+    "HONESTY": "1/4",
+    "LINK_BREAK": "8/22",
+    "MEMORY": "28/69"
+   }
+  },
+  "modeA_grid_best": [
+   "BEST: 1.0 1.0 {'scored': 95, 'top1': 38, 'top2': 67, 'cat_ok': 33, 'cat_n': 95, 'fired': 32, 'tier1': 1, 'flips_in': 7, 'flips_out': 0}",
+   "BEST: -0.5 1.0 {'scored': 95, 'top1': 37, 'top2': 71, 'cat_ok': 33, 'cat_n': 95, 'fired': 66, 'tier1': 3, 'flips_in': 9, 'flips_out': 3}"
+  ],
+  "modeB": [
+   "Mode B branch-side accuracy: 50/89 = 0.56"
+  ],
+  "hit1_cases": [
+   40,
+   108,
+   187,
+   230,
+   234,
+   244,
+   264,
+   281,
+   337,
+   386,
+   394,
+   431,
+   443,
+   455,
+   457,
+   512,
+   548,
+   564,
+   683,
+   731,
+   742,
+   900,
+   1006,
+   1036,
+   1091,
+   1143,
+   1163,
+   1223,
+   1421,
+   1482,
+   1572,
+   1644,
+   1650,
+   1790,
+   2010,
+   2119,
+   2122
+  ]
+ },
+ "res4": {
+  "stack": "dq6",
+  "bindings": "ilal_bound_ent4.jsonl",
+  "daraqutni_base_div_mursal": [
+   "77/92 = 0.837",
+   "77/92 = 0.837",
+   "78/92 = 0.848"
+  ],
+  "modeA_cases": [
+   "Mode A cases: 106",
+   "Mode A cases: 106"
+  ],
+  "modeA_frozen_-0.5_1.0": {
+   "top1": 38,
+   "top2": 0,
+   "cat": 0,
+   "n": 106,
+   "top1_by_category": {
+    "HONESTY": "3/7",
+    "LINK_BREAK": "7/27",
+    "MEMORY": "28/72"
+   }
+  },
+  "modeA_grid_best": [
+   "BEST: 1.0 0.5 {'scored': 106, 'top1': 43, 'top2': 77, 'cat_ok': 49, 'cat_n': 106, 'fired': 29, 'tier1': 5, 'flips_in': 6, 'flips_out': 2}",
+   "BEST: -0.5 1.0 {'scored': 106, 'top1': 38, 'top2': 75, 'cat_ok': 49, 'cat_n': 106, 'fired': 49, 'tier1': 7, 'flips_in': 7, 'flips_out': 8}"
+  ],
+  "modeB": [
+   "Mode B branch-side accuracy: 47/88 = 0.53"
+  ],
+  "hit1_cases": [
+   27,
+   40,
+   52,
+   108,
+   112,
+   197,
+   205,
+   237,
+   244,
+   274,
+   278,
+   283,
+   356,
+   443,
+   500,
+   512,
+   548,
+   564,
+   568,
+   579,
+   600,
+   611,
+   742,
+   869,
+   1036,
+   1120,
+   1143,
+   1223,
+   1566,
+   1650,
+   1737,
+   1790,
+   1886,
+   2010,
+   2117,
+   2119,
+   2122,
+   2697
+  ]
+ }
+}

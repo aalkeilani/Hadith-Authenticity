@@ -1,0 +1,5 @@
+﻿final: edges 71910 reciprocal 27142 cov e16 0.7385 v60 0.4713
+| rule | edges without | reciprocal without | e16 cov without -> with | v60 cov without -> with | adds (e16-attested, hops) | removes (e16-attested, hops) |
+|---|---|---|---|---|---|---|
+| S | 71,052 | 23,801 | 0.7231 -> 0.7385 | 0.4667 -> 0.4713 | 3,813 (599, 5,603) | 2,955 (229, 1,005) |
+| W | 72,142 | 27,142 | 0.7390 -> 0.7385 | 0.4715 -> 0.4713 | 0 (0, 0) | 232 (31, 159) |

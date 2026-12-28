@@ -1,0 +1,5 @@
+clusters fused: 4324 of 5099
+gate: gain = fused - best_single: n 4305 | mean 0.1031 | median 0.0782 | negative 3
+clusters with an Ahmad delta: 2104 | median delta 0.109 | mean 0.142 | zero-delta share 0.06 | delta>=0.05 share 0.76
+clusters with a new-books delta: 719 | median delta 0.040 | mean 0.070 | zero-delta share 0.16 | delta>=0.05 share 0.45
+muttafaq clusters: 245 | fused median 0.474

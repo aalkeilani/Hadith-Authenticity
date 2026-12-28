@@ -1,0 +1,19 @@
+== units (>= 2 bound chains)
+  bukhari       multi-chain   125 | changed    4 | median change +0.076 | max +0.187 | min +0.003
+  muslim        multi-chain   874 | changed   70 | median change +0.073 | max +0.542 | min +0.000
+  abudawud      multi-chain   206 | changed    9 | median change +0.023 | max +0.069 | min +0.015
+  tirmidhi      multi-chain   155 | changed   23 | median change +0.039 | max +0.397 | min +0.009
+  nasai         multi-chain   298 | changed    2 | median change +0.036 | max +0.044 | min +0.028
+  ibnmajah      multi-chain   135 | changed    2 | median change +0.095 | max +0.114 | min +0.075
+  ahmad         multi-chain   834 | changed   51 | median change +0.044 | max +0.376 | min -0.092
+  muwatta       multi-chain    36 | changed    0 | median change +0.000 | max +0.000 | min +0.000
+  darimi        multi-chain   200 | changed    3 | median change +0.069 | max +0.184 | min +0.045
+  ibn_khuzayma  multi-chain   815 | changed   10 | median change +0.028 | max +0.148 | min -0.074
+  ibn_hibban    multi-chain   435 | changed   12 | median change +0.077 | max +0.404 | min +0.011
+  total changed units 186
+  still negative 64217 ['ibn_khuzayma', 'muslim'] 0.283 0.283 0.378 [6, 4, 6] [5006, 5006, 7267] [8526, 1435, 8526]
+  still negative 66055 ['ibn_khuzayma', 'tirmidhi'] 0.111 0.111 0.111 [5, 5, 5, 7, 7, 7, 7] [44, 44, 44, 3993, 3993, 3993, 3993] [7045, 7045, 7045, 7045, 7046, 7045, 7045]
+  still negative 46780 ['ahmad', 'ibn_khuzayma', 'ibnmajah', 'nasai'] 0.13 0.13 0.443 [8, 6, 5, 6, 5, 5, 6, 6, 3] [9393, 732, 9637, 2432, 3315, 9347, 4780, 4780, 8887] [10397, 10397, 10397, 10397, 10397, 10397, 10397, 10397, 9737]
+== clusters: n 4283 | changed 1061
+  gain now: mean 0.0829 median 0.0696 negative 548 min -0.371
+  gain fix: mean 0.1009 median 0.0755 negative 3 min -0.313

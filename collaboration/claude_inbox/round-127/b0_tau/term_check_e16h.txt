@@ -1,0 +1,22 @@
+#8  A abudawud ٦٨٩: 7302 -> 7302 | B ahmad 7461: 9210 -> 9210  
+#44  A nasai ٩٦٣: 7302 -> 7302 | B bukhari ٧٧٦: 6787 -> 6787  
+#104  A ahmad 9239: 8647 -> 8647 | B ahmad 7769: 7302 -> 7302  
+#106  A tirmidhi ١٤٣٤: 8647 -> 8647 | B abudawud ٣٠٦٤: 300 -> 300  
+#107  A ahmad 4106: 3482 -> 9114 | B ahmad 3560: 9114 -> 9114  one Companion now
+#114  A nasai ١٩١٦: 3482 -> 3482 | B bukhari ١٣١٨: 9069 -> 9069  
+#119  A ahmad 20816: 834 -> 834 | B ibn_hibban 6554: 8417 -> 8417  
+#131  A bukhari ٧٣٩٨: 3482 -> 9114 | B muslim ٣٥: 9114 -> 9114  one Companion now
+#133  A nasai ٣٦٧٧: 8623 -> 8623 | B tirmidhi ١٤١٩: 5895 -> 5895  
+#151  A muwatta 1529: 9106 -> 9106 | B nasai ٢٨١٩: 2533 -> 2533  
+#156  A nasai ٥١٠٨: 3482 -> 9114 | B ahmad 3956: 7039 -> 7039  
+#164  A ahmad 321: 9186 -> 9186 | B muslim ٣٤: 9106 -> 9106  
+#167  A ibnmajah ٤٢٧٠: 3482 -> 3482 | B ibn_hibban 4692: 3954 -> 3954  
+#169  A ahmad 33: 9210 -> 9210 | B tirmidhi ٢٣٨٧: 9829 -> 9829  
+#170  A nasai ٣٣٨٧: 574 -> 574 | B tirmidhi ٢٩٣٠: 8417 -> 8417  
+#171  A ahmad 4215: 9717 -> 9717 | B ibn_hibban 3167: 9114 -> 9114  
+#176  A ibnmajah ٢٣٢٣: 9114 -> 9114 | B bukhari ٦٦٨٣: 3482 -> 9114  one Companion now
+#178  A ahmad 6009: 9106 -> 2573 | B muslim ٩: 3482 -> 3482  
+#183  A ahmad 14571: 8647 -> 8647 | B ibn_hibban 5981: 7302 -> 7302  
+#188  A ahmad 14290: 8647 -> 8647 | B ahmad 13706: 574 -> 574  
+#200  A ibnmajah ٧٣٩: 574 -> 574 | B ibn_khuzayma 1942: 575 -> 575  
+TERM pairs: 21 | both sides on one Companion in this build: 3

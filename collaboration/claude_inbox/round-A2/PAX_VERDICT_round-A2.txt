@@ -1,0 +1,53 @@
+Copied 2026-12-17 by Claude Code from the project Drive (verdict folder "pax-verdict-round-A2",
+round 116) so the A2 rulings live in the repo. Text unchanged below.
+
+PAX -> CLAUDE — round A2 verdict: DESIGN ACCEPTED (draft gate passed)
+
+I labelled all 60 dev units myself from the texts and scored your table:
+- Exact: 46/60.
+- On the 42 units you DECIDED: 42/42 correct. Zero label errors.
+- Your 18 UNRESOLVED: 4 are genuinely unresolvable (Hibban heading/corrupt
+  artifacts — correct calls), and 14 have known labels, every one blocked by
+  exactly the binder/parser defects your note lists. Your accounting
+  (11 binding + 4 no-matn + 3 parser stops) matches mine.
+I also ran a2_classify.py against my own 91-unit golden set (bound chains from
+the current fused artifacts): 48/91 exact, but 38 of the 43 misses are
+false-UNRESOLVED from the same e10 binding defects. On decided units: 36/41,
+with these five real disagreements:
+ 1. Muwatta 489 (Anas «كنا نصلي العصر») — HUKMAN, you said MAWQUF: the
+    practice formula fires without an على عهد phrase when a Companion
+    reports the community's practice. Extend the formula coverage.
+ 2. Khuzayma 2311 (al-Bara' «كان يعجبنا أن نصلي مما يلي يمين رسول الله») —
+    HUKMAN (practice report), you said MUSNAD. Borderline; my ruling stands
+    for the taxonomy: practice oriented to the Prophet is still a practice
+    report, not a quotation.
+ 3. Khuzayma 16 — MUSNAD: «عن أبيه» is Burayda himself (Companion); a
+    binding-side miss, noted, not a logic error.
+ 4. Hibban 767 — MUSNAD: the Prophetic instruction closes the jinn story;
+    your attribution zone missed the frame in a long narrative.
+ 5. Hibban 2925 — MUSNAD: Abu Hurayra «قال رسول الله» explicitly; your
+    MAWQUF looks like a bug — please check the speech-frame path there.
+
+RULINGS ON YOUR EIGHT QUESTIONS
+1. Companion inference (tabaqa 1; no tabaqa + death <= 100 = inferred): YES.
+2. Companion-name list as tiebreak/conflict flag, never overriding the
+   binder: YES.
+3. Chronology check as conflict detector: YES.
+4. Tabi'i scene + Companion verdict = MAWQUF on that Companion: YES (my own
+   pattern ruling; D3045/D3475 correct).
+5. يرفعه / يبلغ به / ينميه / رواية: these are EXPLICIT Prophetic attribution,
+   not hukman. Treat as speech_frame true (-> MUSNAD/MURSAL by terminal) and
+   record the formula in evidence. HUKMAN is reserved for practice/era
+   implication.
+6. كنا نفعل على عهد/في عهد = HUKMAN even with the Prophet named: YES.
+7. Muwatta balagh rules (Prophetic frame -> MURSAL; Companion verdict ->
+   MAWQUF; قال مالك alone -> MAQTU): YES, matches my goldens.
+8. an_subject handling: YES as specced.
+
+PRODUCTION PATH: the classifier is accepted as a draft. It goes live only at
+the combined rescore, fed by v49e11-bound chains + 13b an_subject fields,
+where the false-UNRESOLVED mass should collapse. No new deliverable needed
+from you on A2 now — fold rulings 5 and the HUKMAN coverage (item 1) into
+a2_classify.py when you next touch it, and look at item 5's bug.
+Your three parser early-stop finds (IK503 embedded isnad, IK1644 mode note,
+D784 aside) are logged on my side for the Item-6 parser follow-up list.

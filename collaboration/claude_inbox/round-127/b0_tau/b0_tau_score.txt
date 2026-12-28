@@ -1,0 +1,12 @@
+﻿bin  pairs   n  Y  N  ?  TERM PARSE  precision (95% CI)      Y without TERM
+0.5  74295  40 14 24  2    1     3  0.350 (0.221, 0.505)   0.325
+0.6  28724  40 18 22  0    1     8  0.450 (0.307, 0.602)   0.425
+0.7  12345  40 27 13  0    5     3  0.675 (0.52, 0.799)   0.550
+0.8   8963  40 31  9  0    4     4  0.775 (0.625, 0.877)   0.675
+0.9   4769  40 34  5  1   10     5  0.850 (0.709, 0.929)   0.600
+precision at tau (pair-count-weighted over the bins >= tau):
+  tau 0.5: pairs 129096 | matcher precision 0.451 | cross-Companion precision (TERM false) 0.403
+  tau 0.6: pairs  54801 | matcher precision 0.589 | cross-Companion precision (TERM false) 0.509
+  tau 0.7: pairs  26077 | matcher precision 0.741 | cross-Companion precision (TERM false) 0.602
+  tau 0.8: pairs  13732 | matcher precision 0.801 | cross-Companion precision (TERM false) 0.649
+  tau 0.9: pairs   4769 | matcher precision 0.850 | cross-Companion precision (TERM false) 0.600

@@ -1,0 +1,17 @@
+﻿chapters 51 | nums with a chapter 4247
+graded Tirmidhi units with a signature and a Companion: 2533 | no chapter: 1
+== all: n 2533 | C dist {1: 2370, 2: 132, 3: 19, 4: 3, 5: 2, 6: 2}
+   rho(C, grade) 0.095 | rho(books, grade) 0.211 | rho(fused, grade) 0.244 (n 2186)
+   strata AUC (grade>=3 vs <=1): C 0.52 | fused 0.678
+   gharib share: C==1 0.430 (n 2370) | C>=2 0.270 (n 163)
+   non-gharib grades only: rho(C, grade) 0.062 (n 1469)
+== A (even chapters): n 1560 | C dist {1: 1456, 2: 80, 3: 15, 4: 3, 5: 2, 6: 1}
+   rho(C, grade) 0.079 | rho(books, grade) 0.224 | rho(fused, grade) 0.244 (n 1368)
+   strata AUC (grade>=3 vs <=1): C 0.518 | fused 0.679
+   gharib share: C==1 0.442 (n 1456) | C>=2 0.308 (n 104)
+   non-gharib grades only: rho(C, grade) 0.034 (n 884)
+== B (odd chapters): n 972 | C dist {1: 913, 2: 52, 3: 4, 6: 1, 7: 2}
+   rho(C, grade) 0.125 | rho(books, grade) 0.191 | rho(fused, grade) 0.239 (n 817)
+   strata AUC (grade>=3 vs <=1): C 0.526 | fused 0.677
+   gharib share: C==1 0.411 (n 913) | C>=2 0.203 (n 59)
+   non-gharib grades only: rho(C, grade) 0.106 (n 585)

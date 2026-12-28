@@ -1,0 +1,10 @@
+﻿interval rows: 7467
+|S50 - fused|: median 0.0119 p95 0.0272
+interval width: median 0.095 p90 0.157
+tirmidhi AUC fused: 0.675 | S_50: 0.675 (strong n=1512, weak n=332)
+weak units with S_95 below strong S_05 median: 130 / 332
+width by hops 0: median 0.1 n= 6124
+width by hops 1: median 0.075 n= 1153
+width by hops 2: median 0.049 n= 155
+width by hops 3: median 0.03 n= 35
+DONE

@@ -1,0 +1,49 @@
+Adjudication: first e15 build (A A2 C K5, commit 4eab830) -> e15' (A A2 C K R, review 126), Six Books,
+uniform random sample of 40 of 2,157 position rebinds (group_ctx.py, seed 1272; items and contexts in
+grp_K5_e15r.txt). Claude, round 127. N = e15' has the man, or drops a wrong link (-> None); O = K5 had the
+man; W = both wrong.
+
+#01 N  «يحيى | ابن جريج | أبو الزبير»: Ibn Jurayj 9775 (K5: ʿUbayd b. Jurayj)
+#02 O  «أبو كامل | إسماعيل»: Abū Kāmil al-Jaḥdarī 4504 (e15': Muẓaffar b. Mudrik)
+#03 W  «محمد بن يحيى بن حبان | عمه»: Wāsiʿ b. Ḥabbān; neither 7603 nor ʿUmar b. ʿAbd al-ʿAzīz
+#04 W  «ابن أخي ابن شهاب | عمه»: al-Zuhrī; neither
+#05 N  «أبي إدريس الخولاني»: wrong 6820 -> None (F3)
+#06 W  «أبي عبد الرحمن | عثمان»: ʿUthmān b. ʿAffān; neither
+#07 W  «نصر بن علي | أبو أحمد»: al-Zubayrī 4988; neither 6539 nor 6540
+#08 O  «عبدان | أبي حمزة | الأعمش»: Abū Ḥamza al-Sukkarī 9442 (e15': Sawwār b. Dāwūd)
+#09 N  «النفيلي | أبو معاوية | الأعمش»: Muḥammad b. Khāzim 9362 (K5: Hushaym)
+#10 W  «الأعمش | أبي سفيان | جابر»: Ṭalḥa b. Nāfiʿ; neither 8934 nor 2598
+#11 N  «جده علي بن أبي طالب»: wrong stub 8155 -> None
+#12 O  «بندار | أبو أحمد | سفيان»: al-Zubayrī 4988 (e15': ʿAlī b. Thābit)
+#13 O  «أبو الأشعث | هو ابن زريع»: Aḥmad b. al-Miqdām 139 (e15': the «وهم» row 6572)
+#14 N  Abū Muʿāwiya 9362, as #09
+#15 W  Ṭalḥa b. Nāfiʿ, as #10
+#16 W  same
+#17 N  «ثوبان مولى ...»: wrong stub 8239 -> None
+#18 O  «ابن أبي ذئب | الزهري | حميد»: al-Zuhrī 9437 (e15': Ṣāliḥ b. Kathīr)
+#19 O  «أبو نعيم | عبد الواحد بن أيمن»: al-Faḍl b. Dukayn 4483 (e15': al-Haytham b. Khālid)
+#20 W  Ṭalḥa b. Nāfiʿ
+#21 W  «هشيم | ابن أبي ليلى | الشعبي»: Muḥammad b. ʿAbd al-Raḥmān b. Abī Laylā; neither
+#22 O  «مالك | ابن فلان | سعيد المقبري»: the stub 7467 is that man (e15': Mūsā b. Fulān)
+#23 O  «سفيان | أبي بردة | جدي أبو بردة»: Burayd 660 (e15': his grandfather 6593)
+#24 N  «أبو قلابة | أبو المهاجر | أبو أمية الضمري»: the kunā row 7257
+#25 N  «أبو النضر | إسحاق بن سعيد | أبيه»: 365
+#26 N  «أبيهما»: wrong stub 8193 -> None
+#27 N  Abū Muʿāwiya 9362
+#28 O  «قيس بن أبي حازم | أبي مسعود»: ʿUqba b. ʿAmr 9150* (e15': 7215)
+#29 W  «سفيان | أبي موسى | وهب بن منبه»: neither
+#30 N  wrong stub 8193 -> None
+#31 W  Wāsiʿ b. Ḥabbān, as #03
+#32 W  Ṭalḥa b. Nāfiʿ
+#33 O  «ربيعة - يعني ابن يزيد»: 1765 (e15': 536)
+#34 N  Abū Muʿāwiya 9362
+#35 N  «الأشعث بن أبي الشعثاء»: wrong 8185 (his father) -> None
+#36 O  «بكر | أبي رافع | أبي هريرة»: Abū Rāfiʿ al-Ṣāʾigh 9589 (e15': the Companion 6787)
+#37 N  wrong stub 8193 -> None
+#38 W  «أبي قلابة | أبي الأشعث | أبي أسماء»: Abū al-Ashʿath al-Ṣanʿānī; neither
+#39 W  «عاصم الأحول | أبا عثمان»: al-Nahdī; neither
+#40 N  «الشعبي»: the stub 8200 -> the pointer 7080, which names al-Shaʿbī (the backbone row is 2667)
+
+Tally: N 15 (8 to the man, 7 wrong -> None), O 11, W 14.
+Seven of the eleven O are a post-comma kunya that plain K no longer matches (#08, 12, 13, 19, 28, 36
+and #02); the rest are joint-DP moves (#18, 22, 23, 33).

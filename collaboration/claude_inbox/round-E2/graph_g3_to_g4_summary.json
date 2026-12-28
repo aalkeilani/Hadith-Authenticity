@@ -1,0 +1,348 @@
+{
+ "g3_edges": 88080,
+ "g4_edges": 69030,
+ "common": 53196,
+ "only_g3": 34884,
+ "only_g4": 15834,
+ "only_g3_by_provenance": {
+  "students_only": 20131,
+  "teachers_only": 8400,
+  "kin_resolved": 3025,
+  "legacy_carry": 2709,
+  "reciprocal": 577,
+  "list_resolved": 37,
+  "surgical_patch": 5
+ },
+ "only_g4_by_provenance": {
+  "reciprocal": 3134,
+  "students_only": 4871,
+  "legacy_carry": 2696,
+  "kin_resolved": 924,
+  "teachers_only": 4139,
+  "identity_bound_e1": 1,
+  "list_resolved": 64,
+  "surgical_patch": 5
+ },
+ "largest_degree_changes": [
+  {
+   "row": 9863,
+   "header": "٥٧٢٥ - خ: محمد ، غير منسوب. عن: أحمد بن أبي سريج الرازي. قيل",
+   "students_g3": 45,
+   "students_g4": 1,
+   "teachers_g3": 418,
+   "teachers_g4": 18
+  },
+  {
+   "row": 9596,
+   "header": "٦٥٨٥ - ع: هشام بن عروة بن الزبير بن العوام القرشي الأسدي، أ",
+   "students_g3": 189,
+   "students_g4": 188,
+   "teachers_g3": 253,
+   "teachers_g4": 40
+  },
+  {
+   "row": 8152,
+   "header": "الحارث بن عبد الرحمن بن أبي ذباب. عن: عمه، عن أبي هريرة، عن",
+   "students_g3": 10,
+   "students_g4": 1,
+   "teachers_g3": 202,
+   "teachers_g4": 0
+  },
+  {
+   "row": 10204,
+   "header": "شرحبيل ابن السمط بكسر المهملة وسكون الميم الكندي الشامي جزم",
+   "students_g3": 24,
+   "students_g4": 9,
+   "teachers_g3": 197,
+   "teachers_g4": 2
+  },
+  {
+   "row": 2187,
+   "header": "٢٤٤٣ - س: سلمة بن أحمد بن سليم بن عثمان الفوزي الحمصي، سبط",
+   "students_g3": 5,
+   "students_g4": 4,
+   "teachers_g3": 208,
+   "teachers_g4": 4
+  },
+  {
+   "row": 6481,
+   "header": "٧١٢٢ - د: يعلى بن أبي يحيى ، حجازي.",
+   "students_g3": 10,
+   "students_g4": 4,
+   "teachers_g3": 199,
+   "teachers_g4": 1
+  },
+  {
+   "row": 5509,
+   "header": "٥٩٨٩ - دس ق: مصعب بن محمد بن شرحبيل ، وهو مصعب بن محمد بن عب",
+   "students_g3": 14,
+   "students_g4": 9,
+   "teachers_g3": 203,
+   "teachers_g4": 9
+  },
+  {
+   "row": 571,
+   "header": "أنس بن حكيم الضبي البصري.",
+   "students_g3": 5,
+   "students_g4": 5,
+   "teachers_g3": 200,
+   "teachers_g4": 2
+  },
+  {
+   "row": 7429,
+   "header": "٧٧٣٠ - ت: ابن لسعد بن عبادة. وجدنا في كتاب سعد أن النبي ﷺ ق",
+   "students_g3": 5,
+   "students_g4": 2,
+   "teachers_g3": 195,
+   "teachers_g4": 2
+  },
+  {
+   "row": 3482,
+   "header": "٣٤٤١ - ع: عبد الله بن عمر بن الخطاب القرشي العدوي ، أبو عبد",
+   "students_g3": 8,
+   "students_g4": 155,
+   "teachers_g3": 9,
+   "teachers_g4": 14
+  },
+  {
+   "row": 9106,
+   "header": "٣٣٥٨ - ع: عبد الله بن عباس بن عبد المطلب القرشي الهاشمي، أب",
+   "students_g3": 14,
+   "students_g4": 138,
+   "teachers_g3": 5,
+   "teachers_g4": 20
+  },
+  {
+   "row": 792,
+   "header": "٨١١ - ع: ثابت بن أسلم البناني ، أبو محمد البصري، وبنانة هم",
+   "students_g3": 2,
+   "students_g4": 117,
+   "teachers_g3": 24,
+   "teachers_g4": 42
+  },
+  {
+   "row": 9310,
+   "header": "٤٩٠٣ - دت ق: قيس بن الربيع الأسدي ، أبو محمد الكوفي من ولد",
+   "students_g3": 16,
+   "students_g4": 80,
+   "teachers_g3": 6,
+   "teachers_g4": 74
+  },
+  {
+   "row": 4426,
+   "header": "٤٦٧٣ - ع: عيسى بن يونس بن أبي إسحاق السبيعي ، أبو عمرو، ويق",
+   "students_g3": 26,
+   "students_g4": 73,
+   "teachers_g3": 18,
+   "teachers_g4": 101
+  },
+  {
+   "row": 10571,
+   "header": "علي ابن سهل ابن المغيرة البزاز البغدادي نسائي الأصل أيضا يعر",
+   "students_g3": 56,
+   "students_g4": 0,
+   "teachers_g3": 67,
+   "teachers_g4": 0
+  },
+  {
+   "row": 10489,
+   "header": "عبيد الله ابن الحسن ابن الحصين ابن أبي الحر العنبري البصري ق",
+   "students_g3": 92,
+   "students_g4": 0,
+   "teachers_g3": 31,
+   "teachers_g4": 0
+  },
+  {
+   "row": 9811,
+   "header": "٣٩٣٣ - ع: عطاء بن أبي رباح ، واسمه أسلم القرشي الفهري، أبو",
+   "students_g3": 25,
+   "students_g4": 117,
+   "teachers_g3": 7,
+   "teachers_g4": 37
+  },
+  {
+   "row": 8664,
+   "header": "١٢١٦ - ع: الحسن بن أبي الحسن ، واسمه يسار، البصري، أبو سعيد",
+   "students_g3": 19,
+   "students_g4": 108,
+   "teachers_g3": 20,
+   "teachers_g4": 46
+  },
+  {
+   "row": 9971,
+   "header": "ثابت ابن أسلم البناني بضم الموحدة ونونين [مخففين] أبو محمد ا",
+   "students_g3": 81,
+   "students_g4": 0,
+   "teachers_g3": 26,
+   "teachers_g4": 0
+  },
+  {
+   "row": 10534,
+   "header": "عثمان ابن محمد ابن إبراهيم ابن عثمان العبسي أبو الحسن ابن أب",
+   "students_g3": 13,
+   "students_g4": 0,
+   "teachers_g3": 93,
+   "teachers_g4": 0
+  },
+  {
+   "row": 3828,
+   "header": "٣٩٣٢ - تمييز: عطاء بن دينار مولى قريش يكنى أبا طلحة. يروي ع",
+   "students_g3": 94,
+   "students_g4": 13,
+   "teachers_g3": 33,
+   "teachers_g4": 10
+  },
+  {
+   "row": 5670,
+   "header": "٦١٧٣ - س: منبوذ بن أبي سليمان ، ويقال: ابن سليمان، المكي، ي",
+   "students_g3": 8,
+   "students_g4": 4,
+   "teachers_g3": 95,
+   "teachers_g4": 0
+  },
+  {
+   "row": 5837,
+   "header": "٦٣٧٣ - ع: نافع ، مولى عبد الله بن عمر بن الخطاب القرشي العد",
+   "students_g3": 15,
+   "students_g4": 96,
+   "teachers_g3": 1,
+   "teachers_g4": 18
+  },
+  {
+   "row": 2935,
+   "header": "٣٣٥٦ - ق: عبد الله بن عامر . عن: الزبير (ق) إنه حمل على فرس",
+   "students_g3": 92,
+   "students_g4": 13,
+   "teachers_g3": 17,
+   "teachers_g4": 3
+  },
+  {
+   "row": 3954,
+   "header": "٤٠٨٩ - ع: علي بن أبي طالب ، واسمه عبد مناف بن عبد المطلب بن",
+   "students_g3": 58,
+   "students_g4": 146,
+   "teachers_g3": 7,
+   "teachers_g4": 6
+  },
+  {
+   "row": 2667,
+   "header": "٣٠٤٢ - ع: عامر بن شراحيل ، وقيل: ابن عبد الله بن شراحيل، وقي",
+   "students_g3": 19,
+   "students_g4": 63,
+   "teachers_g3": 21,
+   "teachers_g4": 66
+  },
+  {
+   "row": 145,
+   "header": "١١٦- س: أحمد بن ناصح المصيصي، كنيته أبو عبد الله.",
+   "students_g3": 89,
+   "students_g4": 1,
+   "teachers_g3": 15,
+   "teachers_g4": 14
+  },
+  {
+   "row": 8030,
+   "header": "قتيبة بن سعيد، قيل: اسمه يحيى، وقتيبة لقب غلب عليه. • قراد أ",
+   "students_g3": 72,
+   "students_g4": 2,
+   "teachers_g3": 25,
+   "teachers_g4": 7
+  },
+  {
+   "row": 10120,
+   "header": "رافع ابن خديج ابن رافع ابن عدي الحارثي الأوسي الأنصاري [أبو",
+   "students_g3": 85,
+   "students_g4": 33,
+   "teachers_g3": 36,
+   "teachers_g4": 2
+  },
+  {
+   "row": 10973,
+   "header": "يزيد ابن عطاء ابن يزيد اليشكري ويقال غير ذلك في نسبه أبو خال",
+   "students_g3": 42,
+   "students_g4": 0,
+   "teachers_g3": 43,
+   "teachers_g4": 0
+  },
+  {
+   "row": 126,
+   "header": "أحمد بن محمد عن عبد الله وهو ابن المبارك، فقال الدارقطني: إن",
+   "students_g3": 94,
+   "students_g4": 16,
+   "teachers_g3": 1,
+   "teachers_g4": 7
+  },
+  {
+   "row": 10654,
+   "header": "القاسم ابن زكريا ابن يحيى البغدادي أبو بكر المقرىء المعروف ب",
+   "students_g3": 0,
+   "students_g4": 0,
+   "teachers_g3": 82,
+   "teachers_g4": 0
+  },
+  {
+   "row": 10499,
+   "header": "عبيد الله ابن عبد الكريم ابن يزيد ابن فروخ أبو زرعة الرازي",
+   "students_g3": 4,
+   "students_g4": 1,
+   "teachers_g3": 358,
+   "teachers_g4": 280
+  },
+  {
+   "row": 8883,
+   "header": "٢٤١٣ - ع: سفيان بن عيينة بن أبي عمران ، واسمه: ميمون الهلال",
+   "students_g3": 366,
+   "students_g4": 358,
+   "teachers_g3": 253,
+   "teachers_g4": 180
+  },
+  {
+   "row": 1924,
+   "header": "الله. ثم تفرقا. قال: ومات زيد بن عمرو بن نفيل قبل أن يبعث رس",
+   "students_g3": 33,
+   "students_g4": 1,
+   "teachers_g3": 55,
+   "teachers_g4": 6
+  },
+  {
+   "row": 10753,
+   "header": "محمد ابن عبد الله ابن المبارك المخرمي بمعجمة وتثقيل أبو جعفر",
+   "students_g3": 4,
+   "students_g4": 0,
+   "teachers_g3": 74,
+   "teachers_g4": 0
+  },
+  {
+   "row": 2432,
+   "header": "٢٧٣٩ - ع: شعبة بن الحجاج بن الورد العتكي الأزدي ، أبو بسطام",
+   "students_g3": 211,
+   "students_g4": 204,
+   "teachers_g3": 470,
+   "teachers_g4": 399
+  },
+  {
+   "row": 144,
+   "header": "١١٥- أحمد بن موسى. ذكره الدارقطني، والبرقاني، في شيوخ البخا",
+   "students_g3": 73,
+   "students_g4": 0,
+   "teachers_g3": 8,
+   "teachers_g4": 3
+  },
+  {
+   "row": 9085,
+   "header": "٣١٥٧ - س: عبد الله بن أحمد بن محمد بن حنبل بن هلال بن أسد ا",
+   "students_g3": 3,
+   "students_g4": 1,
+   "teachers_g3": 243,
+   "teachers_g4": 168
+  },
+  {
+   "row": 10681,
+   "header": "محمد ابن إبراهيم ابن الحارث ابن خالد التيمي أبو عبد الله الم",
+   "students_g3": 35,
+   "students_g4": 0,
+   "teachers_g3": 41,
+   "teachers_g4": 0
+  }
+ ]
+}
