@@ -27,7 +27,7 @@ narrator widens the interval rather than zeroing the score.
   - Item A (binder terminal-repair) — **closed**: synthesis terminal
     captures fell 1,221 → 276; binder `fusion_v49e11` adopted.
   - Item A2 (marfuʿ/mawquf classifier) — **live** at the combined rescore:
-    `a2_labels_v9.jsonl` labels 73,603 chained units, a column beside the score.
+    `a2_labels_v10.jsonl` labels 73,605 chained units, a column beside the score.
     Acceptance set (run by Antigravity): decided 57/58, headline 42/42 (review 143).
   - Item D (Tahdhib-core sidecar) and Item G (Monte-Carlo score
     intervals) — **done**.
@@ -74,6 +74,8 @@ narrator widens the interval rather than zeroing the score.
   - Skipped narrators (decision 135) — **promoted to `data/canonical/` on `claude/135-skipped-narrators` (ruling 148, review 150)**. The binder `fusion_v49e20` reads men
     it used to jump over or to lose at the end of a chain («أن أبا هريرة قال»). In the Six Books and the Musnad the ends lost fall from 3,081 to 539 by our own auditor, and 1,718
     more units carry the label MARFU_MUSNAD. Scores for 63,089 units. See `collaboration/decisions/135-skipped-narrators.md`.
+  - Item-6 parsers (decision 136) — **promoted to `data/canonical/` on `claude/136-item6-skipped` (ruling 151, review 152)**. The parsers of the Muwatta, Darimi, Ibn Khuzayma and Ibn Hibban read chains to
+    their end and leave out men of the story. 13,643 of these units have a score (was 13,537); clusters 6,793 (was 6,269). See `collaboration/decisions/136-item6-parsers.md`.
 
 Frozen benchmarks: Spearman ρ 0.708 against held-out Taqrib grades
 (never used as features); Daraqutni agreement 74/92 (hard no-regression
@@ -89,7 +91,7 @@ canonical stack: Pass-1 ρ 0.728 (ent21), Daraqutni 79/92.
 | `docs/design-record/` | `GOAL.md` — the complete design record, rounds 1–116, plus the goal workspace files |
 | `library/` | The Phase-1 library: `pipeline.py`, the book catalog (`Hadith_Library_Catalog.csv`, `catalog_rows.jsonl`), collection state, and `data/` |
 | `engine/` | All engine code (450+ Python files): parsers, the chain binder (`fusion_v49e20.py` is the adopted binder; it built the canonical stack), graph rebuilds, scoring passes, evaluators. File names are preserved exactly as worked — scripts reference each other by these names |
-| `data/canonical/` | The frozen canonical stack (binder e20 on graph g6, decisions 130 to 135): `tahdhib_merged_v49ksc.jsonl`, `graph_v49g6.jsonl` (+ edges), `layer3_edges_ent23.jsonl`, `fit_pass1_ent21_posteriors.json`, the Pass-2 files, the fused score files (`six_books_fused_v70`, `musnad_ahmad_scored_v12`, `item6_books_fused_v9`), A2 labels, cluster files, the Item-D sidecar and Item-G intervals. `MANIFEST.md` gives hashes and staging names; the stacks it replaced are in `data/artifacts/canonical_pre150/`, `canonical_pre146/`, `canonical_pre143/`, `canonical_pre141/`, `canonical_pre135/`, `canonical_pre132/` and `canonical_pre124/` |
+| `data/canonical/` | The frozen canonical stack (binder e20 on graph g6, decisions 130 to 136): `tahdhib_merged_v49ksc.jsonl`, `graph_v49g6.jsonl` (+ edges), `layer3_edges_ent23.jsonl`, `fit_pass1_ent21_posteriors.json`, the Pass-2 files, the fused score files (`six_books_fused_v70`, `musnad_ahmad_scored_v12`, `item6_books_fused_v10`), A2 labels, cluster files, the Item-D sidecar and Item-G intervals. `MANIFEST.md` gives hashes and staging names; the stacks it replaced are in `data/artifacts/canonical_pre151/`, `canonical_pre150/`, `canonical_pre146/`, `canonical_pre143/`, `canonical_pre141/`, `canonical_pre135/`, `canonical_pre132/` and `canonical_pre124/` |
 | `data/texts/` | Raw book texts as parsed (Musnad Ahmad, Tayalisi, Humaydi, Tahdhib assembly…) |
 | `data/units/` | Parsed per-book unit files and cluster-unit files |
 | `data/artifacts/` | Every other working artifact: intermediate passes, shard outputs (`*_shards/`, `stage2_*`, `phrase_pass_*`, `relay/`), audits, diagnostics |

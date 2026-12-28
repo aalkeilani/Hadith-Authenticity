@@ -333,3 +333,14 @@ Eight files changed; the ones they replaced are in `data/artifacts/canonical_pre
 - Item D v11: `gate_bad` 0. Item G v11: 7,569 rows, 0 inverted, 1 zero-width; median width 0.107, p90 0.170.
 - Chain auditor (`round-150/audit_chains.py`), Six Books and Musnad: ends lost 3,081 to 539, men skipped 2,641 to 1,184 (most of what is left is a second route).
 - Known faults: about 300 chains still end before their last man; 58 labels leave MARFU_MUSNAD; four units have no chain any more.
+
+## Canonical stack of decision 136: the four Item-6 parsers (ruling 151, review 152)
+
+Seven files changed; the ones they replaced are in `data/artifacts/canonical_pre151/`. The Six Books and the Musnad keep their scores, byte for byte, so the benchmarks above that read them stand. Counts, samples and losses: decision 136.
+
+- Scored Item-6 units: 13,643 (was 13,537). Muwatta 1,400, Darimi 3,191, Ibn Khuzayma 2,518, Ibn Hibban 6,534. 69 scores are lost, 175 gained.
+- A2 labels (`a2_labels_v10.jsonl`, 73,605 chained units): MARFU_MUSNAD 51,974, MARFU_HUKMAN 715, MARFU_MURSAL 420, MAWQUF 1,583, MAQTU 1,081, UNRESOLVED 17,832.
+- Clusters `stem17`: 6,793 (was 6,269); 5,794 fused; 5 negative gains (was 5).
+- Item D v12: 63,195 rows, `gate_bad` 0. Item G v12: 7,569 rows, 0 inverted, 0 zero-width; median width 0.108, p90 0.172. Tirmidhi AUC 0.709 fused, 0.710 median.
+- Item-6 dev golden 95/100 (was 99): three men of the story the golden keeps, one golden labelled on a cut chain, one that differed before.
+- Known faults: 96 units hold a chain that joins two routes (was 92); about 45 chains still end before a remark; Companions who speak only after a scene are left out (of 50 dropped men read blind, 36 were rightly dropped); 55 Muwatta labels leave MAWQUF.
