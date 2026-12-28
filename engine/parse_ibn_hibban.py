@@ -19,9 +19,13 @@ Round 13: KIN_BLOCK_NAMED=False as installed; additive an_subject side field (th
 Round 13b proposal: TERMINAL_GUARD (default False = round-13 output byte-for-byte);
 set True to drop non-name chain terminals (see item6_round13b_report.md).
 
+Decision 136: chains read on through «أنه سمع X», «سمع X يحدث عن Y», «حدثه أنه سمع», «. عن X», [ …، عن]; the man of «أن X …» ends
+a chain only when he speaks, reports, is asked or (in a report without the Prophet) rules or has a habit (is_source).
+
 Contract: parse(text) -> list[dict] with keys book, seq, num, section, body, chains,
 balagha, an_subject (+ optional notes).  stdlib only, deterministic, no network.  Name strings
 are harakat-stripped, as in golden_item6_dev.jsonl.
+The part between «# --- segmentation» and «# Book-specific layer» is the same text in the four Item-6 parsers.
 """
 import re
 
@@ -158,9 +162,13 @@ def clean_head(raw):
     s = re.sub(r'⦗[^⦘]*⦘', ' ', s)                       # inline page markers
     s = re.sub(r'\(¬?[٠-٩0-9]+\)', ' ', s)     # (¬١) footnote refs
     s = re.sub(r'\[[٠-٩0-9 :]+\]', ' ', s)    # [٦٤:٣]
+    s = re.sub('(?<![' + AR + '])و[٠-٩0-9]+(?=[' + AR + '])', 'و', s)   # «و٢يزيد» (decision 136)
+    s = re.sub('(?<=[' + AR + '])[٠-٩0-9]+(?=[' + AR + '])', ' ', s)   # ابن١جابر
     s = re.sub('(?<=[' + AR + '])[٠-٩0-9]+', '', s)   # يعفور١
+    s = re.sub(r'(?<=[\s،\]])[٠-٩0-9]+(?=[\s،.:؛])', ' ', s).replace('*', ' ').replace('?', ' ')   # a footnote number of its own, «*»
+    s = re.sub('(?<![' + AR + '])و +(?=(?:عن|حدثنا|حدثني|أخبرنا|أخبرني)(?![' + AR + ']))', 'و', s)   # «و عن»
     s = HONORIFIC_RE.sub(' ', s)
-    s = re.sub(r'رضى الله تعالى عنه|رضي الله عنه', ' ', s)
+    s = re.sub(r'رض[يى] الله (?:تعالى )?عن(?:هما|هم|ها|ه)(?![' + AR + r'])', ' ', s)
     # dash asides: "- وهذا حديث المخزومي -", "- يعني -"
     s = re.sub(r'[-–—][ \t]*((?:[' + AR + r']+[ \t:]+){0,11}[' + AR + r']+)[ \t:]*[-–—]', ' ', s)
     s = s.replace('…', ' . ')
@@ -179,7 +187,7 @@ def clean_head(raw):
                + r']))[' + AR + r']+){1,2}', ' ', s)
     s = re.sub(r'[،,]?\s*وأنا أسمع', ' ', s)
     s = re.sub(r'"\s*[\u0660-\u06690-9]+\s*"', ' ', s)          # " ١ " footnote marks
-    s = re.sub(r'\[\s*([' + AR + r' ]+?)\s*\]', r' \1 ', s)       # [ خالد ] editorial supply
+    s = re.sub(r'\[\s*([' + AR + r' ،,]+?)\s*\]', r' \1 ', s)       # [ خالد ], [حدثنا سفيان، عن] editorial supply
     s = re.sub(r'\s(?:بخبر غريب الإسناد|بخبر غريب|ما لا أحصي من مرة|في آخرين|في عقبه'
                r'|رضي الله تعالى عنه)(?=[\s،,])', ' ', s)
     s = re.sub(r'\s*:\s*(هو|يعني)\s+', r' \1 ', s)
@@ -255,7 +263,8 @@ STOPWORDS = {'قال', 'قالت', 'قالا', 'قالوا', 'يقول', 'تقو
              'اخبراهم', 'حدثاهم', 'اخبرتاه', 'حدثتاه'}
 STOPWORDS = {akey(w) for w in STOPWORDS} - {'علي'}
 STOPWORDS |= {'اخبرته', 'حدثته', 'اخبرتها', 'حدثتها', 'اخبرتهم', 'حدثتهم', 'اخبراه', 'حدثاه',
-              'اخبروه', 'حدثوه', 'يحدثونه', 'يحدثانه', 'يخبره', 'يخبرانه', 'يخبرونه', 'يحدثه'}
+              'اخبروه', 'حدثوه', 'يحدثونه', 'يحدثانه', 'يخبره', 'يخبرانه', 'يخبرونه', 'يحدثه',
+              'حدثهما', 'اخبرهما', 'تحدث', 'تخبر', 'انباه', 'انباته', 'انباهم', 'سئلت', 'استفتيت', 'زعمت'}
 JOIN_WORDS = {'يعني', 'هو', 'وهو'}
 DUAL_TELL = {'اخبراه', 'حدثاه', 'اخبروه', 'حدثوه', 'يحدثونه', 'يحدثانه', 'يخبره', 'يخبرانه',
              'يخبرونه', 'يحدثه', 'حدثاني', 'اخبراني', 'حدثانا', 'اخبرانا'}
@@ -278,7 +287,7 @@ WAW_NAMES = {'وكيع', 'وهب', 'وهيب', 'وائل', 'واصل', 'ورقا
              'وابصة', 'وحشي', 'وردان', 'وداعة', 'واقد', 'واثلة', 'ورد', 'وهبان', 'وثاب',
              'وقاص', 'ولاد', 'وازع', 'وشاح', 'والان', 'واسع', 'واضح', 'وعلة', 'وهرام',
              'وديعة', 'وصيف', 'وزير', 'وليد', 'واحد', 'والد', 'ولد', 'ولده', 'والدة',
-             'وارة', 'واهب', 'وثيمة', 'وقدان', 'والبة', 'ورقة', 'وحيد', 'واسمه'}
+             'وارة', 'وافد', 'واهب', 'وثيمة', 'وقدان', 'والبة', 'ورقة', 'وحيد', 'واسمه'}
 PLACE_FIRST = {'بحران', 'ببست', 'بدمشق', 'بتستر', 'بعسكر', 'بواسط', 'بحمص', 'ببغداد',
                'ببيت', 'بصيدا', 'بفم', 'بعسقلان', 'ببيروت', 'بمصر', 'باذنة', 'بنسا',
                'بمرو', 'بعكبرا', 'بعكبراء', 'بمكة', 'ببلد', 'بحلب', 'بطرسوس', 'بجرجان',
@@ -408,7 +417,15 @@ SKIP_PUNCT = {'،', ',', ':', '؛', ';'}
 AUTHOR_KUNYA = {'ابو بكر', 'ابو محمد', 'ابو حاتم'}
 NONFRAME_TELL = {'حدثه', 'اخبره', 'حدثهم', 'اخبرهم', 'حدثها', 'اخبرها', 'اخبرته', 'حدثته',
                  'اخبرتها', 'حدثتها', 'اخبرتهم', 'حدثتهم', 'اخبراه', 'حدثاه', 'اخبروه', 'حدثوه',
-                 'اخبراهم', 'حدثاهم', 'اخبرتاه', 'حدثتاه'}
+                 'اخبراهم', 'حدثاهم', 'اخبرتاه', 'حدثتاه', 'حدثهما', 'اخبرهما',
+                 'انباه', 'انباته', 'انباهم', 'علمه', 'علمها', 'علمهم'}
+# decision 136: «أنه سمع X», «أنها أخبرته أن X …», «يحدث عن X» lead on to the next man
+ANNA_PRON = {'انه', 'انها', 'انهما', 'انهم'}
+HEARD = {'سمع', 'سمعت', 'سمعا', 'سمعوا'}
+REPORTS = {'يحدث', 'تحدث', 'يخبر', 'تخبر', 'يحدثونه', 'يحدثانه', 'يخبرونه', 'يخبرانه'}
+AFTER_STOP = {'عن', 'حدثنا', 'حدثني', 'اخبرنا', 'اخبرني'}
+HE_HEARD = {'عمرو', 'الزهري'}          # «سفيان، قال: سمع عمرو جابرا» (as in fusion_v49e20)
+FATHER_FRAMES = {'حدثني', 'حدثنا', 'اخبرني', 'اخبرنا', 'ثنا', 'نا', 'انا'}
 NON_PERSON = {'النساء', 'الناس', 'قوم', 'ناس', 'القوم', 'اهل', 'الرجال'}
 # not a named person (round 11, rule a): anonymous / collective subjects of an أنّ-clause
 ANON = NON_PERSON | {'رجل', 'رجلا', 'رجلين', 'رجلان', 'رجال', 'امراة', 'نساء', 'اعرابي', 'غلام',
@@ -466,6 +483,9 @@ def read_mubham(tokens, i, cfg):
     return (words, j) if len(words) > 1 else None
 
 
+STOPWORDS |= {'علمه', 'علمها', 'علمهم', 'يسال', 'تسال'}      # decision 136: verbs, never part of a name
+
+
 def read_name(tokens, i, cfg):
     """Read the words of one name from tokens[i:]. Returns (words, j)."""
     if TERMINAL_GUARD:
@@ -475,9 +495,21 @@ def read_name(tokens, i, cfg):
     words = []
     j = i
     n = len(tokens)
+    while j < n and tokens[j] in ('،', ','):       # «عَنْ ,أَيُّوبَ» (decision 136)
+        j += 1
     while j < n:
         t = tokens[j]
         k = akey(t)
+        if t in ('،', ',') and words and tok(tokens, j + 1) == 'بن':   # «جبلة, بن سحيم»
+            j += 1
+            continue
+        if k == 'جميع' and not words and tok(tokens, j + 1) == 'بن':   # «جميع بن عمير»
+            words.append(t)
+            j += 1
+            continue
+        if len(words) == 1 and is_conj_token(t) and akey(words[0]) in KIN_WORDS and (
+                akey(words[0]) not in CONNECTORS or (akey(words[0]) == 'ابي' and akey(tok(tokens, i - 1)) in FATHER_FRAMES)):
+            break                      # «حدثنا أبي وبندار», «حدثني عمي وشعيب»: two men
         if t in ('-', '–', '—', '¶'):
             j += 1
             continue
@@ -527,6 +559,7 @@ def is_place(t):
 
 def skip_p(tokens, j):
     while j < len(tokens) and (tokens[j] in SKIP_PUNCT or tokens[j] in ('-', '–', '—')
+                               or (tokens[j] == '.' and akey(tok(tokens, j + 1)) in AFTER_STOP)      # «ثابت . عن أنس»
                                or akey(tokens[j]) in SKIP_WORDS or is_place(tokens[j])):
         j += 1
     return j
@@ -605,7 +638,7 @@ def trim_terminal(name):
     for p in range(1, len(w)):
         t, prev = w[p], w[p - 1]
         if akey(prev) in CONNECTORS or akey(t) in CONNECTORS or t.startswith('ال') \
-                or (p == 2 and akey(w[0]) in ('ابو', 'ام') and not looks_verbal(t)):
+                or (p == 2 and akey(w[0]) in ('ابو', 'ام') and not looks_verbal(t) and akey(t) not in NARRATIVE_VERBS):
             out.append(t)
             continue
         break
@@ -855,6 +888,115 @@ def rule_a_tests(tokens, w, j5, cfg, limit=60):
             'vocative': vocative, 'reattr': reattr}
 
 
+# decision 136 (ruling 151): the man of «أن X …» is a narrator when he speaks, reports or is asked; in a report that does not
+# name the Prophet also when the clause states his habit or ruling. Any other verb makes him a man of the story.
+SAID_PRED = {'قال', 'قالت', 'قالا', 'قالوا', 'يقول', 'تقول', 'يقولان', 'يقولون', 'فقال', 'فقالت', 'سئل', 'سئلت', 'استفتي', 'استفتيت',
+             'اخبر', 'اخبرت', 'حدث', 'حدثت', 'ذكر', 'ذكرت', 'انبا', 'يحدث', 'تحدث', 'يخبر', 'تخبر', 'زعم', 'زعمت', 'يزعم', 'يذكر',
+             'تذكر', 'يرفع', 'يرفعه', 'رفعه', 'يروي', 'يفتي', 'تفتي', 'اخبرتني', 'حدثتني', 'اخبرني', 'حدثني'}
+ASIDE = {'وكان', 'وكانت', 'وهو', 'وهي', 'وهم'}          # «أم قيس، وكانت من المهاجرات، قالت»
+WITNESS = {'سمعت', 'رايت', 'شهدت', 'اخبرنا', 'اخبرني', 'حدثنا', 'حدثني'}
+THEN_SAID = {'قال', 'قالت', 'فقال', 'فقالت'}
+KANA = {'كان', 'كانت', 'كانا', 'كانوا'}
+RULED = {'قضي', 'قضت', 'كتب', 'كتبت', 'امر', 'امرت', 'نهي', 'نهت', 'افتي', 'افتت', 'خطب', 'اراهم', 'اراها', 'اوصي', 'وصي', 'اجاز', 'رخص',
+         'احل', 'حرم', 'كره', 'كرهت', 'حكم', 'فرض', 'سن', 'ورث', 'جعل', 'جلد', 'رجم', 'قطع', 'قسم', 'راي', 'رات', 'رايا', 'اختلفا',
+         'اختلفوا'}
+STATIVE = {'تحت', 'يهوديا', 'يهودية', 'يتيما', 'يتيمة', 'يومئذ', 'تاجرا'}
+HONOR_WORDS = {'رضي', 'رضوان', 'الله', 'تعالي', 'عنه', 'عنها', 'عنهما', 'عنهم', 'ﷺ', 'رحمه', 'عليه', 'السلام'}
+HIS_KIN_RE = re.compile('(?:زوج|ازواج|امراة|نساء|مولي|مولاة|صاحب|اصحاب|خادم|بنت|ابنة|عم|عمة) (?:النبي|رسول الله|نبي الله)(?: *ﷺ)?')
+PROPHET_REF_RE = re.compile('رسول الله|النبي|نبي الله|ﷺ')
+REMARK_LINE_RE = re.compile('^(?:وحدثني (?:عن )?(?:مالك|يحيي)|(?:و?قال|و?سئل|و?قيل) (?:ل?مالك|يحيي|ابو محمد|ابو حاتم|ابو بكر))(?![' + AR + '])')
+
+
+REMARK_RE = re.compile('(?<![' + AR + '])(?:و?قال (?:مالك|يحيي) *[،:]|و?سئل مالك)')     # in the Muwatta also inside the line
+
+
+def names_prophet(body):
+    """Does the report itself name the Prophet?  «زوج النبي ﷺ» and the like, and the collector's remarks after it, do not count."""
+    part = []
+    for p, ln in enumerate(body.split('\n')):
+        a = akey(strip_h(ln)).strip()
+        if p and REMARK_LINE_RE.match(a):
+            break
+        m = REMARK_RE.search(a, 60)
+        part.append(a[:m.start()] if m else a)
+        if m:
+            break
+    return PROPHET_REF_RE.search(HIS_KIN_RE.sub(' ', ' '.join(part))) is not None
+
+
+def past_aside(tokens, j, cfg):
+    """Where «أخبره» stands after an aside («وكان من أصحاب رسول الله ﷺ», «الذي يقال له سيف الله»); j itself when it does not come."""
+    for jq in range(j + 1, min(len(tokens), j + 12)):
+        if akey(tokens[jq]) in NONFRAME_TELL:
+            return jq
+        if tokens[jq] in ('«', ':') or frame_of(tokens[jq], cfg):
+            break
+    return j
+
+
+def asks_prophet(tokens, j):
+    """«أنها سمعت امرأة تسأل النبي ﷺ»: she is heard, but as part of the story"""
+    return akey(tok(tokens, j)) in ('يسال', 'تسال', 'سال', 'سالت') and is_prophet(tokens, j + 1)
+
+
+def is_source(tokens, j, cfg, prophetic, w):
+    """w are the words read as X, tokens[j:] what the clause «أن X …» says of him: is he its source (see above)?"""
+    while akey(tok(tokens, j)) in HONOR_WORDS or (j < len(tokens) and not is_word(tokens[j])):
+        j += 1
+    nm = finish_name(w, 'acc').split()
+    ran_on = nm[len(trim_terminal(' '.join(nm)).split()):]      # «أن معاوية خطب بالمدينة»: the verb was read into the name
+    said = [akey(x) for x in ran_on + tokens[j:j + 32] if is_word(x)] + ['', '']      # without quotation marks
+    while said[0] in HONOR_WORDS:
+        said = said[1:]
+    k, k1 = said[:2]
+    if k == 'او':                          # «أن أبا أيوب، أو زيد بن ثابت، فذكر الحديث»
+        w2, j2 = read_name(tokens, skip_p(tokens, j + 1), cfg)
+        return bool(w2) and is_source(tokens, j2, cfg, prophetic, w2)
+    if k in ('فذكر', 'فذكرت') and k1 in ('الحديث', 'نحوه', 'مثله', 'بمثله', 'هذا'):
+        return True
+    if k in ASIDE | {'اخت', 'اخو', 'اخي', 'اخا'}:      # «أم قيس، أخت عكاشة وكانت من المهاجرات اللاتي بايعن النبي ﷺ، أخبرتني»
+        told = next((p for p, x in enumerate(said) if x in ('اخبرتني', 'حدثتني', 'اخبرني', 'حدثني') or x in NONFRAME_TELL), None)
+        if told is not None and not any(x in KANA | THEN_SAID for x in said[1:told]):
+            return True
+        if k not in ASIDE and any(x in ASIDE for x in said[1:6]):
+            said = said[next(p for p, x in enumerate(said) if x in ASIDE):]
+        p = next((p for p, x in enumerate(said[:14]) if p and x in SAID_PRED | NONFRAME_TELL and x not in THEN_SAID - {'قال', 'قالت'}), None)
+        return p is not None and said[p + 1] not in ('لرسول', 'للنبي', 'لنبي') and not any(x in KANA | ASIDE for x in said[1:p])
+    if k in ('استفتي', 'استفتيت'):         # «استُفتي في كذا», not «استفتى رسول الله»
+        return k1 in ('عن', 'في', 'وهو', 'وهي')
+    if k in ('حين', 'لما'):                # «أن أبا موسى حين حضره الموت قال: …»
+        q = next((q for q in range(j, min(j + 12, len(tokens))) if akey(tokens[q]) in ('قال', 'قالت')), None)
+        if q is not None and not is_word(tok(tokens, q + 1)):
+            return True
+    if k == 'خطب' and k1 not in ('امراة', 'بنت', 'ابنة', 'الي', 'علي', 'ام') and any(x in THEN_SAID for x in said[1:14]):
+        return True                    # «أن عمر خطب الناس فقال»
+    if k in SAID_PRED:
+        return k1 not in ('لرسول', 'للنبي', 'لنبي')
+    if k in HEARD and not ran_on:
+        if is_prophet(tokens, j + 1):
+            return True
+        w, j2 = read_name(tokens, j + 1, cfg)
+        return bool(w) and is_named(w) and akey(tok(tokens, skip_p(tokens, j2))) in SAID_PRED
+    words = [(q, akey(x)) for q, x in enumerate(tokens[j:j + 90], j) if is_word(x)]
+    spoke = [p for p, (q, x) in enumerate(words) if x in THEN_SAID]
+    for p in spoke if k != 'كتب' else ():
+        nxt = tok(tokens, words[p][0] + 1)
+        if (akey(nxt) == akey(nm[0]) if nm else False) or (p == spoke[0] and (
+                not is_word(nxt) or akey(nxt) in ('اني', 'سمعت', 'رايت', 'هكذا'))
+                and not any(x in ('عليه', 'اليه', 'له') for q, x in words[:p])):
+            if any(x in WITNESS and is_prophet(tokens, q + 1) for q, x in words[p + 1:p + 25]):
+                return True            # «أن عثمان دعا بوضوء … ثم قال: رأيت رسول الله ﷺ»: the story ends in his own report
+    if k in KANA:
+        if k1 in SAID_PRED:
+            return True
+        if k1 == 'اذا' and any(x in SAID_PRED for x in said[2:14]):
+            return True
+        return not prophetic and (k1 in ('لا', 'اذا', 'ربما') or (k1[:1] in ('ي', 'ت') and len(k1) > 2 and k1 not in STATIVE))
+    if k == 'جعل' and k1[:1] in ('ي', 'ت'):      # «جعل يسأل عن أشياء»: he began to
+        return False
+    return not prophetic and k in RULED
+
+
 def rule_a_blocked(tokens, w, j5, cfg, limit=60):
     """Round 12 blocks on rule (a): kin subject, vocative to the Prophet, onward
     re-attribution (see rule_a_tests)."""
@@ -866,7 +1008,7 @@ def an_kind(r):
     """Round 13: role of an أنّ subject for the an_subject side field."""
     if r['reattr']:
         return 'reattributed'
-    if r['vocative']:
+    if r['vocative'] or r.get('hero'):
         return 'participant'
     if r['kin']:
         return 'kin_named' if r['kin_named'] else 'kin_anon'
@@ -877,7 +1019,7 @@ def an_kind(r):
 ANON_EXT = {akey(x) for x in (
     'مكاتب', 'مخنث', 'نصراني', 'نصرانية', 'مسكين', 'مسكينة', 'سائبة', 'سارق', 'سارقة', 'سائل',
     'عامل', 'ناقة', 'بعير', 'فأرة', 'رقيق', 'وليدة', 'امرأتين', 'نسوة', 'أخوين', 'الملأ', 'ملك',
-    'صاحب', 'زوج', 'أخت', 'أزواج', 'تلبية', 'الشمس', 'القمر', 'الفتيا', 'مددي', 'رومي',
+    'صاحب', 'زوج', 'أخت', 'أزواج', 'تلبية', 'الشمس', 'القمر', 'الفتيا', 'شاة', 'ذئب', 'دابة', 'كلب', 'فرس', 'الطاعون', 'مددي', 'رومي',
     'أعرابية', 'المسلمين', 'الأنصار', 'المهاجرين', 'قريش', 'العرب', 'اليهود', 'النصارى')}
 # relational subjects treated like kin terms in rule (a)
 REL_WORDS = {akey(x) for x in (
@@ -935,6 +1077,7 @@ def encounter(tokens, j, cfg):
 PROPHET_KUNYA = {'ابو القاسم', 'خليلي ابو القاسم', 'خليلي', 'حبيبي', 'الصادق المصدوق'}
 SCAN_BAD_PREV = {'ما', 'حين', 'لولا', 'اما', 'بني', 'تعال', 'لا', 'لم', 'لن', 'اذا', 'كما', 'مما',
                  'حتي', 'لما', 'كيف', 'هل', 'متي', 'ان', 'فلما', 'وما', 'فما', 'الا', 'لو', 'ولو'}
+HEARD_THINGS = {'الاقامة', 'الموذن', 'المؤذن', 'النداء', 'الاذان', 'صوت', 'بخسف', 'ابنا', 'ذلك', 'هذا'}
 SCAN_NOT_NAMES = {'منك', 'منه', 'منها', 'منهم', 'فيمن', 'النداء', 'الاذان', 'الاقامة', 'اعجب', 'قريب',
                   'هل', 'من', 'ما', 'انت', 'انا', 'هو', 'هي', 'نحن', 'انتم', 'صوت', 'كلام', 'قول', 'بكذا',
                   'به', 'بها', 'بمثله', 'بنحوه', 'بشيء', 'فلان', 'فلانا', 'خليلي', 'حبيبي', 'صاحبكم'}
@@ -1015,8 +1158,10 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
     """Return (chains, notes).  If info (a dict) is given, info['an_subject'] receives the
     round-13 side field for the أنّ subject at the end of the final route (or None)."""
     notes = []
+    prophetic = True
     if info is not None:
         info['an_subject'] = None
+        prophetic = info.get('prophetic', True)
     if start is None:
         start, implicit = find_open(tokens, cfg)
         if start is None:
@@ -1048,10 +1193,13 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
     used_rule_a = False
     speech_stop = False
     an_ev = None          # (route index, depth, words, tests, appended)
+    resume = False        # decision 136: tokens[i:] follows a man already in the chain
     while True:
         while i < n:
             t = tokens[i]
-            if first and implicit:
+            if resume:
+                ctx = 'tell'
+            elif first and implicit:
                 ctx = 'tell'
             else:
                 if t == 'ح':
@@ -1075,45 +1223,47 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                 ctx = frame_ctx(t)
                 prev_key = akey(t)
                 i += 1
-            first = False
-            cont = False
-            level, i = read_level(tokens, i, cfg, ctx)
-            if not level:
-                j = i
-                lac = False
-                while j < n and (tokens[j] in SKIP_PUNCT or tokens[j] in ('.', '-')
-                                 or akey(tokens[j]) in DUAL_SAID):
-                    if tokens[j] == '.':
-                        lac = True
-                    j += 1
-                if lac:
-                    notes.append('lacuna in the opening of the isnad; chain starts at the first recoverable name')
-                    i = j
-                    continue
-                # frame followed by "أن Y حدثه/أخبرهم": Y is the transmitter
-                if akey(tok(tokens, j)) == 'ان' and not is_prophet(tokens, j + 1):
-                    w, j4 = read_name(tokens, j + 1, cfg)
-                    j5 = skip_p(tokens, j4)
-                    if w and akey(tok(tokens, j5)) in NONFRAME_TELL:
-                        level = [finish_name(w, 'acc')]
-                        i = j4
+            if not resume:
+                first = False
+                cont = False
+                level, i = read_level(tokens, i, cfg, ctx)
                 if not level:
-                    ja = attribution(tokens, skip_p(tokens, j), cfg, cur, need_match=False,
-                                     allow_empty=True)
-                    if ja is not None:
-                        i = ja
-                        cont = True
+                    j = i
+                    lac = False
+                    while j < n and (tokens[j] in SKIP_PUNCT or tokens[j] in ('.', '-')
+                                     or akey(tokens[j]) in DUAL_SAID):
+                        if tokens[j] == '.':
+                            lac = True
+                        j += 1
+                    if lac:
+                        notes.append('lacuna in the opening of the isnad; chain starts at the first recoverable name')
+                        i = j
                         continue
-                    i = j
-                    continue
-            if any(is_prophet(nm.split(), 0) for nm in level) or (
-                    tok(tokens, i) == 'ﷺ' and any(akey(nm) in PROPHET_KUNYA for nm in level)):
-                break
-            cur.append(level)
-            last_end = i
-            speech_stop = False
-            if level[0] in cfg.root_names:
-                cont = True
+                    # frame followed by "أن Y حدثه/أخبرهم": Y is the transmitter
+                    if akey(tok(tokens, j)) == 'ان' and not is_prophet(tokens, j + 1):
+                        w, j4 = read_name(tokens, j + 1, cfg)
+                        j5 = skip_p(tokens, j4)
+                        if w and akey(tok(tokens, j5)) in NONFRAME_TELL:
+                            level = [finish_name(w, 'acc')]
+                            i = j4
+                    if not level:
+                        ja = attribution(tokens, skip_p(tokens, j), cfg, cur, need_match=False,
+                                         allow_empty=True)
+                        if ja is not None:
+                            i = ja
+                            cont = True
+                            continue
+                        i = j
+                        continue
+                if any(is_prophet(nm.split(), 0) for nm in level) or (
+                        tok(tokens, i) == 'ﷺ' and any(akey(nm) in PROPHET_KUNYA for nm in level)):
+                    break
+                cur.append(level)
+                last_end = i
+                speech_stop = False
+                if level[0] in cfg.root_names:
+                    cont = True
+            resume = False
             # ---------------- what follows the name
             j = skip_p(tokens, i)
             t = tok(tokens, j)
@@ -1128,20 +1278,29 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                     i = j2
                     continue
                 break
-            if k == 'انه' and akey(tok(tokens, j + 1)) == 'قال':      # "أنه قال: سمعت X"
-                j2 = skip_p(tokens, j + 2)
+            ja1 = skip_p(tokens, j + 1)
+            ka1 = akey(tok(tokens, ja1)) if k in ANNA_PRON else ''
+            if ka1 in ('قال', 'قالت', 'قالا', 'قالوا'):      # "أنه قال: سمعت X"
+                j2 = skip_p(tokens, ja1 + 1)
                 if frame_of(tok(tokens, j2), cfg) == 'F' and akey(tok(tokens, j2)) != 'عن':
                     i = j2
                     cont = True
                     continue
-            if k == 'انه' and akey(tok(tokens, j + 1)) in NONFRAME_TELL:
-                j2 = skip_p(tokens, j + 2)
+            if ka1 == 'كان' and akey(tok(tokens, ja1 + 1)) in REPORTS:       # "أنه كان يحدث عن X"
+                ja1 += 1
+                ka1 = akey(tok(tokens, ja1))
+            if ka1 in NONFRAME_TELL or ka1 in REPORTS:
+                j2 = skip_p(tokens, ja1 + 1)
+                if akey(tok(tokens, j2)) in ('قال', 'قالت') and frame_of(tok(tokens, skip_p(tokens, j2 + 1)), cfg):
+                    j2 = skip_p(tokens, j2 + 1)
                 if frame_of(tok(tokens, j2), cfg):
                     i = j2
                     cont = True
                     continue
-                if akey(tok(tokens, j2)) == 'ان':
-                    j, t, k = j2, tok(tokens, j2), 'ان'
+                if akey(tok(tokens, j2)) == 'ان' or akey(tok(tokens, j2)) in ANNA_PRON:
+                    i = j2
+                    resume = True
+                    continue
             if k in ('انه', 'انها') and akey(tok(tokens, j + 1)) in ('قال', 'قالت') and \
                     akey(tok(tokens, skip_p(tokens, j + 2))) in {'سالت', 'سالنا', 'قلت', 'قلنا'} | ENC_ALA | ENC_DIRECT:
                 j = j + 1
@@ -1160,6 +1319,10 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                     i = j
                     tell_frame = True
                     cont = True
+                    continue
+                if akey(tok(tokens, j2)) in ANNA_PRON | {'ان', 'سمع'}:    # "X، حدثه أنه سمع Y"
+                    i = j2
+                    resume = True
                     continue
             if t == 'ح' or frame_of(t, cfg):
                 i = j
@@ -1217,27 +1380,38 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                 if is_prophet(tokens, j + 1):
                     break
                 w, j4 = read_name(tokens, j + 1, cfg)
-                if not w:
+                if not w or akey(w[0]) in SCAN_NOT_NAMES or akey(w[0]) in HEARD_THINGS or asks_prophet(tokens, j4):
                     break
                 cur.append([finish_name(w, 'acc')])
-                last_end = j4
-                j5 = skip_p(tokens, j4)
-                if akey(tok(tokens, j5)) in ('يقول', 'قال', 'يحدث'):
-                    j6 = skip_p(tokens, j5 + 1)
-                    if frame_of(tok(tokens, j6), cfg) and akey(tok(tokens, j6)) != 'عن':
-                        i = j6
-                        cont = True
-                        continue
-                break
-            if k in ('قال', 'قالت', 'يقول', 'تقول', 'يحدث', 'يخبر'):
+                last_end = i = j4
+                resume = True
+                continue
+            if k in ('قال', 'قالت', 'يقول', 'تقول') or k in REPORTS:
                 speech_stop = True
                 j2 = skip_p(tokens, j + 1)
                 t2 = tok(tokens, j2)
                 k2 = akey(t2)
-                if frame_of(t2, cfg) and (k2 not in ('عن', 'وعن') or k in ('يحدث', 'يخبر')):
+                if frame_of(t2, cfg) and (k2 not in ('عن', 'وعن') or k in REPORTS):
                     i = j2
                     cont = True
                     continue
+                if k in REPORTS and (k2 == 'ان' or k2 in ANNA_PRON) or (
+                        k2 in ANNA_PRON and akey(tok(tokens, skip_p(tokens, j2 + 1))) in HEARD):          # "سمع X يحدث أنه سمع Y"
+                    i = j2
+                    resume = True
+                    continue
+                if k == 'قال' and k2 == 'سمع' and akey(tok(tokens, j2 + 1)) in HE_HEARD:   # "قال: سمع عمرو جابرا"
+                    j3 = j2 + 2
+                    if tok(tokens, j3) == 'بن':
+                        j3 += 2
+                    w, j4 = read_name(tokens, j3, cfg)
+                    if w and w[0] != 'ابن' and is_named(w) and not is_prophet(tokens, j3):
+                        cur.append([' '.join(tokens[j2 + 1:j3])])
+                        cur.append([finish_name(w, 'acc')])
+                        last_end = i = j4
+                        resume = True
+                        continue
+                    break
                 if t2 == 'ح':
                     i = j2
                     continue
@@ -1252,6 +1426,10 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                     j3 = skip_p(tokens, j2 + 1)
                     if is_prophet(tokens, j3):
                         break
+                    if frame_of(tok(tokens, j3), cfg) == 'F' and akey(tok(tokens, j3)) != 'عن':    # "قال: قال: حدثنا"
+                        i = j3
+                        cont = True
+                        continue
                     w, j4 = read_name(tokens, j3, cfg)
                     j5 = skip_p(tokens, j4)
                     if w and (frame_of(tok(tokens, j5), cfg) or tok(tokens, j5) == 'ح') \
@@ -1301,25 +1479,20 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
             if k in ('انه', 'انها') and akey(tok(tokens, j + 1)) in ('قال', 'قالت', 'كان', 'كانت', 'يقول',
                                                                  'تقول', 'سمع'):
                 speech_stop = True
-            if k == 'انه' and akey(tok(tokens, j + 1)) == 'سمع':
-                j3 = j + 2
+            if ka1 in HEARD:
+                speech_stop = True
+                j3 = ja1 + 1
+                if tok(tokens, j3) == 'من' and akey(tok(tokens, j3 + 1)) in ('ابن', 'ابي') or tok(tokens, j3 + 2) in ('بن', 'ابن'):
+                    j3 += tok(tokens, j3) == 'من'              # "أنه سمع من سعيد بن المسيب"
                 if is_prophet(tokens, j3):
                     break
                 w, j4 = read_name(tokens, j3, cfg)
-                if not w:
+                if not w or akey(w[0]) in SCAN_NOT_NAMES or akey(w[0]) in HEARD_THINGS or asks_prophet(tokens, j4):
                     break
                 cur.append([finish_name(w, 'acc')])
-                last_end = j4
-                j5 = skip_p(tokens, j4)
-                if akey(tok(tokens, j5)) in ('يقول', 'قال', 'يحدث'):
-                    j6 = skip_p(tokens, j5 + 1)
-                    if frame_of(tok(tokens, j6), cfg) and akey(tok(tokens, j6)) != 'عن':
-                        i = j6
-                        cont = True
-                        continue
-                    if akey(tok(tokens, j6)) in ('قال', 'قالت'):
-                        speech_stop = False      # X quotes a third party
-                break
+                last_end = i = j4
+                resume = True
+                continue
             if k == 'ان':
                 # "أن Y، حدثه/أخبره" -> Y transmits; "أن Y <verb>" -> matn (Y excluded)
                 nxt = None
@@ -1359,13 +1532,10 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                     if not plural_pred:
                         strong = [False] * len(strong)
                     j5 = skip_p(tokens, j4)
-                    if akey(tok(tokens, j5)) in ('وكان', 'وكانت', 'وهو', 'وهي'):
-                        for jq in range(j5 + 1, min(len(tokens), j5 + 12)):
-                            if akey(tokens[jq]) in NONFRAME_TELL:
-                                j5 = jq        # aside ("وكان من أصحاب رسول الله ﷺ") before أخبره
-                                break
-                            if tokens[jq] in ('«', ':') or frame_of(tokens[jq], cfg):
-                                break
+                    if akey(tok(tokens, j5)) in ('وكان', 'وكانت', 'وهو', 'وهي', 'الذي', 'التي', 'او'):
+                        j5 = past_aside(tokens, j5, cfg)
+                    if tok(tokens, j5) in ('"', '«') and akey(tok(tokens, j5 + 1)) in NONFRAME_TELL:
+                        j5 += 1                           # «أن أنس بن مالك، "حدثهم»
                     if akey(tok(tokens, j5)) not in NONFRAME_TELL:
                         # rule (a): "عن X أن Y قال/كان يقول/فعل …" -> Y is the terminal link
                         ra = None
@@ -1373,12 +1543,13 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                                                          or nonperson_head([tok(tokens, jj + 1)]))
                         if is_named(w) and not frame_of(tok(tokens, j5), cfg) and not anon_intro:
                             ra = rule_a_tests(tokens, w, j5, cfg)
-                            if ra['kin_block'] or ra['vocative'] or ra['reattr']:
+                            ra['hero'] = not is_source(tokens, j5, cfg, prophetic, w)
+                            if ra['kin_block'] or ra['vocative'] or ra['reattr'] or ra['hero']:
                                 bn = ylevel[0]
                                 if TERMINAL_GUARD and ra['kin'] and not ra['kin_named']:
                                     bn = w[0] if akey(w[0]) in REL_WORDS else finish_name(w[:1], 'acc')
                                 an_ev = (len(routes), len(cur), bn, ra, False)
-                        if ra is not None and not (ra['kin_block'] or ra['vocative'] or ra['reattr']):
+                        if ra is not None and not (ra['kin_block'] or ra['vocative'] or ra['reattr'] or ra['hero']):
                             keep = [ylevel[0]]
                             for nm, ok in zip(ylevel[1:], strong):
                                 if not ok or not is_named(nm.split()):
@@ -1393,6 +1564,13 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                                 j6 = skip_p(tokens, j5 + 1)
                                 if frame_of(tok(tokens, j6), cfg) == 'F' and akey(tok(tokens, j6)) != 'عن':
                                     nxt = j6
+                            elif akey(tok(tokens, j5)) == 'سمع' and not is_prophet(tokens, j5 + 1):
+                                nxt = j5                       # "أن عطاء سمع أبا هريرة يقول"
+                                resume = True
+                            elif akey(tok(tokens, j5)) in ('زعم', 'زعمت', 'ذكر', 'ذكرت', 'حدث', 'اخبر') and \
+                                    akey(tok(tokens, skip_p(tokens, j5 + 1))) in ANNA_PRON | {'ان'}:
+                                nxt = skip_p(tokens, j5 + 1)   # "أن عبيد بن السباق زعم أن جويرية أخبرته"
+                                resume = True
                         break
                     cur.append(dual_nasab(ylevel))
                     last_end = j4
@@ -1405,6 +1583,10 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                     if frame_of(t6, cfg) or t6 == 'ح':
                         nxt = j6
                         break
+                    if akey(t6) in ANNA_PRON or akey(t6) == 'سمع':                  # "أن أبا الخير حدثه أنه سمع عقبة"
+                        nxt = j6
+                        resume = True
+                        break
                     if akey(t6) == 'ان':
                         if is_prophet(tokens, j6 + 1):
                             break
@@ -1414,6 +1596,8 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                             while akey(tok(tokens, j8)) in ('النبي', 'رسول', 'الله') or tok(tokens, j8) == 'ﷺ':
                                 j8 += 1
                         j8 = skip_p(tokens, j8)
+                        if akey(tok(tokens, j8)) in ('الذي', 'التي', 'وكان', 'وكانت'):
+                            j8 = past_aside(tokens, j8, cfg)
                         if w2 and akey(tok(tokens, j8)) in NONFRAME_TELL:
                             jj = j6
                             continue
@@ -1433,6 +1617,10 @@ def parse_isnad(tokens, cfg, start=None, implicit=False, info=None):
                                     if akey(tokens[q]) in NONFRAME_TELL:
                                         p2_block = False    # «أن رجلا من الشام وكانت له صحبة … أخبره»
                                         break
+                        if w2 and not p2_block and is_named(w2) and not is_source(tokens, j8, cfg, prophetic, w2):
+                            p2_block = True            # decision 136: a man of the story
+                            an_ev = (len(routes), len(cur), finish_name(w2, 'acc'),
+                                     dict(rule_a_tests(tokens, w2, j8, cfg), hero=True), False)
                         if w2 and akey(w2[0]) not in NON_PERSON and not p2_block:  # round-10 behaviour
                             cur.append([finish_name(w2, 'acc')])
                             last_end = j7
@@ -1497,6 +1685,8 @@ def expand(routes):
             for p, lv in enumerate(final):
                 if last & set(lv):
                     idx = p
+            if idx is None:              # decision 136: the same man in a longer or shorter form
+                idx = next((p for p in reversed(range(len(final))) if any(name_match(a, b) for a in last for b in final[p])), None)
             if idx is not None:
                 suffix = final[idx + 1:]
             else:
@@ -1603,9 +1793,49 @@ def unit_chains(u, info=None):
     if info is None:
         info = {}
     info['an_subject'] = None
+    info['prophetic'] = names_prophet(body_of(u))
     toks = tokenize(clean_head(head_text(u, hard_stop)))
     chains, notes = parse_isnad(toks, CFG, info=info)
     return chains, False, notes
+
+
+# decision 136: 651 units print the opening of the hadith, the next heading glued to it, then the whole hadith after «[N]»
+AGAIN_RE = re.compile(r'^\[([٠-٩0-9]+)\]\s*')
+HEADING_RE = re.compile(r'^(?:ذكر(?:\s|ال)|كتاب\s|فصل\s|النوع\s|القسم\s|\*\*\*$|…$|\.\.\.$)')
+CHAPTER_RE = re.compile(r'^باب\s(?!.*(?:[،؟!]|قال|فقلت))')
+FRAME_WORD_RE = re.compile(r'(?<![' + AR + r'])(?:أخبرنا|حدثنا|حدثني|أخبرني)(?![' + AR + r'])')
+
+
+def drop_preview(u):
+    """Leave out the broken first printing of a unit whose text starts again at «[N]» with its own number."""
+    for j, ln in enumerate(u['lines']):
+        m = AGAIN_RE.match(ln.strip()) if j else None
+        if m and m.group(1).translate(DIGITS) == u['num']:
+            lead = START_RE.match(u['lines'][0].strip()).group(0)
+            u['lines'] = [lead + ' ' + ln.strip()[m.end():]] + u['lines'][j + 1:]
+            u['trail'] = [x - j for x in u['trail'] if x > j]
+            return
+
+
+def strip_headings(body):
+    """The body without the headings of the next hadith at its end; a heading that holds a transmission word stays."""
+    lines = body.split('\n')
+    cut = len(lines)
+    while cut > 1:
+        while cut > 1 and not lines[cut - 1].strip():
+            cut -= 1
+        p = cut - 1
+        while p > 1 and lines[p - 1].strip():
+            p -= 1
+        for q in (p, cut - 1):         # the last paragraph, else its last line
+            s = strip_h(lines[q]).strip()
+            if q and (HEADING_RE.match(s) or CHAPTER_RE.match(s)) \
+                    and not FRAME_WORD_RE.search(strip_h(' '.join(lines[q:cut]))):
+                cut = q
+                break
+        else:
+            break
+    return '\n'.join(lines[:cut]).rstrip()
 
 
 def parse(text, split_undashed=None):
@@ -1614,9 +1844,10 @@ def parse(text, split_undashed=None):
     res = []
     for u in split_units(text, split_undashed):
         info = {}
+        drop_preview(u)
         chains, bal, notes = unit_chains(u, info)
         d = {'book': BOOK, 'seq': u['seq'], 'num': u['num'], 'section': u['section'],
-             'body': body_of(u), 'chains': chains, 'balagha': bal,
+             'body': strip_headings(body_of(u)), 'chains': chains, 'balagha': bal,
              'an_subject': info.get('an_subject') if chains else None}
         if notes:
             d['notes'] = '; '.join(notes)
