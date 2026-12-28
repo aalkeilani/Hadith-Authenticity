@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A19 the last English sentences on the Arabic page (2026-12-28), `automation/demos/2026-12-28-1736-A19.md`. Each automated run adds a note under
+**Latest demo:** A20 plain words instead of the engine's codes (2026-12-28), `automation/demos/2026-12-28-2033-A20.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A20 (2026-12-28):** the narrator page, the «Links» table and the network graph say in words what they gave as codes: «strong praise» for `POS_STRONG`, «in both entries» for `reciprocal`. The code is in the tooltip. Both languages; the Arabic wording has not been checked by a reader yet.
 - **A19 (2026-12-28):** the sentences and tooltips that were still English on the Arabic page are now Arabic, on the calibration and search pages above all. The note on repeated printed numbers no longer gives a wrong reason. The wording has not been checked by a reader yet.
 - **A18 (2026-12-28):** the page «How to read this» is now in Arabic when the interface is, and so are the note and red tag of the «Links» table and the legend under the network graph. The wording has not been checked by a reader yet.
 

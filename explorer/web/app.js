@@ -534,15 +534,15 @@ function egoSvg(center, teachers, students, href, cap = 24) {
   const xT = W - 250, xS = 250;                                   // RTL: teachers right, students left
   const yAt = (i, n) => top + (rows - n) * rowH / 2 + i * rowH + rowH / 2;
   const short = (s) => esc(String(s || "").split(/[،,(]/)[0].split(" ").slice(0, 5).join(" ")).slice(0, 34);
-  const edge = (x, y, p) => `<path d="M${cx},${cy} C${(cx + x) / 2},${cy} ${(cx + x) / 2},${y} ${x},${y}" fill="none" stroke="${PROV_COL[p] || "#999"}" stroke-width="1.4" opacity=".75"><title>${esc(p || "")}</title></path>`;
-  const node = (d, x, y, side) => `<a href="${href(d.uid)}"><circle cx="${x}" cy="${y}" r="6" fill="${memColour(d.mem)}" stroke="${isCompanion(d.comp) ? RING : "#555"}" stroke-width="${isCompanion(d.comp) ? 2.5 : 0.6}"><title>${esc(d.name)}${companionInfo(d.comp)[0] ? " · " + companionInfo(d.comp)[0] : ""} · memory ${d.mem == null ? "—" : d.mem.toFixed(2)} · ${esc(d.prov || "")}</title></circle>
+  const edge = (x, y, p) => `<path d="M${cx},${cy} C${(cx + x) / 2},${cy} ${(cx + x) / 2},${y} ${x},${y}" fill="none" stroke="${PROV_COL[p] || "#999"}" stroke-width="1.4" opacity=".75"><title>${esc(provTip(p))}</title></path>`;
+  const node = (d, x, y, side) => `<a href="${href(d.uid)}"><circle cx="${x}" cy="${y}" r="6" fill="${memColour(d.mem)}" stroke="${isCompanion(d.comp) ? RING : "#555"}" stroke-width="${isCompanion(d.comp) ? 2.5 : 0.6}"><title>${esc(d.name)}${companionInfo(d.comp)[0] ? " · " + companionInfo(d.comp)[0] : ""} · memory ${d.mem == null ? "—" : d.mem.toFixed(2)} · ${esc(provTip(d.prov))}</title></circle>
     <text x="${side === "T" ? x + 10 : x - 10}" y="${y + 4}" font-size="12" text-anchor="${side === "T" ? "end" : "start"}" direction="rtl" class="ar" fill="currentColor">${short(d.name)}</text></a>`;
   const parts = [];
   T.forEach((d, i) => parts.push(edge(xT, yAt(i, T.length), d.prov)));
   S.forEach((d, i) => parts.push(edge(xS, yAt(i, S.length), d.prov)));
   T.forEach((d, i) => parts.push(node(d, xT, yAt(i, T.length), "T")));
   S.forEach((d, i) => parts.push(node(d, xS, yAt(i, S.length), "S")));
-  const legend = Object.entries(PROV_COL).map(([k, v]) => `<span style="white-space:nowrap"><i style="display:inline-block;width:14px;height:3px;background:${v};vertical-align:middle"></i> ${k}</span>`).join(" · ");
+  const legend = Object.entries(PROV_COL).map(([k, v]) => `<span style="white-space:nowrap"><i style="display:inline-block;width:14px;height:3px;background:${v};vertical-align:middle"></i> ${codeTag(PROV, k)}</span>`).join(" · ");
   return `<div class="ego"><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="teacher and student network">
     <text x="${xT}" y="16" font-size="12" fill="currentColor" opacity=".7">teachers (${teachers.length}${teachers.length > T.length ? `, ${T.length} most-used shown` : ""})</text>
     <text x="${xS}" y="16" font-size="12" text-anchor="end" fill="currentColor" opacity=".7">students (${students.length}${students.length > S.length ? `, ${S.length} most-used shown` : ""})</text>
@@ -602,6 +602,52 @@ function corroHtml(c, p, link) {
     <div><h4>Rebuilt group (proposal)</h4>${p ? proposedHtml(p, link) : none("The rebuilt list has no group for this hadith.")}</div></div>`;
 }
 // end R10
+// A20: plain words for the engine's codes; the code itself stands in the tooltip. Same code in both builds.
+// Meanings: docs/claude_round9_spec.md and SEMANTIC_DEFAULT / SEMANTIC_OVERRIDE in engine/extract13.py (readings), clause_records there (scope),
+// engine/graph_rebuild_g8.py (graph edges). POS_MID and NEG_SEVERE, on three phrases, are recorded nowhere, so they stay codes.
+const READING = {
+  POS_STRONG: ["strong praise", "The words count as strong praise of his reliability, such as «thiqa»."],
+  POS_MILD: ["moderate praise", "The words count as moderate praise, such as «ṣadūq»."],
+  POS_WEAK: ["faint praise", "The words count as faint praise, such as «shaykh»."],
+  LISTING_POS: ["listed among the reliable", "The critic only lists him in a book of reliable narrators and gives no verdict in words."],
+  CORROBORATION_ONLY: ["support only", "Abu Hatim's «shaykh»: in his usage, a man whose hadith is written down and examined but is no proof alone."],
+  SOFT_WEAK: ["written down, not proof", "Abu Hatim's «his hadith is written down but not used as proof»."],
+  FIDELITY_NEG: ["errors in transmission", "The words fault how accurately he transmits, not his honesty."],
+  JARH_MILD: ["mild criticism", "The words count as mild criticism."],
+  JARH: ["clear criticism", "The words count as clear criticism."],
+  JARH_STRONG: ["severe criticism", "The words count as severe criticism."],
+  FATAL_JARH: ["severest criticism", "The severest level. It also holds a few milder-sounding phrases that al-Bukhari uses in this sense, such as «fīhi naẓar»."],
+  TIME_FLAG: ["memory changed", "The words say that his memory changed or that he became confused."],
+  PEER: ["among the foremost", "The words rank him high among others, such as a teacher's pupils."],
+  PEER_NEG: ["not among the foremost", "The words say that he is not one of a teacher's foremost pupils."],
+  SHUDHUDH: ["differed from others", "The words say that he contradicted what others transmit."],
+  UNKNOWN: ["no reading given", "The table of readings has no entry for this phrase. This page does not show whether the model used it in another way."],
+};
+const SCOPE = {
+  GLOBAL: ["in general", "The verdict is about the narrator as a whole."],
+  PAIR: ["with one teacher", "The verdict is about what he transmits from one teacher, or his place among that teacher's pupils."],
+  GLOBAL_EXCEPT_PAIR: ["except with one teacher", "The verdict is about everything he transmits except from one teacher."],
+  TIME: ["for part of his life", "The words speak of a change in his memory or of his later years."],
+};
+const PROV = {
+  reciprocal: ["in both entries", "The student's entry names the teacher, and the teacher's entry names the student."],
+  teachers_only: ["in the student's entry", "Found in the list of teachers in the student's entry. The teacher's entry did not confirm it."],
+  students_only: ["in the teacher's entry", "Found in the list of students in the teacher's entry. The student's entry did not confirm it."],
+  legacy_carry: ["from the earlier graph", "Taken over from an earlier version of the graph, because the lists in one of the two entries were not read."],
+  kin_resolved: ["named as a relative", "An entry names one of the two only as a relative, such as «his father», and the program worked out who is meant."],
+  list_resolved: ["found on a second search", "Missed at first, then found in the list of one of the two entries by a second, targeted search."],
+  surgical_patch: ["from a repaired entry", "Kept from one of eight entries that were added or repaired separately."],
+};
+const codeOf = (table, code) => (Object.prototype.hasOwnProperty.call(table, code) ? table[code] : null);
+function codeTag(table, code) {
+  const c = codeOf(table, code);
+  return c ? `<span class="coded" title="${esc(c[1])} · ${esc(code)}">${esc(c[0])}</span>` : `<bdi dir="ltr">${esc(code)}</bdi>`;
+}
+// for the tooltips of the network graph, which translateAttrs translates piece by piece
+const provTip = (code) => (codeOf(PROV, code) ? PROV[code][0] + " · " + code : code || "");
+const codeTags = (table, codes) => (codes && codes.length ? codes.map((c) => codeTag(table, c)).join(" · ") : '<span class="muted">—</span>');
+const scopeHtml = (kind, teacher) => codeTag(SCOPE, kind) + (teacher ? `: <span class="ar" dir="rtl">${esc(teacher)}</span>` : "");
+// end A20
 // A1: per-hop link panel, Layer-3 parameters + graph provenance. A16: the rows are right-to-left (student on
 // the right, arrow to his teacher), so the English heading names the teacher first.
 function hopTable(chain) {
@@ -618,7 +664,7 @@ function hopTable(chain) {
     const noEdge = !h.graph_prov.length;
     return `<tr class="${noEdge ? "noedge" : ""}${i === costly ? " costly" : ""}"><td class="ar" dir="rtl">${nm(i)} ← ${nm(i + 1)}</td>
       <td>${h.p_link != null ? num(h.p_link, 3) : '<span class="muted">—</span>'}</td><td>${h.hop_fidelity != null ? num(h.hop_fidelity, 3) : "—"}</td><td>${h.honesty != null ? num(h.honesty, 3) : "—"}${i === costly ? ` <span class="badge bad" title="Lowest p_link × fidelity × honesty among this chain's hops that have Layer-3 values">costliest hop ×${num(fac[i], 2)}</span>` : ""}</td>
-      <td>${noEdge ? '<span class="badge warn" title="No teacher–student edge in the graph: the engine falls back to an era-gate estimate of the link">no graph edge</span>' : esc(h.graph_prov.join(", "))}</td></tr>`;
+      <td>${noEdge ? '<span class="badge warn" title="No teacher–student edge in the graph: the engine falls back to an era-gate estimate of the link">no graph edge</span>' : codeTags(PROV, h.graph_prov)}</td></tr>`;
   }).join("");
   return `<details class="hops"><summary>Links: ${hops.length} hop(s)${missing ? `, <b>${missing} without a graph edge</b>` : ", all with a graph edge"}</summary>
     <table><tr><th class="pair">teacher ← student</th><th title="probability the student really heard this teacher">P_link</th><th title="hop fidelity">fidelity</th><th>honesty</th><th>graph edge provenance</th></tr>${rows}</table>
@@ -828,7 +874,7 @@ async function viewNarrator(uid) {
       <div class="card"><div class="muted">Ibn Ḥajar's Taqrīb grade <span class="badge" title="Held-out benchmark: never used to fit the model">held out</span></div><div class="ar" dir="rtl">${esc(n.taqrib_grade ?? "—")}</div></div>
     </div>
     <h3>What the critics said (the verdicts the model was fitted on)</h3>
-    ${vs.length ? `<div class="scroll"><table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${vs.map((g) => `<tr><td dir="rtl" class="ar">${esc(g[0])}</td><td dir="rtl" class="ar">${esc(g[1].join("، "))}</td><td>${esc(g[2].join(", "))}</td><td>${esc(g[3])}${g[4] ? " / " + esc(g[4]) : ""}</td></tr>`).join("")}</table></div>`
+    ${vs.length ? `<div class="scroll"><table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${vs.map((g) => `<tr><td dir="rtl" class="ar">${esc(g[0])}</td><td dir="rtl" class="ar">${esc(g[1].join("، "))}</td><td>${codeTags(READING, g[2])}</td><td>${scopeHtml(g[3], g[4])}</td></tr>`).join("")}</table></div>`
       : '<p class="muted">No extracted verdicts. This narrator\'s score rests on priors, which is why the uncertainty is wide.</p>'}
     <h3>Network</h3>${egoSvg({ name: n.name, mem: n.mem_mean, comp: n.companion_status },
       T.map(([u, p]) => { const x = narrator(u); return { uid: u, comp: x.companion_status, name: x.name, mem: x.mem_mean, prov: p, n: x.n_units }; }),
@@ -1129,6 +1175,34 @@ const AR_UI = {
   "hop fidelity": "أمانة النقل في الحلقة",
   "The printed number repeats in this book; this may be the wrong unit of that number": "يتكرر الرقم المطبوع في هذا الكتاب، فقد تكون هذه وحدة أخرى لها الرقم نفسه",
   "Held-out benchmark: never used to fit the model": "مقياس محجوب: لم يُستعمل في بناء النموذج قط",
+  // A20: the engine's codes in plain words
+  "strong praise": "تعديل قوي", "The words count as strong praise of his reliability, such as «thiqa».": "تُعدّ الألفاظ تعديلًا قويًّا، مثل «ثقة».",
+  "moderate praise": "تعديل متوسط", "The words count as moderate praise, such as «ṣadūq».": "تُعدّ الألفاظ تعديلًا متوسطًا، مثل «صدوق».",
+  "faint praise": "تعديل يسير", "The words count as faint praise, such as «shaykh».": "تُعدّ الألفاظ تعديلًا يسيرًا، مثل «شيخ».",
+  "listed among the reliable": "مذكور في الثقات", "The critic only lists him in a book of reliable narrators and gives no verdict in words.": "ذكره الناقد في كتاب من كتب الثقات فقط، ولم يحكم عليه بلفظ.",
+  "support only": "للاعتبار فقط", "Abu Hatim's «shaykh»: in his usage, a man whose hadith is written down and examined but is no proof alone.": "لفظ «شيخ» عند أبي حاتم: يُكتب حديثه ويُنظر فيه، ولا يُحتج به وحده.",
+  "written down, not proof": "يُكتب ولا يُحتج به", "Abu Hatim's «his hadith is written down but not used as proof».": "قول أبي حاتم: «يكتب حديثه ولا يحتج به».",
+  "errors in transmission": "مأخذ على الضبط", "The words fault how accurately he transmits, not his honesty.": "تنتقد الألفاظ ضبطه في النقل، لا عدالته.",
+  "mild criticism": "جرح يسير", "The words count as mild criticism.": "تُعدّ الألفاظ جرحًا يسيرًا.",
+  "clear criticism": "جرح صريح", "The words count as clear criticism.": "تُعدّ الألفاظ جرحًا صريحًا.",
+  "severe criticism": "جرح شديد", "The words count as severe criticism.": "تُعدّ الألفاظ جرحًا شديدًا.",
+  "severest criticism": "أشد الجرح", "The severest level. It also holds a few milder-sounding phrases that al-Bukhari uses in this sense, such as «fīhi naẓar».": "أشد مراتب الجرح. وفيها أيضًا عبارات لفظها أخف يستعملها البخاري بهذا المعنى، مثل «فيه نظر».",
+  "memory changed": "تغيّر حفظه", "The words say that his memory changed or that he became confused.": "تقول الألفاظ إن حفظه تغيّر أو إنه اختلط.",
+  "among the foremost": "من المقدَّمين", "The words rank him high among others, such as a teacher's pupils.": "تقدّمه الألفاظ على غيره، كأصحاب شيخ من الشيوخ.",
+  "not among the foremost": "ليس من المقدَّمين", "The words say that he is not one of a teacher's foremost pupils.": "تقول الألفاظ إنه ليس من كبار أصحاب شيخ من الشيوخ.",
+  "differed from others": "خالف غيره", "The words say that he contradicted what others transmit.": "تقول الألفاظ إنه خالف الناس في روايته.",
+  "no reading given": "بلا قراءة", "The table of readings has no entry for this phrase. This page does not show whether the model used it in another way.": "ليس لهذه العبارة مدخل في جدول القراءات. ولا تبيّن هذه الصفحة هل استعملها النموذج بطريقة أخرى.",
+  "in general": "عام", "The verdict is about the narrator as a whole.": "الحكم على الراوي عمومًا.",
+  "with one teacher": "في شيخ واحد", "The verdict is about what he transmits from one teacher, or his place among that teacher's pupils.": "الحكم على روايته عن شيخ واحد، أو على منزلته بين أصحابه.",
+  "except with one teacher": "إلا في شيخ واحد", "The verdict is about everything he transmits except from one teacher.": "الحكم على روايته كلها إلا عن شيخ واحد.",
+  "for part of his life": "في مرحلة من حياته", "The words speak of a change in his memory or of his later years.": "تتكلم الألفاظ عن تغيّر حفظه أو عن آخر عمره.",
+  "in both entries": "في الترجمتين", "The student's entry names the teacher, and the teacher's entry names the student.": "ترجمة التلميذ تذكر الشيخ، وترجمة الشيخ تذكر التلميذ.",
+  "in the student's entry": "في ترجمة التلميذ", "Found in the list of teachers in the student's entry. The teacher's entry did not confirm it.": "وُجدت في قائمة الشيوخ في ترجمة التلميذ، ولم تؤكدها ترجمة الشيخ.",
+  "in the teacher's entry": "في ترجمة الشيخ", "Found in the list of students in the teacher's entry. The student's entry did not confirm it.": "وُجدت في قائمة التلاميذ في ترجمة الشيخ، ولم تؤكدها ترجمة التلميذ.",
+  "from the earlier graph": "من الشبكة السابقة", "Taken over from an earlier version of the graph, because the lists in one of the two entries were not read.": "نُقلت من نسخة سابقة من الشبكة، لأن قوائم إحدى الترجمتين لم تُقرأ.",
+  "named as a relative": "مذكور بالقرابة", "An entry names one of the two only as a relative, such as «his father», and the program worked out who is meant.": "تذكر إحدى الترجمتين أحدهما بقرابته فقط، مثل «أبيه»، واستنتج البرنامج من المقصود.",
+  "found on a second search": "وُجدت ببحث ثانٍ", "Missed at first, then found in the list of one of the two entries by a second, targeted search.": "فاتت أولًا، ثم وُجدت في قائمة إحدى الترجمتين ببحث ثانٍ موجَّه.",
+  "from a repaired entry": "من ترجمة مُصلَحة", "Kept from one of eight entries that were added or repaired separately.": "أُبقيت من إحدى ثماني تراجم أُضيفت أو أُصلحت على حدة.",
 };
 const AR_RX = [
   [/^(\d+) chain\(s\) found, (\d+) used in the fusion(?:\.| —) [Cc]orroboration across routes lifted the score from the best single route \((.+)\)\.$/, "وُجد $1 طريق، واستُعمل $2 في الدمج. ورفع تعدد الطرق الدرجة عن درجة أفضل طريق منفرد ($3)."],

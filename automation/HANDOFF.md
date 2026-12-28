@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A19, B1–B6, C1, C2. R1–R17, C3, C4, B7–B16, D1–D6 done. Next: A20, B17, B18, B19, B20, then D7.
+- Done: Track K (K1a–K10), A0–A20, B1–B6, C1, C2. R1–R17, C3, C4, B7–B16, D1–D6 done. Next: B17, B18, B19, B20, B21, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (241 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `python3 -m unittest discover -s tests` (248 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -49,9 +49,9 @@ source of truth. This file holds what they do not say.
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, B12, B13 and B15 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, B12, B13 and B15 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13 and B15; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `style.css` (R16, A10, A14, A15, A16, A17), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13 and B15; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `style.css` (R16, A10, A14, A15, A16, A17, A20), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Arabic page: `ltrNumbers` in both `app.js` files keeps every signed number, percentage, range or fraction left to right (A17). It works on one text node, so a value split over two
@@ -60,6 +60,8 @@ source of truth. This file holds what they do not say.
   `tests/test_arabic_help.py` catches this for `viewAbout`, which is identical in both builds (A18). `inEnglishParagraph` keeps a label English where its paragraph has no translation.
   Tooltips, placeholders and the graph's labels go through `translateAttrs` and `trTip` (A19): a new tooltip needs an `AR_UI` or `AR_RX` entry, and `tests/test_arabic_sentences.py` fails without one.
   Full book names stand in `BOOK_FULL`. Our own words inside an Arabic text box need the class `ui` to be translated.
+- The engine's codes (readings, scope, source of a link) get their words from `READING`, `SCOPE` and `PROV` in both `app.js` files (A20). A new code needs a line there and its `AR_UI` entries;
+  `tests/test_plain_codes.py` fails when the exported data hold a code that is not listed. The evidence cards still carry the codes.
 - Commit messages carry no model name.
 
 ## Known pitfalls
