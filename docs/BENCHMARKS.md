@@ -360,9 +360,9 @@ Seven files changed; the ones they replaced are in `data/artifacts/canonical_pre
 
 Nine files changed; the ones they replaced are in `data/artifacts/canonical_pre154/`. The Item-6 books keep their scores, byte for byte. Counts, checks and losses: decision 138.
 
-- Scored units: 63,488 (was 63,205). Bukhari 6,405, Muslim 4,884, Abu Dawud 4,118, Tirmidhi 3,651, Nasai 4,855, Ibn Majah 3,752, Ahmad 22,170. 38 scores are lost, 321 gained. Medians fall by at most 0.002.
-- Tirmidhi blind: n 2,292, rho 0.284 fused, 0.285 single, AUC 0.708 (was 2,286, 0.287, 0.288, 0.709). 'Ilal binding (bytes), Mode A and B, Daraqutni 79/78/79 and the binder golden: unchanged.
-- A2 labels (`a2_labels_v12.jsonl`, 73,662 chained units): MARFU_MUSNAD 52,374, MARFU_HUKMAN 722, MARFU_MURSAL 422, MAWQUF 1,598, MAQTU 1,085, UNRESOLVED 17,461.
-- Clusters `stem19`: 6,848 (was 6,797); 5,854 fused; mean gain +0.100; 4 negative gains (was 5). Of the pairs of a Bukhari and a Muslim unit 9 are gained and none lost.
-- Item D v14: 63,488 rows, `gate_bad` 0. Item G v14: 7,551 rows, 0 inverted, 0 zero-width; median width 0.108, p90 0.171.
-- Known faults: about 690 units leave out a Companion after «قال: قال»; 125 Bukhari chains bind Ibn Abi Uways to Ibn ʿUlayya (both older than this stack).
+- Scored units: 63,495 (was 63,205). Bukhari 6,407, Muslim 4,886, Abu Dawud 4,119, Tirmidhi 3,652, Nasai 4,857, Ibn Majah 3,751, Ahmad 22,170. 35 scores are lost, 325 gained. Medians fall by at most 0.001.
+- Tirmidhi blind: n 2,292, rho 0.285 fused, 0.286 single, AUC 0.709 (was 2,286, 0.287, 0.288, 0.709). 'Ilal binding (bytes), Mode A and B, Daraqutni 79/78/79 and the binder golden: unchanged.
+- A2 labels (`a2_labels_v12.jsonl`, 73,662 chained units): MARFU_MUSNAD 52,382, MARFU_HUKMAN 722, MARFU_MURSAL 422, MAWQUF 1,598, MAQTU 1,086, UNRESOLVED 17,452.
+- Clusters `stem19`: 6,848 (was 6,797); 5,856 fused; mean gain +0.101; 4 negative gains (was 5). Of the pairs of a Bukhari and a Muslim unit 9 are gained and none lost.
+- Item D v14: 63,495 rows, `gate_bad` 0. Item G v14: 7,557 rows, 0 inverted, 0 zero-width; median width 0.108, p90 0.171.
+- Known faults: about 690 units leave out a Companion after «قال: قال»; 127 Bukhari chains bind Ibn Abi Uways to Ibn ʿUlayya, and 165 narrators are looked up under a key they share with another (all older than this stack).

@@ -79,7 +79,7 @@ narrator widens the interval rather than zeroing the score.
   - Joined routes (decision 137) — **promoted to `data/canonical/` on `claude/137-joined-routes` (review 153)**. The same four parsers split two routes that the books print as one line; 107 units change,
     13,653 have a score (was 13,643), none is lost. See `collaboration/decisions/137-joined-routes.md`.
   - Binder e21 (decision 138) — **promoted to `data/canonical/` on `claude/138-binder-e21` (review 154)**. The reader of the Six Books and the Musnad knows more second routes and more ways of
-    introducing a man. 49,835 of their hadiths have a score (was 49,552), 400 more units carry MARFU_MUSNAD, 26 units score below their best single chain (was 37). See `collaboration/decisions/138-binder-e21.md`.
+    introducing a man. 49,842 of their hadiths have a score (was 49,552), 408 more units carry MARFU_MUSNAD, 26 units score below their best single chain (was 37). See `collaboration/decisions/138-binder-e21.md`.
 
 Frozen benchmarks: Spearman ρ 0.708 against held-out Taqrib grades
 (never used as features); Daraqutni agreement 74/92 (hard no-regression

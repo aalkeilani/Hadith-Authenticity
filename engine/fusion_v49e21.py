@@ -25,9 +25,9 @@ Output: six_books_fused.json (stub rule: soft prior -1.2, Item 5)
 
 v49e21 (decision 138) = v49e20 + a reader that knows more second routes and more ways of introducing a man. Only extract_all_chains changed; the binding and the scoring are e20's.
 - A: verbs and punctuation the reader did not know: «أنبأني», «حدثتها», «أخبرتها», «حدثوه», «أنه: سمع», «قال: إن أبا هريرة قال»; «أن عائشة ﵂ زوج النبي أخبرته»; «أن عثمان قال له:» makes عثمان the
-  source, but not before a question or a request to the man himself. Words after a name («يخطب», «سئل», «ونحن») are no part of it.
+  source, but not before a question or a request to the man himself. Words after a name («يخطب», «سئل», «ونحن», «- وهو غير كذوب -») are no part of it; «- وهو ابن قيس -» stays, it says who he is, and «عمه - وهو عبد الله بن زيد -» is the man named.
 - B: «… عن عائشة. وحدثني محمد بن مقاتل، قال: أخبرني عبد الله …»: a second route without «ح». The same words are used when a narrator inside the text goes on, so the
-  books decide: the man must open at least two units of the Six Books or the Musnad (teachers(), read from the staged texts, so they must be in the working directory). «. قال: وأخبرنا موسى بن عبد الرحمن» opens one too when the man has a full name or both paths name the same teacher.
+  books decide: the man must open at least two units of the Six Books or the Musnad (teachers(), read from the staged texts, so they must be in the working directory). «. قال: وأخبرنا موسى بن عبد الرحمن» opens one too when the man has a full name or both paths name the same teacher. Neither is looked for beyond the printed number of the next hadith.
 - C: the marks «ح:», «ح.», «(ح):» of the printed Nasai, and «ح وحجاج، عن ابن جريج», a second teacher without a verb of his own.
 - D: another pupil's wording of the same link, «عن قتادة - وقال أبو نعيم: عن قتادة - عن أنس», put one man in twice. It is left out.
 - E: a chain ends before the words that open what is told («عن الطاعون», «عن بيعة النساء», «سمعت أذناي»); they are no men.
@@ -352,7 +352,7 @@ _PAR_SHAYKH = re.compile(r'\.\s+و(?:(?=' + _HV + r'\s)|(?!' + _NOTNAME + r')(?=
                          r'(?:\s*،\s*|\s+)(?:(?:قال|قالا)[:\s]*)?(?:' + _HV + r'|عن\s)))')
 _HEAD = re.compile(r'(?:\s*(?:ح\s+)?(?:قال[:\s]*)?و?(?:' + _HV + r'|عن)\s+[^.،؛:]{2,60}?'
                    r'(?:\s*،\s*(?:(?:قالا|قالوا|قال)[:\s]*)?|\s+(?=ح\s|عن\s|قال)|\s*$))+')
-_VERB_AT = re.compile(_HV + r'\s')
+_VERB_AT = re.compile('(?:' + _HV + r'|قرات علي|قرئ علي)\s')
 _HAWALA_PAREN = re.compile(r'\(\s*ح\s*\)(?:\s*[.:،](?=\s))?|(?<=\s)ح\s*[.:](?=\s+و)')  # Abu Dawud prints «(ح)»
 
 # v49e21 C: «ابن جريج ح وحجاج، عن ابن جريج»: the second shaykh without a verb of his own
@@ -418,10 +418,12 @@ def _goes_on(m):
     x, s = m['x'].strip(), m.string
     prev = s[:m.start()].split()[-1:]
     same = prev and re.match(r'\s*،?\s*(?:قال:?\s+)?(?:عن|' + _HV + r')\s+' + re.escape(prev[0]) + r'(?=[\s،.])', s[m.end():])
-    return f" ح و{m['v']} {x}" if m.start() < 400 and x in teachers() and (len(x.split()) > 1 or same) else m[0]
+    return f" ح و{m['v']} {x}" if x in teachers() and (len(x.split()) > 1 or same) else m[0]
+_NEXT_UNIT = re.compile(r'•\s*\[|\*\s*\d+\s*-')  # the printed number of the next hadith, where a unit holds more than its own text (review 154)
 def _second_path(body):
-    body = _GOES_ON.sub(_goes_on, body)
-    return _SECOND.sub(lambda m: f" ح و{m['v']} {m['x']}" if m.start() < 400 and (m['x'].strip() in teachers() or m['x'].split(' و')[0].strip() in teachers()) else m[0], body)
+    nxt = _NEXT_UNIT.search(body); stop = min(400, nxt.start()) if nxt else 400
+    body = _GOES_ON.sub(lambda m: _goes_on(m) if m.start() < stop else m[0], body)
+    return _SECOND.sub(lambda m: f" ح و{m['v']} {m['x']}" if m.start() < stop and (m['x'].strip() in teachers() or m['x'].split(' و')[0].strip() in teachers()) else m[0], body)
 # v49e20 D: «عن أبي هريرة يرفعه: …», «يبلغ به النبي»
 _TERM = (r'\s*' + _HON + r'|[\s،:؛-]+(?:اراه\s+)?(?:(?:رفعه|يرفعه|رفعته|يبلغ به|ينميه)(?!\s+(?:الي|علي)\s)(?=[\s:،؛."“-]|$)|روايه(?=\s*(?:[:،؛."“-]|قال|يبلغ)))|\s+رضي الله|(?:\s+|\s*[،:؛]\s*)(?:قال|قالت|قالا|قالوا|يقول|تقول|' + _YVB + r'|ان|انه|انها'
          r'|انهما|انهم)'
@@ -458,7 +460,8 @@ _SAID = (r'(?:(?:كان|كانت|كانوا)\s+(?:يقول|تقول|يقولون
 _SAID_RE = re.compile(_LEAD + _XNAME + r'\s*،?' + _HONX + r'،?\s*(?P<v4>' + _SAID + r')'
                       r'(?P<c4>[:\s،"“]*(?:(?:انه|انها)\s+)?(?=(?:(?:و?' + _VB + r')\s+(?!ب|عن\s|يا\s|رسول|النبي|نبي)|عن\s+(?!رسول|النبي|نبي))))?')
 _ADDRESSED = re.compile(r'[^"“.]{0,70}-\s*(?:قال|قالت)[:\s]*يا (?:رسول|نبي) الله|[:\s،"“]*(?:(?![وف]?(?:قلت|قلنا|قال|سال|سئل|جاء))[^\s]+\s+){0,5}?يا (?:رسول|نبي) الله|\s+ل(?!(?:ه|ها|هم)\s*[:،"“](?!\s*(?:حدثني|حدثنا|اخبرني|اخبرنا|هل|الا|سل|اساله|يا بنيه،|في اي)\s))(?!(?:ما|م|ا|قد|و|ولا|ئن|يس|عن|ي|نا|يت|عل|يله)[\s:،])\S+'
-                        r'|\s+(?:في|عند|يوم)\s[^:]{0,80}?(?:هل|انشدك|انشدكم)\s')
+                        r'|\s+(?:في|عند|يوم)\s[^:]{0,80}?(?:هل|انشدك|انشدكم)\s'
+                        r'|\s+ل(?:ه|ها|هم)\s*[:،]\s*(?:اذا اتيت|(?:[^\s:.]{1,20}\s+){0,4}فاخبر)')  # an order to tell it on (review 154)
 _HEARD_OF = re.compile(r'(?:^|\s)(?:بلغ(?:ني|نا|ه|ها|هم)|يقال|زعموا|ذكروا|قلت|قلنا)(?:\s|$)')
 _ONWARD = re.compile(r'\sف(?:حدثه|حدثته|اخبره|اخبرته|حدثهم|اخبرهم)\s')
 # v49e20 H: «عن أم سلمة زوج النبي ﷺ، أن», «عن أبي هريرة: لما رفع», «عن الحكم، نحوه», «عن وبر، شيخ من أهل الطائف، عن»: words that
@@ -537,12 +540,18 @@ _TRIM_TOK = {'قال', 'قالت', 'قالا', 'يقول', 'تقول', 'ان', '
              'كان', 'كانت', 'سمع', 'سمعت', 'سئل', 'وسئل', 'يسال', 'وسالته', 'وساله', 'سالته', 'وهو', 'يخطب', 'يزعم', 'ونحن', 'سالت', 'سالتها'}
 _TRIM_HON = re.compile(r'[\ufd40-\ufd4f\ufdfa\ufdfb]|رضي الله|:')
 
+_PRAISE = re.compile(r'\s*[(-]\s*وهو(?:\s+(?:غير|احد|عندنا|ابن اخي|يخبر\S*|يحدث\S*|يقول)(?:\s.*)?)?$')  # «البراء - وهو غير كذوب -»: says nothing of his name
+_KIN_IS = re.compile(r'^(?:عمه|جده|خاله)\s*-\s*وهو\s+([^-]+?)\s*-?$')  # «عن عمه - وهو عبد الله بن زيد -» is Abd Allah b. Zayd
+
 def _trim_terminal(name):
     """v49e12 D8: cut a terminal mention at the first name-boundary marker after its first token."""
+    name = _KIN_IS.sub(r'\1', _PRAISE.sub('', name))
     m = _TRIM_HON.search(name)
     cut = name[:m.start()] if m else name
     toks = cut.split()
     for i in range(1, len(toks)):
+        if toks[i] == 'وهو' and toks[i - 1] == '-':
+            continue  # v49e21: «أبي حية - وهو ابن قيس -» says who he is (review 154)
         if toks[i] in _TRIM_TOK:
             toks = toks[:i]
             break
@@ -738,7 +747,8 @@ def _aside_said(m, body):
     waits = m['b'] and re.fullmatch('(?:عن|' + _HV + '|سمعت)', m['b'])
     if not on and not waits: return m[0]
     if on and not m['n'] and waits: return m[0]
-    return (m['b'] or '') + ('، ' if on else ' ')
+    return (m['b'] or '') + ('،§ ' if on else ' ')
+_SAME_AGAIN = re.compile(r'((?:^|\s)عن\s+[^،.:؛§]+?)\s*،§\1(?=[\s،.:؛]|$)')  # «عن عبد الله - وقال إسرائيل: … - عن عبد الله» is one man (review 154)
 _WE_HEARD = re.compile(r'(?<=[\s:،])سمعنا\s+(?!رسول|النبي|نبي|من\s|ان\s)(?=[^\s،.:؛]+(?:\s[^\s،.:؛]+){0,6}\s*،?\s*(?:يقول|يحدث|يذكر|قال)[\s:،])')
 _THEY_SAY = re.compile(r'\s*،?\s*يقولان:?\s+(?=سمعت\s)')
 _HE_HEARD = re.compile(r'(?<![^\s:،.])سمع\s+(?P<x>عمرو|الزهري|ابن المنكدر|ابو الزبير)\s+(?!(?:بن|ابن\s+دينار|من|ان|عن|وهو|هو|يقول|يحدث|هذا|بهذا|قال|و\S+)[\s:،])(?=[^\s،.:؛])')
@@ -759,7 +769,7 @@ def extract_all_chains(body, route=None, joint=True, by_form=True):
     for _p, _q in _ASIDES:  # v49e20 M
         body = _p.sub(_q, body)
     body = _HE_HEARD.sub(r'عن \g<x>، سمع ', _THEY_SAY.sub('، ', _WE_HEARD.sub('سمعت ', body)))  # v49e20 L
-    body = _ASIDE_SAID.sub(lambda m: _aside_said(m, body), body)  # v49e21 D
+    body = _SAME_AGAIN.sub(r'\1', _ASIDE_SAID.sub(lambda m: _aside_said(m, body), body)).replace('،§', '،')  # v49e21 D
     if by_form:
         body = _WORDING.sub(r' \g<v>\g<n> ', body)  # v49e20 J
     body = _THAT_COMMA.sub(_that_comma, body)  # v49e18 D1
@@ -771,7 +781,7 @@ def extract_all_chains(body, route=None, joint=True, by_form=True):
     body, _nq = _ALL_QALA.subn(lambda m: m.group('keep'), body)  # v49e13 F2a
     E13_STATS['all_qala_cut'] += _nq
     # v49e13 F2b: «ح.» and «ح قال وحدثنا» split too
-    segs = re.split(r'\sح\.?\s+(?=(?:و?قال[:\s]*)?و?(?:حدثنا|حدثني|اخبرنا|اخبرني|انبان[اي]|حثنا))', body)
+    segs = re.split(r'\sح\.?\s+(?=(?:و?قال[:\s]*)?و?(?:حدثنا|حدثني|اخبرنا|اخبرني|انبان[اي]|حثنا|قرات علي|قرئ علي))', body)
     chains, seen = [], set()
     _segc = []  # v49e12 D12: per segment (chains, is_head, marker tail)
     for seg in segs:

@@ -20,15 +20,15 @@ Scores are evidence-weighted estimates with intervals, not rulings.
 | `pass2_delta_pair_rank10.jsonl` | Pass-2 pair deltas, rank10 | `engine/fit_pass2_rank9.py` on g6 | `727817B562CD8FFE` |
 | `pass2_bt_rank5.json` | Pass-2 Bradley-Terry comparatives; unchanged | pre-124 stack | `803494F5EFC3782F` |
 | `layer3_edges_ent23.jsonl` | Layer-3 P_link edges, ent23 | `engine/layer3_build_ent22.py` on g6 | `A66E45768209825B` |
-| `six_books_fused_v71.json` | Six Books scores; Muslim rows also carry `unit`, `n_own`, `attached` | `engine/fusion_v49e21.py` | `5F047CEC4B949738` |
-| `musnad_ahmad_scored_v13.json` | Musnad Aḥmad scores | `engine/musnad_fusion16.py` | `C830466FDC2F8AFA` |
+| `six_books_fused_v71.json` | Six Books scores; Muslim rows also carry `unit`, `n_own`, `attached` | `engine/fusion_v49e21.py` | `0FDDFB887511C1E4` |
+| `musnad_ahmad_scored_v13.json` | Musnad Aḥmad scores | `engine/musnad_fusion16.py` | `9F3C1830B49913BE` |
 | `item6_books_fused_v12.json` | Muwaṭṭaʾ, Dārimī, Ibn Khuzayma, Ibn Ḥibbān scores | `engine/item6_fusion12.py` | `0100168FF7E75830` |
-| `a2_labels_v12.jsonl` | A2 terminal labels (MARFU_MUSNAD … UNRESOLVED), a column beside the score | `engine/a2_run12.py` + `a2_classify3.py` | `0EE7FE422E5832AD` |
-| `eleven_books_clusters_stem19.json` | matn clusters (6,848), deterministic | `engine/cluster_stem19.py` | `6A56B6DF7845772C` |
-| `item7_cluster_units_v14.jsonl` | per-unit stem signatures and Companion anchors | `engine/cluster_stem19.py` | `D4CA88CB5506E922` |
-| `eleven_books_clusters_fused_stem19.json` | cluster-level fused scores | `engine/cluster_fuse27.py` | `279D70FBB4533734` |
-| `tahdhib_core_columns_v14.jsonl` | Item D core columns | `engine/itemD_build14.py` | `0DCEBC9CF0590B49` |
-| `report_layer_intervals_v14.jsonl` | Item G Monte Carlo intervals (S_05 / S_50 / S_95) | `engine/itemG_mc14.py` | `4EA398B0D0DB8FD8` |
+| `a2_labels_v12.jsonl` | A2 terminal labels (MARFU_MUSNAD … UNRESOLVED), a column beside the score | `engine/a2_run12.py` + `a2_classify3.py` | `AF3F7FFA66B62B7D` |
+| `eleven_books_clusters_stem19.json` | matn clusters (6,848), deterministic | `engine/cluster_stem19.py` | `5E53CBC87260E65E` |
+| `item7_cluster_units_v14.jsonl` | per-unit stem signatures and Companion anchors | `engine/cluster_stem19.py` | `ABEFA22E3B96A8B1` |
+| `eleven_books_clusters_fused_stem19.json` | cluster-level fused scores | `engine/cluster_fuse27.py` | `22C25AA390531AC0` |
+| `tahdhib_core_columns_v14.jsonl` | Item D core columns | `engine/itemD_build14.py` | `041E41EDC80E7FE7` |
+| `report_layer_intervals_v14.jsonl` | Item G Monte Carlo intervals (S_05 / S_50 / S_95) | `engine/itemG_mc14.py` | `55192C690FE2B13E` |
 
 The hashes are of the bytes as stored. `.gitattributes` keeps `data/**` free of end-of-line
 conversion, so a checkout gives the same hashes.

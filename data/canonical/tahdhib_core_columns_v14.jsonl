@@ -584,6 +584,7 @@
 {"corpus": "six", "book": "bukhari", "key": 646, "pos": 646, "num": "٦٩٤", "fused": 0.2083754729831898, "score_tahdhib_core": 0.2083754729831898, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "bukhari", "key": 647, "pos": 647, "num": "٦٩٥", "fused": 0.3133649820528559, "score_tahdhib_core": 0.3133649820528559, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "bukhari", "key": 648, "pos": 648, "num": "٦٩٦", "fused": 0.5090950313959015, "score_tahdhib_core": 0.5090950313959015, "n_post_horizon_hops": 0}
+{"corpus": "six", "book": "bukhari", "key": 649, "pos": 649, "num": "٦٩٧", "fused": 0.21339110619639134, "score_tahdhib_core": 0.21339110619639134, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "bukhari", "key": 651, "pos": 651, "num": "٦٩٩", "fused": 0.28172769370098694, "score_tahdhib_core": 0.28172769370098694, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "bukhari", "key": 652, "pos": 652, "num": "٧٠٠", "fused": 0.4300770748137325, "score_tahdhib_core": 0.4300770748137325, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "bukhari", "key": 654, "pos": 654, "num": "٧٠٢", "fused": 0.2563779128970034, "score_tahdhib_core": 0.2563779128970034, "n_post_horizon_hops": 0}
@@ -693,6 +694,7 @@
 {"corpus": "six", "book": "bukhari", "key": 766, "pos": 766, "num": "٨١٧", "fused": 0.25753195612555924, "score_tahdhib_core": 0.25753195612555924, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "bukhari", "key": 767, "pos": 767, "num": "٨١٨", "fused": 0.37292912076764684, "score_tahdhib_core": 0.37292912076764684, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "bukhari", "key": 768, "pos": 768, "num": "٨١٩", "fused": 0.273414211760713, "score_tahdhib_core": 0.273414211760713, "n_post_horizon_hops": 0}
+{"corpus": "six", "book": "bukhari", "key": 769, "pos": 769, "num": "٨٢٠", "fused": 0.35523655282379696, "score_tahdhib_core": 0.35523655282379696, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "bukhari", "key": 770, "pos": 770, "num": "٨٢١", "fused": 0.28469726134156215, "score_tahdhib_core": 0.28469726134156215, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "bukhari", "key": 771, "pos": 771, "num": "٨٢٢", "fused": 0.20710462215803638, "score_tahdhib_core": 0.20710462215803638, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "bukhari", "key": 772, "pos": 772, "num": "٨٢٣", "fused": 0.41400541363519694, "score_tahdhib_core": 0.41400541363519694, "n_post_horizon_hops": 0}
@@ -7083,6 +7085,8 @@
 {"corpus": "six", "book": "muslim", "key": 795, "pos": 795, "num": "١٩٤", "fused": 0.3464552424925935, "score_tahdhib_core": 0.4722846551491282, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "muslim", "key": 796, "pos": 796, "num": "١٩٥", "fused": 0.34208761490836537, "score_tahdhib_core": 0.34208761490836537, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "muslim", "key": 797, "pos": 797, "num": "١٩٦", "fused": 0.3053040275544102, "score_tahdhib_core": 0.4143223612686554, "n_post_horizon_hops": 1}
+{"corpus": "six", "book": "muslim", "key": 798, "pos": 798, "num": "١٩٧", "fused": 0.35661085163847983, "score_tahdhib_core": 0.35661085163847983, "n_post_horizon_hops": 0}
+{"corpus": "six", "book": "muslim", "key": 799, "pos": 799, "num": "١٩٨", "fused": 0.21112531209862417, "score_tahdhib_core": 0.21112531209862417, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "muslim", "key": 800, "pos": 800, "num": "١٩٩", "fused": 0.0025271273727617283, "score_tahdhib_core": 0.0025271273727617283, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "muslim", "key": 802, "pos": 802, "num": "٢٠١", "fused": 0.36479395156516103, "score_tahdhib_core": 0.36479395156516103, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "muslim", "key": 804, "pos": 804, "num": "٢٠٣", "fused": 0.12247317127110002, "score_tahdhib_core": 0.12247317127110002, "n_post_horizon_hops": 0}
@@ -11757,6 +11761,7 @@
 {"corpus": "six", "book": "abudawud", "key": 601, "pos": 601, "num": "٦١٧", "fused": 0.058651538747753196, "score_tahdhib_core": 0.058651538747753196, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "abudawud", "key": 602, "pos": 602, "num": "٦١٨", "fused": 0.1102469960880269, "score_tahdhib_core": 0.17726751811429597, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "abudawud", "key": 603, "pos": 603, "num": "٦١٩", "fused": 0.3325275486017343, "score_tahdhib_core": 0.3325275486017343, "n_post_horizon_hops": 0}
+{"corpus": "six", "book": "abudawud", "key": 604, "pos": 604, "num": "٦٢٠", "fused": 0.004181691362619477, "score_tahdhib_core": 0.004181691362619477, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "abudawud", "key": 605, "pos": 605, "num": "٦٢١", "fused": 0.2989980354648656, "score_tahdhib_core": 0.2989980354648656, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "abudawud", "key": 606, "pos": 606, "num": "٦٢٢", "fused": 0.0018477315757996493, "score_tahdhib_core": 0.0018477315757996493, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "abudawud", "key": 607, "pos": 607, "num": "٦٢٣", "fused": 0.2683638110962525, "score_tahdhib_core": 0.2683638110962525, "n_post_horizon_hops": 0}
@@ -12047,7 +12052,7 @@
 {"corpus": "six", "book": "abudawud", "key": 968, "pos": 968, "num": "٩٩١", "fused": 0.276025557641737, "score_tahdhib_core": 0.276025557641737, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "abudawud", "key": 969, "pos": 969, "num": "٩٩٢", "fused": 0.2619734204238513, "score_tahdhib_core": 0.3555192082105514, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "abudawud", "key": 970, "pos": 970, "num": "٩٩٤", "fused": 0.383799534078759, "score_tahdhib_core": 0.43730932187660265, "n_post_horizon_hops": 0}
-{"corpus": "six", "book": "abudawud", "key": 972, "pos": 972, "num": "٩٩٦", "fused": 0.4652658964945726, "score_tahdhib_core": 0.4652658964945726, "n_post_horizon_hops": 0}
+{"corpus": "six", "book": "abudawud", "key": 972, "pos": 972, "num": "٩٩٦", "fused": 0.5411758060790404, "score_tahdhib_core": 0.5411758060790404, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "abudawud", "key": 973, "pos": 973, "num": "٩٩٧", "fused": 0.18700599108966032, "score_tahdhib_core": 0.18700599108966032, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "abudawud", "key": 974, "pos": 974, "num": "٩٨٨", "fused": 0.3592967779571863, "score_tahdhib_core": 0.5777177642471, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "abudawud", "key": 975, "pos": 975, "num": "٩٩٩", "fused": 0.49018932170795937, "score_tahdhib_core": 0.49018932170795937, "n_post_horizon_hops": 0}
@@ -15636,6 +15641,7 @@
 {"corpus": "six", "book": "tirmidhi", "key": 270, "pos": 270, "num": "٢٧٦", "fused": 0.12682554818499514, "score_tahdhib_core": 0.12682554818499514, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "tirmidhi", "key": 271, "pos": 271, "num": "٢٧٨", "fused": 0.13978335931134045, "score_tahdhib_core": 0.31098576940241407, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "tirmidhi", "key": 272, "pos": 272, "num": "٢٧٩", "fused": 0.2703747024314026, "score_tahdhib_core": 0.2703747024314026, "n_post_horizon_hops": 0}
+{"corpus": "six", "book": "tirmidhi", "key": 273, "pos": 273, "num": "٢٨٠", "fused": 0.22256745705344239, "score_tahdhib_core": 0.22256745705344239, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "tirmidhi", "key": 274, "pos": 274, "num": "٢٨١", "fused": 0.1528289713613329, "score_tahdhib_core": 0.1528289713613329, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "tirmidhi", "key": 275, "pos": 275, "num": "٢٨٢", "fused": 0.14929721802497897, "score_tahdhib_core": 0.14929721802497897, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "tirmidhi", "key": 278, "pos": 278, "num": "٢٨٥", "fused": 0.251755275040918, "score_tahdhib_core": 0.251755275040918, "n_post_horizon_hops": 0}
@@ -17440,7 +17446,7 @@
 {"corpus": "six", "book": "tirmidhi", "key": 2355, "pos": 2355, "num": "٢٣٩٨", "fused": 0.2578045561037374, "score_tahdhib_core": 0.2578045561037374, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "tirmidhi", "key": 2356, "pos": 2356, "num": "٢٣٩٩", "fused": 0.05968377078118636, "score_tahdhib_core": 0.05968377078118636, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "tirmidhi", "key": 2357, "pos": 2357, "num": "٢٤٠٠", "fused": 0.1776626491865788, "score_tahdhib_core": 0.1776626491865788, "n_post_horizon_hops": 0}
-{"corpus": "six", "book": "tirmidhi", "key": 2358, "pos": 2358, "num": "٢٤٠١", "fused": 0.10329686056843423, "score_tahdhib_core": 0.14018222925252888, "n_post_horizon_hops": 1}
+{"corpus": "six", "book": "tirmidhi", "key": 2358, "pos": 2358, "num": "٢٤٠١", "fused": 0.16824584306130297, "score_tahdhib_core": 0.2283232734568874, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "tirmidhi", "key": 2359, "pos": 2359, "num": "٢٤٠٢", "fused": 0.03990484532904859, "score_tahdhib_core": 0.03990484532904859, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "tirmidhi", "key": 2360, "pos": 2360, "num": "٢٤٠٣", "fused": 0.3007420428855283, "score_tahdhib_core": 0.3007420428855283, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "tirmidhi", "key": 2361, "pos": 2361, "num": "٢٤٠٤", "fused": 0.07549682578256955, "score_tahdhib_core": 0.07549682578256955, "n_post_horizon_hops": 0}
@@ -19133,6 +19139,7 @@
 {"corpus": "six", "book": "nasai", "key": 84, "pos": 84, "num": "٩٠", "fused": 0.2080180866824478, "score_tahdhib_core": 0.3547670470354185, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "nasai", "key": 85, "pos": 85, "num": "٩١", "fused": 0.051246941647205335, "score_tahdhib_core": 0.051246941647205335, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 86, "pos": 86, "num": "٩٢", "fused": 0.34679479384868483, "score_tahdhib_core": 0.34679479384868483, "n_post_horizon_hops": 0}
+{"corpus": "six", "book": "nasai", "key": 89, "pos": 89, "num": "٩٦", "fused": 0.33789700379562393, "score_tahdhib_core": 0.33789700379562393, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 90, "pos": 90, "num": "٩٧", "fused": 0.15589342850179055, "score_tahdhib_core": 0.15589342850179055, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 91, "pos": 91, "num": "٩٨", "fused": 0.3540820005001657, "score_tahdhib_core": 0.3540820005001657, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 94, "pos": 94, "num": "١٠١", "fused": 0.3209548137849678, "score_tahdhib_core": 0.3209548137849678, "n_post_horizon_hops": 0}
@@ -19187,7 +19194,7 @@
 {"corpus": "six", "book": "nasai", "key": 150, "pos": 150, "num": "١٥٧", "fused": 0.0836730822751941, "score_tahdhib_core": 0.0836730822751941, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 151, "pos": 151, "num": "١٥٨", "fused": 0.14795106389380475, "score_tahdhib_core": 0.14795106389380475, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 152, "pos": 152, "num": "١٥٩", "fused": 0.12603013567369814, "score_tahdhib_core": 0.12603013567369814, "n_post_horizon_hops": 0}
-{"corpus": "six", "book": "nasai", "key": 153, "pos": 153, "num": "١٦٠", "fused": 0.23353309504537234, "score_tahdhib_core": 0.23353309504537234, "n_post_horizon_hops": 0}
+{"corpus": "six", "book": "nasai", "key": 153, "pos": 153, "num": "١٦٠", "fused": 0.4191185373560138, "score_tahdhib_core": 0.4191185373560138, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 154, "pos": 154, "num": "١٦١", "fused": 0.28620865930834916, "score_tahdhib_core": 0.28620865930834916, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 155, "pos": 155, "num": "١٦٢", "fused": 0.09137184225820838, "score_tahdhib_core": 0.09137184225820838, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 156, "pos": 156, "num": "١٦٣", "fused": 0.42621958981204844, "score_tahdhib_core": 0.42621958981204844, "n_post_horizon_hops": 0}
@@ -20291,7 +20298,7 @@
 {"corpus": "six", "book": "nasai", "key": 1417, "pos": 1417, "num": "١٤٤٠", "fused": 0.18236492021361883, "score_tahdhib_core": 0.18236492021361883, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 1418, "pos": 1418, "num": "١٤٤١", "fused": 0.14258828400143897, "score_tahdhib_core": 0.14258828400143897, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 1419, "pos": 1419, "num": "١٤٤٢", "fused": 0.2199648502786843, "score_tahdhib_core": 0.2199648502786843, "n_post_horizon_hops": 0}
-{"corpus": "six", "book": "nasai", "key": 1420, "pos": 1420, "num": "١٤٤٣", "fused": 0.12376578965901441, "score_tahdhib_core": 0.24087714842464147, "n_post_horizon_hops": 1}
+{"corpus": "six", "book": "nasai", "key": 1420, "pos": 1420, "num": "١٤٤٣", "fused": 0.17514972349621283, "score_tahdhib_core": 0.34088229113528146, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "nasai", "key": 1421, "pos": 1421, "num": "١٤٤٤", "fused": 0.2889099573812035, "score_tahdhib_core": 0.2889099573812035, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 1422, "pos": 1422, "num": "١٤٤٥", "fused": 0.2852566967974971, "score_tahdhib_core": 0.2852566967974971, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 1423, "pos": 1423, "num": "١٤٤٦", "fused": 0.3104070874207636, "score_tahdhib_core": 0.3104070874207636, "n_post_horizon_hops": 0}
@@ -20875,7 +20882,7 @@
 {"corpus": "six", "book": "nasai", "key": 2099, "pos": 2099, "num": "٢١٣٥", "fused": 0.1425926102722418, "score_tahdhib_core": 0.20904427115634638, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "nasai", "key": 2101, "pos": 2101, "num": "٢١٣٧", "fused": 0.2253209224058501, "score_tahdhib_core": 0.2253209224058501, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 2102, "pos": 2102, "num": "٢١٣٨", "fused": 0.12402685788789702, "score_tahdhib_core": 0.20749603436995068, "n_post_horizon_hops": 1}
-{"corpus": "six", "book": "nasai", "key": 2103, "pos": 2103, "num": "٢١٣٩", "fused": 0.07845040490848287, "score_tahdhib_core": 0.17782316205257054, "n_post_horizon_hops": 1}
+{"corpus": "six", "book": "nasai", "key": 2103, "pos": 2103, "num": "٢١٣٩", "fused": 0.09671144108699059, "score_tahdhib_core": 0.21921536645746464, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "nasai", "key": 2104, "pos": 2104, "num": "٢١٤٠", "fused": 0.23325571379155075, "score_tahdhib_core": 0.23325571379155075, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 2105, "pos": 2105, "num": "٢١٤١", "fused": 0.1678516175098238, "score_tahdhib_core": 0.1678516175098238, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 2106, "pos": 2106, "num": "٢١٤٢", "fused": 0.30948690578083315, "score_tahdhib_core": 0.30948690578083315, "n_post_horizon_hops": 0}
@@ -21581,6 +21588,7 @@
 {"corpus": "six", "book": "nasai", "key": 2949, "pos": 2949, "num": "٢٩٩٨", "fused": 0.24163394705496422, "score_tahdhib_core": 0.24163394705496422, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 2950, "pos": 2950, "num": "٢٩٩٩", "fused": 0.29524437194816233, "score_tahdhib_core": 0.29524437194816233, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 2951, "pos": 2951, "num": "٣٠٠٠", "fused": 0.33058086451913815, "score_tahdhib_core": 0.44862508193866846, "n_post_horizon_hops": 1}
+{"corpus": "six", "book": "nasai", "key": 2952, "pos": 2952, "num": "٣٠٠١", "fused": 0.3170089947107301, "score_tahdhib_core": 0.5303537506491973, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "nasai", "key": 2953, "pos": 2953, "num": "٣٠٠٢", "fused": 0.38354647001471975, "score_tahdhib_core": 0.5622885514595608, "n_post_horizon_hops": 1}
 {"corpus": "six", "book": "nasai", "key": 2954, "pos": 2954, "num": "٣٠٠٣", "fused": 0.09311342600796813, "score_tahdhib_core": 0.09311342600796813, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 2955, "pos": 2955, "num": "٣٠٠٤", "fused": 0.3286866070776525, "score_tahdhib_core": 0.5605626840085187, "n_post_horizon_hops": 1}
@@ -22313,7 +22321,7 @@
 {"corpus": "six", "book": "nasai", "key": 3790, "pos": 3790, "num": "٣٨٥٦", "fused": 0.2938501315380908, "score_tahdhib_core": 0.2938501315380908, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 3791, "pos": 3791, "num": "٣٨٥٧", "fused": 0.13185104263531433, "score_tahdhib_core": 0.13185104263531433, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 3792, "pos": 3792, "num": "٣٨٥٨", "fused": 0.09804407151522765, "score_tahdhib_core": 0.09804407151522765, "n_post_horizon_hops": 0}
-{"corpus": "six", "book": "nasai", "key": 3793, "pos": 3793, "num": "٣٨٥٩", "fused": 0.19911673148042996, "score_tahdhib_core": 0.19911673148042996, "n_post_horizon_hops": 0}
+{"corpus": "six", "book": "nasai", "key": 3793, "pos": 3793, "num": "٣٨٥٩", "fused": 0.21597848293480193, "score_tahdhib_core": 0.21597848293480193, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 3794, "pos": 3794, "num": "٣٨٦٠", "fused": 0.29673791180251774, "score_tahdhib_core": 0.29673791180251774, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 3798, "pos": 3798, "num": "٣٨٦٤", "fused": 0.08377474861160183, "score_tahdhib_core": 0.08377474861160183, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "nasai", "key": 3799, "pos": 3799, "num": "٣٨٦٥", "fused": 0.1523246813811081, "score_tahdhib_core": 0.1523246813811081, "n_post_horizon_hops": 0}
@@ -26702,7 +26710,6 @@
 {"corpus": "six", "book": "ibnmajah", "key": 3205, "pos": 3205, "num": "٣٢٣٢", "fused": 0.15081407725795148, "score_tahdhib_core": 0.15081407725795148, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "ibnmajah", "key": 3206, "pos": 3206, "num": "٣٢٣٣", "fused": 0.18773193589545656, "score_tahdhib_core": 0.18773193589545656, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "ibnmajah", "key": 3207, "pos": 3207, "num": "٣٢٣٤", "fused": 0.08106267610250051, "score_tahdhib_core": 0.08106267610250051, "n_post_horizon_hops": 0}
-{"corpus": "six", "book": "ibnmajah", "key": 3209, "pos": 3209, "num": "٣٢٣٦", "fused": 0.22590066078686766, "score_tahdhib_core": 0.22590066078686766, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "ibnmajah", "key": 3210, "pos": 3210, "num": "٣٢٣٧", "fused": 0.22461606938176892, "score_tahdhib_core": 0.22461606938176892, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "ibnmajah", "key": 3211, "pos": 3211, "num": "٣٢٣٨", "fused": 0.2681962801931528, "score_tahdhib_core": 0.2681962801931528, "n_post_horizon_hops": 0}
 {"corpus": "six", "book": "ibnmajah", "key": 3212, "pos": 3212, "num": "٣٢٣٩", "fused": 0.22514198285250242, "score_tahdhib_core": 0.22514198285250242, "n_post_horizon_hops": 0}
@@ -28593,7 +28600,7 @@
 {"corpus": "ahmad", "book": "ahmad", "key": "1144", "pos": 1130, "num": "1144", "fused": 0.15457440732262007, "score_tahdhib_core": 0.15457440732262007, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "1145", "pos": 1131, "num": "1145", "fused": 0.11961782469048055, "score_tahdhib_core": 0.11961782469048055, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "1146", "pos": 1132, "num": "1146", "fused": 0.3037941854365219, "score_tahdhib_core": 0.3037941854365219, "n_post_horizon_hops": 0}
-{"corpus": "ahmad", "book": "ahmad", "key": "1147", "pos": 1133, "num": "1147", "fused": 0.41106750109421064, "score_tahdhib_core": 0.7170275027826991, "n_post_horizon_hops": 0}
+{"corpus": "ahmad", "book": "ahmad", "key": "1147", "pos": 1133, "num": "1147", "fused": 0.40988097868395634, "score_tahdhib_core": 0.7164573980422445, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "1149", "pos": 1134, "num": "1149", "fused": 0.005530101628975381, "score_tahdhib_core": 0.005530101628975381, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "1150", "pos": 1135, "num": "1150", "fused": 0.07512844616778269, "score_tahdhib_core": 0.07512844616778269, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "1151", "pos": 1136, "num": "1151", "fused": 0.0727702730687172, "score_tahdhib_core": 0.16952928060146377, "n_post_horizon_hops": 2}
@@ -28706,7 +28713,7 @@
 {"corpus": "ahmad", "book": "ahmad", "key": "1281", "pos": 1265, "num": "1281", "fused": 0.11589350169420665, "score_tahdhib_core": 0.11589350169420665, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "1282", "pos": 1266, "num": "1282", "fused": 0.0473259062526894, "score_tahdhib_core": 0.07404596559584042, "n_post_horizon_hops": 1}
 {"corpus": "ahmad", "book": "ahmad", "key": "1283", "pos": 1267, "num": "1283", "fused": 0.1595319919805277, "score_tahdhib_core": 0.1595319919805277, "n_post_horizon_hops": 0}
-{"corpus": "ahmad", "book": "ahmad", "key": "1284", "pos": 1268, "num": "1284", "fused": 0.10811995619876147, "score_tahdhib_core": 0.14222534464286918, "n_post_horizon_hops": 1}
+{"corpus": "ahmad", "book": "ahmad", "key": "1284", "pos": 1268, "num": "1284", "fused": 0.09779080361287329, "score_tahdhib_core": 0.13271006277840292, "n_post_horizon_hops": 1}
 {"corpus": "ahmad", "book": "ahmad", "key": "1286", "pos": 1269, "num": "1286", "fused": 0.06460613343415345, "score_tahdhib_core": 0.16253189954961034, "n_post_horizon_hops": 2}
 {"corpus": "ahmad", "book": "ahmad", "key": "1287", "pos": 1270, "num": "1287", "fused": 0.024676596901963, "score_tahdhib_core": 0.03348814615514373, "n_post_horizon_hops": 1}
 {"corpus": "ahmad", "book": "ahmad", "key": "1289", "pos": 1272, "num": "1289", "fused": 0.059915286244275445, "score_tahdhib_core": 0.059915286244275445, "n_post_horizon_hops": 0}
@@ -36288,7 +36295,7 @@
 {"corpus": "ahmad", "book": "ahmad", "key": "10307", "pos": 10106, "num": "10307", "fused": 0.388887964905274, "score_tahdhib_core": 0.388887964905274, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "10308", "pos": 10107, "num": "10308", "fused": 0.388887964905274, "score_tahdhib_core": 0.388887964905274, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "10309", "pos": 10108, "num": "10309", "fused": 0.4569007361550852, "score_tahdhib_core": 0.4569007361550852, "n_post_horizon_hops": 0}
-{"corpus": "ahmad", "book": "ahmad", "key": "10310", "pos": 10109, "num": "10310", "fused": 0.4410175948420427, "score_tahdhib_core": 0.4410175948420427, "n_post_horizon_hops": 0}
+{"corpus": "ahmad", "book": "ahmad", "key": "10310", "pos": 10109, "num": "10310", "fused": 0.4569007361550852, "score_tahdhib_core": 0.4569007361550852, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "10311", "pos": 10110, "num": "10311", "fused": 0.4569007361550852, "score_tahdhib_core": 0.4569007361550852, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "10312", "pos": 10111, "num": "10312", "fused": 0.35111210294237716, "score_tahdhib_core": 0.35111210294237716, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "10313", "pos": 10112, "num": "10313", "fused": 0.34865537885330955, "score_tahdhib_core": 0.34865537885330955, "n_post_horizon_hops": 0}
@@ -40000,7 +40007,7 @@
 {"corpus": "ahmad", "book": "ahmad", "key": "14535", "pos": 14269, "num": "14535", "fused": 0.4273750630634592, "score_tahdhib_core": 0.4273750630634592, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "14536", "pos": 14270, "num": "14536", "fused": 0.3579881987239504, "score_tahdhib_core": 0.3579881987239504, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "14537", "pos": 14271, "num": "14537", "fused": 0.15305283050395035, "score_tahdhib_core": 0.15305283050395035, "n_post_horizon_hops": 0}
-{"corpus": "ahmad", "book": "ahmad", "key": "14538", "pos": 14272, "num": "14538", "fused": 0.2609412637455164, "score_tahdhib_core": 0.2609412637455164, "n_post_horizon_hops": 0}
+{"corpus": "ahmad", "book": "ahmad", "key": "14538", "pos": 14272, "num": "14538", "fused": 0.32707275056449836, "score_tahdhib_core": 0.32707275056449836, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "14540", "pos": 14274, "num": "14540", "fused": 0.18943849899017118, "score_tahdhib_core": 0.18943849899017118, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "14541", "pos": 14275, "num": "14541", "fused": 0.13969789617296346, "score_tahdhib_core": 0.13969789617296346, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "14542", "pos": 14276, "num": "14542", "fused": 0.2269458461917817, "score_tahdhib_core": 0.2269458461917817, "n_post_horizon_hops": 0}
@@ -40936,7 +40943,7 @@
 {"corpus": "ahmad", "book": "ahmad", "key": "15667", "pos": 15374, "num": "15667", "fused": 0.0952477924671371, "score_tahdhib_core": 0.0952477924671371, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "15668", "pos": 15375, "num": "15668", "fused": 0.0009006215293433373, "score_tahdhib_core": 0.0009006215293433373, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "15669", "pos": 15376, "num": "15669", "fused": 0.03024360698016726, "score_tahdhib_core": 0.03024360698016726, "n_post_horizon_hops": 0}
-{"corpus": "ahmad", "book": "ahmad", "key": "15670", "pos": 15377, "num": "15670", "fused": 0.02038472090022525, "score_tahdhib_core": 0.02038472090022525, "n_post_horizon_hops": 0}
+{"corpus": "ahmad", "book": "ahmad", "key": "15670", "pos": 15377, "num": "15670", "fused": 0.03024360698016726, "score_tahdhib_core": 0.03024360698016726, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "15672", "pos": 15379, "num": "15672", "fused": 0.04966134757611562, "score_tahdhib_core": 0.04966134757611562, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "15673", "pos": 15380, "num": "15673", "fused": 0.17223722171307054, "score_tahdhib_core": 0.17223722171307054, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "15674", "pos": 15381, "num": "15674", "fused": 0.42325589641725436, "score_tahdhib_core": 0.42325589641725436, "n_post_horizon_hops": 0}
@@ -42415,7 +42422,6 @@
 {"corpus": "ahmad", "book": "ahmad", "key": "17966", "pos": 17526, "num": "17966", "fused": 0.13502056758033387, "score_tahdhib_core": 0.13502056758033387, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "17967", "pos": 17527, "num": "17967", "fused": 0.27681743897988875, "score_tahdhib_core": 0.37566374697775484, "n_post_horizon_hops": 1}
 {"corpus": "ahmad", "book": "ahmad", "key": "17968", "pos": 17528, "num": "17968", "fused": 0.2531341336661148, "score_tahdhib_core": 0.2531341336661148, "n_post_horizon_hops": 0}
-{"corpus": "ahmad", "book": "ahmad", "key": "17970", "pos": 17530, "num": "17970", "fused": 0.20525195797679874, "score_tahdhib_core": 0.20525195797679874, "n_post_horizon_hops": 2}
 {"corpus": "ahmad", "book": "ahmad", "key": "17974", "pos": 17533, "num": "17974", "fused": 0.1351405975832547, "score_tahdhib_core": 0.1351405975832547, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "17975", "pos": 17534, "num": "17975", "fused": 0.16578608660794414, "score_tahdhib_core": 0.16578608660794414, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "17976", "pos": 17535, "num": "17976", "fused": 0.2099112539144482, "score_tahdhib_core": 0.2099112539144482, "n_post_horizon_hops": 0}
@@ -44607,6 +44613,7 @@
 {"corpus": "ahmad", "book": "ahmad", "key": "20874", "pos": 20345, "num": "20874", "fused": 0.24653560459461243, "score_tahdhib_core": 0.24653560459461243, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "20875", "pos": 20346, "num": "20875", "fused": 0.24653560459461243, "score_tahdhib_core": 0.24653560459461243, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "20876", "pos": 20347, "num": "20876", "fused": 0.24653560459461243, "score_tahdhib_core": 0.24653560459461243, "n_post_horizon_hops": 0}
+{"corpus": "ahmad", "book": "ahmad", "key": "20877", "pos": 20348, "num": "20877", "fused": 0.12419088521228905, "score_tahdhib_core": 0.12419088521228905, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "20878", "pos": 20349, "num": "20878", "fused": 0.24060647886971276, "score_tahdhib_core": 0.24060647886971276, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "20879", "pos": 20350, "num": "20879", "fused": 0.1647410682544197, "score_tahdhib_core": 0.1647410682544197, "n_post_horizon_hops": 0}
 {"corpus": "ahmad", "book": "ahmad", "key": "20880", "pos": 20351, "num": "20880", "fused": 0.006731538950683014, "score_tahdhib_core": 0.006731538950683014, "n_post_horizon_hops": 0}
