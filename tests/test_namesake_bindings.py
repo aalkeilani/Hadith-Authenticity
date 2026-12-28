@@ -89,7 +89,7 @@ class TestDelivered(unittest.TestCase):
     def test_the_three_files_agree(self):
         report = json.loads((OUT / "namesake_bindings.json").read_text(encoding="utf-8"))
         total = report["total"]
-        self.assertEqual((total["wrong"], total["units: new"], total["units: any scored"]), (10550, 9157, 39368))
+        self.assertEqual((total["wrong"], total["units: new"], total["units: any scored"]), (10550, 9157, 39363))
         with open(OUT / "namesake_bindings.tsv", encoding="utf-8", newline="") as handle:
             pairs = list(csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE))
         self.assertEqual((len(pairs), sum(int(p["links"]) for p in pairs)), (report["pairs"], total["wrong"]))

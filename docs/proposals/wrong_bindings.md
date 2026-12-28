@@ -7,8 +7,8 @@ of every link in all eleven books: can the written name be the name of that row'
 
 ## Answer
 
-1. **One link in five goes to a man the written name cannot be:** 65,228 of 325,394 (20.0%).
-2. **59% of the scores rest on at least one such link:** 36,069 of 60,842 scored hadiths.
+1. **One link in five goes to a man the written name cannot be:** 65,207 of 325,394 (20.0%).
+2. **59% of the scores rest on at least one such link:** 36,063 of 60,842 scored hadiths.
 3. **The true number is higher.** The check sees only names that do not fit. In 119 Bukhari hadiths read by hand, it found 81 of 177 wrong links.
 4. **A few rows cause much of it.** 15 rows take 23,166 of the wrong links (36%).
 5. **Mālik is never linked to himself in the Muwaṭṭaʾ.** He is linked to Yaḥyā b. Saʿīd in 1,108 chains and to Anas b. Mālik in 759 (and to a third man in 5). This touches
@@ -24,13 +24,13 @@ I did not measure how much any score would change.
 | Muslim | 14,797 | 24.5% | 29.9% | 22.2% | 22.2% | 2,009 of 3,649 (55%) |
 | Abū Dāwūd | 22,450 | 18.3% | 14.9% | 18.4% | 21.9% | 2,251 of 4,045 (56%) |
 | Tirmidhī | 20,323 | 13.9% | 7.7% | 14.5% | 18.7% | 1,696 of 3,603 (47%) |
-| Nasāʾī | 29,487 | 19.4% | 5.7% | 21.8% | 27.4% | 2,905 of 4,588 (63%) |
-| Ibn Mājah | 19,324 | 11.6% | 6.4% | 11.8% | 16.5% | 1,503 of 3,758 (40%) |
-| Muwaṭṭaʾ | 5,525 | 44.7% | 99.7% | 20.9% | 10.2% | 1,398 of 1,403 (99.6%) |
+| Nasāʾī | 29,487 | 19.4% | 5.7% | 21.8% | 27.3% | 2,904 of 4,588 (63%) |
+| Ibn Mājah | 19,324 | 11.5% | 6.4% | 11.8% | 16.5% | 1,501 of 3,758 (40%) |
+| Muwaṭṭaʾ | 5,525 | 44.6% | 99.7% | 20.7% | 10.0% | 1,398 of 1,403 (99.6%) |
 | Dārimī | 16,851 | 15.0% | 6.3% | 17.7% | 16.9% | 1,662 of 3,196 (52%) |
-| Ibn Khuzayma | 23,409 | 14.0% | 7.8% | 15.9% | 14.0% | 1,375 of 2,455 (56%) |
+| Ibn Khuzayma | 23,409 | 14.0% | 7.8% | 15.9% | 13.9% | 1,374 of 2,455 (56%) |
 | Ibn Ḥibbān | 47,046 | 24.8% | 78.3% | 14.4% | 14.1% | 5,550 of 6,312 (88%) |
-| Aḥmad | 97,035 | 20.9% | 18.5% | 20.9% | 23.3% | 11,987 of 21,999 (54%) |
+| Aḥmad | 97,035 | 20.9% | 18.5% | 20.9% | 23.3% | 11,985 of 21,999 (54%) |
 
 «First» is the collector's own teacher, «last» the man nearest the Prophet. Ibn Ḥibbān's first links fail because most of his teachers lived too late
 to be in the table. His teacher al-Ḥasan b. Sufyān, for example, is linked to ʿImrān b. ʿUyayna 808 times.
@@ -40,10 +40,10 @@ to be in the table. His teacher al-Ḥasan b. Sufyān, for example, is linked to
 | The written name in the wrong row | Links | Example |
 |---|---|---|
 | is an ancestor's | 37,667 | «شعبة» → Ibrāhīm b. Ṭahmān **b. Shuʿba** |
-| is not there | 12,246 | «الحسن بن سفيان» → ʿImrān b. ʿUyayna, Abū **l-Ḥasan**, brother of **Sufyān** |
+| is not there | 12,245 | «الحسن بن سفيان» → ʿImrān b. ʿUyayna, Abū **l-Ḥasan**, brother of **Sufyān** |
 | fits, but the father does not | 6,735 | «أحمد بن علي بن المثنى» → Aḥmad **b. Ḥarb** |
 | is another person's (brother, patron, son) | 4,910 | «سفيان» → Muḥammad b. ʿUyayna, **brother of Sufyān** |
-| comes later in the entry | 3,670 | «الأعمش» → al-Firyābī, whose entry says he met him |
+| comes later in the entry | 3,650 | «الأعمش» → al-Firyābī, whose entry says he met him |
 
 The rows that take the most wrong links:
 
@@ -61,7 +61,7 @@ The rows that take the most wrong links:
 ## Which row would be right
 
 For 18,577 wrong links (28%) exactly one row can be meant, either by the name alone (6,531) or because only one such man is a known teacher or student of
-his neighbours in the chain (12,046). For 35,087 several men fit, and for 11,564 no row fits. The column `likely_uid` in the table gives the proposal.
+his neighbours in the chain (12,046). For 35,084 several men fit, and for 11,546 no row fits. The column `likely_uid` in the table gives the proposal.
 **It is a proposal, not a correction:** against the hand-read chains 29 of 34 were right.
 
 ## How sure is this
@@ -80,9 +80,42 @@ his neighbours in the chain (12,046). For 35,087 several men fit, and for 11,564
 
 | File | Content |
 |---|---|
-| `wrong_bindings.tsv` | 9,536 pairs of written name and wrong row, the most frequent first, with counts per book and the likely row |
-| `wrong_bindings_units.jsonl` | the wrong links of each of the 43,053 hadiths: chain, place, written name, likely row |
+| `wrong_bindings.tsv` | 9,528 pairs of written name and wrong row, the most frequent first, with counts per book and the likely row |
+| `wrong_bindings_units.jsonl` | the wrong links of each of the 43,047 hadiths: chain, place, written name, likely row |
 | `wrong_bindings.json` | all counts |
+| `unnamed_entries.tsv` | the 43 links read for the correction below, with a verdict and a reason for each |
+
+## Correction (B17, 2026-12-28): entries for people who are not named
+
+The biographies end with entries for people a narrator leaves unnamed, such as «Nāfiʿ, from the wife of Ibn ʿUmar: she is Ṣafiyya bt. Abī ʿUbayd». They are rows 8140–8330
+and 11008–11046, and one row often holds ten of them. This audit compared the written name with the man the row opens with, so it called «Nāfiʿ from Ṣafiyya bt. Abī ʿUbayd»
+wrong, although the row has an entry for her.
+
+579 links to these rows carried a mark. In 43 of them a part of the row opens with a name of the man before. I read all 43. **21 marks were false and are taken back**
+(20 hadiths); the other 22 stay. The numbers above are corrected. 6 hadiths have no wrong link in their score any more by this audit.
+
+| Text | Links | Row | Own entry |
+|---|---|---|---|
+| Nāfiʿ, from Ṣafiyya bt. Abī ʿUbayd | 12 | 11042 | 8407 |
+| al-Walīd b. Jumayʿ, from Laylā bt. Mālik | 2 | 11044 | none but this one |
+| Sulaymān b. ʿAmr b. al-Aḥwaṣ, from Umm Jundab | 1 | 8187 | 8495 |
+| Yaḥyā b. al-Ḥuṣayn, from his grandmother Umm al-Ḥuṣayn | 1 | 8286 | 8503 |
+| Ḥumayd b. ʿAbd al-Raḥmān, from Umm Kulthūm bt. ʿUqba | 1 | 11011 | 8543 |
+| Ḥumayd b. ʿAbd al-Raḥmān al-Ḥimyarī, from three sons of Saʿd | 1 | 11011 | none: they are not named |
+| Abū l-Muthannā, from the nephew of ʿUbāda | 1 | 8307 | probably 6538 |
+| al-Nuʿmān b. Sālim, from Aws | 1 | 8276 | 583 to 586; they do not agree which Aws he is |
+| Saʿīd b. Abī ʿArūba, from Qatāda | 1 | 11014 | 2398 |
+
+**«Not false» does not mean «good».** For 17 of the 21 links the person has an entry of their own (for one of these it is only probable), and that would be the better row: the shared row mixes up
+to ten people. For Umm Kulthūm and Qatāda the shared row also speaks of another report.
+
+Marks that stay on purpose:
+
+- The man himself, whom a part of the row opens with (Manṣūr b. Ṣafiyya, Nāfiʿ, Ḥumayd b. ʿAbd al-Raḥmān b. ʿAwf): the row stands for the people he does not name, not for him.
+- A person the row does name, but as the unnamed teacher of someone else: Abū Thumāma (row 8179, 2 links), Jābir al-Juʿfī (3) and Qatāda (6) in row 11014.
+
+**Found on the way, not corrected:** the check misses the opposite mistake. 1,215 links to these rows carry no mark, and 828 of them go to row 11018, which opens with
+ʿAṭāʾ b. Yasār: about 400 are written «ʿAṭāʾ b. Yasār» and about as many «Abū Hurayra». Both have their own rows. 976 scored hadiths use one of the 1,215. I did not read them; queued as B22.
 
 ## For Pax
 
@@ -103,6 +136,7 @@ his neighbours in the chain (12,046). For 35,087 several men fit, and for 11,564
 ```
 python tools/audits/written_names.py --work DIR --workers 12
 python tools/audits/wrong_bindings.py DIR/written_names.jsonl --write --gold dev dev2 --sample 60
+python tools/audits/unnamed_entries.py DIR/written_names.jsonl
 ```
 
-The first step needs numpy and scipy and takes about 4 minutes; the second takes about 20 seconds. Test: `tests/test_wrong_bindings.py`.
+The first step needs numpy and scipy and takes about 4 minutes; the second takes about 20 seconds. The third checks the table of the correction. Tests: `tests/test_wrong_bindings.py`, `tests/test_unnamed_entries.py`.

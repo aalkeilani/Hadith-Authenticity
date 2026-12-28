@@ -74,7 +74,7 @@ class TestRealFile(unittest.TestCase):
                          {"wrong_links": sum(len(r["wrong"]) for r in lines), "wrong_links_units": len(units), "wrong_links_left_out": 0})
         self.assertEqual(self.stats["wrong_links_likely"] + self.stats["wrong_links_likely_hidden"],
                          sum(w[3] is not None for r in lines for w in r["wrong"]))
-        self.assertEqual((self.stats["wrong_links"], self.stats["wrong_links_units"]), (65228 + 10550 + 564 + 744 + 22 + 459, REPORT["units: any"] + 147 + 283 + 5 + 179))
+        self.assertEqual((self.stats["wrong_links"], self.stats["wrong_links_units"]), (65207 + 10550 + 564 + 744 + 22 + 459, REPORT["units: any"] + 147 + 283 + 5 + 179))
         self.assertEqual(self.stats["wrong_links_kin"], sum(b["bound"] for b in KIN.values()))
         self.assertEqual(self.stats["wrong_links_nobody"], NOBODY["bound"] + 124 + 112)       # B13 and B15
         self.assertEqual(self.stats["wrong_links_namesake"] + self.stats["wrong_links_probable"], REPORT["wrong"] + 7 + 3)  # 7 men before a grandfather (B14), 3 of B15

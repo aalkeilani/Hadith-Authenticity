@@ -6,6 +6,8 @@
 The judgement is `name_check` of collaboration/claude_inbox/round-A2d/a2_classify.py (D4).  The Six Books and
 Ahmad are cut by a rougher name reader than the four books of D4, so a written name is first cleaned here:
 speech words at its end, «يعني» and «هو», and two men joined by «و» (wrong only if neither fits).
+21 links whose row is the entry for the person written, though it opens with another man, count as fitting (B17,
+unnamed_entries.py).
 Stdlib only."""
 import argparse
 import functools
@@ -21,6 +23,7 @@ sys.path.insert(0, str(ROOT / "tools" / "a2"))
 sys.path.insert(0, str(ROOT / "tools" / "audits"))
 import run_a2  # noqa: E402
 from companion_effect import used_part  # noqa: E402
+from unnamed_entries import his_entry  # noqa: E402
 
 A2D = run_a2.load(ROOT / "collaboration" / "claude_inbox" / "round-A2d" / "a2_classify.py")
 A2D.units = functools.lru_cache(maxsize=None)(A2D.units)          # this copy only: a heading is read many times
@@ -191,7 +194,7 @@ def scores():
 
 def audit(units, table, graph, fused):
     """-> (counts per book, wrong pairs, every wrong link)."""
-    books, pairs, wrong = defaultdict(Counter), {}, []
+    books, pairs, wrong, entries = defaultdict(Counter), {}, [], his_entry()
     for book, scored in fused.items():
         books[book]["scored units"] = sum(f is not None for f in scored)
     for unit in units:
@@ -207,6 +210,9 @@ def audit(units, table, graph, fused):
                     count["from the section"] += 1
                     continue
                 found, place = table.check(written, uid), position(i, len(chain))
+                if found == "other" and (book, unit["pos"], c, i) in entries:
+                    found = "fits"
+                    count["the entry for this person"] += 1
                 count["links"] += 1
                 count[f"{place} {found or 'not judged'}"] += 1
                 if found != "other":

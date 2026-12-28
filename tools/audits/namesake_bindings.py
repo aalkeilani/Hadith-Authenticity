@@ -226,6 +226,7 @@ def load_judge():
 
 
 JUDGE = None
+ENTRIES = wb.his_entry()
 
 
 def start():
@@ -246,6 +247,9 @@ def audit(job):
                 if uid is None or clamped:
                     continue
                 in_score = is_scored and i in used
+                if (book, pos, c, i) in ENTRIES:            # B17: the entry for the person written
+                    count["the entry for this person (B17)"] += 1
+                    continue
                 if JUDGE.table.check(written, uid) == "other":
                     count["wrong by name (B10)"] += 1
                     hit |= {"any"} | ({"any scored"} if in_score else set())

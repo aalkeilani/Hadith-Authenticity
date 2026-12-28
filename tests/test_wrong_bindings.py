@@ -69,7 +69,7 @@ class TestDelivered(unittest.TestCase):
         report = json.loads((OUT / "wrong_bindings.json").read_text(encoding="utf-8"))
         total = report["total"]
         wrong = sum(total[f"{p} other"] for p in ("first", "middle", "last"))
-        self.assertEqual((total["links"], wrong, total["scored units with a wrong link"]), (325394, 65228, 36069))
+        self.assertEqual((total["links"], wrong, total["scored units with a wrong link"]), (325394, 65207, 36063))
         with open(OUT / "wrong_bindings.tsv", encoding="utf-8", newline="") as handle:
             pairs = list(csv.DictReader(handle, delimiter="\t", quoting=csv.QUOTE_NONE))
         self.assertEqual((len(pairs), sum(int(p["links"]) for p in pairs)), (report["pairs"], wrong))

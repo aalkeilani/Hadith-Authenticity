@@ -8,7 +8,7 @@ say») and pieces of sentences («wearing silk and brocade»). The engine looks 
 ## Answer
 
 1. **459 more links go to the wrong row**, on 440 hadiths. The Explorer now marks them.
-2. **370 stored scores use one.** Counting B10 to B14 as well, 39,877 of 60,842 scored hadiths (66%) rest on at least one marked link, 153 more than before.
+2. **370 stored scores use one.** Counting B10 to B14 as well, 39,872 of 60,842 scored hadiths (66%) rest on at least one marked link, 153 more than before.
 3. **In 223 of the 459 the text does name someone, and the engine has someone else.** For 138 of these I could say which row is likely meant.
 4. The other 236 name nobody: «one who heard», «a man of Banū Salīṭ», or no person at all («buying food before taking possession of it»).
 5. 103 of the 604 links I read are right, and 42 stay open: the row could be the one meant, or I could not tell.
@@ -65,8 +65,8 @@ The second group is new. B13 only said that such pieces exist.
 Some rows of the biographical works are entries **for** an unnamed person: «ʿAṭāʾ b. Yasār, from a man of Egypt». Where the text says exactly that, the link is as good as it can be.
 B13 had marked three such links. They are no longer marked (744 links on 706 pages, 578 scores, in `no_name.md`).
 
-**B10 has the same mistake, and it is not corrected yet.** At least 12 of its marks are on «Nāfiʿ from Ṣafiyya bt. Abī ʿUbayd», bound to row 11042, which says «Nāfiʿ from the wife of Ibn ʿUmar: she is
-Ṣafiyya bt. Abī ʿUbayd». These rows often list ten unnamed people at once, so it is not simply «right» either. Queued as B17.
+**B10 had the same mistake; B17 corrected it** (21 marks taken back, see `wrong_bindings.md`). 12 of them were on «Nāfiʿ from Ṣafiyya bt. Abī ʿUbayd», bound to row 11042, which says «Nāfiʿ from the wife of Ibn ʿUmar: she is
+Ṣafiyya bt. Abī ʿUbayd». These rows often list ten unnamed people at once, so it is not simply «right» either. 17 of the 21 have a better row.
 
 ## For Pax
 

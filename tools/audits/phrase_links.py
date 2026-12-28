@@ -26,6 +26,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from grandfather_links import marked_before as marked_by_four  # noqa: E402
 from no_name import DOCS, ROOT, holds_a_name, no_name, words  # noqa: E402
+from unnamed_entries import his_entry  # noqa: E402
 
 TABLE = DOCS / "phrase_links.tsv"
 FIELDS = ("group", "book", "pos", "chain", "link", "written", "row", "verdict", "likely")
@@ -118,7 +119,7 @@ def main():
     from wrong_bindings import scored_part, scores
     rows = (ROOT / "data" / "canonical" / "tahdhib_merged_v49ks.jsonl").read_text(encoding="utf-8").splitlines()
     headers = [" ".join((json.loads(line).get("header") or "").split()) for line in rows]
-    found = find(map(json.loads, args.names.open(encoding="utf-8")), name_words(headers), marked_before())
+    found = find(map(json.loads, args.names.open(encoding="utf-8")), name_words(headers), marked_before() | his_entry())
     if args.list:
         for (book, pos, c, i), (group, chain) in found.items():
             print(f"{group}\t{book}@{pos}:{c}:{i} -> {chain[i][1]} [{headers[chain[i][1]][:55]}] |",

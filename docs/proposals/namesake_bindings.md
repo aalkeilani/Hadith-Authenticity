@@ -7,8 +7,8 @@ name*. This audit looks for those among the 260,166 links that B10 did not call 
 
 ## Answer
 
-1. **10,550 more links go to the wrong man**, on 9,157 hadiths. With B10's 65,228 that makes 75,778 of 325,394 links (23.3%, was 20.0%).
-2. **65% of the scores now rest on at least one wrong link:** 39,368 of 60,842 scored hadiths (B10: 36,069).
+1. **10,550 more links go to the wrong man**, on 9,157 hadiths. With B10's 65,207 that makes 75,757 of 325,394 links (23.3%, was 20.0%).
+2. **65% of the scores now rest on at least one wrong link:** 39,363 of 60,842 scored hadiths (B10: 36,063).
 3. **Two thirds of it is a handful of famous by-names.** «الزهري» after the first link is linked to al-Zuhrī's own row in 2 of 3,946 places. «الأوزاعي»
    (876) and «أبو قلابة» (196) never reach their man, and «الشعبي» (832) reaches him only by a second row, 119 times.
 4. **The true number is still higher.** In the hand-read Bukhari chains these checks find 21 of the 71 wrong links that B10 missed.

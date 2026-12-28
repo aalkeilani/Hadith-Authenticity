@@ -11,7 +11,7 @@ name and takes a row whose heading happens to hold the word.
 ## Answer
 
 1. **744 more links go to the wrong row**, on 706 hadiths. The Explorer now marks them.
-2. **578 stored scores use one.** Counting B10, B11 and B12 as well, 39,719 of 60,842 scored hadiths (65%) rest on at least one marked link, 228 more than
+2. **578 stored scores use one.** Counting B10, B11 and B12 as well, 39,714 of 60,842 scored hadiths (65%) rest on at least one marked link, 228 more than
    before.
 3. **530 of the 744 stand for a real person the text does not name** («رجل», «شيخ من أهل المدينة»). The other 214 are no person at all: the chain reader took
    part of the sentence for a name («هذا من» in «سمعت هذا من …», «بشيء», «ذلك»).
