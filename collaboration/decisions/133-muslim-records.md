@@ -1,6 +1,6 @@
 # 133: Muslim's records without a number of their own
 
-Status: ruled, 2026-12-28 (Antigravity, review 144): option C, with the rules below. Not built yet.
+Status: ruled, 2026-12-28 (Antigravity, review 144): option C, with the rules below. Binder built (`engine/fusion_v49e19.py`, `engine/muslim_attach.py`); downstream files and code review are open.
 
 **Correction.** The table under Measurements is wrong: the script read the number of a chapter heading, «(B) باب», as a hadith serial
 (669 units and 23 other records). Corrected, with the records in page order: 1,154 attached records share the unit's serial, 479 have another
@@ -65,3 +65,27 @@ C keeps the routes Muslim himself gives as corroboration, which the score alread
    other ten books or the frozen benchmarks; hand-read samples. Review 144, sections 3 to 5, has the full list.
 
 The prototype figures of the review (Muslim scored 4,681 before, 4,695 after; median 0.284 before, 0.301 after) are to be reproduced by the build.
+
+## Build of the binder (e19)
+
+7,495 records: 5,749 with a unit, 1,155 attached to a unit with the serial of the unit before them, 418 to another unit, 3 refused as too far, 62 whose
+serial has no unit, 108 without a serial (six slashed or misprinted serials are read, which the review counted as none).
+
+| Muslim | e18 (v68) | A, cut only | C, e19 |
+|---|---:|---:|---:|
+| units with a chain | 5,542 | 5,529 | 5,539 |
+| scored | 4,681 | 4,647 | 4,733 |
+| median / 90th percentile | 0.284 / 0.505 | 0.280 / 0.469 | 0.302 / 0.531 |
+| scored units with several chains | 884 | 664 | 1,497 |
+| fused below the best single chain | 14 | 6 | 10 |
+
+- Against v68: 71 gain a score, 19 lose it, 741 rise, 138 fall; 604 move by more than 0.1. None of the 19 is lost against A.
+- 1,575 chains enter: 740 whole, 751 completed at «بهذا الإسناد», 84 joined at a shared narrator. 734 find no anchor, 37 end on another row
+  after joining, 2 hold one man twice, 1 goes on with «بلغنا». No attached chain ends on a man who is neither a Companion nor in the unit.
+- The largest falls are units that carried other hadiths: N 12, 0.994 to 0.148 (18 chains, one its own).
+- Beyond the ruling, for attached records only: the heads of «… كلهم عن الأعمش، بهذا الإسناد» take the one shared name (151 more chains), and a
+  marker right after Muslim's own two shaykhs is passed over when a later one follows.
+- Hand reading, author's own seeds: 62 joined chains, 59 right. The three faults gave three rules («بلغنا», «بهذا الحديث عن», the marker); after
+  them 7 units changed, all for the better.
+- Known limits: nested markers («جميعا عن الثوري. كلاهما عن منصور») can put a head behind the wrong one (N 116, serial 1434; unit 3845). Five units
+  score lower than under A, where an attached chain gives a Companion a teacher. Not measured yet: clusters, A2, Items D and G, other books.
