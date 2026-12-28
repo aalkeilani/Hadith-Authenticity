@@ -309,3 +309,15 @@ Seven files changed; the ones they replaced are in `data/artifacts/canonical_pre
 - Clusters `stem14`: 5,902 clusters (was 5,809); 4,961 fused; mean gain +0.099; 3 negative gains. Muttafaq 239, fused median 0.494.
 - Item D v9: `gate_bad` 0. Item G v9: 7,557 rows, 0 NaN or inverted, 1 zero-width; median width 0.109, p90 0.172.
 - Known faults carried: those of the stack above except this book's page order; 6146 and 6847 stay cut; Muslim's records without a number of their own are glued to the unit before them.
+
+## Canonical stack of decision 133: Muslim's records (binder e19; reviews 144 to 146)
+
+Seven files changed; the ones they replaced are in `data/artifacts/canonical_pre146/`. The Musnad, the Item-6 books and the other five of the Six Books keep their scores.
+
+- Muslim: 4,733 scored (was 4,681; +71 / -19), median 0.302 (was 0.284); 737 scores rise, 138 fall. All corpora: 62,723 scored units (was 62,671).
+- Tirmidhi blind, 'Ilal Mode A and B, Daraqutni, binder golden, A2 acceptance: unchanged (run by Antigravity on the final files, review 146).
+- A2 labels (`a2_labels_v8.jsonl`, 73,135 chained units): MARFU_MUSNAD 49,500, MARFU_HUKMAN 680, MARFU_MURSAL 411, MAWQUF 1,545, MAQTU 1,042, UNRESOLVED 19,957.
+- Clusters `stem15`: 6,094 (was 5,902); 5,151 fused; mean gain +0.101; 5 negative gains (was 3). Muttafaq 342 fused, median 0.510 (was 239, 0.494). Of the
+  pairs of a Bukhari and a Muslim unit 163 are gained and 10 real ones lost.
+- Item D v10: `gate_bad` 0. Item G v10: 7,557 rows, 0 inverted, 2 zero-width; median width 0.109, p90 0.172.
+- Known faults: three A2 labels are lost to the closing phrase "or as he said"; 62 of Muslim's records have no unit; nested hawala markers can misplace a head.
