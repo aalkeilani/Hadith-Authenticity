@@ -142,4 +142,60 @@ Hand-read a fresh stratified 40-unit sample (`seed 15483`) across all 7 books (`
 4. **Continuation:** if `<X>` is followed directly by a transmission verb (`حدثني / أخبرني / سمعت / عن`, e.g. `ahmad 24` `قال: قال ابن شهاب: أخبرني...`), continue chain extraction; otherwise `<X>` terminates the chain.
 5. **Adoption gate:** report blind-sample precision separately for (i) units whose prior terminal was non-Companion vs (ii) units whose prior terminal was already a Companion; if slice (ii) leaks `> 5%` scene speakers, tighten scene blocks before merge.
 
+---
+
+## Second look (80fc92f)
+
+Reviewed: commit `80fc92f` on `claude/138-binder-e21` (`git diff 64e13e3 80fc92f`).
+Checked read-only: `b154d`, `bench154d`. Scratch written only in `rev154b`. Zero other tracked files changed; no permission blocked any check.
+
+### Verdict
+
+**MERGE** — all five reader fixes and all three factual record errors are resolved cleanly with zero regressions, both beyond-remedy additions (`_PRAISE`, `_KIN_IS`) are sound and verified harm-free across all 7 books, all acceptance goldens and frozen benchmarks pass, all canonical hashes match `b154d` and `MANIFEST.md`, and the Item G diff is completely explained with zero Monte Carlo drift.
+
+### 1. Code Diff and Exhaustive 29-Unit Before/After Audit (`9ac4f6e` vs `80fc92f`)
+
+- **Diff scope (`git diff 64e13e3 80fc92f -- engine/fusion_v49e21.py`, `+19/-11`):** strictly inside `extract_all_chains`, its helpers (`_VERB_AT`, `_NEXT_UNIT`/`_second_path`, `_ADDRESSED`, `_PRAISE`/`_KIN_IS`/`_trim_terminal`, `_aside_said`/`_SAME_AGAIN`, `segs`), and the header docstring. AST check: `0` duplicate function defs. Determinism: `0` repeat diffs and `0` `CR/LF` vs `LF` diffs across 2,100 units (300/book × 7). `'§'` marker appears `0` times in the corpus.
+- **All 29/29 changed units across all 7 books read against Arabic text, `e20`, `9ac4f6e`, and `80fc92f` bindings/scores/A2 (`0` score-only diffs outside these 29):**
+  1. **Fix 1 (`- وهو` guard in `_trim_terminal`, 8 units):** restores `tirmidhi 2401` (`2573 -> 6615`, `0.1033 -> 0.1682`), `nasai 96` (`None -> 6752`, `None -> 0.3379`), `nasai 1443` (`7667 -> 5748`, `0.1238 -> 0.1751`), `nasai 2139` (`2855 -> 3482`, `0.0785 -> 0.0967`), `nasai 3001` (`None -> 4785`, `None -> 0.3170`), `nasai 3859` (`1382 -> 445`, `0.1991 -> 0.2160`, `UNRESOLVED -> MAQTU`), and `ahmad 14538` (`2611 -> 8647`, `0.2609 -> 0.3271`, `UNRESOLVED -> MARFU_MUSNAD`). Documented trade-off: `ibnmajah 3236` reverts `0.2259 -> None` (its e20 state).
+  2. **Fix 2 (`_NEXT_UNIT` stop in `_second_path`, 4 units):** exact 4 boundary leaks removed (`bukhari 2253`, `ahmad 1147, 1284, 17970`), eliminating `ahmad 17970`'s spurious score (`0.2053 -> None`) and spurious `MARFU_MUSNAD -> UNRESOLVED`. Checked all 13 corpus units with `_NEXT_UNIT < 400` and `_SECOND`/`_GOES_ON`: `0` `_GOES_ON` interactions, `0` side effects.
+  3. **Fix 3 (`قرات علي|قرئ علي` in `_VERB_AT` & `segs`, 1 unit):** `ahmad 10310` route 2 `'قرات علي عبد الرحمن'` (`4428`) -> `'عبد الرحمن'` (`3426` Ibn Mahdī), `0.4410 -> 0.4569`. Exact 1 diff, `0` side effects.
+  4. **Fix 4 (`_SAME_AGAIN` in Rule D `_aside_said`, 1 unit):** `abudawud 996` collapses duplicate `'عبد الله', 'عبد الله'` to single `'عبد الله'` across all 6 routes, removing the fake `3482 -> 9114` hop (`0.4653 -> 0.5412`, sole hit across all 7 books). Verified `a2_labels_v12.jsonl`: A2 flips `MARFU_MUSNAD -> UNRESOLVED` (`conflict`) solely because the raw text prints `عن عبد الله` twice around the aside and `a2_classify3.py` matches the first occurrence; the chain itself is right and `138-binder-e21.md` states this accurately.
+  5. **Fix 5 (`_ADDRESSED` request-to-narrate guard, 1 unit):** `ahmad 15670` drops story-hero `'معاويه'` (`9362`) above Companion `10397`, restoring `0.0204 -> 0.0302` and `UNRESOLVED -> MARFU_MUSNAD`. Exact 1 diff, `0` side effects.
+
+### 2. Ruling on Beyond-Remedy Additions (`_PRAISE` and `_KIN_IS`)
+
+- **`_PRAISE` (`12` units changed; `0/12` harm) — SOUND, KEEP:**
+  - Directly binds `البراء` (`652`) in 6 Six-Books units where both e20 and `9ac4f6e` failed (`bukhari 697, 820`, `muslim 197, 198`, `abudawud 620`, `tirmidhi 280` — all 6 gain scores and `UNRESOLVED -> MARFU_MUSNAD`, and `muslim 197` leaves `lost.jsonl`).
+  - Also turns raw `bind_chain` from `None` to `652`/`7302` on `ahmad 18511, 18657` (`البراء -`) and `ahmad 7834` (`ابا هريره -`) — note that in `musnad_ahmad_scored`, the Musnad section clamp had already rescued those 3 so their scores/labels did not move, whereas raw binding now succeeds without the clamp.
+  - Cleans trailing `-` on 3 still-unbound units (`bukhari 4657`, `muslim 140`, `ahmad 18923`) with zero harm.
+  - *(Non-blocking note: `_PRAISE` is a narrow 7-stem allowlist where 4 stems hit 1 unit each and `يحدث`/`يقول` hit 0; `عندنا` in `muslim 140` and `ابن اخي` in `ahmad 18923` are identity/kinship glosses rather than praise, though stripping both is harmless because neither binds.)*
+- **`_KIN_IS` (`2` units changed; `2/2` wins, `0` harm) — SOUND, KEEP:**
+  - Replaces explicit parenthetical kin-identity gloss `^(?:عمه|جده|خاله)\s*-\s*وهو\s+([^-]+?)\s*-?$` with the named narrator: `nasai 160` (`عمه - وهو عبد الله بن زيد -` -> `عبد الله بن زيد`, `8377 -> 9101`, `0.2335 -> 0.4191`, `UNRESOLVED -> MARFU_MUSNAD`) and `ahmad 20877` (`جده - وهو جابر بن سمره -` -> `جابر بن سمره`, `None -> 834`, `None -> 0.1242`, `UNRESOLVED -> MARFU_MUSNAD`). Verified raw `bind_chain` returns `None` on both without `_KIN_IS`.
+
+### 3. Acceptance Goldens and Frozen Benchmarks (Aggregates Only) — ALL PASS
+
+Executed in `rev154b/bench_run` using exact repo `engine/fusion_v49e21.py` and canonical files (staging `ilal_bound.jsonl` alongside `ilal_bound_ent4.jsonl` for Dāraquṭnī):
+
+| gate | `e20 / v70 / v11` | `e21 (80fc92f) / v71 / v12` | status |
+|---|---|---|---|
+| **A2 acceptance** (`golden_a2_labels.jsonl`, agg.) | IH-remapped: matched `83/91`, exact `63/83`, decided `62/66`, hl `60/60` (`+mursal 62/63`) | **identical (`0` diffs; `0` Item-6 flips)** (unremapped `63/83`, `61/65`, `0` diffs) | PASS |
+| **Binder golden** (`golden_terminal_pairs.jsonl`, agg.) | `routes_137` `29/1/20`; `data/units` `46/2/2`; IH-remapped `38/1/11` | **identical (`0` diffs in all 3 modes)** | PASS |
+| **ʿIlal binding** (`ilal_bind_ent4.py` on `e21`) | `174/269`, `C3DB8C03B2EF3D4E` | `174/269`, **`C3DB8C03B2EF3D4E`** (byte-exact) | PASS |
+| **Dāraquṭnī** (`daraqutni_eval_item5d.py`, gate `>=74/92`) | `79 / 78 / 79` (`0` unass.) | **`79 / 78 / 79`** (`0` unass., identical) | PASS |
+| **ʿIlal Mode A** (`ilal_score_ent28.py`, `v71` as `v60`) | frozen `39/73/52`; best `42/75/52` (`n=106`) | **frozen `39/73/52`; best `42/75/52`** (identical) | PASS |
+| **ʿIlal Mode B** (`ilal_score_b_ent26.py`) | `51/88 = 0.58` | **`51/88 = 0.58`** (identical) | PASS |
+| **Tirmidhī blind** (`tirmidhi_validate_v62.py`) | `n=2,286 \| ρ 0.287 / 0.288 \| AUC 0.709` | **`n=2,292 \| ρ 0.285 / 0.286 \| AUC 0.709`** | PASS |
+| **Sufyān → al-Zuhrī Δ** (`pass2_delta_pair_rank10.jsonl`) | `-0.622` (`sd 0.525`) | **`-0.622`** (`sd 0.525`, unchanged) | PASS |
+
+### 4. Hashes, `b154d` Parity, Item G Diff, and Corrected Record Figures — ALL VERIFIED
+
+- **`data/canonical/MANIFEST.md`:** `17/17` table hashes + `8/8` inline hashes (`25/25`) exact.
+- **Canonical vs `b154d`:** `9/9` rebuilt canonical files full SHA-256 byte-exact; `item6_books_fused_v12.json == canonical_pre154/item6_books_fused_v11.json` (`0100168FF7E75830`); `14/14` `b154d/*.err` are `0` B; `20/20` staged inputs exact; `b154d/fusion_v49e21.py` differs from repo `engine/fusion_v49e21.py` only by 2 docstring lines (`0` executable code diffs).
+- **`report_layer_intervals_v14.jsonl` (`1,336+ / 1,330-` lines; `7,551 -> 7,557`, `+6` rows) — SOUND:**
+  - **Zero Monte Carlo draw drift:** all `6,441` identical `(unit, bound_chains)` rows present in both `64e13e3` and `80fc92f` have **bit-exact identical** `mc_mean / S_05 / S_50 / S_95` (`diff_MC = 0`, global `np.random.default_rng(20261123)` draws are independent of the unit sample).
+  - **1 real shared-row change:** `tirmidhi 2401` (`key=2358`, `fused 0.1033 -> 0.1682`, `S_50 0.0971 -> 0.1581`) from Fix 1.
+  - **Stratified decile resampling (`1,109` old-only, `1,115` new-only):** restricted strictly to the 7 changed books (`bukhari 126`, `muslim 138`, `abudawud 276`, `tirmidhi 24/30`, `nasai 316`, `ibnmajah 29`, `ahmad 200`; **`0` rows changed in all 4 Item-6 books**). Adding/moving scored units shifts sorted decile slice boundaries before `random.Random(112).sample(chunk, 50)`, also changing the remaining ~`214` diff lines via dict insertion order; in Tirmidhi, the resampled 500 overlapped 6 fewer graded units (ungraded `160 -> 166`, graded `2,391 -> 2,391`), explaining `+6` rows.
+- **Corrected docs (`collaboration/decisions/138-binder-e21.md`, `docs/BENCHMARKS.md`, `README.md`):** re-ran `measure_138.py` (`lost.jsonl`, `moved.jsonl`, `low.jsonl`, `flips.jsonl` `4/4` byte-identical to `b154d`), the 7×6 changed-units table (`1,246` total, `10` zero-chain units), and `round-151/audit_chains.py` (`61, 44, 47, 15, 32, 14, 227`). Every number in all three docs reproduces to the last digit, and all 3 factual record errors from the first look (A2 demotions incl. `abudawud 996`, 4 vs 7 adjacent-dup units, 35 losses + 5/5 split of the 10 zero-chain units) are corrected.
+
 STATUS: DONE
