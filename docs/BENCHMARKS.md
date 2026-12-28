@@ -355,3 +355,14 @@ Seven files changed; the ones they replaced are in `data/artifacts/canonical_pre
 - Item D v13: 63,205 rows, `gate_bad` 0. Item G v13: 7,569 rows, 0 inverted, 2 zero-width (newly sampled, scores unchanged); median width 0.108, p90 0.171. Tirmidhi AUC 0.709 fused, 0.710 median.
 - Item-6 dev golden 95/100, the same misses. Planted joined routes, 600, seed 777: both routes right 76%, second left out 15%, wrong 9%.
 - Known faults: 12 second routes are left out because the book does not show their teacher; Darimi 1034, 1117 and 3050 are still joined in part, likewise Ibn Hibban 2620 and Ibn Khuzayma 136.
+
+## Canonical stack of decision 138: binder e21 (review 154)
+
+Nine files changed; the ones they replaced are in `data/artifacts/canonical_pre154/`. The Item-6 books keep their scores, byte for byte. Counts, checks and losses: decision 138.
+
+- Scored units: 63,488 (was 63,205). Bukhari 6,405, Muslim 4,884, Abu Dawud 4,118, Tirmidhi 3,651, Nasai 4,855, Ibn Majah 3,752, Ahmad 22,170. 38 scores are lost, 321 gained. Medians fall by at most 0.002.
+- Tirmidhi blind: n 2,292, rho 0.284 fused, 0.285 single, AUC 0.708 (was 2,286, 0.287, 0.288, 0.709). 'Ilal binding (bytes), Mode A and B, Daraqutni 79/78/79 and the binder golden: unchanged.
+- A2 labels (`a2_labels_v12.jsonl`, 73,662 chained units): MARFU_MUSNAD 52,374, MARFU_HUKMAN 722, MARFU_MURSAL 422, MAWQUF 1,598, MAQTU 1,085, UNRESOLVED 17,461.
+- Clusters `stem19`: 6,848 (was 6,797); 5,854 fused; mean gain +0.100; 4 negative gains (was 5). Of the pairs of a Bukhari and a Muslim unit 9 are gained and none lost.
+- Item D v14: 63,488 rows, `gate_bad` 0. Item G v14: 7,551 rows, 0 inverted, 0 zero-width; median width 0.108, p90 0.171.
+- Known faults: about 690 units leave out a Companion after «قال: قال»; 125 Bukhari chains bind Ibn Abi Uways to Ibn ʿUlayya (both older than this stack).
