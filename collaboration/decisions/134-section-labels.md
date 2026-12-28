@@ -1,6 +1,6 @@
 # Decision 134: chapter headings inside the hadith texts of the Muwatta, Darimi and Ibn Khuzayma
 
-Status: **ruled (147), built; code review open (149).** The canonical files wait for the shared rebuild of decision 135.
+Status: **ruled (147), built, reviewed (149: code and data pass; this record corrected as it asked).** The canonical files wait for the shared rebuild of decision 135.
 
 ## Question
 
@@ -29,13 +29,16 @@ body, whatever its length. A line that also holds a numbered hadith stays. `stri
 | heading lines left | 0 | 0 | 0 |
 | units in a cluster, before / after | 284 / 285 | 302 / 336 | 481 / 540 |
 
-- The last unit of Ibn Khuzayma falls from 177,073 to 10,353 characters: the export prints 703 headings after it.
+- The last unit of Ibn Khuzayma falls from 177,073 to 10,353 characters: 704 heading lines leave it.
+- "Heading lines left: 0" counts lines that begin with a heading word. Six units of the Muwatta keep the second line of a heading that the export broke after a bare «باب» (8 headings); no label or cluster depends on them.
 - Four long lines of the Muwatta (units 1831, 1848, 1849, 1869) are whole chapters «باب … قال مالك …» without a number. They belong to no hadith before them and leave its body with the heading.
 - **A2:** four labels change, all in these books: Darimi 498 and Ibn Khuzayma 524 MARFU_MUSNAD to MAWQUF, 3400 MAWQUF to MARFU_MUSNAD, 4439 MARFU_MUSNAD to UNRESOLVED. The Prophet or the speaker stood in the heading.
 - **Clusters:** 6,094 before, 6,132 after; fused 5,151 and 5,185; negative gains 5 and 5. Pairs: 324 gained, 22 lost.
-- **The 22 lost pairs, all read:** 16 have the same words as before and are lost because the search follows the rarest word; they are real matches. Two were false, held together by the same
-  headings (Darimi 1403/1404, Ibn Khuzayma 4251/4273). Four are real matches of one unit, Ibn Khuzayma 475: its text loses the heading that ended it, and the matn cutter then fails (backlog).
-- Scores and chains do not change, so the Six Books, Musnad and Item-6 score files stay.
+- **The 22 lost pairs, all read: 21 real, 1 false** (numbers here are the clusters' `pos`, which is `seq` - 1; elsewhere in this record they are `seq`):
+  - 16 have the same words as before and are lost because the search follows the rarest word, whose count moved.
+  - 5 belong to two units, Ibn Khuzayma `pos` 475 (4 pairs) and Darimi `pos` 1404 (1 pair, a «مثله» route of 1403). Their text now ends sooner and the matn cutter `_CHAIN_RE9` takes the
+    whole rest for isnad. Backlog.
+  - 1 was false: Ibn Khuzayma `pos` 4273 («بمثل حصى الخذف») was read as a reference to the hadith before it and took the words of 4251, which had enough words only because of its heading.- Scores and chains do not change, so the Six Books, Musnad and Item-6 score files stay.
 
 ## Corrections to the first version of this record
 
