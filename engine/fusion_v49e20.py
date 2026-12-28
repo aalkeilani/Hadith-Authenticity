@@ -35,6 +35,7 @@ v49e20 (decision 135, ruling 148) = v49e19 + a reader (extract_all_chains) that 
   «وكان قد أدرك النبي ﷺ») when a transmission word follows it. A name directly followed by the blessing is the Prophet, not a
   narrator. A second route beside the man («أو عن», «وعن») is left as it was. If no chain is left, the text is read without H.
   The same man met twice in a row («شعبة، وحجاج، عن شعبة») stays one man when H read him.
+- J: Muslim's bracket «(قال إسحاق: أخبرنا. وقال الآخرون: حدثنا) معاذ بن هشام» is read as «حدثنا معاذ بن هشام».
 - I: «سمعان» is a name, not the verb «سمع»: «النواس بن سمعان», «سعيد بن سمعان». «سمعت أبا القاسم» is the Prophet.
 - F (WAVE2): «عن عروة أن عائشة قالت», «أن أبا هريرة كان يقول», «أن ابن عمر سئل»: the person is the source and is added, when the
   words before «أن» are clean, the name has the form of a name and the verb is one of speech, question or hearing.
@@ -406,12 +407,12 @@ _ONWARD = re.compile(r'\sف(?:حدثه|حدثته|اخبره|اخبرته|حدث
 # CHAIN_RE does not know follow the name, so it passed over the man. Where a transmission word stands directly after the last
 # mention and CHAIN_RE found nothing there, the name is read by its form. The chain goes on when, after a short remark closed by a comma,
 # a transmission word follows; otherwise it ends there.
-_HOLE = re.compile(_HONX + r'[\s،.؛:]*(?:(?:قال|قالت|قالا|قالوا|يقول|يحدث|انه|انها|جميعا|كلاهما)[\s،:]+){0,3}(?:' + _VB + r'|عن)\s+' + _XNAME)
+_HOLE = re.compile(_HONX + r'[\s،.؛:]*(?:^و)?(?:(?:قال|قالت|قالا|قالوا|يقول|يحدث|انه|انها|جميعا|كلاهما)[\s،:]+){0,3}(?:' + _VB + r'|عن)\s+' + _XNAME)
 _HOLE_ANNA = re.compile(_HONX + r'[\s،.؛:]*(?:' + _ANNA + r'[\s،؛:]*)?ان\s+' + _XNAME + r'\s*،?' + _HONX + r'،?\s*' + _ANNA)  # «أن عائشة زوج النبي ﷺ أخبرته»
 _REMARK_ON = re.compile(r'(?P<r>[^"“«﴿]{0,110}?)[\s،.)\-:]\s*(?:(?:قال|قالا|قالوا)[:\s،]*)?(?=(?:' + _VB + r'|عن)\s+(?!رسول|النبي|نبي)|ان\s+(?:[^\s،.:]+\s+){1,8}?(?:حدثه|حدثهم|حدثته|حدثهما|حدثها|اخبره|اخبرهم|اخبرته|اخبرهما|اخبرها)[\s،:])')
 # words that end the isnad, and words that begin another route beside this one
 _REMARK_END = re.compile(r'(?:^|[\s،.:(\-])(?:و?نحوه|و?مثله|بمثله|بنحوه|بهذا|باسناده|بمعناه|و?ف?ذكره?|حين|لما|كان|كانت|كنا|في(?!\s+(?:حديثه|هذا الحديث|غير هذا))|ان|رايت|مره|يا|النبي|رسول|ثم|اذا|قلت|عجبت|نهي|مثل|قوله|و(?:' + _HV + r'))(?=[\s،.:]|$)')
-_REMARK_OTHER = re.compile(r'(?:^|[\s،.:(\-])(?:او|و\s?عن|ام|احدهما|وقال(?!\s+الاخر))(?=\s|$)')  # «وقال الآخران: حدثنا» is wording, not a route
+_REMARK_OTHER = re.compile(r'(?:^|[\s،.:(\-])(?:او|و\s?عن|ام|احدهما|وقال(?!\s+الاخر|\s*:))(?=\s|$)')  # «وقال الآخران: حدثنا» is wording, not a route
 _LAQAB = {'الاعرج', 'الاعمش', 'الازرق', 'الاحول', 'الاكبر', 'الاصغر', 'الطويل', 'الحذاء', 'القطان', 'الاسود', 'الاحمر', 'السمان', 'الاشجع', 'البناني'}
 _REMARK_ASIDE = re.compile(r'(?:^|(?<=\s))ثم (?=من |ال\S+ي\b|احد )|و?ذكر (?:اخر|رجلا اخر|كلمه)|(?:ادرك|راي|صحب|خدم|خادم|صاحب|اصحاب|مولي|مع|زوج)\s+(?:النبي|رسول الله|نبي الله)')
 _ASKED = re.compile(r'(?:سال|يسال|سئل|تسال|سالته|سالت|يسئل|نهي|ينهي)(?:\s+[^\s،.:؛]+){0,5}\s*$')
@@ -430,7 +431,7 @@ def _hole(seg, end, start, first):
     if _BLESSED.match(seg, end) or re.search('[﴿﴾؟!]', n):  # «سمعت أبا القاسم ﷺ», «سمعت الصادق المصدوق ﷺ»: the Prophet himself
         return None
     on = _REMARK_ON.match(seg, end)
-    if on and _REMARK_OTHER.search(on['r'] + ' ' + seg[on.end():on.end() + 1]) or _REMARK_OTHER.match(seg, end) or seg[end:end + 8].lstrip(' ،').startswith(('او ', 'وعن ', 'و عن ')) or re.match(r'[\s،.]*وقال (?!الاخر)', seg[end:end + 14]):
+    if on and _REMARK_OTHER.search(on['r'] + ' ' + seg[on.end():on.end() + 1]) or _REMARK_OTHER.match(seg, end) or seg[end:end + 8].lstrip(' ،').startswith(('او ', 'وعن ', 'و عن ')) or re.match(r'[\s،.]*وقال (?!الاخر|\s*:)', seg[end:end + 14]):
         return None  # «عن أبي سعيد، أو عن أبي الهيثم عن أبي سعيد»: read as before
     if on and _REMARK_END.search(_REMARK_ASIDE.sub(' ', on['r']) + ' '):
         on = None
@@ -595,6 +596,9 @@ _JOINT_AND = re.compile(r'(?<!\sابو)(?<!^ابو)(?<!\sابا)(?<!^ابا)(?<!
 _FROM_BOOK = re.compile(r'\s+(?:من|في)\s+كتابه?\s*:?$')
 _NOT_NAME_WORD = re.compile(r'^ابا القاسم[\s\-]*$|(?:^|\s)طائفه(?=\s|$)|(?:^|\s)(?:[وفبل]?(?:رسول|النبي|باب|كتاب)|نبي الله|صلي الله عليه وسلم)(?=\s|$)')
 _PARTICLE = {'من', 'عن', 'ما', 'ان', 'لا', 'لم', 'قد', 'هو', 'هي', 'في', 'ثم', 'كم', 'او', 'اي', 'يا', 'به', 'له', 'لو', 'اذ', 'بن', 'ام', 'بل', 'هل', 'نا', 'ح', 'كل', 'ذا', 'ذي'}
+# v49e20 J: «حدثنا يحيى وقتيبة (قال يحيى: أخبرنا. وقال الآخران: حدثنا أبو عوانة) عن قتادة», «… وقال الآخرون: حدثنا) معاذ بن هشام»: the
+# bracket only tells who said «حدثنا» and who «أخبرنا»; the last verb stands for all
+_WORDING = re.compile(r'\(\s*(?:قال\s+[^():]{2,45}:\s*' + _HV + r'[\s.،]*)(?:و?قال\s+[^():]{2,45}:\s*' + _HV + r'[\s.،]*)*و?قال\s+[^():]{2,45}?:?\s*(?P<v>' + _HV + r')(?P<n>[^():]{0,70})\)')
 def _same_man(a, b):
     f = lambda n: re.sub(r'^اب[ياو] ', 'ابو ', re.sub(r'\s*[(\-].*$', '', n).strip())
     return f(a) == f(b)
@@ -608,6 +612,8 @@ def extract_all_chains(body, route=None, joint=True, by_form=True):
     body = _DOTS.sub(' ', body)  # v49e12 D11: page-gap dots inside a name (Musnad text)
     body = _HAWALA_PAREN.sub(' ح ', body)  # v49e12 D11: «(ح)» is the hawala mark
     body = _REMARK.sub(' ', body)  # v49e20 E
+    if by_form:
+        body = _WORDING.sub(r' \g<v>\g<n> ', body)  # v49e20 J
     body = _THAT_COMMA.sub(_that_comma, body)  # v49e18 D1
     _b0, body = body, _comma_and(body) if joint else body  # v49e20 C
     joint = joint and _b0 != body
