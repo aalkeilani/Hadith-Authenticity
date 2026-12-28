@@ -38,7 +38,8 @@ body, whatever its length. A line that also holds a numbered hadith stays. `stri
   - 16 have the same words as before and are lost because the search follows the rarest word, whose count moved.
   - 5 belong to two units, Ibn Khuzayma `pos` 475 (4 pairs) and Darimi `pos` 1404 (1 pair, a «مثله» route of 1403). Their text now ends sooner and the matn cutter `_CHAIN_RE9` takes the
     whole rest for isnad. Backlog.
-  - 1 was false: Ibn Khuzayma `pos` 4273 («بمثل حصى الخذف») was read as a reference to the hadith before it and took the words of 4251, which had enough words only because of its heading.- Scores and chains do not change, so the Six Books, Musnad and Item-6 score files stay.
+  - 1 was false: Ibn Khuzayma `pos` 4273 («بمثل حصى الخذف») was read as a reference to the hadith before it and took the words of 4251, which had enough words only because of its heading.
+- Scores and chains do not change, so the Six Books, Musnad and Item-6 score files stay.
 
 ## Corrections to the first version of this record
 
