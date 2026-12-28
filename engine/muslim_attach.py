@@ -144,10 +144,16 @@ def cut_ihala(text):
     return (text[:m.start()] + ' .', True) if m else (text, False)
 
 
+_KIN = {'ابي', 'ابيه', 'ابيها', 'ابوه', 'امه', 'جده', 'جدته', 'عمه', 'عمته', 'عمها', 'خاله', 'خالته', 'اخيه', 'اخوه', 'اخي', 'مولاه',
+        'رجل', 'امراه'}
+
+
 def complete(chain, targets, same_name):
-    """The chain continued along the first target chain that holds its last narrator before its own end, or None."""
+    """The chain continued along the first target chain that holds its last narrator before its own end, or None.
+    «أبيه» and its like name a man only through the narrator before them, who must match too."""
+    kin = chain[-1].strip() in _KIN
     for t in targets:
-        for p in range(len(t) - 1):
-            if same_name(t[p], chain[-1]):
+        for p in range(1 if kin else 0, len(t) - 1):
+            if same_name(t[p], chain[-1]) and not (kin and not same_name(t[p - 1], chain[-2])):
                 return list(chain) + list(t[p + 1:])
     return None

@@ -383,7 +383,7 @@ def _same_name(a, b):
     n = min(len(ta), len(tb))
     return n > 0 and not (n == 1 and ta[0] in _FOLD_P) and ta[:n] == tb[:n]
 
-def _join_hawala(segc, route=False):
+def _join_hawala(segc, route=None):
     """v49e12 D12: a ح segment that is only an isnad head («حدثنا قتيبة. حدثنا ليث. ح») gave a chain
     whose last narrator never met the shared tail, so in the DAG he was a source (faithful = 1) and
     the short head path alone could carry the unit (Muslim units with a <=2-node chain among several:
@@ -412,19 +412,22 @@ def _join_hawala(segc, route=False):
                             best = c[p:]
                         break
             best = best or T
-            if len(best) >= 2 or route:  # v49e13 F3c: a one-name marker tail does not join (v49e19: in a route it does)
+            if len(best) >= 2 or route is not None:  # v49e13 F3c: a one-name marker tail does not join (v49e19: in a route it does)
                 tails.append(best)
             else:
                 D12_STATS['marker_tail_one_name'] += 1
         new = []
         for c in chs:
-            hit = next((l[p + 1:] for l in later for p in range(len(l)) if _same_name(l[p], c[-1])), None)
+            on, hit = next(((l, l[p + 1:]) for l in later for p in range(len(l)) if _same_name(l[p], c[-1])), (None, None))
             if hit is not None:
                 new.append(c + hit); D12_STATS['joined_by_name' if hit else 'shares_terminal'] += 1
             elif tails and len(c) <= 3:
                 new.append(c + tails[0]); D12_STATS['joined_by_marker'] += 1
             else:
                 new.append(c); D12_STATS['head_unjoined'] += 1
+                continue
+            if route is not None and (tuple(on) in route if hit is not None else len(tails[0]) == 1):
+                route.add(tuple(new[-1]))  # v49e19: ends on a one-name marker, so it may only be completed
         out[i] = new
     flat, seen = [], set()
     for chs in out:
@@ -464,9 +467,9 @@ def _that_name(name):
 # «ابي وحفص بن غياث» («my father and Hafs») does, so after «ابي» only the names that begin with و are kept whole.
 _JOINT_AND = re.compile(r'(?<!\sابو)(?<!^ابو)(?<!\sابا)(?<!^ابا)(?<!\sابن)(?<!^ابن)(?<!\sبن)'
                         r'(?!(?:(?<=\sابي)|(?<=^ابي)) (?:وائل|واقد|وهب|وجزه|وداعه|وقاص|وكيع|واصل|وردان)(?:\s|$)) و(?!ه[وي]\s)')
-def extract_all_chains(body, route=False):
-    """route (v49e19): an attached record of Muslim, whose chains may still be completed. Two names are enough, and the
-    heads of «… كلهم عن الأعمش، بهذا الإسناد» take the one shared name."""
+def extract_all_chains(body, route=None):
+    """route (v49e19): an empty set, given for an attached record of Muslim, whose chains may still be completed. Two names
+    are enough, and the heads of «… كلهم عن الأعمش، بهذا الإسناد» take the one shared name; those chains are put in the set."""
     body = norm(body)
     body = _DOTS.sub(' ', body)  # v49e12 D11: page-gap dots inside a name (Musnad text)
     body = _HAWALA_PAREN.sub(' ح ', body)  # v49e12 D11: «(ح)» is the hawala mark
@@ -545,14 +548,14 @@ def extract_all_chains(body, route=False):
                 _mk = _m
                 # v49e19: in «زهير وإسحاق كلاهما عن شبابة. … جميعا عن قتادة» the first marker joins Muslim's own two
                 # shaykhs; the heads share the next one, when there is one
-                if not route or sum(s_ < _m.start() for s_ in _st) >= 2:
+                if route is None or sum(s_ < _m.start() for s_ in _st) >= 2:
                     break
         _tail = [x for x, s in zip(mentions, _st) if _mk and s > _mk.start()] if _mk else []
         _segc.append((chains[_c0:], len(mentions) >= 2 and len(seg) - _end <= 30, _tail))
     if len(_segc) > 1:
         chains = _join_hawala(_segc, route)
     _n = len(chains)
-    chains = [c for c in chains if len(c) >= (2 if route else 3)]  # v49e12 D12: no complete Six-Book isnad has < 3 names
+    chains = [c for c in chains if len(c) >= (3 if route is None else 2)]  # v49e12 D12: no complete Six-Book isnad has < 3 names
     D12_STATS['dropped_short'] += _n - len(chains)
     return chains
 
@@ -1595,18 +1598,23 @@ def attached_chains(own, own_bound, records):
     out, targets = [], list(own)
     seen = {tuple(-1 if x is None else x for x in b) for b in own_bound}
     own_ids = {x for b in own_bound for x in b if x is not None}
+    own_ends = {b[-1] for b in own_bound if b[-1] is not None}
     companion = lambda b: b[-1] is not None and bool(rows[b[-1]].get('is_sahabi'))
     for rec in records:
         text, cut = muslim_attach.cut_ihala(rec.text)
         text = _MID_REF.sub(' ', norm(text))
         end = text.rstrip(' .،')
-        found = extract_all_chains(text, route=True)
+        loose = set()
+        found = extract_all_chains(text, route=loose)
         if not found:
             E19_STATS['attached record without a chain'] += 1
         for c in found:
             refers = cut and end.endswith(c[-1])  # the chain runs up to «بهذا الإسناد»
             bound = bind_chain(c)
-            whole = len(c) >= 3 and companion(bound)
+            # a chain cut at «بهذا الإسناد» or at a one-name marker ends on a shaykh: a Companion there is a namesake
+            # («الزهري» read as the Companion 9506), unless the unit's own chain ends on him (review 145)
+            whole = (len(c) >= 3 and companion(bound) and tuple(c) not in loose
+                     and (not refers or bound[-1] in own_ends))
             at = text.rfind(c[-1])
             if not whole and at >= 0 and _REACHED.match(text, at + len(c[-1])):
                 E19_STATS['refused, «بلغنا»'] += 1

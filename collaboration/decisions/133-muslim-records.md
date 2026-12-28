@@ -1,6 +1,6 @@
 # 133: Muslim's records without a number of their own
 
-Status: ruled, 2026-12-28 (Antigravity, review 144): option C, with the rules below. Binder built (`engine/fusion_v49e19.py`, `engine/muslim_attach.py`); downstream files built; code review is open (review 145).
+Status: ruled, 2026-12-28 (Antigravity, review 144): option C, with the rules below. Binder built (`engine/fusion_v49e19.py`, `engine/muslim_attach.py`); review 145 asked for three fixes, applied; review 146 checks them and the promotion.
 
 **Correction.** The table under Measurements is wrong: the script read the number of a chapter heading, «(B) باب», as a hadith serial
 (669 units and 23 other records). Corrected, with the records in page order: 1,154 attached records share the unit's serial, 479 have another
@@ -75,31 +75,35 @@ serial has no unit, 108 without a serial (six slashed or misprinted serials are 
 |---|---:|---:|---:|
 | units with a chain | 5,542 | 5,529 | 5,539 |
 | scored | 4,681 | 4,647 | 4,733 |
-| median / 90th percentile | 0.284 / 0.505 | 0.280 / 0.469 | 0.302 / 0.531 |
-| scored units with several chains | 884 | 664 | 1,497 |
+| median / 90th percentile | 0.284 / 0.505 | 0.280 / 0.469 | 0.302 / 0.530 |
+| scored units with several chains | 884 | 664 | 1,493 |
 | fused below the best single chain | 14 | 6 | 10 |
 
-- Against v68: 71 gain a score, 19 lose it, 741 rise, 138 fall; 604 move by more than 0.1. None of the 19 is lost against A.
-- 1,575 chains enter: 740 whole, 751 completed at «بهذا الإسناد», 84 joined at a shared narrator. 734 find no anchor, 37 end on another row
+- Against v68: 71 gain a score, 19 lose it, 737 rise, 138 fall; 601 move by more than 0.1. None of the 19 is lost against A.
+- 1,566 chains enter: 732 whole, 751 completed at «بهذا الإسناد», 83 joined at a shared narrator. 743 find no anchor, 37 end on another row
   after joining, 2 hold one man twice, 1 goes on with «بلغنا». No attached chain ends on a man who is neither a Companion nor in the unit.
+- Review 145 found 8 chains (7 units) that ended on a namesake: «الزهري», cut at «بهذا الإسناد», bound a Companion and raised scores by up to 0.33. A chain cut
+  there, or at a one-name marker, now enters only when it is completed or ends where a chain of the unit ends. One chain had been joined at the wrong
+  «أبيه»; a kin word now joins only when the narrator before it matches too (the review asked to refuse them all; two good joins, units 4752 and 5549, stay).
+  These 9 chains left, no other changed.
 - The largest falls are units that carried other hadiths: N 12, 0.994 to 0.148 (18 chains, one its own).
-- Beyond the ruling, for attached records only: the heads of «… كلهم عن الأعمش، بهذا الإسناد» take the one shared name (151 more chains), and a
+- Beyond the ruling, for attached records only: the heads of «… كلهم عن الأعمش، بهذا الإسناد» take the one shared name (184 more chains, all completed), and a
   marker right after Muslim's own two shaykhs is passed over when a later one follows.
 - Hand reading, author's own seeds: 62 joined chains, 59 right. The three faults gave three rules («بلغنا», «بهذا الحديث عن», the marker); after
   them 7 units changed, all for the better.
 - Known limits: nested markers («جميعا عن الثوري. كلاهما عن منصور») can put a head behind the wrong one (N 116, serial 1434; unit 3845). Five units
-  score lower than under A, where an attached chain gives a Companion a teacher.
+  score lower than under A, where an attached chain gives the last man of a short chain his teacher: a Companion in one (2251), later men in four.
 
 ## Downstream files (`round-145/build_e19_133.py`, 11 minutes)
 
 - **Other books:** the outputs of Bukhari, Abu Dawud, Tirmidhi, Nasai and Ibn Majah equal v68 row by row; A2 labels and Item D rows of the ten other books too.
 - **Clusters:** 5,902 before, 6,094 after; Muslim units in a cluster 1,419 to 1,842. With Bukhari and Muslim: 256 to 366 (fused 239 to 342, median
   0.494 to 0.510). Pairs of a Bukhari and a Muslim unit: 163 gained, 10 lost. 16 gained pairs read, all 16 the same hadith. **The 10 lost pairs, all read, are
-  real matches too**: a cost of the changed word frequencies.
-- **Negative gains 5 (was 3; the ruling asked for at most 3).** The two new ones hold units 2251 and 3481, where one book gives the
-  Companion a teacher (Hafsa for Ibn Umar), so he is no longer a source.
-- **A2:** 73,135 rows (was 73,138). In Muslim 48 UNRESOLVED become MARFU_MUSNAD, 23 go the other way. Most of the 23 stood on another
+  real matches too**: 4 by changed word frequencies, 6 because the Muslim text lost words of a route or heading that had matched.
+- **Negative gains 5 (was 3; the ruling asked for at most 3).** The two new ones hold units 2251 and 3481, where an attached chain goes on
+  past the last man of the other books: Hafsa above Ibn Umar, and Aisha above Abd al-Rahman b. Shamasa, a Successor.
+- **A2:** 73,135 rows (was 73,138). In Muslim 47 UNRESOLVED become MARFU_MUSNAD, 23 go the other way. Most of the 23 stood on another
   hadith's Companion. Three (1022, 3197, 4844) are a fault of the label rule: it reads the closing «أو كما قال» as a missing matn.
-- **Item D:** gate_bad 0. **Item G:** 0 inverted, 1 zero width, median width 0.110, p90 0.172. Tirmidhi AUC 0.710. The Item G sample of Abu Dawud differs in 28 of
-  500 rows, because the draw follows Muslim's; rows in both samples are equal.
+- **Item D:** gate_bad 0. **Item G:** 0 inverted, 2 zero width, median width 0.109, p90 0.172. Tirmidhi AUC 0.710. The Item G sample differs in 28 of 500 rows of Abu Dawud and
+  3 of 2,557 of Tirmidhi, because the draw follows Muslim's; rows in both samples are equal. Five unresolved A2 rows of other books change only the stated reason.
 - **Text:** no unit lost text of its own. Of 108 records without a serial 56 are headings and nearly all the rest Muslim's introduction. Unit 189 ends at «قال:» in the export.
