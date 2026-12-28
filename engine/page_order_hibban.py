@@ -10,6 +10,8 @@ Rule, by the page marks and the first words of a piece alone:
   3. on one page, the piece that carries a text on comes before those that open one; otherwise as printed;
   4. exception to 3: when the page before does not end in mid-sentence, the last opening piece of this page stops
      inside an isnad, and the next page carries nothing on, the carried text belongs to this page's own hadith and follows it.
+  5. when the next page carries a text on, the last piece of this page is finished, and one earlier opening piece is not,
+     that piece goes last (three pages, where a finished hadith is printed after a cut one, twice as a repeat).
 The title page has no number («صفحة None»); it counts as page 0.
 One volume mark is written at each change of volume; the parser ends an isnad there.
 No number is read, no text is changed, and no piece with a letter is dropped, also when it is printed twice.
@@ -53,13 +55,13 @@ def pieces(txt):
 
 def order(txt):
     """-> (text in page order, statistics)"""
-    printed = pieces(txt.replace('\r\n', '\n'))
+    printed = pieces(txt.replace('\r\n', '\n').replace('\r', '\n'))
     kept = [x for x in printed if LETTER.search(x[2])]
     pages = {}
     for v, p, t in kept:
         plain = HARAKAT.sub('', t).strip()
         pages.setdefault((v, p), []).append((bool(OPENS.match(plain)), not ENDS.search(plain), bool(BROKEN.search(plain)), t))
-    out, seq, moved = [], [], []
+    out, seq, moved, last = [], [], [], []
     before_cut, vol = False, None
     for v, p in sorted(pages):
         goes_on = any(not x[0] for x in pages.get((v, p + 1), []))
@@ -67,6 +69,10 @@ def order(txt):
         if len(carry) > 1:      # a page carries one text on: the piece with a heading opens
             carry = [x for x in carry if not HEADED.match(HARAKAT.sub('', x[3]).strip())]
         opens = [x for x in pages[v, p] if x not in carry]
+        cut = [x for x in opens if x[1]]
+        if goes_on and len(cut) == 1 and not opens[-1][1]:
+            opens = [x for x in opens if not x[1]] + cut
+            last.append((v, p))
         if carry and opens and not before_cut and opens[-1][2] and not goes_on:
             run = opens + carry
             moved.append((v, p))
@@ -78,7 +84,7 @@ def order(txt):
         out += [f'\n--- [صفحة {p}] ---\n{t}\n' for *_, t in run]
         seq += [(v, p, *x) for x in run]
         before_cut = run[-1][1]
-    st = {'pieces': len(printed), 'no_letters': len(printed) - len(kept), 'pages': len(pages), 'carried_after': moved,
+    st = {'pieces': len(printed), 'no_letters': len(printed) - len(kept), 'pages': len(pages), 'carried_after': moved, 'cut_last': last,
           'cut_then_opening': sum(a[3] and b[2] for a, b in zip(seq, seq[1:])),
           'broken_then_opening': sum(a[4] and b[2] for a, b in zip(seq, seq[1:]))}
     return ''.join(out), st

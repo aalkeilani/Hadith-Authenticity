@@ -27,8 +27,8 @@ narrator widens the interval rather than zeroing the score.
   - Item A (binder terminal-repair) — **closed**: synthesis terminal
     captures fell 1,221 → 276; binder `fusion_v49e11` adopted.
   - Item A2 (marfuʿ/mawquf classifier) — **live** at the combined rescore:
-    `a2_labels_v6.jsonl` labels 73,136 chained units, a column beside the score.
-    Acceptance set (run by Antigravity): decided 55/56, headline 40/40 (review 140).
+    `a2_labels_v7.jsonl` labels 73,138 chained units, a column beside the score.
+    Acceptance set (run by Antigravity): decided 57/58, headline 53/53 (review 142).
   - Item D (Tahdhib-core sidecar) and Item G (Monte-Carlo score
     intervals) — **done**.
   - Item E (residue sweep: duplicate tombstones + identity bindings) —
@@ -58,10 +58,11 @@ narrator widens the interval rather than zeroing the score.
   - Binder e17, names the binder could not see (decision 129) — **accepted (review 135); promoted to `data/canonical/` on
     `claude/promote-e17`, after `claude/promote-e16-g6`**. al-Layth 662 → 2,180 bound hops, al-Humaydi 0 → 82; scores for
     61,390 units (was 60,926), 5,138 clusters. Gates hold or improve; Tirmidhi blind ρ on common units 0.2851 → 0.2822.
-  - Binder e18 and the page order of the source texts (decisions 130, 131) — **accepted (reviews 138, 140); promoted to
-    `data/canonical/` on `claude/promote-e18`, after `claude/promote-e17`**. Names such as «زيد، هو: ابن أسلم» are read, five of the Six
+  - Binder e18 and the page order of the source texts (decisions 130, 131) — **accepted (reviews 138, 140); merged to `main` in PR #3**. Names such as «زيد، هو: ابن أسلم» are read, five of the Six
     Books and the Musnad are read in page order, and the Musnad knows 345 sections by their Companion (was 9). Scores for 62,637
     units (was 61,390), 5,809 clusters. Gates hold; Tirmidhi blind ρ 0.288.
+  - Page order of Ibn Hibban (decision 132) — **accepted (review 142); promoted to `data/canonical/` on `claude/132-page-order`**. More than half of
+    his hadiths were cut or ran into another page; 715 chains change. Scores for 62,671 units (was 62,637), 5,902 clusters.
   - B0 (bare Companion-count proxy test) — paused by its own precision bar (decision 125,
     round 128); the next reading runs on graph g6.
   - Item F1 (Musnad al-Tayalisi + Musnad al-Humaydi parsers) — round F1b
@@ -82,7 +83,7 @@ canonical stack: Pass-1 ρ 0.728 (ent21), Daraqutni 79/92.
 | `docs/design-record/` | `GOAL.md` — the complete design record, rounds 1–116, plus the goal workspace files |
 | `library/` | The Phase-1 library: `pipeline.py`, the book catalog (`Hadith_Library_Catalog.csv`, `catalog_rows.jsonl`), collection state, and `data/` |
 | `engine/` | All engine code (450+ Python files): parsers, the chain binder (`fusion_v49e18.py` is the adopted binder; it built the canonical stack), graph rebuilds, scoring passes, evaluators. File names are preserved exactly as worked — scripts reference each other by these names |
-| `data/canonical/` | The frozen canonical stack (binder e18 on graph g6, decisions 130 and 131): `tahdhib_merged_v49ksc.jsonl`, `graph_v49g6.jsonl` (+ edges), `layer3_edges_ent23.jsonl`, `fit_pass1_ent21_posteriors.json`, the Pass-2 files, the fused score files (`six_books_fused_v68`, `musnad_ahmad_scored_v11`, `item6_books_fused_v8`), A2 labels, cluster files, the Item-D sidecar and Item-G intervals. `MANIFEST.md` gives hashes and staging names; the stacks it replaced are in `data/artifacts/canonical_pre141/`, `canonical_pre135/`, `canonical_pre132/` and `canonical_pre124/` |
+| `data/canonical/` | The frozen canonical stack (binder e18 on graph g6, decisions 130 to 132): `tahdhib_merged_v49ksc.jsonl`, `graph_v49g6.jsonl` (+ edges), `layer3_edges_ent23.jsonl`, `fit_pass1_ent21_posteriors.json`, the Pass-2 files, the fused score files (`six_books_fused_v68`, `musnad_ahmad_scored_v11`, `item6_books_fused_v9`), A2 labels, cluster files, the Item-D sidecar and Item-G intervals. `MANIFEST.md` gives hashes and staging names; the stacks it replaced are in `data/artifacts/canonical_pre143/`, `canonical_pre141/`, `canonical_pre135/`, `canonical_pre132/` and `canonical_pre124/` |
 | `data/texts/` | Raw book texts as parsed (Musnad Ahmad, Tayalisi, Humaydi, Tahdhib assembly…) |
 | `data/units/` | Parsed per-book unit files and cluster-unit files |
 | `data/artifacts/` | Every other working artifact: intermediate passes, shard outputs (`*_shards/`, `stage2_*`, `phrase_pass_*`, `relay/`), audits, diagnostics |
