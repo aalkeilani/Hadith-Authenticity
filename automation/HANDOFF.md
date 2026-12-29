@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A22, B1–B6, C1, C2. R1–R17, C3, C4, B7–B19, D1–D6 done. Next: B20, B21, B22, B23, then D7.
+- Done: Track K (K1a–K10), A0–A22, B1–B6, C1, C2. R1–R17, C3, C4, B7–B20, D1–D6 done. Next: B21, B22, B23, B24, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,8 +33,8 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (290 tests; about 3 minutes in one go, or a minute with one process per file and per class of
-  `tests/test_explorer.py`, 5 at a time, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
+  `python3 -m unittest discover -s tests` (300 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `tests/test_explorer.py`, 5 at a time with `PYTHONPATH=tests`, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
   in `explorer/static/app.js` and `explorer/web/app.js`.
@@ -114,7 +114,10 @@ source of truth. This file holds what they do not say.
   The word «علي» is also «على»: a list of words that end a name must not refuse it as the first word.
 - Only 19% of those chains have no fault of reading (B19, `tools/audits/middle_names.py`, half a minute). 7,132 lack the first man, so never take the first card for the collector's teacher, least of all in Muslim.
   The Explorer shows its marks (A21, `explorer/middle_panel.py`); where a chain has a `run-on`, the names behind its last card stand after the isnad, so do not call that chain short.
-  Its rules go by wording; `HAND` holds the places read by eye. A test that needs `engine/` or `collaboration/` must skip without them, or the tests on GitHub fail.
+  B20's trial reader (`tools/chain_reader/reader.py`) reads the whole isnad; its chains and scores are in `docs/proposals/chain_reader/`, not in the Explorer. `trial.py` takes 5 minutes, 1 with `--cache`
+  (kept on the owner's PC as `C:\Claude-Jobs\tmp\hadith\b20\bound.json`; good as long as `data/` and `engine/` do not change). Its held-out chains were looked at once: tune on dev and dev2 only.
+  Never trust the row of a last man without a look: ʿAʾisha is never bound to 8417 there, and B10's check does not see it (B24).
+  B19's rules go by wording; `HAND` holds the places read by eye. A test that needs `engine/` or `collaboration/` must skip without them, or the tests on GitHub fail.
 - The stored `bottleneck` is the collector's shaykh in 53,420 of 60,842 scored hadiths only (A22). `LOW_WHY` and `lowPlace` in both `app.js` files choose the wording; do not write «by construction the collector's shaykh» elsewhere.
   In Arabic never call a man «ساقط»: said of a narrator it means that he is rejected. The badge «الاسم الأول ساقط» speaks of the name.
 - `run_demo.ps1 -Check` runs the whole test suite in one go, about 3 minutes: start it in the background.
@@ -211,6 +214,7 @@ source of truth. This file holds what they do not say.
 - B14: who is ʿAmr b. Shuʿayb's grandfather (64 links now, 250 more hadiths once chains no longer stop early); should «جده» stay open where «أبيه» is not before it; should the reader's
   30-character stop go (`docs/proposals/grandfather_links.md`, «For Pax»).
 - B16, B19: should the chain reader take every name behind a link word, let a full stop end a name, and should the seven books be scored again before their scores are quoted (`docs/proposals/short_chains.md`, «For Pax»).
+- B20: adopt the new reading rules once the binder can place the famous Companions; until then do not compare the stored scores of Muslim and Bukhari (`docs/proposals/chain_reader/README.md`, «For Pax»).
 - B11 and B18: should the binder get a list of by-names (ten repair 6,886 links; B18 has more, 802 links), and should the Taqrib entries of rows such as 3482 be relinked before the next
   fit (`docs/proposals/namesake_bindings.md`, «For Pax»).
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads

@@ -138,7 +138,7 @@ chain must end where the report begins. A new route («وحدثنا», «(ح) و
 1. **Should the reader take every name that follows a link word, and end it at a comma or a speech word?** I would say yes. This is how the K2 reader for Bukhari works, and it
    reads the last man in 97% of the cases above. The 30-letter stop should then go.
 2. **Should these seven books be bound and scored again before anyone quotes their scores?** 73% of the scores rest on an unfinished chain. A trial beside the canonical files, as K5
-   did for Bukhari, would show the size of the change first (queued as B20).
+   did for Bukhari, would show the size of the change first. B20 made it: `docs/proposals/chain_reader/README.md`.
 3. The missing names will meet the binder's known faults (B10, B11): «his father» and by-names need care, and Ibn ʿUmar's row carries another man's dates.
 
 ## Not checked

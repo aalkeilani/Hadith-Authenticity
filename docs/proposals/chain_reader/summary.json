@@ -1,0 +1,2813 @@
+{
+ "status": "a trial, not canonical",
+ "the old reader gives the stored chains and scores": {
+  "hadiths": 58091,
+  "with a score": 47476
+ },
+ "books": {
+  "bukhari": {
+   "hadiths": 7064,
+   "scored: stored": 5834,
+   "scored: trial": 6533,
+   "scored in both": 5624,
+   "gain a score": 909,
+   "lose the score": 210,
+   "lose it: a name in the chain has no row": 193,
+   "lose it: only «his father» or «his grandfather» has no row": 122,
+   "lose it: no chain of two names is left": 17,
+   "score up by more than 0.01": 688,
+   "score down by more than 0.01": 4173,
+   "score up by more than 0.1": 334,
+   "score down by more than 0.1": 2724,
+   "stored p10, p50, p90": [
+    0.098,
+    0.358,
+    0.601
+   ],
+   "trial p10, p50, p90": [
+    0.009,
+    0.228,
+    0.429
+   ],
+   "both: stored p50": 0.358,
+   "both: trial p50": 0.228,
+   "by the longest chain in the score": {
+    "longer": {
+     "hadiths": 4222,
+     "median change": -0.129
+    },
+    "same": {
+     "hadiths": 1072,
+     "median change": 0.0
+    },
+    "shorter": {
+     "hadiths": 330,
+     "median change": 0.092
+    }
+   },
+   "links: stored": {
+    "chains": 7173,
+    "names": 30624,
+    "links": 29147,
+    "a man the name cannot be (B10)": 6488,
+    "a word of kinship looked up as a name (B12)": 51,
+    "a word that names nobody (B13)": 37,
+    "unbound": 1477
+   },
+   "links: trial": {
+    "chains": 7418,
+    "names": 36826,
+    "links": 36156,
+    "a man the name cannot be (B10)": 6673,
+    "a word of kinship looked up as a name (B12)": 62,
+    "a word that names nobody (B13)": 11,
+    "unbound": 670
+   },
+   "with the six Companions on their own rows: hadiths, p50 stored, trial, repaired": [
+    5624,
+    0.358,
+    0.228,
+    0.224
+   ],
+   "the last man, six Companions": {
+    "stored": {
+     "chains that end with one of the six": 266,
+     "on his own row": 175,
+     "each": {
+      "انس": {
+       "chains": 59,
+       "own row": 58,
+       "most frequent other rows": [
+        [
+         5006,
+         1,
+         "٥٣٧٢ - ع: محمد بن عبد الله بن المثنى بن عبد الله بن أنس بن م"
+        ]
+       ]
+      },
+      "ابو هريره": {
+       "chains": 107,
+       "own row": 73,
+       "most frequent other rows": [
+        [
+         11018,
+         23,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         10782,
+         7,
+         "محمد ابن علي ابن حمزة ابن صالح أبو بكر الأنطاكي نزيل بغداد ي"
+        ],
+        [
+         2887,
+         3,
+         "٣٣٠٠ - بخ: عبد الله بن سعد القرشي التيمي ، مولى عائشة زوج ال"
+        ]
+       ]
+      },
+      "ابن عمر": {
+       "chains": 33,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9186,
+         23,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         3623,
+         6,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ],
+        [
+         2998,
+         3,
+         "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+        ]
+       ]
+      },
+      "عائشه": {
+       "chains": 18,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         10503,
+         9,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         9256,
+         9,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 37,
+       "own row": 36,
+       "most frequent other rows": [
+        [
+         2757,
+         1,
+         "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+        ]
+       ]
+      },
+      "جابر": {
+       "chains": 12,
+       "own row": 8,
+       "most frequent other rows": [
+        [
+         4798,
+         3,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ],
+        [
+         5247,
+         1,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ]
+       ]
+      }
+     }
+    },
+    "trial": {
+     "chains that end with one of the six": 3844,
+     "on his own row": 2501,
+     "each": {
+      "ابن عباس": {
+       "chains": 554,
+       "own row": 548,
+       "most frequent other rows": [
+        [
+         2757,
+         6,
+         "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+        ]
+       ]
+      },
+      "ابن عمر": {
+       "chains": 532,
+       "own row": 109,
+       "most frequent other rows": [
+        [
+         9186,
+         311,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         2998,
+         69,
+         "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+        ],
+        [
+         3623,
+         41,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ]
+       ]
+      },
+      "ابو هريره": {
+       "chains": 1017,
+       "own row": 875,
+       "most frequent other rows": [
+        [
+         11018,
+         120,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         6984,
+         22,
+         "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 747,
+       "own row": 734,
+       "most frequent other rows": [
+        [
+         573,
+         5,
+         "أنس بن عياض بن ضمرة، ويقال: أنس بن عياض ابن جعدبة، ويقال: أن"
+        ],
+        [
+         571,
+         5,
+         "أنس بن حكيم الضبي البصري."
+        ],
+        [
+         5006,
+         2,
+         "٥٣٧٢ - ع: محمد بن عبد الله بن المثنى بن عبد الله بن أنس بن م"
+        ]
+       ]
+      },
+      "عائشه": {
+       "chains": 743,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9256,
+         426,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         10503,
+         316,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         7211,
+         1,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      },
+      "جابر": {
+       "chains": 251,
+       "own row": 235,
+       "most frequent other rows": [
+        [
+         4798,
+         9,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ],
+        [
+         5247,
+         7,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ]
+       ]
+      }
+     }
+    },
+    "scored hadiths of the trial with one of the six on a wrong row": 1251
+   },
+   "scored hadiths with a link the engine finds next to impossible": {
+    "stored": 355,
+    "trial": 739,
+    "teachers' rows in the trial": [
+     [
+      10503,
+      222,
+      "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ا"
+     ],
+     [
+      390,
+      65,
+      "٣٨٥- م ت س ق: إسحاق بن موسى بن عبد الله موسى بن عب"
+     ],
+     [
+      3463,
+      65,
+      "٣٤١٥ - ع: عبد الرزاق بن همام بن نافع الحميري ، مول"
+     ],
+     [
+      3482,
+      40,
+      "٣٤٤١ - ع: عبد الله بن عمر بن الخطاب القرشي العدوي "
+     ],
+     [
+      2918,
+      28,
+      "٣٣٣٦ - خت د ت ق: عبد الله بن صالح بن محمد بن مسلم "
+     ],
+     [
+      5447,
+      27,
+      "٥٩١٦ - ع: مسلم بن إبراهيم الأزدي الفراهيدي مولاهم "
+     ],
+     [
+      9649,
+      19,
+      "٦٩٢٦ - ع: يحيى بن معين بن عون بن زياد بن بسطام ابن"
+     ],
+     [
+      8871,
+      15,
+      "٢٣٦١ - ع: سعيد بن منصور بن شعبة الخراساني أبو عثما"
+     ]
+    ]
+   },
+   "names in a chain, mean: stored, trial": [
+    4.27,
+    4.96
+   ],
+   "routes left out": 60,
+   "why the last route ends": {
+    "report": 6865,
+    "page": 180,
+    "text": 9,
+    "second route": 7,
+    "limit": 3
+   }
+  },
+  "muslim": {
+   "hadiths": 4638,
+   "scored: stored": 3649,
+   "scored: trial": 4014,
+   "scored in both": 3364,
+   "gain a score": 650,
+   "lose the score": 285,
+   "lose it: a name in the chain has no row": 278,
+   "lose it: only «his father» or «his grandfather» has no row": 177,
+   "lose it: no chain of two names is left": 7,
+   "score up by more than 0.01": 320,
+   "score down by more than 0.01": 2925,
+   "score up by more than 0.1": 174,
+   "score down by more than 0.1": 2618,
+   "stored p10, p50, p90": [
+    0.185,
+    0.542,
+    0.797
+   ],
+   "trial p10, p50, p90": [
+    0.037,
+    0.225,
+    0.444
+   ],
+   "both: stored p50": 0.539,
+   "both: trial p50": 0.221,
+   "by the longest chain in the score": {
+    "longer": {
+     "hadiths": 3164,
+     "median change": -0.269
+    },
+    "same": {
+     "hadiths": 96,
+     "median change": 0.002
+    },
+    "shorter": {
+     "hadiths": 104,
+     "median change": 0.029
+    }
+   },
+   "links: stored": {
+    "chains": 5111,
+    "names": 16604,
+    "links": 14797,
+    "a man the name cannot be (B10)": 3628,
+    "a word of kinship looked up as a name (B12)": 19,
+    "a word that names nobody (B13)": 38,
+    "unbound": 1807
+   },
+   "links: trial": {
+    "chains": 7661,
+    "names": 40921,
+    "links": 39753,
+    "a man the name cannot be (B10)": 6127,
+    "a word of kinship looked up as a name (B12)": 45,
+    "a word that names nobody (B13)": 8,
+    "unbound": 1168
+   },
+   "with the six Companions on their own rows: hadiths, p50 stored, trial, repaired": [
+    3364,
+    0.539,
+    0.221,
+    0.217
+   ],
+   "the last man, six Companions": {
+    "stored": {
+     "chains that end with one of the six": 381,
+     "on his own row": 266,
+     "each": {
+      "ابن عمر": {
+       "chains": 70,
+       "own row": 4,
+       "most frequent other rows": [
+        [
+         3623,
+         34,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ],
+        [
+         9186,
+         27,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         2998,
+         4,
+         "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 26,
+       "own row": 24,
+       "most frequent other rows": [
+        [
+         2745,
+         1,
+         "٣١٢٨ - خت م ٤: عباس بن عبد العظيم بن إسماعيل بن توبة العنبري"
+        ],
+        [
+         2757,
+         1,
+         "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+        ]
+       ]
+      },
+      "ابو هريره": {
+       "chains": 204,
+       "own row": 187,
+       "most frequent other rows": [
+        [
+         11018,
+         11,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         6984,
+         5,
+         "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+        ],
+        [
+         10782,
+         1,
+         "محمد ابن علي ابن حمزة ابن صالح أبو بكر الأنطاكي نزيل بغداد ي"
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 39,
+       "own row": 39,
+       "most frequent other rows": []
+      },
+      "جابر": {
+       "chains": 26,
+       "own row": 12,
+       "most frequent other rows": [
+        [
+         5247,
+         9,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ],
+        [
+         4798,
+         5,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ]
+       ]
+      },
+      "عائشه": {
+       "chains": 16,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9256,
+         11,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         10503,
+         3,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         7211,
+         2,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      }
+     }
+    },
+    "trial": {
+     "chains that end with one of the six": 4077,
+     "on his own row": 2518,
+     "each": {
+      "ابو هريره": {
+       "chains": 1402,
+       "own row": 1262,
+       "most frequent other rows": [
+        [
+         11018,
+         116,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         6984,
+         24,
+         "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 545,
+       "own row": 536,
+       "most frequent other rows": [
+        [
+         571,
+         5,
+         "أنس بن حكيم الضبي البصري."
+        ],
+        [
+         573,
+         4,
+         "أنس بن عياض بن ضمرة، ويقال: أنس بن عياض ابن جعدبة، ويقال: أن"
+        ]
+       ]
+      },
+      "جابر": {
+       "chains": 415,
+       "own row": 256,
+       "most frequent other rows": [
+        [
+         5247,
+         98,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ],
+        [
+         4798,
+         60,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ],
+        [
+         845,
+         1,
+         "٨٧٩ - د ت ق: جابر بن يزيد بن الحارث بن عبديغوث بن كعب بن الح"
+        ]
+       ]
+      },
+      "ابن عمر": {
+       "chains": 527,
+       "own row": 67,
+       "most frequent other rows": [
+        [
+         9186,
+         394,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         2998,
+         30,
+         "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+        ],
+        [
+         3623,
+         30,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 397,
+       "own row": 397,
+       "most frequent other rows": []
+      },
+      "عائشه": {
+       "chains": 791,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9256,
+         456,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         10503,
+         324,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         7211,
+         11,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      }
+     }
+    },
+    "scored hadiths of the trial with one of the six on a wrong row": 875
+   },
+   "scored hadiths with a link the engine finds next to impossible": {
+    "stored": 183,
+    "trial": 429,
+    "teachers' rows in the trial": [
+     [
+      10503,
+      125,
+      "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ا"
+     ],
+     [
+      2918,
+      42,
+      "٣٣٣٦ - خت د ت ق: عبد الله بن صالح بن محمد بن مسلم "
+     ],
+     [
+      390,
+      37,
+      "٣٨٥- م ت س ق: إسحاق بن موسى بن عبد الله موسى بن عب"
+     ],
+     [
+      5447,
+      28,
+      "٥٩١٦ - ع: مسلم بن إبراهيم الأزدي الفراهيدي مولاهم "
+     ],
+     [
+      3463,
+      22,
+      "٣٤١٥ - ع: عبد الرزاق بن همام بن نافع الحميري ، مول"
+     ],
+     [
+      3482,
+      13,
+      "٣٤٤١ - ع: عبد الله بن عمر بن الخطاب القرشي العدوي "
+     ],
+     [
+      6463,
+      13,
+      "٧١٠٥ - خت ق: يعقوب بن محمد بن عيسى بن عبد الملك بن"
+     ],
+     [
+      5739,
+      10,
+      "٦٢٥١ - م د س ق: موسى بن داود الضبي ، أبو عبد الله "
+     ]
+    ]
+   },
+   "names in a chain, mean: stored, trial": [
+    3.25,
+    5.34
+   ],
+   "routes left out": 156,
+   "why the last route ends": {
+    "report": 4606,
+    "page": 22,
+    "second route": 10
+   }
+  },
+  "abudawud": {
+   "hadiths": 5131,
+   "scored: stored": 4045,
+   "scored: trial": 4405,
+   "scored in both": 3804,
+   "gain a score": 601,
+   "lose the score": 241,
+   "lose it: a name in the chain has no row": 238,
+   "lose it: only «his father» or «his grandfather» has no row": 160,
+   "lose it: no chain of two names is left": 3,
+   "score up by more than 0.01": 525,
+   "score down by more than 0.01": 2657,
+   "score up by more than 0.1": 297,
+   "score down by more than 0.1": 1485,
+   "stored p10, p50, p90": [
+    0.072,
+    0.273,
+    0.573
+   ],
+   "trial p10, p50, p90": [
+    0.04,
+    0.196,
+    0.42
+   ],
+   "both: stored p50": 0.272,
+   "both: trial p50": 0.194,
+   "by the longest chain in the score": {
+    "longer": {
+     "hadiths": 2816,
+     "median change": -0.1
+    },
+    "same": {
+     "hadiths": 760,
+     "median change": 0.0
+    },
+    "shorter": {
+     "hadiths": 228,
+     "median change": 0.117
+    }
+   },
+   "links: stored": {
+    "chains": 5257,
+    "names": 23806,
+    "links": 22450,
+    "a man the name cannot be (B10)": 4118,
+    "a word of kinship looked up as a name (B12)": 32,
+    "a word that names nobody (B13)": 85,
+    "unbound": 1356
+   },
+   "links: trial": {
+    "chains": 6073,
+    "names": 31648,
+    "links": 30710,
+    "a man the name cannot be (B10)": 4427,
+    "a word of kinship looked up as a name (B12)": 83,
+    "a word that names nobody (B13)": 107,
+    "unbound": 938
+   },
+   "with the six Companions on their own rows: hadiths, p50 stored, trial, repaired": [
+    3804,
+    0.272,
+    0.194,
+    0.188
+   ],
+   "the last man, six Companions": {
+    "stored": {
+     "chains that end with one of the six": 203,
+     "on his own row": 139,
+     "each": {
+      "عائشه": {
+       "chains": 13,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9256,
+         8,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         10503,
+         4,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         7211,
+         1,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      },
+      "ابو هريره": {
+       "chains": 88,
+       "own row": 72,
+       "most frequent other rows": [
+        [
+         11018,
+         12,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         6984,
+         4,
+         "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 37,
+       "own row": 36,
+       "most frequent other rows": [
+        [
+         2757,
+         1,
+         "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 13,
+       "own row": 13,
+       "most frequent other rows": []
+      },
+      "جابر": {
+       "chains": 24,
+       "own row": 18,
+       "most frequent other rows": [
+        [
+         5247,
+         4,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ],
+        [
+         4798,
+         2,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ]
+       ]
+      },
+      "ابن عمر": {
+       "chains": 28,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9186,
+         20,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         3623,
+         5,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ],
+        [
+         2998,
+         2,
+         "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+        ]
+       ]
+      }
+     }
+    },
+    "trial": {
+     "chains that end with one of the six": 2247,
+     "on his own row": 1383,
+     "each": {
+      "انس": {
+       "chains": 276,
+       "own row": 273,
+       "most frequent other rows": [
+        [
+         575,
+         2,
+         "أنس بن مالك الكعبي القشيري، من بني قشير بن كعب بن ربيعة بن ع"
+        ],
+        [
+         571,
+         1,
+         "أنس بن حكيم الضبي البصري."
+        ]
+       ]
+      },
+      "ابو هريره": {
+       "chains": 592,
+       "own row": 511,
+       "most frequent other rows": [
+        [
+         11018,
+         63,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         6984,
+         18,
+         "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+        ]
+       ]
+      },
+      "ابن عمر": {
+       "chains": 289,
+       "own row": 35,
+       "most frequent other rows": [
+        [
+         9186,
+         194,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         2998,
+         39,
+         "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+        ],
+        [
+         3623,
+         15,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ]
+       ]
+      },
+      "جابر": {
+       "chains": 235,
+       "own row": 169,
+       "most frequent other rows": [
+        [
+         5247,
+         51,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ],
+        [
+         4798,
+         15,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ]
+       ]
+      },
+      "عائشه": {
+       "chains": 448,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9256,
+         247,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         10503,
+         197,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         7211,
+         4,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 407,
+       "own row": 395,
+       "most frequent other rows": [
+        [
+         2757,
+         7,
+         "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+        ],
+        [
+         2745,
+         5,
+         "٣١٢٨ - خت م ٤: عباس بن عبد العظيم بن إسماعيل بن توبة العنبري"
+        ]
+       ]
+      }
+     }
+    },
+    "scored hadiths of the trial with one of the six on a wrong row": 684
+   },
+   "scored hadiths with a link the engine finds next to impossible": {
+    "stored": 229,
+    "trial": 377,
+    "teachers' rows in the trial": [
+     [
+      10503,
+      57,
+      "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ا"
+     ],
+     [
+      3463,
+      36,
+      "٣٤١٥ - ع: عبد الرزاق بن همام بن نافع الحميري ، مول"
+     ],
+     [
+      2918,
+      36,
+      "٣٣٣٦ - خت د ت ق: عبد الله بن صالح بن محمد بن مسلم "
+     ],
+     [
+      5447,
+      14,
+      "٥٩١٦ - ع: مسلم بن إبراهيم الأزدي الفراهيدي مولاهم "
+     ],
+     [
+      3482,
+      14,
+      "٣٤٤١ - ع: عبد الله بن عمر بن الخطاب القرشي العدوي "
+     ],
+     [
+      390,
+      13,
+      "٣٨٥- م ت س ق: إسحاق بن موسى بن عبد الله موسى بن عب"
+     ],
+     [
+      5739,
+      9,
+      "٦٢٥١ - م د س ق: موسى بن داود الضبي ، أبو عبد الله "
+     ],
+     [
+      8602,
+      9,
+      "٢٦٨- د ت س: إبراهيم بن يعقوب بن إسحاق السعدي، أبو "
+     ]
+    ]
+   },
+   "names in a chain, mean: stored, trial": [
+    4.53,
+    5.21
+   ],
+   "routes left out": 204,
+   "why the last route ends": {
+    "report": 4855,
+    "page": 208,
+    "text": 59,
+    "second route": 9
+   }
+  },
+  "tirmidhi": {
+   "hadiths": 4216,
+   "scored: stored": 3603,
+   "scored: trial": 3700,
+   "scored in both": 3411,
+   "gain a score": 289,
+   "lose the score": 192,
+   "lose it: a name in the chain has no row": 188,
+   "lose it: only «his father» or «his grandfather» has no row": 120,
+   "lose it: no chain of two names is left": 4,
+   "score up by more than 0.01": 478,
+   "score down by more than 0.01": 2302,
+   "score up by more than 0.1": 266,
+   "score down by more than 0.1": 1241,
+   "stored p10, p50, p90": [
+    0.066,
+    0.268,
+    0.518
+   ],
+   "trial p10, p50, p90": [
+    0.053,
+    0.193,
+    0.397
+   ],
+   "both: stored p50": 0.267,
+   "both: trial p50": 0.192,
+   "by the longest chain in the score": {
+    "longer": {
+     "hadiths": 2332,
+     "median change": -0.097
+    },
+    "same": {
+     "hadiths": 705,
+     "median change": 0.0
+    },
+    "shorter": {
+     "hadiths": 374,
+     "median change": 0.056
+    }
+   },
+   "links: stored": {
+    "chains": 4319,
+    "names": 21064,
+    "links": 20323,
+    "a man the name cannot be (B10)": 2820,
+    "a word of kinship looked up as a name (B12)": 24,
+    "a word that names nobody (B13)": 41,
+    "unbound": 741
+   },
+   "links: trial": {
+    "chains": 4902,
+    "names": 26133,
+    "links": 25454,
+    "a man the name cannot be (B10)": 2866,
+    "a word of kinship looked up as a name (B12)": 30,
+    "a word that names nobody (B13)": 33,
+    "unbound": 679
+   },
+   "with the six Companions on their own rows: hadiths, p50 stored, trial, repaired": [
+    3411,
+    0.267,
+    0.192,
+    0.184
+   ],
+   "the last man, six Companions": {
+    "stored": {
+     "chains that end with one of the six": 331,
+     "on his own row": 212,
+     "each": {
+      "جابر": {
+       "chains": 31,
+       "own row": 17,
+       "most frequent other rows": [
+        [
+         5247,
+         9,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ],
+        [
+         4798,
+         5,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ]
+       ]
+      },
+      "ابن عمر": {
+       "chains": 66,
+       "own row": 6,
+       "most frequent other rows": [
+        [
+         9186,
+         45,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         3623,
+         11,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ],
+        [
+         8803,
+         4,
+         "٢١٤٩ - ع: سالم بن عبد الله بن عمر بن الخطاب القرشي ، العدوي،"
+        ]
+       ]
+      },
+      "ابو هريره": {
+       "chains": 129,
+       "own row": 108,
+       "most frequent other rows": [
+        [
+         11018,
+         21,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 43,
+       "own row": 42,
+       "most frequent other rows": [
+        [
+         2745,
+         1,
+         "٣١٢٨ - خت م ٤: عباس بن عبد العظيم بن إسماعيل بن توبة العنبري"
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 40,
+       "own row": 39,
+       "most frequent other rows": [
+        [
+         571,
+         1,
+         "أنس بن حكيم الضبي البصري."
+        ]
+       ]
+      },
+      "عائشه": {
+       "chains": 22,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9256,
+         14,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         10503,
+         7,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         7211,
+         1,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      }
+     }
+    },
+    "trial": {
+     "chains that end with one of the six": 2041,
+     "on his own row": 1359,
+     "each": {
+      "ابن عمر": {
+       "chains": 259,
+       "own row": 19,
+       "most frequent other rows": [
+        [
+         9186,
+         191,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         3623,
+         37,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ],
+        [
+         8803,
+         7,
+         "٢١٤٩ - ع: سالم بن عبد الله بن عمر بن الخطاب القرشي ، العدوي،"
+        ]
+       ]
+      },
+      "جابر": {
+       "chains": 188,
+       "own row": 122,
+       "most frequent other rows": [
+        [
+         5247,
+         48,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ],
+        [
+         4798,
+         18,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 373,
+       "own row": 367,
+       "most frequent other rows": [
+        [
+         575,
+         3,
+         "أنس بن مالك الكعبي القشيري، من بني قشير بن كعب بن ربيعة بن ع"
+        ],
+        [
+         571,
+         3,
+         "أنس بن حكيم الضبي البصري."
+        ]
+       ]
+      },
+      "عائشه": {
+       "chains": 270,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9256,
+         143,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         10503,
+         121,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         7211,
+         6,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      },
+      "ابو هريره": {
+       "chains": 633,
+       "own row": 537,
+       "most frequent other rows": [
+        [
+         11018,
+         93,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         6984,
+         3,
+         "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 318,
+       "own row": 314,
+       "most frequent other rows": [
+        [
+         2745,
+         2,
+         "٣١٢٨ - خت م ٤: عباس بن عبد العظيم بن إسماعيل بن توبة العنبري"
+        ],
+        [
+         2757,
+         2,
+         "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+        ]
+       ]
+      }
+     }
+    },
+    "scored hadiths of the trial with one of the six on a wrong row": 575
+   },
+   "scored hadiths with a link the engine finds next to impossible": {
+    "stored": 270,
+    "trial": 264,
+    "teachers' rows in the trial": [
+     [
+      10503,
+      52,
+      "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ا"
+     ],
+     [
+      2918,
+      50,
+      "٣٣٣٦ - خت د ت ق: عبد الله بن صالح بن محمد بن مسلم "
+     ],
+     [
+      5447,
+      11,
+      "٥٩١٦ - ع: مسلم بن إبراهيم الأزدي الفراهيدي مولاهم "
+     ],
+     [
+      6463,
+      9,
+      "٧١٠٥ - خت ق: يعقوب بن محمد بن عيسى بن عبد الملك بن"
+     ],
+     [
+      390,
+      9,
+      "٣٨٥- م ت س ق: إسحاق بن موسى بن عبد الله موسى بن عب"
+     ],
+     [
+      8871,
+      5,
+      "٢٣٦١ - ع: سعيد بن منصور بن شعبة الخراساني أبو عثما"
+     ],
+     [
+      3482,
+      5,
+      "٣٤٤١ - ع: عبد الله بن عمر بن الخطاب القرشي العدوي "
+     ],
+     [
+      2398,
+      3,
+      "٤٨٤٨ - ع: قتادة بن دعامة بن قتادة بن عزيز بن عمرو "
+     ]
+    ]
+   },
+   "names in a chain, mean: stored, trial": [
+    4.88,
+    5.33
+   ],
+   "routes left out": 19,
+   "why the last route ends": {
+    "report": 4070,
+    "page": 130,
+    "text": 11,
+    "second route": 5
+   }
+  },
+  "nasai": {
+   "hadiths": 5702,
+   "scored: stored": 4588,
+   "scored: trial": 5038,
+   "scored in both": 4333,
+   "gain a score": 705,
+   "lose the score": 255,
+   "lose it: a name in the chain has no row": 249,
+   "lose it: only «his father» or «his grandfather» has no row": 180,
+   "lose it: no chain of two names is left": 6,
+   "score up by more than 0.01": 645,
+   "score down by more than 0.01": 2826,
+   "score up by more than 0.1": 288,
+   "score down by more than 0.1": 1497,
+   "stored p10, p50, p90": [
+    0.064,
+    0.259,
+    0.501
+   ],
+   "trial p10, p50, p90": [
+    0.028,
+    0.185,
+    0.371
+   ],
+   "both: stored p50": 0.258,
+   "both: trial p50": 0.185,
+   "by the longest chain in the score": {
+    "longer": {
+     "hadiths": 2999,
+     "median change": -0.095
+    },
+    "same": {
+     "hadiths": 1159,
+     "median change": 0.0
+    },
+    "shorter": {
+     "hadiths": 175,
+     "median change": 0.126
+    }
+   },
+   "links: stored": {
+    "chains": 6284,
+    "names": 30896,
+    "links": 29487,
+    "a man the name cannot be (B10)": 5731,
+    "a word of kinship looked up as a name (B12)": 60,
+    "a word that names nobody (B13)": 50,
+    "unbound": 1409
+   },
+   "links: trial": {
+    "chains": 6593,
+    "names": 36999,
+    "links": 36181,
+    "a man the name cannot be (B10)": 5342,
+    "a word of kinship looked up as a name (B12)": 73,
+    "a word that names nobody (B13)": 36,
+    "unbound": 818
+   },
+   "with the six Companions on their own rows: hadiths, p50 stored, trial, repaired": [
+    4333,
+    0.258,
+    0.185,
+    0.175
+   ],
+   "the last man, six Companions": {
+    "stored": {
+     "chains that end with one of the six": 247,
+     "on his own row": 162,
+     "each": {
+      "عائشه": {
+       "chains": 21,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         10503,
+         10,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         9256,
+         10,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         7211,
+         1,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      },
+      "ابو هريره": {
+       "chains": 105,
+       "own row": 89,
+       "most frequent other rows": [
+        [
+         11018,
+         11,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         6984,
+         3,
+         "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+        ],
+        [
+         2887,
+         1,
+         "٣٣٠٠ - بخ: عبد الله بن سعد القرشي التيمي ، مولى عائشة زوج ال"
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 55,
+       "own row": 55,
+       "most frequent other rows": []
+      },
+      "جابر": {
+       "chains": 8,
+       "own row": 5,
+       "most frequent other rows": [
+        [
+         5247,
+         1,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ],
+        [
+         845,
+         1,
+         "٨٧٩ - د ت ق: جابر بن يزيد بن الحارث بن عبديغوث بن كعب بن الح"
+        ],
+        [
+         4798,
+         1,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 7,
+       "own row": 7,
+       "most frequent other rows": []
+      },
+      "ابن عمر": {
+       "chains": 51,
+       "own row": 6,
+       "most frequent other rows": [
+        [
+         9186,
+         37,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         3623,
+         5,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ],
+        [
+         2998,
+         2,
+         "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+        ]
+       ]
+      }
+     }
+    },
+    "trial": {
+     "chains that end with one of the six": 2841,
+     "on his own row": 1616,
+     "each": {
+      "ابو هريره": {
+       "chains": 696,
+       "own row": 637,
+       "most frequent other rows": [
+        [
+         11018,
+         49,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         6984,
+         10,
+         "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+        ]
+       ]
+      },
+      "عائشه": {
+       "chains": 663,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9256,
+         380,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         10503,
+         268,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         7211,
+         15,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 366,
+       "own row": 360,
+       "most frequent other rows": [
+        [
+         571,
+         2,
+         "أنس بن حكيم الضبي البصري."
+        ],
+        [
+         573,
+         2,
+         "أنس بن عياض بن ضمرة، ويقال: أنس بن عياض ابن جعدبة، ويقال: أن"
+        ],
+        [
+         575,
+         2,
+         "أنس بن مالك الكعبي القشيري، من بني قشير بن كعب بن ربيعة بن ع"
+        ]
+       ]
+      },
+      "ابن عمر": {
+       "chains": 420,
+       "own row": 40,
+       "most frequent other rows": [
+        [
+         9186,
+         290,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         3623,
+         40,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ],
+        [
+         2998,
+         40,
+         "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 409,
+       "own row": 403,
+       "most frequent other rows": [
+        [
+         2745,
+         4,
+         "٣١٢٨ - خت م ٤: عباس بن عبد العظيم بن إسماعيل بن توبة العنبري"
+        ],
+        [
+         2757,
+         2,
+         "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+        ]
+       ]
+      },
+      "جابر": {
+       "chains": 287,
+       "own row": 176,
+       "most frequent other rows": [
+        [
+         5247,
+         84,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ],
+        [
+         4798,
+         26,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ],
+        [
+         845,
+         1,
+         "٨٧٩ - د ت ق: جابر بن يزيد بن الحارث بن عبديغوث بن كعب بن الح"
+        ]
+       ]
+      }
+     }
+    },
+    "scored hadiths of the trial with one of the six on a wrong row": 992
+   },
+   "scored hadiths with a link the engine finds next to impossible": {
+    "stored": 333,
+    "trial": 504,
+    "teachers' rows in the trial": [
+     [
+      10503,
+      89,
+      "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ا"
+     ],
+     [
+      5447,
+      49,
+      "٥٩١٦ - ع: مسلم بن إبراهيم الأزدي الفراهيدي مولاهم "
+     ],
+     [
+      3463,
+      31,
+      "٣٤١٥ - ع: عبد الرزاق بن همام بن نافع الحميري ، مول"
+     ],
+     [
+      2918,
+      23,
+      "٣٣٣٦ - خت د ت ق: عبد الله بن صالح بن محمد بن مسلم "
+     ],
+     [
+      6463,
+      17,
+      "٧١٠٥ - خت ق: يعقوب بن محمد بن عيسى بن عبد الملك بن"
+     ],
+     [
+      9649,
+      16,
+      "٦٩٢٦ - ع: يحيى بن معين بن عون بن زياد بن بسطام ابن"
+     ],
+     [
+      3482,
+      14,
+      "٣٤٤١ - ع: عبد الله بن عمر بن الخطاب القرشي العدوي "
+     ],
+     [
+      5739,
+      12,
+      "٦٢٥١ - م د س ق: موسى بن داود الضبي ، أبو عبد الله "
+     ]
+    ]
+   },
+   "names in a chain, mean: stored, trial": [
+    4.92,
+    5.61
+   ],
+   "routes left out": 43,
+   "why the last route ends": {
+    "report": 5537,
+    "page": 132,
+    "text": 21,
+    "second route": 12
+   }
+  },
+  "ibnmajah": {
+   "hadiths": 4312,
+   "scored: stored": 3758,
+   "scored: trial": 3806,
+   "scored in both": 3582,
+   "gain a score": 224,
+   "lose the score": 176,
+   "lose it: a name in the chain has no row": 171,
+   "lose it: only «his father» or «his grandfather» has no row": 127,
+   "lose it: no chain of two names is left": 5,
+   "score up by more than 0.01": 355,
+   "score down by more than 0.01": 2699,
+   "score up by more than 0.1": 196,
+   "score down by more than 0.1": 1290,
+   "stored p10, p50, p90": [
+    0.054,
+    0.25,
+    0.488
+   ],
+   "trial p10, p50, p90": [
+    0.029,
+    0.167,
+    0.354
+   ],
+   "both: stored p50": 0.25,
+   "both: trial p50": 0.166,
+   "by the longest chain in the score": {
+    "longer": {
+     "hadiths": 2946,
+     "median change": -0.084
+    },
+    "same": {
+     "hadiths": 486,
+     "median change": 0.0
+    },
+    "shorter": {
+     "hadiths": 150,
+     "median change": 0.101
+    }
+   },
+   "links: stored": {
+    "chains": 4343,
+    "names": 19952,
+    "links": 19324,
+    "a man the name cannot be (B10)": 2234,
+    "a word of kinship looked up as a name (B12)": 28,
+    "a word that names nobody (B13)": 14,
+    "unbound": 628
+   },
+   "links: trial": {
+    "chains": 5470,
+    "names": 29924,
+    "links": 29254,
+    "a man the name cannot be (B10)": 2965,
+    "a word of kinship looked up as a name (B12)": 46,
+    "a word that names nobody (B13)": 5,
+    "unbound": 670
+   },
+   "with the six Companions on their own rows: hadiths, p50 stored, trial, repaired": [
+    3582,
+    0.25,
+    0.166,
+    0.156
+   ],
+   "the last man, six Companions": {
+    "stored": {
+     "chains that end with one of the six": 166,
+     "on his own row": 112,
+     "each": {
+      "ابو هريره": {
+       "chains": 64,
+       "own row": 58,
+       "most frequent other rows": [
+        [
+         11018,
+         6,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ]
+       ]
+      },
+      "جابر": {
+       "chains": 7,
+       "own row": 5,
+       "most frequent other rows": [
+        [
+         4798,
+         2,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ]
+       ]
+      },
+      "ابن عمر": {
+       "chains": 35,
+       "own row": 4,
+       "most frequent other rows": [
+        [
+         9186,
+         19,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         3623,
+         9,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ],
+        [
+         2998,
+         3,
+         "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 35,
+       "own row": 34,
+       "most frequent other rows": [
+        [
+         2745,
+         1,
+         "٣١٢٨ - خت م ٤: عباس بن عبد العظيم بن إسماعيل بن توبة العنبري"
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 12,
+       "own row": 11,
+       "most frequent other rows": [
+        [
+         575,
+         1,
+         "أنس بن مالك الكعبي القشيري، من بني قشير بن كعب بن ربيعة بن ع"
+        ]
+       ]
+      },
+      "عائشه": {
+       "chains": 13,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9256,
+         8,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         10503,
+         5,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ]
+       ]
+      }
+     }
+    },
+    "trial": {
+     "chains that end with one of the six": 2498,
+     "on his own row": 1521,
+     "each": {
+      "ابو هريره": {
+       "chains": 764,
+       "own row": 640,
+       "most frequent other rows": [
+        [
+         11018,
+         122,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         6984,
+         2,
+         "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+        ]
+       ]
+      },
+      "جابر": {
+       "chains": 252,
+       "own row": 186,
+       "most frequent other rows": [
+        [
+         5247,
+         37,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ],
+        [
+         4798,
+         29,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ]
+       ]
+      },
+      "عائشه": {
+       "chains": 448,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9256,
+         233,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         10503,
+         211,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         7211,
+         4,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      },
+      "ابن عمر": {
+       "chains": 351,
+       "own row": 31,
+       "most frequent other rows": [
+        [
+         9186,
+         259,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         3623,
+         39,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ],
+        [
+         2998,
+         14,
+         "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 370,
+       "own row": 363,
+       "most frequent other rows": [
+        [
+         2745,
+         6,
+         "٣١٢٨ - خت م ٤: عباس بن عبد العظيم بن إسماعيل بن توبة العنبري"
+        ],
+        [
+         2757,
+         1,
+         "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 313,
+       "own row": 301,
+       "most frequent other rows": [
+        [
+         575,
+         11,
+         "أنس بن مالك الكعبي القشيري، من بني قشير بن كعب بن ربيعة بن ع"
+        ],
+        [
+         571,
+         1,
+         "أنس بن حكيم الضبي البصري."
+        ]
+       ]
+      }
+     }
+    },
+    "scored hadiths of the trial with one of the six on a wrong row": 708
+   },
+   "scored hadiths with a link the engine finds next to impossible": {
+    "stored": 231,
+    "trial": 352,
+    "teachers' rows in the trial": [
+     [
+      10503,
+      70,
+      "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ا"
+     ],
+     [
+      2918,
+      65,
+      "٣٣٣٦ - خت د ت ق: عبد الله بن صالح بن محمد بن مسلم "
+     ],
+     [
+      6463,
+      14,
+      "٧١٠٥ - خت ق: يعقوب بن محمد بن عيسى بن عبد الملك بن"
+     ],
+     [
+      5447,
+      12,
+      "٥٩١٦ - ع: مسلم بن إبراهيم الأزدي الفراهيدي مولاهم "
+     ],
+     [
+      6123,
+      10,
+      "٦٦٩٥ - ع: وكيع بن الجراح بن مليح الرؤاسي ، أبو سفي"
+     ],
+     [
+      390,
+      10,
+      "٣٨٥- م ت س ق: إسحاق بن موسى بن عبد الله موسى بن عب"
+     ],
+     [
+      3463,
+      9,
+      "٣٤١٥ - ع: عبد الرزاق بن همام بن نافع الحميري ، مول"
+     ],
+     [
+      3199,
+      7,
+      "٣٦٩١ - ع: - عبد الاعلى بن مسهر بن عبد الاعلى بن مس"
+     ]
+    ]
+   },
+   "names in a chain, mean: stored, trial": [
+    4.59,
+    5.47
+   ],
+   "routes left out": 44,
+   "why the last route ends": {
+    "report": 4199,
+    "page": 77,
+    "text": 25,
+    "second route": 10,
+    "limit": 1
+   }
+  },
+  "ahmad": {
+   "hadiths": 26890,
+   "scored: stored": 21999,
+   "scored: trial": 23278,
+   "scored in both": 20732,
+   "gain a score": 2546,
+   "lose the score": 1267,
+   "lose it: a name in the chain has no row": 1237,
+   "lose it: only «his father» or «his grandfather» has no row": 749,
+   "lose it: no chain of two names is left": 30,
+   "score up by more than 0.01": 2439,
+   "score down by more than 0.01": 14181,
+   "score up by more than 0.1": 1373,
+   "score down by more than 0.1": 9763,
+   "stored p10, p50, p90": [
+    0.115,
+    0.36,
+    0.646
+   ],
+   "trial p10, p50, p90": [
+    0.071,
+    0.254,
+    0.494
+   ],
+   "both: stored p50": 0.36,
+   "both: trial p50": 0.25,
+   "by the longest chain in the score": {
+    "longer": {
+     "hadiths": 14987,
+     "median change": -0.133
+    },
+    "same": {
+     "hadiths": 5086,
+     "median change": 0.0
+    },
+    "shorter": {
+     "hadiths": 659,
+     "median change": 0.129
+    }
+   },
+   "links: stored": {
+    "chains": 26368,
+    "names": 102458,
+    "links": 97035,
+    "a man the name cannot be (B10)": 20252,
+    "a word of kinship looked up as a name (B12)": 195,
+    "a word that names nobody (B13)": 367,
+    "unbound": 5263
+   },
+   "links: trial": {
+    "chains": 29905,
+    "names": 138136,
+    "links": 133021,
+    "a man the name cannot be (B10)": 23222,
+    "a word of kinship looked up as a name (B12)": 274,
+    "a word that names nobody (B13)": 523,
+    "unbound": 5043
+   },
+   "with the six Companions on their own rows: hadiths, p50 stored, trial, repaired": [
+    20732,
+    0.36,
+    0.25,
+    0.239
+   ],
+   "the last man, six Companions": {
+    "stored": {
+     "chains that end with one of the six": 1459,
+     "on his own row": 961,
+     "each": {
+      "ابن عمر": {
+       "chains": 249,
+       "own row": 32,
+       "most frequent other rows": [
+        [
+         9186,
+         167,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         3623,
+         36,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ],
+        [
+         8803,
+         7,
+         "٢١٤٩ - ع: سالم بن عبد الله بن عمر بن الخطاب القرشي ، العدوي،"
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 146,
+       "own row": 144,
+       "most frequent other rows": [
+        [
+         2745,
+         1,
+         "٣١٢٨ - خت م ٤: عباس بن عبد العظيم بن إسماعيل بن توبة العنبري"
+        ],
+        [
+         2757,
+         1,
+         "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+        ]
+       ]
+      },
+      "جابر": {
+       "chains": 91,
+       "own row": 54,
+       "most frequent other rows": [
+        [
+         5247,
+         16,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ],
+        [
+         4798,
+         16,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ],
+        [
+         845,
+         5,
+         "٨٧٩ - د ت ق: جابر بن يزيد بن الحارث بن عبديغوث بن كعب بن الح"
+        ]
+       ]
+      },
+      "ابو هريره": {
+       "chains": 724,
+       "own row": 582,
+       "most frequent other rows": [
+        [
+         6984,
+         64,
+         "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+        ],
+        [
+         11018,
+         64,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         10782,
+         14,
+         "محمد ابن علي ابن حمزة ابن صالح أبو بكر الأنطاكي نزيل بغداد ي"
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 150,
+       "own row": 149,
+       "most frequent other rows": [
+        [
+         575,
+         1,
+         "أنس بن مالك الكعبي القشيري، من بني قشير بن كعب بن ربيعة بن ع"
+        ]
+       ]
+      },
+      "عائشه": {
+       "chains": 99,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         10503,
+         55,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         9256,
+         36,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         7211,
+         8,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      }
+     }
+    },
+    "trial": {
+     "chains that end with one of the six": 12611,
+     "on his own row": 7918,
+     "each": {
+      "عائشه": {
+       "chains": 2270,
+       "own row": 0,
+       "most frequent other rows": [
+        [
+         9256,
+         1263,
+         "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+        ],
+        [
+         10503,
+         973,
+         "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+        ],
+        [
+         7211,
+         33,
+         "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+        ]
+       ]
+      },
+      "ابن عباس": {
+       "chains": 1609,
+       "own row": 1560,
+       "most frequent other rows": [
+        [
+         2745,
+         31,
+         "٣١٢٨ - خت م ٤: عباس بن عبد العظيم بن إسماعيل بن توبة العنبري"
+        ],
+        [
+         2757,
+         16,
+         "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+        ],
+        [
+         2756,
+         2,
+         "٣١٤١ - ٤: عباس بن محمد بن حاتم بن واقد الدوري ، أبو الفضل ال"
+        ]
+       ]
+      },
+      "ابو هريره": {
+       "chains": 3692,
+       "own row": 3230,
+       "most frequent other rows": [
+        [
+         11018,
+         357,
+         "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+        ],
+        [
+         6984,
+         105,
+         "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+        ]
+       ]
+      },
+      "انس": {
+       "chains": 2236,
+       "own row": 2205,
+       "most frequent other rows": [
+        [
+         573,
+         17,
+         "أنس بن عياض بن ضمرة، ويقال: أنس بن عياض ابن جعدبة، ويقال: أن"
+        ],
+        [
+         575,
+         7,
+         "أنس بن مالك الكعبي القشيري، من بني قشير بن كعب بن ربيعة بن ع"
+        ],
+        [
+         571,
+         4,
+         "أنس بن حكيم الضبي البصري."
+        ]
+       ]
+      },
+      "ابن عمر": {
+       "chains": 1636,
+       "own row": 223,
+       "most frequent other rows": [
+        [
+         9186,
+         1123,
+         "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+        ],
+        [
+         3623,
+         211,
+         "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+        ],
+        [
+         2998,
+         48,
+         "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+        ]
+       ]
+      },
+      "جابر": {
+       "chains": 1168,
+       "own row": 700,
+       "most frequent other rows": [
+        [
+         5247,
+         328,
+         "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+        ],
+        [
+         4798,
+         131,
+         "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+        ],
+        [
+         845,
+         9,
+         "٨٧٩ - د ت ق: جابر بن يزيد بن الحارث بن عبديغوث بن كعب بن الح"
+        ]
+       ]
+      }
+     }
+    },
+    "scored hadiths of the trial with one of the six on a wrong row": 4019
+   },
+   "scored hadiths with a link the engine finds next to impossible": {
+    "stored": 936,
+    "trial": 1550,
+    "teachers' rows in the trial": [
+     [
+      10503,
+      298,
+      "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ا"
+     ],
+     [
+      2918,
+      170,
+      "٣٣٣٦ - خت د ت ق: عبد الله بن صالح بن محمد بن مسلم "
+     ],
+     [
+      5447,
+      88,
+      "٥٩١٦ - ع: مسلم بن إبراهيم الأزدي الفراهيدي مولاهم "
+     ],
+     [
+      3482,
+      76,
+      "٣٤٤١ - ع: عبد الله بن عمر بن الخطاب القرشي العدوي "
+     ],
+     [
+      390,
+      47,
+      "٣٨٥- م ت س ق: إسحاق بن موسى بن عبد الله موسى بن عب"
+     ],
+     [
+      3463,
+      41,
+      "٣٤١٥ - ع: عبد الرزاق بن همام بن نافع الحميري ، مول"
+     ],
+     [
+      6463,
+      30,
+      "٧١٠٥ - خت ق: يعقوب بن محمد بن عيسى بن عبد الملك بن"
+     ],
+     [
+      8602,
+      24,
+      "٢٦٨- د ت س: إبراهيم بن يعقوب بن إسحاق السعدي، أبو "
+     ]
+    ]
+   },
+   "names in a chain, mean: stored, trial": [
+    3.89,
+    4.62
+   ],
+   "routes left out": 294,
+   "why the last route ends": {
+    "report": 26425,
+    "text": 387,
+    "second route": 77,
+    "limit": 1
+   }
+  }
+ },
+ "all seven": {
+  "hadiths": 57953,
+  "scored: stored": 47476,
+  "scored: trial": 50774,
+  "scored in both": 44850,
+  "gain a score": 5924,
+  "lose the score": 2626,
+  "lose it: a name in the chain has no row": 2554,
+  "lose it: only «his father» or «his grandfather» has no row": 1635,
+  "lose it: no chain of two names is left": 72,
+  "score up by more than 0.01": 5450,
+  "score down by more than 0.01": 31763,
+  "score up by more than 0.1": 2928,
+  "score down by more than 0.1": 20618,
+  "stored p10, p50, p90": [
+   0.091,
+   0.333,
+   0.635
+  ],
+  "trial p10, p50, p90": [
+   0.048,
+   0.224,
+   0.452
+  ],
+  "both: stored p50": 0.333,
+  "both: trial p50": 0.222,
+  "by the longest chain in the score": {
+   "longer": {
+    "hadiths": 33466,
+    "median change": -0.124
+   },
+   "same": {
+    "hadiths": 9364,
+    "median change": 0.0
+   },
+   "shorter": {
+    "hadiths": 2020,
+    "median change": 0.106
+   }
+  },
+  "links: stored": {
+   "chains": 58855,
+   "names": 245404,
+   "links": 232563,
+   "a man the name cannot be (B10)": 45271,
+   "a word of kinship looked up as a name (B12)": 409,
+   "a word that names nobody (B13)": 632,
+   "unbound": 12681
+  },
+  "links: trial": {
+   "chains": 68022,
+   "names": 340587,
+   "links": 330529,
+   "a man the name cannot be (B10)": 51622,
+   "a word of kinship looked up as a name (B12)": 613,
+   "a word that names nobody (B13)": 723,
+   "unbound": 9986
+  },
+  "with the six Companions on their own rows: hadiths, p50 stored, trial, repaired": [
+   44850,
+   0.333,
+   0.222,
+   0.213
+  ],
+  "the last man, six Companions": {
+   "stored": {
+    "chains that end with one of the six": 3053,
+    "on his own row": 2027,
+    "each": {
+     "انس": {
+      "chains": 320,
+      "own row": 316,
+      "most frequent other rows": [
+       [
+        575,
+        2,
+        "أنس بن مالك الكعبي القشيري، من بني قشير بن كعب بن ربيعة بن ع"
+       ],
+       [
+        5006,
+        1,
+        "٥٣٧٢ - ع: محمد بن عبد الله بن المثنى بن عبد الله بن أنس بن م"
+       ],
+       [
+        571,
+        1,
+        "أنس بن حكيم الضبي البصري."
+       ]
+      ]
+     },
+     "ابو هريره": {
+      "chains": 1421,
+      "own row": 1169,
+      "most frequent other rows": [
+       [
+        11018,
+        148,
+        "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+       ],
+       [
+        6984,
+        77,
+        "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+       ],
+       [
+        10782,
+        23,
+        "محمد ابن علي ابن حمزة ابن صالح أبو بكر الأنطاكي نزيل بغداد ي"
+       ]
+      ]
+     },
+     "ابن عمر": {
+      "chains": 532,
+      "own row": 52,
+      "most frequent other rows": [
+       [
+        9186,
+        338,
+        "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+       ],
+       [
+        3623,
+        106,
+        "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+       ],
+       [
+        2998,
+        18,
+        "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+       ]
+      ]
+     },
+     "عائشه": {
+      "chains": 202,
+      "own row": 0,
+      "most frequent other rows": [
+       [
+        9256,
+        96,
+        "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+       ],
+       [
+        10503,
+        93,
+        "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+       ],
+       [
+        7211,
+        13,
+        "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+       ]
+      ]
+     },
+     "ابن عباس": {
+      "chains": 379,
+      "own row": 371,
+      "most frequent other rows": [
+       [
+        2757,
+        4,
+        "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+       ],
+       [
+        2745,
+        4,
+        "٣١٢٨ - خت م ٤: عباس بن عبد العظيم بن إسماعيل بن توبة العنبري"
+       ]
+      ]
+     },
+     "جابر": {
+      "chains": 199,
+      "own row": 119,
+      "most frequent other rows": [
+       [
+        5247,
+        40,
+        "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+       ],
+       [
+        4798,
+        34,
+        "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+       ],
+       [
+        845,
+        6,
+        "٨٧٩ - د ت ق: جابر بن يزيد بن الحارث بن عبديغوث بن كعب بن الح"
+       ]
+      ]
+     }
+    }
+   },
+   "trial": {
+    "chains that end with one of the six": 30159,
+    "on his own row": 18816,
+    "each": {
+     "ابن عباس": {
+      "chains": 4064,
+      "own row": 3980,
+      "most frequent other rows": [
+       [
+        2745,
+        48,
+        "٣١٢٨ - خت م ٤: عباس بن عبد العظيم بن إسماعيل بن توبة العنبري"
+       ],
+       [
+        2757,
+        34,
+        "٣١٤٣ - ق: عباس بن الوليد بن صبح الخلال السلمي ، أبو الفضل ال"
+       ],
+       [
+        2756,
+        2,
+        "٣١٤١ - ٤: عباس بن محمد بن حاتم بن واقد الدوري ، أبو الفضل ال"
+       ]
+      ]
+     },
+     "ابن عمر": {
+      "chains": 4014,
+      "own row": 524,
+      "most frequent other rows": [
+       [
+        9186,
+        2762,
+        "٤٢٢٥ - ع: عمر بن الخطاب بن نفيل بن عبد العزى بن رياح بن عبد "
+       ],
+       [
+        3623,
+        413,
+        "٣٦٦٨ - ع: عبيد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب ا"
+       ],
+       [
+        2998,
+        245,
+        "٣٤٤٠ - م ٤: عبد الله بن عمر بن حفص بن عاصم بن عمر بن الخطاب "
+       ]
+      ]
+     },
+     "ابو هريره": {
+      "chains": 8796,
+      "own row": 7692,
+      "most frequent other rows": [
+       [
+        11018,
+        920,
+        "عطاء ابن يسار عن بعض الصحابة في المسبل هو أبو هريرة وعن رجل "
+       ],
+       [
+        6984,
+        184,
+        "٧٤٧٦ - س: أبو عبد الله المدني مولى الجندعيين. عن: أبي هريرة "
+       ]
+      ]
+     },
+     "انس": {
+      "chains": 4856,
+      "own row": 4776,
+      "most frequent other rows": [
+       [
+        573,
+        28,
+        "أنس بن عياض بن ضمرة، ويقال: أنس بن عياض ابن جعدبة، ويقال: أن"
+       ],
+       [
+        575,
+        26,
+        "أنس بن مالك الكعبي القشيري، من بني قشير بن كعب بن ربيعة بن ع"
+       ],
+       [
+        571,
+        21,
+        "أنس بن حكيم الضبي البصري."
+       ]
+      ]
+     },
+     "عائشه": {
+      "chains": 5633,
+      "own row": 0,
+      "most frequent other rows": [
+       [
+        9256,
+        3148,
+        "٤٥٤٦ - خ د س ق: عوف بن الحارث بن الطفيل بن سخبرة بن جرثومة ا"
+       ],
+       [
+        10503,
+        2410,
+        "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ابن موسى اب"
+       ],
+       [
+        7211,
+        74,
+        "٧٦٢١ - أبو مريم الرقي مكاتب عائشة ."
+       ]
+      ]
+     },
+     "جابر": {
+      "chains": 2796,
+      "own row": 1844,
+      "most frequent other rows": [
+       [
+        5247,
+        653,
+        "٥٦٦٩ - م د ت س: محمد بن واسع بن جابر بن الأخنس بن عائذ بن خا"
+       ],
+       [
+        4798,
+        288,
+        "٥١٠٩ - ق: محمد بن جابر بن بجير بن عقبة بن سعيد ابن عامر المح"
+       ],
+       [
+        845,
+        11,
+        "٨٧٩ - د ت ق: جابر بن يزيد بن الحارث بن عبديغوث بن كعب بن الح"
+       ]
+      ]
+     }
+    }
+   },
+   "scored hadiths of the trial with one of the six on a wrong row": 9104
+  },
+  "scored hadiths with a link the engine finds next to impossible": {
+   "stored": 2537,
+   "trial": 4215,
+   "teachers' rows in the trial": [
+    [
+     10503,
+     913,
+     "عبيد الله ابن محمد ابن عائشة اسم جده حفص ابن عمر ا"
+    ],
+    [
+     2918,
+     414,
+     "٣٣٣٦ - خت د ت ق: عبد الله بن صالح بن محمد بن مسلم "
+    ],
+    [
+     5447,
+     229,
+     "٥٩١٦ - ع: مسلم بن إبراهيم الأزدي الفراهيدي مولاهم "
+    ],
+    [
+     3463,
+     207,
+     "٣٤١٥ - ع: عبد الرزاق بن همام بن نافع الحميري ، مول"
+    ],
+    [
+     390,
+     190,
+     "٣٨٥- م ت س ق: إسحاق بن موسى بن عبد الله موسى بن عب"
+    ],
+    [
+     3482,
+     168,
+     "٣٤٤١ - ع: عبد الله بن عمر بن الخطاب القرشي العدوي "
+    ],
+    [
+     6463,
+     99,
+     "٧١٠٥ - خت ق: يعقوب بن محمد بن عيسى بن عبد الملك بن"
+    ],
+    [
+     9649,
+     74,
+     "٦٩٢٦ - ع: يحيى بن معين بن عون بن زياد بن بسطام ابن"
+    ]
+   ]
+  },
+  "names in a chain, mean: stored, trial": [
+   4.17,
+   5.01
+  ],
+  "routes left out": 820,
+  "why the last route ends": {
+   "report": 56557,
+   "page": 749,
+   "text": 512,
+   "second route": 130,
+   "limit": 5
+  }
+ },
+ "Bukhari, hand-read chains (dev, dev2)": {
+  "names read as in the hand-read chain": {
+   "stored": "16/60",
+   "trial": "55/60"
+  },
+  "stored": {
+   "units": 60,
+   "recall": 0.467,
+   "precision": 0.556,
+   "exact_chains": "2/60",
+   "units_not_found": 0
+  },
+  "trial": {
+   "units": 60,
+   "recall": 0.591,
+   "precision": 0.609,
+   "exact_chains": "7/60",
+   "units_not_found": 0
+  }
+ },
+ "Bukhari, hand-read chains (held out)": {
+  "names read as in the hand-read chain": {
+   "stored": "13/60",
+   "trial": "55/60"
+  },
+  "stored": {
+   "units": 60,
+   "recall": 0.462,
+   "precision": 0.591,
+   "exact_chains": "0/60",
+   "units_not_found": 1
+  },
+  "trial": {
+   "units": 60,
+   "recall": 0.571,
+   "precision": 0.591,
+   "exact_chains": "5/60",
+   "units_not_found": 1
+  }
+ }
+}

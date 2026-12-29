@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A22 the page says who the chain low point really is (2026-12-29), `automation/demos/2026-12-29-1135-A22.md`. Each automated run adds a note under
+**Latest demo:** B20 a trial of a better chain reader, a report (2026-12-29), `automation/demos/2026-12-29-1503-B20.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,8 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B20 (2026-12-29):** a proposal, no change on the pages: a new reader takes in the whole isnad of the Six Books and Aḥmad. Most scores then fall, the median from 0.333 to 0.222 and Muslim's from 0.539 to 0.221.
+  The new scores are not ready to adopt, because the engine often links the last man, above all ʿĀʾisha, to the wrong person. See `docs/proposals/chain_reader/README.md`.
 - **A22 (2026-12-29):** the page no longer calls every «chain low point» the collector's teacher. Where the stored chain starts after him, as often in Muslim, it says that he is missing. Try `#/hadith/muslim/@2804` and `#/hadith/bukhari/@34`. Scores are unchanged. The hosted copy does not have this yet.
 - **A21 (2026-12-29):** the hadith page marks where a stored chain leaves the text: the first name is missing, a name is left out, two routes are joined, or the isnad is already over. The missing names stand between the cards, and a line by the score counts these places. Try `#/hadith/muslim/@2804` and `#/hadith/bukhari/@8`. 14,803 hadiths have such a mark. Scores are unchanged. The hosted copy does not have this yet.
 - **B19 (2026-12-29):** a report, no change on the pages: only 19% of the stored chains of the Six Books and Aḥmad have no fault of reading. 7,132 lack the first man, in Muslim 87% of the chains.
