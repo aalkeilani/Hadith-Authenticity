@@ -1,0 +1,99 @@
+# B21: critics' words read inside their own negation
+
+Task B21, 2026-12-29. Report only: nothing in `data/` or `engine/` changed, and no stored score changed. For Pax.
+
+The task asked about «لا يكتب حديثه» ("his hadith is not written"), which is also stored as «يكتب حديثه» ("his hadith is written"). That turned out to be
+harmless. The same rule does real damage elsewhere: **«ليس بثقة», "he is not trustworthy", is stored as «ثقة», "trustworthy", the best word a critic has.**
+
+## Answer
+
+1. **270 verdicts on 210 narrators say "not trustworthy" and are stored as "trustworthy".** 248 of them entered the fit. 138 of the 270 are al-Nasāʾī's, 43
+   Yaḥyā b. Maʿīn's.
+2. **In 103 of the 248 the value is the best there is**: honesty 2, memory 4. In 30 more, the lowest honesty stands beside the highest memory («كذاب ليس بثقة»,
+   "a liar, not trustworthy").
+3. **«لا يكتب حديثه» read twice changes almost nothing.** The fit takes the lowest value of a critic's words, and that is the right one. Where this is the only
+   fault, 54 verdicts keep value and weight and 4 change their weight.
+4. **With the right readings, 224 narrators change.** Memory falls for 176 of them and rises for 26; honesty falls for 190 and rises for 14.
+5. **5,227 stored scores would change**: 3,675 fall and 1,552 rise. The median change is −1.4%; 863 fall by more than 5% and 204 by more than 20%.
+   Most of the rises come from one man, ʿAbd Allāh b. Wahb (1,327 hadiths): «عن غير شيخ», "from more than one shaykh", had been read as the weak word «شيخ».
+   For the 2,524 scored hadiths with a man called "not trustworthy", 2,321 fall, by 4% in the median.
+6. **The fault is still in the newer stack on `main`.** Its narrator table (`tahdhib_merged_v49kt.jsonl`, decision 139) holds 395 of the 404 false verdicts with
+   the same words, 394 of them with the same value.
+
+## The cause
+
+`clause_records` in `engine/extract13.py` (line 299) takes every phrase of its list that occurs anywhere in the clause:
+
+    phrases = [p for p in PHRASES if p in clause]
+
+«ليس بثقة» is not in the list, so only the «ثقة» inside it is found. Round 85 ruled that «ليس بثقة» is a severe verdict, honesty 0, and the lexicon now holds
+it. But the extractor never produces the phrase, so the ruling reaches only the few verdicts that came from other books. The purge of round 100 (Item 2, B1)
+found one such verdict (row 1603). It could not see the others, because by then the words "not" were gone.
+
+| Phrase stored | How the text has it | Clauses |
+|---|---|---|
+| ثقة | denied: «ليس بثقة», «غير ثقة», «لم يكن بثقة» | 302 |
+| يكتب حديثه | inside «لا يكتب حديثه» | 111 |
+| حجة | denied: «ليس بحجة» | 34 |
+| متروك, منكر الحديث, كذاب | denied: «ليس بمتروك». Here the stored verdict is too harsh | 25 |
+| ثقة, شيخ | about other men: «يأخذ عن غير ثقة» | 5 |
+| ثقة | in doubt: «ما أظنه ثقة» | 2 |
+| صدوق, مستقيم الحديث, مضطرب, ضعيف, من كبار أصحاب | denied | 6 |
+
+These make 404 stored verdicts on 274 narrators, 361 of them in the fit. In 35 more verdicts the critic says the word both ways in different places («ثقة» once,
+«ليس بثقة» once). They are left as they are.
+
+The canonical table holds 137 verdicts with «لا يكتب حديثه» and «يكتب حديثه» side by side, and 48 with «يكتب حديثه ولا يحتج به» ("written, but no proof") and
+its first half. The task's 130 and 43 were counted in A20. The second kind is not counted as a fault here: the phrase does say that his hadith is
+written, and the engine has no value for the whole phrase.
+
+## Examples
+
+- **Row 3258**, ʿAbd al-Raḥmān b. Abī Bakr al-Mulaykī. Al-Nasāʾī: «ليس بثقة». Stored: «ثقة», value [2, 4]. His honesty would fall from 0.15 to −0.82.
+- **Row 2352**, Suwayd b. ʿAbd al-ʿAzīz. Yaḥyā says «ليس بثقة» twice; stored as «ثقة», once with [2, 4]. Memory 0.06 → −0.90, honesty −0.76 → −2.01.
+- **Row 3955**, ʿAlī b. Abī Ṭalḥa. Yaʿqūb: "he is not abandoned, and he is no proof". Stored as «متروك» and «حجة» together, value [0, 4].
+- **Row 6310**. Yaḥyā b. Maʿīn swears that he never criticised a man "who was not, in my view, a liar". Stored as «كذاب» for this narrator.
+
+## Verdicts without a reading (the second question of the task)
+
+The missing reading does no harm, because the fit does not use the readings at all. It uses the value (`obs_2d`), which was made from the words.
+
+- About 6,800 verdicts of the canonical table have no `semantics` field; 1,858 of them carry `tokens` instead. In the fit's input, 4,758 verdicts have words and neither field. All 4,758 have a value
+  and were used.
+- 1,380 verdicts have an unknown token («متروك الحديث», «واه», «يضع الحديث» and others). 1,065 were used, 221 are not eligible for the fit, one
+  is a bare listing, and 93 have no value. The 93 are mostly descriptions, not grades. None is a phrase that round 85 gave a value.
+
+## How it was measured
+
+- The extractor was run again on the text of the Tahdhīb. It gives all 10,456 stored entries exactly, so the clause behind each verdict is known. The words before
+  each phrase then decide whether it is said or denied.
+- Right value: «ثقة» becomes «ليس بثقة» (honesty 0, no memory value, as round 85 ruled). Every other false phrase is dropped, not replaced. The weight in the
+  fit is worked out again.
+- The narrators' values were computed with the stored parameters of the fit. These give back 5,663 of 5,664 stored memory values within 0.01.
+- The scores come from the engine's own `fuse_unit` on the stored chains. All 5,320 hadiths concerned first came out exactly as stored.
+
+    python tools/audits/negated_readings.py --write
+
+About 20 seconds. Every false verdict, with its clause and both values, is in `negated_readings_rows.jsonl`; the counts are in `negated_readings.json`.
+
+## What this does not say
+
+- **It is not a new fit.** A new fit would also change the critics' own parameters: al-Nasāʾī would look stricter. The numbers above keep them fixed.
+- **Some of these verdicts are also filed under the wrong man or the wrong critic.** Al-Dūlābī's «ليس بثقة» in the row of Sālim b. Abī al-Jaʿd (1965) is about
+  Sālim b. Abī Ḥafṣa; to correct only the word would lower the wrong man, on 151 hadiths. In 11 clauses another critic is named inside («وقال النسائي: ليس بثقة»,
+  stored under al-Tirmidhī or al-Bukhārī). I did not search for more of either kind.
+- **The largest falls rest on wrong links.** Several Nasāʾī chains begin «سويد عن عبد الله» and are bound to Suwayd b. ʿAbd al-ʿAzīz; al-Nasāʾī's own
+  shaykh Suwayd b. Naṣr is almost certainly meant (the book names him in full 160 times, and never the other).
+- One reader (Claude) read all 93 distinct clauses that are longer than a bare «ليس بثقة». The negation was right in each. Denials in other words («لا تقوم به
+  حجة», «لا يرى عكرمة ثقة») are not counted; I saw fewer than ten.
+- 14 clauses have no verdict in the table to compare with.
+- The agreement with the Taqrīb was not measured, so that it plays no part in the decision.
+
+## For Pax
+
+1. Should the extractor take the longest phrase and refuse one that is denied? Adding «ليس بثقة» and «غير ثقة» to `PHRASES`, and removing a shorter phrase found
+   inside a longer one, would cure 302 of the 485 clauses with the value already ruled, and 111 more without any new ruling.
+2. What value should «ليس بحجة» have (34 clauses)? The lexicon has none.
+3. The table on `main` has the same fault. A repair there needs the row file matched again and then a new fit.
+4. `engine/jarh_extract.py` and `engine/mizan_extract.py` search in the same way. In al-Jarḥ wa al-Taʿdīl 29 of 1,531 verdicts read as «ثقة» are denied in the
+   stored piece of text; I read all 29, and 28 are «ليس بثقة» about the narrator. Mīzān keeps no text beside its verdicts. Queued as B25.

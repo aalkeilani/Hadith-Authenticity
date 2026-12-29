@@ -1,0 +1,511 @@
+{
+ "clauses": [
+  {
+   "phrase": "ثقة",
+   "how": "denied",
+   "clauses": 302
+  },
+  {
+   "phrase": "يكتب حديثه",
+   "how": "inside",
+   "clauses": 111
+  },
+  {
+   "phrase": "حجة",
+   "how": "denied",
+   "clauses": 34
+  },
+  {
+   "phrase": "متروك",
+   "how": "denied",
+   "clauses": 14
+  },
+  {
+   "phrase": "منكر الحديث",
+   "how": "denied",
+   "clauses": 7
+  },
+  {
+   "phrase": "ثقة",
+   "how": "others",
+   "clauses": 4
+  },
+  {
+   "phrase": "كذاب",
+   "how": "denied",
+   "clauses": 4
+  },
+  {
+   "phrase": "ثقة",
+   "how": "doubted",
+   "clauses": 2
+  },
+  {
+   "phrase": "صدوق",
+   "how": "denied",
+   "clauses": 2
+  },
+  {
+   "phrase": "من كبار أصحاب",
+   "how": "inside",
+   "clauses": 1
+  },
+  {
+   "phrase": "مستقيم الحديث",
+   "how": "denied",
+   "clauses": 1
+  },
+  {
+   "phrase": "مضطرب",
+   "how": "denied",
+   "clauses": 1
+  },
+  {
+   "phrase": "شيخ",
+   "how": "others",
+   "clauses": 1
+  },
+  {
+   "phrase": "ضعيف",
+   "how": "denied",
+   "clauses": 1
+  }
+ ],
+ "stored_pairs": {
+  "لا يكتب حديثه + يكتب حديثه": 137,
+  "يكتب حديثه ولا يحتج به + يكتب حديثه": 48,
+  "ليس من كبار أصحاب + من كبار أصحاب": 1
+ },
+ "clauses_that_name_another_critic": 11,
+ "clauses_without_a_group": 14,
+ "groups_with_a_false_reading": 404,
+ "narrators": 274,
+ "groups_in_the_fit": 361,
+ "groups_in_the_fit_whose_value_or_weight_changes": 298,
+ "stored_value_follows_the_rule": 400,
+ "not_trustworthy_read_as_trustworthy": {
+  "groups": 270,
+  "narrators": 210,
+  "in_the_fit": 248,
+  "stored_values": [
+   [
+    "[2, 4]",
+    103
+   ],
+   [
+    "[2, 1]",
+    62
+   ],
+   [
+    "[0, 1]",
+    30
+   ],
+   [
+    "[0, 4]",
+    30
+   ],
+   [
+    "[2, 2]",
+    9
+   ],
+   [
+    "[2, 3]",
+    6
+   ],
+   [
+    "[2, 0]",
+    4
+   ],
+   [
+    "[0, 3]",
+    2
+   ],
+   [
+    "[0, 2]",
+    1
+   ],
+   [
+    "[0, 0]",
+    1
+   ]
+  ],
+  "critics": [
+   [
+    "النسائي",
+    138
+   ],
+   [
+    "يحيى بن معين",
+    43
+   ],
+   [
+    "إبراهيم بن يعقوب الجوزجاني",
+    13
+   ],
+   [
+    "الترمذي",
+    11
+   ],
+   [
+    "البخاري",
+    8
+   ],
+   [
+    "يحيى",
+    6
+   ],
+   [
+    "أبو بشر الدولابي",
+    4
+   ],
+   [
+    "أحمد بن حنبل",
+    3
+   ]
+  ]
+ },
+ "only_inside_a_longer_phrase": {
+  "no change": 54,
+  "weight changes": 4
+ },
+ "narrators_whose_value_changes": 224,
+ "memory": {
+  "falls": 176,
+  "rises": 26,
+  "median": -0.048
+ },
+ "honesty": {
+  "falls": 190,
+  "rises": 14,
+  "median": -0.404
+ },
+ "largest_falls_of_memory": [
+  {
+   "uid": 3022,
+   "header": "٣٤٧٤ - ر ت: عبد الله بن عبيسى الخزاز ، أبو خلف البصري صاحب ا",
+   "mem": [
+    1.0,
+    -0.59
+   ],
+   "hon": [
+    0.6,
+    -0.98
+   ]
+  },
+  {
+   "uid": 5108,
+   "header": "٥٥٠١ - ق: محمد بن عمر بن واقد الواقدي الأسلمي ، أبو عبد الله",
+   "mem": [
+    -1.4,
+    -2.85
+   ],
+   "hon": [
+    -1.3,
+    -1.3
+   ]
+  },
+  {
+   "uid": 2605,
+   "header": "٢٩٦٨ - ق: طلحة بن زيد القرشي ، أبو مسكين، ويقال: أبو محمد ال",
+   "mem": [
+    -0.77,
+    -1.97
+   ],
+   "hon": [
+    0.26,
+    -0.98
+   ]
+  },
+  {
+   "uid": 4008,
+   "header": "٤١٥٤ - ت ق: علي بن يزيد بن أبي هلال الألهاني ، ويقال: الهلال",
+   "mem": [
+    -0.8,
+    -1.96
+   ],
+   "hon": [
+    -0.85,
+    -1.37
+   ]
+  },
+  {
+   "uid": 1046,
+   "header": "حجاج بن تميم الجزري ، ويقال: الواسطي.",
+   "mem": [
+    0.55,
+    -0.58
+   ],
+   "hon": [
+    0.6,
+    -0.98
+   ]
+  },
+  {
+   "uid": 1021,
+   "header": "حبيب بن أبي حبيب ، واسمه يزيد الجرمي البصري الأنماطي، جد عبد",
+   "mem": [
+    0.47,
+    -0.62
+   ],
+   "hon": [
+    -0.61,
+    -1.11
+   ]
+  },
+  {
+   "uid": 933,
+   "header": "من اسمه جويبر وجويرية ٩٨٥ ق: جويبر بن سعيد الأزدي ، أبو القا",
+   "mem": [
+    0.46,
+    -0.63
+   ],
+   "hon": [
+    0.21,
+    -1.51
+   ]
+  },
+  {
+   "uid": 2564,
+   "header": "٢٩١٦ - ت: الضحاك بن حمرة ، بضم الحاء المهملة، وبالراء المهمل",
+   "mem": [
+    0.37,
+    -0.69
+   ],
+   "hon": [
+    0.25,
+    -1.4
+   ]
+  },
+  {
+   "uid": 5611,
+   "header": "٦١٠٢ - ق: معلى بن هلال بن سويد الحضرمي ، ويقال: الجعفي، أبو ",
+   "mem": [
+    0.28,
+    -0.74
+   ],
+   "hon": [
+    -1.02,
+    -1.3
+   ]
+  },
+  {
+   "uid": 2352,
+   "header": "٢٦٤٤ - ت ق: سويد بن عبد العزيز بن نمير السلمي ، مولاهم، أبو ",
+   "mem": [
+    0.06,
+    -0.9
+   ],
+   "hon": [
+    -0.76,
+    -2.01
+   ]
+  },
+  {
+   "uid": 3861,
+   "header": "٣٩٧٩ - ت: عقبة بن عبد الله الأصم الرفاعي العبدي البصري .",
+   "mem": [
+    -0.23,
+    -1.18
+   ],
+   "hon": [
+    0.59,
+    -0.26
+   ]
+  },
+  {
+   "uid": 4898,
+   "header": "٥٢٣١ - ت: محمد بن سالم الهمداني ، أبو سهل الكوفي.",
+   "mem": [
+    0.04,
+    -0.89
+   ],
+   "hon": [
+    -1.27,
+    -1.92
+   ]
+  }
+ ],
+ "verdicts_without_a_reading": {
+  "no_token": {
+   "groups": 4758,
+   "used by the fit": 4758,
+   "most_frequent_without_value": []
+  },
+  "unknown_token": {
+   "groups": 1380,
+   "not eligible": 221,
+   "used by the fit": 1065,
+   "no value": 93,
+   "listing": 1,
+   "most_frequent_without_value": [
+    [
+     "صالح",
+     5
+    ],
+    [
+     "لا أعرفه",
+     2
+    ],
+    [
+     "لا يتابع عليه",
+     2
+    ],
+    [
+     "لا يتابع عليها",
+     2
+    ],
+    [
+     "لا يحتج بحديثه",
+     2
+    ],
+    [
+     "فيه ضعف",
+     2
+    ],
+    [
+     "وذمه على ذلك",
+     1
+    ],
+    [
+     "بكلام ينكر على سنيد",
+     1
+    ],
+    [
+     "لم يكن يعرف بطلب الحديث",
+     1
+    ],
+    [
+     "ثقة صدوق ليس به بأس",
+     1
+    ],
+    [
+     "كان يزيد في الأسانيد، ويخالف، وكان رجلا صالحا",
+     1
+    ],
+    [
+     "يحسن الثناء على عبد الله العمري",
+     1
+    ]
+   ]
+  },
+  "without_value_though_reduce_patched_has_one": {}
+ },
+ "jarh": {
+  "read_as_trustworthy": 1531,
+  "denied_in_the_window": 29
+ },
+ "groups_where_the_critic_also_says_it": 35,
+ "hadiths": {
+  "layer3_check": {
+   "hops": 2802,
+   "within_0.02": 2802,
+   "largest_gap": 0.005
+  },
+  "with_such_a_narrator": 5320,
+  "stored_score_reproduced": 5320,
+  "score_changes": 5227,
+  "falls": 3675,
+  "rises": 1552,
+  "falls_by_more_than_5_percent": 863,
+  "falls_by_more_than_20_percent": 204,
+  "median_change": -0.0138,
+  "with_a_man_called_not_trustworthy": {
+   "hadiths": 2524,
+   "falls": 2321,
+   "rises": 182,
+   "median_change": -0.0397
+  },
+  "by_book": {
+   "ahmad": 1278,
+   "ibn_hibban": 785,
+   "bukhari": 645,
+   "ibnmajah": 474,
+   "abudawud": 473,
+   "nasai": 424,
+   "ibn_khuzayma": 423,
+   "tirmidhi": 298,
+   "darimi": 244,
+   "muslim": 164,
+   "muwatta": 19
+  },
+  "largest_falls": [
+   {
+    "book": "nasai",
+    "pos": 1830,
+    "stored": 0.6895,
+    "corrected": 0.4768
+   },
+   {
+    "book": "nasai",
+    "pos": 5547,
+    "stored": 0.6895,
+    "corrected": 0.4768
+   },
+   {
+    "book": "nasai",
+    "pos": 5548,
+    "stored": 0.6895,
+    "corrected": 0.4768
+   },
+   {
+    "book": "nasai",
+    "pos": 5670,
+    "stored": 0.6895,
+    "corrected": 0.4768
+   },
+   {
+    "book": "nasai",
+    "pos": 5672,
+    "stored": 0.6895,
+    "corrected": 0.4768
+   },
+   {
+    "book": "ibnmajah",
+    "pos": 3575,
+    "stored": 0.3328,
+    "corrected": 0.1267
+   },
+   {
+    "book": "tirmidhi",
+    "pos": 1223,
+    "stored": 0.5362,
+    "corrected": 0.3708
+   },
+   {
+    "book": "nasai",
+    "pos": 5545,
+    "stored": 0.5362,
+    "corrected": 0.3708
+   },
+   {
+    "book": "nasai",
+    "pos": 5585,
+    "stored": 0.5362,
+    "corrected": 0.3708
+   },
+   {
+    "book": "nasai",
+    "pos": 5648,
+    "stored": 0.5362,
+    "corrected": 0.3708
+   },
+   {
+    "book": "nasai",
+    "pos": 5659,
+    "stored": 0.5362,
+    "corrected": 0.3708
+   },
+   {
+    "book": "nasai",
+    "pos": 5677,
+    "stored": 0.5362,
+    "corrected": 0.3708
+   }
+  ]
+ },
+ "other_table": {
+  "cases": 404,
+  "same_words_there": 395,
+  "same_value_there": 394
+ }
+}

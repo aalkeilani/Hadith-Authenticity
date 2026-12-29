@@ -217,5 +217,9 @@ source of truth. This file holds what they do not say.
 - B20: adopt the new reading rules once the binder can place the famous Companions; until then do not compare the stored scores of Muslim and Bukhari (`docs/proposals/chain_reader/README.md`, «For Pax»).
 - B11 and B18: should the binder get a list of by-names (ten repair 6,886 links; B18 has more, 802 links), and should the Taqrib entries of rows such as 3482 be relinked before the next
   fit (`docs/proposals/namesake_bindings.md`, «For Pax»).
+- B21: should the extractor refuse a denied phrase («ليس بثقة» is stored as «ثقة», 270 verdicts), and what value has «ليس بحجة» (`docs/proposals/negated_readings.md`, «For Pax»)?
+  The table on `main` (v49kt) has the same fault.
+- This branch still works on the stack of v61 / v49ks. `main` has moved on (decisions to 139: binder e22, v49kt, six_books_fused_v72), so the counts of B10 to B24 describe the older
+  stack. The owner should say whether to bring `main` into this branch; until then check a finding against `origin/main` before calling it current.
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.
