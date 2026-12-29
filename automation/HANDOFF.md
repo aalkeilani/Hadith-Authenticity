@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A21, B1–B6, C1, C2. R1–R17, C3, C4, B7–B19, D1–D6 done. Next: A22, B20, B21, B22, B23, then D7.
+- Done: Track K (K1a–K10), A0–A22, B1–B6, C1, C2. R1–R17, C3, C4, B7–B19, D1–D6 done. Next: B20, B21, B22, B23, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (284 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `python3 -m unittest discover -s tests` (290 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -49,7 +49,7 @@ source of truth. This file holds what they do not say.
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, B12, B13, B15, B17 and B18 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, B12, B13, B15, B17 and B18 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
   `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13, B15, B17 and B18; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `middle_names.json` (new, A21; the same), `style.css` (R16, A10, A14, A15, A16, A17, A20, A21), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
@@ -115,6 +115,8 @@ source of truth. This file holds what they do not say.
 - Only 19% of those chains have no fault of reading (B19, `tools/audits/middle_names.py`, half a minute). 7,132 lack the first man, so never take the first card for the collector's teacher, least of all in Muslim.
   The Explorer shows its marks (A21, `explorer/middle_panel.py`); where a chain has a `run-on`, the names behind its last card stand after the isnad, so do not call that chain short.
   Its rules go by wording; `HAND` holds the places read by eye. A test that needs `engine/` or `collaboration/` must skip without them, or the tests on GitHub fail.
+- The stored `bottleneck` is the collector's shaykh in 53,420 of 60,842 scored hadiths only (A22). `LOW_WHY` and `lowPlace` in both `app.js` files choose the wording; do not write «by construction the collector's shaykh» elsewhere.
+  In Arabic never call a man «ساقط»: said of a narrator it means that he is rejected. The badge «الاسم الأول ساقط» speaks of the name.
 - `run_demo.ps1 -Check` runs the whole test suite in one go, about 3 minutes: start it in the background.
 - Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of

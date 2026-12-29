@@ -437,6 +437,24 @@ function middleLine(ms, chains, book) {
   return `<p><span class="badge warn">fault of reading</span> <b>${n} of ${chains.length} stored chains do not follow the text at the start or inside.</b> <span class="muted">The marks were set by a program; about one in twelve can be wrong. The stored chains and scores are unchanged.</span></p>`;
 }
 // end A21
+// A22: why a man is the chain low point. Reliability only falls towards the collector (audit B4), so it is nearly always the first name the engine linked.
+// That is the collector's shaykh only where the chain has its first man (B19). Same code in both builds. The kinds stand in the order in which one is
+// chosen when the man stands in several chains of the score.
+const LOW_WHY = {
+  shaykh: "the collector's shaykh by construction, not a judgement on him",
+  first: "the first name the engine read, by construction, not a judgement on him; the collector's shaykh is missing",
+  linked: "the first name the engine could link, by construction, not a judgement on him; a name before him has no narrator",
+  other: "not a judgement on him",
+};
+// chain: uids or narrators, null where a name is not resolved; late: the mark «first name missing», if the chain has it
+const lowKind = (chain, i, late) => (i ? (chain.slice(0, i).every((x) => x == null) ? "linked" : "other") : late ? "first" : "shaykh");
+function lowPlace(ms, chains, uid) {
+  const kinds = chains.flatMap((c, i) => c.flatMap((x, j) => (x === uid && inScore(c, j) ? [lowKind(c, j, middleAt(ms, i, -1))] : [])));
+  return Object.keys(LOW_WHY).find((k) => kinds.includes(k)) || "other";
+}
+const lowBadge = (kind) => `<b style="color:var(--low)" title="Lowest cumulative reliability in the chain: ${LOW_WHY[kind]} (audit B4).">chain low point</b><br>`;
+const lowNote = (kind) => `<span class="muted">(lowest cumulative reliability; ${LOW_WHY[kind]})</span>`;
+// end A22
 
 function chainHtml(chain, bn, raw, wrong, short, faultAt, over) {
   const rawLine = (i) => (raw ? `<div class="raw ar" dir="rtl" title="name as read in the text">${esc(raw[i] || "—")}</div>` : "");
@@ -445,7 +463,7 @@ function chainHtml(chain, bn, raw, wrong, short, faultAt, over) {
     const n = narrator(x), isBn = x === bn;
     const card = `<a class="node ${isBn ? "bn" : ""}" href="#narrator-${x}" style="text-decoration:none;color:inherit">
       <div class="nm ar" dir="rtl">${esc(n.name)}</div>${rawLine(i)}
-      <div class="meta">${isBn ? "<b style='color:var(--low)' title=\"Lowest cumulative reliability in the chain. This is the collector's shaykh by construction (audit B4), not a judgement on the narrator.\">chain low point</b><br>" : ""}memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>${n.death ? "d. " + esc(n.death) + " AH " : ""}${badges(n)}</div></a>`;
+      <div class="meta">${isBn ? lowBadge(lowKind(chain, i, faultAt && faultAt(-1))) : ""}memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>${n.death ? "d. " + esc(n.death) + " AH " : ""}${badges(n)}</div></a>`;
     return wrongCard(card, wrong && wrong(i), (u) => `#narrator-${u}`);
   }), faultAt)}${shortEnd(short, over)}</div>`;
 }
@@ -462,7 +480,7 @@ function cardMarkdown(c) {
   L.push(`- **Routes:** ${c.score.chains_found ?? 0} found, ${c.score.chains_used ?? 0} used; best single route ${p(c.score.best_single_route)}`);
   L.push(`- **90% interval:** ${c.interval_90 ? `${p(c.interval_90.s05)} – ${p(c.interval_90.s95)}` : "not computed for this unit"}`);
   if (c.tahdhib_core) L.push(`- **Tahdhib-core score:** ${p(c.tahdhib_core.score)}${c.tahdhib_core.post_horizon_hops ? ` (after trimming ${c.tahdhib_core.post_horizon_hops} post-horizon hop(s))` : ""}`);
-  if (c.weakest_link) L.push(`- **Chain low point** (lowest cumulative reliability; the collector's shaykh by construction, not a judgement on him): ${c.weakest_link.name} (uid ${c.weakest_link.uid})`);
+  if (c.weakest_link) L.push(`- **Chain low point** (lowest cumulative reliability; ${LOW_WHY[lowPlace((c.chain_faults || {}).faults, (c.chains || []).map((ch) => ch.map((n) => n && n.uid)), c.weakest_link.uid)]}): ${c.weakest_link.name} (uid ${c.weakest_link.uid})`);
   if (c.corroboration) L.push(`- **Corroboration:** cluster ${c.corroboration.cluster}, cluster score ${p(c.corroboration.cluster_score)} vs best single book ${p(c.corroboration.best_single_book)}; ${c.corroboration.members.map((m) => `${m.book} ${m.printed_number}`).join(", ")}`);
   if (c.corroboration_proposal) { const k = c.corroboration_proposal; L.push(`- **Rebuilt corroboration (proposal, not canonical):** cluster score ${p(k.cluster_score)} vs best single book ${p(k.best_single_book)}; ${k.members.map((m) => `${m.book} ${m.printed_number}${m.chains_suspect ? " (chain in doubt)" : ""}`).join(", ")}`); }
   if (c.wrong_links) L.push(`- **Links to the wrong person:** ${c.wrong_links.links.length} (marked below; other links can be wrong too). The stored chains and scores are unchanged.`);
@@ -814,7 +832,7 @@ function recutHtml(r, book, entry) {
     ${score}
     ${same || only ? "" : `<div class="two"><div><h4>As the engine cut it</h4><div class="text" dir="rtl">${cut}</div>${r.segs.some((s) => s[0] === "-") ? '<p class="muted">Struck out: does not belong here. Only its opening words are shown.</p>' : ""}</div>
     <div><h4>Corrected text</h4><div class="text" dir="rtl">${fixed}</div>${r.segs.some((s) => s[0] === "+") ? '<p class="muted">Underlined: text that was missing.</p>' : ""}</div></div>`}
-    ${r.names ? `<details${sc ? " open" : ""}><summary>Names the engine reads in the chain change</summary><div class="two"><div><h4>Before</h4>${names(r.names[0])}</div><div><h4>After</h4>${names(r.names[1])}</div></div><p class="muted">${sc ? "Names as extracted, collector's shaykh first." : "Names as extracted, collector's shaykh first. They are not matched to narrators or scored."}</p></details>` : ""}</div>`;
+    ${r.names ? `<details${sc ? " open" : ""}><summary>Names the engine reads in the chain change</summary><div class="two"><div><h4>Before</h4>${names(r.names[0])}</div><div><h4>After</h4>${names(r.names[1])}</div></div><p class="muted">${sc ? "Names as extracted, from the collector's side." : "Names as extracted, from the collector's side. They are not matched to narrators or scored."}</p></details>` : ""}</div>`;
 }
 // Track K: canonical chain beside the candidate chain (proposal, not canonical)
 const KIN_LABEL = { "KIN:father": "أبيه (his father)", "KIN:mother": "أمه (his mother)", "KIN:grandfather": "جده (his grandfather)",
@@ -884,7 +902,7 @@ async function viewHadith(book, key) {
      <li>${u.n_chains || 0} chain(s) found, ${u.n_used || 0} used in the fusion${u.n_used > 1 ? ". Corroboration across routes lifted the score from the best single route (" + pct(u.best_single) + ")" : ""}.</li>
      ${u.s05 != null ? `<li>90% interval from narrator-parameter uncertainty: ${pct(u.s05)} – ${pct(u.s95)}.</li>` : "<li class='muted'>No Monte-Carlo interval for this unit yet (Item G covers a stratified sample of 7,235 units).</li>"}
      ${u.score_core != null ? `<li>Tahdhib-core score (well-evidenced narrators only): ${pct(u.score_core)}${u.hops ? `, after trimming ${u.hops} post-horizon hop(s)` : ""}.</li>` : ""}
-     ${bn ? `<li>Chain low point: <a href="#narrator-${bn.uid}" class="ar">${esc(bn.name)}</a> <span class="muted">(lowest cumulative reliability; the collector's shaykh by construction, not a judgement on him)</span></li>` : ""}
+     ${bn ? `<li>Chain low point: <a href="#narrator-${bn.uid}" class="ar">${esc(bn.name)}</a> ${lowNote(lowPlace(ms, u.chains, bn.uid))}</li>` : ""}
      ${recutScoreNote(rec)}
      ${wrongScoreNote(ws, u.chains, u.fused)}
      ${shortScoreNote(ss, u.chains, u.fused, ms)}
@@ -946,7 +964,7 @@ async function viewNarrator(uid) {
       <div class="card"><div class="muted">Memory (ḍabṭ) posterior</div><div>${latentBar(n.mem_mean, n.mem_sd)}</div></div>
       <div class="card"><div class="muted">Honesty (ʿadāla) posterior</div><div>${latentBar(n.hon_mean, n.hon_sd)}</div></div>
       <div class="card"><div class="muted">Critic observations</div><div class="kpi">${n.n_obs ?? 0}</div></div>
-      <div class="card"><div class="muted" title="Lowest cumulative reliability in the chain. This is the collector's shaykh by construction (audit B4), not a judgement on the narrator.">Chain low point in</div><div class="kpi">${(D.bnCount.get(uid) || 0).toLocaleString()}</div><div class="muted">units</div></div>
+      <div class="card"><div class="muted" title="Lowest cumulative reliability in the chain. By construction this is nearly always the first name the engine linked (audit B4), not a judgement on the narrator.">Chain low point in</div><div class="kpi">${(D.bnCount.get(uid) || 0).toLocaleString()}</div><div class="muted">units</div></div>
       <div class="card"><div class="muted">Death (AH)</div><div class="kpi">${esc(n.death ?? "—")}</div></div>
       <div class="card"><div class="muted">Ibn Ḥajar's Taqrīb grade <span class="badge" title="Held-out benchmark: never used to fit the model">held out</span></div><div class="ar" dir="rtl">${esc(n.taqrib_grade ?? "—")}</div></div>
     </div>
@@ -971,7 +989,7 @@ function viewWeak(book) {
     for (const r of D.units[b.book]) if (r[3] != null) { const a = agg.get(r[3]) || [0, 0]; a[0]++; a[1] += r[1] ?? 0; agg.set(r[3], a); } }
   const top = [...agg.entries()].sort((a, b) => b[1][0] - a[1][0]).slice(0, 25);
   $app.innerHTML = `<h2>Chain low points</h2>
-    <p class="muted">For each chain the engine records the narrator with the lowest <i>cumulative</i> reliability, counted from the Companion's side. Along a single chain that value can only fall, so the low point is the collector's own shaykh in 99.2% of single-chain units (audit B4). This list therefore shows the <b>most-used first links</b>. It does not rank narrators by weakness. For the step that costs a chain most, open «Links» under any chain and look for the costliest hop.</p>
+    <p class="muted">For each chain the engine records the narrator with the lowest <i>cumulative</i> reliability, counted from the Companion's side. Along a single chain that value can only fall, so the low point is the first name the engine linked in 99.2% of single-chain units (audit B4). That is usually the collector's own shaykh, but 5,234 scored hadiths of the Six Books and Musnad Aḥmad use a chain that starts after him (audit B19). This list therefore shows the <b>most-used first links</b>. It does not rank narrators by weakness. For the step that costs a chain most, open «Links» under any chain and look for the costliest hop.</p>
     <div class="row"><select id="b">${bookOptions(book, "All eleven books")}</select></div>
     <div class="scroll"><table><tr><th>Narrator</th><th>Units where he is the low point</th><th>Mean score of those units</th><th>memory</th><th>obs</th></tr>
     ${top.map(([uid, [n, s]]) => { const x = narrator(uid); return `<tr><td dir="rtl"><a class="ar" href="#narrator-${uid}">${esc(x.name)}</a> ${badges(x)}</td><td>${n}</td><td>${pct(s / n)}</td><td>${num(x.mem_mean)}</td><td>${x.n_obs ?? 0}</td></tr>`; }).join("")}</table></div>`;
@@ -1006,7 +1024,7 @@ function viewAbout() {
   $app.innerHTML = `<h2>How to read this</h2><div class="card explain"><ul>
   <li><b>Chain score</b>: the engine's probability that the chain transmitted the report faithfully, fusing every route it could bind. It is isnad-only; the firewalled matn layer is not shown.</li>
   <li><b>Interval</b>: a 90% band from Monte-Carlo draws over narrator parameters (Item G). A narrow band means consistent evidence; a wide band means thin or conflicting biography evidence.</li>
-  <li><b>Chain low point</b>: the narrator with the lowest cumulative reliability in the chain. It is the collector's shaykh by construction, so it does not single him out as weak. The <b>costliest hop</b> in the «Links» table is the single step that lowers the score most.</li>
+  <li><b>Chain low point</b>: the narrator with the lowest cumulative reliability in the chain. By construction it is nearly always the first name the engine linked: usually the collector's shaykh, but a later man where the chain starts too late. So it does not single him out as weak. The <b>costliest hop</b> in the «Links» table is the single step that lowers the score most.</li>
   <li><b>Memory / honesty</b>: two latent traits fitted from the critics' words (graded-response model), on the model's latent scale; ± is the posterior standard deviation.</li>
   <li><b>Synthesis row</b>: a narrator rebuilt from Taqrib cross-references rather than a full Tahdhib biography. Evidence is thinner.</li>
   <li><b>Companion</b>: the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 412 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.</li>
@@ -1129,7 +1147,7 @@ const AR_UI = {
   "This hadith's text is right, but the engine misread its chain.": "نص هذا الحديث صحيح القطع، لكن المحرّك أخطأ قراءة سنده.",
   "The source file has a row of dots inside the chain, where a page holds only footnotes.": "في الملف المصدر سطر نقاط داخل السند، موضع صفحة ليس فيها إلا الحواشي.",
   "The correction is a proposal for Pax to adopt or reject; it is not canonical, and the chain score at the top of this page does not use it.": "التصحيح اقتراح لم يُعتمد بعد، ودرجة السند في أعلى الصفحة لا تستعمله.",
-  "Names as extracted, collector's shaykh first.": "الأسماء كما استُخرجت، بدءًا بشيخ المصنِّف.",
+  "Names as extracted, from the collector's side.": "الأسماء كما استُخرجت، بدءًا من جهة المصنِّف.",
   "The corrected chain (a proposal, below) scores": "درجة السند المصحَّح (اقتراح، أدناه):", "The corrected chain (a proposal, below) gets no score.": "ليس للسند المصحَّح (اقتراح، أدناه) درجة.",
   "The source file has its pages out of order, so some hadiths lost text or took in text that is not theirs.": "صفحات الملف المصدر غير مرتبة، ففقدت بعض الأحاديث جزءًا من نصها أو دخل فيها ما ليس منها.",
   "The engine misses where some hadiths and chapter headings begin, so their text was added to the hadith before them.": "لا يتعرّف المحرّك على بداية بعض الأحاديث وعناوين الأبواب، فأُلحق نصها بالحديث الذي قبلها.",
@@ -1176,7 +1194,7 @@ const AR_UI = {
   "Names the engine reads in the chain change": "تتغير الأسماء التي يقرؤها المحرّك في السند",
   "Before": "قبل",
   "After": "بعد",
-  "Names as extracted, collector's shaykh first. They are not matched to narrators or scored.": "الأسماء كما استُخرجت، بدءًا بشيخ المصنِّف. لم تُربط برواة ولم تُحسب لها درجة.",
+  "Names as extracted, from the collector's side. They are not matched to narrators or scored.": "الأسماء كما استُخرجت، بدءًا من جهة المصنِّف. لم تُربط برواة ولم تُحسب لها درجة.",
   "The engine's extractor finds no chain here.": "لا يجد المستخرِج سندًا هنا.",
   "Corroboration": "المتابعات والشواهد", "Stored group": "المجموعة المخزّنة", "Rebuilt group (proposal)": "المجموعة المعاد بناؤها (اقتراح)", "proposal": "اقتراح", "chain in doubt": "سند مشكوك فيه",
   "The stored list has no group for this hadith.": "ليس لهذا الحديث مجموعة في القائمة المخزّنة.",
@@ -1190,7 +1208,7 @@ const AR_UI = {
   "Interval": "النطاق",
   ": a 90% band from Monte-Carlo draws over narrator parameters (Item G). A narrow band means consistent evidence; a wide band means thin or conflicting biography evidence.": ": نطاق 90% من سحوبات مونت كارلو لمعاملات الرواة (البند G). النطاق الضيّق يعني أن الأدلة متّسقة، والواسع يعني أن أدلة التراجم قليلة أو متعارضة.",
   "Chain low point": "أدنى نقطة تراكمية",
-  ": the narrator with the lowest cumulative reliability in the chain. It is the collector's shaykh by construction, so it does not single him out as weak. The": ": الراوي صاحب أدنى موثوقية تراكمية في السند. وهو شيخ المصنِّف بحكم طريقة الحساب، فلا يدل ذلك على ضعفه خاصة. أما",
+  ": the narrator with the lowest cumulative reliability in the chain. By construction it is nearly always the first name the engine linked: usually the collector's shaykh, but a later man where the chain starts too late. So it does not single him out as weak. The": ": الراوي صاحب أدنى موثوقية تراكمية في السند. وهو بحكم طريقة الحساب أول اسم ربطه المحرّك براوٍ في الغالب الأعم: شيخ المصنِّف عادةً، أو راوٍ بعده إذا بدأ السند متأخرًا. فلا يدل ذلك على ضعفه خاصة. أما",
   "costliest hop": "الحلقة الأشد خفضًا للدرجة",
   "in the «Links» table is the single step that lowers the score most.": "في جدول «الروابط» فهي الخطوة الواحدة التي تخفض الدرجة أكثر من غيرها.",
   "Memory / honesty": "الضبط / العدالة",
@@ -1227,7 +1245,7 @@ const AR_UI = {
   "Rebuild the index to see this page (explorer/build_index.py).": "أعد بناء الفهرس لترى هذه الصفحة (explorer/build_index.py).",
   "For each chain the engine records the narrator with the lowest": "يسجّل المحرّك لكل سند الراوي صاحب أدنى موثوقية",
   "cumulative": "تراكمية",
-  "reliability, counted from the Companion's side. Along a single chain that value can only fall, so the low point is the collector's own shaykh in 99.2% of single-chain units (audit B4). This list therefore shows the": "محسوبةً من جهة الصحابي. وهذه القيمة لا يمكن إلا أن تنخفض على امتداد السند الواحد، فأدنى نقطة هي شيخ المصنِّف نفسه في 99.2% من الوحدات ذات السند الواحد (الفحص B4). فما تعرضه هذه القائمة هو",
+  "reliability, counted from the Companion's side. Along a single chain that value can only fall, so the low point is the first name the engine linked in 99.2% of single-chain units (audit B4). That is usually the collector's own shaykh, but 5,234 scored hadiths of the Six Books and Musnad Aḥmad use a chain that starts after him (audit B19). This list therefore shows the": "محسوبةً من جهة الصحابي. وهذه القيمة لا يمكن إلا أن تنخفض على امتداد السند الواحد، فأدنى نقطة هي أول اسم ربطه المحرّك براوٍ في 99.2% من الوحدات ذات السند الواحد (الفحص B4). وهو في العادة شيخ المصنِّف نفسه، لكن 5,234 حديثًا ذا درجة في الكتب الستة ومسند أحمد تعتمد درجته على سند يبدأ بعده (الفحص B19). فما تعرضه هذه القائمة هو",
   "most-used first links": "أكثر الحلقات الأولى استعمالًا",
   ". It does not rank narrators by weakness. For the step that costs a chain most, open «Links» under any chain and look for the costliest hop.": ". وهي لا ترتّب الرواة بحسب الضعف. ولمعرفة الخطوة التي تخفض درجة السند أكثر من غيرها، افتح «الروابط» تحت أي سند وابحث عن الحلقة الأشد خفضًا للدرجة.",
   "Matches ignore harakat and alef / ya / ta-marbuta spelling differences.": "لا يتأثر البحث بالحركات ولا باختلاف رسم الألف والياء والتاء المربوطة.",
@@ -1256,7 +1274,14 @@ const AR_UI = {
   "Row synthesised from Taqrib cross-references (uid > 9830), thinner evidence": "صف مركّب من إحالات التقريب (uid > 9830)، وأدلته أقل",
   "Row synthesised from Taqrib cross-references (uid > 9830): thinner evidence": "صف مركّب من إحالات التقريب (uid > 9830)، وأدلته أقل",
   "Posterior key entry|header[:20] collides across rows": "مفتاح التقدير (entry|header[:20]) مشترك بين أكثر من صف",
-  "Lowest cumulative reliability in the chain. This is the collector's shaykh by construction (audit B4), not a judgement on the narrator.": "أدنى موثوقية تراكمية في السند. وهو شيخ المصنِّف بحكم طريقة الحساب (الفحص B4)، وليس حكمًا على الراوي.",
+  "Lowest cumulative reliability in the chain. By construction this is nearly always the first name the engine linked (audit B4), not a judgement on the narrator.": "أدنى موثوقية تراكمية في السند. وهو في الغالب الأعم أول اسم ربطه المحرّك براوٍ بحكم طريقة الحساب (الفحص B4)، وليس حكمًا على الراوي.",
+  "Lowest cumulative reliability in the chain: the collector's shaykh by construction, not a judgement on him (audit B4).": "أدنى موثوقية تراكمية في السند: وهو شيخ المصنِّف بحكم طريقة الحساب، وليس حكمًا عليه (الفحص B4).",
+  "(lowest cumulative reliability; the first name the engine read, by construction, not a judgement on him; the collector's shaykh is missing)": "(أدنى موثوقية تراكمية؛ وهو أول اسم قرأه المحرّك بحكم طريقة الحساب، وليس حكمًا عليه؛ واسم شيخ المصنِّف غير موجود في هذا السند المخزَّن)",
+  "Lowest cumulative reliability in the chain: the first name the engine read, by construction, not a judgement on him; the collector's shaykh is missing (audit B4).": "أدنى موثوقية تراكمية في السند: وهو أول اسم قرأه المحرّك بحكم طريقة الحساب، وليس حكمًا عليه؛ واسم شيخ المصنِّف غير موجود في هذا السند المخزَّن (الفحص B4).",
+  "(lowest cumulative reliability; the first name the engine could link, by construction, not a judgement on him; a name before him has no narrator)": "(أدنى موثوقية تراكمية؛ وهو أول اسم ربطه المحرّك براوٍ بحكم طريقة الحساب، وليس حكمًا عليه؛ وقبله اسم لم يُربط براوٍ)",
+  "Lowest cumulative reliability in the chain: the first name the engine could link, by construction, not a judgement on him; a name before him has no narrator (audit B4).": "أدنى موثوقية تراكمية في السند: وهو أول اسم ربطه المحرّك براوٍ بحكم طريقة الحساب، وليس حكمًا عليه؛ وقبله اسم لم يُربط براوٍ (الفحص B4).",
+  "(lowest cumulative reliability; not a judgement on him)": "(أدنى موثوقية تراكمية؛ وليس حكمًا عليه)",
+  "Lowest cumulative reliability in the chain: not a judgement on him (audit B4).": "أدنى موثوقية تراكمية في السند، وليس ذلك حكمًا عليه (الفحص B4).",
   "The man known by this name, the only row that fits it, or the only one that is a known teacher or student of his neighbours in the chain. A proposal, not confirmed.": "هو المشهور بهذا الاسم، أو صاحب الترجمة الوحيدة التي توافقه، أو الوحيد المعروف بأنه شيخ لمن يجاوره في السند أو تلميذ له. وهذا اقتراح لم يُتحقَّق منه.",
   "Lowest p_link × fidelity × honesty among this chain's hops that have Layer-3 values": "أدنى حاصل ضرب P_link والأمانة والعدالة بين حلقات هذا السند التي لها قيم في الطبقة 3",
   "No teacher–student edge in the graph: the engine falls back to an era-gate estimate of the link": "لا رابطة في الشبكة بين هذا الشيخ وهذا التلميذ، فيقدّر المحرّك الرابط من فحص تعاصر الراويين",

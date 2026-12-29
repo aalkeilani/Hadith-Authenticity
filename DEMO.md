@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A21 the page shows where a stored chain leaves the text (2026-12-29), `automation/demos/2026-12-29-0838-A21.md`. Each automated run adds a note under
+**Latest demo:** A22 the page says who the chain low point really is (2026-12-29), `automation/demos/2026-12-29-1135-A22.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -137,8 +137,8 @@ To check that everything works, run `./run_demo.sh --check`.
    narrator the engine wrongly treats as one, open `#/narrator/5837` (Nāfiʿ).
 5. **Chain low points** (was «Weakest links»). Strong narrators such as
    Qutayba ibn Saʿid top this list. The page now says why: the low point is
-   the lowest cumulative point of a chain, which is the collector's shaykh by
-   construction (audit B4). Read it as "most-used first links". For the step
+   the lowest cumulative point of a chain, which is nearly always the first name
+   the engine linked (audit B4): usually the collector's shaykh, unless the chain starts after him. Read it as "most-used first links". For the step
    that costs a chain most, open «Links» under a chain on any hadith page and
    look for the row tagged «costliest hop».
 6. **Narrators → search «الزهري»**, then **Text search → «بالنيات»**.
@@ -149,6 +149,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A22 (2026-12-29):** the page no longer calls every «chain low point» the collector's teacher. Where the stored chain starts after him, as often in Muslim, it says that he is missing. Try `#/hadith/muslim/@2804` and `#/hadith/bukhari/@34`. Scores are unchanged. The hosted copy does not have this yet.
 - **A21 (2026-12-29):** the hadith page marks where a stored chain leaves the text: the first name is missing, a name is left out, two routes are joined, or the isnad is already over. The missing names stand between the cards, and a line by the score counts these places. Try `#/hadith/muslim/@2804` and `#/hadith/bukhari/@8`. 14,803 hadiths have such a mark. Scores are unchanged. The hosted copy does not have this yet.
 - **B19 (2026-12-29):** a report, no change on the pages: only 19% of the stored chains of the Six Books and Aḥmad have no fault of reading. 7,132 lack the first man, in Muslim 87% of the chains.
   See `docs/proposals/short_chains.md`, section «B19». Scores are unchanged.
