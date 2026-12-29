@@ -71,7 +71,8 @@ class LinksTable(unittest.TestCase):
             js = (ROOT / "explorer" / build / "app.js").read_text(encoding="utf-8")
             with self.subTest(build=build):
                 self.assertNotIn("collector's shaykh →", js)
-                self.assertIn(": collector's shaykh (right) to ${chainEnd(", js)
+                self.assertIn(": ${chainStart(", js)
+                self.assertRegex(js, r": \$\{chainStart\([^{}]*\)\} \(right\) to \$\{chainEnd\([^{}]*\)\} \(left\)")
 
 
 if __name__ == "__main__":

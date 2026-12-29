@@ -124,7 +124,7 @@ console.log(JSON.stringify([shortLine(ss, chains, "ahmad"), shortLine([], chains
   shortEnd(ss[0]), shortEnd(ss[1]), shortEnd(undefined), shortNames([{ chain: 0, names: ["Y"], from_heading: true }], chains, 0.5)]));"""
         line, none, other, old, empty, names, gap, unscored, note, end, heading, whole, supplied = run_node(code, 0)
         self.assertIn("2 of 3 stored chains stop before", line)
-        self.assertIn("in the middle of a chain are not shown", line)
+        self.assertIn("can be too short as well", line)
         self.assertIn("No chain here is marked", none)
         self.assertIn("can be too short as well", none)
         self.assertIn("not checked for this book", other)

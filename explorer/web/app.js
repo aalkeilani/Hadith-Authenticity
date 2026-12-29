@@ -189,6 +189,26 @@ async function shortOf(book, pos) {
   return all.get(pos) || [];
 }
 // end A14 data
+// A21: the faults of reading inside the chains, one file for all books (middle_panel.py `pack`)
+const MIDDLE_KINDS = ["start", "gap", "joined", "run-on"];
+function unpackMiddle(file, book) {
+  const out = new Map(), list = file.b[book] || []; let pos = 0;
+  for (let k = 0; k < list.length; k += 2) {
+    const v = list[k], t = file.t[list[k + 1]];
+    pos += Math.floor(v / 4096);
+    if (!out.has(pos)) out.set(pos, []);
+    out.get(pos).push({ chain: (v >> 7) & 31, link: ((v >> 2) & 31) - 1, kind: MIDDLE_KINDS[v & 3], names: Array.isArray(t) ? t : [t] });
+  }
+  return out;
+}
+async function middleOf(book, pos) {
+  if (D.middle === undefined) { try { D.middle = await getJSON("middle_names.json"); } catch (e) { D.middle = null; } }
+  if (!D.middle) return null;
+  D.middleBooks = D.middleBooks || {};
+  const all = D.middleBooks[book] = D.middleBooks[book] || unpackMiddle(D.middle, book);
+  return all.get(pos) || [];
+}
+// end A21 data
 async function clusterOf(book, pos) {
   if (D.cl === undefined) { try { D.cl = await getJSON("clusters.json"); } catch (e) { D.cl = null; } }
   if (!D.cl) return null;
@@ -339,47 +359,95 @@ function wrongSummary(w, units) {
 }
 // end A10
 // A14: stored chains that end before the isnad of the text does (B16 audit, not canonical). Same code in both builds.
-// s: { chain, names, from_heading }. The other four books were not checked.
+// s: { chain, names, from_heading }. The other four books were not checked. ms: the faults of A21; where one says that the isnad is over
+// before the chain ends («run-on»), the names behind the last card belong to what follows the isnad, so the chain does not end too early.
 const SHORT_BOOKS = ["bukhari", "muslim", "abudawud", "tirmidhi", "nasai", "ibnmajah", "ahmad"];
 const shortAt = (ss, chain) => (ss || []).find((s) => s.chain === chain);
+const nameList = (names) => `<bdi dir="rtl">${names.map((n) => `<b class="ar" dir="rtl">«${esc(n)}»</b>`).join("، ")}</bdi>`;
 const SHORT_BADGE = '<span class="badge warn">chain ends too early</span>';
 const SHORT_HEADING = "The last card comes from the section heading, not from the name read there, so one of these names may be in the chain after all.";
-const chainEnd = (s) => (s && !s.from_heading ? "last name the engine read" : "Companion");
-function shortEnd(s) {
+const runsOn = (ms, chain) => (ms || []).some((m) => m.chain === chain && m.kind === "run-on");
+const chainStart = (ms, chain) => ((ms || []).some((m) => m.chain === chain && m.kind === "start") ? "first name the engine read" : "collector's shaykh");
+const chainEnd = (s, over) => (over || (s && !s.from_heading) ? "last name the engine read" : "Companion");
+function shortEnd(s, over) {
   if (!s) return "";
-  return `<span class="arrow">←</span><div class="shortend">${SHORT_BADGE} <span>The text goes on:</span> ${s.names.map((n) => `<b class="ar" dir="rtl">«${esc(n)}»</b>`).join("، ")}. <span>The engine stopped here.</span>${s.from_heading ? ` <span class="muted">${SHORT_HEADING}</span>` : ""}</div>`;
+  if (over) return `<div class="shortend"><span>After the end of the isnad the text goes on with:</span> ${nameList(s.names)}. <span>The engine stopped here.</span></div>`;
+  return `<span class="arrow">←</span><div class="shortend">${SHORT_BADGE} <span>The text goes on:</span> ${nameList(s.names)}. <span>The engine stopped here.</span>${s.from_heading ? ` <span class="muted">${SHORT_HEADING}</span>` : ""}</div>`;
 }
 // the short chains that the stored score uses
 function shortInScore(ss, chains, fused) {
   return fused == null ? [] : (ss || []).filter((s) => inScore(chains[s.chain], chains[s.chain].length - 1));
 }
 // the names a score leaves out, each once; not the last one where the section heading may have supplied him
-function shortNames(ss, chains, fused) {
-  return [...new Set(shortInScore(ss, chains, fused).flatMap((s) => (s.from_heading ? s.names.slice(0, -1) : s.names)))];
+function shortNames(ss, chains, fused, ms) {
+  return [...new Set(shortInScore(ss, chains, fused).filter((s) => !runsOn(ms, s.chain)).flatMap((s) => (s.from_heading ? s.names.slice(0, -1) : s.names)))];
 }
-function shortScoreNote(ss, chains, fused) {
-  const n = shortNames(ss, chains, fused).length;
+function shortScoreNote(ss, chains, fused, ms) {
+  const n = shortNames(ss, chains, fused, ms).length;
   return n ? `<li><span>Names at the end of the isnad that this score leaves out:</span> <b>${n}</b> <span class="muted">(shown at the end of the chain below)</span></li>` : "";
 }
-function shortLine(ss, chains, book) {
+function shortLine(ss, chains, book, ms) {
   if (!ss || !chains.length) return "";
-  if (!SHORT_BOOKS.includes(book)) return '<p class="muted"><span>Whether a chain ends too early was not checked for this book.</span></p>';
-  const rest = '<span class="muted">Names left out in the middle of a chain are not shown, and a chain without this mark can be too short as well.</span>';
-  if (!ss.length) return `<p class="muted"><span>No chain here is marked as ending too early.</span> ${rest}</p>`;
-  return `<p>${SHORT_BADGE} <b>${ss.length} of ${chains.length} stored chains stop before the isnad in the text does.</b> ${rest}</p>`;
+  if (!SHORT_BOOKS.includes(book)) return '<p class="muted"><span>Whether a chain ends too early or leaves a name out was not checked for this book.</span></p>';
+  const rest = '<span class="muted">A chain without this mark can be too short as well.</span>';
+  const n = ss.filter((s) => !runsOn(ms, s.chain)).length;
+  if (!n) return `<p class="muted"><span>No chain here is marked as ending too early.</span> ${rest}</p>`;
+  return `<p>${SHORT_BADGE} <b>${n} of ${chains.length} stored chains stop before the isnad in the text does.</b> ${rest}</p>`;
 }
 // end A14
+// A21: faults of reading at the start of a stored chain or inside it (B19 audit, not canonical). Same code in both builds.
+// m: { chain, link, kind, names }; link is the card before the place, -1 before the first card. The names are no cards: the engine never looked them up.
+// kind: [badge, what happened, what the names are, what the engine did]
+const MIDDLE = {
+  start: ["first name missing", "", "The route begins with:", "The engine started after that."],
+  gap: ["name left out", "", "The text has here:", "The engine passed over that."],
+  joined: ["two routes joined", "A new route begins here: the person before did not hear it from the person after.", "Left out here:", ""],
+  "run-on": ["isnad is over", "The isnad ends here at the latest: what follows is no part of it.", "Left out here:", ""],
+};
+function middleNote(m) {
+  const [badge, what, label, then] = MIDDLE[m.kind];
+  return `<div class="shortend midnote"><span class="badge warn">${badge}</span>${what ? ` <span>${what}</span>` : ""}${m.names.length ? ` <span>${label}</span> ${nameList(m.names)}.` : ""}${then ? ` <span>${then}</span>` : ""}</div>`;
+}
+function middleText(m) {
+  const [badge, what, label, then] = MIDDLE[m.kind];
+  return [`**${badge[0].toUpperCase()}${badge.slice(1)}:**`, what, m.names.length ? `${label} ${m.names.map((x) => `«${x}»`).join("، ")}.` : "", then].filter(Boolean).join(" ");
+}
+const middleAt = (ms, chain, link) => (ms || []).find((m) => m.chain === chain && m.link === link);
+// The cards with the notes between them. No arrow leads over a place where nobody heard from the next card.
+function joinCards(cards, at) {
+  const arrow = '<span class="arrow">←</span>';
+  return cards.map((card, i) => {
+    const m = at && at(i - 1);
+    if (!m) return (i ? arrow : "") + card;
+    return m.kind === "start" ? middleNote(m) + arrow + card : m.kind === "gap" ? arrow + middleNote(m) + arrow + card : middleNote(m) + card;
+  }).join("");
+}
+// the faults inside the part of a chain that the stored score uses
+function middleInScore(ms, chains, fused) {
+  return fused == null ? [] : (ms || []).filter((m) => inScore(chains[m.chain], m.link + 1));
+}
+function middleScoreNote(ms, chains, fused) {
+  const n = middleInScore(ms, chains, fused).length;
+  return n ? `<li><span>Faults of reading in the chains this score uses:</span> <b>${n}</b> <span class="muted">(marked in the isnad below)</span></li>` : "";
+}
+function middleLine(ms, chains, book) {
+  if (!ms || !chains.length || !SHORT_BOOKS.includes(book)) return "";
+  const n = new Set(ms.map((m) => m.chain)).size;
+  if (!n) return '<p class="muted"><span>No chain here is marked as starting late, leaving a name out, joining two routes or running on after the isnad.</span> <span>A chain without these marks can have such a fault as well.</span></p>';
+  return `<p><span class="badge warn">fault of reading</span> <b>${n} of ${chains.length} stored chains do not follow the text at the start or inside.</b> <span class="muted">The marks were set by a program; about one in twelve can be wrong. The stored chains and scores are unchanged.</span></p>`;
+}
+// end A21
 
-function chainHtml(chain, bn, raw, wrong, short) {
+function chainHtml(chain, bn, raw, wrong, short, faultAt, over) {
   const rawLine = (i) => (raw ? `<div class="raw ar" dir="rtl" title="name as read in the text">${esc(raw[i] || "—")}</div>` : "");
-  return `<div class="chain">${chain.map((x, i) => {
+  return `<div class="chain">${joinCards(chain.map((x, i) => {
     if (x == null) return `<div class="node unbound"><div class="nm">?</div>${rawLine(i)}<div class="meta">unbound link: name not resolved to a narrator</div></div>`;
     const n = narrator(x), isBn = x === bn;
     const card = `<a class="node ${isBn ? "bn" : ""}" href="#narrator-${x}" style="text-decoration:none;color:inherit">
       <div class="nm ar" dir="rtl">${esc(n.name)}</div>${rawLine(i)}
       <div class="meta">${isBn ? "<b style='color:var(--low)' title=\"Lowest cumulative reliability in the chain. This is the collector's shaykh by construction (audit B4), not a judgement on the narrator.\">chain low point</b><br>" : ""}memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>${n.death ? "d. " + esc(n.death) + " AH " : ""}${badges(n)}</div></a>`;
     return wrongCard(card, wrong && wrong(i), (u) => `#narrator-${u}`);
-  }).join('<span class="arrow">←</span>')}${shortEnd(short)}</div>`;
+  }), faultAt)}${shortEnd(short, over)}</div>`;
 }
 // A6: evidence card export (JSON + Markdown download, permalink). The card is
 // self-contained: score, interval, chains with each narrator's critics' words.
@@ -398,15 +466,20 @@ function cardMarkdown(c) {
   if (c.corroboration) L.push(`- **Corroboration:** cluster ${c.corroboration.cluster}, cluster score ${p(c.corroboration.cluster_score)} vs best single book ${p(c.corroboration.best_single_book)}; ${c.corroboration.members.map((m) => `${m.book} ${m.printed_number}`).join(", ")}`);
   if (c.corroboration_proposal) { const k = c.corroboration_proposal; L.push(`- **Rebuilt corroboration (proposal, not canonical):** cluster score ${p(k.cluster_score)} vs best single book ${p(k.best_single_book)}; ${k.members.map((m) => `${m.book} ${m.printed_number}${m.chains_suspect ? " (chain in doubt)" : ""}`).join(", ")}`); }
   if (c.wrong_links) L.push(`- **Links to the wrong person:** ${c.wrong_links.links.length} (marked below; other links can be wrong too). The stored chains and scores are unchanged.`);
-  if (c.short_chains) L.push(`- **Chains that end too early:** ${c.short_chains.chains.length} of ${c.chains.length} (the names left out stand below the chain; names left out in its middle are not listed). The stored chains and scores are unchanged.`);
+  const faults = (c.chain_faults || {}).faults, early = ((c.short_chains || {}).chains || []).filter((s) => !runsOn(faults, s.chain)).length;
+  if (early) L.push(`- **Chains that end too early:** ${early} of ${c.chains.length} (the names left out stand below the chain). The stored chains and scores are unchanged.`);
+  if (faults) L.push(`- **Chains that do not follow the text at the start or inside:** ${new Set(faults.map((m) => m.chain)).size} of ${c.chains.length} (marked below). The stored chains and scores are unchanged.`);
   L.push(`- **Permalink:** ${c.permalink}`, "");
   const cp = c.chapter_proposal, badChapter = cp && (cp.stored_chapter === "page_order" || cp.stored_chapter === "heading_not_read");
   if (cp && CHAPTER_OTHER[cp.stored_chapter]) L.push(`> ${CHAPTER_OTHER[cp.stored_chapter]}`, "");
   if (c.text && c.text.body) L.push("## Text", "", c.text.section ? `*${c.text.section}*${badChapter ? " (chapter as stored; wrong)" : ""}` : "",
     cp && cp.chapter ? `Right chapter (proposal, not canonical${cp.place_inferred ? "; place inferred" : ""}): *${cp.chapter}*` : "", c.text.body, "");
   (c.chains || []).forEach((ch, i) => {
-    L.push(`## Chain ${i + 1} (collector's shaykh first)`, "");
+    L.push(`## Chain ${i + 1} (${middleAt(faults, i, -1) ? "from the first name the engine read" : "collector's shaykh first"})`, "");
+    if (middleAt(faults, i, -1)) L.push(middleText(middleAt(faults, i, -1)), "");
     ch.forEach((n, j) => {
+      const fault = middleAt(faults, i, j - 1);
+      if (j && fault) L.push(`   - ${middleText(fault)}`);
       if (!n) { L.push(`${j + 1}. *(unbound link: name not resolved to a narrator)*`); return; }
       const tags = [companionInfo(n.companion_status)[0], n.synthesis_row ? "synthesis row" : "", n.memory[0] == null && !n.companion ? "unfitted" : ""].filter(Boolean).join(", ");
       L.push(`${j + 1}. **${n.name}** (uid ${n.uid}${n.death_ah ? `, d. ${n.death_ah} AH` : ""}${tags ? `; ${tags}` : ""})`);
@@ -418,7 +491,7 @@ function cardMarkdown(c) {
       if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
     });
     const sh = shortAt((c.short_chains || {}).chains, i);
-    if (sh) L.push("", `**The stored chain stops here; the text goes on:** ${sh.names.map((x) => `«${x}»`).join("، ")}.${sh.from_heading ? " " + SHORT_HEADING : ""}`);
+    if (sh) L.push("", `**${runsOn(faults, i) ? "After the end of the isnad the text goes on with" : "The stored chain stops here; the text goes on"}:** ${sh.names.map((x) => `«${x}»`).join("، ")}.${sh.from_heading && !runsOn(faults, i) ? " " + SHORT_HEADING : ""}`);
     L.push("");
   });
   if (c.candidate_chain_proposal) {
@@ -455,7 +528,8 @@ function bindCard(getCard, permalink, slugName) {
 }
 const CARD_NOTE = "Research instrument, not a ruling. The score is the engine's estimate that the chain transmitted the report faithfully under the stated model. It is not a sahih/da'if grade.";
 const WRONG_STATUS = "B10, B11, D6, B13, B14 and B15 checks, not canonical. kind «name»: the written name cannot be the name of the row it is linked to. «namesake»: it could, but another person is meant. «probable»: the same, less certain. «kin»: a word such as «his uncle», looked up as a name. «nobody»: the same for words that name nobody, such as «a man», «that» or a piece of a sentence. «grandfather»: the text says «his grandfather» or «his grandmother», and the row is someone else. chain and link count from 0. Links that are not listed can be wrong too; likely_uid is a proposal.";
-const SHORT_STATUS = "B16 audit, not canonical. The stored chain stops there; names: the names the text goes on with, found by a program, spelling simplified. from_heading: the last person of the stored chain comes from the section heading of the Musnad, not from the name read there, so one of the names may be in the chain after all. chain counts from 0. Names left out in the middle of a chain are not listed, and a chain that is not listed can be too short as well.";
+const SHORT_STATUS = "B16 audit, not canonical. The stored chain stops there; names: the names the text goes on with, found by a program, spelling simplified. from_heading: the last person of the stored chain comes from the section heading of the Musnad, not from the name read there, so one of the names may be in the chain after all. chain counts from 0. Where chain_faults has a «run-on» for the chain, the names stand after the end of the isnad. A chain that is not listed can be too short as well.";
+const MIDDLE_STATUS = "B19 audit, not canonical. Places where the stored chain does not follow the text; names: the names left out there, found by a program, spelling simplified, not looked up. link: the narrator before the place, -1 before the first; chain and link count from 0. kind «start»: the first names are missing. «gap»: a name is left out. «joined»: a new route begins there. «run-on»: the isnad is over there at the latest, and the narrators after it are no part of it. About one mark in twelve can be wrong, and a chain that is not listed can have a fault as well.";
 async function cardNarrator(uid) {
   if (uid == null) return null;
   const n = narrator(uid); if (!n) return null;
@@ -480,6 +554,8 @@ async function buildCard(book, pos) {
   if (wl && wl.length) card.wrong_links = { status: WRONG_STATUS, links: wl };
   const sh = await shortOf(book, pos);
   if (sh && sh.length) card.short_chains = { status: SHORT_STATUS, chains: sh };
+  const ms = await middleOf(book, pos);
+  if (ms && ms.length) card.chain_faults = { status: MIDDLE_STATUS, faults: ms };
   const cl = await clusterOf(book, pos);
   if (cl && !cl.ambiguous) card.corroboration = { cluster: cl.cluster, cluster_score: cl.fused, best_single_book: cl.best_single, members: cl.members.map((m) => ({ book: m.book, printed_number: m.num, score: m.fused, status: m.status })) };
   const pc = await proposedOf(book, pos);
@@ -744,10 +820,10 @@ function recutHtml(r, book, entry) {
 const KIN_LABEL = { "KIN:father": "أبيه (his father)", "KIN:mother": "أمه (his mother)", "KIN:grandfather": "جده (his grandfather)",
   "KIN:uncle": "عمه (his uncle)", "KIN:brother": "أخيه (his brother)", "KIN:aunt": "خالته (his aunt)" };
 const rawName = (s) => (s ? KIN_LABEL[s] || s : "");
-function compareHtml(u, c, ws, ss) {
+function compareHtml(u, c, ws, ss, ms) {
   const ck = c.check || {}, nameOf = {};
   c.chains.forEach((ch, i) => ch.forEach((x, j) => { if (x != null && !(x in nameOf)) nameOf[x] = (c.names[i] || [])[j]; }));
-  const canon = u.chains.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((x, j) => (x != null ? (wrongAt(ws, i, j) || {}).written || rawName(nameOf[x]) || "—" : "—")), (j) => wrongAt(ws, i, j), shortAt(ss, i))}${hopTable(ch)}`).join("") || '<p class="muted">No chain bound.</p>';
+  const canon = u.chains.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((x, j) => (x != null ? (wrongAt(ws, i, j) || {}).written || rawName(nameOf[x]) || "—" : "—")), (j) => wrongAt(ws, i, j), shortAt(ss, i), (j) => middleAt(ms, i, j), runsOn(ms, i))}${hopTable(ch)}`).join("") || '<p class="muted">No chain bound.</p>';
   const cand = c.chains.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, c.bottleneck, (c.names[i] || []).map(rawName))}${hopTable(ch)}`).join("") || '<p class="muted">No chain extracted.</p>';
   const flag = [];
   if ((ck.missing_canon || []).length) flag.push(`<li><span class="badge bad">chain check</span> The text names ${ck.missing_canon.length} narrator(s) that the canonical chain does not carry (missing, or bound to someone else): <span class="ar" dir="rtl">${ck.missing_canon.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
@@ -794,7 +870,7 @@ async function viewHadith(book, key) {
   const [section, body, note] = (await texts(book))[pos] || ["", ""];
   const cand = await candidate(book, pos, u.num);
   const rec = await recutOf(book, pos), chap = await chapterOf(book, pos);
-  const ws = await wrongOf(book, pos), ss = await shortOf(book, pos);
+  const ws = await wrongOf(book, pos), ss = await shortOf(book, pos), ms = await middleOf(book, pos);
   await layer3();
   const clu = await clusterOf(book, pos), prop = await proposedOf(book, pos);
   const bn = u.bottleneck != null ? narrator(u.bottleneck) : null;
@@ -811,14 +887,15 @@ async function viewHadith(book, key) {
      ${bn ? `<li>Chain low point: <a href="#narrator-${bn.uid}" class="ar">${esc(bn.name)}</a> <span class="muted">(lowest cumulative reliability; the collector's shaykh by construction, not a judgement on him)</span></li>` : ""}
      ${recutScoreNote(rec)}
      ${wrongScoreNote(ws, u.chains, u.fused)}
-     ${shortScoreNote(ss, u.chains, u.fused)}
+     ${shortScoreNote(ss, u.chains, u.fused, ms)}
+     ${middleScoreNote(ms, u.chains, u.fused)}
      ${u.balagha ? "<li>Balagha: no connected chain stated.</li>" : ""}
     </ul></div>
     <div><h3>Text ${chapterTitle(section, chap)}</h3>
      <div class="text ar" dir="rtl">${textOrNote(body)}</div>${textNote(note)}${chapterHtml(chap, section)}</div></div>
    ${recutHtml(rec, book, (chap || {}).state)}
    ${corroHtml(clu, prop, (b, p) => `#hadith-${slug(b)}-p${p}`)}
-   <h3>Isnad</h3>${shortLine(ss, u.chains, book)}${wrongLine(ws, u.chains, u.fused, cand)}${cand ? compareHtml(u, cand, ws, ss) : u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: collector's shaykh (right) to ${chainEnd(shortAt(ss, i))} (left)</div>${chainHtml(c, u.bottleneck, null, (j) => wrongAt(ws, i, j), shortAt(ss, i))}${hopTable(c)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
+   <h3>Isnad</h3>${shortLine(ss, u.chains, book, ms)}${middleLine(ms, u.chains, book)}${wrongLine(ws, u.chains, u.fused, cand)}${cand ? compareHtml(u, cand, ws, ss, ms) : u.chains.length ? u.chains.map((c, i) => `<div class="muted">Chain ${i + 1}: ${chainStart(ms, i)} (right) to ${chainEnd(shortAt(ss, i), runsOn(ms, i))} (left)</div>${chainHtml(c, u.bottleneck, null, (j) => wrongAt(ws, i, j), shortAt(ss, i), (j) => middleAt(ms, i, j), runsOn(ms, i))}${hopTable(c)}`).join("") : '<p class="muted">No chain bound.</p>'}`;
   bindHadith(book, u);
   bindCard(() => buildCard(book, pos), `#hadith-${slug(book)}-p${pos}`, `${slug(book)}-${pos + 1}`);
 }
@@ -934,7 +1011,8 @@ function viewAbout() {
   <li><b>Synthesis row</b>: a narrator rebuilt from Taqrib cross-references rather than a full Tahdhib biography. Evidence is thinner.</li>
   <li><b>Companion</b>: the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 412 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.</li>
   <li><b>Wrong person</b>: a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11), or the text only says «his uncle», «his mother» or the like and the engine looked the word up as a name (audit D6), or it names nobody there, only «a man», «that» or a piece of a sentence (audits B13 and B15), or it says «his grandfather» or «his grandmother» and the engine took someone else (audit B14). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.</li>
-  <li><b>Chain ends too early</b>: a mark behind a stored chain that stops before the isnad does (audit B16, Six Books and Musnad Aḥmad only). The names the text goes on with stand behind the last card; they are no cards, because the engine never looked them up. That is so in 68% of these chains, and 73% of the scored hadiths there use one, so their scores leave out at least one step, often the Companion. Names left out in the middle of a chain are not shown.</li>
+  <li><b>Chain ends too early</b>: a mark behind a stored chain that stops before the isnad does (audit B16, Six Books and Musnad Aḥmad only). The names the text goes on with stand behind the last card; they are no cards, because the engine never looked them up. That is so in 68% of these chains, and 73% of the scored hadiths there use one, so their scores leave out at least one step, often the Companion.</li>
+  <li><b>Fault of reading</b>: a mark at a place where a stored chain does not follow the text (audit B19, Six Books and Musnad Aḥmad only): the first name is missing, a name is left out between two cards, two routes are joined into one, or the chain runs on after the isnad is over. The names left out are no cards, because the engine never looked them up. That is so in 26% of these chains, and 23% of the scored hadiths there use one. The marks were set by a program; about one in twelve can be wrong.</li>
   <li><b>Taqrib grade</b>: shown for comparison only. It was held out and never used to fit the model, so it is an independent check.</li>
   <li><b>No ṣaḥīḥ/ḍaʿīf labels</b>: by design (round 112). Scores are evidence-weighted estimates, not rulings.</li>
   <li><b>Known data issues</b> are listed in docs/IMPROVEMENT_PLAN.md (for example, Bukhari 1's text runs into the editor's introduction, and Muslim's numbers restart in each kitāb).</li></ul></div>`;
@@ -1066,8 +1144,17 @@ const AR_UI = {
   "chain ends too early": "السند ينتهي قبل تمامه", "The text goes on:": "ويتابع النص:", "The engine stopped here.": "وتوقّف المحرّك هنا.",
   "The last card comes from the section heading, not from the name read there, so one of these names may be in the chain after all.": "البطاقة الأخيرة مأخوذة من عنوان المسند لا من الاسم المقروء في موضعها، فقد يكون أحد هذه الأسماء في السند فعلًا.",
   "Names at the end of the isnad that this score leaves out:": "أسماء في آخر الإسناد لا تحسبها هذه الدرجة:", "(shown at the end of the chain below)": "(مذكورة في آخر السند أدناه)",
-  "Whether a chain ends too early was not checked for this book.": "لم يُفحص في هذا الكتاب هل ينتهي السند قبل تمامه.",
-  "Names left out in the middle of a chain are not shown, and a chain without this mark can be too short as well.": "ولا تُذكر الأسماء الساقطة من وسط السند، وقد يكون سند بلا هذه العلامة ناقصًا أيضًا.",
+  "Whether a chain ends too early or leaves a name out was not checked for this book.": "لم يُفحص في هذا الكتاب هل ينتهي السند قبل تمامه أو يسقط منه اسم.",
+  "A chain without this mark can be too short as well.": "وقد يكون سند بلا هذه العلامة ناقصًا أيضًا.",
+  "After the end of the isnad the text goes on with:": "وبعد تمام الإسناد يتابع النص:",
+  "first name missing": "الاسم الأول ساقط", "The route begins with:": "يبدأ الطريق بـ:", "The engine started after that.": "وبدأ المحرّك بعد ذلك.",
+  "name left out": "اسم ساقط", "The text has here:": "في النص هنا:", "The engine passed over that.": "وتجاوزه المحرّك.",
+  "two routes joined": "طريقان موصولان", "A new route begins here: the person before did not hear it from the person after.": "يبدأ هنا طريق جديد، فالذي قبله لم يسمعه من الذي بعده.",
+  "isnad is over": "تمّ الإسناد", "The isnad ends here at the latest: what follows is no part of it.": "ينتهي الإسناد هنا على أبعد تقدير، وما بعده ليس منه.", "Left out here:": "والساقط هنا:",
+  "Faults of reading in the chains this score uses:": "مواضع خلل في قراءة الأسانيد التي تستعملها هذه الدرجة:",
+  "No chain here is marked as starting late, leaving a name out, joining two routes or running on after the isnad.": "لم يُعلَّم هنا سند سقط أوله أو سقط منه اسم أو وُصل فيه طريقان أو استمر بعد تمام الإسناد.",
+  "A chain without these marks can have such a fault as well.": "وقد يكون في سند بلا هذه العلامات خلل من هذا النوع أيضًا.",
+  "fault of reading": "خلل في القراءة", "The marks were set by a program; about one in twelve can be wrong. The stored chains and scores are unchanged.": "وضع العلامات برنامج، وقد تكون نحو علامة من كل اثنتي عشرة خاطئة. ولم تتغيّر الأسانيد والدرجات المخزّنة.",
   "No chain here is marked as ending too early.": "لم يُعلَّم هنا سند ينتهي قبل تمامه.",
   "Links in this score marked as going to the wrong person:": "روابط في هذه الدرجة معلَّمة بأنها تشير إلى راوٍ آخر:", "(marked in the isnad below)": "(معلَّمة في الإسناد أدناه)",
   "The candidate chain was not checked.": "لم يُفحص السند المقترح.",
@@ -1114,7 +1201,9 @@ const AR_UI = {
   "Wrong person": "راوٍ آخر",
   ": a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11), or the text only says «his uncle», «his mother» or the like and the engine looked the word up as a name (audit D6), or it names nobody there, only «a man», «that» or a piece of a sentence (audits B13 and B15), or it says «his grandfather» or «his grandmother» and the engine took someone else (audit B14). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.": ": علامة على رابط يشير إلى غير من يقصده النص: فإما أن الاسم المكتوب لا يمكن أن يكون لهذا الراوي (الفحص B10)، أو أنه يمكن لكن المقصود شخص آخر بهذا الاسم أو اللقب (الفحص B11)، أو أن النص يقول فقط «عمه» أو «أمه» أو نحو ذلك فبحث المحرّك عن الكلمة كأنها اسم (الفحص D6)، أو أنه لا يسمّي أحدًا هناك، بل فيه «رجل» أو «ذلك» أو جزء من جملة (الفحصان B13 وB15)، أو أنه يقول «جده» أو «جدته» فأخذ المحرّك شخصًا آخر (الفحص B14). ومجموع ذلك قريب من رابط من كل أربعة. وعبارة «على الأرجح» لأقل الفحوص يقينًا، وقد تكون فيه نحو علامة من كل خمس عشرة خاطئة. وإذا دخل رابط كهذا في درجة، فالدرجة المخزّنة ما زالت تستعمل ذلك الراوي. وقد يكون رابط بلا علامة خاطئًا أيضًا.",
   "Chain ends too early": "السند ينتهي قبل تمامه",
-  ": a mark behind a stored chain that stops before the isnad does (audit B16, Six Books and Musnad Aḥmad only). The names the text goes on with stand behind the last card; they are no cards, because the engine never looked them up. That is so in 68% of these chains, and 73% of the scored hadiths there use one, so their scores leave out at least one step, often the Companion. Names left out in the middle of a chain are not shown.": ": علامة بعد سند مخزَّن يقف قبل نهاية الإسناد (الفحص B16، في الكتب الستة ومسند أحمد فقط). والأسماء التي يتابع بها النص مذكورة بعد البطاقة الأخيرة، وليست بطاقات لأن المحرّك لم يبحث عنها أصلًا. وهذا حال 68% من هذه الأسانيد، و73% من الأحاديث ذات الدرجة في هذه الكتب تستعمل واحدًا منها، فدرجاتها تترك خطوة على الأقل، هي الصحابي في كثير من الأحيان. ولا تُذكر الأسماء الساقطة من وسط السند.",
+  ": a mark behind a stored chain that stops before the isnad does (audit B16, Six Books and Musnad Aḥmad only). The names the text goes on with stand behind the last card; they are no cards, because the engine never looked them up. That is so in 68% of these chains, and 73% of the scored hadiths there use one, so their scores leave out at least one step, often the Companion.": ": علامة بعد سند مخزَّن يقف قبل نهاية الإسناد (الفحص B16، في الكتب الستة ومسند أحمد فقط). والأسماء التي يتابع بها النص مذكورة بعد البطاقة الأخيرة، وليست بطاقات لأن المحرّك لم يبحث عنها أصلًا. وهذا حال 68% من هذه الأسانيد، و73% من الأحاديث ذات الدرجة في هذه الكتب تستعمل واحدًا منها، فدرجاتها تترك خطوة على الأقل، هي الصحابي في كثير من الأحيان.",
+  "Fault of reading": "خلل في القراءة",
+  ": a mark at a place where a stored chain does not follow the text (audit B19, Six Books and Musnad Aḥmad only): the first name is missing, a name is left out between two cards, two routes are joined into one, or the chain runs on after the isnad is over. The names left out are no cards, because the engine never looked them up. That is so in 26% of these chains, and 23% of the scored hadiths there use one. The marks were set by a program; about one in twelve can be wrong.": ": علامة في موضع لا يوافق فيه السند المخزَّن النص (الفحص B19، في الكتب الستة ومسند أحمد فقط): فإما أن الاسم الأول ساقط، أو أن اسمًا سقط بين بطاقتين، أو أن طريقين وُصلا في سند واحد، أو أن السند يستمر بعد تمام الإسناد. والأسماء الساقطة ليست بطاقات لأن المحرّك لم يبحث عنها أصلًا. وهذا حال 26% من هذه الأسانيد، و23% من الأحاديث ذات الدرجة في هذه الكتب تستعمل واحدًا منها. والعلامات وضعها برنامج، وقد تكون نحو علامة من كل اثنتي عشرة خاطئة.",
   "Taqrib grade": "مرتبة التقريب",
   ": shown for comparison only. It was held out and never used to fit the model, so it is an independent check.": ": تُعرض للمقارنة فقط. حُجبت عن النموذج ولم تُستعمل في بنائه قط، فهي فحص مستقل.",
   "No ṣaḥīḥ/ḍaʿīf labels": "لا أحكام بالصحة أو الضعف",
@@ -1242,6 +1331,9 @@ const AR_RX = [
   [/^\(higher than ([\d.]+)% of this book\)$/, "(أعلى من $1٪ من هذا الكتاب)"],
   [/^(\d+) chain\(s\) found, (\d+) used in the fusion\.?$/, "وُجد $1 طريق، واستُعمل $2 في الدمج."],
   [/^(\d+) of (\d+) stored chains stop before the isnad in the text does\.$/, "$1 من $2 من الأسانيد المخزّنة تقف قبل نهاية الإسناد في النص."],
+  [/^(\d+) of (\d+) stored chains do not follow the text at the start or inside\.$/, "$1 من $2 من الأسانيد المخزّنة لا توافق النص في أولها أو في وسطها."],
+  [/^Chain (\d+).*first name the engine read.*last name the engine read.*$/, "الطريق $1 (من أول اسم قرأه المحرّك إلى آخر اسم قرأه)"],
+  [/^Chain (\d+).*first name the engine read.*$/, "الطريق $1 (من أول اسم قرأه المحرّك إلى الصحابي)"],
   [/^Chain (\d+).*last name the engine read.*$/, "الطريق $1 (من شيخ المصنِّف إلى آخر اسم قرأه المحرّك)"],
   [/^Chain (\d+).*$/, "الطريق $1 (من شيخ المصنِّف إلى الصحابي)"], [/^Route (\d+)$/, "الطريق $1"],
   [/^Teachers \((\d+)\)$/, "الشيوخ ($1)"], [/^Students \((\d+)\)$/, "التلاميذ ($1)"],

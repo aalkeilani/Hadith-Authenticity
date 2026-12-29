@@ -18,6 +18,7 @@ sys.path.insert(0, str(HERE))
 import chapter_panel  # noqa: E402
 import recut_panel  # noqa: E402
 import short_panel  # noqa: E402
+import middle_panel  # noqa: E402
 import wrong_panel  # noqa: E402
 from build_index import DEFAULT_DB, build  # noqa: E402
 
@@ -142,6 +143,15 @@ def main():
         rows = con.execute("SELECT book, pos, chain, names, heading FROM short_chains ORDER BY book, pos, chain").fetchall()
         if rows:
             sizes["short_chains.json"] = dump("short_chains.json", short_panel.pack(rows))
+    except sqlite3.OperationalError:
+        pass
+
+    # middle_names.json (A21): the faults of reading inside the chains, see middle_panel.pack
+    (OUT / "middle_names.json").unlink(missing_ok=True)
+    try:
+        rows = con.execute("SELECT book, pos, chain, link, kind, names FROM middle_names ORDER BY book, pos, chain, link").fetchall()
+        if rows:
+            sizes["middle_names.json"] = dump("middle_names.json", middle_panel.pack(rows))
     except sqlite3.OperationalError:
         pass
 

@@ -125,6 +125,7 @@ def api_unit(q):
     u["chapter"] = chapter_for(book, u["pos"])
     u["wrong_links"] = wrong_links_for(book, u["pos"])
     u["short_chains"] = short_chains_for(book, u["pos"])
+    u["chain_faults"] = chain_faults_for(book, u["pos"])
     if u["fused"] is not None:
         below = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused < ?", (book, u["fused"])).fetchone()[0]
         total = con.execute("SELECT COUNT(*) FROM units WHERE book=? AND fused IS NOT NULL", (book,)).fetchone()[0]
@@ -173,6 +174,17 @@ def short_chains_for(book, pos):
     except sqlite3.OperationalError:   # index built before A14
         return None
     return [{"chain": r["chain"], "names": json.loads(r["names"]), "from_heading": bool(r["heading"])} for r in rows]
+
+
+def chain_faults_for(book, pos):
+    """A21: the places where a stored chain leaves the text, at its start or inside (B19 audit, not canonical); None in an older index."""
+    try:
+        rows = db().execute("SELECT chain, link, kind, names FROM middle_names WHERE book=? AND pos=? ORDER BY chain, link", (book, pos)).fetchall()
+        if not rows and db().execute("SELECT 1 FROM middle_names LIMIT 1").fetchone() is None:
+            return None                # built without the audit: nothing was checked
+    except sqlite3.OperationalError:   # index built before A21
+        return None
+    return [{"chain": r["chain"], "link": r["link"], "kind": r["kind"], "names": json.loads(r["names"])} for r in rows]
 
 
 def wrong_links_to(uid):
@@ -284,8 +296,15 @@ WRONG_STATUS = ("B10, B11, D6, B13, B14 and B15 checks, not canonical. kind «na
 
 SHORT_STATUS = ("B16 audit, not canonical. The stored chain stops there; names: the names the text goes on with, found by a program, spelling "
                 "simplified. from_heading: the last person of the stored chain comes from the section heading of the Musnad, not from the name read "
-                "there, so one of the names may be in the chain after all. chain counts from 0. Names left out in the middle of a chain are not "
-                "listed, and a chain that is not listed can be too short as well.")
+                "there, so one of the names may be in the chain after all. chain counts from 0. Where chain_faults has a «run-on» for the chain, "
+                "the names stand after the end of the isnad. A chain that is not listed can be too short as well.")
+
+
+MIDDLE_STATUS = ("B19 audit, not canonical. Places where the stored chain does not follow the text; names: the names left out there, "
+                 "found by a program, spelling simplified, not looked up. link: the narrator before the place, -1 before the first; "
+                 "chain and link count from 0. kind «start»: the first names are missing. «gap»: a name is left out. «joined»: a new "
+                 "route begins there. «run-on»: the isnad is over there at the latest, and the narrators after it are no part of it. "
+                 "About one mark in twelve can be wrong, and a chain that is not listed can have a fault as well.")
 
 
 def card_narrator(uid):
@@ -336,6 +355,8 @@ def api_card(q):
         card["wrong_links"] = {"status": WRONG_STATUS, "links": u["wrong_links"]}
     if u.get("short_chains"):
         card["short_chains"] = {"status": SHORT_STATUS, "chains": u["short_chains"]}
+    if u.get("chain_faults"):
+        card["chain_faults"] = {"status": MIDDLE_STATUS, "faults": u["chain_faults"]}
     cl = u.get("cluster")
     if cl and not cl.get("ambiguous"):
         card["corroboration"] = {"cluster": cl["cluster"], "cluster_score": cl.get("fused"),

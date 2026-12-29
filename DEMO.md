@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B19 where stored chains skip a man, a report (2026-12-29), `automation/demos/2026-12-29-0548-B19.md`. Each automated run adds a note under
+**Latest demo:** A21 the page shows where a stored chain leaves the text (2026-12-29), `automation/demos/2026-12-29-0838-A21.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A21 (2026-12-29):** the hadith page marks where a stored chain leaves the text: the first name is missing, a name is left out, two routes are joined, or the isnad is already over. The missing names stand between the cards, and a line by the score counts these places. Try `#/hadith/muslim/@2804` and `#/hadith/bukhari/@8`. 14,803 hadiths have such a mark. Scores are unchanged. The hosted copy does not have this yet.
 - **B19 (2026-12-29):** a report, no change on the pages: only 19% of the stored chains of the Six Books and Aḥmad have no fault of reading. 7,132 lack the first man, in Muslim 87% of the chains.
   See `docs/proposals/short_chains.md`, section «B19». Scores are unchanged.
 - **B18 (2026-12-29):** 866 more links are marked where a by-name such as «al-Shaybānī» or «al-Maqburī» goes to the wrong man, on 816 pages; 802 name the man likely meant.
