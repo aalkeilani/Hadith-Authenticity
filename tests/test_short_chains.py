@@ -6,6 +6,8 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if not (ROOT / "engine").exists() or not (ROOT / "collaboration").exists():
+    raise unittest.SkipTest("collaboration/ or engine/ not checked out")
 sys.path.insert(0, str(ROOT / "tools" / "audits"))
 import short_chains as sc  # noqa: E402
 

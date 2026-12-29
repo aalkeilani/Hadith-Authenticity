@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A20, B1–B6, C1, C2. R1–R17, C3, C4, B7–B18, D1–D6 done. Next: B19, B20, B21, B22, B23, then D7.
+- Done: Track K (K1a–K10), A0–A20, B1–B6, C1, C2. R1–R17, C3, C4, B7–B19, D1–D6 done. Next: A21, B20, B21, B22, B23, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (261 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `python3 -m unittest discover -s tests` (272 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -112,6 +112,8 @@ source of truth. This file holds what they do not say.
   data hold one that is not there. The Explorer marks 22 links from `grandfather_links_units.jsonl` (A13); their likely rows were chosen by hand. Stored chains of the Six Books and Ahmad mostly stop before the end of the isnad: never take the last row for the last man of the text (B16).
 - 68% of those chains end too early and 73% of the scored hadiths use one (B16, `tools/audits/short_chains.py`, 20 seconds with `written_names.jsonl`). `follow` there gives the names the text goes on with; `short_chains_units.jsonl` lists them, and the Explorer shows them (A14).
   The word «علي» is also «على»: a list of words that end a name must not refuse it as the first word.
+- Only 19% of those chains have no fault of reading (B19, `tools/audits/middle_names.py`, half a minute). 7,132 lack the first man, so never take the first card for the collector's teacher, least of all in Muslim.
+  Its rules go by wording; `HAND` holds the places read by eye. A test that needs `engine/` or `collaboration/` must skip without them, or the tests on GitHub fail.
 - `run_demo.ps1 -Check` runs the whole test suite in one go, about 3 minutes: start it in the background.
 - Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
@@ -205,7 +207,7 @@ source of truth. This file holds what they do not say.
 - B15: should the reader cut «that he heard», «a man called» and «meaning» before a name is looked up, and leave «one who heard X» unbound (`docs/proposals/phrase_links.md`, «For Pax»).
 - B14: who is ʿAmr b. Shuʿayb's grandfather (64 links now, 250 more hadiths once chains no longer stop early); should «جده» stay open where «أبيه» is not before it; should the reader's
   30-character stop go (`docs/proposals/grandfather_links.md`, «For Pax»).
-- B16: should the chain reader take every name behind a link word, and should the seven books be scored again before their scores are quoted (`docs/proposals/short_chains.md`, «For Pax»).
+- B16, B19: should the chain reader take every name behind a link word, let a full stop end a name, and should the seven books be scored again before their scores are quoted (`docs/proposals/short_chains.md`, «For Pax»).
 - B11 and B18: should the binder get a list of by-names (ten repair 6,886 links; B18 has more, 802 links), and should the Taqrib entries of rows such as 3482 be relinked before the next
   fit (`docs/proposals/namesake_bindings.md`, «For Pax»).
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads

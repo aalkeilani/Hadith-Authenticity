@@ -81,9 +81,57 @@ one another as they stand, because the share of short chains differs.
 
 ## Also found: names left out in the middle
 
-9,691 chains (16%) skip a name between two stored ones, mostly because the reader does not see where it ends: «محمد بن جعفر، حدثنا شعبة. وحجاج، …» loses Shuʿba. Of the chains that are not short, 5,105 have such a gap. So at most about 23% of all
-chains have neither fault. In many of these the last stored «name» is a piece of the report, or two routes were joined into one. I looked at 25 but did not judge them one by one, so take the number as an
-estimate (queued as B19). In 341 chains two men were read as one name («نافع أنه سمع ابن عمر»).
+9,691 chains (16%) skip a name between two stored ones, mostly because the reader does not see where it ends: «محمد بن جعفر، حدثنا شعبة. وحجاج، …» loses Shuʿba. Of the chains that are not short, 5,105 have such a gap. That was an
+estimate; B19 below splits it and corrects the share of chains without a fault to 19%. In 341 chains two men were read as one name («نافع أنه سمع ابن عمر»).
+
+## B19: what the gaps are
+
+Task B19, 2026-12-29. Report only; no chain and no score changed. Every place between two stored names was judged by what the text says there, and so was the text before the first name.
+
+**Answer.** Only **11,242 of the 58,855 chains (19%) have no fault of reading**, and only 7,909 of the 47,476 scored hadiths (17%) rest on such chains alone. 46,795 chains (80%) are short or have one of the
+faults below. If the links that B10 to B18 mark as wrong are left out too, 3,100 chains (5%) remain.
+
+| Kind | What the text says | Chains | Scored hadiths that use one |
+|---|---|---|---|
+| **First man missing** | «حدثنا [محمد بن جعفر] وحجاج، قالا: حدثنا شعبة»: the chain starts one man or more too late | 7,132 | 5,234 |
+| **The report had begun** | the isnad ends, and the chain goes on into words of the report, a comment or the next isnad | 5,604 | 3,270 |
+| **Gap** | «يزيد، أخبرنا [سفيان]، يعني ابن حسين، عن الزهري»: one isnad, one man missing inside | 3,872 | 2,845 |
+| **Two routes in one** | «حسن، حدثنا [ابن لهيعة]، قال: وحدثنا يحيى بن غيلان»: Ḥasan did not hear from Yaḥyā | 1,410 | 967 |
+| **Any of the four** | | **15,472** | **10,804** |
+
+A chain can have more than one.
+
+**B16's 9,691 chains** split like this, each under its heaviest fault: the report had begun 4,779, gap 3,292, two routes 1,029, first man missing 29. **562 have no fault of this kind**: in 483 the man
+left out is the next stored name («محمد بن جعفر، حدثنا [شعبة]. وحجاج، حدثنا شعبة»), in 31 he is a second teacher beside the next one, and in 48 no man was left out.
+
+**Three things B16 did not see:**
+
+1. **The first man.** B16 looked only behind the first stored name. In 7,132 chains the man before it is missing, mostly the collector's own teacher.
+2. **Muslim is hit hardest.** 4,422 of his 5,111 chains (87%) lack the first man, and only 32 have no fault at all. The edition ends a name with a full stop («حدثنا أبو بكر بن أبي شيبة. حدثنا وكيع»), and the reader
+   accepts only a comma or nothing there. In Bukhari it is 66 chains.
+3. **2,725 more chains lose their last man.** B16 called them whole, or ending in no name, because the chain runs on after the report. With B16's 40,147 that makes 42,872 (73%).
+
+| Book | Chains | First man missing | Gap | Two routes | Report had begun | No fault | No fault, no link marked |
+|---|---|---|---|---|---|---|---|
+| Bukhari | 7,173 | 66 | 324 | 111 | 825 | 1,576 (22%) | 374 |
+| Muslim | 5,111 | 4,422 | 975 | 54 | 950 | 32 (1%) | 11 |
+| Abū Dāwūd | 5,257 | 409 | 278 | 288 | 554 | 807 (15%) | 218 |
+| Tirmidhī | 4,319 | 280 | 204 | 78 | 834 | 657 (15%) | 236 |
+| Nasāʾī | 6,284 | 87 | 365 | 205 | 412 | 1,846 (29%) | 415 |
+| Ibn Mājah | 4,343 | 519 | 380 | 220 | 259 | 460 (11%) | 168 |
+| Aḥmad | 26,368 | 1,349 | 1,346 | 454 | 1,770 | 5,864 (22%) | 1,678 |
+
+Not counted as faultless: 414 chains where the stored text itself stops after the last name («عن علقمة بن مرثد، عن سليمان بن بريدة», nothing more), and 5 that end at «ح».
+
+**How sure.** I read 25 random chains of each kind. The kind was right in 25 (same man), 24 (first man), 23 (report had begun), 23 (two routes) and 22 (gap). Of the 8 misses, 5 have a fault, but of another kind. The rules were changed after
+earlier samples; these samples were drawn after that, except the one for «first man» and «same man», whose rules changed only slightly later. All 58 places of the rare kind «beside» were read, and 19 set by hand (`HAND`). Of 30 chains without
+a fault 26 were right; the other 4 had a text that stops short, and are now counted apart. Longer routes are the weak spot: where three men stand side by side, the kind can be wrong.
+
+**For Pax.** This strengthens question 1 below: a reader that takes every name behind a link word would also find the first man and close the gaps. It needs two things more: a full stop must be able to end a name (Muslim), and the
+chain must end where the report begins. A new route («وحدثنا», «(ح) و») must start a new chain.
+
+**Not checked.** No score was recomputed. The missing men were not looked up. Where a second man stands beside the one left out («وحجاج»), his route is not in the chain either; that is not counted as a fault. Dārimī, Ibn Khuzayma, Ibn
+Ḥibbān and the Muwaṭṭaʾ use another reader. There was no second reader of the samples.
 
 ## For Pax
 
@@ -108,13 +156,17 @@ estimate (queued as B19). In 341 chains two men were read as one name («ناف�
 | `short_chains.json` | all counts per book, the comparisons, the 40 names left out most often |
 | `short_chains_units.jsonl` | one line per hadith: `{"book", "pos", "short": [[chain, cause, [names left out]], ...]}`, with `"heading"` as a fourth item in the 70 chains of Aḥmad whose last row the section heading chose (A14) |
 
+| `middle_names.json` | B19: all counts per book |
+| `middle_names_units.jsonl` | B19: one line per hadith with a fault: `{"book", "pos", "middle": [[chain, link before the place, kind, [names left out]], ...]}`; the link is -1 before the first name; the kinds are `start`, `run-on`, `gap`, `joined` |
+
 ## Reproduce
 
 ```
 python tools/audits/written_names.py --work DIR --workers 12
 python tools/audits/short_chains.py DIR/written_names.jsonl --write
 python tools/audits/short_chains.py DIR/written_names.jsonl --sample 40 --seed 17 [--whole]
+python tools/audits/middle_names.py DIR/written_names.jsonl [--write] [--sample gap --n 25 --seed 2027]
 ```
 
 The first step takes about 5 minutes, the others about 20 seconds each; both need numpy and scipy. The tool runs the engine's own reader beside its copy and stops if the names differ.
-Tests: `tests/test_short_chains.py`.
+Tests: `tests/test_short_chains.py`, `tests/test_middle_names.py`.

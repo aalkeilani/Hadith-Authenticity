@@ -56,18 +56,30 @@ def walk(seg, chain_re):
     return out, why
 
 
-def ends(text, chain_re):
-    """Every chain of a text: [(names, what ended it, the text after its end, [the text between its names])]."""
+def ends_by_segment(text, chain_re):
+    """For every route of a text its chain, or None: (names, what ended it, the text after its end, [the text between its names])."""
     out = []
     segs = re.split(HAWALA, text)
     for n, seg in enumerate(segs):
         got, why = walk(seg, chain_re)
         if got and n + 1 < len(segs) and not re.search("[ء-ي]", seg[got[-1][2]:]):
             why = JOINS                                          # its other names stand once, behind the last route
-        if len(got) >= 2:
-            between = [seg[a[2]:b[1]] for a, b in zip(got, got[1:])]
-            out.append(([g[0] for g in got], why, seg[got[-1][2]:got[-1][2] + TAIL], between))
+        between = [seg[a[2]:b[1]] for a, b in zip(got, got[1:])]
+        out.append(([g[0] for g in got], why, seg[got[-1][2]:got[-1][2] + TAIL], between) if len(got) >= 2 else None)
     return out
+
+
+def ends(text, chain_re):
+    """Every chain of a text."""
+    return [chain for chain in ends_by_segment(text, chain_re) if chain]
+
+
+def stored_texts(wn, book):
+    """The texts the engine read, in the order of the stored units; None for Ahmad's continuation rows."""
+    fus = wn.MUS.fus
+    if book == "ahmad":
+        return [None if u.get("continuation") else wn.MUS.normalize_unit(u["body"][:3000])[0] for u in wn.units_of("musnad_units.jsonl")]
+    return [body for _, body in fus.load_units(book) if fus.extract_all_chains(body)]
 
 
 def read_book(job):
@@ -75,12 +87,8 @@ def read_book(job):
     import written_names as wn
     wn.load_engine(folder)
     fus = wn.MUS.fus
-    if book == "ahmad":
-        texts = [None if u.get("continuation") else wn.MUS.normalize_unit(u["body"][:3000])[0] for u in wn.units_of("musnad_units.jsonl")]
-    else:
-        texts = [body for _, body in fus.load_units(book) if fus.extract_all_chains(body)]
     out = []
-    for text in texts:
+    for text in stored_texts(wn, book):
         found = [] if text is None else ends(fus.norm(text), fus.CHAIN_RE)
         if text is not None and not {tuple(f[0]) for f in found} <= set(map(tuple, fus.extract_all_chains(text))):
             raise ValueError(f"{book}: the reader gives other names than `walk`")
