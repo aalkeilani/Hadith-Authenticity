@@ -1,13 +1,13 @@
 # Decision 139: every man his own rating
 
-Status: **proposed** (review 155 open). Scores are evidence-weighted estimates, not rulings.
+Status: **adopted** (review 155: code and data pass; the errors it found in this record are mended below). Scores are evidence-weighted estimates, not rulings.
 
 ## What was wrong
 
 A narrator's rating (his Pass-1 posterior for memory and honesty) could be another man's, for two reasons.
 
-1. **A short key.** Pass 1 saved each rating under «entry number | first 20 letters of the header», and Pass 2, Layer 3, the binder and the benchmark scorers read it back the same way. 165 rows got a rating saved from another header; for 105 of them
-   the values differ from what they should have. Ibn ʿUlayya (423), one of the most used men of Bukhari and Ahmad, had memory −0.849, the rating of a row next to him; his own is +0.862.
+1. **A short key.** Pass 1 saved each rating under «entry number | first 20 letters of the header», and Pass 2, Layer 3, the binder and the benchmark scorers read it back the same way. 128 living rows got a rating saved from another header; for 68 of them
+   the values differ from what they should have (165 and 105 with the rows removed as duplicates). Ibn ʿUlayya (423), one of the most used men of Bukhari and Ahmad, had memory −0.849, the rating of a row next to him; his own was +0.862 on the old table and is +0.821 now.
 2. **Verdicts of other men.** 1,173 rows were recovered from the Taqrib because no Tahdhib entry was linked to them. They were given every verdict in seven critics' books on any man of the same own name and father's name. Some rows carried 38 critics, those of many men; Abu Bakr b. Abi Shayba (10338) carried «يضع الحديث», said of ʿAbd Allah b. Muhammad b. Abi Usama; ʿUbayd Allah b. ʿAbd Allah b. ʿUtba, one of the seven jurists of Medina, carried the verdicts of several strangers.
 
 ## What changed
@@ -34,8 +34,9 @@ No grade of the Taqrib and no golden label is read, and no constant is fitted. T
 | rows removed as duplicates earlier | 123 rows |
 
 Of the 664 rows with verdicts, 61 keep all, 67 some, 536 none; critic groups 2,964 → 250. I read the 195 entries an earlier run kept against the Taqrib's name and found no wrong one; the last run drops 12 of them, because the man's own Tahdhib entry fits as well, and adds one.
-Some true ones are lost: «nothing shared but the father» holds a few men whom the critic names no further. That is the price of precision here.
-I also read all links of C. One is wrong: 10504 ʿUbayd Allah b. Muhammad b. Hafs, whom the Taqrib calls «not Ibn ʿAʾisha», goes to Ibn ʿAʾisha (3631); no chain uses him.
+Some true ones are lost: «nothing shared but the father» holds a few men whom the critic names no further. That is the price of precision here: review 155 read 80 refused entries and estimates about 97 of the 4,521 to be true and lost for good (2%).
+I also read all links of C. Two are wrong, and no chain uses either: 10504 ʿUbayd Allah b. Muhammad b. Hafs, whom the Taqrib calls «not Ibn ʿAʾisha», goes to Ibn ʿAʾisha (3631); and, found by review 155, 10184 Sulayman b. Ayyub of Basra goes to Sulayman b. Ayyub al-Asadi of Damascus (2229),
+because grandfather and kunya agree and the nisbas are then not compared.
 The first full build was stopped: a check of the most used men without a link showed that the rule missed Ibn Abi Shayba, Harmala b. Yahya and 24 others, because a generation is skipped or because words of the page before stand in front of the entry.
 
 ## Was it right to take them away?
@@ -62,7 +63,7 @@ Measured on the chains of decision 138, each step with the ones before it; units
 | C, the same man in the Tahdhib | 1,424 | 20 |
 | D, no list is no evidence | 1,618 | 9 |
 
-B lowers the medians by 0.003 to 0.010, book by book. The likely reason, not measured apart, is that the scale of the critics shifts when the false verdicts leave the fit.
+B lowers the medians by 0.003 to 0.010, book by book. The reason (measured in review 155): without the false, mostly harsh verdicts the four cut points of the memory scale move down by 0.16 to 0.29, and the memory rating of rows whose verdicts did not change falls by 0.054 (median).
 
 ## The full build
 
@@ -87,12 +88,13 @@ B lowers the medians by 0.003 to 0.010, book by book. The likely reason, not mea
 - **Regression pairs:** Sufyan b. Husayn → al-Zuhri −0.622 → −0.653; five pairs with Qatada, largest move 0.04; no pair of Maʿmar with al-Zuhri among the 209.
 - **Held out:** Tirmidhi rho 0.285 → 0.291 fused, 0.286 → 0.292 single, AUC 0.709 → 0.717 (n 2,292). ʿIlal Mode A 39/73/52 → 39/75/52 at the frozen setting, best of the grid 42/75/52 → 43/77/52; Mode B 51 of 88; Daraqutni 79/78/79 of 92; binder golden 29 pass, 1 fail, 20 not located; ʿIlal binding the same bytes.
 - **Clusters:** 5,856 fused as before, median 0.390 → 0.387, mean gain +0.101 → +0.100, 4 → 5 negative gains.
-- **Intervals** (Item G; the sample is drawn by score, so other units are in it): median width 0.108 → 0.112. One has zero width, Ibn Hibban 2110, whose chain has no rated man; its score is the one of before. Scored units of that kind fall from 47 to 12.
+- **Intervals** (Item G; the sample is drawn by score, so other units are in it): median width 0.108 → 0.112. One has zero width, Ibn Hibban 2110, whose chain has no rated man; its score is the one of before. Scored units of that kind fall from 13 to 12.
 - **One man rated right in a wrong place:** Hammad b. Nujayh al-Razi (10076) gets the rating of his own entry, −1.11, and Ahmad 2086 falls by 0.16. The binding there is older than this round and not checked.
 
 ## Open
 
 - 664 recovered men have no rating now (3,619 uses). Of the most used I looked for eight in the table (ʿUbayd Allah b. ʿAbd Allah b. ʿUtba, Hajjaj b. Muhammad, Jaʿfar b. Sulayman and others): none has an entry of his own, so the extraction from the Tahdhib most likely lost them. To be checked in the source.
+- `synth_verdicts.py` still misses a few men whose heading has a colon before the kunya (Habban b. Hilal, 10017 and 1008, 73 uses); five recovered rows with verdicts of their own and a Tahdhib row count twice in the fit; three kept entries of the Mizan run into the entries after them (one unit).
 - **113 Tahdhib rows carry the Taqrib record of a namesake** (Fudayl b. ʿIyad, 9294, that of al-Khawlani). The rating does not read it, but the generation in it is used by the era gate, and the grade by the check above. Next round.
 - **Links of the critics' books to Tahdhib rows** were made by another matcher. Of the 338 links (of about 1,930 with a verdict) that share least with their man I read 44: 9 are wrong and 3 doubtful (9430 Muhammad b. Kathir al-ʿAbdi has an entry of al-Sulami). That is up to 5% of all links, if the well supported ones are right; those were not sampled. Next round.
 - «إسماعيل» at the head of a chain in Bukhari is bound to Ibn ʿUlayya, who died before Bukhari was born; it should be Ibn Abi Uways (132 chains open with him, not each of them read; older than this round). Ibn ʿUlayya's better rating now raises these chains for a wrong reason.

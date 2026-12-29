@@ -80,7 +80,7 @@ narrator widens the interval rather than zeroing the score.
     13,653 have a score (was 13,643), none is lost. See `collaboration/decisions/137-joined-routes.md`.
   - Binder e21 (decision 138) — **promoted to `data/canonical/` on `claude/138-binder-e21` (review 154)**. The reader of the Six Books and the Musnad knows more second routes and more ways of
     introducing a man. 49,842 of their hadiths have a score (was 49,552), 408 more units carry MARFU_MUSNAD, 26 units score below their best single chain (was 37). See `collaboration/decisions/138-binder-e21.md`.
-  - Every man his own rating (decision 139) — **promoted to `data/canonical/` on `claude/139-rating-by-uid` (review 155)**. 105 narrators carried another man's rating through a short key, and 599 rows
+  - Every man his own rating (decision 139) — **promoted to `data/canonical/` on `claude/139-rating-by-uid` (review 155)**. 68 narrators carried another man's rating through a short key, and 599 rows
     critics' verdicts that cannot be shown to be theirs, many said of namesakes. Chains and labels stay; 1,618 units rise by more than 0.05, 9 fall by as much, the median moves by −0.007; Tirmidhi blind ρ 0.291 (was 0.285). See `collaboration/decisions/139-rating-by-uid.md`.
 
 Frozen benchmarks: Spearman ρ 0.708 against held-out Taqrib grades
