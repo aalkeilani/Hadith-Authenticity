@@ -366,3 +366,16 @@ Nine files changed; the ones they replaced are in `data/artifacts/canonical_pre1
 - Clusters `stem19`: 6,848 (was 6,797); 5,856 fused; mean gain +0.101; 4 negative gains (was 5). Of the pairs of a Bukhari and a Muslim unit 9 are gained and none lost.
 - Item D v14: 63,495 rows, `gate_bad` 0. Item G v14: 7,557 rows, 0 inverted, 0 zero-width; median width 0.108, p90 0.171.
 - Known faults: about 690 units leave out a Companion after «قال: قال»; 127 Bukhari chains bind Ibn Abi Uways to Ibn ʿUlayya, and 165 narrators are looked up under a key they share with another (all older than this stack).
+
+## Canonical stack of decision 139: every man his own rating (review 155)
+
+Thirteen files changed name; the ones they replaced are in `data/artifacts/canonical_pre155/`. Chains, A2 labels and matn clusters are those of decision 138. Counts, checks and losses: decision 139.
+
+- Scored units: 63,495, the same. 1,618 rise by more than 0.05, 9 fall by as much; the median move is -0.007 and medians fall by at most 0.008.
+- Pass-1 `ent22`: Spearman 0.626, 0.688 with three verdicts or more (`ent21`: 0.602, 0.667); most of that is men without a verdict of their own leaving the sample. On equal men (`engine/frozen_eval_ent22.py`): frozen cohort 0.725 and 0.725 (n 1,423),
+  three verdicts or more 0.687 and 0.688 (n 1,880). The 0.728 given for `ent21` above looked men up by the short key.
+- Pass-2 `rank11`: 209 pairs; Sufyan b. Husayn to al-Zuhri -0.653 (was -0.622). Layer-3 `ent24`: 72,172 edges.
+- Tirmidhi blind: n 2,292, rho 0.291 fused, 0.292 single, AUC 0.717 (was 0.285, 0.286, 0.709).
+- 'Ilal Mode A 39/75/52 at the frozen setting (was 39/73/52), 43/77/52 at the best of its grid (was 42/75/52); Mode B 51/88; Daraqutni 79/78/79; binder golden and 'Ilal binding (bytes) unchanged.
+- Clusters `stem20`: 6,848; 5,856 fused; mean gain +0.100; 5 negative gains (was 4). Item D v15: 63,495 rows, `gate_bad` 0. Item G v15: 7,561 rows, 0 inverted, 1 zero-width (a chain without a rated man); median width 0.112, p90 0.176.
+- Known faults: 664 recovered men have no rating; 113 Tahdhib rows carry a namesake's Taqrib record; some critics' entries are linked to the wrong Tahdhib row; the faults named for decision 138 other than the short key.

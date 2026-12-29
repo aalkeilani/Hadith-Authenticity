@@ -80,11 +80,13 @@ narrator widens the interval rather than zeroing the score.
     13,653 have a score (was 13,643), none is lost. See `collaboration/decisions/137-joined-routes.md`.
   - Binder e21 (decision 138) — **promoted to `data/canonical/` on `claude/138-binder-e21` (review 154)**. The reader of the Six Books and the Musnad knows more second routes and more ways of
     introducing a man. 49,842 of their hadiths have a score (was 49,552), 408 more units carry MARFU_MUSNAD, 26 units score below their best single chain (was 37). See `collaboration/decisions/138-binder-e21.md`.
+  - Every man his own rating (decision 139) — **promoted to `data/canonical/` on `claude/139-rating-by-uid` (review 155)**. 68 narrators carried another man's rating through a short key, and 599 rows
+    critics' verdicts that cannot be shown to be theirs, many said of namesakes. Chains and labels stay; 1,618 units rise by more than 0.05, 9 fall by as much, the median moves by −0.007; Tirmidhi blind ρ 0.291 (was 0.285). See `collaboration/decisions/139-rating-by-uid.md`.
 
 Frozen benchmarks: Spearman ρ 0.708 against held-out Taqrib grades
 (never used as features); Daraqutni agreement 74/92 (hard no-regression
 gate); Mode A / Mode B transfer suites in `docs/BENCHMARKS.md`. On the
-canonical stack: Pass-1 ρ 0.728 (ent21), Daraqutni 79/92.
+canonical stack: Pass-1 ρ 0.725 (ent22, the 1,423 men of the frozen cohort with a row of their own), Daraqutni 79/92.
 
 ## Repository layout
 
@@ -94,8 +96,8 @@ canonical stack: Pass-1 ρ 0.728 (ent21), Daraqutni 79/92.
 | `docs/` | Design docs (DESIGN, PIPELINE, DATA, BENCHMARKS, GLOSSARY, ROADMAP, CLAUDE_ROLE, ONBOARDING, AUDIT_STEP0) + all round reports, specs and item notes from the working directory |
 | `docs/design-record/` | `GOAL.md` — the complete design record, rounds 1–116, plus the goal workspace files |
 | `library/` | The Phase-1 library: `pipeline.py`, the book catalog (`Hadith_Library_Catalog.csv`, `catalog_rows.jsonl`), collection state, and `data/` |
-| `engine/` | All engine code (450+ Python files): parsers, the chain binder (`fusion_v49e21.py` is the adopted binder; it built the canonical stack), graph rebuilds, scoring passes, evaluators. File names are preserved exactly as worked — scripts reference each other by these names |
-| `data/canonical/` | The frozen canonical stack (binder e21 on graph g6, decisions 130 to 138): `tahdhib_merged_v49ksc.jsonl`, `graph_v49g6.jsonl` (+ edges), `layer3_edges_ent23.jsonl`, `fit_pass1_ent21_posteriors.json`, the Pass-2 files, the fused score files (`six_books_fused_v71`, `musnad_ahmad_scored_v13`, `item6_books_fused_v12`), A2 labels, cluster files, the Item-D sidecar and Item-G intervals. `MANIFEST.md` gives hashes and staging names; the stacks it replaced are in `data/artifacts/canonical_pre154/`, `canonical_pre153/`, `canonical_pre151/`, `canonical_pre150/`, `canonical_pre146/`, `canonical_pre143/`, `canonical_pre141/`, `canonical_pre135/`, `canonical_pre132/` and `canonical_pre124/` |
+| `engine/` | All engine code (450+ Python files): parsers, the chain binder (`fusion_v49e22.py` is the adopted binder; it built the canonical stack), graph rebuilds, scoring passes, evaluators. File names are preserved exactly as worked — scripts reference each other by these names |
+| `data/canonical/` | The frozen canonical stack (binder e22 on graph g6, decisions 130 to 139): `tahdhib_merged_v49kt.jsonl`, `graph_v49g6.jsonl` (+ edges), `layer3_edges_ent24.jsonl`, `fit_pass1_ent22_posteriors.json`, the Pass-2 files, the fused score files (`six_books_fused_v72`, `musnad_ahmad_scored_v14`, `item6_books_fused_v13`), A2 labels, cluster files, the Item-D sidecar and Item-G intervals. `MANIFEST.md` gives hashes and staging names; the stacks it replaced are in `data/artifacts/canonical_pre155/`, `canonical_pre154/`, `canonical_pre153/`, `canonical_pre151/`, `canonical_pre150/`, `canonical_pre146/`, `canonical_pre143/`, `canonical_pre141/`, `canonical_pre135/`, `canonical_pre132/` and `canonical_pre124/` |
 | `data/texts/` | Raw book texts as parsed (Musnad Ahmad, Tayalisi, Humaydi, Tahdhib assembly…) |
 | `data/units/` | Parsed per-book unit files and cluster-unit files |
 | `data/artifacts/` | Every other working artifact: intermediate passes, shard outputs (`*_shards/`, `stage2_*`, `phrase_pass_*`, `relay/`), audits, diagnostics |
