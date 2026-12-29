@@ -1,4 +1,4 @@
-"""A10, A11, A12, B13, A13, B15: links that go to the wrong man (B10, B11, D6, B13, B14 and B15 audits, NOT canonical), for display.
+"""A10, A11, A12, B13, A13, B15, B18: links that go to the wrong man (B10, B11, D6, B13, B14, B15 and B18 audits, NOT canonical), for display.
 
 Reads docs/proposals/wrong_bindings_units.jsonl: for each hadith the links whose
 written name cannot be the name of the row they go to, and the row that is likely
@@ -23,7 +23,8 @@ a namesake). Their likely rows were chosen by hand, so `opens_with` must not jud
 
 Reads docs/proposals/phrase_links_units.jsonl (B15): links behind phrases such as «a man called Daysam» and behind pieces
 of sentences, read one by one. Their checks are «name», «namesake» and «nobody», shown like the links of B10, B11 and B13;
-their likely rows were chosen by hand too. The stored
+their likely rows were chosen by hand too. docs/proposals/by_name_links_units.jsonl (B18) is the same for by-names such as
+«al-Shaybani» that B11 does not know. The stored
 chains and scores stay as they are; the Explorer only marks these links. A link that
 is not listed can be wrong too. A line that does not fit the stored chains is left
 out and counted. Stdlib only.
@@ -37,7 +38,7 @@ from itertools import groupby
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs" / "proposals"
-FILES = tuple(DOCS / f"{name}_units.jsonl" for name in ("wrong_bindings", "namesake_bindings", "kin_words", "no_name", "grandfather_links", "phrase_links"))
+FILES = tuple(DOCS / f"{name}_units.jsonl" for name in ("wrong_bindings", "namesake_bindings", "kin_words", "no_name", "grandfather_links", "phrase_links", "by_name_links"))
 KINDS = ("name", "namesake", "probable", "kin", "nobody", "grandfather")      # the browser build stores the place in this list
 
 

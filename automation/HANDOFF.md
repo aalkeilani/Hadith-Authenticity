@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A20, B1–B6, C1, C2. R1–R17, C3, C4, B7–B17, D1–D6 done. Next: B18, B19, B20, B21, B22, then D7.
+- Done: Track K (K1a–K10), A0–A20, B1–B6, C1, C2. R1–R17, C3, C4, B7–B18, D1–D6 done. Next: B19, B20, B21, B22, B23, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (252 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `python3 -m unittest discover -s tests` (261 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -49,9 +49,9 @@ source of truth. This file holds what they do not say.
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, B12, B13, B15 and B17 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, B12, B13, B15, B17 and B18 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13, B15 and B17; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `style.css` (R16, A10, A14, A15, A16, A17, A20), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13, B15, B17 and B18; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `style.css` (R16, A10, A14, A15, A16, A17, A20), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Arabic page: `ltrNumbers` in both `app.js` files keeps every signed number, percentage, range or fraction left to right (A17). It works on one text node, so a value split over two
@@ -100,6 +100,9 @@ source of truth. This file holds what they do not say.
   lists are closed on purpose: «حكم», «سواء», «عسل» and «مسكين» look like words but are narrators there. `COULD_BE` holds five links that may be right.
 - Phrases that hold a name, and pieces of sentences, were read one by one (B15): the verdicts are in `docs/proposals/phrase_links.tsv`, and `tools/audits/phrase_links.py` stops if the data hold a
   link that is not there. After any change to the earlier audits' files, run it again.
+- By-names with «ال» were judged by pair of name and row (B18): `docs/proposals/by_name_links.tsv`, read by `tools/audits/by_name_links.py`, which stops when a pair or a number of links differs. Run it again,
+  after `phrase_links.py`, when an earlier audit's file changes. The graph is no proof against such a verdict: it knows the wrong namesake beside the neighbour in 387 of the 866, because it was built from the same names.
+  «الأنصاري» is Isḥāq b. Mūsā (390) as Tirmidhī's teacher and Muḥammad b. ʿAbd Allāh (5006) elsewhere. «العمري» stays open on purpose.
 - Rows 8140–8330 and 11008–11046 are often entries for an unnamed person, several in one heading («نافع عن امرأة ابن عمر هي صفية»). A link there can be right although the heading opens with another
   man (B15, B17). `docs/proposals/unnamed_entries.tsv` holds the 43 links read; `his_entry` in `tools/audits/unnamed_entries.py` gives the 21 that B10, B11 and B15 leave alone. Run that tool again after any
   change to the binder or the name reader. The opposite mistake, an ordinary name bound to such a row, is not marked yet (B22). Run `namesake_bindings.py --write` always with `--gold dev dev2 --d5`, or its counts are lost.
@@ -203,7 +206,7 @@ source of truth. This file holds what they do not say.
 - B14: who is ʿAmr b. Shuʿayb's grandfather (64 links now, 250 more hadiths once chains no longer stop early); should «جده» stay open where «أبيه» is not before it; should the reader's
   30-character stop go (`docs/proposals/grandfather_links.md`, «For Pax»).
 - B16: should the chain reader take every name behind a link word, and should the seven books be scored again before their scores are quoted (`docs/proposals/short_chains.md`, «For Pax»).
-- B11: should the binder get a list of ten by-names (6,886 links), and should the Taqrib entries of rows such as 3482 be relinked before the next
+- B11 and B18: should the binder get a list of by-names (ten repair 6,886 links; B18 has more, 802 links), and should the Taqrib entries of rows such as 3482 be relinked before the next
   fit (`docs/proposals/namesake_bindings.md`, «For Pax»).
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
   inside the hosted Explorer, the Arabic interface wording.

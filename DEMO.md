@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B17 false «wrong person» marks taken back (2026-12-28), `automation/demos/2026-12-28-2336-B17.md`. Each automated run adds a note under
+**Latest demo:** B18 866 more links to another man of the same by-name (2026-12-29), `automation/demos/2026-12-29-0239-B18.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,8 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B18 (2026-12-29):** 866 more links are marked where a by-name such as «al-Shaybānī» or «al-Maqburī» goes to the wrong man, on 816 pages; 802 name the man likely meant.
+  Try `#/hadith/bukhari/@491`. Scores are unchanged. The hosted copy does not have this yet.
 - **B17 (2026-12-28):** 21 «wrong person» marks were false and are gone, 12 of them on Ṣafiyya bt. Abī ʿUbayd after Nāfiʿ: the engine's row is an entry for her, though it opens with
   someone else. Try `#/hadith/muwatta/@384`. Scores are unchanged. The hosted copy does not have this yet.
 - **A20 (2026-12-28):** the narrator page, the «Links» table and the network graph say in words what they gave as codes: «strong praise» for `POS_STRONG`, «in both entries» for `reciprocal`. The code is in the tooltip. Both languages; the Arabic wording has not been checked by a reader yet.

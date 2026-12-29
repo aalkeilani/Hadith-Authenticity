@@ -87,9 +87,46 @@ So about one in fifteen «neighbour» links may be a false alarm. There was no s
   named in the two entries differ widely, or the death year does. I did not use those generations. This also weakens D5's check `too_late`.
 - «ابن شهاب» is linked rightly in 2,445 of 2,480 places. The same man written «الزهري» is not. So al-Zuhrī's transmissions are split over several rows.
 
+## By-names this audit did not know (B18, 2026-12-29)
+
+B11 knows ten by-names by hand and asks them only after a chain's first link. B15 saw that other by-names with «ال» go to rows that look wrong. B18 lists every link
+behind such a name that no audit had marked, and judges it by the men beside it.
+
+1. **866 more links are wrong**, on 816 hadiths. The Explorer now marks them. 5,286 links were listed; 4,364 are right and 56 stay open.
+2. **689 stored scores use one.** Counting B10 to B15 as well, 40,178 of 60,842 scored hadiths (66%) rest on at least one marked link, 306 more than before.
+3. **For 802 of the 866 I name the row that is likely meant.** For most of the others the man has no entry that I could settle on: 36 of them are Ibn Ḥibbān's own teachers.
+
+| Written | Wrong links | Goes to, for example | Meant |
+|---|---|---|---|
+| المسعودي | 139 of 158 | ʿAbd al-Malik b. Maʿn (9133) | ʿAbd al-Raḥmān b. ʿAbd Allāh, 9758 |
+| المقبري | 94 of 94 | Saʿd b. Saʿīd (8818), ʿAbbād b. Abī Saʿīd (2701) | Saʿīd b. Abī Saʿīd, 2072 |
+| الشيباني | 67 of 67 | al-ʿAwwām b. Ḥawshab (4321), al-Ḍaḥḥāk b. Makhlad (9046) | Abū Isḥāq Sulaymān, 2250 |
+| النفيلي | 60 of 61 | Saʿīd b. Ḥafṣ (8833), ʿAlī b. ʿUthmān (3968) | ʿAbd Allāh b. Muḥammad, 3081 |
+| التيمي | 59 of 59 | his son Muʿtamir (5591), Abū Ḥanīfa (9580) | Sulaymān b. Ṭarkhān, 8922 |
+| الأنصاري | 41 of 47 | Muḥammad b. ʿAbd Allāh (5006), Ibn Sīrīn (9380) | in Tirmidhī, before Maʿn: Isḥāq b. Mūsā, 390 |
+| الأجلح | 35 of 44 | his son ʿAbd Allāh (9084) | al-Ajlaḥ b. ʿAbd Allāh, 301 |
+| الأعمش, الزهري, الأوزاعي, first link | 75 | namesakes | 2282, 9437, 9760 |
+
+**Why B11 left them out.** Its list of by-names is short, and it skips the first link, because a collector's own teacher may bear the name. Its «neighbour» check needs the
+biographies to know another man of that name in this place *and not the bound one*; for 387 of the 866 they do know the bound man beside a neighbour (a son, a brother, a man of the
+same city).
+
+**How it was done.** Every pair of name and row was judged from the names before and after it in all its chains, and from the text of the hadith for about 100 links. The verdicts are
+in `by_name_links.tsv`, one line per pair, with a line of its own for a link that differs. For the 16 most frequent pairs that look right (such as «الأعمش» → 2282, 2,345 links) I
+looked only at the most frequent neighbours. Afterwards I read 40 random wrong ones once more: none was a false alarm. That is the same reader twice, not a second reader.
+
+**Left open.** «العمري» (30): ʿUbayd Allāh b. ʿUmar or his brother ʿAbd Allāh. «الأغر» after ʿAṭāʾ b. al-Sāʾib and others (14): Salmān, or Abū Muslim of Kufa. «النجراني» (4).
+
+**Not checked.** The hand-read Bukhari drafts (development half) hold only 4 of these names, all bound rightly, so they say nothing about the wrong ones. Given names with «ال» were not
+part of this: «إبراهيم عن الأسود» goes to al-Aswad b. ʿĀmir, who died in 208, about 360 times, and «الحكم» after Shuʿba to ʿAbd al-Wahhāb al-Thaqafī about 210 times (queued as B23).
+The numbers above this section are B11's own and do not include these 866.
+
+Files: `by_name_links.tsv`, `by_name_links.json`, `by_name_links_units.jsonl`. To repeat it (half a minute): `python tools/audits/by_name_links.py DIR/written_names.jsonl --write`.
+Test: `tests/test_by_name_links.py`.
+
 ## For Pax
 
-1. **Should the binder get a list of by-names?** Ten names repair 6,886 links, and it is the safest of the four checks.
+1. **Should the binder get a list of by-names?** Ten names repair 6,886 links, and it is the safest of the four checks. The table in B18 gives more names; «الأنصاري» and «الماجشون» need the neighbour too.
 2. **Rows 3482 and the like:** relink their Taqrib entries before the next fit?
 
 ## Not checked

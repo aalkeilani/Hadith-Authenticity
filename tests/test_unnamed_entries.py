@@ -47,7 +47,7 @@ class TestDelivered(unittest.TestCase):
         self.assertTrue(all(r["row"] in T.ROWS and r["why"] for r in self.table.values()))
 
     def test_the_marks_follow_the_verdicts(self):
-        own, files = T.his_entry(), ("namesake_bindings", "kin_words", "no_name", "grandfather_links", "phrase_links")
+        own, files = T.his_entry(), ("namesake_bindings", "kin_words", "no_name", "grandfather_links", "phrase_links", "by_name_links")
         self.assertEqual(own & set().union(*map(marked, ("wrong_bindings", *files))), set())     # no other audit marks them now
         self.assertEqual(set(self.table) - own - marked("wrong_bindings"), set())
         report = json.loads((T.DOCS / "wrong_bindings.json").read_text(encoding="utf-8"))

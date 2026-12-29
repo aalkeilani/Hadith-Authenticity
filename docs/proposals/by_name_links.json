@@ -1,0 +1,347 @@
+{
+ "read": 5286,
+ "total": {
+  "links": 866,
+  "hadiths": 816,
+  "scored": 689
+ },
+ "verdicts": {
+  "namesake": 863,
+  "nobody": 3,
+  "open": 56,
+  "right": 4364
+ },
+ "first links": 256,
+ "likely row": 802,
+ "scored with any marked link": {
+  "before": 39872,
+  "now": 40178
+ },
+ "books": {
+  "bukhari": {
+   "links": 63,
+   "hadiths": 60,
+   "scored": 46
+  },
+  "muslim": {
+   "links": 87,
+   "hadiths": 78,
+   "scored": 62
+  },
+  "abudawud": {
+   "links": 91,
+   "hadiths": 88,
+   "scored": 66
+  },
+  "tirmidhi": {
+   "links": 58,
+   "hadiths": 58,
+   "scored": 53
+  },
+  "nasai": {
+   "links": 48,
+   "hadiths": 38,
+   "scored": 34
+  },
+  "ibnmajah": {
+   "links": 36,
+   "hadiths": 33,
+   "scored": 32
+  },
+  "muwatta": {
+   "links": 2,
+   "hadiths": 2,
+   "scored": 2
+  },
+  "darimi": {
+   "links": 27,
+   "hadiths": 26,
+   "scored": 20
+  },
+  "ibn_khuzayma": {
+   "links": 44,
+   "hadiths": 38,
+   "scored": 31
+  },
+  "ibn_hibban": {
+   "links": 127,
+   "hadiths": 121,
+   "scored": 112
+  },
+  "ahmad": {
+   "links": 283,
+   "hadiths": 274,
+   "scored": 231
+  }
+ },
+ "names": {
+  "المسعودي": {
+   "namesake": 139,
+   "right": 19
+  },
+  "المقبري": {
+   "namesake": 94
+  },
+  "الشيباني": {
+   "namesake": 67
+  },
+  "النفيلي": {
+   "namesake": 60,
+   "open": 1
+  },
+  "التيمي": {
+   "namesake": 59
+  },
+  "الانصاري": {
+   "right": 6,
+   "namesake": 41
+  },
+  "اجلح": {
+   "namesake": 35,
+   "right": 9
+  },
+  "الاعمش": {
+   "right": 2345,
+   "namesake": 29
+  },
+  "الزهري": {
+   "namesake": 27,
+   "right": 2
+  },
+  "الجريري": {
+   "right": 219,
+   "namesake": 22
+  },
+  "المقريء": {
+   "namesake": 22
+  },
+  "الاوزاعي": {
+   "namesake": 19
+  },
+  "الخزاعي": {
+   "namesake": 15
+  },
+  "الفريابي": {
+   "namesake": 14
+  },
+  "القواريري": {
+   "namesake": 13
+  },
+  "الاشجعي": {
+   "namesake": 12
+  },
+  "الزبيدي": {
+   "right": 82,
+   "namesake": 12
+  },
+  "القطان": {
+   "namesake": 12
+  },
+  "مكي بن ابراهيم": {
+   "right": 32,
+   "namesake": 12
+  },
+  "الاعرج": {
+   "right": 819,
+   "namesake": 10
+  },
+  "الصوفي": {
+   "namesake": 10
+  },
+  "الافريقي": {
+   "namesake": 8
+  },
+  "التميمي": {
+   "namesake": 8
+  },
+  "المخزومي": {
+   "namesake": 8
+  },
+  "الاغر": {
+   "open": 14,
+   "namesake": 7,
+   "right": 2
+  },
+  "الشافعي": {
+   "namesake": 7
+  },
+  "المقرئ": {
+   "namesake": 7
+  },
+  "السختياني": {
+   "namesake": 6
+  },
+  "الهجري": {
+   "namesake": 6
+  },
+  "السامي": {
+   "namesake": 5
+  },
+  "الرقاشي": {
+   "namesake": 4
+  },
+  "الماجشون": {
+   "right": 1,
+   "namesake": 4
+  },
+  "حضرمي": {
+   "namesake": 4
+  },
+  "الاويسي": {
+   "namesake": 3
+  },
+  "الثقفي": {
+   "right": 8,
+   "namesake": 3
+  },
+  "الطفاوي": {
+   "namesake": 3,
+   "right": 8
+  },
+  "الماجشون بن ابي سلمه": {
+   "namesake": 3
+  },
+  "المحاربي": {
+   "right": 32,
+   "namesake": 3
+  },
+  "مكي": {
+   "namesake": 3,
+   "right": 10
+  },
+  "الاشعري ابو موسي": {
+   "namesake": 2
+  },
+  "الاعمش والحسن بن عمرو": {
+   "namesake": 2
+  },
+  "البهزي": {
+   "namesake": 2
+  },
+  "الزهري بن شهاب": {
+   "namesake": 2
+  },
+  "الصغاني": {
+   "namesake": 2
+  },
+  "المقدمي": {
+   "open": 1,
+   "right": 6,
+   "namesake": 2
+  },
+  "اليشكري": {
+   "namesake": 2
+  },
+  "سعدي": {
+   "namesake": 2
+  },
+  "الاسلمي": {
+   "namesake": 1
+  },
+  "الاشعري": {
+   "namesake": 1,
+   "right": 1
+  },
+  "الاعشي": {
+   "namesake": 1
+  },
+  "الاغر ابي عبد الله": {
+   "namesake": 1
+  },
+  "البياضي": {
+   "namesake": 1
+  },
+  "التميمي الذي ي": {
+   "namesake": 1
+  },
+  "الثوري": {
+   "right": 104,
+   "namesake": 1
+  },
+  "الجندي": {
+   "namesake": 1
+  },
+  "الجوهري": {
+   "namesake": 1
+  },
+  "الحنظلي": {
+   "namesake": 1
+  },
+  "الخزاعي -يعني ابا سلمه": {
+   "namesake": 1
+  },
+  "الخزاعي ابو سلمه": {
+   "namesake": 1
+  },
+  "الزرقي": {
+   "namesake": 1,
+   "right": 1
+  },
+  "الزهري وساله اسماعيل بن اميه": {
+   "namesake": 1
+  },
+  "السدوسي": {
+   "namesake": 1
+  },
+  "السلولي": {
+   "namesake": 1
+  },
+  "الشعبي": {
+   "right": 119,
+   "namesake": 1
+  },
+  "الصنعاني": {
+   "right": 16,
+   "namesake": 1
+  },
+  "الطيالسي": {
+   "namesake": 1
+  },
+  "العدوي": {
+   "namesake": 1
+  },
+  "الغفاري": {
+   "namesake": 1
+  },
+  "القشيري": {
+   "namesake": 1
+  },
+  "القصاص": {
+   "nobody": 1
+  },
+  "القطعي محمد بن يحيي": {
+   "namesake": 1
+  },
+  "الليثي": {
+   "namesake": 1
+  },
+  "الماجشون عبد العزيز بن عبد الله بن ابي سلمه": {
+   "namesake": 1
+  },
+  "المدني": {
+   "namesake": 1
+  },
+  "المديني الغفاري": {
+   "namesake": 1
+  },
+  "المرادي": {
+   "namesake": 1
+  },
+  "المهري": {
+   "namesake": 1
+  },
+  "النعيم﴾ [التكاثر": {
+   "nobody": 1
+  },
+  "الهاشمي": {
+   "namesake": 1,
+   "open": 1
+  },
+  "الي": {
+   "nobody": 1
+  },
+  "عبدي": {
+   "namesake": 1
+  }
+ }
+}

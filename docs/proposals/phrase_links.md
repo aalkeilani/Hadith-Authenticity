@@ -77,7 +77,7 @@ B13 had marked three such links. They are no longer marked (744 links on 706 pag
 
 - How much the scores would change.
 - Pieces of sentences whose first word is also somebody's name. The second group is found by its first word, so these are missed. How many there are is not known.
-- By-names with «ال» («الشيباني», «المقبري», «الأوزاعي») are left out here. In passing I saw that some go to rows that look wrong (the 19 unmarked links of «الأوزاعي» all go to Nahīk b. Yarīm; B11 marks 873 others). Queued as B18.
+- By-names with «ال» («الشيباني», «المقبري», «الأوزاعي») are left out here. In passing I saw that some go to rows that look wrong (the 19 unmarked links of «الأوزاعي» all go to Nahīk b. Yarīm; B11 marks 873 others). Read in B18 (`namesake_bindings.md`).
 
 ## Files
 
