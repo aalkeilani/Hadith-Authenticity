@@ -209,6 +209,12 @@ async function middleOf(book, pos) {
   return all.get(pos) || [];
 }
 // end A21 data
+// A23: the critics' words that were misread, one file for all narrators (misread_panel.py `pack`)
+async function misreadOf(uid) {
+  if (D.misread === undefined) { try { D.misread = await getJSON("misread.json"); } catch (e) { D.misread = null; } }
+  return D.misread && (D.misread[uid] || []).map(([verdict, word, kind, source, meant, effect]) => ({ verdict, word, kind, source, meant, effect }));
+}
+// end A23 data
 async function clusterOf(book, pos) {
   if (D.cl === undefined) { try { D.cl = await getJSON("clusters.json"); } catch (e) { D.cl = null; } }
   if (!D.cl) return null;
@@ -505,7 +511,7 @@ function cardMarkdown(c) {
       const wl = wrongAt((c.wrong_links || {}).links, i, j);
       if (wl) L.push(`   - **${wl.kind === "probable" ? "Probably wrong person" : "Wrong person"}:** the text says «${wl.written}»${WRONG_WHY[wl.kind]}${wl.likely_uid != null ? ` Likely: ${wl.likely_name} (uid ${wl.likely_uid}; a proposal).` : ""}`);
       if (companionInfo(n.companion_status)[2]) L.push(`   - ${companionInfo(n.companion_status)[2]}`);
-      (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}`));
+      (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}${(v.misread || []).map((m) => ` **«${m.word}» misread.** ${misreadText(m)}`).join("")}`));
       if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
     });
     const sh = shortAt((c.short_chains || {}).chains, i);
@@ -548,12 +554,14 @@ const CARD_NOTE = "Research instrument, not a ruling. The score is the engine's 
 const WRONG_STATUS = "B10, B11, D6, B13, B14 and B15 checks, not canonical. kind «name»: the written name cannot be the name of the row it is linked to. «namesake»: it could, but another person is meant. «probable»: the same, less certain. «kin»: a word such as «his uncle», looked up as a name. «nobody»: the same for words that name nobody, such as «a man», «that» or a piece of a sentence. «grandfather»: the text says «his grandfather» or «his grandmother», and the row is someone else. chain and link count from 0. Links that are not listed can be wrong too; likely_uid is a proposal.";
 const SHORT_STATUS = "B16 audit, not canonical. The stored chain stops there; names: the names the text goes on with, found by a program, spelling simplified. from_heading: the last person of the stored chain comes from the section heading of the Musnad, not from the name read there, so one of the names may be in the chain after all. chain counts from 0. Where chain_faults has a «run-on» for the chain, the names stand after the end of the isnad. A chain that is not listed can be too short as well.";
 const MIDDLE_STATUS = "B19 audit, not canonical. Places where the stored chain does not follow the text; names: the names left out there, found by a program, spelling simplified, not looked up. link: the narrator before the place, -1 before the first; chain and link count from 0. kind «start»: the first names are missing. «gap»: a name is left out. «joined»: a new route begins there. «run-on»: the isnad is over there at the latest, and the narrators after it are no part of it. About one mark in twelve can be wrong, and a chain that is not listed can have a fault as well.";
+const MISREAD_STATUS = "B21 and A23 audits, not canonical. misread: a word of this verdict that the source does not say of this narrator; source: the sentence. kind «denied»: the sentence denies the word. «inside»: the word is part of a longer phrase. «doubted»: the critic doubts it. «others»: it is not said of him. «asked»: it stands in a question that was answered otherwise. «named»: it is said of meant. «man»: the sentence stands in the biography of meant, which the engine joined to this row. The stored values were not changed. A verdict without such a mark can be wrong too.";
 async function cardNarrator(uid) {
   if (uid == null) return null;
   const n = narrator(uid); if (!n) return null;
-  const vs = await verdicts(uid);
+  const vs = await verdicts(uid), marks = await misreadOf(uid);
+  const misread = (i) => { const ms = misreadAt(marks, i).map(({ word, kind, source, meant }) => ({ word, kind, source, meant })); return ms.length ? { misread: ms } : {}; };
   return { uid, name: n.name, death_ah: n.death, companion: isCompanion(n.companion_status), companion_status: n.companion_status, companion_engine_mark: !!n.is_sahabi, synthesis_row: uid > 9830, memory: [n.mem_mean, n.mem_sd], honesty: [n.hon_mean, n.hon_sd],
-    critic_observations: n.n_obs || 0, verdicts: vs.map((g) => ({ critic: g[0], words: g[1], reading: g[2], scope: g[3] })) };
+    critic_observations: n.n_obs || 0, verdicts: vs.map((g, i) => ({ critic: g[0], words: g[1], reading: g[2], scope: g[3], ...misread(i) })) };
 }
 async function buildCard(book, pos) {
   const u = unit(book, pos); const [section, body, note] = (await texts(book))[pos] || ["", ""];
@@ -574,6 +582,7 @@ async function buildCard(book, pos) {
   if (sh && sh.length) card.short_chains = { status: SHORT_STATUS, chains: sh };
   const ms = await middleOf(book, pos);
   if (ms && ms.length) card.chain_faults = { status: MIDDLE_STATUS, faults: ms };
+  if (card.chains.flat().some((n) => n && n.verdicts.some((v) => v.misread))) card.misread_status = MISREAD_STATUS;
   const cl = await clusterOf(book, pos);
   if (cl && !cl.ambiguous) card.corroboration = { cluster: cl.cluster, cluster_score: cl.fused, best_single_book: cl.best_single, members: cl.members.map((m) => ({ book: m.book, printed_number: m.num, score: m.fused, status: m.status })) };
   const pc = await proposedOf(book, pos);
@@ -696,6 +705,38 @@ function corroHtml(c, p, link) {
     <div><h4>Rebuilt group (proposal)</h4>${p ? proposedHtml(p, link) : none("The rebuilt list has no group for this hadith.")}</div></div>`;
 }
 // end R10
+// A23: critics' words that the source does not say of this narrator (B21 audit, not canonical). Same code in both builds.
+// kind -> what stands before the sentence of the source; effect: 2 the stored values use the word, 1 they would be the same without it, 0 not used
+const MISREAD = {
+  denied: "The source denies this word:",
+  inside: "This word is only a part of what the source says:",
+  doubted: "The source doubts this word:",
+  others: "The source does not say this word of him:",
+  asked: "The source only asks about this word, and the answer is otherwise:",
+  named: "The source says this of another man:",
+  man: "This sentence stands in the biography of another man:",
+};
+const misreadAt = (ms, i) => (ms || []).filter((m) => m.verdict === i);
+const misreadText = (m) => `${MISREAD[m.kind]} «${m.source}»${m.meant ? ` (${m.meant})` : ""}`;
+function misreadWords(words, ms) {
+  return words.map((w) => (ms.some((m) => m.word === w) ? `<del>${esc(w)}</del>` : esc(w))).join("، ");
+}
+function misreadRow(ms) {
+  if (!ms.length) return "";
+  return `<tr class="misread"><td colspan="4">${ms.map((m) => `<div><b class="ar" dir="rtl">${esc(m.word)}</b> · <span>${MISREAD[m.kind]}</span> <b class="ar" dir="rtl">«${esc(m.source)}»</b>${m.meant ? ` <span>That man is:</span> <span class="ar" dir="rtl">${esc(m.meant)}</span>` : ""}</div>`).join("")}</td></tr>`;
+}
+function misreadLine(ms, total) {
+  if (!ms || !ms.length) return "";
+  const n = new Set(ms.map((m) => m.verdict)).size, effect = Math.max(...ms.map((m) => m.effect));
+  const says = ["The model did not use these verdicts, so his stored memory and honesty do not depend on them.",
+    "His stored memory and honesty would be the same without these words.",
+    "His stored memory and honesty, and the scores made from them, still use the wrong words."][effect];
+  return `<p><span class="badge bad">misread</span> <b>${n} of ${total} verdicts here hold a word that the source does not say of him.</b>
+    <span>The word is struck out, and the sentence of the source stands below it.</span> <span>${says}</span>
+    ${ms.some((m) => m.kind === "man") ? "<span>The engine joined another man's biography to this row, so other verdicts here can be about that man too.</span>" : ""}
+    <span class="muted">Verdicts without a mark can be wrong too: only one kind of mistake was searched for.</span></p>`;
+}
+// end A23
 // A20: plain words for the engine's codes; the code itself stands in the tooltip. Same code in both builds.
 // Meanings: docs/claude_round9_spec.md and SEMANTIC_DEFAULT / SEMANTIC_OVERRIDE in engine/extract13.py (readings), clause_records there (scope),
 // engine/graph_rebuild_g8.py (graph edges). POS_MID and NEG_SEVERE, on three phrases, are recorded nowhere, so they stay codes.
@@ -955,7 +996,7 @@ async function viewNarrator(uid) {
   const inv = inverted();
   const units = (inv.get(uid) || []).map(([b, p]) => ({ b, p, r: D.units[b][p] }));
   units.sort((x, y) => (y.r[3] === uid) - (x.r[3] === uid) || (x.r[1] ?? 2) - (y.r[1] ?? 2));
-  const vs = await verdicts(uid), wrong = await wrongTo(uid);
+  const vs = await verdicts(uid), wrong = await wrongTo(uid), misread = await misreadOf(uid);
   const people = (xs) => xs && xs.length ? xs.slice(0, 200).map(([u]) => `<a class="ar" href="#narrator-${u}">${esc(narrator(u).name)}</a>`).join(" · ") : '<span class="muted">none in graph</span>';
   const T = D.teachers.get(uid) || [], S = D.students.get(uid) || [];
   $app.innerHTML = `<h2 class="ar" dir="rtl">${esc(n.name)}</h2>
@@ -969,7 +1010,7 @@ async function viewNarrator(uid) {
       <div class="card"><div class="muted">Ibn Ḥajar's Taqrīb grade <span class="badge" title="Held-out benchmark: never used to fit the model">held out</span></div><div class="ar" dir="rtl">${esc(n.taqrib_grade ?? "—")}</div></div>
     </div>
     <h3>What the critics said (the verdicts the model was fitted on)</h3>
-    ${vs.length ? `<div class="scroll"><table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${vs.map((g) => `<tr><td dir="rtl" class="ar">${esc(g[0])}</td><td dir="rtl" class="ar">${esc(g[1].join("، "))}</td><td>${codeTags(READING, g[2])}</td><td>${scopeHtml(g[3], g[4])}</td></tr>`).join("")}</table></div>`
+    ${misreadLine(misread, vs.length)}${vs.length ? `<div class="scroll"><table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${vs.map((g, i) => `<tr><td dir="rtl" class="ar">${esc(g[0])}</td><td dir="rtl" class="ar">${misreadWords(g[1], misreadAt(misread, i))}</td><td>${codeTags(READING, g[2])}</td><td>${scopeHtml(g[3], g[4])}</td></tr>${misreadRow(misreadAt(misread, i))}`).join("")}</table></div>`
       : '<p class="muted">No extracted verdicts. This narrator\'s score rests on priors, which is why the uncertainty is wide.</p>'}
     <h3>Network</h3>${egoSvg({ name: n.name, mem: n.mem_mean, comp: n.companion_status },
       T.map(([u, p]) => { const x = narrator(u); return { uid: u, comp: x.companion_status, name: x.name, mem: x.mem_mean, prov: p, n: x.n_units }; }),
@@ -1306,6 +1347,17 @@ const AR_UI = {
   "not among the foremost": "ليس من المقدَّمين", "The words say that he is not one of a teacher's foremost pupils.": "تقول الألفاظ إنه ليس من كبار أصحاب شيخ من الشيوخ.",
   "differed from others": "خالف غيره", "The words say that he contradicted what others transmit.": "تقول الألفاظ إنه خالف الناس في روايته.",
   "no reading given": "بلا قراءة", "The table of readings has no entry for this phrase. This page does not show whether the model used it in another way.": "ليس لهذه العبارة مدخل في جدول القراءات. ولا تبيّن هذه الصفحة هل استعملها النموذج بطريقة أخرى.",
+  "misread": "قراءة خاطئة", "That man is:": "وهو:",
+  "The source denies this word:": "المصدر ينفي هذا اللفظ:", "This word is only a part of what the source says:": "هذا اللفظ جزء فقط مما في المصدر:",
+  "The source doubts this word:": "المصدر يشك في هذا اللفظ:", "The source does not say this word of him:": "المصدر لا يقول هذا اللفظ فيه:",
+  "The source only asks about this word, and the answer is otherwise:": "ورد هذا اللفظ في المصدر سؤالًا، والجواب بخلافه:",
+  "The source says this of another man:": "المصدر يقول هذا في رجل آخر:", "This sentence stands in the biography of another man:": "هذه العبارة في ترجمة رجل آخر:",
+  "The word is struck out, and the sentence of the source stands below it.": "اللفظ مشطوب، وتحته عبارة المصدر.",
+  "The model did not use these verdicts, so his stored memory and honesty do not depend on them.": "لم يستعمل النموذج هذه الأقوال، فلا يتوقف عليها ما خُزِّن من ضبطه وعدالته.",
+  "His stored memory and honesty would be the same without these words.": "ولا يتغير ما خُزِّن من ضبطه وعدالته لو حُذفت هذه الألفاظ.",
+  "His stored memory and honesty, and the scores made from them, still use the wrong words.": "وما خُزِّن من ضبطه وعدالته، والدرجات المبنية عليهما، ما زالت تستعمل الألفاظ الخاطئة.",
+  "The engine joined another man's biography to this row, so other verdicts here can be about that man too.": "وقد ضمّ المحرّك ترجمة رجل آخر إلى هذه الترجمة، فقد تكون أقوال أخرى هنا في ذلك الرجل أيضًا.",
+  "Verdicts without a mark can be wrong too: only one kind of mistake was searched for.": "وقد يكون في الأقوال التي بلا علامة خطأ أيضًا، فلم يُبحث إلا عن نوع واحد من الأخطاء.",
   "in general": "عام", "The verdict is about the narrator as a whole.": "الحكم على الراوي عمومًا.",
   "with one teacher": "في شيخ واحد", "The verdict is about what he transmits from one teacher, or his place among that teacher's pupils.": "الحكم على روايته عن شيخ واحد، أو على منزلته بين أصحابه.",
   "except with one teacher": "إلا في شيخ واحد", "The verdict is about everything he transmits except from one teacher.": "الحكم على روايته كلها إلا عن شيخ واحد.",
@@ -1321,6 +1373,7 @@ const AR_UI = {
 const AR_RX = [
   [/^(\d+) chain\(s\) found, (\d+) used in the fusion(?:\.| —) [Cc]orroboration across routes lifted the score from the best single route \((.+)\)\.$/, "وُجد $1 طريق، واستُعمل $2 في الدمج. ورفع تعدد الطرق الدرجة عن درجة أفضل طريق منفرد ($3)."],
   [/^Tahdhib-core score \([^)]*\): ([\d.]+%), after trimming (\d+) post-horizon hop\(s\)\.$/, "درجة تهذيب الكمال (الرواة الموثَّقة أدلتهم فقط): $1، بعد حذف حلقات خارج نطاق تهذيب الكمال، وعددها $2."],
+  [/^(\d+) of (\d+) verdicts here hold a word that the source does not say of him\.$/, "$1 من $2 من الأقوال هنا فيها لفظ لا يقوله المصدر في هذا الراوي."],
   [/^over (\S+) narrators\. Negative means agreement\.$/, "وعدد الرواة $1. والقيمة السالبة تعني الاتفاق."],
   [/^(\S+) of (\S+) grade phrases fit no rank and are left out\.$/, "ولم توافق $1 من $2 من عبارات المراتب أي مرتبة، فتُركت."],
   [/^(\d+) units carry the printed number (.+)$/, "الوحدات ذات الرقم المطبوع $2 عددها $1"],

@@ -187,6 +187,17 @@ def chain_faults_for(book, pos):
     return [{"chain": r["chain"], "link": r["link"], "kind": r["kind"], "names": json.loads(r["names"])} for r in rows]
 
 
+def misread_of(uid):
+    """A23: the critics' words in this row that the source does not say of him (B21 audit, not canonical); None in an older index."""
+    try:
+        rows = db().execute("SELECT verdict, word, kind, source, meant, effect FROM misread WHERE uid=? ORDER BY verdict, rowid", (uid,)).fetchall()
+        if not rows and db().execute("SELECT 1 FROM misread LIMIT 1").fetchone() is None:
+            return None                # built without the audit: nothing was checked
+    except sqlite3.OperationalError:   # index built before A23
+        return None
+    return [rowdict(r) for r in rows]
+
+
 def wrong_links_to(uid):
     """A10: how often the text means someone else where the engine links to this row, or None."""
     try:
@@ -307,6 +318,20 @@ MIDDLE_STATUS = ("B19 audit, not canonical. Places where the stored chain does n
                  "About one mark in twelve can be wrong, and a chain that is not listed can have a fault as well.")
 
 
+MISREAD_STATUS = ("B21 and A23 audits, not canonical. misread: a word of this verdict that the source does not say of this narrator; source: the sentence. kind «denied»: the sentence denies the word. «inside»: the word is part of a longer phrase. «doubted»: the critic doubts it. «others»: it is not said of him. «asked»: it stands in a question that was answered otherwise. «named»: it is said of meant. «man»: the sentence stands in the biography of meant, which the engine joined to this row. The stored values were not changed. A verdict without such a mark can be wrong too.")
+
+
+def card_verdicts(uid, groups):
+    """The critics' words of a row; A23: with the sentence of the source where a word was misread."""
+    marks = misread_of(uid) or []
+    out = []
+    for i, g in enumerate(groups):
+        v = {"critic": g.get("critic"), "words": g.get("phrases") or [], "reading": g.get("semantics") or [], "scope": g.get("scope_kind")}
+        mine = [{k: m[k] for k in ("word", "kind", "source", "meant")} for m in marks if m["verdict"] == i]
+        out.append(v | {"misread": mine} if mine else v)
+    return out
+
+
 def card_narrator(uid):
     """Narrator as shown on an evidence card: identity, posteriors, critics' words."""
     if not isinstance(uid, int):
@@ -321,8 +346,7 @@ def card_narrator(uid):
             "companion_engine_mark": bool(r["is_sahabi"]),
             "synthesis_row": uid > 9830, "memory": [r["mem_mean"], r["mem_sd"]], "honesty": [r["hon_mean"], r["hon_sd"]],
             "critic_observations": r["n_obs"] or 0,
-            "verdicts": [{"critic": g.get("critic"), "words": g.get("phrases") or [], "reading": g.get("semantics") or [],
-                          "scope": g.get("scope_kind")} for g in json.loads(r["groups"] or "[]")]}
+            "verdicts": card_verdicts(uid, json.loads(r["groups"] or "[]"))}
 
 
 def api_card(q):
@@ -357,6 +381,8 @@ def api_card(q):
         card["short_chains"] = {"status": SHORT_STATUS, "chains": u["short_chains"]}
     if u.get("chain_faults"):
         card["chain_faults"] = {"status": MIDDLE_STATUS, "faults": u["chain_faults"]}
+    if any("misread" in v for ch in card["chains"] for n in ch if n for v in n["verdicts"]):
+        card["misread_status"] = MISREAD_STATUS
     cl = u.get("cluster")
     if cl and not cl.get("ambiguous"):
         card["corroboration"] = {"cluster": cl["cluster"], "cluster_score": cl.get("fused"),
@@ -395,6 +421,7 @@ def api_narrator(q):
         "SELECT u.book, u.num, u.pos, u.fused, u.bottleneck = ? AS is_bottleneck FROM unit_narrators un "
         "JOIN units u ON u.id = un.unit_id WHERE un.uid=? ORDER BY u.bottleneck = ? DESC, u.fused LIMIT 60",
         (uid, uid, uid))]
+    n["misread"] = misread_of(uid)
     n["wrong_links"] = wrong_links_to(uid)
     if n["wrong_links"]:
         marked = {(b, p): "probable" if probable else "sure" for b, p, probable in con.execute(

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B21 «not trustworthy» stored as «trustworthy», a report (2026-12-29), `automation/demos/2026-12-29-1739-B21.md`. Each automated run adds a note under
+**Latest demo:** A23 misread words of critics on the narrator page (2026-12-29), `automation/demos/2026-12-29-2040-A23.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,8 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A23 (2026-12-29):** the narrator page strikes out a critic's word that the source does not say of this man, and shows the sentence of the source: 403 verdicts on 273 narrators. 91 of them are about another man, whose
+  biography was joined to this row. Try `#/narrator/3258` and `#/narrator/5914`. Scores are unchanged. The hosted copy does not have this yet.
 - **B21 (2026-12-29):** a report, no change on the pages: in 270 verdicts the critic says «ليس بثقة» (not trustworthy) and the engine stored «ثقة» (trustworthy). Put right, 5,227 scores would change, most of them slightly down.
 - **B20 (2026-12-29):** a proposal, no change on the pages: a new reader takes in the whole isnad of the Six Books and Aḥmad. Most scores then fall, the median from 0.333 to 0.222 and Muslim's from 0.539 to 0.221.
   The new scores are not ready to adopt, because the engine often links the last man, above all ʿĀʾisha, to the wrong person. See `docs/proposals/chain_reader/README.md`.

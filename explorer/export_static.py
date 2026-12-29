@@ -19,6 +19,7 @@ import chapter_panel  # noqa: E402
 import recut_panel  # noqa: E402
 import short_panel  # noqa: E402
 import middle_panel  # noqa: E402
+import misread_panel  # noqa: E402
 import wrong_panel  # noqa: E402
 from build_index import DEFAULT_DB, build  # noqa: E402
 
@@ -152,6 +153,15 @@ def main():
         rows = con.execute("SELECT book, pos, chain, link, kind, names FROM middle_names ORDER BY book, pos, chain, link").fetchall()
         if rows:
             sizes["middle_names.json"] = dump("middle_names.json", middle_panel.pack(rows))
+    except sqlite3.OperationalError:
+        pass
+
+    # misread.json (A23): critics' words that the source does not say of this narrator, see misread_panel.pack
+    (OUT / "misread.json").unlink(missing_ok=True)
+    try:
+        rows = con.execute("SELECT uid, verdict, word, kind, source, meant, effect FROM misread ORDER BY uid, verdict, rowid").fetchall()
+        if rows:
+            sizes["misread.json"] = dump("misread.json", misread_panel.pack(rows))
     except sqlite3.OperationalError:
         pass
 

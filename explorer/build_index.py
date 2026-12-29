@@ -95,6 +95,7 @@ CREATE TABLE chapter (book TEXT, pos INTEGER, state TEXT, chapter TEXT, sure INT
 CREATE TABLE wrong_links (book TEXT, pos INTEGER, chain INTEGER, link INTEGER, uid INTEGER, written TEXT, likely INTEGER, kind TEXT);
 CREATE TABLE short_chains (book TEXT, pos INTEGER, chain INTEGER, names TEXT, heading INTEGER, PRIMARY KEY (book, pos, chain));
 CREATE TABLE middle_names (book TEXT, pos INTEGER, chain INTEGER, link INTEGER, kind TEXT, names TEXT, PRIMARY KEY (book, pos, chain, link));
+CREATE TABLE misread (uid INTEGER, verdict INTEGER, word TEXT, kind TEXT, source TEXT, meant TEXT, effect INTEGER, PRIMARY KEY (uid, verdict, word));
 CREATE TABLE cluster_members (cluster INTEGER, unit_id INTEGER, book TEXT, num TEXT, status TEXT);
 CREATE TABLE clusters (cluster INTEGER PRIMARY KEY, books TEXT, n_units INTEGER,
     fused REAL, best_single REAL, bottleneck INTEGER, book_scores TEXT);
@@ -295,6 +296,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
 
     import companion_panel   # B8: who the biographies call a Companion (B7 audit, not canonical)
     stats.update(companion_panel.add(con))
+    import misread_panel   # A23: critics' words read against their sentence (B21 audit, not canonical)
+    stats.update(misread_panel.add(con))
 
     con.executemany(
         "INSERT INTO edges VALUES (?,?,?)",
@@ -456,7 +459,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "Companion badge from docs/proposals/companion_flag_rows.jsonl (NOT canonical); "
         "wrong links marked from docs/proposals/wrong_bindings_units.jsonl, namesake_bindings_units.jsonl, kin_words_units.jsonl, no_name_units.jsonl, grandfather_links_units.jsonl, phrase_links_units.jsonl and by_name_links_units.jsonl (NOT canonical); "
         "chains that end too early marked from docs/proposals/short_chains_units.jsonl (NOT canonical); "
-        "faults inside chains marked from docs/proposals/middle_names_units.jsonl (NOT canonical)",))
+        "faults inside chains marked from docs/proposals/middle_names_units.jsonl (NOT canonical); "
+        "misread words of critics marked from docs/proposals/negated_readings_rows.jsonl and negated_readings_about.tsv (NOT canonical)",))
     con.commit()
     con.close()
     return stats
