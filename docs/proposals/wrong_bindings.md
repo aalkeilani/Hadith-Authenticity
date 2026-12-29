@@ -115,10 +115,45 @@ Marks that stay on purpose:
 - A person the row does name, but as the unnamed teacher of someone else: Abū Thumāma (row 8179, 2 links), Jābir al-Juʿfī (3) and Qatāda (6) in row 11014.
 
 **Found on the way, not corrected:** the check misses the opposite mistake. 1,215 links to these rows carry no mark, and 828 of them go to row 11018, which opens with
-ʿAṭāʾ b. Yasār: about 400 are written «ʿAṭāʾ b. Yasār» and about as many «Abū Hurayra». Both have their own rows. 976 scored hadiths use one of the 1,215. I did not read them; queued as B22.
+ʿAṭāʾ b. Yasār: about 400 are written «ʿAṭāʾ b. Yasār» and about as many «Abū Hurayra». Both have their own rows. 976 scored hadiths use one of the 1,215. B22 read them: see below.
+
+## Follow-up (B22, 2026-12-29): the opposite mistake
+
+B17 left open 1,215 links that go to such an entry and carry no mark. All pairs of name and row are now judged (1,193 links; the other 22 are B17's 21 and one that B18 marked).
+
+| Verdict | Links | Example |
+|---|---|---|
+| The row opens with this person, but is about the people he does not name | 602 | «ʿAṭāʾ b. Yasār» → row 11018; his own row is 3836 |
+| The row is someone else | 503 | «Abū Hurayra» → row 11018; his own row is 7302 |
+| Another person of that name | 31 | «Yaḥyā b. Saʿīd» al-Qaṭṭān → row 8285, which opens with al-Anṣārī |
+| The words name nobody, or a relative | 13 | «a man from Kināna» |
+| **Wrong, now marked** | **1,149** | on 1,068 hadiths; 1,129 with the row that is likely meant |
+| The row is the entry for this person | 16 | «a man of Egypt» behind ʿAṭāʾ b. Yasār |
+| The row opens with this person, and the table has no row of his own for him | 25 | Ḥumayd b. ʿAbd al-Raḥmān b. ʿAwf (16), Hunayda b. Khālid (7), Ḥarb b. ʿUbayd Allāh (2) |
+| Not clear | 3 | «a client of Asmāʾ» |
+
+**930 stored scores use one of the 1,149.** With the earlier audits, 40,439 of 60,842 scored hadiths rest on at least one marked link (before 40,178).
+
+| Row | Wrong links | Mostly |
+|---|---|---|
+| 11018 | 825 | ʿAṭāʾ b. Yasār (414), Abū Hurayra (405) |
+| 8211 | 68 | ʿAbd Allāh b. Shaqīq (66) |
+| 8285 | 55 | four men called Yaḥyā (50) |
+| 11040 | 42 | ʿUbayd Allāh b. ʿAbd Allāh b. ʿUtba |
+
+**These rows have verdicts and values of their own.** Rows 8285 and 11040 both hold al-Bukhārī's «munkar al-ḥadīth», which cannot be meant for Yaḥyā b. Saʿīd or ʿUbayd Allāh b. ʿAbd Allāh. Row 11018 has
+memory 0.42, ʿAṭāʾ's own row 1.37. I did not work out what the scores would be with the right rows.
+
+How it was read: each group of up to 65 links was read link by link. For the three biggest groups the name leaves no choice; there I read a sample of 14 and the men who stand before.
+The verdicts are one reader's (Claude's). Where one man has two rows, the choice between them is a convention: Yaḥyā b. Saʿīd al-Anṣārī 6241 (not 10949), ʿAṭāʾ b. Abī Rabāḥ 10544 (not 9811).
+
+The Explorer marks the 1,149 links. The other 44, and B17's 21, get a note instead: the row is a shared entry, with the person's own row where there is one.
+
+Files: `unnamed_rows.tsv` (the verdicts), `unnamed_rows.json`, `unnamed_rows_units.jsonl` (marks), `unnamed_rows_notes.jsonl` (notes). Tool: `tools/audits/unnamed_rows.py`.
 
 ## For Pax
 
+0. **Should the binder leave rows 8141–8316, 11010–11020 and 11029–11046 out?** They are no person's own entry, and the wrong links to them outnumber the right ones by far (B17, B22). Why the table lacks Ḥumayd b. ʿAbd al-Raḥmān b. ʿAwf, a main teacher of al-Zuhrī, should be looked at as well.
 1. **Should the binder use this check?** It would refuse a row whose own name does not fit. The binder now gives points for any word found in a heading, and
    that is why descendants win.
 2. **Ten or so rows are worth fixing first:** the table above, and Mālik as the first link of the Muwaṭṭaʾ (row 9459, as `item6_fusion.py` says it intends).
@@ -137,6 +172,7 @@ Marks that stay on purpose:
 python tools/audits/written_names.py --work DIR --workers 12
 python tools/audits/wrong_bindings.py DIR/written_names.jsonl --write --gold dev dev2 --sample 60
 python tools/audits/unnamed_entries.py DIR/written_names.jsonl
+python tools/audits/unnamed_rows.py DIR/written_names.jsonl --write
 ```
 
 The first step needs numpy and scipy and takes about 4 minutes; the second takes about 20 seconds. The third checks the table of the correction. Tests: `tests/test_wrong_bindings.py`, `tests/test_unnamed_entries.py`.

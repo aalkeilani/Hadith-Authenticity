@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A23, B1–B6, C1, C2. R1–R17, C3, C4, B7–B21, D1–D6 done. Next: B22, B23, B24, B25, B26, then D7.
+- Done: Track K (K1a–K10), A0–A23, B1–B6, C1, C2. R1–R17, C3, C4, B7–B22, D1–D6 done. Next: B23, B24, B25, B26, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (321 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `python3 -m unittest discover -s tests` (336 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time with `PYTHONPATH=tests`, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -43,15 +43,15 @@ source of truth. This file holds what they do not say.
   `python3 explorer/export_static.py`, then update it with the
   claude-artifacts tools (`guide` topic pages, `list_files`, `get_artifact`
   for the base version, `publish_files` with only the changed files). Data
-  total is 66.68 MB; the limit is 64 MiB (67.11 MB), so about 0.24 MB is left (`app.js` and the other page files included, A23). A
+  total is 66.70 MB; the limit is 64 MiB (67.11 MB), so about 0.22 MB is left (`app.js` and the other page files included, B22). A
   corrected-text panel for another book must be packed (explorer/recut_panel.py `pack_book`): `PACKED` where the stored text is the
   proposal's old text (R12), `NUMBERED` where it is only the matn (R17).
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, B12, B13, B15, B17 and B18 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, B12, B13, B15, B17, B18 and B22 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13, B15, B17 and B18; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `middle_names.json` (new, A21; the same), `misread.json` (new, A23; the same), `style.css` (R16, A10, A14, A15, A16, A17, A20, A21, A23), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13, B15, B17, B18 and B22; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `middle_names.json` (new, A21; the same), `misread.json` (new, A23; the same), `row_notes.json` (new, B22; the same), `style.css` (R16, A10, A14, A15, A16, A17, A20, A21, A23, B22), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`) and `texts_` ahmad, muslim, abudawud, bukhari, nasai, ibnmajah.
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Arabic page: `ltrNumbers` in both `app.js` files keeps every signed number, percentage, range or fraction left to right (A17). It works on one text node, so a value split over two
@@ -105,7 +105,8 @@ source of truth. This file holds what they do not say.
   «الأنصاري» is Isḥāq b. Mūsā (390) as Tirmidhī's teacher and Muḥammad b. ʿAbd Allāh (5006) elsewhere. «العمري» stays open on purpose.
 - Rows 8140–8330 and 11008–11046 are often entries for an unnamed person, several in one heading («نافع عن امرأة ابن عمر هي صفية»). A link there can be right although the heading opens with another
   man (B15, B17). `docs/proposals/unnamed_entries.tsv` holds the 43 links read; `his_entry` in `tools/audits/unnamed_entries.py` gives the 21 that B10, B11 and B15 leave alone. Run that tool again after any
-  change to the binder or the name reader. The opposite mistake, an ordinary name bound to such a row, is not marked yet (B22). Run `namesake_bindings.py --write` always with `--gold dev dev2 --d5`, or its counts are lost.
+  change to the binder or the name reader. The opposite mistake, an ordinary name bound to such a row, was judged by pair in B22: `docs/proposals/unnamed_rows.tsv`, read by `tools/audits/unnamed_rows.py` (half a minute), which stops when a pair or a number of links differs.
+  Run it after `by_name_links.py` when an earlier audit's file changes, and leave its links out of any later audit. Its kind «self» means: right name, but the row is about people he does not name. The notes without a mark are in `unnamed_rows_notes.jsonl`; `sharedRow` in both `app.js` files must hold the same rows as `SHARED`. Run `namesake_bindings.py --write` always with `--gold dev dev2 --d5`, or its counts are lost.
 - `written_names.py` can take 10 minutes when other jobs use the PC. Start it in the background first and read the task meanwhile. On the owner's PC the
   result of 2026-12-27 is kept as `C:\Claude-Jobs\tmp\hadith\written_names.jsonl`; it holds as long as `data/` and `engine/` do not change (sha256 9848053752C6…).
 - «جده» is right only behind «أبيه» (B14, `tools/audits/grandfather_links.py`, 10 seconds with `--texts`). Its `HAND` table holds every other case, read by hand; the tool stops if the
@@ -211,7 +212,7 @@ source of truth. This file holds what they do not say.
   binder itself use the name check.
 - D6: three questions in round A2f's report: may a later man's report about a Companion become MAWQUF (45 units), should the binder leave words of kinship
   unbound (564 links, B12), and may MURSAL be shown now that one in ten is wrong.
-- B10: should the binder refuse a row whose own name does not fit; and which rows to fix first (`docs/proposals/wrong_bindings.md`, «For Pax»).
+- B10: should the binder leave the entries for unnamed people out (B22), and refuse a row whose own name does not fit; and which rows to fix first (`docs/proposals/wrong_bindings.md`, «For Pax»).
 - B13: should the binder leave words that name nobody unbound, in every place of a chain (`docs/proposals/no_name.md`, «For Pax»).
 - B15: should the reader cut «that he heard», «a man called» and «meaning» before a name is looked up, and leave «one who heard X» unbound (`docs/proposals/phrase_links.md`, «For Pax»).
 - B14: who is ʿAmr b. Shuʿayb's grandfather (64 links now, 250 more hadiths once chains no longer stop early); should «جده» stay open where «أبيه» is not before it; should the reader's

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A23 misread words of critics on the narrator page (2026-12-29), `automation/demos/2026-12-29-2040-A23.md`. Each automated run adds a note under
+**Latest demo:** B22 links to entries for unnamed people (2026-12-29), `automation/demos/2026-12-29-2339-B22.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B22 (2026-12-29):** 1,149 more links are marked where the engine took an entry about unnamed people for a well-known narrator, above all ʿAṭāʾ b. Yasār and Abū Hurayra; 1,129 name the likely entry. 65 cards that stand on such an entry rightly, or where it is unclear, say so. Try `#/hadith/muwatta/@1537` and `#/hadith/muwatta/@384`. Scores are unchanged. The hosted copy does not have this yet.
 - **A23 (2026-12-29):** the narrator page strikes out a critic's word that the source does not say of this man, and shows the sentence of the source: 403 verdicts on 273 narrators. 91 of them are about another man, whose
   biography was joined to this row. Try `#/narrator/3258` and `#/narrator/5914`. Scores are unchanged. The hosted copy does not have this yet.
 - **B21 (2026-12-29):** a report, no change on the pages: in 270 verdicts the critic says «ليس بثقة» (not trustworthy) and the engine stored «ثقة» (trustworthy). Put right, 5,227 scores would change, most of them slightly down.

@@ -1,4 +1,4 @@
-"""A10, A11, A12, B13, A13, B15, B18: links that go to the wrong man (B10, B11, D6, B13, B14, B15 and B18 audits, NOT canonical), for display.
+"""A10, A11, A12, B13, A13, B15, B18, B22: links that go to the wrong man (B10, B11, D6, B13, B14, B15, B18 and B22 audits, NOT canonical), for display.
 
 Reads docs/proposals/wrong_bindings_units.jsonl: for each hadith the links whose
 written name cannot be the name of the row they go to, and the row that is likely
@@ -24,7 +24,9 @@ a namesake). Their likely rows were chosen by hand, so `opens_with` must not jud
 Reads docs/proposals/phrase_links_units.jsonl (B15): links behind phrases such as «a man called Daysam» and behind pieces
 of sentences, read one by one. Their checks are «name», «namesake» and «nobody», shown like the links of B10, B11 and B13;
 their likely rows were chosen by hand too. docs/proposals/by_name_links_units.jsonl (B18) is the same for by-names such as
-«al-Shaybani» that B11 does not know. The stored
+«al-Shaybani» that B11 does not know. docs/proposals/unnamed_rows_units.jsonl (B22) is the same for ordinary names
+linked to an entry for unnamed people; its own check «self» says that the row opens with the person in the text, but is
+about the people that person does not name. The stored
 chains and scores stay as they are; the Explorer only marks these links. A link that
 is not listed can be wrong too. A line that does not fit the stored chains is left
 out and counted. Stdlib only.
@@ -38,8 +40,8 @@ from itertools import groupby
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs" / "proposals"
-FILES = tuple(DOCS / f"{name}_units.jsonl" for name in ("wrong_bindings", "namesake_bindings", "kin_words", "no_name", "grandfather_links", "phrase_links", "by_name_links"))
-KINDS = ("name", "namesake", "probable", "kin", "nobody", "grandfather")      # the browser build stores the place in this list
+FILES = tuple(DOCS / f"{name}_units.jsonl" for name in ("wrong_bindings", "namesake_bindings", "kin_words", "no_name", "grandfather_links", "phrase_links", "by_name_links", "unnamed_rows"))
+KINDS = ("name", "namesake", "probable", "kin", "nobody", "grandfather", "self")      # the browser build stores the place in this list
 
 
 MARKS = re.compile("[\u064B-\u0670\u06D6-\u06ED\u0640]")
@@ -69,8 +71,8 @@ def opens_with(header: str, written: str) -> bool:
 
 
 def kind_of(checks=None) -> str:
-    """The kind of a link from the checks of B11, D6, B13, B14 or B15 that found it; B10's lines have none."""
-    return "name" if checks in (None, ["name"]) else checks[0] if checks in (["kin"], ["nobody"], ["grandfather"]) else "probable" if checks == ["neighbour"] else "namesake"
+    """The kind of a link from the checks of B11, D6, B13, B14, B15 or B22 that found it; B10's lines have none."""
+    return "name" if checks in (None, ["name"]) else checks[0] if checks in (["kin"], ["nobody"], ["grandfather"], ["self"]) else "probable" if checks == ["neighbour"] else "namesake"
 
 
 def add(con, paths=FILES) -> dict:
@@ -100,7 +102,7 @@ def add(con, paths=FILES) -> dict:
             "wrong_links_likely": sum(k[6] is not None for k in kept), "wrong_links_likely_hidden": hidden,
             "wrong_links_namesake": kinds["namesake"], "wrong_links_probable": kinds["probable"],
             "wrong_links_kin": kinds["kin"], "wrong_links_nobody": kinds["nobody"],
-            "wrong_links_grandfather": kinds["grandfather"]}
+            "wrong_links_grandfather": kinds["grandfather"], "wrong_links_self": kinds["self"]}
 
 
 def pack(rows, chains: dict) -> dict:

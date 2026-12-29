@@ -124,6 +124,7 @@ def api_unit(q):
     u["recut"] = recut_for(book, u["pos"])
     u["chapter"] = chapter_for(book, u["pos"])
     u["wrong_links"] = wrong_links_for(book, u["pos"])
+    u["row_notes"] = row_notes_for(book, u["pos"])
     u["short_chains"] = short_chains_for(book, u["pos"])
     u["chain_faults"] = chain_faults_for(book, u["pos"])
     if u["fused"] is not None:
@@ -163,6 +164,17 @@ def wrong_links_for(book, pos):
         return None
     return [{k: r[k] for k in ("chain", "link", "uid", "written", "likely_uid", "kind")} |
             {"likely_name": short_name(r["header"]) if r["header"] else None} for r in rows]
+
+
+def row_notes_for(book, pos):
+    """B22: the unmarked links of this hadith to an entry for unnamed people (not canonical); None in an older index."""
+    try:
+        rows = db().execute("SELECT r.chain, r.link, r.uid, r.written, r.kind, r.own AS own_uid, n.header FROM row_notes r "
+                            "LEFT JOIN narrators n ON n.uid = r.own WHERE r.book=? AND r.pos=? ORDER BY r.chain, r.link", (book, pos)).fetchall()
+    except sqlite3.OperationalError:   # index built before B22
+        return None
+    return [{k: r[k] for k in ("chain", "link", "uid", "written", "kind", "own_uid")} |
+            {"own_name": short_name(r["header"]) if r["header"] else None} for r in rows]
 
 
 def short_chains_for(book, pos):
@@ -298,11 +310,17 @@ CARD_NOTE = ("Research instrument, not a ruling. The score is the engine's estim
              "transmitted the report faithfully under the stated model. It is not a sahih/da'if grade.")
 
 
-WRONG_STATUS = ("B10, B11, D6, B13, B14 and B15 checks, not canonical. kind «name»: the written name cannot be the name of the row it is linked to. "
+WRONG_STATUS = ("B10, B11, D6, B13, B14, B15, B18 and B22 checks, not canonical. kind «name»: the written name cannot be the name of the row it is linked to. "
                 "«namesake»: it could, but another person is meant. «probable»: the same, less certain. "
                 "«kin»: a word such as «his uncle», looked up as a name. «nobody»: the same for words that name nobody, such as «a man», «that» or a piece of a sentence. "
-                "«grandfather»: the text says «his grandfather» or «his grandmother», and the row is someone else. chain and link count from 0. "
+                "«grandfather»: the text says «his grandfather» or «his grandmother», and the row is someone else. "
+                "«self»: the row opens with the person in the text, but is about people whom that person does not name. chain and link count from 0. "
                 "Links that are not listed can be wrong too; likely_uid is a proposal.")
+
+
+ROW_STATUS = ("B17 and B22 audits, not canonical. The row of this link is an entry for people whom a narrator leaves unnamed. kind «entry»: the person in the text is one of them; "
+              "own_uid is that person's own row, where there is one. «only»: the row opens with the person in the text, and the table has no row of that person's own. "
+              "«open»: not clear. chain and link count from 0. Links that go to such a row wrongly are in wrong_links.")
 
 
 SHORT_STATUS = ("B16 audit, not canonical. The stored chain stops there; names: the names the text goes on with, found by a program, spelling "
@@ -377,6 +395,8 @@ def api_card(q):
                                     "chapter": ch["chapter"], "place_inferred": ch["chapter"] is not None and not ch["sure"]}
     if u.get("wrong_links"):
         card["wrong_links"] = {"status": WRONG_STATUS, "links": u["wrong_links"]}
+    if u.get("row_notes"):
+        card["row_notes"] = {"status": ROW_STATUS, "links": u["row_notes"]}
     if u.get("short_chains"):
         card["short_chains"] = {"status": SHORT_STATUS, "chains": u["short_chains"]}
     if u.get("chain_faults"):

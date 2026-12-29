@@ -20,6 +20,7 @@ import recut_panel  # noqa: E402
 import short_panel  # noqa: E402
 import middle_panel  # noqa: E402
 import misread_panel  # noqa: E402
+import unnamed_panel  # noqa: E402
 import wrong_panel  # noqa: E402
 from build_index import DEFAULT_DB, build  # noqa: E402
 
@@ -135,6 +136,15 @@ def main():
         if rows:
             stored = {(b, p): json.loads(c) for b, p, c in con.execute("SELECT book, pos, chains FROM units")}
             sizes["wrong_links.json"] = dump("wrong_links.json", wrong_panel.pack(rows, stored))
+    except sqlite3.OperationalError:
+        pass
+
+    # row_notes.json (B22): links to an entry for unnamed people, see unnamed_panel.pack
+    (OUT / "row_notes.json").unlink(missing_ok=True)
+    try:
+        rows = con.execute("SELECT book, pos, chain, link, written, kind, own FROM row_notes ORDER BY book, pos, chain, link").fetchall()
+        if rows:
+            sizes["row_notes.json"] = dump("row_notes.json", unnamed_panel.pack(rows))
     except sqlite3.OperationalError:
         pass
 

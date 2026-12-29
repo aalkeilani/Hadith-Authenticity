@@ -55,10 +55,11 @@ function scoreBar(u) {
     <div class="lbl" style="left:${100 * f}%">${pct(f)}</div></div>`;
 }
 
-// A10: links that go to the wrong man (B10, B11, D6, B13, B14 and B15 audits, not canonical). Same code in both builds.
+// A10: links that go to the wrong man (B10, B11, D6, B13, B14, B15, B18 and B22 audits, not canonical). Same code in both builds.
 // kind: "name" (the written name cannot be his, B10), "namesake" (it could, but another is meant, B11), "probable" (the same, less certain),
 // "kin" (the text has a word such as «his uncle», looked up as a name, D6), "nobody" (it has «a man», «that» or a piece of a sentence, B13, B15),
-// "grandfather" (it has «his grandfather» or «his grandmother», and the row is another relative or a stranger, B14)
+// "grandfather" (it has «his grandfather» or «his grandmother», and the row is another relative or a stranger, B14),
+// "self" (the row opens with the person in the text, but is an entry about people whom that person does not name, B22)
 // Does link i of a chain enter the stored score? (`used_part` in tools/audits/companion_effect.py)
 function inScore(chain, i) {
   const from = chain.lastIndexOf(null) + 1, used = chain.slice(from);
@@ -72,6 +73,7 @@ const WRONG_WHY = {
   kin: "; that is a relative, not a name, but the engine looked the word up as a name.",
   nobody: "; that names nobody, but the engine looked the words up as a name.",
   grandfather: "; this row is not the grandfather or grandmother meant there.",
+  self: "; this row opens with that person, but it is about people whom that person does not name.",
 };
 const wrongBadge = (probable) => (probable ? '<span class="badge warn">probably wrong person</span>' : '<span class="badge bad">wrong person</span>');
 function wrongCard(card, w, href) {
@@ -105,6 +107,20 @@ function wrongSummary(w, units) {
     <span class="muted">Where such a link enters a score, the stored score still uses this row. More of its links can be wrong: the checks do not find every mistake.</span></p>`;
 }
 // end A10
+// B22: rows that are no person's own entry. The biographies end with entries for people whom a narrator leaves unnamed; such a row opens with that
+// narrator and can hold several entries. Same code in both builds. r: { chain, link, written, kind, own_uid, own_name }
+const sharedRow = (uid) => (uid >= 8141 && uid <= 8316) || (uid >= 11010 && uid <= 11020) || (uid >= 11029 && uid <= 11046);
+const ROW_WHY = {
+  entry: "This row is an entry for people whom a narrator leaves unnamed, and the person meant is one of them. The heading can name others.",
+  only: "This row is about people whom this narrator does not name. The table has no entry of this narrator's own.",
+  open: "This row is an entry for people whom a narrator leaves unnamed. Whether the person meant is one of them is not clear.",
+};
+function rowCard(card, r, href) {
+  const own = r.own_uid == null ? "" : `<div><span>Own entry:</span> <a class="ar" dir="rtl" href="${href(r.own_uid)}">${esc(r.own_name)}</a></div>`;
+  return `<div class="wrongcol">${card}<div class="wrongnote rownote"><span class="badge">shared entry</span> <span>The text says</span> <b class="ar" dir="rtl">«${esc(r.written)}»</b>. <span>${ROW_WHY[r.kind]}</span>${own}</div></div>`;
+}
+const sharedLine = (uid) => (sharedRow(uid) ? '<p><span class="badge warn">shared entry</span> <span>This row is no person\'s own entry. It is about people whom a narrator leaves unnamed; the heading opens with that narrator and can hold several such entries.</span></p>' : "");
+// end B22
 
 // A14: stored chains that end before the isnad of the text does (B16 audit, not canonical). Same code in both builds.
 // s: { chain, names, from_heading }. The other four books were not checked. ms: the faults of A21; where one says that the isnad is over
@@ -214,7 +230,8 @@ function chainHtml(chain, bottleneck, raw, wrong, short, faultAt, over) {
       <div class="meta">${bn ? lowBadge(lowKind(chain, i, faultAt && faultAt(-1))) : ""}
         memory ${latentBar(n.mem_mean, n.mem_sd)}<br>honesty ${latentBar(n.hon_mean, n.hon_sd)}<br>
         ${n.death ? "d. " + esc(n.death) + " AH" : ""} ${narratorBadges(n)}</div></div>`;
-    return wrongCard(card, wrong && wrong(i), (x) => `#/narrator/${x}`);
+    const w = wrong && wrong(i);
+    return (w && ROW_WHY[w.kind] ? rowCard : wrongCard)(card, w, (x) => `#/narrator/${x}`);
   });
   return `<div class="chain">${joinCards(parts, faultAt)}${shortEnd(short, over)}</div>`;
 }
@@ -297,7 +314,7 @@ function compareHtml(u) {
   const c = u.candidate, ck = c.chain_check || {};
   const nameOf = {};
   (c.chains || []).forEach((ch, i) => ch.forEach((x, j) => { if (x != null && !(x in nameOf)) nameOf[x] = (c.names[i] || [])[j]; }));
-  const canon = u.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((n, j) => (n ? (wrongAt(u.wrong_links, i, j) || {}).written || rawName(nameOf[n.uid]) || "—" : "—")), (j) => wrongAt(u.wrong_links, i, j), shortAt(u.short_chains, i), (j) => middleAt(u.chain_faults, i, j), runsOn(u.chain_faults, i))}${hopTable((u.hops || [])[i], ch)}`).join("") || '<p class="muted">No chain bound.</p>';
+  const canon = u.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, u.bottleneck, ch.map((n, j) => (n ? (wrongAt(u.wrong_links, i, j) || {}).written || rawName(nameOf[n.uid]) || "—" : "—")), (j) => wrongAt(u.wrong_links, i, j) || wrongAt(u.row_notes, i, j), shortAt(u.short_chains, i), (j) => middleAt(u.chain_faults, i, j), runsOn(u.chain_faults, i))}${hopTable((u.hops || [])[i], ch)}`).join("") || '<p class="muted">No chain bound.</p>';
   const cand = c.chains_resolved.map((ch, i) => `<div class="muted">Route ${i + 1}</div>${chainHtml(ch, c.bottleneck, (c.names[i] || []).map(rawName))}${hopTable((c.hops || [])[i], ch)}`).join("") || '<p class="muted">No chain extracted.</p>';
   const flag = [];
   if ((ck.missing_canon || []).length) flag.push(`<li><span class="badge bad">chain check</span> The text names ${ck.missing_canon.length} narrator(s) that the canonical chain does not carry (missing, or bound to someone else): <span class="ar" dir="rtl">${ck.missing_canon.map((x) => esc(rawName(x))).join("، ")}</span></li>`);
@@ -562,6 +579,8 @@ function cardMarkdown(c) {
       L.push(`   - memory ${f(n.memory[0])} ± ${f(n.memory[1])}, honesty ${f(n.honesty[0])} ± ${f(n.honesty[1])}, ${n.critic_observations} critic observation(s)`);
       const wl = wrongAt((c.wrong_links || {}).links, i, j);
       if (wl) L.push(`   - **${wl.kind === "probable" ? "Probably wrong person" : "Wrong person"}:** the text says «${wl.written}»${WRONG_WHY[wl.kind]}${wl.likely_uid != null ? ` Likely: ${wl.likely_name} (uid ${wl.likely_uid}; a proposal).` : ""}`);
+      const rn = wrongAt((c.row_notes || {}).links, i, j);
+      if (rn) L.push(`   - **Shared entry:** the text says «${rn.written}». ${ROW_WHY[rn.kind]}${rn.own_uid != null ? ` Own entry: ${rn.own_name} (uid ${rn.own_uid}).` : ""}`);
       if (companionInfo(n.companion_status)[2]) L.push(`   - ${companionInfo(n.companion_status)[2]}`);
       (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}${(v.misread || []).map((m) => ` **«${m.word}» misread.** ${misreadText(m)}`).join("")}`));
       if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
@@ -643,7 +662,7 @@ async function viewHadith(book, n) {
   let body;
   if (u.error) body = `<p class="muted">${u.error.startsWith("no unit") ? `No unit numbered ${esc(n)} in ${esc(bookName(book))}. Numbering follows the printed edition; some numbers are absent.` : esc(u.error)}</p>`;
   else {
-    const chains = u.chains_resolved.map((c, i) => `<div class="muted">Chain ${i + 1}: ${chainStart(u.chain_faults, i)} (right) to ${chainEnd(shortAt(u.short_chains, i), runsOn(u.chain_faults, i))} (left)</div>${chainHtml(c, u.bottleneck, null, (j) => wrongAt(u.wrong_links, i, j), shortAt(u.short_chains, i), (j) => middleAt(u.chain_faults, i, j), runsOn(u.chain_faults, i))}${hopTable((u.hops || [])[i], c)}`).join("");
+    const chains = u.chains_resolved.map((c, i) => `<div class="muted">Chain ${i + 1}: ${chainStart(u.chain_faults, i)} (right) to ${chainEnd(shortAt(u.short_chains, i), runsOn(u.chain_faults, i))} (left)</div>${chainHtml(c, u.bottleneck, null, (j) => wrongAt(u.wrong_links, i, j) || wrongAt(u.row_notes, i, j), shortAt(u.short_chains, i), (j) => middleAt(u.chain_faults, i, j), runsOn(u.chain_faults, i))}${hopTable((u.hops || [])[i], c)}`).join("");
     const bn = u.bottleneck_narrator;
     const dup = u.matches && u.matches.length > 1 ? dupNote(book, u.matches.length, u.num, u.pos, u.matches.map((m) => [`#/hadith/${book}/@${m.pos}`, m.pos])) : "";
     body = `<div class="muted">Printed no. ${esc(u.num)} · position ${u.pos + 1} of ${u.book_size}</div>${CARD_BAR}${dup}<div class="two"><div>
@@ -704,7 +723,7 @@ async function viewNarrator(uid) {
   const people = (xs) => xs.length ? xs.map((p) => `<a class="ar" href="#/narrator/${p.uid}">${esc(p.name)}</a>`).join(" · ") : '<span class="muted">none in graph</span>';
   $app.innerHTML = `<h2 class="ar" dir="rtl">${esc(n.name)}</h2>
     <div class="muted ar" dir="rtl">${esc(n.header)}</div>
-    <div>${narratorBadges(n)}</div>${companionLine(n.companion_status)}${wrongSummary(n.wrong_links, n.n_units)}
+    <div>${narratorBadges(n)}</div>${companionLine(n.companion_status)}${sharedLine(n.uid)}${wrongSummary(n.wrong_links, n.n_units)}
     <div class="grid" style="margin-top:1rem">
       <div class="card"><div class="muted">Memory (ḍabṭ) posterior</div><div>${latentBar(n.mem_mean, n.mem_sd)}</div></div>
       <div class="card"><div class="muted">Honesty (ʿadāla) posterior</div><div>${latentBar(n.hon_mean, n.hon_sd)}</div></div>
@@ -768,7 +787,7 @@ function viewAbout() {
   <li><b>Memory / honesty</b>: two latent traits fitted from the critics' words (graded-response model), on the model's latent scale; ± is the posterior standard deviation.</li>
   <li><b>Synthesis row</b>: a narrator rebuilt from Taqrib cross-references rather than a full Tahdhib biography. Evidence is thinner.</li>
   <li><b>Companion</b>: the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 412 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.</li>
-  <li><b>Wrong person</b>: a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11), or the text only says «his uncle», «his mother» or the like and the engine looked the word up as a name (audit D6), or it names nobody there, only «a man», «that» or a piece of a sentence (audits B13 and B15), or it says «his grandfather» or «his grandmother» and the engine took someone else (audit B14). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.</li>
+  <li><b>Wrong person</b>: a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11), or the text only says «his uncle», «his mother» or the like and the engine looked the word up as a name (audit D6), or it names nobody there, only «a man», «that» or a piece of a sentence (audits B13 and B15), or it says «his grandfather» or «his grandmother» and the engine took someone else (audit B14), or the row opens with the right name but is about people whom that narrator does not name (audit B22). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.</li>
   <li><b>Chain ends too early</b>: a mark behind a stored chain that stops before the isnad does (audit B16, Six Books and Musnad Aḥmad only). The names the text goes on with stand behind the last card; they are no cards, because the engine never looked them up. That is so in 68% of these chains, and 73% of the scored hadiths there use one, so their scores leave out at least one step, often the Companion.</li>
   <li><b>Fault of reading</b>: a mark at a place where a stored chain does not follow the text (audit B19, Six Books and Musnad Aḥmad only): the first name is missing, a name is left out between two cards, two routes are joined into one, or the chain runs on after the isnad is over. The names left out are no cards, because the engine never looked them up. That is so in 26% of these chains, and 23% of the scored hadiths there use one. The marks were set by a program; about one in twelve can be wrong.</li>
   <li><b>Taqrib grade</b>: shown for comparison only. It was held out and never used to fit the model, so it is an independent check.</li>
@@ -903,6 +922,12 @@ const AR_UI = {
   "; that is a relative, not a name, but the engine looked the word up as a name.": "، وهذه صلة قرابة أو ولاء لا اسم، لكن المحرّك بحث عن الكلمة كأنها اسم.",
   "; that names nobody, but the engine looked the words up as a name.": "، وهذا لا يسمّي أحدًا، لكن المحرّك بحث عن الكلمات كأنها اسم.",
   "; this row is not the grandfather or grandmother meant there.": "، وليس صاحب هذه الترجمة الجدَّ المقصود أو الجدّة المقصودة.",
+  "shared entry": "ترجمة مشتركة", "Own entry:": "الترجمة الخاصة بالمقصود:",
+  "; this row opens with that person, but it is about people whom that person does not name.": "، وهذه الترجمة تبدأ باسمه، لكنها لمن روى عنهم ولم يسمّهم.",
+  "This row is an entry for people whom a narrator leaves unnamed, and the person meant is one of them. The heading can name others.": "هذه الترجمة لمن أبهمهم الرواة، والمقصود واحد منهم. وقد يذكر العنوان غيره.",
+  "This row is about people whom this narrator does not name. The table has no entry of this narrator's own.": "هذه الترجمة لمن أبهمهم هذا الراوي، وليست له في الجدول ترجمة خاصة به.",
+  "This row is an entry for people whom a narrator leaves unnamed. Whether the person meant is one of them is not clear.": "هذه الترجمة لمن أبهمهم الرواة، ولم يتبيّن هل المقصود واحد منهم.",
+  "This row is no person's own entry. It is about people whom a narrator leaves unnamed; the heading opens with that narrator and can hold several such entries.": "ليست هذه ترجمة خاصة بشخص واحد، بل هي لمن أبهمهم راوٍ فلم يسمّهم. ويبدأ العنوان باسم ذلك الراوي، وقد يجمع عدة تراجم من هذا النوع.",
   "chain ends too early": "السند ينتهي قبل تمامه", "The text goes on:": "ويتابع النص:", "The engine stopped here.": "وتوقّف المحرّك هنا.",
   "The last card comes from the section heading, not from the name read there, so one of these names may be in the chain after all.": "البطاقة الأخيرة مأخوذة من عنوان المسند لا من الاسم المقروء في موضعها، فقد يكون أحد هذه الأسماء في السند فعلًا.",
   "Names at the end of the isnad that this score leaves out:": "أسماء في آخر الإسناد لا تحسبها هذه الدرجة:", "(shown at the end of the chain below)": "(مذكورة في آخر السند أدناه)",
@@ -961,7 +986,7 @@ const AR_UI = {
   ": a narrator rebuilt from Taqrib cross-references rather than a full Tahdhib biography. Evidence is thinner.": ": راوٍ أُعيد بناؤه من إحالات التقريب، لا من ترجمة كاملة في تهذيب الكمال. وأدلته أقل.",
   ": the badge follows the biographies (audit B7), not the engine's own mark, which is wrong for at least 412 narrators and missing for at least 237. Where the two differ, the narrator's page says so. The stored scores still use the engine's mark. No badge means that no clear statement was found, not that he was not a Companion.": ": تتبع الشارة كتب التراجم (الفحص B7)، لا علامة المحرّك، فهي خاطئة عند 412 راويًا على الأقل، وناقصة عند 237 على الأقل. وحيث يختلفان تذكر صفحة الراوي ذلك. وما زالت الدرجات المخزّنة تستعمل علامة المحرّك. وغياب الشارة يعني أنه لم يوجد نص صريح، لا أنه ليس صحابيًّا.",
   "Wrong person": "راوٍ آخر",
-  ": a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11), or the text only says «his uncle», «his mother» or the like and the engine looked the word up as a name (audit D6), or it names nobody there, only «a man», «that» or a piece of a sentence (audits B13 and B15), or it says «his grandfather» or «his grandmother» and the engine took someone else (audit B14). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.": ": علامة على رابط يشير إلى غير من يقصده النص: فإما أن الاسم المكتوب لا يمكن أن يكون لهذا الراوي (الفحص B10)، أو أنه يمكن لكن المقصود شخص آخر بهذا الاسم أو اللقب (الفحص B11)، أو أن النص يقول فقط «عمه» أو «أمه» أو نحو ذلك فبحث المحرّك عن الكلمة كأنها اسم (الفحص D6)، أو أنه لا يسمّي أحدًا هناك، بل فيه «رجل» أو «ذلك» أو جزء من جملة (الفحصان B13 وB15)، أو أنه يقول «جده» أو «جدته» فأخذ المحرّك شخصًا آخر (الفحص B14). ومجموع ذلك قريب من رابط من كل أربعة. وعبارة «على الأرجح» لأقل الفحوص يقينًا، وقد تكون فيه نحو علامة من كل خمس عشرة خاطئة. وإذا دخل رابط كهذا في درجة، فالدرجة المخزّنة ما زالت تستعمل ذلك الراوي. وقد يكون رابط بلا علامة خاطئًا أيضًا.",
+  ": a mark on a link that goes to someone else than the text means: the written name cannot be that narrator's (audit B10), or it could be, but another person of that name or by-name is meant (audit B11), or the text only says «his uncle», «his mother» or the like and the engine looked the word up as a name (audit D6), or it names nobody there, only «a man», «that» or a piece of a sentence (audits B13 and B15), or it says «his grandfather» or «his grandmother» and the engine took someone else (audit B14), or the row opens with the right name but is about people whom that narrator does not name (audit B22). Together that is almost one link in four. «Probably» marks the least certain check, where about one mark in fifteen may be false. Where such a link enters a score, the stored score still uses that narrator. A link without the mark can be wrong too.": ": علامة على رابط يشير إلى غير من يقصده النص: فإما أن الاسم المكتوب لا يمكن أن يكون لهذا الراوي (الفحص B10)، أو أنه يمكن لكن المقصود شخص آخر بهذا الاسم أو اللقب (الفحص B11)، أو أن النص يقول فقط «عمه» أو «أمه» أو نحو ذلك فبحث المحرّك عن الكلمة كأنها اسم (الفحص D6)، أو أنه لا يسمّي أحدًا هناك، بل فيه «رجل» أو «ذلك» أو جزء من جملة (الفحصان B13 وB15)، أو أنه يقول «جده» أو «جدته» فأخذ المحرّك شخصًا آخر (الفحص B14)، أو أن الترجمة تبدأ بالاسم الصحيح لكنها لمن أبهمهم ذلك الراوي (الفحص B22). ومجموع ذلك قريب من رابط من كل أربعة. وعبارة «على الأرجح» لأقل الفحوص يقينًا، وقد تكون فيه نحو علامة من كل خمس عشرة خاطئة. وإذا دخل رابط كهذا في درجة، فالدرجة المخزّنة ما زالت تستعمل ذلك الراوي. وقد يكون رابط بلا علامة خاطئًا أيضًا.",
   "Chain ends too early": "السند ينتهي قبل تمامه",
   ": a mark behind a stored chain that stops before the isnad does (audit B16, Six Books and Musnad Aḥmad only). The names the text goes on with stand behind the last card; they are no cards, because the engine never looked them up. That is so in 68% of these chains, and 73% of the scored hadiths there use one, so their scores leave out at least one step, often the Companion.": ": علامة بعد سند مخزَّن يقف قبل نهاية الإسناد (الفحص B16، في الكتب الستة ومسند أحمد فقط). والأسماء التي يتابع بها النص مذكورة بعد البطاقة الأخيرة، وليست بطاقات لأن المحرّك لم يبحث عنها أصلًا. وهذا حال 68% من هذه الأسانيد، و73% من الأحاديث ذات الدرجة في هذه الكتب تستعمل واحدًا منها، فدرجاتها تترك خطوة على الأقل، هي الصحابي في كثير من الأحيان.",
   "Fault of reading": "خلل في القراءة",
