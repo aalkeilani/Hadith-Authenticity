@@ -1,0 +1,89 @@
+"""B23: one-word given names such as «الأسود» that go to a wrong man of that name (tools/audits/given_names.py)."""
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools" / "audits"))
+import given_names as T  # noqa: E402
+
+REPORT = json.loads((T.DOCS / "given_names.json").read_text(encoding="utf-8"))
+LINES = [json.loads(line) for line in (T.DOCS / "given_names_units.jsonl").read_text(encoding="utf-8").splitlines()]
+LINKS = {(r["book"], r["pos"], w[0], w[1]): w[2:] for r in LINES for w in r["wrong"]}
+TABLE = T.read_table()
+
+
+class TestRules(unittest.TestCase):
+    def test_what_fits_a_rule(self):
+        for rule, name, expected in (("", "زيد", True), ("زيد|عمر", "عمر", True), ("هشام", "هشام بن حسان", False), ("هشام*", "هشام بن حسان", True),
+                                     ("^", "^", True), ("^", "زيد", False), ("زيد", "$", False)):
+            self.assertEqual(T.fits(rule, name), expected, (rule, name))
+
+    def test_the_men_beside_a_link(self):
+        chain = [["إبراهيم", 1, False], ["الأسود", 2, False]]
+        self.assertEqual((T.beside(chain, 0), T.beside(chain, 1)), (("^", "الاسود"), ("ابراهيم", "$")))
+
+    def test_only_open_links_of_a_listed_pair(self):
+        chain = [["ايوب", 7, False], ["ايوب", 7, False], ["ايوب", 7, True], ["ايوب", None, False], ["ايوب", 8, False], ["ابو عوانه", 9, False]]
+        units = [{"book": "b", "pos": 0, "chains": [chain, [["ابو عوانه", 9, False]]]}]
+        found = T.find(units, lambda w: (w,), {("ايوب", 7), ("ابو عوانه", 9)}, {("b", 0, 0, 1)})
+        self.assertEqual(set(found), {("b", 0, 0, 0), ("b", 0, 1, 0)})          # B11 asks «أبو عوانة» after the first link
+
+    def test_generations(self):
+        self.assertEqual(T.generations_after(0, 1, [9, 5], [None, None]), 4)
+        self.assertEqual(T.generations_after(0, 1, [9, None], [200, 100]), 4)
+        self.assertIsNone(T.generations_after(0, 1, [9, None], [200, None]))
+
+
+class TestJudge(unittest.TestCase):
+    CHAINS = [[["شعبة", 1, False], ["الحكم", 7, False]], [["الحكم", 7, False]], [["زيد", 1, False], ["الحكم", 7, False]]]
+    FOUND = {("b", p, 0, len(c) - 1): ("الحكم", c) for p, c in enumerate(CHAINS)}
+
+    def test_the_first_line_that_fits_counts(self):
+        table = {("الحكم", 7): [("^", "", "", 1, "right", None), ("شعبه", "", "", 1, "namesake", 9), ("", "", "", 1, "open", None)]}
+        self.assertEqual(list(T.judge(self.FOUND, table).values()), [("namesake", 9), ("right", None), ("open", None)])
+
+    def test_the_table_must_fit_the_data(self):
+        rest = ("", "", "", 3, "open", None)
+        for lines in ([("^", "", "", 1, "right", None)], [(*rest[:3], 2, *rest[4:])], [rest, ("زيد", "", "", 1, "right", None)]):
+            with self.assertRaises(ValueError):
+                T.judge(self.FOUND, {("الحكم", 7): lines})
+
+    def test_bad_lines_are_refused(self):
+        good = "الحكم\t7\tشعبه\t\t\t2\tnamesake\t9"
+        for lines in ([good, good], [good.replace("\t9", "\t7")], [good.replace("namesake", "right")], [good.replace("namesake\t9", "?\t")]):
+            with tempfile.TemporaryDirectory() as d:
+                path = Path(d) / "t.tsv"
+                path.write_text("\n".join(["\t".join(T.FIELDS), *lines]) + "\n", encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    T.read_table(path)
+
+
+class TestDelivered(unittest.TestCase):
+    def test_counts(self):
+        self.assertEqual((REPORT["listed"], REPORT["total"]), (4180, {"links": 2666, "hadiths": 2313, "scored": 1965}))
+        self.assertEqual(REPORT["verdicts"], {"namesake": 2666, "open": 25, "right": 57, "unread": 1432})
+        lines = [line for rules in TABLE.values() for line in rules]
+        self.assertEqual({v: sum(line[3] for line in lines if line[4] == v) for v in REPORT["verdicts"]}, REPORT["verdicts"])
+        self.assertEqual((len(LINES), len(LINKS)), (REPORT["total"]["hadiths"], REPORT["total"]["links"]))
+        self.assertEqual(sum(w[1] is not None for w in LINKS.values()), REPORT["likely row"])
+
+    def test_no_earlier_file_has_them(self):
+        self.assertEqual(set(LINKS) & (T.marked(T.EARLIER) | set(T.pl.read_table()) | T.his_entry()), set())
+
+    def test_known_cases(self):
+        for key, likely in ((("ahmad", 25173, 0, 3), 504),             # Ibrahim from al-Aswad: b. Yazid
+                            (("bukhari", 6278, 0, 2), 1336),           # Shu'ba from al-Hakam: b. 'Utayba
+                            (("nasai", 1022, 0, 5), 9154),             # 'Alqama from Ibn Mas'ud: b. Qays
+                            (("abudawud", 5047, 0, 3), 9380),          # Hisham from Muhammad: Ibn Sirin
+                            (("tirmidhi", 703, 0, 3), 5038),           # Tirmidhi says himself: Ibn Abi Layla
+                            (("ahmad", 8837, 0, 2), None)):            # Hammad from Muhammad: Ibn Sirin or Ibn Ziyad
+            self.assertEqual(LINKS[key][1:], [likely, ["namesake"]], key)
+        self.assertNotIn(("tirmidhi", 622, 0, 2), LINKS)               # here al-Hasan is b. 'Umara
+        self.assertNotIn(("ahmad", 8154, 0, 0), LINKS)                 # Ahmad's own teacher al-Aswad is Shadhan
+
+
+if __name__ == "__main__":
+    unittest.main()

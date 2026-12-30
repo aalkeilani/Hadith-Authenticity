@@ -124,6 +124,43 @@ The numbers above this section are B11's own and do not include these 866.
 Files: `by_name_links.tsv`, `by_name_links.json`, `by_name_links_units.jsonl`. To repeat it (half a minute): `python tools/audits/by_name_links.py DIR/written_names.jsonl --write`.
 Test: `tests/test_by_name_links.py`.
 
+## Given names that go to a wrong man (B23, 2026-12-30)
+
+B11 and B18 left one-word given names open: «إبراهيم عن الأسود», «الحكم», «أيوب». B23 asks where the man linked lived two generations or more after the man who is said to
+have heard him, reads the pairs of name and row found there or beside them, and judges them by the men before and after.
+
+1. **2,666 more links are wrong**, on 2,313 hadiths. The Explorer now marks them; 2,580 name the row that is likely meant.
+2. **1,965 stored scores use one.** Counting B10 to B22 as well, 40,965 of 60,842 scored hadiths (67%) rest on at least one marked link, 526 more than before.
+3. **Five names make up two thirds:** Ayyūb, Muḥammad, al-Aswad, Ibrāhīm and al-Ḥakam.
+
+| Written | Wrong links | Goes to | Meant |
+|---|---|---|---|
+| أيوب | 494 of 494 | Ayyūb b. Bashīr b. Kaʿb, an unknown man (615) | al-Sakhtiyānī, 9823 |
+| محمد | 406 of 406 | al-Zuhrī (9437) | after Hishām, Ayyūb, ʿAwf and others: Ibn Sīrīn, 9380 (295); before Abū Salama: Muḥammad b. ʿAmr, 9421 |
+| الأسود | 362 of 365 | al-Aswad b. ʿĀmir, died 208 (498) | after Ibrāhīm: al-Aswad b. Yazīd, 504 |
+| إبراهيم | 322 of 341 | Ibn Ṭahmān (212), al-Jūzajānī, died 259 (8602), and two others | mostly al-Nakhaʿī, 8601 |
+| الحكم | 238 of 241 | ʿAbd al-Wahhāb al-Thaqafī (3577), al-Ḥakam b. Mūsā (8688), and one other | al-Ḥakam b. ʿUtayba, 1336 |
+| هاشم | 174 of 174 | his grandson Abū Bakr b. al-Naḍr (6640) | Aḥmad's teacher Hāshim b. al-Qāsim, 5982 |
+| هشام | 103 of 103 | Hishām b. ʿAmmār (6025) | before Maʿmar: Hishām b. Yūsuf, 6030; else mostly al-Dastuwāʾī, 6022 |
+| حماد before Ibrāhīm or Saʿīd b. Jubayr, or after Shuʿba | 80 | Ḥammād b. Salama (1376), Ḥammād b. Zayd (1375) | Ḥammād b. Abī Sulaymān, 8694 |
+| أبو عوانة, first link | 67 | Yazīd b. ʿAṭāʾ (10973), one other | al-Waḍḍāḥ, 9608 |
+
+**How it was done.** `given_names.py --late` lists 537 links behind a one-word name with a man two generations too late. That is a question, not a verdict: for «مسدد» or «قتيبة» the
+row is right, and the *student* is the wrong one. 42 pairs of name and row (with the five for B11's by-names as a first link) were then judged from the names before and after. The verdicts
+stand in `given_names.tsv` as rules, the first that fits counts («after Shuʿba», «before Maʿmar»). Large groups were judged as groups; about 400 links of the small and mixed groups were read one by one. Afterwards I read
+50 random marks once more: no false alarm. That is the same reader twice, not a second reader.
+
+**Of the 4,180 links to these pairs** 57 are right, 25 stay open and 1,432 were not judged. The last are «حماد» for Ḥammād b. Salama and Ḥammād b. Zayd (1,357), where only the
+places named above were read, and «أشعث» (75): Ibn Sawwār, al-Ḥumrānī or another.
+
+**Weaker likely rows.** «محمد عن عبدة» as Bukhārī's own teacher (17) is shown as Ibn Salām, 4936, which is the usual reading. A bare «شريك», «يعقوب» or «هشام» rests on the student and teacher alone.
+
+**Not checked.** The hand-read Bukhari drafts (development half) contain one of these links only, so they say nothing here. The search needs a generation or death year in both rows; men of the same
+or the next generation are not found by it. Two big ones were seen on the way and are queued as B27: «يحيى» → Yaḥyā b. Maʿīn (471 links) and «إسماعيل» → Ismāʿīl b. ʿAyyāsh (468).
+
+Files: `given_names.tsv`, `given_names.json`, `given_names_units.jsonl`. To repeat it (half a minute): `python tools/audits/given_names.py DIR/written_names.jsonl --write`.
+Test: `tests/test_given_names.py`.
+
 ## For Pax
 
 1. **Should the binder get a list of by-names?** Ten names repair 6,886 links, and it is the safest of the four checks. The table in B18 gives more names; «الأنصاري» and «الماجشون» need the neighbour too.
