@@ -10,6 +10,8 @@ Task B20, 2026-12-29. A proposal beside the canonical files: nothing in `data/` 
 3. **Do not adopt the new scores yet.** The new reader finds the last man, but the engine's binder often gives him the wrong row. **ʿĀʾisha stands last in 5,633 chains and gets her own row in none.** Ibn ʿUmar gets his in 524 of 4,014,
    and is mostly taken for his father. The binder has to be repaired first, or together with the reader (queued as B24).
 
+**Continued in `famous.md` (B24):** a table of 117 Companions puts the last man right. It needs Ibn ʿUmar's death year corrected first. `main` has since repaired most of these links.
+
 ## What the trial does
 
 `tools/chain_reader/reader.py` reads the same texts as the engine, with other rules:
