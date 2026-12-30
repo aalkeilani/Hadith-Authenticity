@@ -161,6 +161,47 @@ or the next generation are not found by it. Two big ones were seen on the way an
 Files: `given_names.tsv`, `given_names.json`, `given_names_units.jsonl`. To repeat it (half a minute): `python tools/audits/given_names.py DIR/written_names.jsonl --write`.
 Test: `tests/test_given_names.py`.
 
+## Given names that go to a man of the same or the next generation (B27, 2026-12-30)
+
+B23 looked only where the bound man lived two generations too late. B27 takes the pairs it left: «يحيى», «إسماعيل», «خالد», «أبيه», the rest of «حماد» and «أشعث», and
+other frequent pairs of the same kind, such as «نافع».
+
+1. **3,739 more links are wrong**, on 3,454 hadiths. With B23 the file holds 6,405 links on 5,555 hadiths; 6,301 name the row that is likely meant.
+2. **Counting B10 to B22 as well, 41,803 of 60,842 scored hadiths (69%) rest on at least one marked link**, 838 more than after B23.
+3. **Three names make up two thirds:** Yaḥyā, Nāfiʿ and Ismāʿīl.
+
+| Written | Wrong links | Goes to | Meant |
+|---|---|---|---|
+| يحيى | 1274 of 2105 | Ibn Maʿīn (9649), Yaḥyā b. Saʿīd al-Anṣārī (6241), al-Qaṭṭān (9637) | Aḥmad's own teacher and after Musaddad, ʿAmr b. ʿAlī and others: al-Qaṭṭān, 9637; after Hishām, Shaybān, al-Awzāʿī: Ibn Abī Kathīr, 9645; after Yazīd b. Hārūn: al-Anṣārī, 6241 |
+| نافع | 670 of 689 | Nāfiʿ b. Jubayr (5826) | Ibn ʿUmar's client, 5837 |
+| إسماعيل | 455 of 468 | Ismāʿīl b. ʿAyyāsh (474) | before Mālik: Ibn Abī Uways, 463; before Qays: Ibn Abī Khālid, 446; Aḥmad's teacher: Ibn ʿUlayya, 423; after ʿAlī b. Ḥujr or Sulaymān b. Dāwūd mostly Ibn Jaʿfar, 439 |
+| يعقوب | 401 of 402 | al-Fasawī, died 277 (9680) | Aḥmad's teacher Yaʿqūb b. Ibrāhīm b. Saʿd, 6441 |
+| حماد | 240 more | Ḥammād b. Zayd (1375), Ḥammād b. Salama (1376) | the other one of the two, where the student is known to mean him |
+| خالد | 174 of 644 | al-Ḥadhdhāʾ (1548), Ibn al-Ḥārith (1493) | after Wahb b. Baqiyya, ʿAmr b. ʿAwn, Musaddad: al-Ṭaḥḥān, 8711; after al-Layth: al-Jumaḥī, 8717 |
+| عكرمة | 164 of 165 | ʿIkrima b. Khālid (3882) | Ibn ʿAbbās's client, 9152 |
+| ابن علية | 116 of 116 | his grandson Ḥammād b. Ismāʿīl (1365) | Ismāʿīl b. ʿUlayya, 423 |
+| سويد | 83 of 83 | Suwayd b. ʿAbd al-ʿAzīz (2352) | Suwayd b. Naṣr, 2360 |
+| أيوب | 54 of 54 | an Ayyūb who died about 247 (630) | al-Sakhtiyānī, 9823 |
+| يعلى | 50 of 52 | Yaʿlā b. Abī Yaḥyā (6481) | mostly Yaʿlā b. ʿUbayd, 6474 |
+
+«أبيه» goes to a stranger 32 times (rows 10764, 694, 3967); the father is known in 27 of them. For row 6624, which B27 was also asked to check, all 13 links are right: Abū Bakr b.
+ʿAbd al-Raḥmān is the father there. These 32 carry the check «name», because the row is someone else altogether; all others carry «namesake».
+
+**The other direction.** 3,525 links with a one-word name go to a man who died long before the student (four generations or 100 years by the table). In the 70 most frequent pairs the cause is nearly always
+the *student*, a wrong row or one with a wrong date («حماد» → Ḥammād b. Usāma, «جرير» → row 5145). Two pairs were wrong themselves: «هبيرة» (5, meant is Ibn Yarīm, 5994) and «أنس» → Anas b.
+Ḥakīm (8 of 11). So this search finds wrong students, not wrong teachers.
+
+**How it was done.** As in B23: rules by the men before and after, in `given_names.tsv`. The small and mixed groups were read link by link, the large ones judged as groups. I read 70 random new marks
+once more: no false alarm. That is the same reader twice, not a second reader.
+
+**Weaker likely rows.** A bare «يحيى» as Aḥmad's own teacher is taken for al-Qaṭṭān; where the next man is Sufyān (52 links) it could sometimes be Yaḥyā b. Ādam. «حماد» is decided by the student alone, by the
+usual rule (al-Tabūdhakī and Ḥajjāj b. Minhāl mean Ibn Salama; Qutayba, Musaddad and Sulaymān b. Ḥarb mean Ibn Zayd). That rule is from general knowledge of the discipline; I did not look it up. «عكرمة» after Qatāda (49) could in a few places be Ibn Khālid after all.
+
+**Left open: 122 links** in the whole file, among them 34 of Bukhari's «يحيى» before Wakīʿ, ʿAbd al-Razzāq and others: several teachers of his fit, perhaps even Ibn Maʿīn. **Not judged: 611** («حماد» 582, «أشعث» 29), where the student heard both men.
+
+**Not checked.** The hand-read Bukhari drafts (development half) hold none of these links: 0 of the 133 right ones is marked, and the 80 wrong ones left there are other cases. «هشام» → Hishām b. ʿUrwa (1,077 links, 141 of them
+before Qatāda) and «عائشة» → 9256 (139) were seen and not judged (queued as B32).
+
 ## For Pax
 
 1. **Should the binder get a list of by-names?** Ten names repair 6,886 links, and it is the safest of the four checks. The table in B18 gives more names; «الأنصاري» and «الماجشون» need the neighbour too.

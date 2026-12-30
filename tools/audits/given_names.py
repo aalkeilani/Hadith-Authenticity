@@ -1,4 +1,4 @@
-"""B23: one-word given names («الأسود», «الحكم», «أيوب») that go to a wrong man of that name.  Read-only over data/.
+"""B23 and B27: one-word given names («الأسود», «الحكم», «أيوب») that go to a wrong man of that name.  Read-only over data/.
 
     python tools/audits/written_names.py --work DIR --workers 12         (about 5 minutes, needs numpy and scipy)
     python tools/audits/given_names.py DIR/written_names.jsonl [--late] [--list] [--write]
@@ -8,12 +8,14 @@ B18 (by_name_links.py) took by-names only.  So «إبراهيم عن الأسو�
 
 --late prints where to look: unmarked links behind a one-word name whose man lived two generations or more after the man who
 is said to have heard him.  That is a question, not a verdict: in about half of them the *student* is the wrong row.
+B27 added men of the same or the next generation («يحيى» for Ibn Ma'in), which no such question finds.
 The pairs of name and row that proved wrong there, or beside them, were read from the men before and after in all their
 chains.  The verdicts are in docs/proposals/given_names.tsv.  For each pair the FIRST line that fits a link counts:
     before, after   the name of the man before (the student) and after (the teacher): «a|b», «a*» for names that open so,
                     «^» and «$» for none; empty for any
     link            one link only, book@position:chain:link
     namesake   another man is meant (the likely row where it is clear)      right    the row fits
+    name       the row is someone else altogether: «his father» bound to a stranger (with the likely row, as above)
     open       I could not tell                                             unread   not judged: this part of the pair was not read
 Last come the by-names of B11 as a chain's first link (`OWNER`), which B11 does not ask.
 The tool stops if a link of a listed pair has no line, or a line fits another number of links than it says.
@@ -35,7 +37,8 @@ from unnamed_rows import EARLIER as BEFORE_B22, ROWS as UNNAMED_ROWS, dump_lines
 
 TABLE = DOCS / "given_names.tsv"
 FIELDS = ("name", "row", "before", "after", "link", "links", "verdict", "likely")
-VERDICTS = ("namesake", "right", "open", "unread")
+WRONG = ("namesake", "name")
+VERDICTS = (*WRONG, "right", "open", "unread")
 EARLIER = (*BEFORE_B22, "unnamed_rows")
 FIRST = {"ابو عوانه", "ابن ابي مليكه", "ابن شهاب"}            # by-names of B11 without «ال», as a chain's first link
 KIN = {"ابيه", "ابي", "ابوه", "جده", "جدي", "ابن", "عمه", "عمي", "امه"}      # looked up by another rule, or no name
@@ -87,7 +90,7 @@ def read_table(path=TABLE):
     out = defaultdict(list)
     for name, row, before, after, link, links, verdict, likely in (line.split("\t") for line in lines):
         likely = int(likely) if likely else None
-        if verdict not in VERDICTS or likely == int(row) or likely is not None and verdict != "namesake":
+        if verdict not in VERDICTS or likely == int(row) or likely is not None and verdict not in WRONG:
             raise ValueError(f"{name} {row} {before} {after} {link}: verdict {verdict}, likely {likely}")
         out[name, int(row)].append((before, after, link, int(links), verdict, likely))
     return dict(out)
@@ -133,7 +136,7 @@ def late(units, forms, known, before, generation, death):
 
 
 def report(verdicts, found, chains, fused, before):
-    marks = {k: v for k, v in sorted(verdicts.items()) if v[0] == "namesake"}
+    marks = {k: v for k, v in sorted(verdicts.items()) if v[0] in WRONG}
     scored, scored_before = scored_with(fused, marks, chains), scored_with(fused, before, chains)
     books, lines, pairs = defaultdict(Counter), defaultdict(list), defaultdict(Counter)
     for (book, pos, c, i), (verdict, likely) in marks.items():

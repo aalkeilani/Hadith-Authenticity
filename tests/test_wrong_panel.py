@@ -84,10 +84,10 @@ class TestRealFile(unittest.TestCase):
                          {"wrong_links": sum(len(r["wrong"]) for r in lines), "wrong_links_units": len(units), "wrong_links_left_out": 0})
         self.assertEqual(self.stats["wrong_links_likely"] + self.stats["wrong_links_likely_hidden"],
                          sum(w[3] is not None for r in lines for w in r["wrong"]))
-        self.assertEqual((self.stats["wrong_links"], self.stats["wrong_links_units"]), (65207 + 10550 + 564 + 744 + 22 + 459 + 866 + 1149 + 2666, REPORT["units: any"] + 147 + 283 + 5 + 179 + 367 + 316 + 620))
+        self.assertEqual((self.stats["wrong_links"], self.stats["wrong_links_units"]), (65207 + 10550 + 564 + 744 + 22 + 459 + 866 + 1149 + 6405, REPORT["units: any"] + 147 + 283 + 5 + 179 + 367 + 316 + 1737))
         self.assertEqual(self.stats["wrong_links_kin"], sum(b["bound"] for b in KIN.values()) + 2)            # D6 and B22
         self.assertEqual(self.stats["wrong_links_nobody"], NOBODY["bound"] + 124 + 112 + 3 + 11)   # B13, B15, B18 and B22
-        self.assertEqual(self.stats["wrong_links_namesake"] + self.stats["wrong_links_probable"], REPORT["wrong"] + 7 + 3 + 863 + 31 + 2666)  # 7 men before a grandfather (B14), 3 of B15, B18, B22, B23
+        self.assertEqual(self.stats["wrong_links_namesake"] + self.stats["wrong_links_probable"], REPORT["wrong"] + 7 + 3 + 863 + 31 + 6373)  # 7 men before a grandfather (B14), 3 of B15, B18, B22, B23 and B27
         self.assertEqual(self.stats["wrong_links_self"], 602)
         self.assertEqual(self.stats["wrong_links_grandfather"], 15)
         self.assertEqual(self.stats["wrong_links_probable"], 778 + 670)
@@ -132,7 +132,7 @@ class TestRealFile(unittest.TestCase):
 
     def test_the_given_names_keep_their_likely_rows(self):
         rows = {r[:4]: r for r in self.rows if r[:4] in GIVEN_NAME}
-        self.assertEqual(len(rows), 2666)
+        self.assertEqual(len(rows), 6405)
         for key, (_, _, written, likely, checks) in GIVEN_NAME.items():          # chosen by hand: none is held back
             self.assertEqual(rows[key][4:], (written, likely, *checks))
 
