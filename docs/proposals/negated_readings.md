@@ -12,7 +12,7 @@ While these sentences were put on the narrator pages, each doubtful one was read
 - **91 of the 404 verdicts, on 67 rows, are about another man** (86 of them in the fit). The Tahdhīb's text was not cut at every printed heading, so the next man's biography stands in the same row. Row 5914, the Companion
   Abū Bakra, holds the words about Abū Dāwūd al-Aʿmā; row 4759 (Muḥammad b. Isḥāq b. Manṣūr) those about Ibn Isḥāq. In 3 more the sentence is about a father, a son or a third man. This report knew of one such case, Sālim (1965).
 - For these the right value is no value at all. «ليس بثقة» must not be put in the place of «ثقة»: 58 of the 270 "not trustworthy" verdicts are of this kind, on 48 rows. So "224 narrators change" and "5,227 scores would
-  change" include men who were lowered for words about someone else. **Do not use them as a repair.** They were not worked out again, because the other verdicts on those rows need the same check first (B26).
+  change" include men who were lowered for words about someone else. **Do not use them as a repair.** B26 has worked them out again: 231 narrators and 5,232 scores (`merged_biographies.md`).
 - **Two verdicts are misjudged below.** Row 1213, «ما علمته ثقة», stands among words of praise and means "trustworthy, as far as I knew": the stored word is right. Row 4298, "is his hadith not written? He said: yes, it is": there
   «يكتب حديثه» is right and «لا يكتب حديثه» is false.
 - `negated_readings_about.tsv` lists every case with the man who is meant. `tools/audits/negated_about.py` checks it against the source.

@@ -1,0 +1,421 @@
+{
+ "entries": {
+  "entries": 10456,
+  "in_the_book_itself": 10415,
+  "begin_in_the_middle_of_a_text": 63,
+  "with_another_man": 4409,
+  "with_another_biography_of_its_own_number_or_sigla": 2825,
+  "of_these_two_titles_on_one_page": 1371,
+  "of_these_a_man_without_an_entry": 1444,
+  "men_with_a_heading_but_no_entry": 1570,
+  "of_them_with_a_row_in_the_table": 1237,
+  "numbers_printed_for_two_men": {
+   "numbers": 606,
+   "most_between": [
+    3416,
+    3983
+   ]
+  }
+ },
+ "rows": {
+  "rows": 11047,
+  "without_a_man_of_their_own": 129,
+  "that_join_two_numbered_men": 251,
+  "of_these_the_same_printed_number": 109
+ },
+ "verdicts": {
+  "of_another_man": 2261,
+  "rows": 712,
+  "in_the_fit": 1622,
+  "rows_in_the_fit": 612,
+  "nothing_left_of_the_verdict": 2054,
+  "words": 2784,
+  "words_by_cause": {
+   "same page": 190,
+   "joined": 125,
+   "no title": 2469
+  },
+  "words_of_a_man_with_a_row": 2446,
+  "words_his_row_holds_too": 2270,
+  "men_without_a_row": 142,
+  "sentences: his": 12321,
+  "other man's words not in the row": 369,
+  "sentences: other": 3432,
+  "sentences: his and another's": 505,
+  "verdicts that both men have": 238,
+  "verdicts also taken from another book (left alone)": 23
+ },
+ "companions": {
+  "flags_set_by_words_about_another_man": 253,
+  "verdict_of_B9": {
+   "not": 65,
+   "unknown": 66,
+   "companion": 14,
+   "disputed": 5,
+   "no narrator": 103
+  },
+  "rows_of_companions_with_verdicts_of_others": 42
+ },
+ "graph": {
+  "rows": 435,
+  "links_of_these_rows": 5112,
+  "rows_whose_other_man_has_a_row": 254,
+  "links_of_those": 2875,
+  "of_them_also_links_of_the_other_man": 875
+ },
+ "effect": {
+  "b21_again": {
+   "verdicts": 404,
+   "in_the_fit": 361,
+   "narrators_whose_value_changes": 231,
+   "narrators_left_without_a_verdict": 0,
+   "memory": {
+    "falls": 168,
+    "rises": 44
+   },
+   "honesty": {
+    "falls": 179,
+    "rises": 24
+   },
+   "hadiths": {
+    "layer3_check": {
+     "hops": 2802,
+     "within_0.02": 2802,
+     "largest_gap": 0.005
+    },
+    "with_such_a_narrator": 5320,
+    "stored_score_reproduced": 5320,
+    "score_changes": 5232,
+    "falls": 3550,
+    "rises": 1682,
+    "falls_by_more_than_5_percent": 806,
+    "falls_by_more_than_20_percent": 203,
+    "median_change": -0.0138,
+    "by_book": {
+     "ahmad": 1281,
+     "ibn_hibban": 785,
+     "bukhari": 645,
+     "ibnmajah": 476,
+     "abudawud": 473,
+     "ibn_khuzayma": 423,
+     "nasai": 421,
+     "tirmidhi": 301,
+     "darimi": 244,
+     "muslim": 164,
+     "muwatta": 19
+    },
+    "largest_falls": [
+     {
+      "book": "nasai",
+      "pos": 1830,
+      "stored": 0.6895,
+      "corrected": 0.4768
+     },
+     {
+      "book": "nasai",
+      "pos": 5547,
+      "stored": 0.6895,
+      "corrected": 0.4768
+     },
+     {
+      "book": "nasai",
+      "pos": 5548,
+      "stored": 0.6895,
+      "corrected": 0.4768
+     },
+     {
+      "book": "nasai",
+      "pos": 5670,
+      "stored": 0.6895,
+      "corrected": 0.4768
+     },
+     {
+      "book": "nasai",
+      "pos": 5672,
+      "stored": 0.6895,
+      "corrected": 0.4768
+     },
+     {
+      "book": "ibnmajah",
+      "pos": 3575,
+      "stored": 0.3328,
+      "corrected": 0.1267
+     },
+     {
+      "book": "tirmidhi",
+      "pos": 1223,
+      "stored": 0.5362,
+      "corrected": 0.3708
+     },
+     {
+      "book": "nasai",
+      "pos": 5545,
+      "stored": 0.5362,
+      "corrected": 0.3708
+     },
+     {
+      "book": "nasai",
+      "pos": 5585,
+      "stored": 0.5362,
+      "corrected": 0.3708
+     },
+     {
+      "book": "nasai",
+      "pos": 5648,
+      "stored": 0.5362,
+      "corrected": 0.3708
+     },
+     {
+      "book": "nasai",
+      "pos": 5659,
+      "stored": 0.5362,
+      "corrected": 0.3708
+     },
+     {
+      "book": "nasai",
+      "pos": 5677,
+      "stored": 0.5362,
+      "corrected": 0.3708
+     }
+    ]
+   }
+  },
+  "other_men": {
+   "verdicts": 2261,
+   "in_the_fit": 1622,
+   "narrators_whose_value_changes": 597,
+   "narrators_left_without_a_verdict": 91,
+   "memory": {
+    "falls": 370,
+    "rises": 217
+   },
+   "honesty": {
+    "falls": 375,
+    "rises": 79
+   },
+   "hadiths": {
+    "layer3_check": {
+     "hops": 5879,
+     "within_0.02": 5879,
+     "largest_gap": 0.005
+    },
+    "with_such_a_narrator": 14925,
+    "stored_score_reproduced": 14925,
+    "score_changes": 14777,
+    "falls": 7279,
+    "rises": 7498,
+    "falls_by_more_than_5_percent": 966,
+    "falls_by_more_than_20_percent": 45,
+    "median_change": 0.0008,
+    "by_book": {
+     "ahmad": 6569,
+     "ibn_hibban": 1629,
+     "nasai": 1009,
+     "darimi": 888,
+     "tirmidhi": 851,
+     "abudawud": 850,
+     "bukhari": 823,
+     "ibnmajah": 753,
+     "ibn_khuzayma": 674,
+     "muslim": 655,
+     "muwatta": 76
+    },
+    "largest_falls": [
+     {
+      "book": "ibnmajah",
+      "pos": 478,
+      "stored": 0.3733,
+      "corrected": 0.1281
+     },
+     {
+      "book": "ibnmajah",
+      "pos": 440,
+      "stored": 0.208,
+      "corrected": 0.0726
+     },
+     {
+      "book": "ibnmajah",
+      "pos": 773,
+      "stored": 0.3422,
+      "corrected": 0.2138
+     },
+     {
+      "book": "ahmad",
+      "pos": 1751,
+      "stored": 0.4373,
+      "corrected": 0.3214
+     },
+     {
+      "book": "ahmad",
+      "pos": 16115,
+      "stored": 0.7609,
+      "corrected": 0.6522
+     },
+     {
+      "book": "abudawud",
+      "pos": 1598,
+      "stored": 0.8115,
+      "corrected": 0.7045
+     },
+     {
+      "book": "bukhari",
+      "pos": 1075,
+      "stored": 0.6718,
+      "corrected": 0.5715
+     },
+     {
+      "book": "muslim",
+      "pos": 2737,
+      "stored": 0.8462,
+      "corrected": 0.7471
+     },
+     {
+      "book": "muslim",
+      "pos": 3499,
+      "stored": 0.8462,
+      "corrected": 0.7471
+     },
+     {
+      "book": "ahmad",
+      "pos": 12180,
+      "stored": 0.8462,
+      "corrected": 0.7471
+     },
+     {
+      "book": "ahmad",
+      "pos": 12192,
+      "stored": 0.8462,
+      "corrected": 0.7471
+     },
+     {
+      "book": "tirmidhi",
+      "pos": 3574,
+      "stored": 0.6763,
+      "corrected": 0.5797
+     }
+    ]
+   }
+  },
+  "both": {
+   "verdicts": 2569,
+   "in_the_fit": 1894,
+   "narrators_whose_value_changes": 757,
+   "narrators_left_without_a_verdict": 91,
+   "memory": {
+    "falls": 495,
+    "rises": 235
+   },
+   "honesty": {
+    "falls": 517,
+    "rises": 88
+   },
+   "hadiths": {
+    "layer3_check": {
+     "hops": 8210,
+     "within_0.02": 8210,
+     "largest_gap": 0.005
+    },
+    "with_such_a_narrator": 18514,
+    "stored_score_reproduced": 18514,
+    "score_changes": 18310,
+    "falls": 9842,
+    "rises": 8468,
+    "falls_by_more_than_5_percent": 1827,
+    "falls_by_more_than_20_percent": 249,
+    "median_change": -0.0055,
+    "by_book": {
+     "ahmad": 7336,
+     "ibn_hibban": 2191,
+     "bukhari": 1323,
+     "nasai": 1319,
+     "abudawud": 1147,
+     "ibnmajah": 1093,
+     "tirmidhi": 1060,
+     "darimi": 1023,
+     "ibn_khuzayma": 951,
+     "muslim": 775,
+     "muwatta": 92
+    },
+    "largest_falls": [
+     {
+      "book": "ibnmajah",
+      "pos": 478,
+      "stored": 0.3733,
+      "corrected": 0.1266
+     },
+     {
+      "book": "nasai",
+      "pos": 1830,
+      "stored": 0.6895,
+      "corrected": 0.4768
+     },
+     {
+      "book": "nasai",
+      "pos": 5547,
+      "stored": 0.6895,
+      "corrected": 0.4768
+     },
+     {
+      "book": "nasai",
+      "pos": 5548,
+      "stored": 0.6895,
+      "corrected": 0.4768
+     },
+     {
+      "book": "nasai",
+      "pos": 5670,
+      "stored": 0.6895,
+      "corrected": 0.4768
+     },
+     {
+      "book": "nasai",
+      "pos": 5672,
+      "stored": 0.6895,
+      "corrected": 0.4768
+     },
+     {
+      "book": "ibnmajah",
+      "pos": 3575,
+      "stored": 0.3328,
+      "corrected": 0.1267
+     },
+     {
+      "book": "tirmidhi",
+      "pos": 1223,
+      "stored": 0.5362,
+      "corrected": 0.3708
+     },
+     {
+      "book": "nasai",
+      "pos": 5545,
+      "stored": 0.5362,
+      "corrected": 0.3708
+     },
+     {
+      "book": "nasai",
+      "pos": 5585,
+      "stored": 0.5362,
+      "corrected": 0.3708
+     },
+     {
+      "book": "nasai",
+      "pos": 5648,
+      "stored": 0.5362,
+      "corrected": 0.3708
+     },
+     {
+      "book": "nasai",
+      "pos": 5659,
+      "stored": 0.5362,
+      "corrected": 0.3708
+     }
+    ]
+   }
+  }
+ },
+ "other_table": {
+  "verdicts": 2261,
+  "same_words_there": 2243,
+  "used_by_the_fit_there": 1608
+ }
+}
