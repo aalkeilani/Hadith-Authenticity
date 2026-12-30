@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A24 more misread words of critics marked on the narrator page (2026-12-30), `automation/demos/2026-12-30-1130-A24.md`. Each automated run adds a note under
+**Latest demo:** A25 room for new features in the browser-only copy, nothing new to see (2026-12-30), `automation/demos/2026-12-30-1433-A25.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A25 (2026-12-30):** nothing new to see. The data of the browser-only copy is 5.4 MB smaller, so new marks fit again: 5.49 MB of its 67.11 MB limit is free, 0.09 MB before.
 - **A24 (2026-12-30):** the narrator page now also marks the words misread in the other books, with the book's name: 354 verdicts on 295 narrators. On `#/narrator/1375`, Ḥammād b. Zayd's "soft" is struck out and «أحب إلينا», "dearer to us", stands below it. In 472 verdicts the page names the critic who really said the word. Scores are unchanged.
 - **B25 (2026-12-30):** a report, no change on the pages: eight more books of criticism are misread in places. "Not trustworthy" is stored as "trustworthy" 376 times, and "feeble" is found inside «رواه», "he narrated it". Ḥammād b. Zayd (`#/narrator/1375`) is called "soft" because Abū Ḥātim said "dearer to us". Scores are unchanged.
 

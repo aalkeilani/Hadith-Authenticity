@@ -63,14 +63,32 @@ function unit(book, pos) {
   if (u.fused != null) { const s = D.sorted[book]; let lo = 0, hi = s.length; while (lo < hi) { const m = (lo + hi) >> 1; if (s[m] < u.fused) lo = m + 1; else hi = m; } u.percentile = (100 * lo / s.length).toFixed(1); }
   return u;
 }
+// A25: strings that come back are stored once (table_pack.py); files of an older export are read as they are
+function unpackSections(rows) {
+  let before = "";
+  for (const r of rows) { if (r[0] === 0) r[0] = before; else before = r[0]; }
+  return rows;
+}
+function unpackVerdicts(file) {
+  if (Array.isArray(file)) return file;
+  const full = file.v.map((v) => { const [critic, phrases, readings, scope = "GLOBAL", teacher = null] = v.map((i) => file.t[i]); return [critic, phrases, readings, scope, teacher]; });
+  return file.r.map((r) => r.map((i) => full[i]));
+}
+function unpackCandidates(file) {
+  if (!file.t) return file;
+  const of = (xs) => xs.map((i) => file.t[i]);
+  return Object.fromEntries(Object.entries(file.c).map(([k, [chains, names, fused, bottleneck, count, missing, unbound]]) =>
+    [k, [chains, names.map(of), fused, bottleneck, { text_names: count, missing_canon: of(missing), unbound_cand: of(unbound) }]]));
+}
+// end A25
 async function texts(book) {
-  if (!D.texts[book]) D.texts[book] = await getJSON(`texts_${book}.json`);
+  if (!D.texts[book]) D.texts[book] = unpackSections(await getJSON(`texts_${book}.json`));
   return D.texts[book];
 }
 async function candidate(book, pos, num) {
   // Track K candidate chain: Bukhari only, attached to the first position of a printed number
   if (book !== "bukhari") return null;
-  if (D.cand === undefined) { try { D.cand = await getJSON("cand_bukhari.json"); } catch (e) { D.cand = null; } }
+  if (D.cand === undefined) { try { D.cand = unpackCandidates(await getJSON("cand_bukhari.json")); } catch (e) { D.cand = null; } }
   const k = toAscii(num);
   if (!D.cand || !D.cand[k] || (D.byNum[book][k] || [])[0] !== pos) return null;
   const [chains, names, fused, bottleneck, check] = D.cand[k];
@@ -265,7 +283,7 @@ function hopsOf(chain) {
   }
   return out;
 }
-async function verdicts(uid) { if (!D.verdicts) D.verdicts = await getJSON("verdicts.json"); return D.verdicts[uid] || []; }
+async function verdicts(uid) { if (!D.verdicts) D.verdicts = unpackVerdicts(await getJSON("verdicts.json")); return D.verdicts[uid] || []; }
 function inverted() {
   if (D.inv) return D.inv;
   D.inv = new Map(); D.bnCount = new Map();

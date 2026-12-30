@@ -5,6 +5,8 @@ import unittest
 
 from test_arabic_help import JS, NODE, ROOT, run_node, translate
 from test_arabic_sentences import tips
+from test_short_panel import build_index  # noqa: F401  (puts explorer/ on the path)
+from table_pack import unpack_verdicts
 
 DATA = ROOT / "explorer" / "web" / "data"
 UNRECORDED = {"POS_MID", "NEG_SEVERE"}  # no document or script says what they mean
@@ -23,7 +25,7 @@ console.log(JSON.stringify({expr}));""", list(data))
 
 def used_codes():
     readings, scopes = set(), set()
-    for groups in json.loads((DATA / "verdicts.json").read_text(encoding="utf-8")):
+    for groups in unpack_verdicts(json.loads((DATA / "verdicts.json").read_text(encoding="utf-8"))):
         for g in groups or []:
             readings.update(g[2])
             scopes.add(g[3])

@@ -18,6 +18,7 @@ sys.path.insert(0, str(HERE))
 import chapter_panel  # noqa: E402
 import recut_panel  # noqa: E402
 import short_panel  # noqa: E402
+import table_pack  # noqa: E402
 import middle_panel  # noqa: E402
 import misread_panel  # noqa: E402
 import unnamed_panel  # noqa: E402
@@ -35,6 +36,24 @@ def dump(name: str, obj) -> int:
 
 def r4(x):
     return None if x is None else round(x, 4)
+
+
+def text_rows(con, book) -> list:
+    """[[section, body, note?], ...] in position order; note (R8) says why the text is not the one in matn_units.jsonl."""
+    return [[s or "", b or ""] + ([n] if n else []) for s, b, n in
+            con.execute("SELECT section, body, text_note FROM units WHERE book=? ORDER BY pos", (book,))]
+
+
+def verdict_rows(con) -> list:
+    """[[[critic, phrases, readings, scope, teacher], ...], ...], one list per narrator, by uid."""
+    return [[[g.get("critic"), g.get("phrases") or [], g.get("semantics") or [], g.get("scope_kind"), g.get("scope_teacher")]
+             for g in json.loads(groups)] for (groups,) in con.execute("SELECT groups FROM narrators ORDER BY uid")]
+
+
+def candidate_rows(con) -> dict:
+    """{num: [chains, names, fused, bottleneck, chain_check]}: Track K candidate chains (proposal, not canonical)."""
+    return {r[0]: [json.loads(r[1]), json.loads(r[2]), r4(r[3]), r[4], json.loads(r[5])] for r in con.execute(
+        "SELECT num_ascii, chains, names, fused, bottleneck, chain_check FROM candidate WHERE book='bukhari'")}
 
 
 def main():
@@ -56,32 +75,28 @@ def main():
 
     # units_<book>.json: rows = [num, fused, best_single, bottleneck, n_chains, n_used,
     #                            chains, balagha, score_core, hops, s05, s95]
-    # texts_<book>.json: [[section, body, note?], ...] in the same position order;
-    # note (R8) says why the text is not the one in matn_units.jsonl.
+    # texts_<book>.json: `text_rows` in the same position order, packed (A25, table_pack.pack_sections)
     for (book,) in con.execute("SELECT book FROM books").fetchall():
-        rows, texts = [], []
+        rows = []
         for u in con.execute(
                 "SELECT num, fused, best_single, bottleneck, n_chains, n_used, chains, balagha, "
-                "score_core, post_horizon_hops, s05, s95, section, body, text_note FROM units WHERE book=? ORDER BY pos",
+                "score_core, post_horizon_hops, s05, s95 FROM units WHERE book=? ORDER BY pos",
                 (book,)):
             rows.append([u[0], r4(u[1]), r4(u[2]), u[3], u[4], u[5], json.loads(u[6]), u[7],
                          r4(u[8]), u[9], r4(u[10]), r4(u[11])])
-            texts.append([u[12] or "", u[13] or ""] + ([u[14]] if u[14] else []))
         sizes[f"units_{book}.json"] = dump(f"units_{book}.json", rows)
-        sizes[f"texts_{book}.json"] = dump(f"texts_{book}.json", texts)
+        sizes[f"texts_{book}.json"] = dump(f"texts_{book}.json", table_pack.pack_sections(text_rows(con, book)))
 
     # narrators.json: [header, death, is_sahabi, hon, hon_sd, mem, mem_sd, n_obs,
     #                  taqrib_grade, post_key_ambiguous, n_units, companion_status?]
     # is_sahabi is the engine's mark; companion_status (B8) is what the biographies say.
-    nar, verdicts = [], []
+    nar = []
     for r in con.execute(
             "SELECT header, death, is_sahabi, hon_mean, hon_sd, mem_mean, mem_sd, n_obs, taqrib_grade, "
-            "post_key_ambiguous, n_units, groups, companion_status FROM narrators ORDER BY uid"):
-        nar.append([r[0].strip(), r[1], r[2], r[3], r[4], r[5], r[6], r[7], r[8], r[9], r[10]] + ([r[12]] if r[12] else []))
-        verdicts.append([[g.get("critic"), g.get("phrases") or [], g.get("semantics") or [],
-                          g.get("scope_kind"), g.get("scope_teacher")] for g in json.loads(r[11])])
+            "post_key_ambiguous, n_units, companion_status FROM narrators ORDER BY uid"):
+        nar.append([r[0].strip(), r[1], r[2], r[3], r[4], r[5], r[6], r[7], r[8], r[9], r[10]] + ([r[11]] if r[11] else []))
     sizes["narrators.json"] = dump("narrators.json", nar)
-    sizes["verdicts.json"] = dump("verdicts.json", verdicts)
+    sizes["verdicts.json"] = dump("verdicts.json", table_pack.pack_verdicts(verdict_rows(con)))     # A25
 
     provs = []
     flat = []
@@ -91,15 +106,13 @@ def main():
         flat += [s, t, provs.index(p)]
     sizes["edges.json"] = dump("edges.json", {"provs": provs, "flat": flat})
 
-    # cand_bukhari.json: {num: [chains, names, fused, bottleneck, chain_check]}
-    # Track K candidate chains (proposal, not canonical); loaded on demand.
+    # cand_bukhari.json: `candidate_rows`, packed (A25, table_pack.pack_candidates); loaded on demand.
     try:
-        cand = {r[0]: [json.loads(r[1]), json.loads(r[2]), r4(r[3]), r[4], json.loads(r[5])] for r in con.execute(
-            "SELECT num_ascii, chains, names, fused, bottleneck, chain_check FROM candidate WHERE book='bukhari'")}
+        cand = candidate_rows(con)
     except sqlite3.OperationalError:
         cand = {}
     if cand:
-        sizes["cand_bukhari.json"] = dump("cand_bukhari.json", cand)
+        sizes["cand_bukhari.json"] = dump("cand_bukhari.json", table_pack.pack_candidates(cand))
 
     # recut_<book>.json (R7): {pos: [kinds, segments, [names before, after] or null, [score before, after]?, [section before, after]?]}
     # Corrected texts (proposals R2-R6, R11, R13 and R14, not canonical); loaded on demand.
