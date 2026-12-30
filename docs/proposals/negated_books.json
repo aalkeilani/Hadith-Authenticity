@@ -1,0 +1,2052 @@
+{
+ "books": {
+  "jarh": {
+   "verdicts": 6101,
+   "faults": {
+    "piece": 56,
+    "denied": 48,
+    "inside": 10
+   },
+   "read_as_trustworthy": 1531,
+   "of_these_denied": 31,
+   "words": [
+    {
+     "phrase": "لين",
+     "how": "piece",
+     "verdicts": 56
+    },
+    {
+     "phrase": "ثقة",
+     "how": "denied",
+     "verdicts": 31
+    },
+    {
+     "phrase": "يكتب حديثه",
+     "how": "inside",
+     "verdicts": 10
+    },
+    {
+     "phrase": "متروك",
+     "how": "denied",
+     "verdicts": 6
+    },
+    {
+     "phrase": "صدوق",
+     "how": "denied",
+     "verdicts": 3
+    },
+    {
+     "phrase": "حجة",
+     "how": "denied",
+     "verdicts": 3
+    },
+    {
+     "phrase": "منكر الحديث",
+     "how": "denied",
+     "verdicts": 3
+    },
+    {
+     "phrase": "كذاب",
+     "how": "denied",
+     "verdicts": 1
+    },
+    {
+     "phrase": "متروك الحديث",
+     "how": "denied",
+     "verdicts": 1
+    }
+   ]
+  },
+  "mizan": {
+   "verdicts": 6305,
+   "faults": {
+    "piece": 243,
+    "denied": 201,
+    "others": 1
+   },
+   "read_as_trustworthy": 1156,
+   "of_these_denied": 160,
+   "words": [
+    {
+     "phrase": "واه",
+     "how": "piece",
+     "verdicts": 197
+    },
+    {
+     "phrase": "ثقة",
+     "how": "denied",
+     "verdicts": 160
+    },
+    {
+     "phrase": "لين",
+     "how": "piece",
+     "verdicts": 46
+    },
+    {
+     "phrase": "حجة",
+     "how": "denied",
+     "verdicts": 14
+    },
+    {
+     "phrase": "متروك",
+     "how": "denied",
+     "verdicts": 8
+    },
+    {
+     "phrase": "ضعيف",
+     "how": "denied",
+     "verdicts": 7
+    },
+    {
+     "phrase": "صدوق",
+     "how": "denied",
+     "verdicts": 4
+    },
+    {
+     "phrase": "مجهول",
+     "how": "denied",
+     "verdicts": 3
+    },
+    {
+     "phrase": "متهم",
+     "how": "denied",
+     "verdicts": 2
+    },
+    {
+     "phrase": "منكر الحديث",
+     "how": "denied",
+     "verdicts": 2
+    },
+    {
+     "phrase": "ثقة",
+     "how": "others",
+     "verdicts": 1
+    },
+    {
+     "phrase": "كذاب",
+     "how": "denied",
+     "verdicts": 1
+    }
+   ]
+  },
+  "lisan": {
+   "verdicts": 3626,
+   "faults": {
+    "piece": 201,
+    "denied": 105
+   },
+   "read_as_trustworthy": 317,
+   "of_these_denied": 89,
+   "words": [
+    {
+     "phrase": "واه",
+     "how": "piece",
+     "verdicts": 166
+    },
+    {
+     "phrase": "ثقة",
+     "how": "denied",
+     "verdicts": 89
+    },
+    {
+     "phrase": "لين",
+     "how": "piece",
+     "verdicts": 35
+    },
+    {
+     "phrase": "حجة",
+     "how": "denied",
+     "verdicts": 5
+    },
+    {
+     "phrase": "متروك",
+     "how": "denied",
+     "verdicts": 4
+    },
+    {
+     "phrase": "مجهول",
+     "how": "denied",
+     "verdicts": 4
+    },
+    {
+     "phrase": "صدوق",
+     "how": "denied",
+     "verdicts": 1
+    },
+    {
+     "phrase": "كذاب",
+     "how": "denied",
+     "verdicts": 1
+    },
+    {
+     "phrase": "ضعيف",
+     "how": "denied",
+     "verdicts": 1
+    }
+   ]
+  },
+  "kamil": {
+   "verdicts": 1887,
+   "faults": {
+    "denied": 55,
+    "inside": 29,
+    "piece": 6
+   },
+   "read_as_trustworthy": 99,
+   "of_these_denied": 47,
+   "words": [
+    {
+     "phrase": "ثقه",
+     "how": "denied",
+     "verdicts": 47
+    },
+    {
+     "phrase": "يكتب حديثه",
+     "how": "inside",
+     "verdicts": 29
+    },
+    {
+     "phrase": "لين",
+     "how": "piece",
+     "verdicts": 6
+    },
+    {
+     "phrase": "منكر الحديث",
+     "how": "denied",
+     "verdicts": 5
+    },
+    {
+     "phrase": "يكتب حديثه",
+     "how": "denied",
+     "verdicts": 1
+    },
+    {
+     "phrase": "متروك",
+     "how": "denied",
+     "verdicts": 1
+    },
+    {
+     "phrase": "متروك الحديث",
+     "how": "denied",
+     "verdicts": 1
+    }
+   ]
+  },
+  "majruhin": {
+   "verdicts": 1063,
+   "faults": {
+    "inside": 3,
+    "denied": 1
+   },
+   "read_as_trustworthy": 14,
+   "of_these_denied": 1,
+   "words": [
+    {
+     "phrase": "يكتب حديثه",
+     "how": "inside",
+     "verdicts": 3
+    },
+    {
+     "phrase": "ثقة",
+     "how": "denied",
+     "verdicts": 1
+    }
+   ]
+  },
+  "uqayli": {
+   "verdicts": 1761,
+   "faults": {
+    "piece": 28,
+    "denied": 17
+   },
+   "read_as_trustworthy": 31,
+   "of_these_denied": 14,
+   "words": [
+    {
+     "phrase": "ثقة",
+     "how": "denied",
+     "verdicts": 14
+    },
+    {
+     "phrase": "واه",
+     "how": "piece",
+     "verdicts": 14
+    },
+    {
+     "phrase": "لين",
+     "how": "piece",
+     "verdicts": 14
+    },
+    {
+     "phrase": "متروك",
+     "how": "denied",
+     "verdicts": 1
+    },
+    {
+     "phrase": "ضعيف",
+     "how": "denied",
+     "verdicts": 1
+    },
+    {
+     "phrase": "حجة",
+     "how": "denied",
+     "verdicts": 1
+    }
+   ]
+  },
+  "tarikh": {
+   "verdicts": 368,
+   "faults": {
+    "piece": 2
+   },
+   "read_as_trustworthy": 5,
+   "of_these_denied": 0,
+   "words": [
+    {
+     "phrase": "واه",
+     "how": "piece",
+     "verdicts": 2
+    }
+   ]
+  },
+  "tt": {
+   "verdicts": 4077,
+   "faults": {
+    "denied": 48
+   },
+   "read_as_trustworthy": 1575,
+   "of_these_denied": 34,
+   "words": [
+    {
+     "phrase": "ثقة",
+     "how": "denied",
+     "verdicts": 34
+    },
+    {
+     "phrase": "حجة",
+     "how": "denied",
+     "verdicts": 10
+    },
+    {
+     "phrase": "متروك",
+     "how": "denied",
+     "verdicts": 3
+    },
+    {
+     "phrase": "منكر الحديث",
+     "how": "denied",
+     "verdicts": 1
+    }
+   ]
+  }
+ },
+ "faulty_verdicts": 1054,
+ "faulty_verdicts_not_in_the_table": 788,
+ "groups_kept_because_another_source_says_it": 22,
+ "groups_with_a_fault": {
+  "groups": 377,
+  "narrators": 317,
+  "in_the_fit": 349,
+  "value_or_weight_changes": 332,
+  "denied": {
+   "groups": 172,
+   "narrators": 158,
+   "in_the_fit": 159,
+   "stored_values": [
+    [
+     "[2, 3]",
+     58
+    ],
+    [
+     "[2, 4]",
+     37
+    ],
+    [
+     "[2, 1]",
+     17
+    ],
+    [
+     "[2, 2]",
+     17
+    ],
+    [
+     "[1, 0]",
+     14
+    ],
+    [
+     "[0, 4]",
+     6
+    ]
+   ]
+  },
+  "piece": {
+   "groups": 205,
+   "narrators": 175,
+   "in_the_fit": 190,
+   "stored_values": [
+    [
+     "[1, 0]",
+     144
+    ],
+    [
+     "[2, 1]",
+     41
+    ],
+    [
+     "[0, 0]",
+     5
+    ]
+   ]
+  },
+  "on_cross_book_rows": {
+   "groups": 245,
+   "narrators": 192
+  },
+  "not_trustworthy_read_as_trustworthy": {
+   "groups": 119,
+   "narrators": 110,
+   "in_the_fit": 111
+  }
+ },
+ "of_these_also_in_b21": 17,
+ "stored_value_made_with": {
+  "book": 308,
+  "lexicon": 69
+ },
+ "groups_of_b21_added": 387,
+ "cross_book_rows": {
+  "entries": 1716,
+  "given_to_more_than_one_row": 794,
+  "most_rows_for_one_entry": 37,
+  "entries_given_to_that_many": 61
+ },
+ "tahdhib_under_another_critic": {
+  "clauses": 546,
+  "in_the_table": 509,
+  "narrators": 439,
+  "in_the_fit": 436,
+  "also_under_the_right_critic": 72,
+  "most_frequent": [
+   {
+    "stored_under": "أبو حاتم",
+    "said_by": "النسائي",
+    "clauses": 36
+   },
+   {
+    "stored_under": "أبو زرعة",
+    "said_by": "أبو حاتم",
+    "clauses": 33
+   },
+   {
+    "stored_under": "يحيى بن معين",
+    "said_by": "أبو حاتم",
+    "clauses": 27
+   },
+   {
+    "stored_under": "أبو داود",
+    "said_by": "النسائي",
+    "clauses": 23
+   },
+   {
+    "stored_under": "البخاري",
+    "said_by": "النسائي",
+    "clauses": 21
+   },
+   {
+    "stored_under": "الترمذي",
+    "said_by": "النسائي",
+    "clauses": 16
+   },
+   {
+    "stored_under": "يحيى بن معين",
+    "said_by": "أبو زرعة",
+    "clauses": 11
+   },
+   {
+    "stored_under": "أبي داود",
+    "said_by": "النسائي",
+    "clauses": 11
+   }
+  ]
+ },
+ "books_alone": {
+  "narrators": 279,
+  "memory": {
+   "falls": 102,
+   "rises": 111
+  },
+  "honesty": {
+   "falls": 113,
+   "rises": 135
+  },
+  "largest_falls_of_memory": [
+   {
+    "uid": 3286,
+    "header": "٣٨٠٠ - د س ق: عبد الرحمن بن حسنة ، أخو شرحبيل بن حسنة، له صح",
+    "mem": [
+     1.77,
+     0
+    ],
+    "hon": [
+     2.33,
+     2.33
+    ]
+   },
+   {
+    "uid": 9190,
+    "header": "٤٢٥٩ - ق: عمر بن الصبح بن عمران التميمي ، ويقال: العدوي، أبو",
+    "mem": [
+     0.99,
+     -0.78
+    ],
+    "hon": [
+     -2.05,
+     -2.05
+    ]
+   },
+   {
+    "uid": 5108,
+    "header": "٥٥٠١ - ق: محمد بن عمر بن واقد الواقدي الأسلمي ، أبو عبد الله",
+    "mem": [
+     -1.4,
+     -2.85
+    ],
+    "hon": [
+     -1.3,
+     -1.39
+    ]
+   },
+   {
+    "uid": 10145,
+    "header": "سالم ابن عبد الله النصري بالنون أبو عبد الله المدني ويقال له",
+    "mem": [
+     0.17,
+     -1.09
+    ],
+    "hon": [
+     0.24,
+     -0.63
+    ]
+   },
+   {
+    "uid": 9977,
+    "header": "الجارود ابن أبي سبرة بفتح المهملة وسكون الموحدة الهذلي أبو ن",
+    "mem": [
+     0.26,
+     -0.82
+    ],
+    "hon": [
+     -0.09,
+     -0.84
+    ]
+   },
+   {
+    "uid": 6866,
+    "header": "٧٤٠٦ - س: أبو سلمان المؤذن، قيل: اسمه همام.",
+    "mem": [
+     1.05,
+     0
+    ],
+    "hon": [
+     -0.98,
+     -0.98
+    ]
+   },
+   {
+    "uid": 4008,
+    "header": "٤١٥٤ - ت ق: علي بن يزيد بن أبي هلال الألهاني ، ويقال: الهلال",
+    "mem": [
+     -0.8,
+     -1.81
+    ],
+    "hon": [
+     -0.85,
+     -1.37
+    ]
+   },
+   {
+    "uid": 10098,
+    "header": "خالد ابن عمرو السلفي بضم المهملة الحمصي",
+    "mem": [
+     -0.88,
+     -1.86
+    ],
+    "hon": [
+     0.09,
+     -1.73
+    ]
+   }
+  ],
+  "largest_rises_of_memory": [
+   {
+    "uid": 10411,
+    "header": "عبد الرحمن ابن عبيد الله ابن عبد العزيز ابن الفضل ابن صالح ا",
+    "mem": [
+     -1.6,
+     0.24
+    ],
+    "hon": [
+     -0.89,
+     0.11
+    ]
+   },
+   {
+    "uid": 10426,
+    "header": "عبد الرحمن ابن محمد عن جدته عن أم سلمة وعنه داود ابن أبي عبد",
+    "mem": [
+     -1.85,
+     -0.12
+    ],
+    "hon": [
+     -0.07,
+     0.45
+    ]
+   },
+   {
+    "uid": 10425,
+    "header": "عبد الرحمن ابن محمد ابن حبيب ابن أبي حبيب الجرمي صاحب الأنما",
+    "mem": [
+     -1.76,
+     -0.12
+    ],
+    "hon": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "uid": 10839,
+    "header": "محمد ابن يحيى ابن فياض فتح الفاء وتشديد التحتانية الزماني بك",
+    "mem": [
+     -1.61,
+     0
+    ],
+    "hon": [
+     -1.61,
+     0
+    ]
+   },
+   {
+    "uid": 10838,
+    "header": "محمد ابن يحيى ابن خالد المروزي أبو يحيى المشعراني بفتح الميم",
+    "mem": [
+     -1.61,
+     0
+    ],
+    "hon": [
+     -1.61,
+     0
+    ]
+   },
+   {
+    "uid": 10422,
+    "header": "عبد الرحمن ابن أبي عمرة الأنصاري النجاري يقال ولد في عهد الن",
+    "mem": [
+     -1.59,
+     -0.04
+    ],
+    "hon": [
+     -0.12,
+     0.76
+    ]
+   },
+   {
+    "uid": 10392,
+    "header": "عبد الرحمن ابن أبي سعيد الخدري سعد ابن مالك الأنصاري الخزرجي",
+    "mem": [
+     -1.55,
+     -0.03
+    ],
+    "hon": [
+     -0.12,
+     0.76
+    ]
+   },
+   {
+    "uid": 10387,
+    "header": "عبد الرحمن ابن أبي بكرة نفيع ابن الحارث الثقفي البصري",
+    "mem": [
+     -1.55,
+     -0.03
+    ],
+    "hon": [
+     -0.12,
+     0.76
+    ]
+   }
+  ],
+  "hadiths": {
+   "layer3_check": {
+    "hops": 2766,
+    "within_0.02": 2766,
+    "largest_gap": 0.005
+   },
+   "with_such_a_narrator": 5731,
+   "stored_score_reproduced": 5731,
+   "score_changes": 5685,
+   "falls": 1187,
+   "rises": 4498,
+   "falls_by_more_than_5_percent": 110,
+   "falls_by_more_than_20_percent": 13,
+   "median_change": 0.0157,
+   "with_a_man_called_not_trustworthy": {
+    "hadiths": 415,
+    "falls": 376,
+    "rises": 29,
+    "median_change": -0.0294,
+    "note": "among the narrators of this count"
+   },
+   "by_book": {
+    "ahmad": 2578,
+    "ibn_hibban": 486,
+    "bukhari": 448,
+    "abudawud": 445,
+    "ibn_khuzayma": 336,
+    "nasai": 333,
+    "tirmidhi": 331,
+    "ibnmajah": 289,
+    "darimi": 281,
+    "muslim": 134,
+    "muwatta": 24
+   },
+   "largest_falls": [
+    {
+     "book": "ibnmajah",
+     "pos": 3575,
+     "stored": 0.3328,
+     "corrected": 0.1257
+    },
+    {
+     "book": "ahmad",
+     "pos": 17002,
+     "stored": 0.1972,
+     "corrected": 0.0745
+    },
+    {
+     "book": "ahmad",
+     "pos": 16340,
+     "stored": 0.1608,
+     "corrected": 0.0607
+    },
+    {
+     "book": "darimi",
+     "pos": 1640,
+     "stored": 0.2962,
+     "corrected": 0.2103
+    },
+    {
+     "book": "tirmidhi",
+     "pos": 3778,
+     "stored": 0.4237,
+     "corrected": 0.3519
+    },
+    {
+     "book": "ibnmajah",
+     "pos": 866,
+     "stored": 0.2974,
+     "corrected": 0.2355
+    },
+    {
+     "book": "ibnmajah",
+     "pos": 2094,
+     "stored": 0.2679,
+     "corrected": 0.2121
+    },
+    {
+     "book": "bukhari",
+     "pos": 6266,
+     "stored": 0.6028,
+     "corrected": 0.5483
+    },
+    {
+     "book": "ahmad",
+     "pos": 16962,
+     "stored": 0.4963,
+     "corrected": 0.4423
+    },
+    {
+     "book": "tirmidhi",
+     "pos": 2156,
+     "stored": 0.396,
+     "corrected": 0.345
+    },
+    {
+     "book": "bukhari",
+     "pos": 465,
+     "stored": 0.558,
+     "corrected": 0.5076
+    },
+    {
+     "book": "ibn_khuzayma",
+     "pos": 1960,
+     "stored": 0.5499,
+     "corrected": 0.5034
+    }
+   ]
+  }
+ },
+ "denied_alone": {
+  "narrators": 135,
+  "memory": {
+   "falls": 101,
+   "rises": 16
+  },
+  "honesty": {
+   "falls": 104,
+   "rises": 15
+  },
+  "largest_falls_of_memory": [
+   {
+    "uid": 3286,
+    "header": "٣٨٠٠ - د س ق: عبد الرحمن بن حسنة ، أخو شرحبيل بن حسنة، له صح",
+    "mem": [
+     1.77,
+     0
+    ],
+    "hon": [
+     2.33,
+     2.33
+    ]
+   },
+   {
+    "uid": 9190,
+    "header": "٤٢٥٩ - ق: عمر بن الصبح بن عمران التميمي ، ويقال: العدوي، أبو",
+    "mem": [
+     0.99,
+     -0.78
+    ],
+    "hon": [
+     -2.05,
+     -2.05
+    ]
+   },
+   {
+    "uid": 5108,
+    "header": "٥٥٠١ - ق: محمد بن عمر بن واقد الواقدي الأسلمي ، أبو عبد الله",
+    "mem": [
+     -1.4,
+     -2.85
+    ],
+    "hon": [
+     -1.3,
+     -1.39
+    ]
+   },
+   {
+    "uid": 10145,
+    "header": "سالم ابن عبد الله النصري بالنون أبو عبد الله المدني ويقال له",
+    "mem": [
+     0.17,
+     -1.09
+    ],
+    "hon": [
+     0.24,
+     -0.63
+    ]
+   },
+   {
+    "uid": 9977,
+    "header": "الجارود ابن أبي سبرة بفتح المهملة وسكون الموحدة الهذلي أبو ن",
+    "mem": [
+     0.26,
+     -0.82
+    ],
+    "hon": [
+     -0.09,
+     -0.84
+    ]
+   },
+   {
+    "uid": 6866,
+    "header": "٧٤٠٦ - س: أبو سلمان المؤذن، قيل: اسمه همام.",
+    "mem": [
+     1.05,
+     0
+    ],
+    "hon": [
+     -0.98,
+     -0.98
+    ]
+   },
+   {
+    "uid": 4008,
+    "header": "٤١٥٤ - ت ق: علي بن يزيد بن أبي هلال الألهاني ، ويقال: الهلال",
+    "mem": [
+     -0.8,
+     -1.81
+    ],
+    "hon": [
+     -0.85,
+     -1.37
+    ]
+   },
+   {
+    "uid": 10098,
+    "header": "خالد ابن عمرو السلفي بضم المهملة الحمصي",
+    "mem": [
+     -0.88,
+     -1.86
+    ],
+    "hon": [
+     0.09,
+     -1.73
+    ]
+   }
+  ],
+  "largest_rises_of_memory": [
+   {
+    "uid": 10392,
+    "header": "عبد الرحمن ابن أبي سعيد الخدري سعد ابن مالك الأنصاري الخزرجي",
+    "mem": [
+     -1.55,
+     -0.7
+    ],
+    "hon": [
+     -0.12,
+     0.39
+    ]
+   },
+   {
+    "uid": 10387,
+    "header": "عبد الرحمن ابن أبي بكرة نفيع ابن الحارث الثقفي البصري",
+    "mem": [
+     -1.55,
+     -0.7
+    ],
+    "hon": [
+     -0.12,
+     0.39
+    ]
+   },
+   {
+    "uid": 10422,
+    "header": "عبد الرحمن ابن أبي عمرة الأنصاري النجاري يقال ولد في عهد الن",
+    "mem": [
+     -1.59,
+     -0.81
+    ],
+    "hon": [
+     -0.12,
+     0.39
+    ]
+   },
+   {
+    "uid": 10284,
+    "header": "عبد الله ابن عامر الأسلمي أبو عامر المدني",
+    "mem": [
+     -1.48,
+     -0.98
+    ],
+    "hon": [
+     -0.17,
+     0.59
+    ]
+   },
+   {
+    "uid": 3180,
+    "header": "٣٦٦٤ - ع: عبد الله بن يزيد القرشئ ، المخزومي، المدني، المقرئ",
+    "mem": [
+     0.73,
+     1.18
+    ],
+    "hon": [
+     0.61,
+     -0.64
+    ]
+   },
+   {
+    "uid": 5146,
+    "header": "٥٥٤٩ - خ س ق: محمد بن فليح بن سليمان الأسلمي ، ويقال: الخزاع",
+    "mem": [
+     0.81,
+     1.18
+    ],
+    "hon": [
+     0.74,
+     0.39
+    ]
+   },
+   {
+    "uid": 10264,
+    "header": "عبد الله ابن الحسن ابن الحسن ابن علي ابن أبي طالب الهاشمي ال",
+    "mem": [
+     -0.06,
+     0.1
+    ],
+    "hon": [
+     0.26,
+     0.74
+    ]
+   },
+   {
+    "uid": 4023,
+    "header": "٤١٧٠ - م ت ق: عمار بن محمد الثوري، أبو اليقظان الكوفي ، ابن ",
+    "mem": [
+     0.38,
+     0.49
+    ],
+    "hon": [
+     0.56,
+     0.37
+    ]
+   }
+  ],
+  "hadiths": {
+   "layer3_check": {
+    "hops": 1276,
+    "within_0.02": 1276,
+    "largest_gap": 0.005
+   },
+   "with_such_a_narrator": 1452,
+   "stored_score_reproduced": 1452,
+   "score_changes": 1434,
+   "falls": 1130,
+   "rises": 304,
+   "falls_by_more_than_5_percent": 98,
+   "falls_by_more_than_20_percent": 13,
+   "median_change": -0.006,
+   "with_a_man_called_not_trustworthy": {
+    "hadiths": 415,
+    "falls": 383,
+    "rises": 22,
+    "median_change": -0.0294,
+    "note": "among the narrators of this count"
+   },
+   "by_book": {
+    "ahmad": 584,
+    "ibn_hibban": 207,
+    "ibnmajah": 116,
+    "tirmidhi": 98,
+    "ibn_khuzayma": 96,
+    "bukhari": 73,
+    "nasai": 72,
+    "abudawud": 71,
+    "darimi": 49,
+    "muslim": 48,
+    "muwatta": 20
+   },
+   "largest_falls": [
+    {
+     "book": "ibnmajah",
+     "pos": 3575,
+     "stored": 0.3328,
+     "corrected": 0.1257
+    },
+    {
+     "book": "ahmad",
+     "pos": 17002,
+     "stored": 0.1972,
+     "corrected": 0.0745
+    },
+    {
+     "book": "ahmad",
+     "pos": 16340,
+     "stored": 0.1608,
+     "corrected": 0.0607
+    },
+    {
+     "book": "darimi",
+     "pos": 1640,
+     "stored": 0.2962,
+     "corrected": 0.2103
+    },
+    {
+     "book": "tirmidhi",
+     "pos": 3778,
+     "stored": 0.4237,
+     "corrected": 0.3519
+    },
+    {
+     "book": "ibnmajah",
+     "pos": 866,
+     "stored": 0.2974,
+     "corrected": 0.2355
+    },
+    {
+     "book": "ibnmajah",
+     "pos": 2094,
+     "stored": 0.2679,
+     "corrected": 0.2121
+    },
+    {
+     "book": "bukhari",
+     "pos": 6266,
+     "stored": 0.6028,
+     "corrected": 0.5483
+    },
+    {
+     "book": "ahmad",
+     "pos": 16962,
+     "stored": 0.4963,
+     "corrected": 0.4423
+    },
+    {
+     "book": "tirmidhi",
+     "pos": 2156,
+     "stored": 0.396,
+     "corrected": 0.345
+    },
+    {
+     "book": "bukhari",
+     "pos": 465,
+     "stored": 0.558,
+     "corrected": 0.5076
+    },
+    {
+     "book": "bukhari",
+     "pos": 5528,
+     "stored": 0.5071,
+     "corrected": 0.4613
+    }
+   ]
+  }
+ },
+ "piece_alone": {
+  "narrators": 155,
+  "memory": {
+   "falls": 3,
+   "rises": 102
+  },
+  "honesty": {
+   "falls": 12,
+   "rises": 127
+  },
+  "largest_falls_of_memory": [
+   {
+    "uid": 3396,
+    "header": "٣٩٣٩ - تم: عبد الرحمن بن قيس الضبي ، أبو معاوية الزعفراني ال",
+    "mem": [
+     -1.46,
+     -1.6
+    ],
+    "hon": [
+     -1.78,
+     -1.8
+    ]
+   },
+   {
+    "uid": 9660,
+    "header": "٦٩٥٩ - ع: يزيد بن إبراهيم التستري ، أبو سعيد البصري. قال الب",
+    "mem": [
+     1.75,
+     1.72
+    ],
+    "hon": [
+     0.59,
+     0.62
+    ]
+   },
+   {
+    "uid": 10799,
+    "header": "محمد ابن القاسم الأسدي أبو القاسم [إبراهيم] الكوفي شامي الأص",
+    "mem": [
+     -0.05,
+     -0.07
+    ],
+    "hon": [
+     0.74,
+     0.49
+    ]
+   },
+   {
+    "uid": 4405,
+    "header": "٤٦٤٨ - ق: عيسى بن أبي عيسى الحناط الغفاري ، أبو موسى، ويقال:",
+    "mem": [
+     -1.91,
+     -1.91
+    ],
+    "hon": [
+     -0.3,
+     -0.3
+    ]
+   },
+   {
+    "uid": 10060,
+    "header": "الحسين ابن عبد الرحمن أبو علي قاضي حلب روى عنه النسائي ووثقه",
+    "mem": [
+     -2.91,
+     -2.91
+    ],
+    "hon": [
+     -1.08,
+     -1.08
+    ]
+   },
+   {
+    "uid": 10095,
+    "header": "خالد ابن عبد الرحمن الخراساني أبو الهيثم نزيل ساحل دمشق",
+    "mem": [
+     -0.76,
+     -0.76
+    ],
+    "hon": [
+     -0.86,
+     -0.86
+    ]
+   },
+   {
+    "uid": 10784,
+    "header": "محمد ابن علي القرشي عن نافع",
+    "mem": [
+     -0.21,
+     -0.21
+    ],
+    "hon": [
+     0.72,
+     0.72
+    ]
+   },
+   {
+    "uid": 10785,
+    "header": "محمد ابن علي القرشي عن نعيم المجمر كأنه أبو جعفر الباقر أو آ",
+    "mem": [
+     -0.21,
+     -0.21
+    ],
+    "hon": [
+     0.72,
+     0.72
+    ]
+   }
+  ],
+  "largest_rises_of_memory": [
+   {
+    "uid": 10411,
+    "header": "عبد الرحمن ابن عبيد الله ابن عبد العزيز ابن الفضل ابن صالح ا",
+    "mem": [
+     -1.6,
+     0.24
+    ],
+    "hon": [
+     -0.89,
+     0.11
+    ]
+   },
+   {
+    "uid": 10426,
+    "header": "عبد الرحمن ابن محمد عن جدته عن أم سلمة وعنه داود ابن أبي عبد",
+    "mem": [
+     -1.85,
+     -0.12
+    ],
+    "hon": [
+     -0.07,
+     0.45
+    ]
+   },
+   {
+    "uid": 10425,
+    "header": "عبد الرحمن ابن محمد ابن حبيب ابن أبي حبيب الجرمي صاحب الأنما",
+    "mem": [
+     -1.76,
+     -0.12
+    ],
+    "hon": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "uid": 10839,
+    "header": "محمد ابن يحيى ابن فياض فتح الفاء وتشديد التحتانية الزماني بك",
+    "mem": [
+     -1.61,
+     0
+    ],
+    "hon": [
+     -1.61,
+     0
+    ]
+   },
+   {
+    "uid": 10838,
+    "header": "محمد ابن يحيى ابن خالد المروزي أبو يحيى المشعراني بفتح الميم",
+    "mem": [
+     -1.61,
+     0
+    ],
+    "hon": [
+     -1.61,
+     0
+    ]
+   },
+   {
+    "uid": 10422,
+    "header": "عبد الرحمن ابن أبي عمرة الأنصاري النجاري يقال ولد في عهد الن",
+    "mem": [
+     -1.59,
+     -0.08
+    ],
+    "hon": [
+     -0.12,
+     0.7
+    ]
+   },
+   {
+    "uid": 10392,
+    "header": "عبد الرحمن ابن أبي سعيد الخدري سعد ابن مالك الأنصاري الخزرجي",
+    "mem": [
+     -1.55,
+     -0.04
+    ],
+    "hon": [
+     -0.12,
+     0.7
+    ]
+   },
+   {
+    "uid": 10387,
+    "header": "عبد الرحمن ابن أبي بكرة نفيع ابن الحارث الثقفي البصري",
+    "mem": [
+     -1.55,
+     -0.04
+    ],
+    "hon": [
+     -0.12,
+     0.7
+    ]
+   }
+  ],
+  "hadiths": {
+   "layer3_check": {
+    "hops": 1555,
+    "within_0.02": 1555,
+    "largest_gap": 0.005
+   },
+   "with_such_a_narrator": 4396,
+   "stored_score_reproduced": 4396,
+   "score_changes": 4359,
+   "falls": 73,
+   "rises": 4286,
+   "falls_by_more_than_5_percent": 0,
+   "falls_by_more_than_20_percent": 0,
+   "median_change": 0.0157,
+   "with_a_man_called_not_trustworthy": {
+    "hadiths": 0,
+    "falls": 0,
+    "rises": 0,
+    "median_change": null,
+    "note": "among the narrators of this count"
+   },
+   "by_book": {
+    "ahmad": 2027,
+    "bukhari": 381,
+    "abudawud": 380,
+    "ibn_hibban": 302,
+    "nasai": 266,
+    "ibn_khuzayma": 252,
+    "tirmidhi": 239,
+    "darimi": 236,
+    "ibnmajah": 184,
+    "muslim": 88,
+    "muwatta": 4
+   },
+   "largest_falls": [
+    {
+     "book": "darimi",
+     "pos": 573,
+     "stored": 0.6089,
+     "corrected": 0.5957
+    },
+    {
+     "book": "tirmidhi",
+     "pos": 3765,
+     "stored": 0.5435,
+     "corrected": 0.5318
+    },
+    {
+     "book": "tirmidhi",
+     "pos": 1799,
+     "stored": 0.5206,
+     "corrected": 0.5094
+    },
+    {
+     "book": "darimi",
+     "pos": 641,
+     "stored": 0.482,
+     "corrected": 0.4715
+    },
+    {
+     "book": "darimi",
+     "pos": 187,
+     "stored": 0.4223,
+     "corrected": 0.4132
+    },
+    {
+     "book": "tirmidhi",
+     "pos": 3100,
+     "stored": 0.3933,
+     "corrected": 0.3848
+    },
+    {
+     "book": "darimi",
+     "pos": 408,
+     "stored": 0.3476,
+     "corrected": 0.3401
+    },
+    {
+     "book": "darimi",
+     "pos": 598,
+     "stored": 0.3476,
+     "corrected": 0.3401
+    },
+    {
+     "book": "tirmidhi",
+     "pos": 2593,
+     "stored": 0.2544,
+     "corrected": 0.2489
+    },
+    {
+     "book": "darimi",
+     "pos": 550,
+     "stored": 0.2414,
+     "corrected": 0.2362
+    },
+    {
+     "book": "ibnmajah",
+     "pos": 2423,
+     "stored": 0.2148,
+     "corrected": 0.2102
+    },
+    {
+     "book": "darimi",
+     "pos": 74,
+     "stored": 0.2122,
+     "corrected": 0.2077
+    }
+   ]
+  }
+ },
+ "cross_book_rows_alone": {
+  "narrators": 160,
+  "memory": {
+   "falls": 44,
+   "rises": 64
+  },
+  "honesty": {
+   "falls": 57,
+   "rises": 96
+  },
+  "largest_falls_of_memory": [
+   {
+    "uid": 10145,
+    "header": "سالم ابن عبد الله النصري بالنون أبو عبد الله المدني ويقال له",
+    "mem": [
+     0.17,
+     -1.09
+    ],
+    "hon": [
+     0.24,
+     -0.63
+    ]
+   },
+   {
+    "uid": 9977,
+    "header": "الجارود ابن أبي سبرة بفتح المهملة وسكون الموحدة الهذلي أبو ن",
+    "mem": [
+     0.26,
+     -0.82
+    ],
+    "hon": [
+     -0.09,
+     -0.84
+    ]
+   },
+   {
+    "uid": 10098,
+    "header": "خالد ابن عمرو السلفي بضم المهملة الحمصي",
+    "mem": [
+     -0.88,
+     -1.86
+    ],
+    "hon": [
+     0.09,
+     -1.73
+    ]
+   },
+   {
+    "uid": 10253,
+    "header": "عبد الله ابن بسر بضم الموحدة وسكون المهملة المازني",
+    "mem": [
+     -0.08,
+     -0.7
+    ],
+    "hon": [
+     0.6,
+     -0.98
+    ]
+   },
+   {
+    "uid": 10254,
+    "header": "عبد الله ابن بسر السكسكي الحبراني بضم المهملة وسكون الموحدة ",
+    "mem": [
+     -0.08,
+     -0.7
+    ],
+    "hon": [
+     0.6,
+     -0.98
+    ]
+   },
+   {
+    "uid": 10016,
+    "header": "حارثة ابن أبي الرجال بكسر الراء ثم جيم الأنصاري ثم النجاري ا",
+    "mem": [
+     -0.34,
+     -0.88
+    ],
+    "hon": [
+     0.55,
+     -1.05
+    ]
+   },
+   {
+    "uid": 10154,
+    "header": "سعيد ابن زربي بفتح الزاي وسكون الراء بعدها موحدة مكسورة الخز",
+    "mem": [
+     -0.37,
+     -0.83
+    ],
+    "hon": [
+     -0.16,
+     -1.02
+    ]
+   },
+   {
+    "uid": 10155,
+    "header": "سعيد ابن زربي أبو عبيدة صاحب الموعظة فرق ابن حبان في الثقات ",
+    "mem": [
+     -0.37,
+     -0.83
+    ],
+    "hon": [
+     -0.16,
+     -1.02
+    ]
+   }
+  ],
+  "largest_rises_of_memory": [
+   {
+    "uid": 10411,
+    "header": "عبد الرحمن ابن عبيد الله ابن عبد العزيز ابن الفضل ابن صالح ا",
+    "mem": [
+     -1.6,
+     0.24
+    ],
+    "hon": [
+     -0.89,
+     0.11
+    ]
+   },
+   {
+    "uid": 10426,
+    "header": "عبد الرحمن ابن محمد عن جدته عن أم سلمة وعنه داود ابن أبي عبد",
+    "mem": [
+     -1.85,
+     -0.12
+    ],
+    "hon": [
+     -0.07,
+     0.45
+    ]
+   },
+   {
+    "uid": 10425,
+    "header": "عبد الرحمن ابن محمد ابن حبيب ابن أبي حبيب الجرمي صاحب الأنما",
+    "mem": [
+     -1.76,
+     -0.12
+    ],
+    "hon": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "uid": 10839,
+    "header": "محمد ابن يحيى ابن فياض فتح الفاء وتشديد التحتانية الزماني بك",
+    "mem": [
+     -1.61,
+     0
+    ],
+    "hon": [
+     -1.61,
+     0
+    ]
+   },
+   {
+    "uid": 10838,
+    "header": "محمد ابن يحيى ابن خالد المروزي أبو يحيى المشعراني بفتح الميم",
+    "mem": [
+     -1.61,
+     0
+    ],
+    "hon": [
+     -1.61,
+     0
+    ]
+   },
+   {
+    "uid": 10422,
+    "header": "عبد الرحمن ابن أبي عمرة الأنصاري النجاري يقال ولد في عهد الن",
+    "mem": [
+     -1.59,
+     -0.04
+    ],
+    "hon": [
+     -0.12,
+     0.76
+    ]
+   },
+   {
+    "uid": 10392,
+    "header": "عبد الرحمن ابن أبي سعيد الخدري سعد ابن مالك الأنصاري الخزرجي",
+    "mem": [
+     -1.55,
+     -0.03
+    ],
+    "hon": [
+     -0.12,
+     0.76
+    ]
+   },
+   {
+    "uid": 10387,
+    "header": "عبد الرحمن ابن أبي بكرة نفيع ابن الحارث الثقفي البصري",
+    "mem": [
+     -1.55,
+     -0.03
+    ],
+    "hon": [
+     -0.12,
+     0.76
+    ]
+   }
+  ],
+  "hadiths": {
+   "layer3_check": {
+    "hops": 1038,
+    "within_0.02": 1038,
+    "largest_gap": 0.002
+   },
+   "with_such_a_narrator": 752,
+   "stored_score_reproduced": 752,
+   "score_changes": 746,
+   "falls": 269,
+   "rises": 477,
+   "falls_by_more_than_5_percent": 20,
+   "falls_by_more_than_20_percent": 6,
+   "median_change": 0.0031,
+   "with_a_man_called_not_trustworthy": {
+    "hadiths": 95,
+    "falls": 91,
+    "rises": 4,
+    "median_change": -0.0027,
+    "note": "among the narrators of this count"
+   },
+   "by_book": {
+    "ahmad": 258,
+    "nasai": 111,
+    "ibn_hibban": 86,
+    "ibn_khuzayma": 66,
+    "darimi": 56,
+    "ibnmajah": 42,
+    "bukhari": 37,
+    "tirmidhi": 34,
+    "abudawud": 28,
+    "muslim": 16,
+    "muwatta": 12
+   },
+   "largest_falls": [
+    {
+     "book": "tirmidhi",
+     "pos": 3778,
+     "stored": 0.4237,
+     "corrected": 0.3519
+    },
+    {
+     "book": "ibnmajah",
+     "pos": 866,
+     "stored": 0.2974,
+     "corrected": 0.2355
+    },
+    {
+     "book": "ibnmajah",
+     "pos": 2094,
+     "stored": 0.2679,
+     "corrected": 0.2121
+    },
+    {
+     "book": "ibnmajah",
+     "pos": 3441,
+     "stored": 0.4567,
+     "corrected": 0.42
+    },
+    {
+     "book": "tirmidhi",
+     "pos": 2086,
+     "stored": 0.3503,
+     "corrected": 0.3222
+    },
+    {
+     "book": "ibnmajah",
+     "pos": 2789,
+     "stored": 0.1357,
+     "corrected": 0.1081
+    },
+    {
+     "book": "tirmidhi",
+     "pos": 3305,
+     "stored": 0.2904,
+     "corrected": 0.2635
+    },
+    {
+     "book": "ahmad",
+     "pos": 4089,
+     "stored": 0.1532,
+     "corrected": 0.1272
+    },
+    {
+     "book": "ahmad",
+     "pos": 20835,
+     "stored": 0.1006,
+     "corrected": 0.0801
+    },
+    {
+     "book": "ahmad",
+     "pos": 8490,
+     "stored": 0.2363,
+     "corrected": 0.2185
+    },
+    {
+     "book": "muwatta",
+     "pos": 1731,
+     "stored": 0.3206,
+     "corrected": 0.3062
+    },
+    {
+     "book": "muslim",
+     "pos": 2890,
+     "stored": 0.0694,
+     "corrected": 0.0553
+    }
+   ]
+  }
+ },
+ "with_b21_after_a23": {
+  "narrators": 473,
+  "memory": {
+   "falls": 254,
+   "rises": 136
+  },
+  "honesty": {
+   "falls": 278,
+   "rises": 146
+  },
+  "largest_falls_of_memory": [
+   {
+    "uid": 3286,
+    "header": "٣٨٠٠ - د س ق: عبد الرحمن بن حسنة ، أخو شرحبيل بن حسنة، له صح",
+    "mem": [
+     1.77,
+     0
+    ],
+    "hon": [
+     2.33,
+     2.33
+    ]
+   },
+   {
+    "uid": 9190,
+    "header": "٤٢٥٩ - ق: عمر بن الصبح بن عمران التميمي ، ويقال: العدوي، أبو",
+    "mem": [
+     0.99,
+     -0.78
+    ],
+    "hon": [
+     -2.05,
+     -2.05
+    ]
+   },
+   {
+    "uid": 3022,
+    "header": "٣٤٧٤ - ر ت: عبد الله بن عبيسى الخزاز ، أبو خلف البصري صاحب ا",
+    "mem": [
+     1.0,
+     -0.59
+    ],
+    "hon": [
+     0.6,
+     -0.98
+    ]
+   },
+   {
+    "uid": 5108,
+    "header": "٥٥٠١ - ق: محمد بن عمر بن واقد الواقدي الأسلمي ، أبو عبد الله",
+    "mem": [
+     -1.4,
+     -2.95
+    ],
+    "hon": [
+     -1.3,
+     -1.39
+    ]
+   },
+   {
+    "uid": 10145,
+    "header": "سالم ابن عبد الله النصري بالنون أبو عبد الله المدني ويقال له",
+    "mem": [
+     0.17,
+     -1.09
+    ],
+    "hon": [
+     0.24,
+     -0.63
+    ]
+   },
+   {
+    "uid": 2605,
+    "header": "٢٩٦٨ - ق: طلحة بن زيد القرشي ، أبو مسكين، ويقال: أبو محمد ال",
+    "mem": [
+     -0.77,
+     -1.97
+    ],
+    "hon": [
+     0.26,
+     -0.98
+    ]
+   },
+   {
+    "uid": 4008,
+    "header": "٤١٥٤ - ت ق: علي بن يزيد بن أبي هلال الألهاني ، ويقال: الهلال",
+    "mem": [
+     -0.8,
+     -1.96
+    ],
+    "hon": [
+     -0.85,
+     -1.37
+    ]
+   },
+   {
+    "uid": 1046,
+    "header": "حجاج بن تميم الجزري ، ويقال: الواسطي.",
+    "mem": [
+     0.55,
+     -0.58
+    ],
+    "hon": [
+     0.6,
+     -0.98
+    ]
+   }
+  ],
+  "largest_rises_of_memory": [
+   {
+    "uid": 10411,
+    "header": "عبد الرحمن ابن عبيد الله ابن عبد العزيز ابن الفضل ابن صالح ا",
+    "mem": [
+     -1.6,
+     0.24
+    ],
+    "hon": [
+     -0.89,
+     0.11
+    ]
+   },
+   {
+    "uid": 10426,
+    "header": "عبد الرحمن ابن محمد عن جدته عن أم سلمة وعنه داود ابن أبي عبد",
+    "mem": [
+     -1.85,
+     -0.12
+    ],
+    "hon": [
+     -0.07,
+     0.45
+    ]
+   },
+   {
+    "uid": 10425,
+    "header": "عبد الرحمن ابن محمد ابن حبيب ابن أبي حبيب الجرمي صاحب الأنما",
+    "mem": [
+     -1.76,
+     -0.12
+    ],
+    "hon": [
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "uid": 10839,
+    "header": "محمد ابن يحيى ابن فياض فتح الفاء وتشديد التحتانية الزماني بك",
+    "mem": [
+     -1.61,
+     0
+    ],
+    "hon": [
+     -1.61,
+     0
+    ]
+   },
+   {
+    "uid": 10838,
+    "header": "محمد ابن يحيى ابن خالد المروزي أبو يحيى المشعراني بفتح الميم",
+    "mem": [
+     -1.61,
+     0
+    ],
+    "hon": [
+     -1.61,
+     0
+    ]
+   },
+   {
+    "uid": 10422,
+    "header": "عبد الرحمن ابن أبي عمرة الأنصاري النجاري يقال ولد في عهد الن",
+    "mem": [
+     -1.59,
+     -0.04
+    ],
+    "hon": [
+     -0.12,
+     0.76
+    ]
+   },
+   {
+    "uid": 10392,
+    "header": "عبد الرحمن ابن أبي سعيد الخدري سعد ابن مالك الأنصاري الخزرجي",
+    "mem": [
+     -1.55,
+     -0.03
+    ],
+    "hon": [
+     -0.12,
+     0.76
+    ]
+   },
+   {
+    "uid": 10387,
+    "header": "عبد الرحمن ابن أبي بكرة نفيع ابن الحارث الثقفي البصري",
+    "mem": [
+     -1.55,
+     -0.03
+    ],
+    "hon": [
+     -0.12,
+     0.76
+    ]
+   }
+  ],
+  "hadiths": {
+   "layer3_check": {
+    "hops": 5104,
+    "within_0.02": 5104,
+    "largest_gap": 0.005
+   },
+   "with_such_a_narrator": 10193,
+   "stored_score_reproduced": 10193,
+   "score_changes": 10073,
+   "falls": 4251,
+   "rises": 5822,
+   "falls_by_more_than_5_percent": 904,
+   "falls_by_more_than_20_percent": 210,
+   "median_change": 0.004,
+   "with_a_man_called_not_trustworthy": {
+    "hadiths": 2489,
+    "falls": 2241,
+    "rises": 224,
+    "median_change": -0.0294,
+    "note": "among the narrators of this count"
+   },
+   "by_book": {
+    "ahmad": 3575,
+    "ibn_hibban": 1138,
+    "bukhari": 1050,
+    "abudawud": 860,
+    "nasai": 728,
+    "ibn_khuzayma": 684,
+    "ibnmajah": 683,
+    "tirmidhi": 571,
+    "darimi": 484,
+    "muslim": 266,
+    "muwatta": 34
+   },
+   "largest_falls": [
+    {
+     "book": "ibnmajah",
+     "pos": 3575,
+     "stored": 0.3328,
+     "corrected": 0.116
+    },
+    {
+     "book": "nasai",
+     "pos": 1830,
+     "stored": 0.6895,
+     "corrected": 0.4768
+    },
+    {
+     "book": "nasai",
+     "pos": 5547,
+     "stored": 0.6895,
+     "corrected": 0.4768
+    },
+    {
+     "book": "nasai",
+     "pos": 5548,
+     "stored": 0.6895,
+     "corrected": 0.4768
+    },
+    {
+     "book": "nasai",
+     "pos": 5670,
+     "stored": 0.6895,
+     "corrected": 0.4768
+    },
+    {
+     "book": "nasai",
+     "pos": 5672,
+     "stored": 0.6895,
+     "corrected": 0.4768
+    },
+    {
+     "book": "tirmidhi",
+     "pos": 1223,
+     "stored": 0.5362,
+     "corrected": 0.3708
+    },
+    {
+     "book": "nasai",
+     "pos": 5545,
+     "stored": 0.5362,
+     "corrected": 0.3708
+    },
+    {
+     "book": "nasai",
+     "pos": 5585,
+     "stored": 0.5362,
+     "corrected": 0.3708
+    },
+    {
+     "book": "nasai",
+     "pos": 5648,
+     "stored": 0.5362,
+     "corrected": 0.3708
+    },
+    {
+     "book": "nasai",
+     "pos": 5659,
+     "stored": 0.5362,
+     "corrected": 0.3708
+    },
+    {
+     "book": "nasai",
+     "pos": 5677,
+     "stored": 0.5362,
+     "corrected": 0.3708
+    }
+   ]
+  }
+ }
+}

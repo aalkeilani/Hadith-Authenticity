@@ -309,7 +309,7 @@ def hadiths(change: dict, distrusted: set) -> dict:
             "falls_by_more_than_5_percent": sum(r < -0.05 for r in ratios), "falls_by_more_than_20_percent": sum(r < -0.2 for r in ratios),
             "median_change": round(statistics.median(ratios), 4) if ratios else None,
             "with_a_man_called_not_trustworthy": {"hadiths": len(theirs), "falls": sum(r < -1e-9 for r in theirs),
-                                                  "rises": sum(r > 1e-9 for r in theirs), "median_change": round(statistics.median(theirs), 4)},
+                                                  "rises": sum(r > 1e-9 for r in theirs), "median_change": round(statistics.median(theirs), 4) if theirs else None},
             "by_book": dict(Counter(u[0] for u, *_ in moved).most_common()),
             "largest_falls": [{"book": u[0], "pos": u[1], "stored": round(old, 4), "corrected": round(new, 4)} for u, new, old in top[:12]]}
 

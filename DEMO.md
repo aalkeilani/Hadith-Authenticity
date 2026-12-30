@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B24 the famous Companions at the end of a chain (2026-12-30), `automation/demos/2026-12-30-0538-B24.md`. Each automated run adds a note under
+**Latest demo:** B25 critics' words misread in the other books (2026-12-30), `automation/demos/2026-12-30-0840-B25.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -148,6 +148,8 @@ To check that everything works, run `./run_demo.sh --check`.
 8. **How to read this** explains every number on screen.
 
 ## What's new
+
+- **B25 (2026-12-30):** a report, no change on the pages: eight more books of criticism are misread in places. "Not trustworthy" is stored as "trustworthy" 376 times, and "feeble" is found inside «رواه», "he narrated it". Ḥammād b. Zayd (`#/narrator/1375`) is called "soft" because Abū Ḥātim said "dearer to us". Scores are unchanged.
 
 - **B24 (2026-12-30):** a proposal, no change on the pages: why the engine links ʿĀʾisha, Ibn ʿUmar and other famous Companions to the wrong entry, and a table of 117 of them with the right one. `main` has already repaired most of these links; the Explorer still shows the older data.
   See `docs/proposals/chain_reader/famous.md`.

@@ -108,4 +108,4 @@ About 20 seconds. Every false verdict, with its clause and both values, is in `n
 2. What value should «ليس بحجة» have (34 clauses)? The lexicon has none.
 3. The table on `main` has the same fault. A repair there needs the row file matched again and then a new fit.
 4. `engine/jarh_extract.py` and `engine/mizan_extract.py` search in the same way. In al-Jarḥ wa al-Taʿdīl 29 of 1,531 verdicts read as «ثقة» are denied in the
-   stored piece of text; I read all 29, and 28 are «ليس بثقة» about the narrator. Mīzān keeps no text beside its verdicts. Queued as B25.
+   stored piece of text; I read all 29, and 28 are «ليس بثقة» about the narrator. Mīzān keeps no text beside its verdicts. Queued as B25, now done: `negated_books.md`.

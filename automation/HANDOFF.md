@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A23, B1–B6, C1, C2. R1–R17, C3, C4, B7–B24, D1–D6 done. Next: B25, B26, B27, B28, B29, then D7.
+- Done: Track K (K1a–K10), A0–A23, B1–B6, C1, C2. R1–R17, C3, C4, B7–B25, D1–D6 done. Next: A24, B26, B27, B28, B29, B30, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (356 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `python3 -m unittest discover -s tests` (365 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time with `PYTHONPATH=tests`, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -128,6 +128,9 @@ source of truth. This file holds what they do not say.
 - A row of the narrator table can hold two men: by a rough count, 1,658 of 10,456 entries of the Tahdhib go on with the next man's biography (A23, B26). Before you quote a critic on a man, look at the sentence in its place in the source
   (`later_headings` in `tools/audits/negated_about.py`). `negated_readings_about.tsv` holds the 99 verdicts judged by hand; the Explorer's marks come from it and B21's rows (`explorer/misread_panel.py`).
   B21's 5,227 changed scores include men lowered for words about another man: do not use them as a repair.
+- The seven other books are misread in the same way, and «واه» is found in «رواه», «لين» in «إلينا» (B25, `tools/audits/negated_books.py`, half a minute). Never take «واه» or «لين» of a verdict from Mizan, Lisan, al-Jarh or al-ʿUqayli without its text.
+  Book verdicts have the extractors' own values ([2, 3] for «ثقة»), not the lexicon's ([2, 4]): `right_value` there tells the two apart. `NOT_OF_HIM` holds eight words read by hand.
+  Rows with `recovery_source` «taqrib_crossbook_recovery» got every book entry whose name fits, up to 37 rows from one entry: their verdicts are often another man's. `main` has emptied most of them.
 - `run_demo.ps1 -Check` runs the whole test suite in one go, about 3 minutes: start it in the background.
 - Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
@@ -228,6 +231,7 @@ source of truth. This file holds what they do not say.
   fit (`docs/proposals/namesake_bindings.md`, «For Pax»).
 - B21: should the extractor refuse a denied phrase («ليس بثقة» is stored as «ثقة», 270 verdicts), and what value has «ليس بحجة» (`docs/proposals/negated_readings.md`, «For Pax»)? Read its correction first: 91 of the 404 verdicts are about another man (A23).
   The table on `main` (v49kt) has the same fault.
+- B25: should `map_phrase` look for whole words and refuse a denied one; should a clause that names its critic be stored under him, 546 clauses (`docs/proposals/negated_books.md`, «For Pax»). `main` still has the fault on ordinary rows.
 - This branch still works on the stack of v61 / v49ks. `main` has moved on (decisions to 139: binder e22, v49kt, six_books_fused_v72), so the counts of B10 to B24 (B24's faults too) describe the older
   stack. The owner should say whether to bring `main` into this branch; until then check a finding against `origin/main` before calling it current.
 - Not verified anywhere: `run_demo.ps1` starting the server (`-Check` passes), downloads
