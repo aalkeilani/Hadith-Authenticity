@@ -239,6 +239,11 @@ async function misreadOf(uid) {
   if (D.misread === undefined) { try { D.misread = await getJSON("misread.json"); } catch (e) { D.misread = null; } }
   return D.misread && (D.misread[uid] || []).map(([verdict, word, kind, source, meant, effect, book = null, made = 0]) => ({ verdict, word, kind, source, meant, effect, book, made }));
 }
+// A26: the men whose biographies a row holds besides its own (merged_panel.py `pack`)
+async function otherMenOf(uid) {
+  if (D.otherMen === undefined) { try { D.otherMen = await getJSON("other_men.json"); } catch (e) { D.otherMen = {}; } }
+  return (D.otherMen[uid] || []).map(([name, row = null, companion = 0]) => ({ name, row, companion }));
+}
 // end A23 data
 async function clusterOf(book, pos) {
   if (D.cl === undefined) { try { D.cl = await getJSON("clusters.json"); } catch (e) { D.cl = null; } }
@@ -555,6 +560,7 @@ function cardMarkdown(c) {
       const rn = wrongAt((c.row_notes || {}).links, i, j);
       if (rn) L.push(`   - **Shared entry:** the text says «${rn.written}». ${ROW_WHY[rn.kind]}${rn.own_uid != null ? ` Own entry: ${rn.own_name} (uid ${rn.own_uid}).` : ""}`);
       if (companionInfo(n.companion_status)[2]) L.push(`   - ${companionInfo(n.companion_status)[2]}`);
+      if (n.also_holds) L.push(`   - **This row also holds the biography of:** ${n.also_holds.map((m) => m.name + (m.uid == null ? "" : ` (uid ${m.uid})`)).join(" · ")}`);
       (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}${(v.misread || []).map((m) => ` **«${m.word}» misread.** ${misreadText(m)}`).join("")}`));
       if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
     });
@@ -599,14 +605,14 @@ const WRONG_STATUS = "B10, B11, D6, B13, B14, B15, B18, B22 and B23 checks, not 
 const ROW_STATUS = "B17 and B22 audits, not canonical. The row of this link is an entry for people whom a narrator leaves unnamed. kind «entry»: the person in the text is one of them; own_uid is that person's own row, where there is one. «only»: the row opens with the person in the text, and the table has no row of that person's own. «open»: not clear. chain and link count from 0. Links that go to such a row wrongly are in wrong_links.";
 const SHORT_STATUS = "B16 audit, not canonical. The stored chain stops there; names: the names the text goes on with, found by a program, spelling simplified. from_heading: the last person of the stored chain comes from the section heading of the Musnad, not from the name read there, so one of the names may be in the chain after all. chain counts from 0. Where chain_faults has a «run-on» for the chain, the names stand after the end of the isnad. A chain that is not listed can be too short as well.";
 const MIDDLE_STATUS = "B19 audit, not canonical. Places where the stored chain does not follow the text; names: the names left out there, found by a program, spelling simplified, not looked up. link: the narrator before the place, -1 before the first; chain and link count from 0. kind «start»: the first names are missing. «gap»: a name is left out. «joined»: a new route begins there. «run-on»: the isnad is over there at the latest, and the narrators after it are no part of it. About one mark in twelve can be wrong, and a chain that is not listed can have a fault as well.";
-const MISREAD_STATUS = "B21 and A23 audits, not canonical. misread: a word of this verdict that the source does not say of this narrator; source: the sentence. kind «denied»: the sentence denies the word. «inside»: the word is part of a longer phrase. «doubted»: the critic doubts it. «others»: it is not said of him. «asked»: it stands in a question that was answered otherwise. «named»: it is said of meant. «man»: the sentence stands in the biography of meant, which the engine joined to this row. A24 (B25 audit): «piece»: the letters stand inside another word. «critic»: the word is said of him, but by the critic in meant and not by the one it is stored under. book: the book in which the sentence stands, where it is not the Tahdhib. made 1: the row was put together from several books by name, so the verdict may be about another man. The stored values were not changed. A verdict without such a mark can be wrong too.";
+const MISREAD_STATUS = "B21 and A23 audits, not canonical. misread: a word of this verdict that the source does not say of this narrator; source: the sentence. kind «denied»: the sentence denies the word. «inside»: the word is part of a longer phrase. «doubted»: the critic doubts it. «others»: it is not said of him. «asked»: it stands in a question that was answered otherwise. «named»: it is said of meant. «man»: the sentence stands in the biography of meant, which the engine joined to this row. A24 (B25 audit): «piece»: the letters stand inside another word. «critic»: the word is said of him, but by the critic in meant and not by the one it is stored under. book: the book in which the sentence stands, where it is not the Tahdhib. made 1: the row was put together from several books by name, so the verdict may be about another man. also_holds (B26 audit): the men whose biographies the engine joined to this row; uid: the man's own row, where there is one; companion_mark: the engine's Companion mark comes from words about him. The stored values were not changed. A verdict without such a mark can be wrong too.";
 async function cardNarrator(uid) {
   if (uid == null) return null;
   const n = narrator(uid); if (!n) return null;
-  const vs = await verdicts(uid), marks = await misreadOf(uid);
+  const vs = await verdicts(uid), marks = await misreadOf(uid), men = await otherMenOf(uid);
   const misread = (i) => { const ms = misreadAt(marks, i).map(({ word, kind, source, meant, book, made }) => ({ word, kind, source, meant, book, made })); return ms.length ? { misread: ms } : {}; };
   return { uid, name: n.name, death_ah: n.death, companion: isCompanion(n.companion_status), companion_status: n.companion_status, companion_engine_mark: !!n.is_sahabi, synthesis_row: uid > 9830, memory: [n.mem_mean, n.mem_sd], honesty: [n.hon_mean, n.hon_sd],
-    critic_observations: n.n_obs || 0, verdicts: vs.map((g, i) => ({ critic: g[0], words: g[1], reading: g[2], scope: g[3], ...misread(i) })) };
+    critic_observations: n.n_obs || 0, ...(men.length ? { also_holds: men.map((m) => ({ name: m.name, uid: m.row, companion_mark: !!m.companion })) } : {}), verdicts: vs.map((g, i) => ({ critic: g[0], words: g[1], reading: g[2], scope: g[3], ...misread(i) })) };
 }
 async function buildCard(book, pos) {
   const u = unit(book, pos); const [section, body, note] = (await texts(book))[pos] || ["", ""];
@@ -629,7 +635,7 @@ async function buildCard(book, pos) {
   if (sh && sh.length) card.short_chains = { status: SHORT_STATUS, chains: sh };
   const ms = await middleOf(book, pos);
   if (ms && ms.length) card.chain_faults = { status: MIDDLE_STATUS, faults: ms };
-  if (card.chains.flat().some((n) => n && n.verdicts.some((v) => v.misread))) card.misread_status = MISREAD_STATUS;
+  if (card.chains.flat().some((n) => n && (n.also_holds || n.verdicts.some((v) => v.misread)))) card.misread_status = MISREAD_STATUS;
   const cl = await clusterOf(book, pos);
   if (cl && !cl.ambiguous) card.corroboration = { cluster: cl.cluster, cluster_score: cl.fused, best_single_book: cl.best_single, members: cl.members.map((m) => ({ book: m.book, printed_number: m.num, score: m.fused, status: m.status })) };
   const pc = await proposedOf(book, pos);
@@ -775,9 +781,10 @@ const misreadText = (m) => `${MISREAD[m.kind]} «${m.source}»${m.meant || m.boo
 function misreadWords(words, ms) {
   return words.map((w) => (ms.some((m) => m.word === w && m.kind !== "critic") ? `<del>${esc(w)}</del>` : esc(w))).join("، ");
 }
-function misreadRow(ms) {
+function misreadRow(ms, men = [], href = String) {
   if (!ms.length) return "";
-  return `<tr class="misread"><td colspan="4">${ms.map((m) => `<div><b class="ar" dir="rtl">${esc(m.word)}</b> · <span>${MISREAD[m.kind]}</span> <b class="ar" dir="rtl">«${esc(m.source)}»</b>${m.meant ? ` <span>${m.kind === "critic" ? "That critic is:" : "That man is:"}</span> <span class="ar" dir="rtl">${esc(m.meant)}</span>` : ""}${m.book ? ` <span class="muted">${MISREAD_BOOK[m.book]}</span>` : ""}</div>`).join("")}</td></tr>`;
+  const own = (m) => (m.kind === "man" ? men.find((x) => x.name === m.meant && x.row != null) : null);
+  return `<tr class="misread"><td colspan="4">${ms.map((m) => `<div><b class="ar" dir="rtl">${esc(m.word)}</b> · <span>${MISREAD[m.kind]}</span> <b class="ar" dir="rtl">«${esc(m.source)}»</b>${m.meant ? ` <span>${m.kind === "critic" ? "That critic is:" : "That man is:"}</span> ${own(m) ? `<a class="ar" dir="rtl" href="${href(own(m).row)}">${esc(m.meant)}</a>` : `<span class="ar" dir="rtl">${esc(m.meant)}</span>`}` : ""}${m.book ? ` <span class="muted">${MISREAD_BOOK[m.book]}</span>` : ""}</div>`).join("")}</td></tr>`;
 }
 function criticLine(ms, total) {
   if (!ms.length) return "";
@@ -798,6 +805,15 @@ function misreadLine(all, total) {
     ${ms.some((m) => m.kind === "man") ? "<span>The engine joined another man's biography to this row, so other verdicts here can be about that man too.</span>" : ""}
     ${ms.some((m) => m.made) ? "<span>This row was put together from several books by likeness of names, so a verdict here can be about another man.</span>" : ""}
     <span class="muted">Verdicts without a mark can be wrong too: only some kinds of mistake were searched for.</span></p>${critics}`;
+}
+// A26: the men whose biographies the engine joined to this row (B26 audit, not canonical); code: the Companion badge of the row's own man
+function otherMenLine(men, code, href) {
+  if (!men || !men.length) return "";
+  const who = men.map((m) => (m.row == null ? `<span class="ar" dir="rtl">${esc(m.name)}</span>` : `<a class="ar" dir="rtl" href="${href(m.row)}">${esc(m.name)}</a>`)).join(" · ");
+  const mark = men.some((m) => m.companion) && ["not_companion", "undecided", "disputed"].includes(code);
+  return `<p class="other-men"><span class="badge warn">${men.length > 1 ? "several men" : "two men"}</span> <b>This row also holds the biography of:</b> ${who}.
+    <span>The engine did not separate them.</span>${mark ? " <span>Its Companion mark for this row comes from words in that other biography.</span>" : ""}
+    ${men.some((m) => m.row != null) ? "<span class=\"muted\">A link leads to the man's own row, where one was found.</span>" : ""}</p>`;
 }
 // end A23
 // A20: plain words for the engine's codes; the code itself stands in the tooltip. Same code in both builds.
@@ -1059,11 +1075,11 @@ async function viewNarrator(uid) {
   const inv = inverted();
   const units = (inv.get(uid) || []).map(([b, p]) => ({ b, p, r: D.units[b][p] }));
   units.sort((x, y) => (y.r[3] === uid) - (x.r[3] === uid) || (x.r[1] ?? 2) - (y.r[1] ?? 2));
-  const vs = await verdicts(uid), wrong = await wrongTo(uid), misread = await misreadOf(uid);
+  const vs = await verdicts(uid), wrong = await wrongTo(uid), misread = await misreadOf(uid), men = await otherMenOf(uid);
   const people = (xs) => xs && xs.length ? xs.slice(0, 200).map(([u]) => `<a class="ar" href="#narrator-${u}">${esc(narrator(u).name)}</a>`).join(" · ") : '<span class="muted">none in graph</span>';
   const T = D.teachers.get(uid) || [], S = D.students.get(uid) || [];
   $app.innerHTML = `<h2 class="ar" dir="rtl">${esc(n.name)}</h2>
-    <div class="muted ar" dir="rtl">${esc(n.header)}</div><div>${badges(n)}</div>${companionLine(n.companion_status)}${sharedLine(n.uid)}${wrongSummary(wrong && { ...wrong, units: wrong.units.size, probable: [...wrong.units.values()].filter(Boolean).length }, units.length)}
+    <div class="muted ar" dir="rtl">${esc(n.header)}</div><div>${badges(n)}</div>${companionLine(n.companion_status)}${sharedLine(n.uid)}${wrongSummary(wrong && { ...wrong, units: wrong.units.size, probable: [...wrong.units.values()].filter(Boolean).length }, units.length)}${otherMenLine(men, n.companion_status, (u) => `#narrator-${u}`)}
     <div class="grid" style="margin-top:1rem">
       <div class="card"><div class="muted">Memory (ḍabṭ) posterior</div><div>${latentBar(n.mem_mean, n.mem_sd)}</div></div>
       <div class="card"><div class="muted">Honesty (ʿadāla) posterior</div><div>${latentBar(n.hon_mean, n.hon_sd)}</div></div>
@@ -1073,7 +1089,7 @@ async function viewNarrator(uid) {
       <div class="card"><div class="muted">Ibn Ḥajar's Taqrīb grade <span class="badge" title="Held-out benchmark: never used to fit the model">held out</span></div><div class="ar" dir="rtl">${esc(n.taqrib_grade ?? "—")}</div></div>
     </div>
     <h3>What the critics said (the verdicts the model was fitted on)</h3>
-    ${misreadLine(misread, vs.length)}${vs.length ? `<div class="scroll"><table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${vs.map((g, i) => `<tr><td dir="rtl" class="ar">${esc(g[0])}</td><td dir="rtl" class="ar">${misreadWords(g[1], misreadAt(misread, i))}</td><td>${codeTags(READING, g[2])}</td><td>${scopeHtml(g[3], g[4])}</td></tr>${misreadRow(misreadAt(misread, i))}`).join("")}</table></div>`
+    ${misreadLine(misread, vs.length)}${vs.length ? `<div class="scroll"><table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${vs.map((g, i) => `<tr><td dir="rtl" class="ar">${esc(g[0])}</td><td dir="rtl" class="ar">${misreadWords(g[1], misreadAt(misread, i))}</td><td>${codeTags(READING, g[2])}</td><td>${scopeHtml(g[3], g[4])}</td></tr>${misreadRow(misreadAt(misread, i), men, (u) => `#narrator-${u}`)}`).join("")}</table></div>`
       : '<p class="muted">No extracted verdicts. This narrator\'s score rests on priors, which is why the uncertainty is wide.</p>'}
     <h3>Network</h3>${egoSvg({ name: n.name, mem: n.mem_mean, comp: n.companion_status },
       T.map(([u, p]) => { const x = narrator(u); return { uid: u, comp: x.companion_status, name: x.name, mem: x.mem_mean, prov: p, n: x.n_units }; }),
@@ -1417,6 +1433,10 @@ const AR_UI = {
   "differed from others": "خالف غيره", "The words say that he contradicted what others transmit.": "تقول الألفاظ إنه خالف الناس في روايته.",
   "no reading given": "بلا قراءة", "The table of readings has no entry for this phrase. This page does not show whether the model used it in another way.": "ليس لهذه العبارة مدخل في جدول القراءات. ولا تبيّن هذه الصفحة هل استعملها النموذج بطريقة أخرى.",
   "misread": "قراءة خاطئة", "That man is:": "وهو:",
+  "two men": "رجلان", "several men": "عدة رجال", "This row also holds the biography of:": "في هذه الترجمة أيضًا ترجمة:",
+  "The engine did not separate them.": "لم يفصل المحرّك بينهم.",
+  "Its Companion mark for this row comes from words in that other biography.": "وعلامة الصحبة التي وضعها المحرّك هنا مأخوذة من ألفاظ في تلك الترجمة الأخرى.",
+  "A link leads to the man's own row, where one was found.": "والرابط يفتح ترجمة الرجل نفسه إن وُجدت.",
   "The source denies this word:": "المصدر ينفي هذا اللفظ:", "This word is only a part of what the source says:": "هذا اللفظ جزء فقط مما في المصدر:",
   "The source doubts this word:": "المصدر يشك في هذا اللفظ:", "The source does not say this word of him:": "المصدر لا يقول هذا اللفظ فيه:",
   "The source only asks about this word, and the answer is otherwise:": "ورد هذا اللفظ في المصدر سؤالًا، والجواب بخلافه:",

@@ -350,9 +350,10 @@ const misreadText = (m) => `${MISREAD[m.kind]} «${m.source}»${m.meant || m.boo
 function misreadWords(words, ms) {
   return words.map((w) => (ms.some((m) => m.word === w && m.kind !== "critic") ? `<del>${esc(w)}</del>` : esc(w))).join("، ");
 }
-function misreadRow(ms) {
+function misreadRow(ms, men = [], href = String) {
   if (!ms.length) return "";
-  return `<tr class="misread"><td colspan="4">${ms.map((m) => `<div><b class="ar" dir="rtl">${esc(m.word)}</b> · <span>${MISREAD[m.kind]}</span> <b class="ar" dir="rtl">«${esc(m.source)}»</b>${m.meant ? ` <span>${m.kind === "critic" ? "That critic is:" : "That man is:"}</span> <span class="ar" dir="rtl">${esc(m.meant)}</span>` : ""}${m.book ? ` <span class="muted">${MISREAD_BOOK[m.book]}</span>` : ""}</div>`).join("")}</td></tr>`;
+  const own = (m) => (m.kind === "man" ? men.find((x) => x.name === m.meant && x.row != null) : null);
+  return `<tr class="misread"><td colspan="4">${ms.map((m) => `<div><b class="ar" dir="rtl">${esc(m.word)}</b> · <span>${MISREAD[m.kind]}</span> <b class="ar" dir="rtl">«${esc(m.source)}»</b>${m.meant ? ` <span>${m.kind === "critic" ? "That critic is:" : "That man is:"}</span> ${own(m) ? `<a class="ar" dir="rtl" href="${href(own(m).row)}">${esc(m.meant)}</a>` : `<span class="ar" dir="rtl">${esc(m.meant)}</span>`}` : ""}${m.book ? ` <span class="muted">${MISREAD_BOOK[m.book]}</span>` : ""}</div>`).join("")}</td></tr>`;
 }
 function criticLine(ms, total) {
   if (!ms.length) return "";
@@ -373,6 +374,15 @@ function misreadLine(all, total) {
     ${ms.some((m) => m.kind === "man") ? "<span>The engine joined another man's biography to this row, so other verdicts here can be about that man too.</span>" : ""}
     ${ms.some((m) => m.made) ? "<span>This row was put together from several books by likeness of names, so a verdict here can be about another man.</span>" : ""}
     <span class="muted">Verdicts without a mark can be wrong too: only some kinds of mistake were searched for.</span></p>${critics}`;
+}
+// A26: the men whose biographies the engine joined to this row (B26 audit, not canonical); code: the Companion badge of the row's own man
+function otherMenLine(men, code, href) {
+  if (!men || !men.length) return "";
+  const who = men.map((m) => (m.row == null ? `<span class="ar" dir="rtl">${esc(m.name)}</span>` : `<a class="ar" dir="rtl" href="${href(m.row)}">${esc(m.name)}</a>`)).join(" · ");
+  const mark = men.some((m) => m.companion) && ["not_companion", "undecided", "disputed"].includes(code);
+  return `<p class="other-men"><span class="badge warn">${men.length > 1 ? "several men" : "two men"}</span> <b>This row also holds the biography of:</b> ${who}.
+    <span>The engine did not separate them.</span>${mark ? " <span>Its Companion mark for this row comes from words in that other biography.</span>" : ""}
+    ${men.some((m) => m.row != null) ? "<span class=\"muted\">A link leads to the man's own row, where one was found.</span>" : ""}</p>`;
 }
 // end A23
 // A20: plain words for the engine's codes; the code itself stands in the tooltip. Same code in both builds.
@@ -598,6 +608,7 @@ function cardMarkdown(c) {
       const rn = wrongAt((c.row_notes || {}).links, i, j);
       if (rn) L.push(`   - **Shared entry:** the text says «${rn.written}». ${ROW_WHY[rn.kind]}${rn.own_uid != null ? ` Own entry: ${rn.own_name} (uid ${rn.own_uid}).` : ""}`);
       if (companionInfo(n.companion_status)[2]) L.push(`   - ${companionInfo(n.companion_status)[2]}`);
+      if (n.also_holds) L.push(`   - **This row also holds the biography of:** ${n.also_holds.map((m) => m.name + (m.uid == null ? "" : ` (uid ${m.uid})`)).join(" · ")}`);
       (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}${(v.misread || []).map((m) => ` **«${m.word}» misread.** ${misreadText(m)}`).join("")}`));
       if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
     });
@@ -735,11 +746,11 @@ async function viewNarrator(uid) {
   const n = await api(`/api/narrator?uid=${uid}`);
   if (n.error) { $app.innerHTML = `<p>${esc(n.error)}</p>`; return; }
   const verdicts = (n.groups || []).map((g, i) => `<tr><td dir="rtl" class="ar">${esc(g.critic)}</td><td dir="rtl" class="ar">${misreadWords(g.phrases || [], misreadAt(n.misread, i))}</td>
-    <td>${codeTags(READING, g.semantics)}</td><td>${scopeHtml(g.scope_kind, g.scope_teacher)}</td></tr>${misreadRow(misreadAt(n.misread, i))}`).join("");
+    <td>${codeTags(READING, g.semantics)}</td><td>${scopeHtml(g.scope_kind, g.scope_teacher)}</td></tr>${misreadRow(misreadAt(n.misread, i), n.other_men, (u) => `#/narrator/${u}`)}`).join("");
   const people = (xs) => xs.length ? xs.map((p) => `<a class="ar" href="#/narrator/${p.uid}">${esc(p.name)}</a>`).join(" · ") : '<span class="muted">none in graph</span>';
   $app.innerHTML = `<h2 class="ar" dir="rtl">${esc(n.name)}</h2>
     <div class="muted ar" dir="rtl">${esc(n.header)}</div>
-    <div>${narratorBadges(n)}</div>${companionLine(n.companion_status)}${sharedLine(n.uid)}${wrongSummary(n.wrong_links, n.n_units)}
+    <div>${narratorBadges(n)}</div>${companionLine(n.companion_status)}${sharedLine(n.uid)}${wrongSummary(n.wrong_links, n.n_units)}${otherMenLine(n.other_men, n.companion_status, (u) => `#/narrator/${u}`)}
     <div class="grid" style="margin-top:1rem">
       <div class="card"><div class="muted">Memory (ḍabṭ) posterior</div><div>${latentBar(n.mem_mean, n.mem_sd)}</div></div>
       <div class="card"><div class="muted">Honesty (ʿadāla) posterior</div><div>${latentBar(n.hon_mean, n.hon_sd)}</div></div>
@@ -1092,6 +1103,10 @@ const AR_UI = {
   "differed from others": "خالف غيره", "The words say that he contradicted what others transmit.": "تقول الألفاظ إنه خالف الناس في روايته.",
   "no reading given": "بلا قراءة", "The table of readings has no entry for this phrase. This page does not show whether the model used it in another way.": "ليس لهذه العبارة مدخل في جدول القراءات. ولا تبيّن هذه الصفحة هل استعملها النموذج بطريقة أخرى.",
   "misread": "قراءة خاطئة", "That man is:": "وهو:",
+  "two men": "رجلان", "several men": "عدة رجال", "This row also holds the biography of:": "في هذه الترجمة أيضًا ترجمة:",
+  "The engine did not separate them.": "لم يفصل المحرّك بينهم.",
+  "Its Companion mark for this row comes from words in that other biography.": "وعلامة الصحبة التي وضعها المحرّك هنا مأخوذة من ألفاظ في تلك الترجمة الأخرى.",
+  "A link leads to the man's own row, where one was found.": "والرابط يفتح ترجمة الرجل نفسه إن وُجدت.",
   "The source denies this word:": "المصدر ينفي هذا اللفظ:", "This word is only a part of what the source says:": "هذا اللفظ جزء فقط مما في المصدر:",
   "The source doubts this word:": "المصدر يشك في هذا اللفظ:", "The source does not say this word of him:": "المصدر لا يقول هذا اللفظ فيه:",
   "The source only asks about this word, and the answer is otherwise:": "ورد هذا اللفظ في المصدر سؤالًا، والجواب بخلافه:",

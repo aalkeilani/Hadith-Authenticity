@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B26 critics' words stored for the wrong man, a report (2026-12-30), `automation/demos/2026-12-30-1745-B26.md`. Each automated run adds a note under
+**Latest demo:** A26 critics' words about another man, marked on the narrator page (2026-12-30), `automation/demos/2026-12-30-1542-A26.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,7 +149,8 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
-- **B26 (2026-12-30):** a report, no change on the pages: many narrator rows also hold the next man's biography. 2,261 verdicts on 712 narrators are about someone else. On `#/narrator/3482`, Ibn ʿUmar, "trustworthy" is said of a man who lived two centuries later. Without them 14,777 scores would move, most of them very little. Scores are unchanged.
+- **A26 (2026-12-30):** the narrator page names the other men whose biography the engine joined to a row (835 narrators) and strikes out what the critics said about them: 2,031 more verdicts on 679 narrators, each with the sentence and a link to the man meant where he has a row. Try `#/narrator/4727`, al-Layth b. Saʿd, whom the engine calls "weak" for words about Layth b. Abī Sulaym. Scores are unchanged. The hosted copy does not have this yet.
+- **B26 (2026-12-30):** a report, no change on the pages: many narrator rows also hold the next man's biography. 2,257 verdicts on 709 narrators are about someone else (corrected in A26). On `#/narrator/3482`, Ibn ʿUmar, "trustworthy" is said of a man who lived two centuries later. Without them 14,774 scores would move, most of them very little. Scores are unchanged.
 - **A25 (2026-12-30):** nothing new to see. The data of the browser-only copy is 5.4 MB smaller, so new marks fit again: 5.49 MB of its 67.11 MB limit is free, 0.09 MB before.
 - **A24 (2026-12-30):** the narrator page now also marks the words misread in the other books, with the book's name: 354 verdicts on 295 narrators. On `#/narrator/1375`, Ḥammād b. Zayd's "soft" is struck out and «أحب إلينا», "dearer to us", stands below it. In 472 verdicts the page names the critic who really said the word. Scores are unchanged.
 - **B25 (2026-12-30):** a report, no change on the pages: eight more books of criticism are misread in places. "Not trustworthy" is stored as "trustworthy" 376 times, and "feeble" is found inside «رواه», "he narrated it". Ḥammād b. Zayd (`#/narrator/1375`) is called "soft" because Abū Ḥātim said "dearer to us". Scores are unchanged.

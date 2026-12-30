@@ -29,6 +29,7 @@ import negated_readings as neg  # noqa: E402
 
 OUT = neg.ROOT / "docs" / "proposals" / "merged_biographies.json"
 OUT_ROWS = neg.ROOT / "docs" / "proposals" / "merged_biographies_rows.jsonl"
+OUT_COMPANIONS = neg.ROOT / "docs" / "proposals" / "merged_biographies_companions.jsonl"
 BODY = "١- دفق: أحمد بن إبراهيم بن خالد الموصلي"          # the first biography; before it stands the editor's introduction
 DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 SIGLA = r"[(\[]?(?:تمييز|[خمدتسقبصفلعزيرنهجكو٤٦() ]{1,28})[)\]]? ?:"
@@ -228,10 +229,11 @@ class Rows:
     def __init__(self, book: Book, table: list):
         self.book, self.table = book, table
         self.members = neg.flag.read_jsonl(neg.ART / "tahdhib_stage1_v24_raw.jsonl")     # the entries, then men that a later version split off
-        self.by_name = defaultdict(list)
+        self.by_name, self.by_number = defaultdict(list), defaultdict(list)
         for i, h in enumerate(book.heads):
             if book.who[i] == i:
                 self.by_name[neg.header_key(h[3])[:30]].append(i)
+                self.by_number[h[2]].append(i)
         self.rows, self.own, self.joined = defaultdict(set), [], []
         for uid, row in enumerate(table):
             own, joined = self.men_of_row(row)
@@ -248,6 +250,16 @@ class Rows:
         exact = [i for i in found if number and self.book.heads[i][2] == int(number.translate(DIGITS))]
         return (exact or found)[0] if len(exact or found) == 1 else None
 
+    def numbered(self, header: str) -> int | None:
+        """The heading with the number and the name of a stored header, if there is one only."""
+        m = LINE.match(header.strip())
+        if not m or not (m[1] or m[2]):
+            return None
+        n = int((m[1] or m[2]).translate(DIGITS))
+        name = neg.header_key(header.strip()[m.end():])[:30].strip()      # a short header is only the beginning of the heading's words
+        found = [i for i in self.by_number[n] if name and neg.header_key(self.book.heads[i][3]).startswith(name)]
+        return found[0] if len(found) == 1 else None
+
     def head_of(self, m: int) -> int | None:
         """The man of a member row."""
         return self.book.own(m) if m < len(self.book.entries) else self.find(self.members[m]["header"]) if m < len(self.members) else None
@@ -257,6 +269,8 @@ class Rows:
         inside = [m for m in row.get("member_rows") or [] if m < len(self.members)]
         first = next((m for m in inside if self.members[m]["header"].strip()[:100] == (row.get("header") or "").strip()[:100]), None)
         main = self.head_of(first) if first is not None else self.find(row.get("header") or "")
+        named = self.numbered(row.get("header") or "")       # two titles on one page: the entry can be titled after the second man and
+        main = main if named is None else named              # its row headed by the first.  The row's man is the one it is headed by (A26)
         own, joined = {main} - {None}, {}
         for m in inside:
             i = self.head_of(m)
@@ -365,7 +379,8 @@ def flags_of_others(book: Book, rows: Rows, table: list) -> list:
                   for s in x.SAHABI_RE.finditer(book.entries[m][1][:2000])]
         if places and not any(i in rows.own[uid] for i, _ in places) and not any(x.SAHABI_RE.search(text[:2000]) for i in rows.own[uid] for text in own_texts(book, i)):
             i, words = places[0]
-            out.append({"uid": uid, "header": row["header"].strip()[:60], "words": words, "man": man(book, i) if i is not None else None})
+            out.append({"uid": uid, "header": row["header"].strip()[:60], "words": words, "man": man(book, i) if i is not None else None,
+                        "rows": sorted(rows.rows.get(i, set()) - {uid})})
     return out
 
 
@@ -501,22 +516,23 @@ def measure(table: list, scores: bool, other: Path | None) -> tuple:
         result["other_table"] = other_table(other, others, table)
     lines = [{"uid": c["uid"], "header": table[c["uid"]]["header"].strip()[:60], "group": c["group"], **{k: after[(c["uid"], c["group"])][k] for k in
               ("critic", "scope", "in_fit", "phrases", "right_phrases", "stored", "stored_weight", "right", "right_weight")}, "others": c["false"]} for c in others]
-    return result, lines
+    return result, lines, flags
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--write", action="store_true", help="write the two files in docs/proposals")
+    ap.add_argument("--write", action="store_true", help="write the three files in docs/proposals")
     ap.add_argument("--no-scores", action="store_true")
     ap.add_argument("--other-table", type=Path, help="another version of the narrator table, same row numbers")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
-    result, lines = measure(neg.flag.read_jsonl(neg.ce.FIT_INPUT), not args.no_scores, args.other_table)
+    result, lines, flags = measure(neg.flag.read_jsonl(neg.ce.FIT_INPUT), not args.no_scores, args.other_table)
     text = json.dumps(result, ensure_ascii=False, indent=1)
     print(text)
     if args.write:
         OUT.write_text(text + "\n", encoding="utf-8", newline="\n")
         OUT_ROWS.write_text("".join(json.dumps(line, ensure_ascii=False) + "\n" for line in lines), encoding="utf-8", newline="\n")
+        OUT_COMPANIONS.write_text("".join(json.dumps(f, ensure_ascii=False) + "\n" for f in flags), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

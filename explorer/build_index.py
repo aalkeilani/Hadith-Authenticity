@@ -98,6 +98,8 @@ CREATE TABLE row_notes (book TEXT, pos INTEGER, chain INTEGER, link INTEGER, uid
 CREATE TABLE middle_names (book TEXT, pos INTEGER, chain INTEGER, link INTEGER, kind TEXT, names TEXT, PRIMARY KEY (book, pos, chain, link));
 CREATE TABLE misread (uid INTEGER, verdict INTEGER, word TEXT, kind TEXT, source TEXT, meant TEXT, effect INTEGER, book TEXT, made INTEGER);
 CREATE INDEX misread_uid ON misread(uid);
+CREATE TABLE other_men (uid INTEGER, name TEXT, row INTEGER, companion INTEGER);
+CREATE INDEX other_men_uid ON other_men(uid);
 CREATE TABLE cluster_members (cluster INTEGER, unit_id INTEGER, book TEXT, num TEXT, status TEXT);
 CREATE TABLE clusters (cluster INTEGER PRIMARY KEY, books TEXT, n_units INTEGER,
     fused REAL, best_single REAL, bottleneck INTEGER, book_scores TEXT);
@@ -299,7 +301,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
     import companion_panel   # B8: who the biographies call a Companion (B7 audit, not canonical)
     stats.update(companion_panel.add(con))
     import misread_panel   # A23: critics' words read against their sentence (B21 audit, not canonical)
-    stats.update(misread_panel.add(con) | misread_panel.add_books(con) | misread_panel.add_critics(con))   # A24: the other books, the wrong critics
+    import merged_panel   # A26: verdicts about another man whose biography was joined to the row (B26 audit, not canonical)
+    stats.update(misread_panel.add(con) | misread_panel.add_books(con) | merged_panel.add(con) | misread_panel.add_critics(con))   # A24: the other books, the wrong critics
 
     con.executemany(
         "INSERT INTO edges VALUES (?,?,?)",
@@ -465,7 +468,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "entries for unnamed people noted from docs/proposals/unnamed_rows_notes.jsonl (NOT canonical); "
         "chains that end too early marked from docs/proposals/short_chains_units.jsonl (NOT canonical); "
         "faults inside chains marked from docs/proposals/middle_names_units.jsonl (NOT canonical); "
-        "misread words of critics marked from docs/proposals/negated_readings_rows.jsonl, negated_readings_about.tsv, negated_books_rows.jsonl and other_critic_rows.jsonl (NOT canonical)",))
+        "misread words of critics marked from docs/proposals/negated_readings_rows.jsonl, negated_readings_about.tsv, negated_books_rows.jsonl and other_critic_rows.jsonl (NOT canonical); "
+        "verdicts about another man marked from docs/proposals/merged_biographies_rows.jsonl, merged_biographies_companions.jsonl and merged_biographies_no_verdict.tsv (NOT canonical)",))
     con.commit()
     con.close()
     return stats

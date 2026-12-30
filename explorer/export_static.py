@@ -20,6 +20,7 @@ import recut_panel  # noqa: E402
 import short_panel  # noqa: E402
 import table_pack  # noqa: E402
 import middle_panel  # noqa: E402
+import merged_panel  # noqa: E402
 import misread_panel  # noqa: E402
 import unnamed_panel  # noqa: E402
 import wrong_panel  # noqa: E402
@@ -185,6 +186,15 @@ def main():
         rows = con.execute("SELECT uid, verdict, word, kind, source, meant, effect, book, made FROM misread ORDER BY uid, verdict, rowid").fetchall()
         if rows:
             sizes["misread.json"] = dump("misread.json", misread_panel.pack(rows))
+    except sqlite3.OperationalError:
+        pass
+
+    # other_men.json (A26): the men whose biographies a row holds besides its own, see merged_panel.pack
+    (OUT / "other_men.json").unlink(missing_ok=True)
+    try:
+        rows = con.execute("SELECT uid, name, row, companion FROM other_men ORDER BY uid, rowid").fetchall()
+        if rows:
+            sizes["other_men.json"] = dump("other_men.json", merged_panel.pack(rows))
     except sqlite3.OperationalError:
         pass
 
