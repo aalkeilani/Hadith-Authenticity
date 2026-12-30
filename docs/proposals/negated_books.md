@@ -69,6 +69,14 @@ A sentence about another *man* is rarer: 20 clauses open with another man's name
 
 About 30 seconds. Every case is in `negated_books_rows.jsonl`, the counts in `negated_books.json`.
 
+## Correction and additions (A24, 2026-12-30)
+
+The Explorer now shows these cases on the narrator page (`explorer/misread_panel.py`). Checked against the canonical table (v49ks) for that:
+
+- **6 of the 377 groups no longer stand there.** Their rows (10213, 10292, 10295, 10506, 10737, 10774), all made up from several books, have no verdicts left in it. The other 371 stand at the same place with the same words and value.
+- **In 18 of the 520 places of the wrong-critic list the first critic says the word himself in another sentence**, so the word stands rightly under him too. `places` in `other_critic_rows.jsonl` now says this for each place (`he_says_it_too`).
+  One more place (row 2948, group 5) holds another verdict in the canonical table.
+
 ## What this does not say
 
 - **It is not a new fit**, and the two repairs together are not a finished repair either: B26 (two men in one row) is still open.

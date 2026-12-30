@@ -169,7 +169,7 @@ def main():
     # misread.json (A23): critics' words that the source does not say of this narrator, see misread_panel.pack
     (OUT / "misread.json").unlink(missing_ok=True)
     try:
-        rows = con.execute("SELECT uid, verdict, word, kind, source, meant, effect FROM misread ORDER BY uid, verdict, rowid").fetchall()
+        rows = con.execute("SELECT uid, verdict, word, kind, source, meant, effect, book, made FROM misread ORDER BY uid, verdict, rowid").fetchall()
         if rows:
             sizes["misread.json"] = dump("misread.json", misread_panel.pack(rows))
     except sqlite3.OperationalError:

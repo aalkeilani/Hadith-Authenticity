@@ -337,18 +337,33 @@ const MISREAD = {
   asked: "The source only asks about this word, and the answer is otherwise:",
   named: "The source says this of another man:",
   man: "This sentence stands in the biography of another man:",
+  piece: "The engine took this word from inside another word:",
+  critic: "The source gives this word to another critic:",
+};
+// A24: the books beside the Tahdhib (B25)
+const MISREAD_BOOK = {
+  jarh: "al-Jarh wa al-Taʿdil", mizan: "Mizan al-Iʿtidal", lisan: "Lisan al-Mizan", kamil: "al-Kamil", majruhin: "al-Majruhin",
+  uqayli: "al-Duʿafaʾ of al-ʿUqayli", tarikh: "al-Tarikh al-Kabir", tt: "Tahdhib al-Tahdhib",
 };
 const misreadAt = (ms, i) => (ms || []).filter((m) => m.verdict === i);
-const misreadText = (m) => `${MISREAD[m.kind]} «${m.source}»${m.meant ? ` (${m.meant})` : ""}`;
+const misreadText = (m) => `${MISREAD[m.kind]} «${m.source}»${m.meant || m.book ? ` (${m.meant || MISREAD_BOOK[m.book]})` : ""}`;
 function misreadWords(words, ms) {
-  return words.map((w) => (ms.some((m) => m.word === w) ? `<del>${esc(w)}</del>` : esc(w))).join("، ");
+  return words.map((w) => (ms.some((m) => m.word === w && m.kind !== "critic") ? `<del>${esc(w)}</del>` : esc(w))).join("، ");
 }
 function misreadRow(ms) {
   if (!ms.length) return "";
-  return `<tr class="misread"><td colspan="4">${ms.map((m) => `<div><b class="ar" dir="rtl">${esc(m.word)}</b> · <span>${MISREAD[m.kind]}</span> <b class="ar" dir="rtl">«${esc(m.source)}»</b>${m.meant ? ` <span>That man is:</span> <span class="ar" dir="rtl">${esc(m.meant)}</span>` : ""}</div>`).join("")}</td></tr>`;
+  return `<tr class="misread"><td colspan="4">${ms.map((m) => `<div><b class="ar" dir="rtl">${esc(m.word)}</b> · <span>${MISREAD[m.kind]}</span> <b class="ar" dir="rtl">«${esc(m.source)}»</b>${m.meant ? ` <span>${m.kind === "critic" ? "That critic is:" : "That man is:"}</span> <span class="ar" dir="rtl">${esc(m.meant)}</span>` : ""}${m.book ? ` <span class="muted">${MISREAD_BOOK[m.book]}</span>` : ""}</div>`).join("")}</td></tr>`;
 }
-function misreadLine(ms, total) {
-  if (!ms || !ms.length) return "";
+function criticLine(ms, total) {
+  if (!ms.length) return "";
+  const n = new Set(ms.map((m) => m.verdict)).size;
+  return `<p><span class="badge warn">other critic</span> <b>${n} of ${total} verdicts here hold a word that the source gives to another critic.</b>
+    <span>The sentence of the source stands below it.</span>
+    <span>${ms.some((m) => m.effect) ? "The model weighed the word as if the critic in the table had said it. How much that changes was not measured." : "The model did not use these verdicts, so his stored memory and honesty do not depend on them."}</span></p>`;
+}
+function misreadLine(all, total) {
+  const ms = (all || []).filter((m) => m.kind !== "critic"), critics = criticLine((all || []).filter((m) => m.kind === "critic"), total);
+  if (!ms.length) return critics;
   const n = new Set(ms.map((m) => m.verdict)).size, effect = Math.max(...ms.map((m) => m.effect));
   const says = ["The model did not use these verdicts, so his stored memory and honesty do not depend on them.",
     "His stored memory and honesty would be the same without these words.",
@@ -356,7 +371,8 @@ function misreadLine(ms, total) {
   return `<p><span class="badge bad">misread</span> <b>${n} of ${total} verdicts here hold a word that the source does not say of him.</b>
     <span>The word is struck out, and the sentence of the source stands below it.</span> <span>${says}</span>
     ${ms.some((m) => m.kind === "man") ? "<span>The engine joined another man's biography to this row, so other verdicts here can be about that man too.</span>" : ""}
-    <span class="muted">Verdicts without a mark can be wrong too: only one kind of mistake was searched for.</span></p>`;
+    ${ms.some((m) => m.made) ? "<span>This row was put together from several books by likeness of names, so a verdict here can be about another man.</span>" : ""}
+    <span class="muted">Verdicts without a mark can be wrong too: only some kinds of mistake were searched for.</span></p>${critics}`;
 }
 // end A23
 // A20: plain words for the engine's codes; the code itself stands in the tooltip. Same code in both builds.
@@ -1085,7 +1101,14 @@ const AR_UI = {
   "His stored memory and honesty would be the same without these words.": "ولا يتغير ما خُزِّن من ضبطه وعدالته لو حُذفت هذه الألفاظ.",
   "His stored memory and honesty, and the scores made from them, still use the wrong words.": "وما خُزِّن من ضبطه وعدالته، والدرجات المبنية عليهما، ما زالت تستعمل الألفاظ الخاطئة.",
   "The engine joined another man's biography to this row, so other verdicts here can be about that man too.": "وقد ضمّ المحرّك ترجمة رجل آخر إلى هذه الترجمة، فقد تكون أقوال أخرى هنا في ذلك الرجل أيضًا.",
-  "Verdicts without a mark can be wrong too: only one kind of mistake was searched for.": "وقد يكون في الأقوال التي بلا علامة خطأ أيضًا، فلم يُبحث إلا عن نوع واحد من الأخطاء.",
+  "Verdicts without a mark can be wrong too: only some kinds of mistake were searched for.": "وقد يكون في الأقوال التي بلا علامة خطأ أيضًا، فلم يُبحث إلا عن بعض أنواع الأخطاء.",
+  "The engine took this word from inside another word:": "أخذ المحرّك هذا اللفظ من داخل كلمة أخرى:",
+  "The source gives this word to another critic:": "المصدر ينسب هذا اللفظ إلى ناقد آخر:", "That critic is:": "وهو الناقد:", "other critic": "ناقد آخر",
+  "The sentence of the source stands below it.": "وتحته عبارة المصدر.",
+  "The model weighed the word as if the critic in the table had said it. How much that changes was not measured.": "وقد وزن النموذج اللفظ كأن قائله الناقد المذكور في الجدول، ولم يُقَس مقدار أثر ذلك.",
+  "This row was put together from several books by likeness of names, so a verdict here can be about another man.": "جُمعت هذه الترجمة من كتب عدة بتشابه الأسماء، فقد يكون قول منها في رجل آخر.",
+  "al-Jarh wa al-Taʿdil": "الجرح والتعديل", "Mizan al-Iʿtidal": "ميزان الاعتدال", "Lisan al-Mizan": "لسان الميزان", "al-Kamil": "الكامل", "al-Majruhin": "المجروحين",
+  "al-Duʿafaʾ of al-ʿUqayli": "الضعفاء للعقيلي", "al-Tarikh al-Kabir": "التاريخ الكبير", "Tahdhib al-Tahdhib": "تهذيب التهذيب",
   "in general": "عام", "The verdict is about the narrator as a whole.": "الحكم على الراوي عمومًا.",
   "with one teacher": "في شيخ واحد", "The verdict is about what he transmits from one teacher, or his place among that teacher's pupils.": "الحكم على روايته عن شيخ واحد، أو على منزلته بين أصحابه.",
   "except with one teacher": "إلا في شيخ واحد", "The verdict is about everything he transmits except from one teacher.": "الحكم على روايته كلها إلا عن شيخ واحد.",
@@ -1101,6 +1124,7 @@ const AR_UI = {
 const AR_RX = [
   [/^(\d+) chain\(s\) found, (\d+) used in the fusion(?:\.| —) [Cc]orroboration across routes lifted the score from the best single route \((.+)\)\.$/, "وُجد $1 طريق، واستُعمل $2 في الدمج. ورفع تعدد الطرق الدرجة عن درجة أفضل طريق منفرد ($3)."],
   [/^Tahdhib-core score \([^)]*\): ([\d.]+%), after trimming (\d+) post-horizon hop\(s\)\.$/, "درجة تهذيب الكمال (الرواة الموثَّقة أدلتهم فقط): $1، بعد حذف حلقات خارج نطاق تهذيب الكمال، وعددها $2."],
+  [/^(\d+) of (\d+) verdicts here hold a word that the source gives to another critic\.$/, "$1 من $2 من الأقوال هنا فيها لفظ ينسبه المصدر إلى ناقد آخر."],
   [/^(\d+) of (\d+) verdicts here hold a word that the source does not say of him\.$/, "$1 من $2 من الأقوال هنا فيها لفظ لا يقوله المصدر في هذا الراوي."],
   [/^over (\S+) narrators\. Negative means agreement\.$/, "وعدد الرواة $1. والقيمة السالبة تعني الاتفاق."],
   [/^(\S+) of (\S+) grade phrases fit no rank and are left out\.$/, "ولم توافق $1 من $2 من عبارات المراتب أي مرتبة، فتُركت."],

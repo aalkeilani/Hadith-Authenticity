@@ -202,7 +202,7 @@ def chain_faults_for(book, pos):
 def misread_of(uid):
     """A23: the critics' words in this row that the source does not say of him (B21 audit, not canonical); None in an older index."""
     try:
-        rows = db().execute("SELECT verdict, word, kind, source, meant, effect FROM misread WHERE uid=? ORDER BY verdict, rowid", (uid,)).fetchall()
+        rows = db().execute("SELECT verdict, word, kind, source, meant, effect, book, made FROM misread WHERE uid=? ORDER BY verdict, rowid", (uid,)).fetchall()
         if not rows and db().execute("SELECT 1 FROM misread LIMIT 1").fetchone() is None:
             return None                # built without the audit: nothing was checked
     except sqlite3.OperationalError:   # index built before A23
@@ -336,7 +336,7 @@ MIDDLE_STATUS = ("B19 audit, not canonical. Places where the stored chain does n
                  "About one mark in twelve can be wrong, and a chain that is not listed can have a fault as well.")
 
 
-MISREAD_STATUS = ("B21 and A23 audits, not canonical. misread: a word of this verdict that the source does not say of this narrator; source: the sentence. kind «denied»: the sentence denies the word. «inside»: the word is part of a longer phrase. «doubted»: the critic doubts it. «others»: it is not said of him. «asked»: it stands in a question that was answered otherwise. «named»: it is said of meant. «man»: the sentence stands in the biography of meant, which the engine joined to this row. The stored values were not changed. A verdict without such a mark can be wrong too.")
+MISREAD_STATUS = ("B21 and A23 audits, not canonical. misread: a word of this verdict that the source does not say of this narrator; source: the sentence. kind «denied»: the sentence denies the word. «inside»: the word is part of a longer phrase. «doubted»: the critic doubts it. «others»: it is not said of him. «asked»: it stands in a question that was answered otherwise. «named»: it is said of meant. «man»: the sentence stands in the biography of meant, which the engine joined to this row. A24 (B25 audit): «piece»: the letters stand inside another word. «critic»: the word is said of him, but by the critic in meant and not by the one it is stored under. book: the book in which the sentence stands, where it is not the Tahdhib. made 1: the row was put together from several books by name, so the verdict may be about another man. The stored values were not changed. A verdict without such a mark can be wrong too.")
 
 
 def card_verdicts(uid, groups):
@@ -345,7 +345,7 @@ def card_verdicts(uid, groups):
     out = []
     for i, g in enumerate(groups):
         v = {"critic": g.get("critic"), "words": g.get("phrases") or [], "reading": g.get("semantics") or [], "scope": g.get("scope_kind")}
-        mine = [{k: m[k] for k in ("word", "kind", "source", "meant")} for m in marks if m["verdict"] == i]
+        mine = [{k: m[k] for k in ("word", "kind", "source", "meant", "book", "made")} for m in marks if m["verdict"] == i]
         out.append(v | {"misread": mine} if mine else v)
     return out
 

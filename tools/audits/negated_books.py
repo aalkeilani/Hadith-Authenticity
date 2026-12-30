@@ -262,12 +262,14 @@ def other_critic(entries: list, table: list) -> tuple:
     named = Counter(g["critic"] for r in table for g in r.get("groups") or [])
     names = sorted({c for c, n in named.items() if n >= 25 and len(c) >= 5 and "[" not in c} | {"ابن معين"}, key=lambda c: (-len(c), c))
     says = re.compile(r"(?:^|\s)و?قال\s+(" + "|".join(map(re.escape, names)) + r")\s*(?:في [^:]{2,25})?:\s*[^:]{0,60}$")
-    out = []
+    out, own = [], defaultdict(set)                  # own: (row, phrase) -> the critics who say it there in a clause of their own
     for (header, tuples), uids in zip(entries, neg.rows_of_entries(entries, table)):
         for t in tuples:
             for phrase in dict.fromkeys(t["phrases"]):
                 m = says.search(t["clause"][:t["clause"].find(phrase)])
                 if not m or last_name(m.group(1)) & last_name(t["critic"]):
+                    for uid in uids:
+                        own[(uid, phrase)] |= neg.critic_names(t["critic"])
                     continue
                 places, held = [], False
                 for uid in sorted(uids):
@@ -279,6 +281,10 @@ def other_critic(entries: list, table: list) -> tuple:
                 out.append({"header": " ".join(header.split())[:60], "stored_under": t["critic"], "said_by": m.group(1), "phrase": phrase,
                             "groups": places, "in_fit": any(neg.in_fit(table[u]["groups"][i]) for u, i in places), "also_under_the_right_critic": held,
                             "clause": " ".join(t["clause"].split())[:110]})
+    for c in out:                                    # one entry per place in "groups" (A24)
+        at = [(u, i, table[u]["groups"][i]) for u, i in c["groups"]]
+        c["places"] = [{"uid": u, "group": i, "critic": g["critic"], "in_fit": neg.in_fit(g),
+                        "he_says_it_too": bool(neg.critic_names(g["critic"]) & own[(u, c["phrase"])])} for u, i, g in at]
     placed = [c for c in out if c["groups"]]
     return {"clauses": len(out), "in_the_table": len(placed), "narrators": len({u for c in placed for u, _ in c["groups"]}), "in_the_fit": sum(c["in_fit"] for c in placed),
             "also_under_the_right_critic": sum(c["also_under_the_right_critic"] for c in placed),
