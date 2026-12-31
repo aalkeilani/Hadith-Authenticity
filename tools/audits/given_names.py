@@ -1,4 +1,4 @@
-"""B23 and B27: one-word given names («الأسود», «الحكم», «أيوب») that go to a wrong man of that name.  Read-only over data/.
+"""B23, B27 and B32: one-word given names («الأسود», «الحكم», «أيوب») that go to a wrong man of that name.  Read-only over data/.
 
     python tools/audits/written_names.py --work DIR --workers 12         (about 5 minutes, needs numpy and scipy)
     python tools/audits/given_names.py DIR/written_names.jsonl [--late] [--list] [--write]
@@ -9,13 +9,14 @@ B18 (by_name_links.py) took by-names only.  So «إبراهيم عن الأسو�
 --late prints where to look: unmarked links behind a one-word name whose man lived two generations or more after the man who
 is said to have heard him.  That is a question, not a verdict: in about half of them the *student* is the wrong row.
 B27 added men of the same or the next generation («يحيى» for Ibn Ma'in), which no such question finds.
+B32 added «سفيان» (al-Dhahabi's rule, Siyar 7:465-466: an old student who says only «Sufyan» means al-Thawri), «هشام», «عائشة» and part of «سعيد».
 The pairs of name and row that proved wrong there, or beside them, were read from the men before and after in all their
 chains.  The verdicts are in docs/proposals/given_names.tsv.  For each pair the FIRST line that fits a link counts:
     before, after   the name of the man before (the student) and after (the teacher): «a|b», «a*» for names that open so,
                     «^» and «$» for none; empty for any
     link            one link only, book@position:chain:link
     namesake   another man is meant (the likely row where it is clear)      right    the row fits
-    name       the row is someone else altogether: «his father» bound to a stranger (with the likely row, as above)
+    name       the row is someone else altogether: «his father» or «ʿAʾisha» bound to a stranger (with the likely row, as above)
     open       I could not tell                                             unread   not judged: this part of the pair was not read
 Last come the by-names of B11 as a chain's first link (`OWNER`), which B11 does not ask.
 The tool stops if a link of a listed pair has no line, or a line fits another number of links than it says.

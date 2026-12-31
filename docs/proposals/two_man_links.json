@@ -1,9 +1,9 @@
 {
  "rows with two men": 926,
  "of them with an unmarked link": 646,
- "unmarked links": 30075,
+ "unmarked links": 30070,
  "rows listed": 94,
- "links not listed": 8747,
+ "links not listed": 8742,
  "rows by what their links mean": {
   "their own man only": 33,
   "never their own man": 35,
@@ -26,8 +26,8 @@
  "first links": 1988,
  "likely row": 3925,
  "scored with any marked link": {
-  "before": 42214,
-  "now": 42935
+  "before": 43218,
+  "now": 43848
  },
  "books": {
   "bukhari": {

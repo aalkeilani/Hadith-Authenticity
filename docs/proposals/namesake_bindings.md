@@ -195,7 +195,7 @@ the *student*, a wrong row or one with a wrong date («حماد» → Ḥammād 
 once more: no false alarm. That is the same reader twice, not a second reader.
 
 **Weaker likely rows.** A bare «يحيى» as Aḥmad's own teacher is taken for al-Qaṭṭān; where the next man is Sufyān (52 links) it could sometimes be Yaḥyā b. Ādam. «حماد» is decided by the student alone, by the
-usual rule (al-Tabūdhakī and Ḥajjāj b. Minhāl mean Ibn Salama; Qutayba, Musaddad and Sulaymān b. Ḥarb mean Ibn Zayd). That rule is from general knowledge of the discipline; I did not look it up. «عكرمة» after Qatāda (49) could in a few places be Ibn Khālid after all.
+usual rule (al-Tabūdhakī and Ḥajjāj b. Minhāl mean Ibn Salama; Qutayba, Musaddad and Sulaymān b. Ḥarb mean Ibn Zayd). al-Dhahabī gives that rule in the *Siyar* (7:465; looked up in B32). «عكرمة» after Qatāda (49) could in a few places be Ibn Khālid after all.
 
 **Left open: 122 links** in the whole file, among them 34 of Bukhari's «يحيى» before Wakīʿ, ʿAbd al-Razzāq and others: several teachers of his fit, perhaps even Ibn Maʿīn. **Not judged: 611** («حماد» 582, «أشعث» 29), where the student heard both men.
 
@@ -243,6 +243,43 @@ python tools/audits/famous_links.py DIR/written_names.jsonl --write
 
 Verdicts: `famous_links.tsv`; links: `famous_links_units.jsonl`; counts: `famous_links.json`. Test: `tests/test_famous_links.py`.
 
+## Sufyān and Hishām (B32, 2026-12-31)
+
+The one-word names that no audit had read. **2,843 more links are wrong**, on 2,739 hadiths. 2026-12-31, with all audits: 96,222 marked links on 52,300 hadiths, and
+43,848 of the 60,842 scored hadiths (72%) rest on at least one of them (42,935 before).
+
+| Written | Bound to | Meant | Links |
+|---|---|---|---|
+| سفيان | Ibn ʿUyayna (8883) | al-Thawrī (8880) | 2,124 |
+| سفيان | al-Thawrī (8880) | Ibn ʿUyayna (8883) 103, Sufyān b. Ḥusayn (2156) 4 | 107 |
+| هشام | Ibn ʿUrwa (9596) | al-Dastuwāʾī (6022) 302, Ibn Ḥassān (6013) 116, others 8 | 426 |
+| هشام | Ibn Ḥassān (6013) | al-Dastuwāʾī 88, Ibn ʿUrwa 16, others 3 | 107 |
+| عائشة | her brother ʿAbd al-Raḥmān (9748) 37, three other rows 10 | ʿĀʾisha (8417) | 47 |
+| سعيد | Ibn al-Musayyab (8870) | al-Maqburī (2072) | 32 |
+
+**The two Sufyāns.** al-Dhahabī gives the rule at the end of volume 7 of the *Siyar* (7:465–466, read in the Qaf library: https://qaf.ai/passages/bf4a85c8-06d5-525f-bd62-ffabb0a7d3f9): the students of al-Thawrī are old, those of Ibn ʿUyayna
+young. When an old one says only «سفيان», he means al-Thawrī; he names al-Thawrī's students Wakīʿ, Ibn Mahdī, al-Firyābī and Abū Nuʿaym, and says that they name Ibn ʿUyayna in full when they mean him. The chains agree: after Muḥammad b. Yūsuf, Ibn ʿUyayna is named
+in full 34 times, after Abū Nuʿaym 18 times. The other old students in the rule (Yaḥyā al-Qaṭṭān, Qabīṣa, Muḥammad b. Kathīr, ʿAbd al-Razzāq and more) are in the table. Only 442 of the 2,124 come from Wakīʿ, so it is not one student's habit.
+
+- **Where Aḥmad's chain opens with «سفيان», the text decides.** In 437 places it reads «حدثنا سفيان»: Ibn ʿUyayna, for al-Thawrī died before Aḥmad was born. In 47 it reads «حدثنا وكيع وعبد الرحمن، قالا: حدثنا سفيان»: the name reader dropped the two students, and al-Thawrī is meant.
+- **«هشام»** goes by his teacher: Qatāda, Yaḥyā b. Abī Kathīr and Abū al-Zubayr mean al-Dastuwāʾī; Ibn Sīrīn, Ḥafṣa and al-Ḥasan mean Ibn Ḥassān; «أبيه» means Ibn ʿUrwa.
+- Three «هشام» in Ibn Khuzayma are probably a misprint for «هشيم» (6033).
+
+**Why it matters.** The two Sufyāns are both trusted, but the engine gives them different values: Ibn ʿUyayna memory 0.93 and honesty 0.14, al-Thawrī 0.52 and 0.57. For Hishām, Ibn ʿUrwa has memory 1.68, al-Dastuwāʾī 0.65. I did not rescore anything.
+
+**How sure is this.** 118 marks were read again (70 at random, the rest from the small groups): no false alarm. That is the same reader twice. Five marks fall on hand-read Bukhari chains (development half); in all five the likely man is in the chain and the stored one is not.
+
+**`main` as a second opinion.** Its newer binder already gives al-Thawrī in 1,091 of the 1,214 «سفيان» links that can be compared, and it keeps the old row in 123. **But it has a new fault: 303 times it links the «سفيان» that opens a chain, nearly always Aḥmad's own teacher, to al-Thawrī.** For Pax: a
+first link in Aḥmad's Musnad should never be al-Thawrī, unless the reader dropped a student.
+
+**Weaker:** 181 marks after ʿAbd al-Razzāq, who heard both; where the teacher is ʿAmr b. Dīnār, Ayyūb, Ibn ʿAjlān, Ibn Abī Najīḥ or a Yaḥyā, the link is left open (16).
+
+**Not judged: 522 links** of these pairs, among them 154 of «سفيان» that open a chain outside Aḥmad (the reader dropped the student) and most of «هشام» at the end of a chain. 23 are open.
+
+**«عائشة» → 9256:** B28 marked 135 of the 139; the last four are in broken chains and were left.
+
+**For the next task (B39).** «علي» → 3954 before Sufyān or Warqāʾ (32) is a collector's teacher, not ʿAlī b. Abī Ṭālib; «يزيد» → 6358, «عطاء» → 9812, «حجاج» → 9825 and «عاصم» → 2635 are mixed too. Not judged here. And a correction to B31: Ḥajjāj b. Muḥammad al-Aʿwar does have a row, 10035.
+
 ## For Pax
 
 1. **Should the binder get a list of by-names?** Ten names repair 6,886 links, and it is the safest of the four checks. The table in B18 gives more names; «الأنصاري» and «الماجشون» need the neighbour too.
@@ -251,7 +288,7 @@ Verdicts: `famous_links.tsv`; links: `famous_links_units.jsonl`; counts: `famous
 ## Not checked
 
 - How much the scores would change. That needs new chains and a rescore.
-- What is still missed: 50 of the 71 wrong links in the hand-read chains, such as «سفيان» (al-Thawrī or Ibn ʿUyayna), «أبو اليمان» and «أبو الوليد».
+- What is still missed: 50 of the 71 wrong links in the hand-read chains, such as «سفيان» (since read in B32), «أبو اليمان» and «أبو الوليد».
 - A wrong man as the collector's own teacher: only the neighbour check looks at the first link (241 found).
 - Whether the 468 rows with doubtful dates each hold another man's entry. I looked at about 30.
 - The likely rows outside Bukhari.

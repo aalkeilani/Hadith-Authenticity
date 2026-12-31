@@ -1,4 +1,4 @@
-"""B23, B27: one-word given names such as «الأسود» that go to a wrong man of that name (tools/audits/given_names.py)."""
+"""B23, B27, B32: one-word given names such as «الأسود» that go to a wrong man of that name (tools/audits/given_names.py)."""
 import json
 import sys
 import tempfile
@@ -63,8 +63,8 @@ class TestJudge(unittest.TestCase):
 
 class TestDelivered(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual((REPORT["listed"], REPORT["total"]), (9019, {"links": 6405, "hadiths": 5555, "scored": 4530}))
-        self.assertEqual(REPORT["verdicts"], {"name": 32, "namesake": 6373, "open": 122, "right": 1881, "unread": 611})
+        self.assertEqual((REPORT["listed"], REPORT["total"]), (15965, {"links": 9248, "hadiths": 7928, "scored": 6520}))
+        self.assertEqual(REPORT["verdicts"], {"name": 79, "namesake": 9169, "open": 145, "right": 5439, "unread": 1133})
         lines = [line for rules in TABLE.values() for line in rules]
         self.assertEqual({v: sum(line[3] for line in lines if line[4] == v) for v in REPORT["verdicts"]}, REPORT["verdicts"])
         self.assertEqual((len(LINES), len(LINKS)), (REPORT["total"]["hadiths"], REPORT["total"]["links"]))
@@ -94,8 +94,26 @@ class TestDelivered(unittest.TestCase):
         self.assertNotIn(("tirmidhi", 622, 0, 2), LINKS)               # here al-Hasan is b. 'Umara
         self.assertNotIn(("ahmad", 8154, 0, 0), LINKS)                 # Ahmad's own teacher al-Aswad is Shadhan
 
+    def test_the_two_sufyans_and_the_hishams(self):
+        for key, likely in ((("darimi", 1012, 0, 1), 8880),            # al-Firyabi from Sufyan: al-Thawri
+                            (("ahmad", 1051, 0, 0), 8880),             # the text has Waki' and 'Abd al-Rahman before him
+                            (("ahmad", 1874, 0, 0), 8883),             # Ahmad himself heard Sufyan: Ibn 'Uyayna
+                            (("ibn_khuzayma", 915, 0, 1), 8883),       # al-Makhzumi from Sufyan: Ibn 'Uyayna
+                            (("ahmad", 7751, 0, 1), 2156),             # Yazid from Sufyan from al-Zuhri: b. Husayn
+                            (("darimi", 1273, 0, 1), 6022),            # Hisham from Qatada: al-Dastuwa'i
+                            (("ahmad", 1208, 0, 1), 6013),             # Hisham from Muhammad: b. Hassan, from Ibn Sirin
+                            (("bukhari", 4869, 0, 3), 6017),           # Shu'ba from Hisham from Anas: his grandson
+                            (("ibn_hibban", 5343, 0, 4), 2072)):       # Ibn 'Ajlan from Sa'id: al-Maqburi
+            self.assertEqual(LINKS[key][1:], [likely, ["namesake"]], key)
+        for key in (("nasai", 2970, 0, 2),                             # Yahya b. Adam, but the text says Ibn 'Uyayna
+                    ("ahmad", 163, 0, 0),                              # Ahmad's own teacher
+                    ("ahmad", 7111, 0, 2)):                            # al-Zuhri from Sa'id: b. al-Musayyab
+            self.assertNotIn(key, LINKS)
+        aisha = [w for w in LINKS.values() if w[1] == 8417 and w[2] == ["name"]]
+        self.assertEqual((len(aisha), {w[0].split()[0] for w in aisha}), (47, {"عائشه"}))
+
     def test_a_father_who_is_a_stranger(self):
-        fathers = {k: w for k, w in LINKS.items() if w[2] == ["name"]}
+        fathers = {k: w for k, w in LINKS.items() if w[2] == ["name"] and w[1] != 8417}
         self.assertEqual({w[0].split()[0] for w in fathers.values()}, {"ابيه"})
         self.assertEqual((len(fathers), fathers["ahmad", 16209, 0, 3][1]), (32, 8899))          # Iyas from his father: Salama b. al-Akwa'
         self.assertEqual({line[4] for line in TABLE["ابيه", 6624]}, {"right"})                    # Abu Bakr b. 'Abd al-Rahman is the father there

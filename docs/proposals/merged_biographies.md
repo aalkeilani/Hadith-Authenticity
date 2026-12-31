@@ -89,7 +89,7 @@ So **4,416 more links are wrong, on 4,183 hadiths, 3,318 of them scored**. 3,925
 
 **It matters most for ʿUthmān b. ʿUmar.** Row 3315 has memory −0.27 and honesty −0.52; the man meant has 0.95 and 0.56. His heading is misprinted («عثمانبن»), which is probably why the binder never finds him. I did not rescore anything.
 
-**No row is headed by some well-known men.** Jaʿfar al-Ṣādiq, Ḥajjāj b. Muḥammad al-Aʿwar, Aḥmad b. Saʿīd al-Dārimī and Saʿīd b. ʿAbd al-Raḥmān al-Makhzūmī open no heading here or in v49kt on `main`. 491 marks therefore name nobody.
+**No row is headed by some well-known men.** (Corrected in B32: Ḥajjāj b. Muḥammad al-Aʿwar has row 10035, spelled «حجاج ابن محمد»; his 41 marks still name nobody, see B39.) Jaʿfar al-Ṣādiq, Aḥmad b. Saʿīd al-Dārimī and Saʿīd b. ʿAbd al-Raḥmān al-Makhzūmī open no heading here or in v49kt on `main`. 491 marks therefore name nobody.
 
 ### How sure is this
 
@@ -120,5 +120,5 @@ Verdicts: `two_man_links.tsv`; links: `two_man_links_units.jsonl`; counts: `two_
 2. Until then: should the 2,257 verdicts be taken out of the first man's row? Where the second man has a row, 2,298 words are already there.
 3. The 109 rows joined by a number printed twice need to be split. Ibn ʿUmar's is one of them. They are listed in `two_man_rows_same_number.tsv` (B31).
 5. Should the binder match a written name only against the name that opens a heading? Rows 5809, 2935, 86 and 5030 take names out of «عن: …» (B31).
-6. Should Jaʿfar al-Ṣādiq and Ḥajjāj b. Muḥammad al-Aʿwar get rows? None is headed by them (B31).
+6. Should Jaʿfar al-Ṣādiq get a row? None is headed by him (B31).
 4. B21's repair must not be used without this one: 92 of its 404 verdicts are about another man.

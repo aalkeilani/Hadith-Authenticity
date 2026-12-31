@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B31 rows that hold two men (2026-12-31), `automation/demos/2026-12-31-1443-B31.md`. Each automated run adds a note under
+**Latest demo:** B32 which Sufyān, which Hishām (2026-12-31), `automation/demos/2026-12-31-1737-B32.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B32 (2026-12-31):** 2,843 more links are marked, most of them «Sufyān»: the engine took Ibn ʿUyayna where the chain means al-Thawrī. «Hishām» and «ʿĀʾisha» too. Try `#/hadith/bukhari/@3368` and `#/hadith/darimi/@1273`. Scores are unchanged; 43,848 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **B31 (2026-12-31):** 4,416 more links are marked, on rows that hold two men, where the chain means somebody else. «Muḥammad b. Jaʿfar» in Aḥmad's Musnad is Ghundar, not a man who died in 270. Try `#/hadith/ahmad/@20934` and `#/hadith/darimi/@1275`. Scores are unchanged; 42,935 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **A27 (2026-12-31):** the narrator page names the critic who really said a word: 1,812 words on 1,112 narrators, each with the passage of the book. On `#/narrator/4330`, ʿAwn b. ʿUmāra, "weak" stands under al-Bukhārī, but Abū Dāwūd said it. Scores are unchanged. The hosted copy does not have this yet.
 - **B30 (2026-12-31):** a report, no change on the pages: 2,391 of the critics' words stand under a critic who did not say them. The engine gives them to the critic quoted before, to the man who asked the question, or, for "his father", always to Abū Ḥātim. Put right, 35,133 scores would change, nearly all very little. See `docs/proposals/negated_books.md`, section «B30».
