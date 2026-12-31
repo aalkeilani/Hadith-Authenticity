@@ -319,7 +319,7 @@ CARD_NOTE = ("Research instrument, not a ruling. The score is the engine's estim
              "transmitted the report faithfully under the stated model. It is not a sahih/da'if grade.")
 
 
-WRONG_STATUS = ("B10, B11, D6, B13, B14, B15, B18, B22, B23 and B28 checks, not canonical. kind «name»: the written name cannot be the name of the row it is linked to. "
+WRONG_STATUS = ("B10, B11, D6, B13, B14, B15, B18, B22, B23, B28 and B31 checks, not canonical. kind «name»: the written name cannot be the name of the row it is linked to. "
                 "«namesake»: it could, but another person is meant. «probable»: the same, less certain. "
                 "«kin»: a word such as «his uncle», looked up as a name. «nobody»: the same for words that name nobody, such as «a man», «that» or a piece of a sentence. "
                 "«grandfather»: the text says «his grandfather» or «his grandmother», and the row is someone else. "

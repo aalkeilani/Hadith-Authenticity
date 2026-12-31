@@ -53,10 +53,62 @@ With the foreign words gone, al-Layth's memory rises from 0.34 to 0.60; that of 
 
 Under a minute. Each verdict, with the sentence, the man meant and his row, is in `merged_biographies_rows.jsonl`; the 251 Companion marks are in `merged_biographies_companions.jsonl`; the counts are in `merged_biographies.json`.
 
+## Which man do the chains mean? (B31, 2026-12-31)
+
+**Often neither of the two.** 926 rows hold a second man; 646 of them have links that no earlier audit marks, 30,075 in all. I judged the most used names, 21,328 links on 94 rows, by the men before and after them.
+
+| Verdict | Links |
+|---|---|
+| the row's own man | 16,487 |
+| somebody else of that name («namesake») | 4,213 |
+| the row cannot be this person at all («name») | 203 |
+| the second man, and only this row holds his biography («second») | 127 |
+| open | 151 |
+| not judged (part of «حماد», row 1376) | 147 |
+
+So **4,416 more links are wrong, on 4,183 hadiths, 3,318 of them scored**. 3,925 name the man who is meant. 42,935 of the 60,842 scored hadiths now rest on at least one marked link (42,214 before). On 35 of the 94 rows the judged links never mean the row's own man, on 26 they mean him in part, and on 33 always (open links aside).
+
+### The rows the task named
+
+- **5809, Maymūn b. ʿAbd Allāh:** neither he nor Ibn Mihrān. Most of its links are «ثابت البناني»: the heading goes on «عن: ثابت البناني», and the binder took that name for the row's. Earlier audits, nearly always B10, mark 246 of its 257 links.
+- **2935, 86 and 5030** have the same fault, with names such as «عبد الله بن الزبير», «أبي هريرة» and «حسين بن علي» from their headings; earlier audits mark 214, 86 and 226 links. What was left on 2935 is mostly «عبد الله»: Ibn Masʿūd (134) and Ibn ʿUmar (20). On 86 it is Aḥmad b. Ṣāliḥ of Egypt (9830), 55 times.
+- **4757, Muḥammad b. Isḥāq b. Jaʿfar:** the chains write «محمد بن جعفر» and mean Ghundar (4807: 1,049) or Ibn Abī Kathīr (4804: 24). The name fits the row only through the grandfather.
+- **1075, Ḥudhayfa:** the chains mean Ibn al-Yamān, whose biography stands in this row. They carry no mark, because his own row 1076 is nearly empty.
+
+### The largest groups
+
+| Written | Bound to | Meant | Links |
+|---|---|---|---|
+| محمد بن جعفر | 4757, al-Ṣāghānī, d. 270 | Ghundar (4807), Ibn Abī Kathīr (4804) | 1,073 |
+| عثمان بن عمر | 3315, al-Waqqāṣī | ʿUthmān b. ʿUmar b. Fāris (3771) | 286 |
+| أبو سلمة | 1376, Ḥammād b. Salama (his by-name) | Abū Salama b. ʿAbd al-Raḥmān (6869), al-Khuzāʿī (5686) | 294 |
+| عبد الله | 2573, 2935 | Ibn Masʿūd (9114), Ibn al-Mubārak (9723), Ibn ʿUmar (3482) | 342 |
+| أبو بشر | 3708, no verdicts | Jaʿfar b. Iyās (893) | 233 |
+| جعفر، جعفر بن محمد | 908, a teacher of Abū Dāwūd | Jaʿfar al-Ṣādiq, nearly always | 207 |
+| محمد بن كثير | 5163, al-Ṣanʿānī | al-ʿAbdī (9430) | 197 |
+
+**It matters most for ʿUthmān b. ʿUmar.** Row 3315 has memory −0.27 and honesty −0.52; the man meant has 0.95 and 0.56. His heading is misprinted («عثمانبن»), which is probably why the binder never finds him. I did not rescore anything.
+
+**No row is headed by some well-known men.** Jaʿfar al-Ṣādiq, Ḥajjāj b. Muḥammad al-Aʿwar, Aḥmad b. Saʿīd al-Dārimī and Saʿīd b. ʿAbd al-Raḥmān al-Makhzūmī open no heading here or in v49kt on `main`. 491 marks therefore name nobody.
+
+### How sure is this
+
+- 163 marks were read again, 55 at random and one from each of the 109 groups below 60 links (one mark came up twice). One was wrong and is corrected (Aḥmad 11614), and one lacked its likely row. This is the same reader twice.
+- Three marks fall on hand-read Bukhari chains (development half). Two agree. In the third, Bukhari 827, the draft itself has row 3315 for ʿUthmān b. ʿUmar; I think the draft is wrong.
+- «محمد بن منصور» from Sufyān in al-Nasāʾī (94) is given to al-Jawwāz of Mecca. Al-Ṭūsī heard Sufyān too. Wherever al-Nasāʾī adds the town before Sufyān, it is «المكي».
+- **Not judged:** 8,747 links of other names on these rows, and the 147 of «حماد». Queued as B37.
+- `main` was not checked for these links.
+
+The 109 rows joined by a number printed twice are listed for Pax, with the two men, in `two_man_rows_same_number.tsv`, most used first. Only 7 of the second men have a row of their own.
+
+    python tools/audits/two_man_links.py DIR/written_names.jsonl --write
+
+Verdicts: `two_man_links.tsv`; links: `two_man_links_units.jsonl`; counts: `two_man_links.json`. Test: `tests/test_two_man_links.py`.
+
 ## What this does not say
 
 - **It is not a new fit**, which would also change the critics' own parameters. The 90 narrators left without any verdict are given the average value here; the engine has a rule of its own for them.
-- **It was not checked which man the chains mean.** Row 5809 is headed Maymūn b. ʿAbd Allāh and is used in 230 hadiths, but it holds the verdicts on Maymūn b. Mihrān. If the chains mean Ibn Mihrān, the link is wrong and the verdicts are right. The same may hold for rows 2935 and 4757. Queued as B31.
+- Which man the chains mean was checked later, in B31 (section above).
 - 99 rows begin in the middle of a text and name nobody. Their verdicts are not judged here.
 - 21 verdicts that also come from another book were left alone, and so were 511 words whose sentence stands under both men.
 - Verdicts added in a later stage (`STAGE2`) keep no sentence. They were compared by critic and word only.
@@ -66,5 +118,7 @@ Under a minute. Each verdict, with the sentence, the man meant and his row, is i
 
 1. Should `load_book_hybrid` cut at the printed headings instead of the titles? That would cure the first two causes at the source.
 2. Until then: should the 2,257 verdicts be taken out of the first man's row? Where the second man has a row, 2,298 words are already there.
-3. The 109 rows joined by a number printed twice need to be split. Ibn ʿUmar's is one of them.
+3. The 109 rows joined by a number printed twice need to be split. Ibn ʿUmar's is one of them. They are listed in `two_man_rows_same_number.tsv` (B31).
+5. Should the binder match a written name only against the name that opens a heading? Rows 5809, 2935, 86 and 5030 take names out of «عن: …» (B31).
+6. Should Jaʿfar al-Ṣādiq and Ḥajjāj b. Muḥammad al-Aʿwar get rows? None is headed by them (B31).
 4. B21's repair must not be used without this one: 92 of its 404 verdicts are about another man.
