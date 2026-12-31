@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A27, B1–B6, C1, C2. R1–R17, C3, C4, B7–B32, D1–D6 done. Next: B33, B34, B35, B36, B37, B38, B39, then D7.
+- Done: Track K (K1a–K10), A0–A27, B1–B6, C1, C2. R1–R17, C3, C4, B7–B33, D1–D6 done. Next: A28, B34, B35, B36, B37, B38, B39, B40, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (452 tests; about 3 minutes in one go, or a minute and a half with one process per file and per class of
+  `python3 -m unittest discover -s tests` (462 tests; about 3 minutes in one go, or a minute and a half with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time with `PYTHONPATH=tests`, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -117,7 +117,9 @@ source of truth. This file holds what they do not say.
   A man who died long before his student nearly always means that the student's row is wrong. The browser-only build has other addresses (`#hadith-ahmad-p178`), so a program that compares the builds must translate them.
   Run `namesake_bindings.py --write` always with `--gold dev dev2 --d5`, or its counts are lost.
 - The written names behind the chains of `main`: `tools/chain_reader/main_names.py` (B29; about 20 minutes, so start it first and in the background). On the owner's PC the result for commit 3adbc44 is kept as `C:\Claude-Jobs\tmp\hadith\b29\main_names.jsonl`, with the inputs in `stage\`.
-  If `main` has moved, change `COMMIT` and use another folder. `famous_main.py` then stops where a count of `famous_main.tsv` no longer fits.
+  If `main` has moved, change `COMMIT` and use another folder. `famous_main.py` then stops where a count of `famous_main.tsv` no longer fits, and `namesakes_main.py` (B33, half a minute) where one of `namesakes_main.tsv` does.
+  Positions on `main` are not those here: compare by printed number and neighbour (`places` there). The rules of `given_names.tsv` count on `main` too, so run `namesakes_main.py --write` after any change to that table or to `by_name_links.tsv`.
+  A one-word name that opens a chain in Aḥmad is his own teacher unless the reader dropped a student: the text's opening settles it.
 - `written_names.py` can take 10 minutes when other jobs use the PC. Start it in the background first and read the task meanwhile. On the owner's PC the
   result of 2026-12-27 is kept as `C:\Claude-Jobs\tmp\hadith\written_names.jsonl`; it holds as long as `data/` and `engine/` do not change (sha256 9848053752C6…).
 - «جده» is right only behind «أبيه» (B14, `tools/audits/grandfather_links.py`, 10 seconds with `--texts`). Its `HAND` table holds every other case, read by hand; the tool stops if the

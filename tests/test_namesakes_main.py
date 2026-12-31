@@ -1,0 +1,97 @@
+"""B33: the verdicts on short names against the stored chains of `main` (tools/chain_reader/namesakes_main.py)."""
+import json
+import re
+import sys
+import unittest
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+if not (ROOT / "engine").exists() or not (ROOT / "collaboration").exists():
+    raise unittest.SkipTest("collaboration/ or engine/ not checked out")
+sys.path[:0] = [str(ROOT / "tools" / "chain_reader"), str(ROOT / "tools" / "audits")]
+import by_name_links as bn  # noqa: E402
+import given_names as gn  # noqa: E402
+import main_names as mn  # noqa: E402
+import namesakes_main as nm  # noqa: E402
+
+RESULT = json.loads((nm.DOCS / "namesakes_main.json").read_text(encoding="utf-8"))
+LINES = [json.loads(line) for line in (nm.DOCS / "namesakes_main_units.jsonl").read_text(encoding="utf-8").splitlines()]
+
+
+def chain(*links):
+    return [[name, row, False] for name, row in links]
+
+
+class TestJudge(unittest.TestCase):
+    def setUp(self):
+        self.judge = nm.Judge(nm.read_table(), gn.read_table(), bn.read_table())
+
+    def verdict(self, book, i, *links, pos=99999):
+        links = chain(*links)
+        return self.judge.verdict((book, pos, 0, i), gn.fold(links[i][0]), links)
+
+    def test_a_first_sufyan_depends_on_the_book(self):
+        links = ("سفيان", 8880), ("عمرو", 1)
+        self.assertEqual(self.verdict("ahmad", 0, *links), ("main", "namesake", 8883))
+        self.assertEqual(self.verdict("muslim", 0, *links)[1], nm.NOT_READ)
+        self.assertEqual(self.verdict("ahmad", 0, *links, pos=4705)[1], "right")          # the text has a student before him
+
+    def test_the_older_rules_count_where_main_has_no_line(self):
+        self.assertEqual(self.verdict("ahmad", 1, ("إسماعيل", 423), ("أيوب", 615)), ("given names", "namesake", 9823))
+        self.assertEqual(self.verdict("darimi", 1, ("مطرف", 1), ("الشعبي", 5563)), ("by-names", "namesake", 2667))
+        self.assertEqual(self.verdict("darimi", 1, ("مطرف", 1), ("الشعبي", 5)), (None, nm.NOT_READ, None))
+
+    def test_the_men_beside_him_decide(self):
+        self.assertEqual(self.verdict("nasai", 1, ("مغيرة", 1), ("إبراهيم", 8598))[1:], ("namesake", 8601))
+        self.assertEqual(self.verdict("muslim", 1, ("مالك", 1), ("نافع", 5832), ("نبيه بن وهب", 2))[1:], ("namesake", 5837))
+        self.assertEqual(self.verdict("ahmad", 1, ("سريج", 1), ("نافع", 5832), ("ابن أبي مليكة", 2970))[1:], ("right", None))
+
+    def test_another_number_of_links_stops_the_tool(self):
+        with self.assertRaises(ValueError):
+            self.judge.check()
+
+
+class TestMarks(unittest.TestCase):
+    def test_the_fates(self):
+        got = [nm.fate(1, 2, seen) for seen in (None, (None, None), (1, "namesake"), (2, "right"), (3, "namesake"), (3, "second row"), (3, nm.NOT_READ))]
+        self.assertEqual(got, ["not compared", "no row", "same wrong row", "likely row", "another wrong row", "another row, right", "another row, not judged"])
+
+    def test_places_need_a_neighbour(self):
+        links = chain(("سفيان", 1), ("عمرو", 2))
+        self.assertEqual(nm.places("ahmad", "١٢", links, 0), [("ahmad", "12", "سفيان", "after", "عمرو")])
+        self.assertEqual(nm.places("ahmad", "12", links[:1], 0), [])
+
+
+class TestFiles(unittest.TestCase):
+    def test_the_counts_add_up(self):
+        self.assertEqual(RESULT["commit"], mn.COMMIT)
+        verdicts = RESULT["verdicts"]
+        self.assertEqual(sum(verdicts.values()), RESULT["links"])
+        for total in (sum(RESULT["wrong by table"].values()), sum(b["wrong"] for b in RESULT["books"].values()), sum(p["wrong"] for p in RESULT["pairs"]), sum(len(u["wrong"]) for u in LINES)):
+            self.assertEqual(total, verdicts["wrong"])
+        self.assertEqual(len(LINES), RESULT["hadiths with a wrong link"])
+        self.assertEqual(sum(likely is not None for u in LINES for *_, likely in u["wrong"]), RESULT["likely row"])
+
+    def test_every_mark_of_the_explorer_is_accounted_for(self):
+        marks = RESULT["marks of the Explorer"]
+        listed = sum(len(json.loads(line)["wrong"]) for name in nm.MARKS for line in (nm.DOCS / name).read_text(encoding="utf-8").splitlines())
+        self.assertEqual((marks["marks"], sum(marks[f] for f in nm.FATES)), (listed, listed))
+
+    def test_the_units_file_agrees_with_the_table(self):
+        rows = Counter(row for u in LINES for _, _, _, row, _ in u["wrong"])
+        self.assertEqual(rows, sum((Counter({p["row"]: p["wrong"]}) for p in RESULT["pairs"]), Counter()))
+        own = sum(line[4] for lines in nm.read_table().values() for line in lines if line[5] == "namesake")
+        self.assertEqual(own, RESULT["wrong by table"]["main"])
+
+    def test_the_report_quotes_the_counts(self):
+        text = (nm.DOCS / "namesake_bindings.md").read_text(encoding="utf-8")
+        section = re.split(r"(?m)^## ", text.split("\n## `main` (B33", 1)[1])[0]
+        marks = RESULT["marks of the Explorer"]
+        for number in (RESULT["links"], *RESULT["verdicts"].values(), *RESULT["wrong by table"].values(), RESULT["hadiths with a wrong link"], RESULT["of them scored with it"],
+                       RESULT["books"]["ahmad"]["wrong"], *(marks[f] for f in nm.FATES if marks[f])):
+            self.assertIn(f"{number:,}", section)
+
+
+if __name__ == "__main__":
+    unittest.main()
