@@ -50,7 +50,7 @@ under Abū Ḥātim (36), Abū Dāwūd (23), al-Bukhārī (21) and al-Tirmidhī 
 
 - B21 saw 11 of these, because it looked only at denied words.
 - In 72 of the 509 the right critic also holds the same word on that row, so the sentence counts twice. In the others he lacks it.
-- The fit gives each critic his own strictness, so the words count with the wrong weight. The effect on the scores was not measured (queued as B30).
+- The fit gives each critic his own strictness, so the words count with the wrong weight. The effect on the scores is measured in B30 below, which also finds many more of them.
 - I read 40 at random; all 40 name the other critic. The list is `other_critic_rows.jsonl`.
 
 A sentence about another *man* is rarer: 20 clauses open with another man's name before the word, and I read all 20. Most of them are about that other man («شعيب بن أبي حمزة ثقة» in the row of Muḥammad b. al-Walīd). They belong to B26.
@@ -77,7 +77,71 @@ The Explorer now shows these cases on the narrator page (`explorer/misread_panel
 - **In 18 of the 520 places of the wrong-critic list the first critic says the word himself in another sentence**, so the word stands rightly under him too. `places` in `other_critic_rows.jsonl` now says this for each place (`he_says_it_too`).
   One more place (row 2948, group 5) holds another verdict in the canonical table.
 
-## What this does not say
+## B30: words under the wrong critic, in full (2026-12-31)
+
+B25 found 546 sentences of the Tahdhīb stored under the critic quoted before. This section looks for all of them and measures the effect. Report only: no stored verdict or score changed.
+
+### Answer
+
+1. **The fault is much larger than B25 saw: 2,391 words of praise or blame stand under a critic who did not say them**, on 1,353 rows. 512 of them are about another man altogether (B26). That leaves 1,879 words on 1,138 rows, and the fit uses 1,494 of them.
+2. **The largest single error is one line of code.** «ʿAbd Allāh b. Aḥmad b. Ḥanbal, from his father» is stored as *Abū Ḥātim*, because the engine knows only one "his father". 233 words of Aḥmad b. Ḥanbal are affected.
+3. **Often the man who asked is stored as the critic.** «Ibn Abī Ḥātim said: I asked my father, and he said: trustworthy» counts as the son's verdict. So do 96 words of Abū Dāwūd, stored under al-Ājurrī.
+4. **If the words the fit uses are moved to the men who said them, 877 narrators and 35,133 of the 60,842 stored scores change, nearly all of them very little.** 18,004 fall, 17,129 rise, the median is −0.02%. 747 fall by more than 5%, 132 by more than 20%.
+5. **Together with B21 and B25, 38,502 scores change**: 20,051 rise, 18,451 fall, 1,788 fall by more than 5%.
+6. **`main` (v49kt) has the same fault**: 2,390 of the 2,391 words stand there under the same critic.
+
+### The causes
+
+| Cause | Words | About the man himself, in the fit |
+|---|---|---|
+| **The next critic.** «al-Bukhārī said: he is spoken of. And al-Nasāʾī said: weak.» A short statement without a word of the lexicon is taken for a bare name and joined to the next one (924). The same happens after a question (201). 12 have another cause. | 1,137 | 742 |
+| **The man who was asked.** «I asked Abū Dāwūd about him, and he said: trustworthy», under al-Ājurrī. | 777 | 454 |
+| **"His father".** Always taken for Abū Ḥātim, also after the sons of Aḥmad and of Ibn al-Madīnī. | 255 | 198 |
+| **Two men in one name.** «النسائي. وقال أبو حاتم» is stored as a critic of that name. | 107 | 34 |
+| **Ibn Ḥibbān's remark.** «Ibn Ḥibbān listed him in the Thiqāt, and said: he errs» goes to the critic before. The engine cuts at «وقال » with a space, not at «وقال:». | 100 | 59 |
+| **"X added".** «زاد أبو حاتم: …» after a statement of several critics. | 15 | 7 |
+
+In `engine/extract13.py` these are: the step that joins «bare attribution stubs» (up to 70 letters without a word of the lexicon), the step that joins a question to the next segment, `RELATOR_TABLE` (`(None, 'أبيه', 'أبو حاتم الرازي')`), `ATTR`, and `SEG_SPLIT`.
+The engine does have a rule for Ibn Abī Ḥātim's questions, but it looks for «ابن أبي حاتم» and the book writes «عبد الرحمن بن أبي حاتم», so it applies in 1 of 110 such passages.
+
+### Examples
+
+- **ʿAwn b. ʿUmāra (4330).** «al-Bukhārī said: you accept some and reject some. And Abū Dāwūd said: weak.» Stored: al-Bukhārī says "weak".
+- **ʿAbd Allāh b. Wahb (3164), in 1,327 scored hadiths.** Abū Zurʿa and Abū Ḥātim call him trustworthy, sound and truthful. Stored: Ibn Abī Ḥātim says so. His memory would go from 0.00 to 0.28.
+- **Khālid al-Ḥadhdhāʾ (1548).** «Trustworthy» is said by Ibn Maʿīn and al-Nasāʾī. Stored: Aḥmad. His memory would go from 0.57 to 0.91.
+- **Ziyād b. Abī Ziyād (1892).** «ʿAbd Allāh b. ʿAlī b. al-Madīnī, from his father: he is nothing». Stored: Abū Ḥātim.
+
+### How it was measured
+
+- The extractor was run again and gives the stored extraction exactly. For each word the tool follows who is speaking at its place in the passage: a new «X said:», a question and its answer, «X added», Ibn Ḥibbān's remark.
+- The word is taken from the first critic, unless he says it himself in another sentence (87 words), and given to the man who said it. If he already has it (252 words), nothing is added.
+- A denied word arrives as the text has it: «ليس بثقة», not «ثقة». The 512 words about another man are not moved.
+- Narrators and scores were worked out as in B21, with the stored parameters and the engine's own `fuse_unit`. All 35,271 hadiths concerned first came out exactly as stored. B21 and B25 without this repair give B25's numbers again (10,073).
+- 505 of the 514 places in B25's list are found again.
+
+**Read by eye:** 60 random cases, then 60 new ones after a correction of the rules. In all 60 of the second sample the stored critic is not the speaker; in 57 the man named here is the right one. One of the three misses followed a pattern that has since been added; that version was not sampled again.
+
+    python tools/audits/wrong_critic.py --write --other-table <v49kt.jsonl from main>
+
+About a minute. Every case is in `wrong_critic_rows.jsonl`, the counts in `wrong_critic.json`.
+
+### Also found
+
+- **Some words are no verdict at all.** The month «ذو الحجة» is read as «حجة», "a proof", the highest praise, and «ولهم شيخ آخر» ("there is another shaykh of this name") as «شيخ». 222 words, 224 verdicts in the table, 121 in the fit (34 times the month). Queued as B34.
+- **«مذاهب الحديث» ("schools of hadith") is read as «ذاهب الحديث»**, a severe rejection, in the row of ʿAbd al-Raḥmān b. Mahdī. It has no effect now, because it stands under a man whom the fit leaves out.
+- **One critic often has several names.** 34 critics of the fit stand under more than one spelling («أبو أحمد بن عدي» 398 and «ابن عدي» 355; «أحمد» 80 beside «أحمد بن حنبل»): 1,117 verdicts under the rarer one, each with a strictness of its own. «أبيه» ("his father", 100), «غيره» ("someone else", 23) and «مرة» ("another time", 21) are critics too. Queued as B35.
+
+### What this does not say
+
+- **It is not a new fit.** The strictness of each critic was fitted with the wrong words. Ibn Abī Ḥātim and al-Ājurrī, for example, would have fewer words of their own in it.
+- **441 words are open**: the speaker is not the stored critic, or his name could not be read. They stay where they are. 27 more stand inside a question («I said: is he trustworthy?») and are nobody's verdict.
+- **Words of critics the fit leaves out were not counted in point 4.** 385 words about the man himself stand under such a critic (a rare questioner, for example) and would enter the fit for the first time. Many are pieces of a story. Moving them as well changes 38,884 scores, 2,328 of them down by more than 5%; 852 without two narrators whose words are false readings (Ibn Mahdī's above, and ʿĪsā b. Yūnus, 4426, where "the liar" is somebody else). They have to be read first.
+- 86 words belong to men whom the fit does not take as critics. Their word is lost to the fit when it is moved.
+- 37 words were left alone, because another book gives the first critic a verdict in the same group.
+- Two rare forms are listed but not moved: the critic named after the word («قاله النسائي», 7) and without a colon (14).
+- A word of Ibn Ḥibbān's joins his listing in the Thiqāt, as the engine does it, and the fit reads such a group as a listing only.
+
+## What the first part does not say
 
 - **It is not a new fit**, and the two repairs together are not a finished repair either: B26 (two men in one row) is still open.
 - **On the 192 made-up rows the verdict is often about someone else.** 794 of 1,716 book entries were given to more than one such row, 61 of them to 37 rows each. There "not trustworthy" must not be put in the place of "trustworthy" without asking who is
@@ -91,4 +155,6 @@ The Explorer now shows these cases on the narrator page (`explorer/misread_panel
 
 1. Should `map_phrase` look for whole words and refuse a denied one? That would cure both faults in all books without a new ruling, except «ليس بحجة», which still has no value (B21, question 2).
 2. `main` still has 130 of the 132 cases on ordinary rows. A repair there needs the merge run again and then a new fit, best together with B21's.
-3. Should a clause that names a critic itself be stored under him (546 clauses)?
+3. Should every word be stored under the man who says it (B30: 1,879 words, in 546 of B25's clauses and many more)? Four small changes in `extract13.py` cover most of it: no joining of short statements,
+   the answer of a question to the man asked, «his father» by whose son is speaking, and a cut at «وقال:».
+4. Should one critic have one name before the next fit (34 critics, 1,117 verdicts)?

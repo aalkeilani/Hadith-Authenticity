@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A26, B1–B6, C1, C2. R1–R17, C3, C4, B7–B29, D1–D6 done. Next: B30, B31, B32, B33, then D7.
+- Done: Track K (K1a–K10), A0–A26, B1–B6, C1, C2. R1–R17, C3, C4, B7–B30, D1–D6 done. Next: A27, B31, B32, B33, B34, B35, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (421 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `python3 -m unittest discover -s tests` (441 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time with `PYTHONPATH=tests`, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -140,6 +140,9 @@ source of truth. This file holds what they do not say.
 - The seven other books are misread in the same way, and «واه» is found in «رواه», «لين» in «إلينا» (B25, `tools/audits/negated_books.py`, half a minute). Never take «واه» or «لين» of a verdict from Mizan, Lisan, al-Jarh or al-ʿUqayli without its text.
   Book verdicts have the extractors' own values ([2, 3] for «ثقة»), not the lexicon's ([2, 4]): `right_value` there tells the two apart. `NOT_OF_HIM` holds eight words read by hand.
   Rows with `recovery_source` «taqrib_crossbook_recovery» got every book entry whose name fits, up to 37 rows from one entry: their verdicts are often another man's. `main` has emptied most of them.
+- Who says a word of the Tahdhib: never take the stored critic for it, 2,391 words stand under the wrong one (B30, `tools/audits/wrong_critic.py`, one minute with scores). `speakers` there follows the passage; `names_in` gives one name per critic
+  and knows whose father «his father» is. When you move words, move only those the fit already uses (`in_fit`): under the critics it leaves out stand many pieces of stories, and those of two narrators alone (3426, 4426) push some 1,500 scores down by more than 5%. Run it with `--other-table` (v49kt; on the
+  owner's PC `C:\Claude-Jobs\tmp\hadith\b25\v49kt.jsonl`), or its count for `main` is lost, and after `negated_books.py` and `merged_biographies.py`, whose files it reads.
 - `run_demo.ps1 -Check` runs the whole test suite in one go, about 3 minutes: start it in the background.
 - Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
@@ -240,7 +243,7 @@ source of truth. This file holds what they do not say.
   fit (`docs/proposals/namesake_bindings.md`, «For Pax»).
 - B21: should the extractor refuse a denied phrase («ليس بثقة» is stored as «ثقة», 270 verdicts), and what value has «ليس بحجة» (`docs/proposals/negated_readings.md`, «For Pax»)? Read its correction first: 91 of the 404 verdicts are about another man (A23).
   The table on `main` (v49kt) has the same fault.
-- B25: should `map_phrase` look for whole words and refuse a denied one; should a clause that names its critic be stored under him, 546 clauses (`docs/proposals/negated_books.md`, «For Pax»). `main` still has the fault on ordinary rows.
+- B25: should `map_phrase` look for whole words and refuse a denied one; should every word be stored under the man who says it (B30: 1,879 words, four small changes in `extract13.py`), and one critic have one name (`docs/proposals/negated_books.md`, «For Pax»). `main` still has the fault on ordinary rows.
 - B26: should the Tahdhib be cut at the printed headings, and the 2,257 verdicts about another man be taken out; the 109 rows joined by a number printed twice, Ibn ʿUmar's among them, need splitting (`docs/proposals/merged_biographies.md`, «For Pax»). `main` has the same fault.
 - This branch still works on the stack of v61 / v49ks. `main` has moved on (decisions to 139: binder e22, v49kt, six_books_fused_v72), so the counts of B10 to B24 (B24's faults too) describe the older
   stack. The owner should say whether to bring `main` into this branch; until then check a finding against `origin/main` before calling it current.

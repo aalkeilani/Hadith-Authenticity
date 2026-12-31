@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B29 the famous Companions on `main`, a report (2026-12-31), `automation/demos/2026-12-31-0546-B29.md`. Each automated run adds a note under
+**Latest demo:** B30 whose words are they, a report (2026-12-31), `automation/demos/2026-12-31-0844-B30.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -149,6 +149,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B30 (2026-12-31):** a report, no change on the pages: 2,391 of the critics' words stand under a critic who did not say them. The engine gives them to the critic quoted before, to the man who asked the question, or, for "his father", always to Abū Ḥātim. Put right, 35,133 scores would change, nearly all very little. See `docs/proposals/negated_books.md`, section «B30».
 - **B29 (2026-12-31):** a report, no change on the pages: the newer engine on `main` puts 95% of the famous Companions at the end of a chain on the right row; 42 names still go wrong there, and Umm Salama and Abū al-Dardāʾ are split over two rows. See `docs/proposals/chain_reader/famous.md`, section «main».
 - **B28 (2026-12-30):** 2,997 more links are marked where a famous Companion stands on a wrong row, such as Ibn ʿUmar on the row of his father ʿUmar, or Abū Saʿīd al-Khudrī on a scrap of another entry. The card names the man who is meant. Try `#/hadith/muwatta/@714` and `#/hadith/ibn_hibban/@773`. Scores are unchanged; 42,214 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **B27 (2026-12-30):** 3,739 more links are marked where a single name goes to the wrong man, such as «Yaḥyā» to Ibn Maʿīn instead of al-Qaṭṭān, or «Nāfiʿ» to Nāfiʿ b. Jubayr instead of Ibn ʿUmar's client. Try `#/hadith/ahmad/@178` and `#/hadith/ibn_hibban/@1378`. Scores are unchanged; 41,803 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
