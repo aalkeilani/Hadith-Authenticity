@@ -82,6 +82,9 @@ The stored chains seldom reach the Companion. 9,215 end with a man of the table.
 
 The 1,849 stand on 1,714 hadith pages, 1,597 of them scored. Mostly it is Ibn ʿUmar, taken for his father (895), for ʿAbd Allāh al-ʿUmarī (203) or for ʿUbayd Allāh b. ʿUmar (189); then Abū Saʿīd al-Khudrī (151). They are queued as B28.
 
+**Correction (B28, 2026-12-30).** The counts of this section are too low. The tool did not see names written with «ة» or «أ» («أبو هريرة»), as Dārimī, the Muwaṭṭaʾ, Ibn Khuzayma and Ibn Ḥibbān have them. With every
+spelling 2,633 last links are off the row of the table without a mark, not 1,849; the other rows of the table above were not counted again. The trial of the seven books is not affected. See `../namesake_bindings.md`, «B28».
+
 ## For Pax
 
 1. Ibn ʿUmar's death year and the comma: done on `main`. Nothing to decide.

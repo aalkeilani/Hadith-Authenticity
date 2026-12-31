@@ -1,4 +1,4 @@
-"""A10, A11, A12, B13, A13, B15, B18, B22, B23: links that go to the wrong man (B10, B11, D6, B13, B14, B15, B18, B22 and B23 audits, NOT canonical), for display.
+"""A10, A11, A12, B13, A13, B15, B18, B22, B23, B28: links that go to the wrong man (B10, B11, D6, B13, B14, B15, B18, B22, B23 and B28 audits, NOT canonical), for display.
 
 Reads docs/proposals/wrong_bindings_units.jsonl: for each hadith the links whose
 written name cannot be the name of the row they go to, and the row that is likely
@@ -27,7 +27,7 @@ their likely rows were chosen by hand too. docs/proposals/by_name_links_units.js
 «al-Shaybani» that B11 does not know. docs/proposals/unnamed_rows_units.jsonl (B22) is the same for ordinary names
 linked to an entry for unnamed people; its own check «self» says that the row opens with the person in the text, but is
 about the people that person does not name. docs/proposals/given_names_units.jsonl (B23) is the same as B18's file for
-one-word given names such as «al-Aswad» or «Ayyub». The stored
+one-word given names such as «al-Aswad» or «Ayyub», and docs/proposals/famous_links_units.jsonl (B28) for famous Companions such as «Ibn ʿUmar». The stored
 chains and scores stay as they are; the Explorer only marks these links. A link that
 is not listed can be wrong too. A line that does not fit the stored chains is left
 out and counted. Stdlib only.
@@ -41,7 +41,7 @@ from itertools import groupby
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs" / "proposals"
-FILES = tuple(DOCS / f"{name}_units.jsonl" for name in ("wrong_bindings", "namesake_bindings", "kin_words", "no_name", "grandfather_links", "phrase_links", "by_name_links", "unnamed_rows", "given_names"))
+FILES = tuple(DOCS / f"{name}_units.jsonl" for name in ("wrong_bindings", "namesake_bindings", "kin_words", "no_name", "grandfather_links", "phrase_links", "by_name_links", "unnamed_rows", "given_names", "famous_links"))
 KINDS = ("name", "namesake", "probable", "kin", "nobody", "grandfather", "self")      # the browser build stores the place in this list
 
 

@@ -202,6 +202,47 @@ usual rule (al-Tabūdhakī and Ḥajjāj b. Minhāl mean Ibn Salama; Qutayba, Mu
 **Not checked.** The hand-read Bukhari drafts (development half) hold none of these links: 0 of the 133 right ones is marked, and the 80 wrong ones left there are other cases. «هشام» → Hishām b. ʿUrwa (1,077 links, 141 of them
 before Qatāda) and «عائشة» → 9256 (139) were seen and not judged (queued as B32).
 
+## Famous Companions on a wrong row (B28, 2026-12-30)
+
+B24 made a table of 117 famous Companions and found 1,849 last links of the stored chains that go elsewhere without a mark. B28 lists and judges them, with the same names in the middle of a chain and
+where the text goes on after the stored chain.
+
+**B24 counted too few.** Its reading of names does not treat «ة» and «أ» as «ه» and «ا». So it did not see «أبو هريرة» or «عائشة» as Dārimī, the Muwaṭṭaʾ, Ibn Khuzayma and Ibn Ḥibbān write them. With every
+spelling there are 2,633 such last links, not 1,849. B24's trial scores are not touched: its seven books are already spelled the simple way.
+
+| Verdict | Last | Text goes on | Middle | All |
+|---|---|---|---|---|
+| the row is someone else altogether («name») | 1,736 | 67 | 218 | 2,021 |
+| another man of the name is meant («namesake») | 798 | 36 | 142 | 976 |
+| right | 52 | 12 | 128 | 192 |
+| open | 47 | 0 | 8 | 55 |
+
+So **2,997 links are wrong, on 2,689 hadiths, 2,464 of them scored**. 2,993 name the man who is meant. 42,214 of the 60,842 scored hadiths now rest on at least one marked link (41,803 before).
+
+| Meant | Links | Bound to |
+|---|---|---|
+| Ibn ʿUmar (3482) | 1,546 | his father ʿUmar (9186: 1,056), ʿUbayd Allāh b. ʿUmar (3623: 241), ʿAbd Allāh al-ʿUmarī (2998: 215), his son Sālim (8803: 32) |
+| Abū Saʿīd al-Khudrī (8826) | 664 | 7286 (604), a scrap of the Tahdhīb's list of by-names, not a man's entry; Yaḥyā al-Qaṭṭān (9637) |
+| ʿĀʾisha (8417) | 135 | ʿAwf b. al-Ḥārith, her foster-brother (9256) |
+| Abū Mūsā al-Ashʿarī (9722) | 85 | Isḥāq b. Mūsā, died 244 (390), and others |
+| Abū Umāma al-Bāhilī (9028) | 74 | Abū Umāma b. Sahl (408) |
+
+**Not every link off the table is wrong.** «جابر» from Isrāʾīl is al-Juʿfī, «جرير» from Abū Khaythama is Ibn ʿAbd al-Ḥamīd, «أسامة بن زيد» from Ibn al-Mubārak is al-Laythī, «عبد الله بن عمر» before Nāfiʿ is
+al-ʿUmarī. Five Companions have a second row (6650, 10308, 6948, 6850, 10573); links there are right. In a few places the name means a third man: Abū Umāma b. Thaʿlaba (6575) in the ḥadīth of the false
+oath, Isrāʾīl b. Mūsā (406) as Ibn ʿUyayna's «أبو موسى», Abū Saʿīd al-Shāmī (6854) before Makḥūl.
+
+**Left open: 55.** 43 are «حذيفة» → 1075. That row is headed Ḥudhayfa b. Abī Ḥudhayfa, but holds the biography of Ibn al-Yamān (52 students, died 36), while his own row 1076 is nearly empty. The man is
+right, the heading is not; this belongs to B31. Six are «أبو مالك الأشعري» → 4690 (the Tahdhīb itself says that they are two men). The rest are single cases.
+
+**How it was done.** Pairs of name and row, judged by the men before and after; every pair below ten links was listed in full, the large ones by their list of students and a sample. 110 random new marks
+were read again: no false alarm. That is the same reader twice, not a second reader. The hand-read Bukhari drafts (development half) hold none of these hadiths, so they do not test this.
+
+```
+python tools/audits/famous_links.py DIR/written_names.jsonl --write
+```
+
+Verdicts: `famous_links.tsv`; links: `famous_links_units.jsonl`; counts: `famous_links.json`. Test: `tests/test_famous_links.py`.
+
 ## For Pax
 
 1. **Should the binder get a list of by-names?** Ten names repair 6,886 links, and it is the safest of the four checks. The table in B18 gives more names; «الأنصاري» and «الماجشون» need the neighbour too.

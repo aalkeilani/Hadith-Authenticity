@@ -55,7 +55,7 @@ function scoreBar(u) {
     <div class="lbl" style="left:${100 * f}%">${pct(f)}</div></div>`;
 }
 
-// A10: links that go to the wrong man (B10, B11, D6, B13, B14, B15, B18, B22 and B23 audits, not canonical). Same code in both builds.
+// A10: links that go to the wrong man (B10, B11, D6, B13, B14, B15, B18, B22, B23 and B28 audits, not canonical). Same code in both builds.
 // kind: "name" (the written name cannot be his, B10), "namesake" (it could, but another is meant, B11), "probable" (the same, less certain),
 // "kin" (the text has a word such as «his uncle», looked up as a name, D6), "nobody" (it has «a man», «that» or a piece of a sentence, B13, B15),
 // "grandfather" (it has «his grandfather» or «his grandmother», and the row is another relative or a stranger, B14),

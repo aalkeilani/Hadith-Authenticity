@@ -1,4 +1,4 @@
-"""A10, A11, A12, B13, A13, B15, B18, B22, B23: the marks on links that go to the wrong man (explorer/wrong_panel.py and both builds)."""
+"""A10, A11, A12, B13, A13, B15, B18, B22, B23, B28: the marks on links that go to the wrong man (explorer/wrong_panel.py and both builds)."""
 import json
 import re
 import shutil
@@ -34,6 +34,9 @@ UNNAMED_ROW = {(r["book"], r["pos"], *w[:2]): w for r in map(json.loads, (ROOT /
 GIVEN = json.loads((ROOT / "docs/proposals/given_names.json").read_text(encoding="utf-8"))
 GIVEN_NAME = {(r["book"], r["pos"], *w[:2]): w for r in map(json.loads, (ROOT / "docs/proposals/given_names_units.jsonl").read_text(encoding="utf-8").splitlines())
               for w in r["wrong"]}
+FAMOUS = json.loads((ROOT / "docs/proposals/famous_links.json").read_text(encoding="utf-8"))
+FAMOUS_LINK = {(r["book"], r["pos"], *w[:2]): w for r in map(json.loads, (ROOT / "docs/proposals/famous_links_units.jsonl").read_text(encoding="utf-8").splitlines())
+               for w in r["wrong"]}
 
 
 def index(units, narrators):
@@ -84,10 +87,10 @@ class TestRealFile(unittest.TestCase):
                          {"wrong_links": sum(len(r["wrong"]) for r in lines), "wrong_links_units": len(units), "wrong_links_left_out": 0})
         self.assertEqual(self.stats["wrong_links_likely"] + self.stats["wrong_links_likely_hidden"],
                          sum(w[3] is not None for r in lines for w in r["wrong"]))
-        self.assertEqual((self.stats["wrong_links"], self.stats["wrong_links_units"]), (65207 + 10550 + 564 + 744 + 22 + 459 + 866 + 1149 + 6405, REPORT["units: any"] + 147 + 283 + 5 + 179 + 367 + 316 + 1737))
+        self.assertEqual((self.stats["wrong_links"], self.stats["wrong_links_units"]), (65207 + 10550 + 564 + 744 + 22 + 459 + 866 + 1149 + 6405 + 2997, REPORT["units: any"] + 147 + 283 + 5 + 179 + 367 + 316 + 1737 + 447))
         self.assertEqual(self.stats["wrong_links_kin"], sum(b["bound"] for b in KIN.values()) + 2)            # D6 and B22
         self.assertEqual(self.stats["wrong_links_nobody"], NOBODY["bound"] + 124 + 112 + 3 + 11)   # B13, B15, B18 and B22
-        self.assertEqual(self.stats["wrong_links_namesake"] + self.stats["wrong_links_probable"], REPORT["wrong"] + 7 + 3 + 863 + 31 + 6373)  # 7 men before a grandfather (B14), 3 of B15, B18, B22, B23 and B27
+        self.assertEqual(self.stats["wrong_links_namesake"] + self.stats["wrong_links_probable"], REPORT["wrong"] + 7 + 3 + 863 + 31 + 6373 + FAMOUS["verdicts"]["namesake"])  # 7 men before a grandfather (B14), 3 of B15, B18, B22, B23 and B27, B28
         self.assertEqual(self.stats["wrong_links_self"], 602)
         self.assertEqual(self.stats["wrong_links_grandfather"], 15)
         self.assertEqual(self.stats["wrong_links_probable"], 778 + 670)
@@ -136,6 +139,12 @@ class TestRealFile(unittest.TestCase):
         for key, (_, _, written, likely, checks) in GIVEN_NAME.items():          # chosen by hand: none is held back
             self.assertEqual(rows[key][4:], (written, likely, *checks))
 
+    def test_the_famous_companions_keep_their_likely_rows(self):
+        rows = {r[:4]: r for r in self.rows if r[:4] in FAMOUS_LINK}
+        self.assertEqual(len(rows), 2997)
+        for key, (_, _, written, likely, checks) in FAMOUS_LINK.items():         # from the table of Companions: none is held back
+            self.assertEqual(rows[key][4:], (written, likely, *checks))
+
     def test_the_grandfathers_keep_their_likely_rows(self):
         rows = {r[:4]: r for r in self.rows if r[:4] in GRAND}
         self.assertEqual(len(rows), 22)
@@ -165,15 +174,15 @@ console.log(JSON.stringify([got.length, got.filter((g, i) => JSON.stringify(g) !
         # the page's own rule gives the numbers of scores in the two reports
         units: dict = {}
         for b, p, c, i, *_, kind in self.rows:
-            group = "grand" if (b, p, c, i) in GRAND else "phrase" if (b, p, c, i) in PHRASE else "by-name" if (b, p, c, i) in BY_NAME else "unnamed" if (b, p, c, i) in UNNAMED_ROW else "given" if (b, p, c, i) in GIVEN_NAME else kind if kind in ("kin", "nobody") else ""
+            group = "grand" if (b, p, c, i) in GRAND else "phrase" if (b, p, c, i) in PHRASE else "by-name" if (b, p, c, i) in BY_NAME else "unnamed" if (b, p, c, i) in UNNAMED_ROW else "given" if (b, p, c, i) in GIVEN_NAME else "famous" if (b, p, c, i) in FAMOUS_LINK else kind if kind in ("kin", "nobody") else ""
             units.setdefault((group, b, p), []).append({"chain": c, "link": i})
         code = shared("web") + """
 const units = JSON.parse(require("fs").readFileSync(process.argv[2], "utf8"));
 const scored = units.filter(([ws, chains, fused]) => wrongInScore(ws, chains, fused));
-console.log(JSON.stringify(["", "kin", "nobody", "grand", "phrase", "by-name", "unnamed", "given"].map((kind) => scored.filter((u) => u[3] === kind).length)));"""
+console.log(JSON.stringify(["", "kin", "nobody", "grand", "phrase", "by-name", "unnamed", "given", "famous"].map((kind) => scored.filter((u) => u[3] === kind).length)));"""
         got = run_node(code, [[ws, self.chains[b, p], self.fused[b, p], kind] for (kind, b, p), ws in units.items()])
         self.assertEqual(got, [REPORT["units: any scored"], sum(b["units scored"] for b in KIN.values()), NOBODY["units scored"], 14,      # B14 counts 15: one is B10's
-                               PHRASES["total"]["scored"], BY_NAMES["total"]["scored"], UNNAMED["total"]["scored"], GIVEN["total"]["scored"]])
+                               PHRASES["total"]["scored"], BY_NAMES["total"]["scored"], UNNAMED["total"]["scored"], GIVEN["total"]["scored"], FAMOUS["total"]["scored"]])
 
 
 class TestPanel(unittest.TestCase):

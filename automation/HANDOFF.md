@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A26, B1–B6, C1, C2. R1–R17, C3, C4, B7–B27, D1–D6 done. Next: B28, B29, B30, B31, B32, then D7.
+- Done: Track K (K1a–K10), A0–A26, B1–B6, C1, C2. R1–R17, C3, C4, B7–B28, D1–D6 done. Next: B29, B30, B31, B32, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (401 tests; about 3 minutes in one go, or a minute with one process per file and per class of
+  `python3 -m unittest discover -s tests` (410 tests; about 3 minutes in one go, or a minute with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time with `PYTHONPATH=tests`, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -43,15 +43,15 @@ source of truth. This file holds what they do not say.
   `python3 explorer/export_static.py`, then update it with the
   claude-artifacts tools (`guide` topic pages, `list_files`, `get_artifact`
   for the base version, `publish_files` with only the changed files). Data
-  total is 61.81 MB; the limit is 64 MiB (67.11 MB), so 5.10 MB is left (`app.js` and the other page files included, B27). `texts_`, `verdicts.json` and `cand_bukhari.json` are packed (`explorer/table_pack.py`, A25): read them with its `unpack_` functions, never as plain rows. Easy to gain next: the units files repeat the score in up to three columns. A
+  total is 61.83 MB; the limit is 64 MiB (67.11 MB), so 5.08 MB is left (`app.js` and the other page files included, B28). `texts_`, `verdicts.json` and `cand_bukhari.json` are packed (`explorer/table_pack.py`, A25): read them with its `unpack_` functions, never as plain rows. Easy to gain next: the units files repeat the score in up to three columns. A
   corrected-text panel for another book must be packed (explorer/recut_panel.py `pack_book`): `PACKED` where the stored text is the
   proposal's old text (R12), `NUMBERED` where it is only the matn (R17).
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, B12, B13, B15, B17, B18, B22, B23 and B27 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, B12, B13, B15, B17, B18, B22, B23, B27 and B28 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13, B15, B17, B18, B22, B23 and B27; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `middle_names.json` (new, A21; the same), `misread.json` (new, A23, A24 and A26; the same), `other_men.json` (new, A26; the same), `row_notes.json` (new, B22; the same), `style.css` (R16, A10, A14, A15, A16, A17, A20, A21, A23, B22), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`), `verdicts.json`, `cand_bukhari.json` and all eleven `texts_` files (A25; only with the new `app.js`: the old one shows «0» for a section and no verdicts).
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13, B15, B17, B18, B22, B23, B27 and B28; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `middle_names.json` (new, A21; the same), `misread.json` (new, A23, A24 and A26; the same), `other_men.json` (new, A26; the same), `row_notes.json` (new, B22; the same), `style.css` (R16, A10, A14, A15, A16, A17, A20, A21, A23, B22), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`), `verdicts.json`, `cand_bukhari.json` and all eleven `texts_` files (A25; only with the new `app.js`: the old one shows «0» for a section and no verdicts).
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Arabic page: `ltrNumbers` in both `app.js` files keeps every signed number, percentage, range or fraction left to right (A17). It works on one text node, so a value split over two
@@ -109,6 +109,8 @@ source of truth. This file holds what they do not say.
   Run it after `by_name_links.py` when an earlier audit's file changes, and leave its links out of any later audit. Its kind «self» means: right name, but the row is about people he does not name. The notes without a mark are in `unnamed_rows_notes.jsonl`; `sharedRow` in both `app.js` files must hold the same rows as `SHARED`. 
   One-word given names stand in `docs/proposals/given_names.tsv` (B23), read by `tools/audits/given_names.py`: per name and row, the first rule that fits the men before and after counts. Run it last, after `unnamed_rows.py`. Its `--late` list is a question only: in about half of it the student is the wrong row. «unread» there means not judged.
   B27 added men of the same generation («يحيى», «نافع», «إسماعيل») to that table, and the verdict «name» for «أبيه» bound to a stranger. A collector's first bare name depends on the book: «يحيى» is al-Qaṭṭān for Aḥmad, but open for Bukhari.
+  Famous Companions stand in `docs/proposals/famous_links.tsv` (B28), read by `tools/audits/famous_links.py`: run it last of all, after `given_names.py`. Its `plain` folds every spelling but keeps «ئ» and «ؤ», as the table of
+  Companions does; `famous.plain` alone misses «أبو هريرة» in the four books outside the Six and Ahmad. Row 1075 is headed another Hudhayfa but holds Ibn al-Yaman's biography: its links are open, not wrong.
   A man who died long before his student nearly always means that the student's row is wrong. The browser-only build has other addresses (`#hadith-ahmad-p178`), so a program that compares the builds must translate them.
   Run `namesake_bindings.py --write` always with `--gold dev dev2 --d5`, or its counts are lost.
 - `written_names.py` can take 10 minutes when other jobs use the PC. Start it in the background first and read the task meanwhile. On the owner's PC the
