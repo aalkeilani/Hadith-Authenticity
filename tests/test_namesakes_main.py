@@ -78,6 +78,14 @@ class TestFiles(unittest.TestCase):
         listed = sum(len(json.loads(line)["wrong"]) for name in nm.MARKS for line in (nm.DOCS / name).read_text(encoding="utf-8").splitlines())
         self.assertEqual((marks["marks"], sum(marks[f] for f in nm.FATES)), (listed, listed))
 
+    def test_the_fate_of_every_mark_is_listed(self):                              # A28
+        marks = [(r["book"], r["pos"], *m) for r in map(json.loads, (nm.DOCS / "namesakes_main_marks.jsonl").read_text(encoding="utf-8").splitlines()) for m in r["marks"]]
+        fates = Counter(m[5] for m in marks)
+        self.assertEqual({f: fates[f] for f in nm.FATES}, {f: RESULT["marks of the Explorer"][f] for f in nm.FATES})
+        listed = {(u["book"], u["pos"], *w[:3]) for name in nm.MARKS for u in map(json.loads, (nm.DOCS / name).read_text(encoding="utf-8").splitlines()) for w in u["wrong"]}
+        self.assertEqual({m[:5] for m in marks}, listed)
+        self.assertRegex(RESULT["commit date"], r"^\d{4}-\d\d-\d\d$")
+
     def test_the_units_file_agrees_with_the_table(self):
         rows = Counter(row for u in LINES for _, _, _, row, _ in u["wrong"])
         self.assertEqual(rows, sum((Counter({p["row"]: p["wrong"]}) for p in RESULT["pairs"]), Counter()))

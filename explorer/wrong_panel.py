@@ -28,7 +28,10 @@ their likely rows were chosen by hand too. docs/proposals/by_name_links_units.js
 linked to an entry for unnamed people; its own check «self» says that the row opens with the person in the text, but is
 about the people that person does not name. docs/proposals/given_names_units.jsonl (B23) is the same as B18's file for
 one-word given names such as «al-Aswad» or «Ayyub», and docs/proposals/famous_links_units.jsonl (B28) for famous Companions such as «Ibn ʿUmar».
-docs/proposals/two_man_links_units.jsonl (B31) is the same for links to rows that hold two men, such as «Muḥammad b. Jaʿfar». The stored
+docs/proposals/two_man_links_units.jsonl (B31) is the same for links to rows that hold two men, such as «Muḥammad b. Jaʿfar».
+
+Reads docs/proposals/namesakes_main_marks.jsonl (B33, A28): where the newer data on `main` sends the marked links of B18, B23, B27 and
+B32. `NEWER` holds what is shown of it; nothing is shown where a link was not compared or not judged there. The stored
 chains and scores stay as they are; the Explorer only marks these links. A link that
 is not listed can be wrong too. A line that does not fit the stored chains is left
 out and counted. Stdlib only.
@@ -43,6 +46,8 @@ from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs" / "proposals"
 FILES = tuple(DOCS / f"{name}_units.jsonl" for name in ("wrong_bindings", "namesake_bindings", "kin_words", "no_name", "grandfather_links", "phrase_links", "by_name_links", "unnamed_rows", "given_names", "famous_links", "two_man_links"))
+MAIN, MAIN_MARKS = DOCS / "namesakes_main.json", DOCS / "namesakes_main_marks.jsonl"
+NEWER = ("", "likely", "right", "same", "wrong")       # the browser build stores the place in this list
 KINDS = ("name", "namesake", "probable", "kin", "nobody", "grandfather", "self")      # the browser build stores the place in this list
 
 
@@ -77,14 +82,31 @@ def kind_of(checks=None) -> str:
     return "name" if checks in (None, ["name"]) else checks[0] if checks in (["kin"], ["nobody"], ["grandfather"], ["self"]) else "probable" if checks == ["neighbour"] else "namesake"
 
 
-def add(con, paths=FILES) -> dict:
-    """Fill the table wrong_links; -> counts for the index's meta table."""
+def newer_of(fate: str, verdict) -> str:
+    """What the page says of a mark on `main`: a word of NEWER. The same row counts only where the check on `main` calls it wrong too."""
+    if fate == "same wrong row":
+        return "same" if verdict in ("namesake", "name", "nobody") else ""
+    return {"likely row": "likely", "another row, right": "right", "another wrong row": "wrong"}.get(fate, "")
+
+
+def newer_marks(report=MAIN, marks=MAIN_MARKS) -> tuple:
+    """(date of the commit of `main`, {(book, pos, chain, link, written): word of NEWER})"""
+    if not report.exists() or not marks.exists():
+        return None, {}
+    with marks.open(encoding="utf-8") as fh:
+        found = {(r["book"], r["pos"], c, i, written): newer_of(fate, verdict)
+                 for r in map(json.loads, fh) for c, i, written, fate, _, verdict in r["marks"]}
+    return json.loads(report.read_text(encoding="utf-8"))["commit date"], found
+
+
+def add(con, paths=FILES, newer=None) -> dict:
+    """Fill the table wrong_links; -> counts for the index's meta table. newer: what `newer_marks` gives."""
     paths = [p for p in paths if p.exists()]
     if not paths:
         return {"wrong_links": 0}
     chains = {(b, p): json.loads(c) for b, p, c in con.execute("SELECT book, pos, chains FROM units")}
     narrators = dict(con.execute("SELECT uid, header FROM narrators"))
-    kept, left_out, hidden = [], 0, 0
+    (day, on_main), kept, left_out, hidden = newer or newer_marks(), [], 0, 0
     for path in paths:
         with path.open(encoding="utf-8") as fh:
             for r in map(json.loads, fh):
@@ -97,26 +119,36 @@ def add(con, paths=FILES) -> dict:
                     kind = kind_of(*checks)
                     if not checks and likely is not None and not opens_with(narrators[likely] or "", written):
                         likely, hidden = None, hidden + 1
-                    kept.append((r["book"], r["pos"], c, i, uid, written, likely, kind))
-    con.executemany("INSERT INTO wrong_links VALUES (?,?,?,?,?,?,?,?)", kept)
-    kinds = Counter(k[7] for k in kept)
+                    then = on_main.get((r["book"], r["pos"], c, i, written)) or None
+                    kept.append((r["book"], r["pos"], c, i, uid, written, likely, kind, then, then and day))
+    con.executemany("INSERT INTO wrong_links VALUES (?,?,?,?,?,?,?,?,?,?)", kept)
+    kinds, then = Counter(k[7] for k in kept), Counter(k[8] for k in kept)
     return {"wrong_links": len(kept), "wrong_links_units": len({k[:2] for k in kept}), "wrong_links_left_out": left_out,
             "wrong_links_likely": sum(k[6] is not None for k in kept), "wrong_links_likely_hidden": hidden,
             "wrong_links_namesake": kinds["namesake"], "wrong_links_probable": kinds["probable"],
             "wrong_links_kin": kinds["kin"], "wrong_links_nobody": kinds["nobody"],
-            "wrong_links_grandfather": kinds["grandfather"], "wrong_links_self": kinds["self"]}
+            "wrong_links_grandfather": kinds["grandfather"], "wrong_links_self": kinds["self"],
+            **{f"wrong_links_newer_{word}": then[word] for word in NEWER[1:]}}
 
 
-def pack(rows, chains: dict) -> dict:
-    """The table for the browser build. rows: (book, pos, chain, link, written, likely, kind) in book and position
-    order; chains: {(book, pos): stored chains}.
+def entry(written, likely, kind, newer):
+    """A line of the packed table: the empty places at its end are left out."""
+    line = [written, likely, KINDS.index(kind), NEWER.index(newer or "")]
+    while len(line) > 1 and not line[-1] and not (len(line) == 2 and line[1] == 0):      # row 0 is a man
+        line.pop()
+    return line if len(line) > 1 else written
 
-    -> {"t": [name or [name, likely row] or [name, likely row or null, place in KINDS], ...], the most frequent first,
+
+def pack(rows, chains: dict, day=None) -> dict:
+    """The table for the browser build. rows: (book, pos, chain, link, written, likely, kind, newer) in book and position
+    order; chains: {(book, pos): stored chains}; day: the date of the commit of `main`.
+
+    -> {"d": day, "t": [name or [name, likely row or null, place in KINDS, place in NEWER] without empty places at the end, ...], the most frequent first,
         "b": {book: [[positions since the hadith before, card, place in t, card, place in t, ...], ...]}}
     A card is counted through all chains of the hadith. `unpackWrong` in explorer/web/app.js reads this.
     """
     rows = list(rows)
-    table = [k for k, _ in Counter(tuple(r[4:7]) for r in rows).most_common()]
+    table = [k for k, _ in Counter(tuple(r[4:8]) for r in rows).most_common()]
     place = {k: n for n, k in enumerate(table)}
     books: dict = {}
     before: dict = {}
@@ -126,4 +158,4 @@ def pack(rows, chains: dict) -> dict:
         for _, _, c, i, *name in links:
             line += [sum(map(len, chains[book, pos][:c])) + i, place[tuple(name)]]
         books.setdefault(book, []).append(line)
-    return {"t": [[w, u, KINDS.index(k)] if k != "name" else w if u is None else [w, u] for w, u, k in table], "b": books}
+    return {"d": day, "t": [entry(*line) for line in table], "b": books}

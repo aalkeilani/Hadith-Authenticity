@@ -1,6 +1,7 @@
 {
  "status": "a check of main, nothing canonical",
  "commit": "3adbc448ad71a902ace9be7c25b1bb99f85378af",
+ "commit date": "2026-12-28",
  "links": 59056,
  "verdicts": {
   "right": 50430,

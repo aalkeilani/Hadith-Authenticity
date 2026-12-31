@@ -1,4 +1,4 @@
-"""A10, A11, A12, B13, A13, B15, B18, B22, B23, B28, B31: the marks on links that go to the wrong man (explorer/wrong_panel.py and both builds)."""
+"""A10, A11, A12, B13, A13, B15, B18, B22, B23, B28, B31, A28: the marks on links that go to the wrong man (explorer/wrong_panel.py and both builds)."""
 import json
 import re
 import shutil
@@ -41,6 +41,7 @@ FAMOUS_LINK = {(r["book"], r["pos"], *w[:2]): w for r in map(json.loads, (ROOT /
 TWO_MEN = json.loads((ROOT / "docs/proposals/two_man_links.json").read_text(encoding="utf-8"))
 TWO_MAN_LINK = {(r["book"], r["pos"], *w[:2]): w for r in map(json.loads, (ROOT / "docs/proposals/two_man_links_units.jsonl").read_text(encoding="utf-8").splitlines())
                 for w in r["wrong"]}
+ON_MAIN = json.loads((ROOT / "docs/proposals/namesakes_main.json").read_text(encoding="utf-8"))
 
 
 def index(units, narrators):
@@ -75,8 +76,10 @@ class TestRealFile(unittest.TestCase):
             headers = [json.loads(line)["header"] for line in fh if line.strip()]
         cls.con = index(units, enumerate(headers))
         cls.stats = P.add(cls.con)
-        cls.rows = cls.con.execute("SELECT book, pos, chain, link, written, likely, kind FROM wrong_links "
+        cls.rows = cls.con.execute("SELECT book, pos, chain, link, written, likely, kind, newer FROM wrong_links "
                                    "ORDER BY book, pos, chain, link").fetchall()
+        cls.newer = [r[7] for r in cls.rows]
+        cls.rows = [r[:7] for r in cls.rows]
         cls.chains = {(b, p): json.loads(c) for b, p, c, _ in units}
         cls.fused = {(b, p): f for b, p, _, f in units}
 
@@ -165,6 +168,17 @@ class TestRealFile(unittest.TestCase):
         # 'Amr b. Shu'ayb's grandfather (row 5001) is a question for Pax, not a mark
         self.assertEqual([r for r in self.rows if r[6] == "grandfather" and self.chains[r[0], r[1]][r[2]][r[3]] == 5001], [])
 
+    def test_what_the_newer_data_makes_of_the_marks(self):                       # A28
+        day, found = P.newer_marks()
+        self.assertEqual(day, ON_MAIN["commit date"])
+        marks = ON_MAIN["marks of the Explorer"]
+        self.assertEqual(len(found), marks["marks"])
+        self.assertEqual({k: self.stats[f"wrong_links_newer_{k}"] for k in P.NEWER[1:]},
+                         {"likely": marks["likely row"], "right": marks["another row, right"], "same": marks["same wrong row"] - 8, "wrong": marks["another wrong row"]})   # 8: not called wrong on main
+        said = {r[:4]: n for r, n in zip(self.rows, self.newer) if n}
+        self.assertLessEqual(set(said), set(GIVEN_NAME) | set(BY_NAME))          # B33 followed only these two files
+        self.assertEqual([k for k, n in said.items() if n == "likely" and {**GIVEN_NAME, **BY_NAME}[k][3] is None], [])
+
     @unittest.skipUnless(shutil.which("node"), "needs node")
     def test_browser_gives_every_link_back(self):
         js = JS["web"]
@@ -172,10 +186,10 @@ class TestRealFile(unittest.TestCase):
 const { file, chains, want } = JSON.parse(require("fs").readFileSync(process.argv[2], "utf8"));
 const got = [];
 for (const b of Object.keys(file.b)) for (const [p, ws] of unpackWrong(file, b, (x) => chains[b + ":" + x]))
-  for (const w of ws) got.push([b, p, w.chain, w.link, w.written, w.likely_uid, w.kind, w.uid]);
+  for (const w of ws) got.push([b, p, w.chain, w.link, w.written, w.likely_uid, w.kind, w.uid, w.newer, w.newer_date]);
 console.log(JSON.stringify([got.length, got.filter((g, i) => JSON.stringify(g) !== JSON.stringify(want[i])).length]));"""
-        file = P.pack(self.rows, self.chains)
-        want = [[*r, self.chains[r[0], r[1]][r[2]][r[3]]] for r in self.rows]
+        file = P.pack([(*r, n) for r, n in zip(self.rows, self.newer)], self.chains, "2026-12-28")
+        want = [[*r, self.chains[r[0], r[1]][r[2]][r[3]], n, n and "2026-12-28"] for r, n in zip(self.rows, self.newer)]
         chains = {f"{b}:{p}": self.chains[b, p] for b, p, *_ in self.rows}
         self.assertEqual(run_node(code, {"file": file, "chains": chains, "want": want}), [len(want), 0])
 
@@ -207,9 +221,26 @@ class TestPanel(unittest.TestCase):
             self.assertEqual(P.add(con, [f, Path(d) / "missing.jsonl"]),
                              {"wrong_links": 1, "wrong_links_units": 1, "wrong_links_left_out": 6, "wrong_links_likely": 1,
                               "wrong_links_likely_hidden": 0, "wrong_links_namesake": 0, "wrong_links_probable": 0, "wrong_links_kin": 0,
-                              "wrong_links_nobody": 0, "wrong_links_grandfather": 0, "wrong_links_self": 0})
-        self.assertEqual(con.execute("SELECT * FROM wrong_links").fetchall(), [("b", 0, 0, 0, 1, "زيد", 4, "name")])
+                              "wrong_links_nobody": 0, "wrong_links_grandfather": 0, "wrong_links_self": 0,
+                              "wrong_links_newer_likely": 0, "wrong_links_newer_right": 0, "wrong_links_newer_same": 0, "wrong_links_newer_wrong": 0})
+        self.assertEqual(con.execute("SELECT * FROM wrong_links").fetchall(), [("b", 0, 0, 0, 1, "زيد", 4, "name", None, None)])
         con.close()
+
+    def test_the_newer_data_speaks_only_of_the_link_it_was_asked_about(self):    # A28
+        con = index([("b", 0, "[[1, 2]]", 0.5)], [(n, "x") for n in range(5)])
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "w.jsonl"
+            f.write_text(json.dumps({"book": "b", "pos": 0, "wrong": [[0, 0, "زيد", 4, ["namesake"]], [0, 1, "عمر", 4, ["namesake"]]]}), encoding="utf-8")
+            P.add(con, [f], ("2026-01-02", {("b", 0, 0, 0, "زيد"): "same", ("b", 0, 0, 1, "بكر"): "likely"}))
+        self.assertEqual(con.execute("SELECT link, newer, newer_date FROM wrong_links").fetchall(), [(0, "same", "2026-01-02"), (1, None, None)])
+        con.close()
+        self.assertEqual([P.newer_of(*x) for x in (("likely row", "not read"), ("another row, right", "second row"), ("same wrong row", "namesake"), ("same wrong row", "right"),
+                                                   ("another wrong row", "namesake"), ("another row, not judged", "open"), ("not compared", None), ("no row", None))],
+                         ["likely", "right", "same", "", "wrong", "", "", ""])
+
+    def test_the_packed_table_leaves_empty_places_out(self):
+        self.assertEqual([P.entry("x", *rest) for rest in ((None, "name", None), (7, "name", None), (0, "name", None), (None, "kin", None), (7, "namesake", "same"), (None, "name", "wrong"))],
+                         ["x", ["x", 7], ["x", 0], ["x", None, 3], ["x", 7, 1, 3], ["x", None, 0, 4]])
 
     def test_the_kind_comes_from_the_checks(self):
         self.assertEqual([P.kind_of(), P.kind_of(["by-name"]), P.kind_of(["neighbour"]), P.kind_of(["neighbour", "too young"]),
@@ -220,7 +251,7 @@ class TestPanel(unittest.TestCase):
         import serve
         con = index([], [(1, "x")])
         con.row_factory = sqlite3.Row
-        con.executemany("INSERT INTO wrong_links VALUES ('b', ?, 0, ?, 1, ?, NULL, ?)",
+        con.executemany("INSERT INTO wrong_links VALUES ('b', ?, 0, ?, 1, ?, NULL, ?, NULL, NULL)",
                         [(0, 0, "زيد", "probable"), (1, 0, "زيد", "probable"), (1, 1, "عمر", "name"), (2, 0, "زَيد", "namesake")])
         with unittest.mock.patch.object(serve, "db", lambda: con):
             self.assertEqual(serve.wrong_links_to(1), {"links": 4, "units": 3, "probable": 1, "names": [["زيد", 3], ["عمر", 1]]})
@@ -245,7 +276,7 @@ class TestPanel(unittest.TestCase):
         con.row_factory = sqlite3.Row
         with unittest.mock.patch.object(serve, "db", lambda: con):
             self.assertIsNone(serve.wrong_links_for("b", 0))           # an empty table: not checked
-            con.execute("INSERT INTO wrong_links VALUES ('b', 3, 0, 0, 1, 'z', NULL, 'name')")
+            con.execute("INSERT INTO wrong_links VALUES ('b', 3, 0, 0, 1, 'z', NULL, 'name', NULL, NULL)")
             self.assertEqual(serve.wrong_links_for("b", 0), [])        # checked, nothing marked
         con.close()
 
@@ -273,8 +304,9 @@ console.log(JSON.stringify([wrongLine(ws, chains, 0.5, null), wrongLine(ws.slice
   wrongCard("CARD", ws[0], href), wrongCard("CARD", ws[1], href), wrongCard("CARD", undefined, href),
   wrongCard("CARD", { ...ws[0], kind: "namesake" }, href), wrongSummary({ units: 3, probable: 1, names: [["Z", 2]] }, 9),
   wrongSummary({ units: 1, probable: 1, names: [["Z", 1]] }, 9), wrongCard("CARD", { ...ws[1], kind: "kin" }, href),
-  wrongCard("CARD", { ...ws[1], kind: "nobody" }, href), wrongCard("CARD", { ...ws[0], kind: "grandfather" }, href), wrongCard("CARD", { ...ws[0], kind: "self" }, href)]));"""
-        line, unused, unscored, clean, old, note, card, no_likely, right, namesake, summary, doubtful, kin, nobody, grand, own = run_node(code, 0)
+  wrongCard("CARD", { ...ws[1], kind: "nobody" }, href), wrongCard("CARD", { ...ws[0], kind: "grandfather" }, href), wrongCard("CARD", { ...ws[0], kind: "self" }, href),
+  ...["likely", "right", "same", "wrong", null].map((newer) => wrongCard("CARD", { ...ws[0], newer, newer_date: "2026-12-28" }, href))]));"""
+        line, unused, unscored, clean, old, note, card, no_likely, right, namesake, summary, doubtful, kin, nobody, grand, own, *newer = run_node(code, 0)
         self.assertIn("1 of 5 links in the stored chains go to the wrong person", line)
         self.assertIn("1 of 5 links in the stored chains probably go", line)
         self.assertIn("still uses marked links", line)
@@ -303,6 +335,11 @@ console.log(JSON.stringify([wrongLine(ws, chains, 0.5, null), wrongLine(ws.slice
         self.assertNotIn("probably", grand)
         self.assertIn("about people whom that person does not name", own)
         self.assertNotIn("another person is meant", own)
+        for said, text in zip(newer, ("goes to the likely person", "goes to another row that fits", "still goes to this row", "goes to another wrong person")):      # A28
+            self.assertIn(text, said)
+            self.assertIn('(<bdi dir="ltr">2026-12-28</bdi>)', said)
+        self.assertNotIn("newer data", newer[4])
+        self.assertNotIn("newer data", card)                       # a mark that was not followed says nothing
         self.assertIn("probably wrong person", no_likely)
         self.assertIn("another person is probably meant", no_likely)
         self.assertIn("In 3 of the 9 hadiths", summary)

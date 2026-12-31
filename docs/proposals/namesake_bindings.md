@@ -340,7 +340,8 @@ python tools/chain_reader/namesakes_main.py --work DIR --here DIR2/written_names
 ```
 
 `DIR` comes from `tools/chain_reader/main_names.py`, `DIR2` from `tools/audits/written_names.py`. Verdicts: `namesakes_main.tsv`; links: `namesakes_main_units.jsonl` (chain, place, written name, row, likely row; positions are those of `main`);
-counts: `namesakes_main.json`. Test: `tests/test_namesakes_main.py`.
+counts: `namesakes_main.json`. `namesakes_main_marks.jsonl` has the fate of each of the 10,114 marks (chain, place, written name, fate, row and verdict on `main`; positions are those of this branch);
+the Explorer shows it under the mark (A28), except where a link was not compared or not judged, and at 8 links on the same row that the check on `main` does not call wrong. Test: `tests/test_namesakes_main.py`.
 
 ## For Pax
 

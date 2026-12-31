@@ -92,7 +92,7 @@ CREATE TABLE candidate (book TEXT, num_ascii TEXT, chains TEXT, names TEXT, fuse
     best_single REAL, bottleneck INTEGER, chain_check TEXT, PRIMARY KEY (book, num_ascii));
 CREATE TABLE recut (book TEXT, pos INTEGER, kinds TEXT, segs TEXT, names TEXT, scores TEXT, sections TEXT, PRIMARY KEY (book, pos));
 CREATE TABLE chapter (book TEXT, pos INTEGER, state TEXT, chapter TEXT, sure INTEGER, PRIMARY KEY (book, pos));
-CREATE TABLE wrong_links (book TEXT, pos INTEGER, chain INTEGER, link INTEGER, uid INTEGER, written TEXT, likely INTEGER, kind TEXT);
+CREATE TABLE wrong_links (book TEXT, pos INTEGER, chain INTEGER, link INTEGER, uid INTEGER, written TEXT, likely INTEGER, kind TEXT, newer TEXT, newer_date TEXT);
 CREATE TABLE short_chains (book TEXT, pos INTEGER, chain INTEGER, names TEXT, heading INTEGER, PRIMARY KEY (book, pos, chain));
 CREATE TABLE row_notes (book TEXT, pos INTEGER, chain INTEGER, link INTEGER, uid INTEGER, written TEXT, kind TEXT, own INTEGER, PRIMARY KEY (book, pos, chain, link));
 CREATE TABLE middle_names (book TEXT, pos INTEGER, chain INTEGER, link INTEGER, kind TEXT, names TEXT, PRIMARY KEY (book, pos, chain, link));
@@ -465,6 +465,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "rebuilt clusters from docs/proposals/clusters (NOT canonical); "
         "Companion badge from docs/proposals/companion_flag_rows.jsonl (NOT canonical); "
         "wrong links marked from docs/proposals/wrong_bindings_units.jsonl, namesake_bindings_units.jsonl, kin_words_units.jsonl, no_name_units.jsonl, grandfather_links_units.jsonl, phrase_links_units.jsonl, by_name_links_units.jsonl, unnamed_rows_units.jsonl, given_names_units.jsonl, famous_links_units.jsonl and two_man_links_units.jsonl (NOT canonical); "
+        "what the newer data on main makes of these marks from docs/proposals/namesakes_main_marks.jsonl (NOT canonical); "
         "entries for unnamed people noted from docs/proposals/unnamed_rows_notes.jsonl (NOT canonical); "
         "chains that end too early marked from docs/proposals/short_chains_units.jsonl (NOT canonical); "
         "faults inside chains marked from docs/proposals/middle_names_units.jsonl (NOT canonical); "

@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B33 what `main` has already repaired (2026-12-31), `automation/demos/2026-12-31-2035-B33.md`. Each automated run adds a note under
+**Latest demo:** A28 what the newer data makes of a marked link (2026-12-31), `automation/demos/2026-12-31-2336-A28.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -111,6 +111,7 @@ To check that everything works, run `./run_demo.sh --check`.
    man called al-Zuhrī. An amber «probably» marks the least certain cases. In position
    177 (`#/hadith/bukhari/@176`) the text only says «his uncle», which the engine took for a name, and in
    `#/hadith/bukhari/@6617` only «a man whom he did not name». In `#/hadith/ahmad/@15375` «his grandfather» became the father. A link without a mark can be wrong too.
+   Under some marks a grey line says whether the project's newer data has repaired the link (`#/hadith/bukhari/@14`: yes; `#/hadith/bukhari/@13`: no).
    *Links:* open «Links» under a chain to see each hop's engine parameters. A
    highlighted row has no teacher–student edge in the graph, so the engine
    falls back to an era-gate estimate (Bukhari 2: ʿUrwa ← ʿĀʾisha).
@@ -149,6 +150,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A28 (2026-12-31):** under 9,249 «wrong person» marks on short names, a line now says where the newer data on `main` sends the same name: to the likely person (6,636), to another row that fits (238), still to the same row (1,819) or to another wrong person (556). The line carries the date of that data. Try `#/hadith/bukhari/@14`, `@1759`, `@13` and `@20`. Scores are unchanged. The hosted copy does not have this yet.
 - **B33 (2026-12-31):** a report, nothing new on screen. Of the 10,114 marks on short names such as «Sufyān» and «Yaḥyā», the newer data on `main` has put about two thirds right. 5,099 links there are still wrong, 2,055 of them Aḥmad's own teacher written with one name. See `docs/proposals/namesake_bindings.md`.
 - **B32 (2026-12-31):** 2,843 more links are marked, most of them «Sufyān»: the engine took Ibn ʿUyayna where the chain means al-Thawrī. «Hishām» and «ʿĀʾisha» too. Try `#/hadith/bukhari/@3368` and `#/hadith/darimi/@1273`. Scores are unchanged; 43,848 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **B31 (2026-12-31):** 4,416 more links are marked, on rows that hold two men, where the chain means somebody else. «Muḥammad b. Jaʿfar» in Aḥmad's Musnad is Ghundar, not a man who died in 270. Try `#/hadith/ahmad/@20934` and `#/hadith/darimi/@1275`. Scores are unchanged; 42,935 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.

@@ -155,14 +155,14 @@ def chapter_for(book, pos):
 def wrong_links_for(book, pos):
     """A10: the links of this hadith that go to the wrong man (B10, B11, D6, B13, B14 and B15 audits, not canonical); None in an older index."""
     try:
-        rows = db().execute("SELECT w.chain, w.link, w.uid, w.written, w.likely AS likely_uid, w.kind, n.header FROM wrong_links w "
+        rows = db().execute("SELECT w.chain, w.link, w.uid, w.written, w.likely AS likely_uid, w.kind, w.newer, w.newer_date, n.header FROM wrong_links w "
                             "LEFT JOIN narrators n ON n.uid = w.likely WHERE w.book=? AND w.pos=? ORDER BY w.chain, w.link",
                             (book, pos)).fetchall()
         if not rows and db().execute("SELECT 1 FROM wrong_links LIMIT 1").fetchone() is None:
             return None                # built without the audit: nothing was checked
-    except sqlite3.OperationalError:   # index built before A11
+    except sqlite3.OperationalError:   # index built before A28
         return None
-    return [{k: r[k] for k in ("chain", "link", "uid", "written", "likely_uid", "kind")} |
+    return [{k: r[k] for k in ("chain", "link", "uid", "written", "likely_uid", "kind", "newer", "newer_date")} |
             {"likely_name": short_name(r["header"]) if r["header"] else None} for r in rows]
 
 
@@ -324,7 +324,8 @@ WRONG_STATUS = ("B10, B11, D6, B13, B14, B15, B18, B22, B23, B28 and B31 checks,
                 "«kin»: a word such as «his uncle», looked up as a name. «nobody»: the same for words that name nobody, such as «a man», «that» or a piece of a sentence. "
                 "«grandfather»: the text says «his grandfather» or «his grandmother», and the row is someone else. "
                 "«self»: the row opens with the person in the text, but is about people whom that person does not name. chain and link count from 0. "
-                "Links that are not listed can be wrong too; likely_uid is a proposal.")
+                "Links that are not listed can be wrong too; likely_uid is a proposal."
+                " «newer»: where the newer data on `main` (commit of newer_date) sends the same name beside the same man: «likely» to likely_uid, «right» to another row that fits, «same» still to this row, «wrong» to another wrong person; null: not compared or not judged.")
 
 
 ROW_STATUS = ("B17 and B22 audits, not canonical. The row of this link is an entry for people whom a narrator leaves unnamed. kind «entry»: the person in the text is one of them; "

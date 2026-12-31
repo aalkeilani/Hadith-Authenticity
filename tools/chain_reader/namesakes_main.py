@@ -17,11 +17,13 @@ fits counts, and the tool stops when a line fits another number of links than it
 The second question: what became of the links the Explorer marks (given_names_units.jsonl, by_name_links_units.jsonl)?  A mark is
 compared where `main` has the same written name beside the same man (before or after) in a hadith of the same book and printed
 number, and gives all such links one row.  The others are «not compared»: `main` cuts most chains and many units differently.
+The fate of each mark goes to namesakes_main_marks.jsonl (chain, link, written name, fate, row and verdict on `main`; A28: the Explorer shows it).
 --list N   prints N wrong links at random, for reading by eye
---write    fills namesakes_main.json and namesakes_main_units.jsonl"""
+--write    fills namesakes_main.json, namesakes_main_units.jsonl and namesakes_main_marks.jsonl"""
 import argparse
 import json
 import random
+import subprocess
 import sys
 from collections import Counter, defaultdict
 from functools import lru_cache
@@ -132,7 +134,8 @@ def places(book, num, chain, i):
 
 
 def follow_marks(here, nums, there, judged):
-    """The marks of the Explorer on `main`: name -> Counter of fates.  nums: book -> printed number by position."""
+    """The marks of the Explorer on `main`: (book, position, chain, link) here -> (written, fate, row on `main` or None, verdict there or None).
+    nums: book -> printed number by position."""
     where = defaultdict(dict)
     for u in there:
         for c, chain in enumerate(u["chains"]):
@@ -141,13 +144,13 @@ def follow_marks(here, nums, there, judged):
                     key = u["book"], u["pos"], c, i
                     for place in places(u["book"], u["num"], chain, i):
                         where[place][key] = row, judged[key][4] if key in judged else None
-    chains, out = {(u["book"], u["pos"]): u["chains"] for u in here}, defaultdict(Counter)
+    chains, out = {(u["book"], u["pos"]): u["chains"] for u in here}, {}
     for unit in (json.loads(line) for name in MARKS for line in (DOCS / name).read_text(encoding="utf-8").splitlines()):
         for c, i, written, likely, _ in unit["wrong"]:
             chain, book = chains[unit["book"], unit["pos"]][c], unit["book"]
             seen = [found for place in places(book, nums[book][unit["pos"]], chain, i) for found in where.get(place, {}).values()]
             one = seen[0] if seen and len({row for row, _ in seen}) == 1 else None
-            out[gn.fold(written)][fate(chain[i][1], likely, one)] += 1
+            out[book, unit["pos"], c, i] = (written, fate(chain[i][1], likely, one), *(one or (None, None)))
     return out
 
 
@@ -155,6 +158,11 @@ def numbers():
     """The printed number of every unit of this branch's stored books."""
     from wrong_bindings import CANON, SCORED
     return {book: [u["num"] for u in units] for name in SCORED for book, units in json.loads((CANON / name).read_text(encoding="utf-8"))["units"].items()}
+
+
+def day_of(commit):
+    """The date of a commit, as its author's clock had it."""
+    return subprocess.run(["git", "-C", str(ROOT), "show", "-s", "--format=%cs", commit], capture_output=True, text=True, check=True).stdout.strip()
 
 
 def ordered(counts):
@@ -204,9 +212,12 @@ def main():
     judge = Judge(read_table(), gn.read_table(), bn.read_table())
     judged = judge_all(there, lru_cache(maxsize=None)(load_table().forms), judge)
     judge.check()
-    marks = follow_marks(here, numbers(), there, judged)
+    followed, marks = follow_marks(here, numbers(), there, judged), defaultdict(Counter)
+    for written, what, *_ in followed.values():
+        marks[gn.fold(written)][what] += 1
     fates = sum(marks.values(), Counter())
-    result = {"status": "a check of main, nothing canonical", "commit": json.loads((args.work / "main_names_counts.json").read_text(encoding="utf-8"))["commit"],
+    commit = json.loads((args.work / "main_names_counts.json").read_text(encoding="utf-8"))["commit"]
+    result = {"status": "a check of main, nothing canonical", "commit": commit, "commit date": day_of(commit),
               **summary(there, judged, heads),
               "marks of the Explorer": {"marks": fates.total(), **{f: fates[f] for f in FATES}},
               "marks by name": {n: ordered(c) for n, c in sorted(marks.items(), key=lambda kv: (-kv[1].total(), kv[0])) if c.total() >= 20}}
@@ -222,6 +233,12 @@ def main():
         with open(DOCS / "namesakes_main_units.jsonl", "w", encoding="utf-8", newline="\n") as handle:
             for (book, pos, num), found in lines.items():
                 handle.write(json.dumps({"book": book, "pos": pos, "num": num, "wrong": found}, ensure_ascii=False, separators=(",", ":")) + "\n")
+        lines = defaultdict(list)
+        for (book, pos, c, i), found in sorted(followed.items()):
+            lines[book, pos].append([c, i, *found])
+        with open(DOCS / "namesakes_main_marks.jsonl", "w", encoding="utf-8", newline="\n") as handle:
+            for (book, pos), found in lines.items():
+                handle.write(json.dumps({"book": book, "pos": pos, "marks": found}, ensure_ascii=False, separators=(",", ":")) + "\n")
 
 
 if __name__ == "__main__":
