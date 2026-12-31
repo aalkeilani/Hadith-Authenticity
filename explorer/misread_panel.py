@@ -1,4 +1,4 @@
-"""A23, A24: critics' words that the source does not say of this narrator (B21 and B25 audits, NOT canonical), for display.
+"""A23, A24, A27: critics' words that the source does not say of this narrator (B21, B25 and B30 audits, NOT canonical), for display.
 
 Reads docs/proposals/negated_readings_rows.jsonl (B21: the verdicts whose words were read against the sentence, with that sentence)
 and negated_readings_about.tsv (A23: the cases read by hand).  Each word gets one of these kinds:
@@ -8,10 +8,13 @@ and negated_readings_about.tsv (A23: the cases read by hand).  Each word gets on
     asked    a question, answered otherwise        named    said of another man, who is named (his father, his son)
     man      the sentence stands in the biography of another man, which the engine joined to this row
     piece    «رواه» read as «واه»: the letters stand inside another word (A24)
-    critic   «وقال النسائي: ضعيف» stored under Abu Hatim: the word is said of him, but by the critic who is named (A24)
+    critic   «وقال النسائي: ضعيف» stored under Abu Hatim: the word is said of him, but by the critic who is named (A24, A27)
+    asker    the same: the stored critic asked or reported, another one answered (A27)
+    joined   the same: the stored critic is several names in one, «النسائي. وقال أبو حاتم» (A27)
 
-A24 adds the other books (negated_books_rows.jsonl, with the book) and the Tahdhib's sentences stored under the wrong critic
-(other_critic_rows.jsonl).  made is 1 on a row put together from several books by name (B25: «cross-book row»): the verdict may be
+A24 adds the other books (negated_books_rows.jsonl, with the book).  A27 takes the words under the wrong critic from B30
+(wrong_critic_rows.jsonl, with the passage) and no longer from B25; they are not in doubt themselves, so a word can have such a mark
+beside another one («ليس بثقة», stored as «ثقة» and under the wrong man).  made is 1 on a row put together from several books by name (B25: «cross-book row»): the verdict may be
 about another man.  A word that A23 has marked in the same verdict is not marked again.
 
 effect says what the stored memory and honesty owe to the word: 2 they use it, 1 they would be the same without it, 0 the model did
@@ -27,8 +30,9 @@ from pathlib import Path
 
 PROPOSALS = Path(__file__).resolve().parent.parent / "docs" / "proposals"
 FILE, ABOUT = PROPOSALS / "negated_readings_rows.jsonl", PROPOSALS / "negated_readings_about.tsv"
-BOOKS_FILE, CRITIC_FILE = PROPOSALS / "negated_books_rows.jsonl", PROPOSALS / "other_critic_rows.jsonl"
-KINDS = ("denied", "inside", "doubted", "others", "asked", "named", "man", "piece", "critic")
+BOOKS_FILE, CRITIC_FILE = PROPOSALS / "negated_books_rows.jsonl", PROPOSALS / "wrong_critic_rows.jsonl"
+KINDS = ("denied", "inside", "doubted", "others", "asked", "named", "man", "piece", "critic", "asker", "joined")
+CRITIC_KIND = {"asked": "asker", "name": "joined"}          # B30's other kinds are all «critic»
 CROSS = ["cross-book row"]
 VOWELS = re.compile("[\u064b-\u0652\u0670]")
 WEAK, CALLED_WEAK = "ضعيف", "ضعفه"              # B25 keeps only the text before this verb («لم ي», «ما»); read in the source, all four
@@ -121,24 +125,27 @@ def add_books(con, path=BOOKS_FILE) -> dict:
 
 
 def add_critics(con, path=CRITIC_FILE) -> dict:
-    """A24: words stored under another critic than the one the sentence names."""
+    """A27: words stored under another critic than the one who says them.  Left out: words about another man (A26 marks them) and words
+    that the stored critic says as well."""
     if not path.exists():
         return {}
-    groups, kept, his, left_out = {u: json.loads(g) for u, g in con.execute("SELECT uid, groups FROM narrators")}, {}, 0, 0
-    others = {tuple(k) for k in con.execute("SELECT uid, verdict, word FROM misread WHERE kind='man'")}
+    groups = {u: json.loads(g) for u, g in con.execute("SELECT uid, groups FROM narrators")}
+    others = {tuple(k) for k in con.execute("SELECT uid, verdict, word FROM misread WHERE kind IN ('man', 'named')")}
+    kept, his, about, left_out = [], 0, 0, 0
     with path.open(encoding="utf-8") as fh:
         for r in map(json.loads, fh):
-            for p in r["places"]:
-                g, key = dict(enumerate(groups.get(p["uid"], []))).get(p["group"], {}), (p["uid"], p["group"], r["phrase"])
-                if g.get("critic") != p["critic"] or r["phrase"] not in g.get("phrases", ()):
-                    left_out += 1
-                elif p["he_says_it_too"]:            # then the word stands rightly under him as well
-                    his += 1
-                elif key not in others:              # A23 shows that sentence as another man's
-                    kept.setdefault((*key, r["said_by"]), (*key, "critic", r["clause"].strip(" ."), r["said_by"], 2 if p["in_fit"] else 0, None, 0))
-    con.executemany("INSERT INTO misread VALUES (?,?,?,?,?,?,?,?,?)", kept.values())
+            g, key = dict(enumerate(groups.get(r["uid"], []))).get(r["group"], {}), (r["uid"], r["group"], r["phrase"])
+            if (g.get("critic"), g.get("scope_kind")) != (r["critic"], r["scope"]) or r["phrase"] not in g.get("phrases", ()):
+                left_out += 1
+            elif r["about_another_man"] or key in others:
+                about += 1
+            elif r["he_says_it_too"]:                # then the word stands rightly under him as well
+                his += 1
+            else:
+                kept.append((*key, CRITIC_KIND.get(r["kind"], "critic"), " ".join(r["passage"].split()).strip(" .:،"), "، ".join(r["to"]), 2 if r["in_fit"] else 0, None, 0))
+    con.executemany("INSERT INTO misread VALUES (?,?,?,?,?,?,?,?,?)", kept)
     return {"other_critic_words": len(kept), "other_critic_verdicts": len({k[:2] for k in kept}), "other_critic_narrators": len({k[0] for k in kept}),
-            "other_critic_he_says_it_too": his, "other_critic_left_out": left_out}
+            "other_critic_he_says_it_too": his, "other_critic_another_man": about, "other_critic_left_out": left_out}
 
 
 def pack(rows) -> dict:

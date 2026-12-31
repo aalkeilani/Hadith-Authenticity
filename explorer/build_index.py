@@ -302,7 +302,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
     stats.update(companion_panel.add(con))
     import misread_panel   # A23: critics' words read against their sentence (B21 audit, not canonical)
     import merged_panel   # A26: verdicts about another man whose biography was joined to the row (B26 audit, not canonical)
-    stats.update(misread_panel.add(con) | misread_panel.add_books(con) | merged_panel.add(con) | misread_panel.add_critics(con))   # A24: the other books, the wrong critics
+    stats.update(misread_panel.add(con) | misread_panel.add_books(con) | merged_panel.add(con) | misread_panel.add_critics(con))   # A24: the other books; A27: the wrong critics
 
     con.executemany(
         "INSERT INTO edges VALUES (?,?,?)",
@@ -468,7 +468,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "entries for unnamed people noted from docs/proposals/unnamed_rows_notes.jsonl (NOT canonical); "
         "chains that end too early marked from docs/proposals/short_chains_units.jsonl (NOT canonical); "
         "faults inside chains marked from docs/proposals/middle_names_units.jsonl (NOT canonical); "
-        "misread words of critics marked from docs/proposals/negated_readings_rows.jsonl, negated_readings_about.tsv, negated_books_rows.jsonl and other_critic_rows.jsonl (NOT canonical); "
+        "misread words of critics marked from docs/proposals/negated_readings_rows.jsonl, negated_readings_about.tsv, negated_books_rows.jsonl and wrong_critic_rows.jsonl (NOT canonical); "
         "verdicts about another man marked from docs/proposals/merged_biographies_rows.jsonl, merged_biographies_companions.jsonl and merged_biographies_no_verdict.tsv (NOT canonical)",))
     con.commit()
     con.close()

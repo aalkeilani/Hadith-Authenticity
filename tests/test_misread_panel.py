@@ -1,4 +1,4 @@
-"""A23, A24: the critics' words that the source does not say of the narrator (explorer/misread_panel.py and both builds)."""
+"""A23, A24, A27: the critics' words that the source does not say of the narrator (explorer/misread_panel.py and both builds)."""
 import json
 import re
 import sqlite3
@@ -99,17 +99,27 @@ class TestRealFile(unittest.TestCase):
         self.assertIn("وقواه", at[(1333, "واه")][4])
 
     def test_words_under_the_wrong_critic(self):
-        critics, audit = [r for r in self.all if r[3] == "critic"], list(build_index.read_jsonl(M.CRITIC_FILE))
-        self.assertEqual(self.stats["other_critic_words"], len(critics))
-        self.assertEqual(self.stats["other_critic_left_out"], 1)            # 2948: another verdict stands at that place now
-        his = {(p["uid"], p["group"], r["phrase"]) for r in audit for p in r["places"] if p["he_says_it_too"]}
-        self.assertTrue(his)
-        self.assertFalse(his & {r[:3] for r in critics})
-        self.assertFalse({r[:3] for r in self.rows if r[3] == "man"} & {r[:3] for r in critics})
-        for *_, word, _, source, meant, effect, book, made in critics:
-            self.assertIn(meant, source)
-            self.assertIn(word, source)
-            self.assertIn((effect, book, made), ((0, None, 0), (2, None, 0)))
+        critics, audit = [r for r in self.all if r[3] in ("critic", "asker", "joined")], list(build_index.read_jsonl(M.CRITIC_FILE))
+        self.assertEqual(self.stats["other_critic_left_out"], 0)
+        want = {(r["uid"], r["group"], r["phrase"]): r for r in audit if not r["about_another_man"] and not r["he_says_it_too"]}
+        another = {r[:3] for r in self.rows if r[3] in ("man", "named")}
+        self.assertEqual({r[:3] for r in critics}, set(want) - another)
+        self.assertEqual((len(critics), self.stats["other_critic_words"]), (len(set(want) - another),) * 2)     # one such mark per word
+        self.assertEqual(sum(self.stats["other_critic_" + k] for k in ("words", "another_man", "he_says_it_too")), len(audit))
+        for uid, verdict, word, kind, source, meant, effect, book, made in critics:
+            r = want[uid, verdict, word]
+            self.assertEqual(kind, {"asked": "asker", "name": "joined"}.get(r["kind"], "critic"))
+            self.assertEqual(meant.split("، "), r["to"])
+            self.assertNotIn(r["critic"], r["to"])
+            self.assertTrue(source)
+            self.assertEqual((effect, book, made), (2 if r["in_fit"] else 0, None, 0))
+
+    def test_known_words_under_the_wrong_critic(self):
+        at = {(r[0], r[2]): r[3:6] for r in self.all if r[3] in ("critic", "asker", "joined")}
+        self.assertEqual(at[4330, "ضعيف"][::2], ("critic", "أبو داود"))                  # ʿAwn b. ʿUmara: not al-Bukhari
+        self.assertEqual(at[168, "صدوق"][::2], ("critic", "أحمد بن حنبل"))                # «from his father» is not Abu Hatim here
+        self.assertEqual(at[42, "صدوق"][::2], ("asker", "أبو حاتم"))
+        self.assertEqual(at[213, "صدوق"][::2], ("joined", "أبو حاتم"))
 
     @NODE
     def test_the_browser_build_gets_every_mark(self):
@@ -145,24 +155,25 @@ class TestPanel(unittest.TestCase):
         self.assertEqual(M.excerpt("عن المصلوب. ما", "ضعيف"), "عن المصلوب. ما ضعفه")
 
     def test_other_books_and_critics_in_a_small_index(self):
-        group = {"critic": "c", "phrases": ["ثقة", "واه"], "obs_2d": [2, 3]}
+        group = {"critic": "c", "phrases": ["ثقة", "واه"], "scope_kind": "GLOBAL", "obs_2d": [2, 3]}
         row = {"uid": 0, "group": 0, "critic": "c", "phrases": ["ثقة", "واه"], "stored": [2, 3], "right": [0, None], "right_weight": 1.0, "in_fit": True,
                "sources": M.CROSS, "false": [{"book": "mizan", "phrase": "ثقة", "how": "denied", "window": "ليس بثقة"}, {"book": "lisan", "phrase": "ثقة", "how": "denied", "window": "x"},
                                              {"book": "lisan", "phrase": "واه", "how": "piece", "window": "رواه"}]}
-        place = {"uid": 0, "group": 0, "critic": "c", "in_fit": True, "he_says_it_too": False}
-        said = {"phrase": "واه", "said_by": "k", "clause": "وقال k: واه.", "places": [place, place | {"he_says_it_too": True}, place | {"critic": "x"}, place | {"group": 7}]}
+        said = {"uid": 0, "group": 0, "critic": "c", "scope": "GLOBAL", "phrase": "واه", "to": ["k", "l"], "kind": "asked", "in_fit": True, "he_says_it_too": False,
+                "about_another_man": False, "passage": "قال c:  سألت k: واه."}
+        lines = [said, said | {"he_says_it_too": True}, said | {"about_another_man": True}, said | {"critic": "x"}, said | {"group": 7}, said | {"scope": "PAIR"}]
         with tempfile.TemporaryDirectory() as d:
             books, critics = Path(d) / "b", Path(d) / "c"
             books.write_text("\n".join(map(json.dumps, [row, row | {"group": 3}, row | {"stored": [2, 4]}])), encoding="utf-8")
-            critics.write_text(json.dumps(said), encoding="utf-8")
+            critics.write_text("\n".join(map(json.dumps, lines)), encoding="utf-8")
             con = index([(0, json.dumps([group]))])
             con.execute("INSERT INTO misread VALUES (0, 0, 'ثقة', 'denied', 's', NULL, 2, NULL, 0)")      # A23 has it already
             self.assertEqual(M.add_books(con, books), {"misread_books_words": 1, "misread_books_verdicts": 1, "misread_books_narrators": 1, "misread_books_left_out": 2})
             self.assertEqual(M.add_critics(con, critics), {"other_critic_words": 1, "other_critic_verdicts": 1, "other_critic_narrators": 1,
-                                                           "other_critic_he_says_it_too": 1, "other_critic_left_out": 2})
+                                                           "other_critic_he_says_it_too": 1, "other_critic_another_man": 1, "other_critic_left_out": 3})
             rows = con.execute("SELECT * FROM misread").fetchall()
-            self.assertEqual(rows[1:], [(0, 0, "واه", "piece", "رواه", None, 2, "lisan", 1), (0, 0, "واه", "critic", "وقال k: واه", "k", 2, None, 0)])
-            self.assertEqual(M.pack(rows)[0][1:], [[0, "واه", "piece", "رواه", None, 2, "lisan", 1], [0, "واه", "critic", "وقال k: واه", "k", 2]])
+            self.assertEqual(rows[1:], [(0, 0, "واه", "piece", "رواه", None, 2, "lisan", 1), (0, 0, "واه", "asker", "قال c: سألت k: واه", "k، l", 2, None, 0)])
+            self.assertEqual(M.pack(rows)[0][1:], [[0, "واه", "piece", "رواه", None, 2, "lisan", 1], [0, "واه", "asker", "قال c: سألت k: واه", "k، l", 2]])
             self.assertEqual((M.add_books(con, Path(d) / "no"), M.add_critics(con, Path(d) / "no")), ({}, {}))
             con.close()
 
@@ -189,7 +200,7 @@ class TestPanel(unittest.TestCase):
         self.assertEqual(shared("static"), shared("web"))
         self.assertIn(f'const MISREAD_STATUS = "{serve.MISREAD_STATUS}";', JS["web"])
         for js in JS.values():
-            self.assertEqual(re.findall(r"^  (\w+): ", re.search(r"const MISREAD = \{.*?\n\};", js, re.S).group(0), re.M), ["denied", "inside", "doubted", "others", "asked", "named", "man", "piece", "critic"])
+            self.assertEqual(re.findall(r"^  (\w+): ", re.search(r"const MISREAD = \{.*?\n\};", js, re.S).group(0), re.M), ["denied", "inside", "doubted", "others", "asked", "named", "man", "piece", "critic", "asker", "joined"])
             for call in ("${misreadLine(", "${misreadRow(misreadAt(", "${misreadWords(", "misreadText(m)"):
                 self.assertIn(call, js)
 
@@ -197,7 +208,7 @@ class TestPanel(unittest.TestCase):
         for name in ("run_demo.ps1", "run_demo.sh"):
             text = (ROOT / name).read_text(encoding="utf-8")
             for f in ("explorer/misread_panel.py", "docs/proposals/negated_readings_rows.jsonl", "docs/proposals/negated_readings_about.tsv", "docs/proposals/negated_books_rows.jsonl",
-                      "docs/proposals/other_critic_rows.jsonl"):
+                      "docs/proposals/wrong_critic_rows.jsonl"):
                 self.assertIn(f, text)
 
     @NODE
@@ -224,23 +235,35 @@ class TestPanel(unittest.TestCase):
         words, row, both, alone, unused, text = page(
             "[misreadWords(['ضعيف'], [d[1]]), misreadRow(d), misreadLine(d, 9), misreadLine([d[1]], 9), misreadLine([{...d[1], effect: 0}], 9), misreadText(d[0])]", [book, critic])
         self.assertEqual(words, "ضعيف")                                      # the word is not in doubt, only its critic
-        for part in ("from inside another word:", "Mizan al-Iʿtidal", "to another critic:", "That critic is:"):
+        for part in ("from inside another word:", "Mizan al-Iʿtidal", "the words of another critic:", "That critic is:"):
             self.assertIn(part, row)
         self.assertNotIn("That man is:", row)
         self.assertIn("<b>1 of 9 verdicts here hold a word that the source does not say of him.", both)
         self.assertIn("likeness of names", both)
-        self.assertIn("<b>1 of 9 verdicts here hold a word that the source gives to another critic.", both)
+        self.assertIn("<b>1 of 9 verdicts here hold words of another critic than the one named.", both)
         self.assertNotIn("struck out", alone)
-        self.assertIn("was not measured", alone)
+        self.assertIn("change only very little", alone)
+        self.assertIn("right in 57", alone)
         self.assertIn("did not use these verdicts", unused)
         self.assertEqual(text, "The engine took this word from inside another word: «وقواه» (Mizan al-Iʿtidal)")
+
+    @NODE
+    def test_words_of_one_passage_stand_together(self):
+        ms = [mark(word="ثقة", kind="asker", source="سألت أبي: ثقة", meant="k"), mark(word="صدوق", kind="asker", source="سألت أبي: ثقة، صدوق", meant="k"),
+              mark(word="ضعيف", kind="critic", source="وقال l: ضعيف", meant="l، n"), mark(word="شيخ", source="سألت أبي: ثقة", kind="denied")]
+        folded, row, words = page("[foldCritics(d), misreadRow(d), misreadWords(['ثقة', 'شيخ'], d)]", ms)
+        self.assertEqual([(m["word"], m["source"]) for m in folded], [("ثقة، صدوق", ms[1]["source"]), ("ضعيف", ms[2]["source"]), ("شيخ", ms[3]["source"])])
+        self.assertEqual(row.count("<div>"), 3)
+        for part in ("asked or reported", "That critic is:", "Those critics are:"):
+            self.assertIn(part, row)
+        self.assertEqual(words, "ثقة، <del>شيخ</del>")
 
     @NODE
     def test_every_sentence_has_an_arabic_form(self):
         texts = page("[...Object.values(MISREAD), ...Object.values(MISREAD_BOOK)]")
         self.assertLessEqual({f["book"] for r in build_index.read_jsonl(M.BOOKS_FILE) for f in r["false"]}, set(page("Object.keys(MISREAD_BOOK)")))
         for effect in (0, 1, 2):
-            html = page("misreadLine(d, 9) + misreadRow(d)", [mark(kind="man", meant="زيد", effect=effect, book="tt", made=1), mark(kind="critic", meant="زيد", effect=effect)])
+            html = page("misreadLine(d, 9) + misreadRow(d)", [mark(kind="man", meant="زيد", effect=effect, book="tt", made=1), mark(kind="critic", meant="زيد", effect=effect), mark(kind="joined", meant="زيد، عمرو", effect=effect)])
             texts += [t.strip() for t in re.split(r"<[^>]+>", html) if re.search("[A-Za-z]{2}", t)]
         self.assertGreater(len(set(texts)), 13)
         for build in JS:

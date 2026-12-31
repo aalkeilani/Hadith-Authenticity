@@ -136,6 +136,7 @@ About a minute. Every case is in `wrong_critic_rows.jsonl`, the counts in `wrong
 - **It is not a new fit.** The strictness of each critic was fitted with the wrong words. Ibn Abī Ḥātim and al-Ājurrī, for example, would have fewer words of their own in it.
 - **441 words are open**: the speaker is not the stored critic, or his name could not be read. They stay where they are. 27 more stand inside a question («I said: is he trustworthy?») and are nobody's verdict.
 - **Words of critics the fit leaves out were not counted in point 4.** 385 words about the man himself stand under such a critic (a rare questioner, for example) and would enter the fit for the first time. Many are pieces of a story. Moving them as well changes 38,884 scores, 2,328 of them down by more than 5%; 852 without two narrators whose words are false readings (Ibn Mahdī's above, and ʿĪsā b. Yūnus, 4426, where "the liar" is somebody else). They have to be read first.
+- **Four of the names given are known to be wrong** (seen in A27): «شيخ» on 3164, «كذاب» on 118, «متروك» on 2527, «شيخ» on 3006. In two of them the critic named here quotes an earlier one. Queued as B36.
 - 86 words belong to men whom the fit does not take as critics. Their word is lost to the fit when it is moved.
 - 37 words were left alone, because another book gives the first critic a verdict in the same group.
 - Two rare forms are listed but not moved: the critic named after the word («قاله النسائي», 7) and without a colon (14).
