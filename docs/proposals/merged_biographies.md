@@ -55,6 +55,8 @@ Under a minute. Each verdict, with the sentence, the man meant and his row, is i
 
 ## Which man do the chains mean? (B31, 2026-12-31)
 
+**Continued in B37, below; the counts of this section are those of 2026-12-31.**
+
 **Often neither of the two.** 926 rows hold a second man; 646 of them have links that no earlier audit marks, 30,075 in all. I judged the most used names, 21,328 links on 94 rows, by the men before and after them.
 
 | Verdict | Links |
@@ -96,7 +98,7 @@ So **4,416 more links are wrong, on 4,183 hadiths, 3,318 of them scored**. 3,925
 - 163 marks were read again, 55 at random and one from each of the 109 groups below 60 links (one mark came up twice). One was wrong and is corrected (Aḥmad 11614), and one lacked its likely row. This is the same reader twice.
 - Three marks fall on hand-read Bukhari chains (development half). Two agree. In the third, Bukhari 827, the draft itself has row 3315 for ʿUthmān b. ʿUmar; I think the draft is wrong.
 - «محمد بن منصور» from Sufyān in al-Nasāʾī (94) is given to al-Jawwāz of Mecca. Al-Ṭūsī heard Sufyān too. Wherever al-Nasāʾī adds the town before Sufyān, it is «المكي».
-- **Not judged:** 8,747 links of other names on these rows, and the 147 of «حماد». Queued as B37.
+- **Not judged here:** 8,747 links of other names on these rows (see B37), and the 147 of «حماد».
 - `main` was not checked for these links.
 
 The 109 rows joined by a number printed twice are listed for Pax, with the two men, in `two_man_rows_same_number.tsv`, most used first. Only 7 of the second men have a row of their own.
@@ -105,10 +107,36 @@ The 109 rows joined by a number printed twice are listed for Pax, with the two m
 
 Verdicts: `two_man_links.tsv`; links: `two_man_links_units.jsonl`; counts: `two_man_links.json`. Test: `tests/test_two_man_links.py`.
 
+## The less used names (B37, 2027-01-01)
+
+**Most of them are right.** B32 marked 5 of the 8,747 links left over, so 8,742 remained. I judged every pair of name and row that has two links or more: 818 pairs, 7,836 links. 906 pairs with one link each are left.
+
+| Verdict | Links |
+|---|---|
+| the row's own man | 6,987 |
+| somebody else of that name («namesake») | 453 |
+| the row cannot be this person at all («name») | 309 |
+| the second man, and only this row holds his biography («second») | 6 |
+| open | 81 |
+
+So **762 more links are wrong**, 9.7% of those judged. With B31 that makes 5,178 links on 4,850 hadiths, 3,859 of them scored; 4,549 name the man who is meant. 43,987 of the 60,842 scored hadiths now rest on at least one marked link (43,218 without B31 and B37).
+
+What goes wrong, with the largest examples:
+
+- **The name fits only through the grandfather:** «محمد بن آدم», al-Nasāʾī's teacher al-Miṣṣīṣī (9336), goes to Muḥammad b. ʿAbbād b. Ādam (4970), 16 times; «عبد الرحمن بن يزيد» al-Nakhaʿī (3445) goes to 3292, 9 times.
+- **The by-name is shared:** Aḥmad's «أبو سلمة» is al-Khuzāʿī (5686), not Ibn al-Mājishūn (6520), 10 times; al-Awzāʿī's «أبو عمار» is Shaddād (2406), not ʿIkrima b. ʿAmmār (3886), 10 times; «أبو مالك» before Ribʿī is al-Ashjaʿī (2013), not Ziyād b. ʿIlāqa (1901).
+- **The younger man of the same name:** Bukhārī's teacher Muḥammad b. Salām (4936) goes to the younger one (4937), whom the Tahdhīb lists only to tell the two apart, 10 times with «ابن سلام»; so does Ḍamra b. Ḥabīb (2578 and 2579), 5 times.
+- **The full name is right, one student is not:** «عبد الله بن عمر» → 3482 is Ibn ʿUmar in 153 of 167 links; 11 mean the later al-ʿUmarī (2998), 2 Mushkudāna (3001), 1 is open.
+- **No name was looked up at all:** the reader passed on «عن سعيد بن المسيب» or «أن عبد الله بن عمر» with the link word, or «أبا نضرة يـ» with a cut verb. The binder then takes any row whose text has those words: fragment rows such as 1040, 2573 and 311, and row 807, Thābit b. Qays, for 20 different names.
+
+How sure: every wrong link was seen with the men beside it, and 60 random links judged right were read again; all 60 stand. It is the same reader both times. The rows of the men meant were chosen by heading and, where it was needed, by student or teacher. For pairs with a full name that only one row fits, the heading and the commonest neighbours were looked at, not every chain. The 64 links of «جده» → 5001 stay open (B14), as do the 10 of Abū Mālik al-Ashʿarī → 4690.
+
+Left: 906 names with one link each, and the 147 of «حماد» (B42).
+
 ## What this does not say
 
 - **It is not a new fit**, which would also change the critics' own parameters. The 90 narrators left without any verdict are given the average value here; the engine has a rule of its own for them.
-- Which man the chains mean was checked later, in B31 (section above).
+- Which man the chains mean was checked later, in B31 and B37 (sections above).
 - 99 rows begin in the middle of a text and name nobody. Their verdicts are not judged here.
 - 21 verdicts that also come from another book were left alone, and so were 511 words whose sentence stands under both men.
 - Verdicts added in a later stage (`STAGE2`) keep no sentence. They were compared by critic and word only.

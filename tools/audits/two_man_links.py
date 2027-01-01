@@ -1,11 +1,11 @@
-"""B31: which man do the chains mean where a row holds two?  Read-only over data/.
+"""B31 and B37: which man do the chains mean where a row holds two?  Read-only over data/.
 
     python tools/audits/written_names.py --work DIR --workers 12         (about 5 minutes, needs numpy and scipy)
     python tools/audits/two_man_links.py DIR/written_names.jsonl [--list] [--write]
 
 B26 (merged_biographies.py) found rows that hold a second man: his verdicts, or his whole entry.  This tool takes those rows and
-the links to them that no earlier audit marks.  The most used names were judged from the men before and after in the chains;
-the verdicts stand in docs/proposals/two_man_links.tsv.  For each pair of name and row the FIRST line that fits a link counts:
+the links to them that no earlier audit marks.  The names were judged from the men before and after in the chains, the most used
+first (B31), then every pair of name and row with two links or more (B37); the verdicts stand in docs/proposals/two_man_links.tsv.  For each pair of name and row the FIRST line that fits a link counts:
     book            one book only; empty for any
     before, after   the name of the man before (the student) and after (the teacher): «a|b», «a*», «^» and «$» for none
     link            one link only, book@position:chain:link
@@ -15,7 +15,8 @@ the verdicts stand in docs/proposals/two_man_links.tsv.  For each pair of name a
     name       the written name cannot be the row's man at all (with the likely row, as above)
     open       I could not tell                         unread   this part of the pair was not judged
 Only «namesake» and «name» are marked in the Explorer.  The tool stops if a link of a listed pair has no line, or a line fits
-another number of links than it says.  Pairs that are not listed are counted as «not listed».
+another number of links than it says.  Pairs that are not listed (one link each) are counted
+as «not listed».  An empty name stands for «عن X», from which the cleaning leaves nothing: such links have a line each.
 --write fills docs/proposals/two_man_links.json and two_man_links_units.jsonl (one line per hadith, as in
 wrong_bindings_units.jsonl).  --list prints every listed link with its neighbours and its verdict.  Under a minute."""
 import argparse
