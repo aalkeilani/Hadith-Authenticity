@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B34 words that are no verdict (2026-12-31), `automation/demos/2027-01-01-0243-B34.md`. Each automated run adds a note under
+**Latest demo:** A29 words that are no verdict, struck out (2027-01-01), `automation/demos/2027-01-01-0537-A29.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -150,6 +150,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **A29 (2027-01-01):** the narrator page strikes out 722 more words that are no verdict on the man, on 514 narrators, each with the reason and the sentence of the book. On `#/narrator/6161`, al-Walīd b. Muslim, "liar" was said of somebody else; on `#/narrator/1376`, Ḥammād b. Salama, "a proof" is the month he died in. Scores are unchanged. The hosted copy does not have this yet.
 - **B34 (2026-12-31):** a report, nothing new on screen. 751 words in the narrator table count as a critic's judgement and are none: the month Dhū al-Ḥijja read as «حجة» ("a proof"), "if a trustworthy man narrates from him" as «ثقة», "Ibn Abī al-Safar was a liar" in the page of al-Walīd b. Muslim. The scoring uses 358 of them; without them 17,277 scores change, typically by about 1%. See `docs/proposals/negated_books.md`, section B34.
 - **A28 (2026-12-31):** under 9,249 «wrong person» marks on short names, a line now says where the newer data on `main` sends the same name: to the likely person (6,636), to another row that fits (238), still to the same row (1,819) or to another wrong person (556). The line carries the date of that data. Try `#/hadith/bukhari/@14`, `@1759`, `@13` and `@20`. Scores are unchanged. The hosted copy does not have this yet.
 - **B33 (2026-12-31):** a report, nothing new on screen. Of the 10,114 marks on short names such as «Sufyān» and «Yaḥyā», the newer data on `main` has put about two thirds right. 5,099 links there are still wrong, 2,055 of them Aḥmad's own teacher written with one name. See `docs/proposals/namesake_bindings.md`.

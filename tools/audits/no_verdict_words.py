@@ -87,6 +87,14 @@ def check_lines(entries: list, lines: dict) -> None:
                 raise SystemExit(f"entry {k} no longer holds: {word} | {passage} ({kind})")
 
 
+def shown(clause: str, phrase: str, text: str) -> str:
+    """The clause.  The extractor cuts it after 130 letters; where the word stands later, the words round it in the whole passage."""
+    at = (critic.places_of(text, clause, phrase) or [-1])[0]
+    if phrase in clause or at < 0:
+        return clause[:130]
+    return "… " + text[text.rfind(" ", 0, max(at - 45, 0)) + 1:at + len(phrase) + 30].rsplit(" ", 1)[0] + " …"
+
+
 def find(entries: list, table: list) -> tuple:
     """-> (words of the table that are no verdict, counts)"""
     lines = hand()
@@ -98,7 +106,7 @@ def find(entries: list, table: list) -> tuple:
                 count["clauses"] += how in KINDS
                 for uid in uids:
                     for i in critic.in_row(table[uid], t["critic"], phrase, t["scope_kind"]):
-                        seen[(uid, i, phrase)].append((how, " ".join(t["clause"].split())[:130]))
+                        seen[(uid, i, phrase)].append((how, shown(" ".join(t["clause"].split()), phrase, " ".join((t.get("segment") or "").split()))))
     foreign = {(r["uid"], r["group"], f["phrase"]) for r in neg.flag.read_jsonl(merged.OUT_ROWS) for f in r["others"]}
     rows = []
     for (uid, i, phrase), found in sorted(seen.items()):
@@ -116,6 +124,13 @@ def find(entries: list, table: list) -> tuple:
         rows.append({"uid": uid, "group": i, "critic": g["critic"], "scope": g["scope_kind"], "phrase": phrase, "kind": mine[0], "instead": neg.NOT_TRUST if denied else None,
                      "in_fit": neg.in_fit(g), "about_another_man": (uid, i, phrase) in foreign, "clause": next(c for h, c in found if h in KINDS)})
     return rows, dict(count)
+
+
+def with_change(rows: list, table: list, reducer) -> list:
+    """Each row with `changes`: would the fit read another value, or another weight, without the false words of this verdict?"""
+    right = {(c["uid"], c["group"]): (c["right"], c["right_weight"]) for c in corrections(rows, table, [], reducer)}
+    stored = {k: reducer.value(table[k[0]]["groups"][k[1]]["critic"], table[k[0]]["groups"][k[1]]["phrases"]) for k in right}
+    return [r | {"changes": r["in_fit"] and right[r["uid"], r["group"]] != stored[r["uid"], r["group"]]} for r in rows]
 
 
 # ---------------------------------------------------------------- the right verdicts
@@ -233,7 +248,7 @@ def main() -> None:
     print(text)
     if args.write:
         OUT.write_text(text + "\n", encoding="utf-8", newline="\n")
-        OUT_ROWS.write_text("".join(json.dumps({"header": table[r["uid"]]["header"].strip()[:60], **r}, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8", newline="\n")
+        OUT_ROWS.write_text("".join(json.dumps({"header": table[r["uid"]]["header"].strip()[:60], **r}, ensure_ascii=False) + "\n" for r in with_change(rows, table, neg.Reducer())), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

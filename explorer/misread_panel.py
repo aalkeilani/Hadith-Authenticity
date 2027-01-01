@@ -1,4 +1,4 @@
-"""A23, A24, A27: critics' words that the source does not say of this narrator (B21, B25 and B30 audits, NOT canonical), for display.
+"""A23, A24, A27 (and A29, no_verdict_panel.py): critics' words that the source does not say of this narrator (B21, B25 and B30 audits, NOT canonical), for display.
 
 Reads docs/proposals/negated_readings_rows.jsonl (B21: the verdicts whose words were read against the sentence, with that sentence)
 and negated_readings_about.tsv (A23: the cases read by hand).  Each word gets one of these kinds:
@@ -124,14 +124,14 @@ def add_books(con, path=BOOKS_FILE) -> dict:
             "misread_books_left_out": left_out}
 
 
-def add_critics(con, path=CRITIC_FILE) -> dict:
-    """A27: words stored under another critic than the one who says them.  Left out: words about another man (A26 marks them) and words
-    that the stored critic says as well."""
+def add_critics(con, path=CRITIC_FILE, skip=frozenset()) -> dict:
+    """A27: words stored under another critic than the one who says them.  Left out: words about another man (A26 marks them), words
+    that the stored critic says as well, and those in `skip`, which are no verdict at all (A29)."""
     if not path.exists():
         return {}
     groups = {u: json.loads(g) for u, g in con.execute("SELECT uid, groups FROM narrators")}
     others = {tuple(k) for k in con.execute("SELECT uid, verdict, word FROM misread WHERE kind IN ('man', 'named')")}
-    kept, his, about, left_out = [], 0, 0, 0
+    kept, his, about, none, left_out = [], 0, 0, 0, 0
     with path.open(encoding="utf-8") as fh:
         for r in map(json.loads, fh):
             g, key = dict(enumerate(groups.get(r["uid"], []))).get(r["group"], {}), (r["uid"], r["group"], r["phrase"])
@@ -139,13 +139,15 @@ def add_critics(con, path=CRITIC_FILE) -> dict:
                 left_out += 1
             elif r["about_another_man"] or key in others:
                 about += 1
+            elif key in skip:
+                none += 1
             elif r["he_says_it_too"]:                # then the word stands rightly under him as well
                 his += 1
             else:
                 kept.append((*key, CRITIC_KIND.get(r["kind"], "critic"), " ".join(r["passage"].split()).strip(" .:،"), "، ".join(r["to"]), 2 if r["in_fit"] else 0, None, 0))
     con.executemany("INSERT INTO misread VALUES (?,?,?,?,?,?,?,?,?)", kept)
     return {"other_critic_words": len(kept), "other_critic_verdicts": len({k[:2] for k in kept}), "other_critic_narrators": len({k[0] for k in kept}),
-            "other_critic_he_says_it_too": his, "other_critic_another_man": about, "other_critic_left_out": left_out}
+            "other_critic_he_says_it_too": his, "other_critic_another_man": about, "other_critic_no_verdict": none, "other_critic_left_out": left_out}
 
 
 def pack(rows) -> dict:

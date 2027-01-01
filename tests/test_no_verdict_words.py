@@ -35,6 +35,15 @@ class TestOnePlace(unittest.TestCase):
         self.assertEqual(V.judge({"clause": "وثقه النسائي", "phrases": ["ثقة"]}, []), {"ثقة": "said"})
 
 
+    def test_the_passage_always_shows_the_word(self):
+        self.assertEqual(V.shown("مات في ذي الحجة", "حجة", "قال: مات في ذي الحجة"), "مات في ذي الحجة")
+        text = "كلمة " * 60 + "وهو شيخ كبير من أهل البصرة قدم علينا ثم خرج"
+        late = V.shown(text[:130], "شيخ", text)
+        self.assertTrue(late.startswith("… كلمة") and "وهو شيخ كبير" in late and late.endswith(" …") and len(late) < 100, late)
+        for r in neg.flag.read_jsonl(V.OUT_ROWS):
+            self.assertIn(r["phrase"], r["clause"])
+
+
 class TestLines(unittest.TestCase):
     def test_every_line_has_a_kind_and_marks_its_word(self):
         lines = V.hand()                                  # stops on an unknown kind or a mark in the wrong place
@@ -62,6 +71,12 @@ class TestCorrection(unittest.TestCase):
     def test_a_denial_becomes_what_the_text_says(self):
         self.assertEqual(self.right({"phrase": "ثقة", "instead": "ليس بثقة"}, {"phrase": "شيخ"}), [(["ليس بثقة"], [0, None])])
 
+    def test_whether_the_fit_would_read_another_value(self):
+        row = {"uid": 0, "group": 0, "phrase": "شيخ", "instead": None, "in_fit": True}
+        changes = lambda r, words: V.with_change([r], [{"groups": [self.G | {"phrases": words}]}], neg.Reducer())[0]["changes"]  # noqa: E731
+        self.assertEqual([changes(row, ["ثقة", "شيخ"]), changes(row | {"in_fit": False}, ["ثقة", "شيخ"])], [True, False])
+        self.assertFalse(changes(row | {"phrase": "ثقة"}, ["ثقة", "حجة", "شيخ"]))            # the lowest word decides
+
     def test_on_top_of_an_earlier_correction(self):
         b21 = {"uid": 0, "group": 0, "right_phrases": ["ليس بثقة", "شيخ"], "right": [0, 2], "right_weight": 1.0}
         self.assertEqual(self.right({"phrase": "شيخ"}, earlier=[b21]), [(["ليس بثقة"], [0, None])])
@@ -77,7 +92,7 @@ class TestReport(unittest.TestCase):
         cls.result = json.loads(V.OUT.read_text(encoding="utf-8"))
 
     def test_the_written_files_are_what_the_tool_finds(self):
-        self.assertEqual([{k: v for k, v in r.items() if k != "header"} for r in self.stored], self.rows)
+        self.assertEqual([{k: v for k, v in r.items() if k != "header"} for r in self.stored], V.with_change(self.rows, self.table, neg.Reducer()))
         now = json.loads(json.dumps(V.summary(self.rows, self.count, self.table, neg.flag.read_jsonl(V.critic.OUT_ROWS))))
         self.assertEqual({k: self.result[k] for k in now}, now)
 

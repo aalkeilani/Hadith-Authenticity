@@ -170,7 +170,7 @@ class TestPanel(unittest.TestCase):
             con.execute("INSERT INTO misread VALUES (0, 0, 'ثقة', 'denied', 's', NULL, 2, NULL, 0)")      # A23 has it already
             self.assertEqual(M.add_books(con, books), {"misread_books_words": 1, "misread_books_verdicts": 1, "misread_books_narrators": 1, "misread_books_left_out": 2})
             self.assertEqual(M.add_critics(con, critics), {"other_critic_words": 1, "other_critic_verdicts": 1, "other_critic_narrators": 1,
-                                                           "other_critic_he_says_it_too": 1, "other_critic_another_man": 1, "other_critic_left_out": 3})
+                                                           "other_critic_he_says_it_too": 1, "other_critic_another_man": 1, "other_critic_no_verdict": 0, "other_critic_left_out": 3})
             rows = con.execute("SELECT * FROM misread").fetchall()
             self.assertEqual(rows[1:], [(0, 0, "واه", "piece", "رواه", None, 2, "lisan", 1), (0, 0, "واه", "asker", "قال c: سألت k: واه", "k، l", 2, None, 0)])
             self.assertEqual(M.pack(rows)[0][1:], [[0, "واه", "piece", "رواه", None, 2, "lisan", 1], [0, "واه", "asker", "قال c: سألت k: واه", "k، l", 2]])
@@ -200,7 +200,8 @@ class TestPanel(unittest.TestCase):
         self.assertEqual(shared("static"), shared("web"))
         self.assertIn(f'const MISREAD_STATUS = "{serve.MISREAD_STATUS}";', JS["web"])
         for js in JS.values():
-            self.assertEqual(re.findall(r"^  (\w+): ", re.search(r"const MISREAD = \{.*?\n\};", js, re.S).group(0), re.M), ["denied", "inside", "doubted", "others", "asked", "named", "man", "piece", "critic", "asker", "joined"])
+            self.assertEqual(re.findall(r"^  (\w+): ", re.search(r"const MISREAD = \{.*?\n\};", js, re.S).group(0), re.M), ["denied", "inside", "doubted", "others", "asked", "named", "man", "piece", "critic", "asker", "joined",
+                "month", "pilgrimage", "namesake", "story", "name", "argument", "hadith", "sense", "open"])
             for call in ("${misreadLine(", "${misreadRow(misreadAt(", "${misreadWords(", "misreadText(m)"):
                 self.assertIn(call, js)
 

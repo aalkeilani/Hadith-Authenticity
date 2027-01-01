@@ -616,7 +616,7 @@ const WRONG_STATUS = "B10, B11, D6, B13, B14, B15, B18, B22, B23, B28 and B31 ch
 const ROW_STATUS = "B17 and B22 audits, not canonical. The row of this link is an entry for people whom a narrator leaves unnamed. kind «entry»: the person in the text is one of them; own_uid is that person's own row, where there is one. «only»: the row opens with the person in the text, and the table has no row of that person's own. «open»: not clear. chain and link count from 0. Links that go to such a row wrongly are in wrong_links.";
 const SHORT_STATUS = "B16 audit, not canonical. The stored chain stops there; names: the names the text goes on with, found by a program, spelling simplified. from_heading: the last person of the stored chain comes from the section heading of the Musnad, not from the name read there, so one of the names may be in the chain after all. chain counts from 0. Where chain_faults has a «run-on» for the chain, the names stand after the end of the isnad. A chain that is not listed can be too short as well.";
 const MIDDLE_STATUS = "B19 audit, not canonical. Places where the stored chain does not follow the text; names: the names left out there, found by a program, spelling simplified, not looked up. link: the narrator before the place, -1 before the first; chain and link count from 0. kind «start»: the first names are missing. «gap»: a name is left out. «joined»: a new route begins there. «run-on»: the isnad is over there at the latest, and the narrators after it are no part of it. About one mark in twelve can be wrong, and a chain that is not listed can have a fault as well.";
-const MISREAD_STATUS = "B21 and A23 audits, not canonical. misread: a word of this verdict that the source does not say of this narrator; source: the sentence. kind «denied»: the sentence denies the word. «inside»: the word is part of a longer phrase. «doubted»: the critic doubts it. «others»: it is not said of him. «asked»: it stands in a question that was answered otherwise. «named»: it is said of meant. «man»: the sentence stands in the biography of meant, which the engine joined to this row. A24 (B25 audit): «piece»: the letters stand inside another word. A27 (B30 audit): the words are said of him, but by the critic in meant and not by the one they are stored under; source is the passage from the stored critic on. «critic»: another critic is quoted there. «asker»: the stored critic asked or reported, and meant answered. «joined»: the engine joined several names into one critic. In a sample of 60 the name in meant was right in 57. book: the book in which the sentence stands, where it is not the Tahdhib. made 1: the row was put together from several books by name, so the verdict may be about another man. also_holds (B26 audit): the men whose biographies the engine joined to this row; uid: the man's own row, where there is one; companion_mark: the engine's Companion mark comes from words about him. The stored values were not changed. A verdict without such a mark can be wrong too.";
+const MISREAD_STATUS = "B21 and A23 audits, not canonical. misread: a word of this verdict that the source does not say of this narrator; source: the sentence. kind «denied»: the sentence denies the word. «inside»: the word is part of a longer phrase. «doubted»: the critic doubts it. «others»: it is not said of him. «asked»: it stands in a question that was answered otherwise. «named»: it is said of meant. «man»: the sentence stands in the biography of meant, which the engine joined to this row. A24 (B25 audit): «piece»: the letters stand inside another word. A27 (B30 audit): the words are said of him, but by the critic in meant and not by the one they are stored under; source is the passage from the stored critic on. «critic»: another critic is quoted there. «asker»: the stored critic asked or reported, and meant answered. «joined»: the engine joined several names into one critic. In a sample of 60 the name in meant was right in 57. A29 (B34 audit): the word is no verdict on him. «month»: it is the month Dhu al-Hijja. «pilgrimage»: it means a pilgrimage or a year. «namesake»: the words introduce another man of the same name. «story»: the word belongs to what is being told. «name»: it is part of a name. «argument»: it means an argument. «hadith»: it is said of a hadith. «sense»: it has another meaning. «open»: it stands in a question that was not answered with yes. Some words of this audit have the kinds «others», «denied» and «piece». book: the book in which the sentence stands, where it is not the Tahdhib. made 1: the row was put together from several books by name, so the verdict may be about another man. also_holds (B26 audit): the men whose biographies the engine joined to this row; uid: the man's own row, where there is one; companion_mark: the engine's Companion mark comes from words about him. The stored values were not changed. A verdict without such a mark can be wrong too.";
 async function cardNarrator(uid) {
   if (uid == null) return null;
   const n = narrator(uid); if (!n) return null;
@@ -783,6 +783,16 @@ const MISREAD = {
   critic: "In the source these are the words of another critic:",
   asker: "The critic in the table asked or reported. The answer is another critic's:",
   joined: "The engine joined several names into one critic. These are the words of one of them:",
+  // A29 (B34): the word is no verdict on him at all
+  month: "This is the month Dhu al-Hijja, not a verdict:",
+  pilgrimage: "Here the word means a pilgrimage or a year, not a verdict:",
+  namesake: "These words introduce another man of the same name:",
+  story: "Here the word belongs to what is being told. It is not a verdict on him:",
+  name: "Here the word is part of a name:",
+  argument: "Here the word is about an argument. It is not a verdict on him:",
+  hadith: "The source says this of a hadith, not of him:",
+  sense: "Here the word has another meaning. It is not a verdict on him:",
+  open: "The source only asks about this word, and the answer is not a yes:",
 };
 // A24: the books beside the Tahdhib (B25)
 const MISREAD_BOOK = {
@@ -1479,6 +1489,15 @@ const AR_UI = {
   "In the source these are the words of another critic:": "هذا في المصدر كلام ناقد آخر:",
   "The critic in the table asked or reported. The answer is another critic's:": "الناقد المذكور في الجدول سائل أو ناقل، والجواب لناقد آخر:",
   "The engine joined several names into one critic. These are the words of one of them:": "جعل المحرّك عدة أسماء ناقدًا واحدًا، وهذا كلام أحدهم:",
+  "This is the month Dhu al-Hijja, not a verdict:": "هذا شهر ذي الحجة، وليس حكمًا:",
+  "Here the word means a pilgrimage or a year, not a verdict:": "المراد هنا حجّة من الحج أو سنة، لا حكم على الراوي:",
+  "These words introduce another man of the same name:": "هذه العبارة تعريف برجل آخر له الاسم نفسه:",
+  "Here the word belongs to what is being told. It is not a verdict on him:": "هذا اللفظ هنا من سياق الخبر، وليس حكمًا عليه:",
+  "Here the word is part of a name:": "هذا اللفظ هنا جزء من اسم:",
+  "Here the word is about an argument. It is not a verdict on him:": "الكلام هنا على دليل أو احتجاج، وليس حكمًا عليه:",
+  "The source says this of a hadith, not of him:": "المصدر يقول هذا في حديث، لا في الراوي:",
+  "Here the word has another meaning. It is not a verdict on him:": "للفظ هنا معنى آخر، وليس حكمًا عليه:",
+  "The source only asks about this word, and the answer is not a yes:": "ورد هذا اللفظ في المصدر سؤالًا، ولم يكن الجواب بنعم:",
   "Those critics are:": "وهم النقاد:", "That critic is:": "وهو الناقد:", "other critic": "ناقد آخر",
   "In a sample of 60 words the critic in the table was wrong every time, and the name given here was right in 57.": "وفي عينة من ٦٠ لفظًا كان الناقد المذكور في الجدول خطأً في كل مرة، وكان الاسم المذكور هنا صوابًا في ٥٧.",
   "The passage of the source stands below them.": "وتحتها عبارة المصدر.",

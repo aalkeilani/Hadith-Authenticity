@@ -197,7 +197,8 @@ can be moved without harm. The 41 are among the 751, and so are 58 more words th
 
     python tools/audits/no_verdict_words.py --write --other-table <v49kt.jsonl from main>
 
-Under a minute. Every case is in `no_verdict_words_rows.jsonl`, the counts in `no_verdict_words.json`.
+Under a minute. Every case is in `no_verdict_words_rows.jsonl`, the counts in `no_verdict_words.json`. In the rows `changes` says whether the fit would read another value without the false words of that verdict (316 of the 358).
+The Explorer strikes these words out on the narrator page (A29).
 
 ### What this section does not say
 

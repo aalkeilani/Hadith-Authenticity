@@ -352,6 +352,16 @@ const MISREAD = {
   critic: "In the source these are the words of another critic:",
   asker: "The critic in the table asked or reported. The answer is another critic's:",
   joined: "The engine joined several names into one critic. These are the words of one of them:",
+  // A29 (B34): the word is no verdict on him at all
+  month: "This is the month Dhu al-Hijja, not a verdict:",
+  pilgrimage: "Here the word means a pilgrimage or a year, not a verdict:",
+  namesake: "These words introduce another man of the same name:",
+  story: "Here the word belongs to what is being told. It is not a verdict on him:",
+  name: "Here the word is part of a name:",
+  argument: "Here the word is about an argument. It is not a verdict on him:",
+  hadith: "The source says this of a hadith, not of him:",
+  sense: "Here the word has another meaning. It is not a verdict on him:",
+  open: "The source only asks about this word, and the answer is not a yes:",
 };
 // A24: the books beside the Tahdhib (B25)
 const MISREAD_BOOK = {
@@ -1149,6 +1159,15 @@ const AR_UI = {
   "In the source these are the words of another critic:": "هذا في المصدر كلام ناقد آخر:",
   "The critic in the table asked or reported. The answer is another critic's:": "الناقد المذكور في الجدول سائل أو ناقل، والجواب لناقد آخر:",
   "The engine joined several names into one critic. These are the words of one of them:": "جعل المحرّك عدة أسماء ناقدًا واحدًا، وهذا كلام أحدهم:",
+  "This is the month Dhu al-Hijja, not a verdict:": "هذا شهر ذي الحجة، وليس حكمًا:",
+  "Here the word means a pilgrimage or a year, not a verdict:": "المراد هنا حجّة من الحج أو سنة، لا حكم على الراوي:",
+  "These words introduce another man of the same name:": "هذه العبارة تعريف برجل آخر له الاسم نفسه:",
+  "Here the word belongs to what is being told. It is not a verdict on him:": "هذا اللفظ هنا من سياق الخبر، وليس حكمًا عليه:",
+  "Here the word is part of a name:": "هذا اللفظ هنا جزء من اسم:",
+  "Here the word is about an argument. It is not a verdict on him:": "الكلام هنا على دليل أو احتجاج، وليس حكمًا عليه:",
+  "The source says this of a hadith, not of him:": "المصدر يقول هذا في حديث، لا في الراوي:",
+  "Here the word has another meaning. It is not a verdict on him:": "للفظ هنا معنى آخر، وليس حكمًا عليه:",
+  "The source only asks about this word, and the answer is not a yes:": "ورد هذا اللفظ في المصدر سؤالًا، ولم يكن الجواب بنعم:",
   "Those critics are:": "وهم النقاد:", "That critic is:": "وهو الناقد:", "other critic": "ناقد آخر",
   "In a sample of 60 words the critic in the table was wrong every time, and the name given here was right in 57.": "وفي عينة من ٦٠ لفظًا كان الناقد المذكور في الجدول خطأً في كل مرة، وكان الاسم المذكور هنا صوابًا في ٥٧.",
   "The passage of the source stands below them.": "وتحتها عبارة المصدر.",
