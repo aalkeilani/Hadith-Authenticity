@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B38 names that fit only through the grandfather (2027-01-01), `automation/demos/2027-01-01-1741-B38.md`. Each automated run adds a note under
+**Latest demo:** B39 which ʿAlī, which Yazīd (2027-01-01), `automation/demos/2027-01-01-2038-B39.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -150,6 +150,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B39 (2027-01-01):** 480 more links are marked. Where Bukhari's chain opens with «علي», the engine took his teacher ʿAlī b. al-Madīnī for the Companion ʿAlī b. Abī Ṭālib; «يزيد», «حجاج», «عطاء» and «عاصم» had the same fault. Try `#/hadith/bukhari/@139` and `#/hadith/ahmad/@8659`. Scores are unchanged; 44,705 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **B38 (2027-01-01):** 2,612 more links are marked. The engine took «Aḥmad b. Manīʿ» for a man whose grandfather was Manīʿ, and Ibn Māja's commonest teacher, ʿAlī b. Muḥammad al-Ṭanāfisī, for ʿAlī b. Ḥarb b. Muḥammad. Try `#/hadith/ibnmajah/@60` and `#/hadith/bukhari/@145`. Scores are unchanged; 44,566 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **B37 (2027-01-01):** 762 more links are marked where the chain means somebody else than the narrator it is linked to. Bukhari's teacher Muḥammad b. Salām was linked to a younger man of that name, and al-Nasāʾī's teacher Muḥammad b. Ādam to another man's grandson. Try `#/hadith/bukhari/@18` and `#/hadith/ahmad/@14525`. Scores are unchanged; 43,987 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **B36 (2027-01-01):** on the narrator page the note «the words of another critic» now names the right man in 32 places where it was wrong, is gone in 25 where it was mistaken, and stands on 43 more words. Try `#/narrator/3979`, ʿAlī b. Ghurāb: "truthful" is Ibn Maʿīn's word, not al-Dārimī's. In a new sample of 60 every name was right. Scores are unchanged. The hosted copy does not have this yet.

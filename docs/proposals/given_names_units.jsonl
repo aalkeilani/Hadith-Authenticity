@@ -12,6 +12,7 @@
 {"book": "abudawud", "pos": 69, "wrong": [[0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "abudawud", "pos": 74, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]], [0, 5, "الاسود", 504, ["namesake"]]]}
 {"book": "abudawud", "pos": 77, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
+{"book": "abudawud", "pos": 79, "wrong": [[0, 3, "عاصم", 9064, ["namesake"]]]}
 {"book": "abudawud", "pos": 93, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 94, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "abudawud", "pos": 95, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
@@ -32,6 +33,7 @@
 {"book": "abudawud", "pos": 265, "wrong": [[0, 1, "حماد", 1376, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "abudawud", "pos": 289, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "abudawud", "pos": 293, "wrong": [[0, 5, "عائشه", 8417, ["namesake"]]]}
+{"book": "abudawud", "pos": 303, "wrong": [[0, 3, "عاصم", 9064, ["namesake"]]]}
 {"book": "abudawud", "pos": 312, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "abudawud", "pos": 323, "wrong": [[0, 1, "خالد (ح) و", 8711, ["namesake"]]]}
 {"book": "abudawud", "pos": 324, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
@@ -51,6 +53,7 @@
 {"book": "abudawud", "pos": 424, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 426, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "abudawud", "pos": 430, "wrong": [[0, 1, "خالد", 8711, ["namesake"]], [0, 3, "الحسن", 8664, ["namesake"]]]}
+{"book": "abudawud", "pos": 432, "wrong": [[0, 7, "حجاج", 10035, ["namesake"]]]}
 {"book": "abudawud", "pos": 436, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "abudawud", "pos": 441, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 458, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
@@ -121,6 +124,7 @@
 {"book": "abudawud", "pos": 1120, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "abudawud", "pos": 1121, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "abudawud", "pos": 1123, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "abudawud", "pos": 1154, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "abudawud", "pos": 1156, "wrong": [[0, 2, "هشام", 6022, ["namesake"]]]}
 {"book": "abudawud", "pos": 1160, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "abudawud", "pos": 1163, "wrong": [[0, 3, "ايوب", 9823, ["namesake"]]]}
@@ -133,6 +137,7 @@
 {"book": "abudawud", "pos": 1221, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "abudawud", "pos": 1222, "wrong": [[0, 0, "ابو عوانه", 9608, ["namesake"]]]}
 {"book": "abudawud", "pos": 1225, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]]]}
+{"book": "abudawud", "pos": 1229, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "abudawud", "pos": 1233, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "abudawud", "pos": 1244, "wrong": [[0, 4, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "abudawud", "pos": 1249, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -164,6 +169,8 @@
 {"book": "abudawud", "pos": 1496, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "abudawud", "pos": 1506, "wrong": [[0, 1, "حماد", 1376, ["namesake"]], [1, 1, "حماد", 1376, ["namesake"]], [2, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 1516, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "abudawud", "pos": 1544, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
+{"book": "abudawud", "pos": 1551, "wrong": [[0, 4, "علي ﵁", 3954, ["name"]]]}
 {"book": "abudawud", "pos": 1553, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 1555, "wrong": [[0, 2, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "abudawud", "pos": 1556, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
@@ -172,6 +179,7 @@
 {"book": "abudawud", "pos": 1590, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "abudawud", "pos": 1592, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "abudawud", "pos": 1613, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "abudawud", "pos": 1619, "wrong": [[0, 3, "عاصم", 9064, ["namesake"]]]}
 {"book": "abudawud", "pos": 1626, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "abudawud", "pos": 1634, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 1649, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
@@ -195,7 +203,7 @@
 {"book": "abudawud", "pos": 1808, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 1809, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "abudawud", "pos": 1810, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
-{"book": "abudawud", "pos": 1815, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
+{"book": "abudawud", "pos": 1815, "wrong": [[0, 1, "حماد", 1376, ["namesake"]], [0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "abudawud", "pos": 1820, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 1822, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 1831, "wrong": [[0, 4, "يحيي (ح) و", 9637, ["namesake"]], [1, 4, "يحيي (ح) و", 9637, ["namesake"]], [2, 4, "يحيي (ح) و", 9637, ["namesake"]]]}
@@ -268,6 +276,7 @@
 {"book": "abudawud", "pos": 2252, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "abudawud", "pos": 2266, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "abudawud", "pos": 2267, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "abudawud", "pos": 2268, "wrong": [[0, 1, "حجاج", 10035, ["namesake"]]]}
 {"book": "abudawud", "pos": 2277, "wrong": [[0, 1, "حماد", 1375, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "abudawud", "pos": 2285, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 2290, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
@@ -342,6 +351,7 @@
 {"book": "abudawud", "pos": 2992, "wrong": [[0, 0, "ابو عوانه", 9608, ["namesake"]]]}
 {"book": "abudawud", "pos": 3034, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "abudawud", "pos": 3036, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
+{"book": "abudawud", "pos": 3038, "wrong": [[0, 4, "علي من غير وجه صحيح", 3954, ["name"]]]}
 {"book": "abudawud", "pos": 3043, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "abudawud", "pos": 3052, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "abudawud", "pos": 3056, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
@@ -382,6 +392,7 @@
 {"book": "abudawud", "pos": 3373, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 3376, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 3379, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
+{"book": "abudawud", "pos": 3385, "wrong": [[0, 1, "علي", 3960, ["namesake"]]]}
 {"book": "abudawud", "pos": 3387, "wrong": [[0, 1, "حماد", 1376, ["namesake"]], [0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "abudawud", "pos": 3427, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "abudawud", "pos": 3428, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
@@ -486,6 +497,7 @@
 {"book": "abudawud", "pos": 4437, "wrong": [[0, 5, "عكرمه", 9152, ["namesake"]]]}
 {"book": "abudawud", "pos": 4438, "wrong": [[0, 4, "عكرمه", 9152, ["namesake"]]]}
 {"book": "abudawud", "pos": 4458, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
+{"book": "abudawud", "pos": 4461, "wrong": [[0, 2, "حجاج وعبد الملك", 9825, ["name"]]]}
 {"book": "abudawud", "pos": 4464, "wrong": [[0, 1, "حماد", 1375, ["namesake"]]]}
 {"book": "abudawud", "pos": 4471, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "abudawud", "pos": 4477, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
@@ -537,6 +549,7 @@
 {"book": "abudawud", "pos": 4841, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 4845, "wrong": [[0, 2, "حماد", 1376, ["namesake"]]]}
 {"book": "abudawud", "pos": 4860, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
+{"book": "abudawud", "pos": 4864, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "abudawud", "pos": 4881, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "abudawud", "pos": 4886, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]], [0, 2, "عكرمه", 9152, ["namesake"]]]}
 {"book": "abudawud", "pos": 4887, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
@@ -578,6 +591,7 @@
 {"book": "ahmad", "pos": 101, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 103, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 126, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
+{"book": "ahmad", "pos": 136, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 143, "wrong": [[0, 0, "اسرائيل", 407, ["namesake"]]]}
 {"book": "ahmad", "pos": 165, "wrong": [[0, 0, "سفيان", 8883, ["namesake"]]]}
 {"book": "ahmad", "pos": 173, "wrong": [[0, 2, "ابراهيم", 8601, ["namesake"]]]}
@@ -605,7 +619,9 @@
 {"book": "ahmad", "pos": 271, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 285, "wrong": [[0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 292, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
+{"book": "ahmad", "pos": 299, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 300, "wrong": [[0, 1, "يحيي", 6241, ["namesake"]]]}
+{"book": "ahmad", "pos": 301, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 316, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 317, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 318, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
@@ -614,6 +630,8 @@
 {"book": "ahmad", "pos": 345, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 346, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 348, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
+{"book": "ahmad", "pos": 368, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 369, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 387, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 399, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 408, "wrong": [[0, 3, "ابراهيم", 8601, ["namesake"]]]}
@@ -625,9 +643,11 @@
 {"book": "ahmad", "pos": 484, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 486, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 505, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
+{"book": "ahmad", "pos": 511, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 512, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 530, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 562, "wrong": [[0, 1, "اسرائيل", 407, ["namesake"]]]}
+{"book": "ahmad", "pos": 579, "wrong": [[0, 3, "علي قال: كان اخر كلام", 3954, ["name"]]]}
 {"book": "ahmad", "pos": 587, "wrong": [[0, 0, "سفيان", 8883, ["namesake"]]]}
 {"book": "ahmad", "pos": 620, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 622, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -640,6 +660,7 @@
 {"book": "ahmad", "pos": 630, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 631, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 633, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
+{"book": "ahmad", "pos": 645, "wrong": [[0, 3, "علي قال: من كل الليل قد اوتر", 3954, ["name"]]]}
 {"book": "ahmad", "pos": 646, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 651, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 652, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
@@ -657,6 +678,7 @@
 {"book": "ahmad", "pos": 731, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 733, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 735, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 739, "wrong": [[0, 4, "علي قال: اهدي كسري ل", 3954, ["name"]]]}
 {"book": "ahmad", "pos": 753, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 763, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 772, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
@@ -699,7 +721,7 @@
 {"book": "ahmad", "pos": 1051, "wrong": [[0, 0, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 1063, "wrong": [[0, 0, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 1073, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "ahmad", "pos": 1075, "wrong": [[0, 3, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 1075, "wrong": [[0, 3, "سفيان", 8880, ["namesake"]], [0, 6, "علي - قال: اراه رفعه -", 3954, ["namesake"]]]}
 {"book": "ahmad", "pos": 1078, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 1083, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 1084, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -712,7 +734,7 @@
 {"book": "ahmad", "pos": 1162, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 1205, "wrong": [[0, 1, "هشام", 6013, ["namesake"]]]}
 {"book": "ahmad", "pos": 1206, "wrong": [[0, 1, "زكريا", 1855, ["namesake"]]]}
-{"book": "ahmad", "pos": 1208, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 1208, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 1210, "wrong": [[0, 3, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 1230, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 1235, "wrong": [[0, 1, "اسرائيل", 407, ["namesake"]]]}
@@ -736,6 +758,10 @@
 {"book": "ahmad", "pos": 1482, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 1485, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 1491, "wrong": [[0, 3, "عكرمه", 9152, ["namesake"]]]}
+{"book": "ahmad", "pos": 1494, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 1495, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 1496, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 1497, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 1499, "wrong": [[0, 0, "يعلي", 6474, ["namesake"]]]}
 {"book": "ahmad", "pos": 1501, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 1519, "wrong": [[0, 2, "زكريا", 1855, ["namesake"]]]}
@@ -761,15 +787,20 @@
 {"book": "ahmad", "pos": 1719, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 1736, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 1741, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 1750, "wrong": [[0, 0, "يزيد - هو ابن هارون -", 6423, ["name"]]]}
 {"book": "ahmad", "pos": 1752, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 1760, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 1765, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 1766, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 1778, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 1781, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
+{"book": "ahmad", "pos": 1786, "wrong": [[0, 2, "عطاء", 9811, ["namesake"]]]}
+{"book": "ahmad", "pos": 1787, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
+{"book": "ahmad", "pos": 1791, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]], [0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "ahmad", "pos": 1811, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 1842, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]], [0, 2, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ahmad", "pos": 1848, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]], [0, 2, "عكرمه", 9152, ["namesake"]]]}
+{"book": "ahmad", "pos": 1850, "wrong": [[0, 1, "يزيد", 9664, ["namesake"]]]}
 {"book": "ahmad", "pos": 1874, "wrong": [[0, 0, "سفيان", 8883, ["namesake"]]]}
 {"book": "ahmad", "pos": 1877, "wrong": [[0, 0, "سفيان", 8883, ["namesake"]], [0, 1, "ايوب", 9823, ["namesake"]], [0, 2, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ahmad", "pos": 1878, "wrong": [[0, 0, "سفيان", 8883, ["namesake"]], [0, 1, "ايوب", 9823, ["namesake"]]]}
@@ -830,15 +861,17 @@
 {"book": "ahmad", "pos": 2067, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 2072, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 2087, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "ahmad", "pos": 2098, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 2098, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 2099, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 2100, "wrong": [[0, 0, "يزيد - يعني ابن هارون -", 6423, ["name"]]]}
 {"book": "ahmad", "pos": 2109, "wrong": [[0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ahmad", "pos": 2114, "wrong": [[0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ahmad", "pos": 2124, "wrong": [[0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ahmad", "pos": 2136, "wrong": [[0, 3, "عكرمه", 9152, ["namesake"]]]}
-{"book": "ahmad", "pos": 2144, "wrong": [[0, 2, "ابراهيم", 276, ["namesake"]]]}
+{"book": "ahmad", "pos": 2144, "wrong": [[0, 2, "ابراهيم", 276, ["namesake"]], [0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "ahmad", "pos": 2148, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 2151, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
-{"book": "ahmad", "pos": 2158, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
+{"book": "ahmad", "pos": 2158, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]], [0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "ahmad", "pos": 2160, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]], [0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 2161, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]], [0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 2170, "wrong": [[0, 1, "ايوب - قال عفان :", 9823, ["namesake"]], [0, 2, "ايوب - وقيس", 9823, ["namesake"]]]}
@@ -919,7 +952,7 @@
 {"book": "ahmad", "pos": 2511, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 2514, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ahmad", "pos": 2515, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
-{"book": "ahmad", "pos": 2522, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 2522, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [0, 5, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 2532, "wrong": [[0, 0, "محمد", 4807, ["namesake"]]]}
 {"book": "ahmad", "pos": 2540, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 2541, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
@@ -955,7 +988,8 @@
 {"book": "ahmad", "pos": 2824, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 2834, "wrong": [[0, 1, "شريك", 8983, ["namesake"]]]}
 {"book": "ahmad", "pos": 2835, "wrong": [[0, 1, "شريك", 8983, ["namesake"]]]}
-{"book": "ahmad", "pos": 2854, "wrong": [[0, 1, "شريك", 8983, ["namesake"]]]}
+{"book": "ahmad", "pos": 2846, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 2854, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]], [0, 1, "شريك", 8983, ["namesake"]]]}
 {"book": "ahmad", "pos": 2857, "wrong": [[0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ahmad", "pos": 2858, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 2868, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]], [0, 4, "عكرمه", 9152, ["namesake"]]]}
@@ -986,6 +1020,7 @@
 {"book": "ahmad", "pos": 3036, "wrong": [[0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ahmad", "pos": 3040, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 3050, "wrong": [[1, 3, "عكرمه", 9152, ["namesake"]]]}
+{"book": "ahmad", "pos": 3064, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 3083, "wrong": [[0, 2, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ahmad", "pos": 3084, "wrong": [[0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ahmad", "pos": 3091, "wrong": [[0, 3, "عكرمه", 9152, ["namesake"]]]}
@@ -1023,9 +1058,12 @@
 {"book": "ahmad", "pos": 3211, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 3219, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 3225, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
+{"book": "ahmad", "pos": 3226, "wrong": [[0, 0, "يزيد - يعني ابن هارون -", 6423, ["name"]]]}
 {"book": "ahmad", "pos": 3227, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
+{"book": "ahmad", "pos": 3230, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 3232, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 3242, "wrong": [[0, 1, "سفيان", 2156, ["namesake"]]]}
-{"book": "ahmad", "pos": 3251, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 3251, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 3261, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 3270, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 3274, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -1065,6 +1103,7 @@
 {"book": "ahmad", "pos": 3512, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 3515, "wrong": [[0, 0, "سفيان", 8883, ["namesake"]]]}
 {"book": "ahmad", "pos": 3516, "wrong": [[0, 0, "سفيان", 8883, ["namesake"]]]}
+{"book": "ahmad", "pos": 3521, "wrong": [[0, 1, "يزيد", 9664, ["namesake"]]]}
 {"book": "ahmad", "pos": 3525, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 3527, "wrong": [[0, 2, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "ahmad", "pos": 3531, "wrong": [[0, 2, "ابراهيم", 8601, ["namesake"]]]}
@@ -1131,9 +1170,10 @@
 {"book": "ahmad", "pos": 3858, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 3859, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 3877, "wrong": [[0, 2, "حماد", 8694, ["namesake"]], [0, 3, "ابراهيم", 8601, ["namesake"]]]}
+{"book": "ahmad", "pos": 3901, "wrong": [[0, 2, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 3905, "wrong": [[0, 5, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 3906, "wrong": [[0, 0, "يحيي", 9620, ["namesake"]]]}
-{"book": "ahmad", "pos": 3910, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 3910, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [0, 5, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 3912, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 3913, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 3921, "wrong": [[0, 1, "اسماعيل", 446, ["namesake"]]]}
@@ -1322,15 +1362,19 @@
 {"book": "ahmad", "pos": 4722, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 4726, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 4733, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
+{"book": "ahmad", "pos": 4738, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 4745, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 4751, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 4752, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 4758, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 4769, "wrong": [[0, 0, "محمد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 4789, "wrong": [[0, 1, "اسماعيل", 446, ["namesake"]]]}
+{"book": "ahmad", "pos": 4791, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 4793, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 4795, "wrong": [[0, 1, "اسماعيل", 446, ["namesake"]]]}
+{"book": "ahmad", "pos": 4797, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 4804, "wrong": [[2, 1, "محمد", 9338, ["namesake"]]]}
-{"book": "ahmad", "pos": 4806, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 4806, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 4818, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 4832, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 4833, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -1340,7 +1384,8 @@
 {"book": "ahmad", "pos": 4908, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 4912, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 4917, "wrong": [[0, 1, "يحيي", 6241, ["namesake"]]]}
-{"book": "ahmad", "pos": 4918, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 4918, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 4922, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 4934, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 5004, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 5009, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -1479,6 +1524,7 @@
 {"book": "ahmad", "pos": 5502, "wrong": [[0, 1, "شريك", 8983, ["namesake"]]]}
 {"book": "ahmad", "pos": 5522, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 5538, "wrong": [[0, 0, "شريك", 8983, ["namesake"]]]}
+{"book": "ahmad", "pos": 5540, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 5546, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 5558, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 5559, "wrong": [[0, 1, "شريك", 8983, ["namesake"]]]}
@@ -1581,6 +1627,14 @@
 {"book": "ahmad", "pos": 6078, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 6115, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 6121, "wrong": [[0, 3, "مجاهد", 5337, ["namesake"]]]}
+{"book": "ahmad", "pos": 6122, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 6123, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 6126, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 6127, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 6128, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 6129, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 6131, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 6132, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 6141, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 6146, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 6159, "wrong": [[0, 1, "نافع", 5837, ["namesake"]]]}
@@ -1620,6 +1674,7 @@
 {"book": "ahmad", "pos": 6402, "wrong": [[0, 0, "يعلي", 6474, ["namesake"]]]}
 {"book": "ahmad", "pos": 6406, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 6408, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 6416, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 6418, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 6435, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 6485, "wrong": [[0, 0, "يحيي", 6203, ["namesake"]]]}
@@ -1706,13 +1761,16 @@
 {"book": "ahmad", "pos": 7316, "wrong": [[0, 1, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 7318, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 7319, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
-{"book": "ahmad", "pos": 7321, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 7321, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 7324, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 7331, "wrong": [[0, 1, "اسماعيل", 446, ["namesake"]]]}
+{"book": "ahmad", "pos": 7332, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 7333, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 7334, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 7340, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
-{"book": "ahmad", "pos": 7359, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
-{"book": "ahmad", "pos": 7360, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
-{"book": "ahmad", "pos": 7361, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 7359, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 7360, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 7361, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 7382, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 7398, "wrong": [[0, 0, "محمد", 9421, ["namesake"]]]}
 {"book": "ahmad", "pos": 7404, "wrong": [[0, 0, "يعلي", 6474, ["namesake"]]]}
@@ -1738,6 +1796,8 @@
 {"book": "ahmad", "pos": 7744, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 7745, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 7751, "wrong": [[0, 1, "سفيان", 2156, ["namesake"]]]}
+{"book": "ahmad", "pos": 7765, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 7794, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 7810, "wrong": [[0, 0, "محمد", 4807, ["namesake"]]]}
 {"book": "ahmad", "pos": 7862, "wrong": [[0, 2, "محمد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 7869, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -1753,8 +1813,10 @@
 {"book": "ahmad", "pos": 7949, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 8092, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 8093, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
+{"book": "ahmad", "pos": 8126, "wrong": [[0, 1, "علي - يعني ابن المبارك -", 3983, ["name"]]]}
 {"book": "ahmad", "pos": 8153, "wrong": [[0, 2, "هشام", 6013, ["namesake"]]]}
 {"book": "ahmad", "pos": 8171, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
+{"book": "ahmad", "pos": 8177, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 8179, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 8180, "wrong": [[0, 1, "محمد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 8210, "wrong": [[0, 2, "هشام", 6013, ["namesake"]]]}
@@ -1784,6 +1846,7 @@
 {"book": "ahmad", "pos": 8632, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "ahmad", "pos": 8633, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "ahmad", "pos": 8652, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 8659, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
 {"book": "ahmad", "pos": 8677, "wrong": [[0, 1, "اسماعيل", 439, ["namesake"]]]}
 {"book": "ahmad", "pos": 8687, "wrong": [[0, 1, "اسماعيل", 439, ["namesake"]]]}
 {"book": "ahmad", "pos": 8689, "wrong": [[0, 1, "اسماعيل", 439, ["namesake"]]]}
@@ -1804,10 +1867,14 @@
 {"book": "ahmad", "pos": 8729, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 8732, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 8799, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 8829, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
+{"book": "ahmad", "pos": 8830, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
+{"book": "ahmad", "pos": 8831, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "ahmad", "pos": 8836, "wrong": [[0, 2, "محمد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 8837, "wrong": [[0, 2, "محمد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 8895, "wrong": [[0, 1, "اسرائيل", 407, ["namesake"]], [0, 3, "مجاهد", 5337, ["namesake"]]]}
 {"book": "ahmad", "pos": 8898, "wrong": [[0, 6, "ابراهيم", 8601, ["namesake"]]]}
+{"book": "ahmad", "pos": 8919, "wrong": [[0, 7, "يزيد", 9664, ["namesake"]]]}
 {"book": "ahmad", "pos": 8926, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 8927, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 8938, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -1965,7 +2032,31 @@
 {"book": "ahmad", "pos": 9578, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 9579, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 9588, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 9604, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 9607, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 9609, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 9611, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 9612, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 9618, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 9629, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 9631, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9632, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9633, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9634, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9637, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9638, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9639, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9640, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9646, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9648, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9649, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9650, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9651, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9652, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9653, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9655, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9671, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 9672, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 9739, "wrong": [[0, 5, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 9741, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 9744, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2000,6 +2091,7 @@
 {"book": "ahmad", "pos": 9830, "wrong": [[0, 2, "محمد", 4891, ["namesake"]]]}
 {"book": "ahmad", "pos": 9834, "wrong": [[0, 2, "محمد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 9835, "wrong": [[0, 2, "محمد", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 9848, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 9862, "wrong": [[0, 2, "محمد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 9870, "wrong": [[0, 2, "محمد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 9871, "wrong": [[0, 2, "محمد", null, ["namesake"]]]}
@@ -2076,36 +2168,55 @@
 {"book": "ahmad", "pos": 10171, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 10172, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 10199, "wrong": [[0, 1, "شريك", 8983, ["namesake"]]]}
+{"book": "ahmad", "pos": 10200, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 10202, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 10203, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 10204, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 10247, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 10253, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 10254, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 10255, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 10262, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10263, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10263, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10264, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 10265, "wrong": [[0, 0, "محمد", 9421, ["namesake"]]]}
 {"book": "ahmad", "pos": 10267, "wrong": [[0, 0, "محمد", 9421, ["namesake"]]]}
+{"book": "ahmad", "pos": 10281, "wrong": [[0, 0, "علي", 9164, ["namesake"]]]}
+{"book": "ahmad", "pos": 10300, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 10302, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 10311, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 10314, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 10316, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 10323, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 10324, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 10328, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 10336, "wrong": [[0, 1, "محمد", 9421, ["namesake"]]]}
 {"book": "ahmad", "pos": 10339, "wrong": [[0, 1, "محمد", 9421, ["namesake"]]]}
 {"book": "ahmad", "pos": 10345, "wrong": [[0, 1, "اسماعيل", 446, ["namesake"]]]}
 {"book": "ahmad", "pos": 10346, "wrong": [[0, 3, "عكرمه", 9152, ["namesake"]]]}
-{"book": "ahmad", "pos": 10377, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10378, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10352, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 10356, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 10373, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 10377, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10378, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 10379, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 10380, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10381, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10382, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10383, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10384, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10385, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10386, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10387, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10388, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10389, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10381, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10382, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10383, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10384, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10385, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10386, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10387, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10388, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10389, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 10390, "wrong": [[0, 1, "هشام", 6013, ["namesake"]]]}
-{"book": "ahmad", "pos": 10392, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10391, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 10392, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 10402, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 10408, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 10410, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10410, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 10411, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 10425, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 10455, "wrong": [[0, 2, "هشام", 6013, ["namesake"]]]}
 {"book": "ahmad", "pos": 10469, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
@@ -2132,6 +2243,19 @@
 {"book": "ahmad", "pos": 10594, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 10628, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 10645, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 10654, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10655, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10656, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10657, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10658, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10659, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10660, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10661, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10662, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10663, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10664, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10665, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
+{"book": "ahmad", "pos": 10666, "wrong": [[0, 0, "علي", 9160, ["namesake"]]]}
 {"book": "ahmad", "pos": 10670, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 10677, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 10702, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
@@ -2149,6 +2273,7 @@
 {"book": "ahmad", "pos": 10745, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 10747, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 10748, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
+{"book": "ahmad", "pos": 10760, "wrong": [[0, 2, "يزيد", 6335, ["namesake"]]]}
 {"book": "ahmad", "pos": 10766, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 10767, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 10796, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
@@ -2163,9 +2288,12 @@
 {"book": "ahmad", "pos": 10874, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 10878, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 10889, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 10924, "wrong": [[0, 1, "علي", 3971, ["namesake"]]]}
 {"book": "ahmad", "pos": 10940, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 10952, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "ahmad", "pos": 10953, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 10959, "wrong": [[0, 0, "محمد", 4807, ["namesake"]]]}
+{"book": "ahmad", "pos": 10962, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 10967, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 10968, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 10970, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
@@ -2190,9 +2318,10 @@
 {"book": "ahmad", "pos": 11000, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 11045, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 11057, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 11074, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 11083, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 11084, "wrong": [[0, 1, "يحيي", 9645, ["namesake"]]]}
-{"book": "ahmad", "pos": 11085, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 11085, "wrong": [[0, 1, "علي", 3983, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 11097, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 11104, "wrong": [[0, 0, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 11132, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
@@ -2219,6 +2348,10 @@
 {"book": "ahmad", "pos": 11288, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 11297, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 11298, "wrong": [[0, 4, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 11331, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 11332, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 11333, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 11335, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 11346, "wrong": [[0, 2, "حماد", 8694, ["namesake"]], [0, 3, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "ahmad", "pos": 11348, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 11354, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2228,7 +2361,9 @@
 {"book": "ahmad", "pos": 11374, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 11388, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 11389, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
-{"book": "ahmad", "pos": 11412, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 11408, "wrong": [[0, 1, "علي", 9162, ["namesake"]]]}
+{"book": "ahmad", "pos": 11412, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 11418, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 11424, "wrong": [[0, 1, "هشام", 6013, ["namesake"]]]}
 {"book": "ahmad", "pos": 11427, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 11428, "wrong": [[0, 2, "حماد", 8694, ["namesake"]], [0, 3, "ابراهيم", 8601, ["namesake"]]]}
@@ -2253,7 +2388,7 @@
 {"book": "ahmad", "pos": 11526, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 11527, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 11532, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "ahmad", "pos": 11541, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 11541, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 11567, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 11568, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 11569, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
@@ -2316,6 +2451,8 @@
 {"book": "ahmad", "pos": 11950, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 11959, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 11960, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 11973, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12001, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 12006, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 12009, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]], [0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 12032, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2348,6 +2485,11 @@
 {"book": "ahmad", "pos": 12384, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 12385, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 12458, "wrong": [[0, 0, "يعلي", 6474, ["namesake"]]]}
+{"book": "ahmad", "pos": 12464, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 12465, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 12466, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 12474, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 12522, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 12555, "wrong": [[0, 0, "محمد", 4807, ["namesake"]]]}
 {"book": "ahmad", "pos": 12564, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 12565, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2391,9 +2533,26 @@
 {"book": "ahmad", "pos": 12692, "wrong": [[0, 1, "يحيي", 6205, ["namesake"]]]}
 {"book": "ahmad", "pos": 12714, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 12744, "wrong": [[0, 0, "ابو عوانه", 9608, ["namesake"]]]}
+{"book": "ahmad", "pos": 12764, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 12767, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 12776, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
+{"book": "ahmad", "pos": 12809, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12810, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12815, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12818, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12819, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12820, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12821, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12822, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12824, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12825, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12826, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12827, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 12830, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 12831, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
+{"book": "ahmad", "pos": 12837, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 12845, "wrong": [[0, 1, "حماد", 8694, ["namesake"]]]}
+{"book": "ahmad", "pos": 12874, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 12909, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 12947, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 12976, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
@@ -2423,6 +2582,9 @@
 {"book": "ahmad", "pos": 13112, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 13145, "wrong": [[0, 4, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 13157, "wrong": [[0, 1, "حماد - يعني ابن زيد -", 1376, ["namesake"]]]}
+{"book": "ahmad", "pos": 13173, "wrong": [[0, 0, "علي", 9164, ["namesake"]]]}
+{"book": "ahmad", "pos": 13174, "wrong": [[0, 0, "علي", 9164, ["namesake"]]]}
+{"book": "ahmad", "pos": 13176, "wrong": [[0, 0, "علي", 9164, ["namesake"]]]}
 {"book": "ahmad", "pos": 13193, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 13201, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 13219, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
@@ -2441,8 +2603,11 @@
 {"book": "ahmad", "pos": 13236, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 13237, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 13240, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 13330, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 13411, "wrong": [[0, 1, "اسرائيل", 407, ["namesake"]]]}
 {"book": "ahmad", "pos": 13458, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
+{"book": "ahmad", "pos": 13480, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
+{"book": "ahmad", "pos": 13481, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "ahmad", "pos": 13491, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 13495, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 13502, "wrong": [[0, 1, "اسماعيل", 439, ["namesake"]]]}
@@ -2455,6 +2620,8 @@
 {"book": "ahmad", "pos": 13632, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 13646, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 13652, "wrong": [[0, 0, "محمد", 4807, ["namesake"]]]}
+{"book": "ahmad", "pos": 13672, "wrong": [[0, 1, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 13684, "wrong": [[0, 2, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 13692, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 13760, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 13860, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2462,6 +2629,7 @@
 {"book": "ahmad", "pos": 13865, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 13866, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 13872, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 13915, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 13936, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 13941, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 13954, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2493,14 +2661,17 @@
 {"book": "ahmad", "pos": 14172, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 14173, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 14174, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
+{"book": "ahmad", "pos": 14217, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 14222, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 14228, "wrong": [[0, 1, "يعقوب", 6451, ["namesake"]]]}
+{"book": "ahmad", "pos": 14232, "wrong": [[0, 2, "عطاء", 9811, ["namesake"]]]}
 {"book": "ahmad", "pos": 14238, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 14266, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 14267, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 14299, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 14363, "wrong": [[0, 0, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 14364, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 14382, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 14443, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 14520, "wrong": [[0, 0, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 14537, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]], [0, 3, "الحسن", 8664, ["namesake"]]]}
@@ -2519,6 +2690,7 @@
 {"book": "ahmad", "pos": 14603, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 14604, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 14605, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
+{"book": "ahmad", "pos": 14615, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "ahmad", "pos": 14652, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [1, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 14667, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 14668, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2592,12 +2764,15 @@
 {"book": "ahmad", "pos": 15299, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 15345, "wrong": [[0, 0, "يحيي", 6289, ["namesake"]]]}
 {"book": "ahmad", "pos": 15364, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 15371, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 15373, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 15375, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 15381, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 15382, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]], [0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 15390, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 15392, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
+{"book": "ahmad", "pos": 15402, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 15404, "wrong": [[0, 2, "عاصم", 2646, ["namesake"]]]}
 {"book": "ahmad", "pos": 15406, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 15409, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 15413, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2609,6 +2784,7 @@
 {"book": "ahmad", "pos": 15442, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 15473, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 15475, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 15478, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 15504, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 15513, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 15521, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2618,6 +2794,7 @@
 {"book": "ahmad", "pos": 15547, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 15568, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 15569, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 15575, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 15599, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 15600, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 15604, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
@@ -2637,13 +2814,16 @@
 {"book": "ahmad", "pos": 15814, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 15824, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 15843, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]], [0, 2, "يعلي", 6475, ["namesake"]]]}
+{"book": "ahmad", "pos": 15894, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 15897, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 15911, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 15917, "wrong": [[0, 1, "هشام", 6013, ["namesake"]]]}
+{"book": "ahmad", "pos": 15925, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "ahmad", "pos": 15936, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 15939, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 15944, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 15950, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
+{"book": "ahmad", "pos": 15983, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "ahmad", "pos": 15985, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]], [0, 6, "مطرفا", 5521, ["namesake"]]]}
 {"book": "ahmad", "pos": 15986, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 15997, "wrong": [[0, 2, "مطرفا", 5521, ["namesake"]]]}
@@ -2667,6 +2847,7 @@
 {"book": "ahmad", "pos": 16139, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 16151, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 16152, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
+{"book": "ahmad", "pos": 16200, "wrong": [[0, 1, "يزيد", 6394, ["namesake"]]]}
 {"book": "ahmad", "pos": 16204, "wrong": [[0, 3, "ابيه قال: جاء عين للمشركين الي", 8899, ["name"]]]}
 {"book": "ahmad", "pos": 16209, "wrong": [[0, 3, "ابيه قال: غزونا مع", 8899, ["name"]]]}
 {"book": "ahmad", "pos": 16212, "wrong": [[0, 3, "ابيه قال: قدمنا المدينه زمن الحديبيه مع", 8899, ["name"]]]}
@@ -2675,7 +2856,9 @@
 {"book": "ahmad", "pos": 16251, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 16254, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 16264, "wrong": [[0, 0, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 16270, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 16286, "wrong": [[0, 1, "شريك", 8983, ["namesake"]]]}
+{"book": "ahmad", "pos": 16298, "wrong": [[0, 1, "علي", 3983, ["namesake"]]]}
 {"book": "ahmad", "pos": 16299, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 16308, "wrong": [[0, 2, "الحسن", 8664, ["namesake"]]]}
 {"book": "ahmad", "pos": 16312, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2727,7 +2910,7 @@
 {"book": "ahmad", "pos": 16816, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 16826, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 16828, "wrong": [[0, 1, "يحيي", 9645, ["namesake"]]]}
-{"book": "ahmad", "pos": 16829, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 16829, "wrong": [[0, 1, "علي - يعني ابن مبارك -", 3983, ["name"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 16831, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 16832, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 16835, "wrong": [[0, 5, "ابيه قال: جاء رجل الي", null, ["name"]]]}
@@ -2759,6 +2942,7 @@
 {"book": "ahmad", "pos": 17048, "wrong": [[0, 3, "ابيه قال: شهدت مع", 6334, ["name"]]]}
 {"book": "ahmad", "pos": 17058, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 17080, "wrong": [[0, 1, "شريك", 8983, ["namesake"]]]}
+{"book": "ahmad", "pos": 17091, "wrong": [[0, 2, "يزيد", 9664, ["namesake"]]]}
 {"book": "ahmad", "pos": 17094, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 17105, "wrong": [[0, 3, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 17118, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
@@ -2778,6 +2962,7 @@
 {"book": "ahmad", "pos": 17293, "wrong": [[0, 1, "اسماعيل", 446, ["namesake"]]]}
 {"book": "ahmad", "pos": 17295, "wrong": [[0, 0, "يعلي", 6474, ["namesake"]], [0, 1, "اسماعيل", 446, ["namesake"]]]}
 {"book": "ahmad", "pos": 17299, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
+{"book": "ahmad", "pos": 17300, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 17312, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 17315, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 17332, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
@@ -2786,9 +2971,11 @@
 {"book": "ahmad", "pos": 17388, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 17402, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 17417, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [0, 6, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 17426, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "ahmad", "pos": 17430, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 17432, "wrong": [[0, 1, "هشام", 6013, ["namesake"]]]}
 {"book": "ahmad", "pos": 17435, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 17448, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "ahmad", "pos": 17451, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 17452, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 17459, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2797,6 +2984,7 @@
 {"book": "ahmad", "pos": 17512, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 17513, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 17516, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 17521, "wrong": [[0, 2, "عطاء", 9811, ["namesake"]]]}
 {"book": "ahmad", "pos": 17526, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 17529, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 17555, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
@@ -2812,7 +3000,7 @@
 {"book": "ahmad", "pos": 17661, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]], [0, 5, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 17675, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 17682, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "ahmad", "pos": 17685, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 17685, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 17690, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 17691, "wrong": [[0, 1, "اسماعيل", 446, ["namesake"]]]}
 {"book": "ahmad", "pos": 17693, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2820,6 +3008,7 @@
 {"book": "ahmad", "pos": 17699, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 17708, "wrong": [[0, 2, "اسماعيل", 446, ["namesake"]]]}
 {"book": "ahmad", "pos": 17712, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 17716, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 17731, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 17732, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 17754, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]], [0, 1, "اسماعيل", 446, ["namesake"]]]}
@@ -2829,6 +3018,7 @@
 {"book": "ahmad", "pos": 17761, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 17772, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 17774, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 17784, "wrong": [[0, 0, "علي", 9164, ["namesake"]]]}
 {"book": "ahmad", "pos": 17791, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 17794, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 17795, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
@@ -2918,6 +3108,7 @@
 {"book": "ahmad", "pos": 18447, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 18460, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 18483, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 18500, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 18501, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 18505, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 18510, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -2925,6 +3116,7 @@
 {"book": "ahmad", "pos": 18512, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 18536, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 18545, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 18570, "wrong": [[0, 2, "يزيد", 9664, ["namesake"]]]}
 {"book": "ahmad", "pos": 18591, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 18592, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 18601, "wrong": [[0, 0, "اسماعيل", 446, ["namesake"]]]}
@@ -2966,13 +3158,14 @@
 {"book": "ahmad", "pos": 18883, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 18884, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 18885, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
-{"book": "ahmad", "pos": 18893, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 18893, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 18897, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 18900, "wrong": [[0, 2, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "ahmad", "pos": 18901, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 18907, "wrong": [[0, 0, "سفيان", 8883, ["namesake"]]]}
 {"book": "ahmad", "pos": 18910, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 18911, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
+{"book": "ahmad", "pos": 18912, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "ahmad", "pos": 18913, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 18915, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 18934, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
@@ -3026,14 +3219,16 @@
 {"book": "ahmad", "pos": 19398, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 19400, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 19402, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
-{"book": "ahmad", "pos": 19407, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
-{"book": "ahmad", "pos": 19408, "wrong": [[0, 1, "هشام", 6013, ["namesake"]]]}
+{"book": "ahmad", "pos": 19407, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 19408, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]]]}
+{"book": "ahmad", "pos": 19417, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
+{"book": "ahmad", "pos": 19420, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "ahmad", "pos": 19421, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 19433, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 19446, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 19448, "wrong": [[0, 0, "ابو عوانه", 9608, ["namesake"]]]}
-{"book": "ahmad", "pos": 19459, "wrong": [[0, 1, "هشام", 6013, ["namesake"]]]}
-{"book": "ahmad", "pos": 19461, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 19459, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]]]}
+{"book": "ahmad", "pos": 19461, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 19462, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 19481, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 19492, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -3051,6 +3246,7 @@
 {"book": "ahmad", "pos": 19638, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 19645, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 19648, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
+{"book": "ahmad", "pos": 19683, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "ahmad", "pos": 19690, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 19702, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 19707, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
@@ -3061,6 +3257,7 @@
 {"book": "ahmad", "pos": 19782, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 19828, "wrong": [[0, 2, "الحسن", 8664, ["namesake"]]]}
 {"book": "ahmad", "pos": 19829, "wrong": [[0, 2, "الحسن", 8664, ["namesake"]]]}
+{"book": "ahmad", "pos": 19839, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 19865, "wrong": [[0, 0, "يحيي", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 19866, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 19870, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -3074,6 +3271,7 @@
 {"book": "ahmad", "pos": 19901, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 19932, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 19938, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
+{"book": "ahmad", "pos": 19954, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 19955, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 19958, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 19998, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
@@ -3087,7 +3285,7 @@
 {"book": "ahmad", "pos": 20086, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 20089, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 20097, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
-{"book": "ahmad", "pos": 20156, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 20156, "wrong": [[0, 1, "علي - يعني ابن مبارك -", 3983, ["name"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 20157, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 20165, "wrong": [[0, 2, "الحسن", 8664, ["namesake"]]]}
 {"book": "ahmad", "pos": 20166, "wrong": [[0, 3, "الحسن", 8664, ["namesake"]]]}
@@ -3096,7 +3294,9 @@
 {"book": "ahmad", "pos": 20183, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 20195, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 20232, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "ahmad", "pos": 20260, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 20250, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
+{"book": "ahmad", "pos": 20257, "wrong": [[0, 1, "عاصم", 9064, ["namesake"]]]}
+{"book": "ahmad", "pos": 20260, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 20263, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 20267, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 20276, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
@@ -3147,21 +3347,24 @@
 {"book": "ahmad", "pos": 20868, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 20876, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 20882, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
+{"book": "ahmad", "pos": 20897, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 20904, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 20910, "wrong": [[0, 0, "هشام", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 20915, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 20916, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 20926, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 20940, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "ahmad", "pos": 20941, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 20941, "wrong": [[0, 1, "علي - يعني ابن مبارك -", 3983, ["name"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 20952, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 20971, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 20982, "wrong": [[0, 0, "يزيد - يعني ابن هارون -", 6423, ["name"]]]}
 {"book": "ahmad", "pos": 20989, "wrong": [[0, 5, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 20991, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 20993, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 20994, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 21002, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "ahmad", "pos": 21003, "wrong": [[0, 1, "هشام", 6013, ["namesake"]]]}
-{"book": "ahmad", "pos": 21005, "wrong": [[0, 1, "هشام", 6013, ["namesake"]]]}
+{"book": "ahmad", "pos": 21003, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]]]}
+{"book": "ahmad", "pos": 21005, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]]]}
 {"book": "ahmad", "pos": 21020, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 21039, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]], [0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 21043, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -3173,6 +3376,7 @@
 {"book": "ahmad", "pos": 21074, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 21081, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 21092, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
+{"book": "ahmad", "pos": 21095, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 21109, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "ahmad", "pos": 21112, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 21121, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
@@ -3190,6 +3394,7 @@
 {"book": "ahmad", "pos": 21212, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 21213, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 21214, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
+{"book": "ahmad", "pos": 21220, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 21229, "wrong": [[0, 0, "سفيان", 8883, ["namesake"]]]}
 {"book": "ahmad", "pos": 21232, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 21234, "wrong": [[0, 1, "هشام", 6013, ["namesake"]]]}
@@ -3209,7 +3414,8 @@
 {"book": "ahmad", "pos": 21328, "wrong": [[0, 2, "حماد", 8694, ["namesake"]], [0, 3, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "ahmad", "pos": 21332, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 21342, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "ahmad", "pos": 21370, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 21347, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 21370, "wrong": [[0, 1, "علي - يعني ابن مبارك -", 3983, ["name"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 21410, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 21438, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 21440, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -3230,6 +3436,7 @@
 {"book": "ahmad", "pos": 21594, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 21600, "wrong": [[0, 1, "معاويه - يعني ابن صالح -", 9519, ["namesake"]]]}
 {"book": "ahmad", "pos": 21609, "wrong": [[0, 3, "هشام", 6022, ["namesake"]]]}
+{"book": "ahmad", "pos": 21619, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 21646, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 21660, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 21700, "wrong": [[0, 0, "محمد", 4807, ["namesake"]]]}
@@ -3244,16 +3451,19 @@
 {"book": "ahmad", "pos": 21799, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 21800, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 21806, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 21811, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "ahmad", "pos": 21826, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 21827, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
+{"book": "ahmad", "pos": 21834, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 21836, "wrong": [[0, 1, "معاويه - يعني ابن صالح -", 9519, ["namesake"]]]}
 {"book": "ahmad", "pos": 21839, "wrong": [[0, 1, "حماد", 1375, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 21842, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 21848, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 21870, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 21902, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
+{"book": "ahmad", "pos": 21903, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 21907, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
-{"book": "ahmad", "pos": 21921, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 21921, "wrong": [[0, 1, "علي", 3983, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 21926, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 21927, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 21928, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
@@ -3269,6 +3479,7 @@
 {"book": "ahmad", "pos": 22006, "wrong": [[0, 1, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 22011, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 22012, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
+{"book": "ahmad", "pos": 22027, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 22029, "wrong": [[0, 0, "يعلي", 6474, ["namesake"]]]}
 {"book": "ahmad", "pos": 22030, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 22041, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
@@ -3287,6 +3498,7 @@
 {"book": "ahmad", "pos": 22142, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 22168, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 22169, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 22173, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 22184, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 22187, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 22192, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
@@ -3317,6 +3529,7 @@
 {"book": "ahmad", "pos": 22519, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 22520, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 22522, "wrong": [[0, 2, "اشعث", 529, ["namesake"]]]}
+{"book": "ahmad", "pos": 22527, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 22528, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 22532, "wrong": [[0, 1, "يحيي", 6241, ["namesake"]]]}
 {"book": "ahmad", "pos": 22580, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]], [0, 1, "ابراهيم - يعني ابن نافع -", 280, ["namesake"]]]}
@@ -3325,7 +3538,9 @@
 {"book": "ahmad", "pos": 22592, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 22604, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 22617, "wrong": [[0, 0, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 22623, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 22640, "wrong": [[0, 1, "شريك", 8983, ["namesake"]]]}
+{"book": "ahmad", "pos": 22652, "wrong": [[0, 1, "علي", 3983, ["namesake"]]]}
 {"book": "ahmad", "pos": 22653, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 22665, "wrong": [[0, 2, "الحسن", 8664, ["namesake"]]]}
 {"book": "ahmad", "pos": 22669, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -3389,6 +3604,7 @@
 {"book": "ahmad", "pos": 23077, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 23078, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 23092, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
+{"book": "ahmad", "pos": 23099, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 23115, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 23129, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 23137, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [0, 3, "ابراهيم", 8601, ["namesake"]]]}
@@ -3398,11 +3614,14 @@
 {"book": "ahmad", "pos": 23167, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 23188, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 23192, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
+{"book": "ahmad", "pos": 23197, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 23207, "wrong": [[0, 2, "يزيد قال: قال محمد: ف", 6423, ["name"]]]}
 {"book": "ahmad", "pos": 23245, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 23251, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 23254, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 23255, "wrong": [[0, 0, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 23256, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 23273, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 23281, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 23284, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 23286, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
@@ -3443,6 +3662,7 @@
 {"book": "ahmad", "pos": 23585, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 23586, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 23592, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
+{"book": "ahmad", "pos": 23593, "wrong": [[0, 2, "عطاء", 9811, ["namesake"]]]}
 {"book": "ahmad", "pos": 23594, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 23595, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 23596, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
@@ -3491,7 +3711,7 @@
 {"book": "ahmad", "pos": 23688, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]], [0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 23691, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]], [0, 2, "عائشه", 8417, ["namesake"]]]}
 {"book": "ahmad", "pos": 23696, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
-{"book": "ahmad", "pos": 23697, "wrong": [[0, 4, "عائشه قالت: لم يكن", 8417, ["name"]]]}
+{"book": "ahmad", "pos": 23697, "wrong": [[0, 2, "عطاء", 9811, ["namesake"]], [0, 4, "عائشه قالت: لم يكن", 8417, ["name"]]]}
 {"book": "ahmad", "pos": 23698, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 23699, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 23700, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
@@ -3550,6 +3770,7 @@
 {"book": "ahmad", "pos": 24225, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 24233, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24238, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 24253, "wrong": [[0, 2, "علي", null, ["name"]]]}
 {"book": "ahmad", "pos": 24307, "wrong": [[0, 2, "حماد", 8694, ["namesake"]], [0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 24322, "wrong": [[0, 4, "الاسود", 504, ["namesake"]], [0, 5, "عائشه قالت: خرجنا مع", 8417, ["name"]]]}
 {"book": "ahmad", "pos": 24328, "wrong": [[0, 2, "هشام", 9596, ["namesake"]]]}
@@ -3585,31 +3806,37 @@
 {"book": "ahmad", "pos": 24452, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24453, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 24460, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "ahmad", "pos": 24466, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 24466, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [0, 2, "عطاء", 9811, ["namesake"]]]}
 {"book": "ahmad", "pos": 24467, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24469, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24470, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24480, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "ahmad", "pos": 24487, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 24487, "wrong": [[0, 1, "علي - يعني ابن مبارك -", 3983, ["name"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 24488, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24495, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "ahmad", "pos": 24506, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 24506, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "ahmad", "pos": 24507, "wrong": [[0, 1, "يحيي", 6241, ["namesake"]]]}
 {"book": "ahmad", "pos": 24508, "wrong": [[0, 1, "يحيي", 6241, ["namesake"]]]}
-{"book": "ahmad", "pos": 24521, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
+{"book": "ahmad", "pos": 24512, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 24513, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 24521, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 24525, "wrong": [[0, 2, "حماد", 8694, ["namesake"]], [0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 24526, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 24529, "wrong": [[0, 2, "حماد", 8694, ["namesake"]], [0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 24567, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24590, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 24601, "wrong": [[0, 4, "عائشه", 8417, ["namesake"]]]}
-{"book": "ahmad", "pos": 24622, "wrong": [[0, 2, "ابراهيم", 276, ["namesake"]]]}
+{"book": "ahmad", "pos": 24622, "wrong": [[0, 2, "ابراهيم", 276, ["namesake"]], [0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "ahmad", "pos": 24629, "wrong": [[0, 5, "عائشه", 8417, ["namesake"]]]}
+{"book": "ahmad", "pos": 24630, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 24631, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 24634, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 24636, "wrong": [[0, 1, "عاصم", 9064, ["namesake"]]]}
 {"book": "ahmad", "pos": 24637, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 24639, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]], [0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 24645, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 24650, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
-{"book": "ahmad", "pos": 24684, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 24684, "wrong": [[0, 1, "علي", 3983, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 24689, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 24699, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24726, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
@@ -3622,6 +3849,7 @@
 {"book": "ahmad", "pos": 24790, "wrong": [[0, 2, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "ahmad", "pos": 24791, "wrong": [[0, 2, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "ahmad", "pos": 24794, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
+{"book": "ahmad", "pos": 24802, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "ahmad", "pos": 24805, "wrong": [[0, 2, "حماد", 8694, ["namesake"]], [0, 3, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "ahmad", "pos": 24817, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 24818, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
@@ -3635,14 +3863,19 @@
 {"book": "ahmad", "pos": 24843, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]], [0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 24855, "wrong": [[0, 0, "ابن شهاب", 9437, ["namesake"]]]}
 {"book": "ahmad", "pos": 24871, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 24882, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "ahmad", "pos": 24890, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24891, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24893, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24895, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24896, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 24897, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 24904, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 24914, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 24916, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
+{"book": "ahmad", "pos": 24919, "wrong": [[0, 0, "علي", 9164, ["namesake"]]]}
+{"book": "ahmad", "pos": 24925, "wrong": [[0, 0, "علي", 9164, ["namesake"]]]}
+{"book": "ahmad", "pos": 24927, "wrong": [[0, 0, "علي", 9164, ["namesake"]]]}
 {"book": "ahmad", "pos": 24929, "wrong": [[0, 4, "عائشه انها قالت: حضت مع", 8417, ["name"]]]}
 {"book": "ahmad", "pos": 24937, "wrong": [[0, 2, "حماد", 8694, ["namesake"]], [0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 24942, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
@@ -3739,7 +3972,8 @@
 {"book": "ahmad", "pos": 25212, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 25213, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 25215, "wrong": [[0, 1, "يحيي", 9645, ["namesake"]]]}
-{"book": "ahmad", "pos": 25216, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 25216, "wrong": [[0, 1, "علي", 3983, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 25220, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 25221, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 25223, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "ahmad", "pos": 25225, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
@@ -3748,6 +3982,11 @@
 {"book": "ahmad", "pos": 25243, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 25257, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 25263, "wrong": [[0, 1, "شريك", 8983, ["namesake"]], [0, 2, "ابراهيم", 272, ["namesake"]], [0, 3, "مجاهد", 5337, ["namesake"]]]}
+{"book": "ahmad", "pos": 25278, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 25279, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 25281, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 25282, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
+{"book": "ahmad", "pos": 25283, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 25284, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 25286, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 25287, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
@@ -3760,17 +3999,23 @@
 {"book": "ahmad", "pos": 25346, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 25376, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 25377, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
+{"book": "ahmad", "pos": 25393, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 25394, "wrong": [[0, 1, "يحيي", 6241, ["namesake"]]]}
 {"book": "ahmad", "pos": 25396, "wrong": [[0, 1, "سفيان", 2156, ["namesake"]]]}
-{"book": "ahmad", "pos": 25398, "wrong": [[0, 1, "هشام", 6013, ["namesake"]]]}
+{"book": "ahmad", "pos": 25397, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 25398, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6013, ["namesake"]]]}
 {"book": "ahmad", "pos": 25401, "wrong": [[0, 4, "عائشه", 8417, ["namesake"]]]}
 {"book": "ahmad", "pos": 25402, "wrong": [[0, 1, "زكريا", 1855, ["namesake"]]]}
-{"book": "ahmad", "pos": 25408, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 25404, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 25408, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "ahmad", "pos": 25410, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
+{"book": "ahmad", "pos": 25418, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 25420, "wrong": [[0, 1, "سفيان", 2156, ["namesake"]]]}
 {"book": "ahmad", "pos": 25421, "wrong": [[0, 1, "يحيي", 6241, ["namesake"]]]}
+{"book": "ahmad", "pos": 25427, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
+{"book": "ahmad", "pos": 25428, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "ahmad", "pos": 25436, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
-{"book": "ahmad", "pos": 25440, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
+{"book": "ahmad", "pos": 25440, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]], [0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 25490, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 25491, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 25531, "wrong": [[0, 0, "هشام", 6022, ["namesake"]], [0, 1, "يحيي", 9645, ["namesake"]]]}
@@ -3797,6 +4042,7 @@
 {"book": "ahmad", "pos": 25657, "wrong": [[0, 2, "حماد", 8694, ["namesake"]], [0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 25668, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 25675, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]], [0, 3, "ابراهيم", 8601, ["namesake"]]]}
+{"book": "ahmad", "pos": 25682, "wrong": [[0, 0, "علي", 9164, ["namesake"]]]}
 {"book": "ahmad", "pos": 25693, "wrong": [[0, 4, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "ahmad", "pos": 25709, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
 {"book": "ahmad", "pos": 25711, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
@@ -3891,6 +4137,7 @@
 {"book": "ahmad", "pos": 26040, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}
 {"book": "ahmad", "pos": 26045, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
 {"book": "ahmad", "pos": 26046, "wrong": [[0, 0, "اسماعيل", 423, ["namesake"]]]}
+{"book": "ahmad", "pos": 26059, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 26079, "wrong": [[0, 2, "الحسن", 8664, ["namesake"]]]}
 {"book": "ahmad", "pos": 26088, "wrong": [[0, 0, "هشام", 6022, ["namesake"]]]}
 {"book": "ahmad", "pos": 26089, "wrong": [[0, 3, "الحسن", 8664, ["namesake"]]]}
@@ -3903,7 +4150,9 @@
 {"book": "ahmad", "pos": 26138, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 26162, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 26170, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
-{"book": "ahmad", "pos": 26181, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 26173, "wrong": [[0, 3, "عطاء انه", 9811, ["namesake"]]]}
+{"book": "ahmad", "pos": 26181, "wrong": [[0, 1, "علي - يعني ابن مبارك -", 3983, ["name"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "ahmad", "pos": 26223, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 26243, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 26258, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 26266, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
@@ -3940,6 +4189,7 @@
 {"book": "ahmad", "pos": 26618, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 26623, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 26641, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
+{"book": "ahmad", "pos": 26646, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 26664, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 26681, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 26682, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
@@ -3949,6 +4199,7 @@
 {"book": "ahmad", "pos": 26711, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 26725, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
 {"book": "ahmad", "pos": 26729, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
+{"book": "ahmad", "pos": 26731, "wrong": [[0, 0, "حجاج", 10035, ["namesake"]]]}
 {"book": "ahmad", "pos": 26788, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 26790, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]], [0, 8, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 26801, "wrong": [[0, 0, "يعقوب", 6441, ["namesake"]]]}
@@ -3963,6 +4214,7 @@
 {"book": "ahmad", "pos": 26885, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 26886, "wrong": [[0, 2, "الحسين", 1217, ["namesake"]]]}
 {"book": "ahmad", "pos": 26889, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ahmad", "pos": 26891, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "ahmad", "pos": 26894, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 26895, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ahmad", "pos": 26899, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
@@ -3977,6 +4229,7 @@
 {"book": "ahmad", "pos": 26970, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 26971, "wrong": [[0, 0, "هاشم", 5982, ["namesake"]]]}
 {"book": "ahmad", "pos": 26980, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 10, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "bukhari", "pos": 13, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]]]}
 {"book": "bukhari", "pos": 14, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 20, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
@@ -3994,7 +4247,9 @@
 {"book": "bukhari", "pos": 133, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 136, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "bukhari", "pos": 138, "wrong": [[0, 2, "خالد", 8717, ["namesake"]]]}
+{"book": "bukhari", "pos": 139, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 158, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 170, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "bukhari", "pos": 178, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 182, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 183, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
@@ -4020,10 +4275,13 @@
 {"book": "bukhari", "pos": 354, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 357, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "bukhari", "pos": 360, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 367, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "bukhari", "pos": 371, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "bukhari", "pos": 374, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
+{"book": "bukhari", "pos": 376, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "bukhari", "pos": 385, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "bukhari", "pos": 396, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}
+{"book": "bukhari", "pos": 402, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 419, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]], [0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "bukhari", "pos": 421, "wrong": [[0, 0, "محمد", 4936, ["namesake"]]]}
 {"book": "bukhari", "pos": 425, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
@@ -4071,6 +4329,7 @@
 {"book": "bukhari", "pos": 680, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "bukhari", "pos": 695, "wrong": [[0, 0, "محمد", 4936, ["namesake"]]]}
 {"book": "bukhari", "pos": 707, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
+{"book": "bukhari", "pos": 713, "wrong": [[0, 0, "حجاج", 1057, ["namesake"]]]}
 {"book": "bukhari", "pos": 714, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 723, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "bukhari", "pos": 724, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
@@ -4092,6 +4351,7 @@
 {"book": "bukhari", "pos": 813, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "bukhari", "pos": 820, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 824, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 841, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 843, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 850, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 852, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -4126,6 +4386,7 @@
 {"book": "bukhari", "pos": 1033, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 1038, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 1042, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "bukhari", "pos": 1043, "wrong": [[0, 3, "حجاج", 10032, ["namesake"]]]}
 {"book": "bukhari", "pos": 1051, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 1053, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 1058, "wrong": [[0, 7, "الحسين", 1217, ["namesake"]]]}
@@ -4133,7 +4394,9 @@
 {"book": "bukhari", "pos": 1066, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 1074, "wrong": [[0, 3, "اشعث", 529, ["namesake"]]]}
 {"book": "bukhari", "pos": 1096, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "bukhari", "pos": 1111, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "bukhari", "pos": 1113, "wrong": [[0, 7, "يحيي هو: ابن سعيد", 6241, ["namesake"]]]}
+{"book": "bukhari", "pos": 1128, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 1130, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 1143, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 1144, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
@@ -4149,6 +4412,7 @@
 {"book": "bukhari", "pos": 1181, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 1182, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 1183, "wrong": [[0, 0, "محمد", null, ["namesake"]]]}
+{"book": "bukhari", "pos": 1187, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 1190, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "bukhari", "pos": 1192, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 1194, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
@@ -4170,11 +4434,13 @@
 {"book": "bukhari", "pos": 1307, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 1309, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]]]}
 {"book": "bukhari", "pos": 1316, "wrong": [[0, 2, "هشام", 9596, ["namesake"]]]}
+{"book": "bukhari", "pos": 1320, "wrong": [[0, 1, "علي", 3994, ["namesake"]]]}
 {"book": "bukhari", "pos": 1336, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]], [0, 2, "اسماعيل", 446, ["namesake"]]]}
 {"book": "bukhari", "pos": 1360, "wrong": [[0, 2, "هشام", 9596, ["namesake"]]]}
 {"book": "bukhari", "pos": 1363, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
 {"book": "bukhari", "pos": 1393, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 1394, "wrong": [[0, 5, "ابراهيم", 8601, ["namesake"]]]}
+{"book": "bukhari", "pos": 1414, "wrong": [[0, 0, "حجاج", 1057, ["namesake"]]]}
 {"book": "bukhari", "pos": 1421, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "bukhari", "pos": 1432, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 1436, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
@@ -4211,6 +4477,7 @@
 {"book": "bukhari", "pos": 1568, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 1572, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 1591, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
+{"book": "bukhari", "pos": 1592, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 1604, "wrong": [[0, 1, "حماد", 1375, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 1606, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]], [0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "bukhari", "pos": 1610, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
@@ -4238,7 +4505,9 @@
 {"book": "bukhari", "pos": 1730, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "bukhari", "pos": 1731, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 1759, "wrong": [[0, 0, "ابراهيم", null, ["namesake"]]]}
+{"book": "bukhari", "pos": 1765, "wrong": [[0, 3, "يزيد", 9661, ["namesake"]]]}
 {"book": "bukhari", "pos": 1769, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 1777, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 1779, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 1782, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 1800, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
@@ -4249,8 +4518,9 @@
 {"book": "bukhari", "pos": 1832, "wrong": [[0, 7, "الحسن", 8664, ["namesake"]]]}
 {"book": "bukhari", "pos": 1834, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "bukhari", "pos": 1845, "wrong": [[0, 2, "يحيي", 6241, ["namesake"]]]}
+{"book": "bukhari", "pos": 1862, "wrong": [[0, 2, "يزيد", 6379, ["namesake"]]]}
 {"book": "bukhari", "pos": 1865, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
-{"book": "bukhari", "pos": 1869, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
+{"book": "bukhari", "pos": 1869, "wrong": [[0, 2, "علي", 3983, ["namesake"]], [0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 1875, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "bukhari", "pos": 1878, "wrong": [[0, 1, "يحيي", 6210, ["namesake"]]]}
 {"book": "bukhari", "pos": 1882, "wrong": [[1, 0, "محمد", null, ["namesake"]]]}
@@ -4274,6 +4544,7 @@
 {"book": "bukhari", "pos": 1987, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "bukhari", "pos": 2003, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2013, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
+{"book": "bukhari", "pos": 2023, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 2028, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 2034, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "bukhari", "pos": 2035, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
@@ -4285,13 +4556,15 @@
 {"book": "bukhari", "pos": 2091, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2092, "wrong": [[0, 2, "محمد", null, ["namesake"]]]}
 {"book": "bukhari", "pos": 2095, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
+{"book": "bukhari", "pos": 2120, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 2124, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "bukhari", "pos": 2126, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2134, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
 {"book": "bukhari", "pos": 2138, "wrong": [[0, 1, "حماد", 1375, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 2147, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2157, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "bukhari", "pos": 2167, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 2167, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [0, 5, "علي ﵁ قال: امرني", 3954, ["name"]]]}
+{"book": "bukhari", "pos": 2168, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "bukhari", "pos": 2170, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2175, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 2177, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
@@ -4316,8 +4589,10 @@
 {"book": "bukhari", "pos": 2279, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2287, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2308, "wrong": [[0, 1, "محمد", 4807, ["namesake"]]]}
+{"book": "bukhari", "pos": 2310, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "bukhari", "pos": 2324, "wrong": [[0, 5, "سعيد وابي سلمه", 8870, ["namesake"]]]}
 {"book": "bukhari", "pos": 2344, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
+{"book": "bukhari", "pos": 2349, "wrong": [[0, 9, "عطاء", 9811, ["namesake"]]]}
 {"book": "bukhari", "pos": 2350, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2351, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "bukhari", "pos": 2356, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
@@ -4368,7 +4643,7 @@
 {"book": "bukhari", "pos": 2705, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
 {"book": "bukhari", "pos": 2709, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]], [0, 7, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2719, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "bukhari", "pos": 2734, "wrong": [[0, 2, "هشام", 6013, ["namesake"]]]}
+{"book": "bukhari", "pos": 2734, "wrong": [[0, 2, "هشام", 6013, ["namesake"]], [0, 5, "علي ﵁ قال: لما كان يوم الاحزاب", 3954, ["name"]]]}
 {"book": "bukhari", "pos": 2735, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2738, "wrong": [[0, 1, "حماد", 1375, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 2752, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
@@ -4392,15 +4667,17 @@
 {"book": "bukhari", "pos": 2854, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 2860, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "bukhari", "pos": 2867, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
+{"book": "bukhari", "pos": 2874, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 2882, "wrong": [[0, 1, "حماد", 1375, ["namesake"]]]}
 {"book": "bukhari", "pos": 2885, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2895, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 2902, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 2906, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "bukhari", "pos": 2910, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
+{"book": "bukhari", "pos": 2921, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 2936, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "bukhari", "pos": 2954, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
-{"book": "bukhari", "pos": 2960, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 2960, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [0, 5, "علي ﵁ قال: ما كتبنا", 3954, ["name"]]]}
 {"book": "bukhari", "pos": 2967, "wrong": [[0, 1, "حماد", 1375, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 2975, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 2977, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -4412,6 +4689,7 @@
 {"book": "bukhari", "pos": 3036, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 3039, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 3041, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
+{"book": "bukhari", "pos": 3044, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 3049, "wrong": [[0, 0, "محمد", 4936, ["namesake"]]]}
 {"book": "bukhari", "pos": 3068, "wrong": [[0, 2, "اشعث", 529, ["namesake"]]]}
 {"book": "bukhari", "pos": 3069, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
@@ -4428,6 +4706,7 @@
 {"book": "bukhari", "pos": 3215, "wrong": [[0, 1, "سفيان", 8883, ["namesake"]]]}
 {"book": "bukhari", "pos": 3224, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 3230, "wrong": [[0, 4, "محمد", null, ["namesake"]]]}
+{"book": "bukhari", "pos": 3238, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 3248, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
 {"book": "bukhari", "pos": 3262, "wrong": [[0, 2, "اسماعيل", 446, ["namesake"]]]}
 {"book": "bukhari", "pos": 3267, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -4460,6 +4739,7 @@
 {"book": "bukhari", "pos": 3455, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}
 {"book": "bukhari", "pos": 3470, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "bukhari", "pos": 3474, "wrong": [[0, 2, "اسماعيل", 446, ["namesake"]]]}
+{"book": "bukhari", "pos": 3479, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 3491, "wrong": [[0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "bukhari", "pos": 3500, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 3503, "wrong": [[0, 3, "ابراهيم", 8601, ["namesake"]]]}
@@ -4487,7 +4767,11 @@
 {"book": "bukhari", "pos": 3673, "wrong": [[0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "bukhari", "pos": 3690, "wrong": [[0, 1, "يحيي", 9620, ["namesake"]], [0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 3692, "wrong": [[0, 2, "اسماعيل", 446, ["namesake"]]]}
+{"book": "bukhari", "pos": 3706, "wrong": [[0, 1, "علي", 3994, ["namesake"]]]}
+{"book": "bukhari", "pos": 3712, "wrong": [[0, 5, "علي ﵁ قال: بعثني", 3954, ["name"]]]}
+{"book": "bukhari", "pos": 3717, "wrong": [[0, 6, "علي ﵁ قال: بعثني", 3954, ["name"]]]}
 {"book": "bukhari", "pos": 3722, "wrong": [[0, 1, "حماد", 1375, ["namesake"]]]}
+{"book": "bukhari", "pos": 3730, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 3731, "wrong": [[0, 1, "هشام", 6030, ["namesake"]], [0, 3, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 3745, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]]]}
 {"book": "bukhari", "pos": 3751, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
@@ -4498,12 +4782,13 @@
 {"book": "bukhari", "pos": 3797, "wrong": [[0, 0, "محمد", null, ["namesake"]]]}
 {"book": "bukhari", "pos": 3809, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "bukhari", "pos": 3828, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
-{"book": "bukhari", "pos": 3831, "wrong": [[0, 3, "محمد", 9380, ["namesake"]]]}
+{"book": "bukhari", "pos": 3831, "wrong": [[0, 3, "محمد", 9380, ["namesake"]], [0, 5, "علي ﵁", 3954, ["name"]]]}
 {"book": "bukhari", "pos": 3832, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 3833, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 3835, "wrong": [[0, 0, "محمد", null, ["namesake"]]]}
 {"book": "bukhari", "pos": 3847, "wrong": [[0, 0, "هشام", 6022, ["namesake"]]]}
 {"book": "bukhari", "pos": 3863, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "bukhari", "pos": 3868, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 3881, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 3888, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "bukhari", "pos": 3891, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
@@ -4515,6 +4800,7 @@
 {"book": "bukhari", "pos": 3955, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]], [0, 2, "اسماعيل", 446, ["namesake"]]]}
 {"book": "bukhari", "pos": 3966, "wrong": [[0, 5, "ايوب", 9823, ["namesake"]], [0, 6, "عكرمه", 9152, ["namesake"]]]}
 {"book": "bukhari", "pos": 3975, "wrong": [[0, 3, "ايوب", 9823, ["namesake"]], [0, 4, "عكرمه", 9152, ["namesake"]]]}
+{"book": "bukhari", "pos": 3986, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "bukhari", "pos": 3988, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
 {"book": "bukhari", "pos": 3997, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 4008, "wrong": [[0, 1, "اسماعيل", 423, ["namesake"]]]}
@@ -4588,12 +4874,16 @@
 {"book": "bukhari", "pos": 4505, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 4509, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "bukhari", "pos": 4511, "wrong": [[0, 4, "ابراهيم", 8601, ["namesake"]]]}
+{"book": "bukhari", "pos": 4512, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 4520, "wrong": [[0, 0, "محمد", null, ["namesake"]]]}
 {"book": "bukhari", "pos": 4523, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "bukhari", "pos": 4531, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "bukhari", "pos": 4532, "wrong": [[0, 2, "ابراهيم", 8601, ["namesake"]]]}
+{"book": "bukhari", "pos": 4532, "wrong": [[0, 0, "علي", 3960, ["namesake"]], [0, 2, "ابراهيم", 8601, ["namesake"]]]}
+{"book": "bukhari", "pos": 4549, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 4552, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 4554, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "bukhari", "pos": 4555, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
+{"book": "bukhari", "pos": 4557, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 4561, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 4563, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
 {"book": "bukhari", "pos": 4574, "wrong": [[0, 8, "ابراهيم", 8601, ["namesake"]], [0, 11, "ابراهيم", 8601, ["namesake"]]]}
@@ -4603,6 +4893,7 @@
 {"book": "bukhari", "pos": 4579, "wrong": [[0, 0, "محمد", null, ["namesake"]]]}
 {"book": "bukhari", "pos": 4589, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 4591, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 4593, "wrong": [[0, 6, "علي ﵁", 3954, ["name"]]]}
 {"book": "bukhari", "pos": 4600, "wrong": [[0, 0, "يحيي", 6258, ["namesake"]]]}
 {"book": "bukhari", "pos": 4615, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 4624, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]]]}
@@ -4625,6 +4916,7 @@
 {"book": "bukhari", "pos": 4705, "wrong": [[0, 1, "حماد", 1375, ["namesake"]]]}
 {"book": "bukhari", "pos": 4715, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]], [0, 2, "اسماعيل", 446, ["namesake"]]]}
 {"book": "bukhari", "pos": 4716, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 4725, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "bukhari", "pos": 4728, "wrong": [[0, 7, "ايوب", 9823, ["namesake"]], [0, 8, "محمد", 9380, ["namesake"]]]}
 {"book": "bukhari", "pos": 4734, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "bukhari", "pos": 4737, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]], [1, 0, "اسماعيل", 463, ["namesake"]], [1, 3, "حمزه", 8697, ["namesake"]]]}
@@ -4640,6 +4932,7 @@
 {"book": "bukhari", "pos": 4784, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 4788, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 4796, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 4804, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 4805, "wrong": [[0, 1, "حماد", 1375, ["namesake"]]]}
 {"book": "bukhari", "pos": 4809, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 4811, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
@@ -4696,6 +4989,7 @@
 {"book": "bukhari", "pos": 5055, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 5056, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 5067, "wrong": [[0, 3, "هشام", 6013, ["namesake"]], [0, 4, "محمد", 9380, ["namesake"]]]}
+{"book": "bukhari", "pos": 5071, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 5075, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 5079, "wrong": [[0, 1, "شعيب", 2438, ["namesake"]]]}
 {"book": "bukhari", "pos": 5083, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -4714,6 +5008,7 @@
 {"book": "bukhari", "pos": 5163, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 5166, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "bukhari", "pos": 5170, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
+{"book": "bukhari", "pos": 5171, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "bukhari", "pos": 5173, "wrong": [[0, 5, "ايوب", 9823, ["namesake"]], [0, 6, "محمد", 9380, ["namesake"]]]}
 {"book": "bukhari", "pos": 5177, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "bukhari", "pos": 5182, "wrong": [[0, 2, "اسماعيل", 446, ["namesake"]]]}
@@ -4747,6 +5042,7 @@
 {"book": "bukhari", "pos": 5354, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
 {"book": "bukhari", "pos": 5358, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
 {"book": "bukhari", "pos": 5359, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
+{"book": "bukhari", "pos": 5370, "wrong": [[0, 0, "علي", null, ["namesake"]]]}
 {"book": "bukhari", "pos": 5378, "wrong": [[0, 0, "محمد", null, ["namesake"]]]}
 {"book": "bukhari", "pos": 5381, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]], [1, 0, "اسماعيل", 463, ["namesake"]], [2, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 5401, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
@@ -4756,6 +5052,7 @@
 {"book": "bukhari", "pos": 5417, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 5421, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 5428, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
+{"book": "bukhari", "pos": 5434, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 5441, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
 {"book": "bukhari", "pos": 5444, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 5446, "wrong": [[0, 2, "اشعث", 529, ["namesake"]]]}
@@ -4763,6 +5060,7 @@
 {"book": "bukhari", "pos": 5461, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "bukhari", "pos": 5481, "wrong": [[0, 4, "عكرمه", 9152, ["namesake"]]]}
 {"book": "bukhari", "pos": 5482, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "bukhari", "pos": 5485, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 5488, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "bukhari", "pos": 5489, "wrong": [[0, 0, "محمد", 4936, ["namesake"]]]}
 {"book": "bukhari", "pos": 5507, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
@@ -4779,7 +5077,7 @@
 {"book": "bukhari", "pos": 5584, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [1, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 5591, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [0, 2, "هشام", 9596, ["namesake"]]]}
 {"book": "bukhari", "pos": 5594, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "bukhari", "pos": 5596, "wrong": [[0, 5, "يحيي", 9637, ["namesake"]]]}
+{"book": "bukhari", "pos": 5596, "wrong": [[0, 4, "علي", 3960, ["namesake"]], [0, 5, "يحيي", 9637, ["namesake"]]]}
 {"book": "bukhari", "pos": 5600, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 5603, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 5622, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
@@ -4806,10 +5104,11 @@
 {"book": "bukhari", "pos": 5755, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 5760, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "bukhari", "pos": 5762, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
-{"book": "bukhari", "pos": 5767, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 5767, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]], [0, 5, "علي ﵁ قال: ما", 3954, ["name"]]]}
 {"book": "bukhari", "pos": 5770, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "bukhari", "pos": 5794, "wrong": [[0, 1, "حماد", 1375, ["namesake"]]]}
 {"book": "bukhari", "pos": 5805, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 5820, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "bukhari", "pos": 5824, "wrong": [[0, 1, "يعقوب", 6441, ["namesake"]]]}
 {"book": "bukhari", "pos": 5835, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]], [0, 3, "سعيد", 2072, ["namesake"]]]}
 {"book": "bukhari", "pos": 5837, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
@@ -4825,6 +5124,8 @@
 {"book": "bukhari", "pos": 5896, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "bukhari", "pos": 5898, "wrong": [[0, 6, "سعيد", 2072, ["namesake"]]]}
 {"book": "bukhari", "pos": 5902, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 5904, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
+{"book": "bukhari", "pos": 5905, "wrong": [[0, 0, "علي", null, ["namesake"]]]}
 {"book": "bukhari", "pos": 5911, "wrong": [[0, 2, "اسماعيل", 446, ["namesake"]]]}
 {"book": "bukhari", "pos": 5916, "wrong": [[0, 1, "اسماعيل", 423, ["namesake"]]]}
 {"book": "bukhari", "pos": 5922, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
@@ -4836,6 +5137,7 @@
 {"book": "bukhari", "pos": 5958, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 5966, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 5968, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
+{"book": "bukhari", "pos": 5970, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 5973, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "bukhari", "pos": 5974, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 5990, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
@@ -4854,10 +5156,13 @@
 {"book": "bukhari", "pos": 6071, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]], [0, 4, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 6084, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 6092, "wrong": [[0, 2, "خالد", 8717, ["namesake"]]]}
+{"book": "bukhari", "pos": 6096, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 6106, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 6129, "wrong": [[0, 1, "حماد", 1375, ["namesake"]]]}
 {"book": "bukhari", "pos": 6146, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
+{"book": "bukhari", "pos": 6158, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "bukhari", "pos": 6163, "wrong": [[0, 1, "حماد", 1375, ["namesake"]]]}
+{"book": "bukhari", "pos": 6169, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "bukhari", "pos": 6171, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 6175, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 6180, "wrong": [[0, 3, "عكرمه", 9152, ["namesake"]]]}
@@ -4895,13 +5200,16 @@
 {"book": "bukhari", "pos": 6392, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 6396, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 6399, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
+{"book": "bukhari", "pos": 6411, "wrong": [[0, 0, "علي", null, ["namesake"]]]}
 {"book": "bukhari", "pos": 6415, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 6420, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "bukhari", "pos": 6424, "wrong": [[0, 0, "محمد", null, ["namesake"]]]}
 {"book": "bukhari", "pos": 6427, "wrong": [[0, 2, "يحيي", 9645, ["namesake"]], [0, 5, "يحيي", 9645, ["namesake"]]]}
 {"book": "bukhari", "pos": 6443, "wrong": [[0, 0, "يحيي", 9637, ["namesake"]]]}
 {"book": "bukhari", "pos": 6451, "wrong": [[0, 1, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 6462, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 6478, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
+{"book": "bukhari", "pos": 6480, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 6486, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 6488, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]], [0, 2, "اسماعيل", 446, ["namesake"]]]}
 {"book": "bukhari", "pos": 6491, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -4949,6 +5257,7 @@
 {"book": "bukhari", "pos": 6738, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 6739, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 6749, "wrong": [[0, 0, "محمد", 4936, ["namesake"]]]}
+{"book": "bukhari", "pos": 6754, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 6761, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "bukhari", "pos": 6764, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "bukhari", "pos": 6765, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
@@ -4971,6 +5280,7 @@
 {"book": "bukhari", "pos": 6839, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "bukhari", "pos": 6840, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 6849, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 6857, "wrong": [[0, 0, "علي", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 6859, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 6869, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
 {"book": "bukhari", "pos": 6872, "wrong": [[0, 1, "ابراهيم", 200, ["namesake"]], [1, 1, "ابراهيم", 200, ["namesake"]]]}
@@ -5009,14 +5319,16 @@
 {"book": "bukhari", "pos": 7032, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "bukhari", "pos": 7048, "wrong": [[0, 0, "اسماعيل", 463, ["namesake"]]]}
 {"book": "bukhari", "pos": 7049, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "bukhari", "pos": 7052, "wrong": [[0, 4, "علي ﵁", 3954, ["name"]]]}
 {"book": "bukhari", "pos": 7055, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
-{"book": "bukhari", "pos": 7061, "wrong": [[0, 1, "هشام", 6030, ["namesake"]]]}
+{"book": "bukhari", "pos": 7061, "wrong": [[0, 0, "علي", 3960, ["namesake"]], [0, 1, "هشام", 6030, ["namesake"]]]}
 {"book": "darimi", "pos": 0, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 10, "wrong": [[0, 3, "أيوب", 9823, ["namesake"]]]}
 {"book": "darimi", "pos": 21, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 70, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 75, "wrong": [[0, 2, "أيوب", 9823, ["namesake"]], [0, 3, "عكرمة", 9152, ["namesake"]]]}
 {"book": "darimi", "pos": 83, "wrong": [[0, 2, "أيوب", 9823, ["namesake"]], [0, 3, "عكرمة", 9152, ["namesake"]]]}
+{"book": "darimi", "pos": 116, "wrong": [[0, 1, "يزيد", 6423, ["namesake"]]]}
 {"book": "darimi", "pos": 132, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 136, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 153, "wrong": [[0, 3, "هشام", 6013, ["namesake"]]]}
@@ -5025,6 +5337,7 @@
 {"book": "darimi", "pos": 175, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 176, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "darimi", "pos": 177, "wrong": [[0, 3, "محمد", 9380, ["namesake"]]]}
+{"book": "darimi", "pos": 181, "wrong": [[0, 4, "علي", 3954, ["namesake"]]]}
 {"book": "darimi", "pos": 186, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "darimi", "pos": 193, "wrong": [[0, 1, "يحيى", 6234, ["namesake"]]]}
 {"book": "darimi", "pos": 218, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
@@ -5055,6 +5368,7 @@
 {"book": "darimi", "pos": 478, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]], [0, 4, "إبراهيم", 8601, ["namesake"]]]}
 {"book": "darimi", "pos": 479, "wrong": [[0, 4, "إبراهيم", 8601, ["namesake"]]]}
 {"book": "darimi", "pos": 481, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [1, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "darimi", "pos": 485, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "darimi", "pos": 492, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 536, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]]]}
 {"book": "darimi", "pos": 543, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]]]}
@@ -5064,6 +5378,7 @@
 {"book": "darimi", "pos": 575, "wrong": [[0, 2, "إبراهيم", 270, ["namesake"]]]}
 {"book": "darimi", "pos": 577, "wrong": [[0, 3, "حماد", 8694, ["namesake"]], [0, 4, "إبراهيم", 8601, ["namesake"]]]}
 {"book": "darimi", "pos": 579, "wrong": [[0, 3, "الحسن", 8664, ["namesake"]]]}
+{"book": "darimi", "pos": 595, "wrong": [[0, 3, "عطاء", 3836, ["namesake"]]]}
 {"book": "darimi", "pos": 603, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 626, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [1, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 629, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]]]}
@@ -5107,6 +5422,7 @@
 {"book": "darimi", "pos": 944, "wrong": [[0, 4, "عكرمة", 9152, ["namesake"]]]}
 {"book": "darimi", "pos": 945, "wrong": [[0, 2, "هشام", 6022, ["namesake"]], [0, 3, "حماد", 8694, ["namesake"]]]}
 {"book": "darimi", "pos": 955, "wrong": [[0, 2, "حماد", 8694, ["namesake"]]]}
+{"book": "darimi", "pos": 961, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "darimi", "pos": 964, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
 {"book": "darimi", "pos": 968, "wrong": [[0, 2, "هشام", 6013, ["namesake"]]]}
 {"book": "darimi", "pos": 972, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]]]}
@@ -5135,7 +5451,7 @@
 {"book": "darimi", "pos": 1026, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 1028, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]], [0, 3, "إبراهيم", 8601, ["namesake"]]]}
 {"book": "darimi", "pos": 1029, "wrong": [[0, 2, "حماد", 8694, ["namesake"]], [0, 3, "إبراهيم", 8601, ["namesake"]]]}
-{"book": "darimi", "pos": 1030, "wrong": [[2, 3, "حماد", 8694, ["namesake"]], [2, 4, "إبراهيم", 8601, ["namesake"]], [3, 3, "حماد", 8694, ["namesake"]]]}
+{"book": "darimi", "pos": 1030, "wrong": [[1, 3, "عطاء", 9811, ["namesake"]], [2, 3, "حماد", 8694, ["namesake"]], [2, 4, "إبراهيم", 8601, ["namesake"]], [3, 3, "حماد", 8694, ["namesake"]]]}
 {"book": "darimi", "pos": 1033, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "darimi", "pos": 1035, "wrong": [[0, 0, "يعلى", 6474, ["namesake"]]]}
 {"book": "darimi", "pos": 1039, "wrong": [[0, 3, "حماد", 8694, ["namesake"]], [0, 4, "إبراهيم", 8601, ["namesake"]], [1, 3, "حماد", 8694, ["namesake"]]]}
@@ -5164,7 +5480,7 @@
 {"book": "darimi", "pos": 1103, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]]]}
 {"book": "darimi", "pos": 1104, "wrong": [[0, 4, "الأسود", 504, ["namesake"]]]}
 {"book": "darimi", "pos": 1110, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
-{"book": "darimi", "pos": 1113, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]], [0, 4, "الحسن", 8664, ["namesake"]], [1, 3, "إبراهيم", 8601, ["namesake"]]]}
+{"book": "darimi", "pos": 1113, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]], [0, 4, "الحسن", 8664, ["namesake"]], [1, 3, "إبراهيم", 8601, ["namesake"]], [2, 5, "عطاء", 9811, ["namesake"]]]}
 {"book": "darimi", "pos": 1117, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 1118, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 1131, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
@@ -5180,6 +5496,7 @@
 {"book": "darimi", "pos": 1171, "wrong": [[0, 4, "إبراهيم", 8601, ["namesake"]]]}
 {"book": "darimi", "pos": 1177, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 1192, "wrong": [[0, 1, "حماد", 1376, ["namesake"]]]}
+{"book": "darimi", "pos": 1193, "wrong": [[0, 0, "حجاج", 1057, ["namesake"]]]}
 {"book": "darimi", "pos": 1197, "wrong": [[0, 0, "يعلى", 6474, ["namesake"]]]}
 {"book": "darimi", "pos": 1200, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "darimi", "pos": 1201, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]]]}
@@ -5215,6 +5532,7 @@
 {"book": "darimi", "pos": 1426, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "darimi", "pos": 1430, "wrong": [[0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "darimi", "pos": 1436, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
+{"book": "darimi", "pos": 1440, "wrong": [[0, 2, "يزيد", 6380, ["namesake"]]]}
 {"book": "darimi", "pos": 1444, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 1447, "wrong": [[0, 2, "أيوب", 9823, ["namesake"]]]}
 {"book": "darimi", "pos": 1449, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
@@ -5266,6 +5584,7 @@
 {"book": "darimi", "pos": 1769, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيى", 9645, ["namesake"]]]}
 {"book": "darimi", "pos": 1788, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيى", 9645, ["namesake"]]]}
 {"book": "darimi", "pos": 1800, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
+{"book": "darimi", "pos": 1808, "wrong": [[0, 0, "يزيد", 6423, ["namesake"]]]}
 {"book": "darimi", "pos": 1814, "wrong": [[0, 1, "هشام", 6022, ["namesake"]]]}
 {"book": "darimi", "pos": 1828, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "darimi", "pos": 1838, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
@@ -5335,12 +5654,14 @@
 {"book": "darimi", "pos": 2223, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "darimi", "pos": 2229, "wrong": [[0, 2, "يحيى", 9645, ["namesake"]]]}
 {"book": "darimi", "pos": 2230, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيى", 9645, ["namesake"]]]}
+{"book": "darimi", "pos": 2245, "wrong": [[1, 0, "حجاج", 1057, ["namesake"]]]}
 {"book": "darimi", "pos": 2248, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "darimi", "pos": 2250, "wrong": [[0, 2, "أيوب", 9823, ["namesake"]]]}
 {"book": "darimi", "pos": 2253, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 2254, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 2258, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 2277, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
+{"book": "darimi", "pos": 2285, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "darimi", "pos": 2290, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 2292, "wrong": [[0, 3, "عائشة", 8417, ["namesake"]]]}
 {"book": "darimi", "pos": 2296, "wrong": [[0, 2, "أيوب", 9823, ["namesake"]]]}
@@ -5387,6 +5708,7 @@
 {"book": "darimi", "pos": 2525, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 2549, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}
 {"book": "darimi", "pos": 2563, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "darimi", "pos": 2571, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]], [1, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "darimi", "pos": 2578, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 2581, "wrong": [[0, 1, "إسماعيل", 446, ["namesake"]]]}
 {"book": "darimi", "pos": 2596, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
@@ -5425,6 +5747,7 @@
 {"book": "darimi", "pos": 2865, "wrong": [[0, 2, "أيوب", 9823, ["namesake"]]]}
 {"book": "darimi", "pos": 2897, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 2904, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "darimi", "pos": 2906, "wrong": [[0, 2, "عاصم", 9064, ["namesake"]], [1, 2, "عاصم", 9064, ["namesake"]]]}
 {"book": "darimi", "pos": 2907, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 2908, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 2914, "wrong": [[0, 2, "أيوب", 9823, ["namesake"]]]}
@@ -5469,6 +5792,7 @@
 {"book": "darimi", "pos": 3059, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]], [1, 3, "حماد", 8694, ["namesake"]]]}
 {"book": "darimi", "pos": 3067, "wrong": [[0, 4, "إبراهيم", 8601, ["namesake"]]]}
 {"book": "darimi", "pos": 3077, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]]]}
+{"book": "darimi", "pos": 3079, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "darimi", "pos": 3081, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [1, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "darimi", "pos": 3084, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]]]}
 {"book": "darimi", "pos": 3085, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]]]}
@@ -5676,6 +6000,8 @@
 {"book": "ibn_hibban", "pos": 2444, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2445, "wrong": [[0, 4, "نافع", 5837, ["namesake"]], [1, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2454, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 2456, "wrong": [[0, 4, "عطاء", 9811, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 2457, "wrong": [[0, 4, "عطاء", 9811, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2464, "wrong": [[0, 3, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2470, "wrong": [[0, 1, "ابن علية", 423, ["namesake"]], [0, 2, "أيوب", 9823, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2495, "wrong": [[0, 3, "سفيان", 8880, ["namesake"]]]}
@@ -5904,6 +6230,7 @@
 {"book": "ibn_hibban", "pos": 5470, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5472, "wrong": [[0, 2, "ابن علية", 423, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5480, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5498, "wrong": [[0, 4, "عاصم", 9064, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5500, "wrong": [[0, 4, "نافع", 5837, ["namesake"]], [1, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5505, "wrong": [[0, 3, "هشام", 6022, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5548, "wrong": [[0, 2, "خالد", 8711, ["namesake"]]]}
@@ -5931,6 +6258,8 @@
 {"book": "ibn_hibban", "pos": 5906, "wrong": [[0, 4, "محمد", 9380, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5919, "wrong": [[0, 1, "محمد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5929, "wrong": [[0, 4, "سفيان", 8880, ["namesake"]], [1, 4, "سفيان", 8880, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5950, "wrong": [[0, 1, "علي", 3908, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5975, "wrong": [[0, 4, "عطاء", 9811, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5979, "wrong": [[0, 4, "أيوب", 9823, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5985, "wrong": [[0, 3, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5987, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
@@ -5972,6 +6301,7 @@
 {"book": "ibn_hibban", "pos": 6469, "wrong": [[0, 2, "خالد", 8711, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6496, "wrong": [[0, 4, "إبراهيم", 8601, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6518, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 6531, "wrong": [[0, 4, "عطاء", 9811, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6555, "wrong": [[0, 3, "هشام", 6013, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6562, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6583, "wrong": [[0, 2, "خالد", 8711, ["namesake"]]]}
@@ -6002,6 +6332,7 @@
 {"book": "ibn_hibban", "pos": 7050, "wrong": [[0, 5, "الأسود", 504, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7072, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7077, "wrong": [[0, 2, "خالد", 8711, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 7085, "wrong": [[0, 1, "علي", 3960, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7098, "wrong": [[0, 4, "الحكم", 1336, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7127, "wrong": [[0, 2, "ابن علية", 423, ["namesake"]], [0, 3, "أيوب", 9823, ["namesake"]], [1, 2, "ابن علية", 423, ["namesake"]], [1, 3, "أيوب", 9823, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7166, "wrong": [[0, 3, "إسماعيل", 446, ["namesake"]]]}
@@ -6053,8 +6384,10 @@
 {"book": "ibn_khuzayma", "pos": 284, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]], [1, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 288, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]], [1, 2, "سفيان", 8880, ["namesake"]], [2, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 313, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]], [0, 5, "الأسود", 504, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 319, "wrong": [[3, 3, "عاصم", 9064, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 332, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 356, "wrong": [[0, 5, "عائشة", 8417, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 360, "wrong": [[0, 2, "يزيد", 9676, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 379, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 381, "wrong": [[0, 1, "ابن علية", 423, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 383, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}
@@ -6145,6 +6478,7 @@
 {"book": "ibn_khuzayma", "pos": 1370, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1371, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1385, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1393, "wrong": [[0, 3, "عاصم", 9064, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1395, "wrong": [[0, 2, "يحيى", 6205, ["namesake"]], [1, 1, "ابن علية", 423, ["namesake"]], [4, 2, "يحيى", 6205, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1405, "wrong": [[1, 1, "سفيان", 8883, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1420, "wrong": [[1, 2, "سفيان", 8883, ["namesake"]], [2, 2, "سفيان", 8883, ["namesake"]], [3, 2, "سفيان", 8883, ["namesake"]], [4, 2, "سفيان", 8883, ["namesake"]]]}
@@ -6171,6 +6505,8 @@
 {"book": "ibn_khuzayma", "pos": 1576, "wrong": [[0, 4, "نافع", 5837, ["namesake"]], [1, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1579, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1603, "wrong": [[0, 2, "هشام", 6022, ["namesake"]], [0, 3, "يحيى", 9645, ["namesake"]], [1, 3, "يحيى", 9645, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1614, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1615, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]], [1, 3, "عطاء", 9811, ["namesake"]], [2, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1629, "wrong": [[0, 1, "يحيى", 9637, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1678, "wrong": [[0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1682, "wrong": [[1, 2, "سفيان", 8880, ["namesake"]], [2, 2, "سفيان", 8880, ["namesake"]]]}
@@ -6181,6 +6517,7 @@
 {"book": "ibn_khuzayma", "pos": 1751, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]], [1, 2, "سفيان", 8880, ["namesake"]], [2, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1766, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1767, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1769, "wrong": [[0, 4, "عطاء", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1781, "wrong": [[0, 3, "إبراهيم", 8601, ["namesake"]], [1, 3, "إبراهيم", 8601, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1783, "wrong": [[1, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1805, "wrong": [[0, 5, "أنس", 574, ["namesake"]]]}
@@ -6209,7 +6546,7 @@
 {"book": "ibn_khuzayma", "pos": 2035, "wrong": [[0, 1, "ابن علية", 423, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2036, "wrong": [[0, 2, "هشام", 6022, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2038, "wrong": [[0, 3, "هشام", 6022, ["namesake"]], [1, 3, "هشام", 6022, ["namesake"]]]}
-{"book": "ibn_khuzayma", "pos": 2040, "wrong": [[0, 1, "ابن علية", 423, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 2040, "wrong": [[0, 1, "ابن علية", 423, ["namesake"]], [0, 3, "عطاء", 9811, ["namesake"]], [1, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2043, "wrong": [[0, 1, "يحيى", 9637, ["namesake"]], [0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2066, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2075, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
@@ -6250,6 +6587,7 @@
 {"book": "ibn_khuzayma", "pos": 2486, "wrong": [[3, 1, "سفيان", 8883, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2487, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2488, "wrong": [[0, 1, "يحيى", 9637, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 2547, "wrong": [[0, 4, "عطاء", null, ["namesake"]], [1, 4, "عطاء", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2551, "wrong": [[0, 5, "نافع", 5837, ["namesake"]], [1, 5, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2579, "wrong": [[0, 2, "أيوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]], [1, 2, "أيوب", 9823, ["namesake"]], [1, 3, "محمد", 9380, ["namesake"]], [2, 2, "أيوب", 9823, ["namesake"]], [2, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2583, "wrong": [[0, 3, "محمد", 9380, ["namesake"]]]}
@@ -6270,6 +6608,7 @@
 {"book": "ibn_khuzayma", "pos": 2869, "wrong": [[0, 1, "ابن علية", 423, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2872, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2898, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 2916, "wrong": [[0, 0, "علي", 3908, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2918, "wrong": [[0, 3, "يحيى", 9645, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2942, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2944, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
@@ -6359,11 +6698,12 @@
 {"book": "ibn_khuzayma", "pos": 4073, "wrong": [[3, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4083, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4085, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 4092, "wrong": [[0, 4, "عاصم", 9064, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4105, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4106, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4131, "wrong": [[0, 1, "خالد", 8711, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4149, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
-{"book": "ibn_khuzayma", "pos": 4189, "wrong": [[5, 1, "يحيى", 9637, ["namesake"]], [6, 2, "إسماعيل", 446, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 4189, "wrong": [[2, 0, "علي", 3908, ["namesake"]], [3, 0, "علي", 3908, ["namesake"]], [5, 1, "يحيى", 9637, ["namesake"]], [6, 2, "إسماعيل", 446, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4193, "wrong": [[2, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4232, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4234, "wrong": [[0, 2, "هشام", 9596, ["namesake"]], [1, 2, "هشام", 9596, ["namesake"]]]}
@@ -6394,14 +6734,17 @@
 {"book": "ibn_khuzayma", "pos": 4427, "wrong": [[0, 4, "نافع", 5837, ["namesake"]], [1, 4, "نافع", 5837, ["namesake"]], [2, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4432, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4440, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 4449, "wrong": [[1, 4, "عطاء", 9811, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4453, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4455, "wrong": [[0, 3, "نافع", 5837, ["namesake"]], [1, 2, "أيوب", 9823, ["namesake"]], [1, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4456, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4476, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4480, "wrong": [[4, 1, "ابن علية", 423, ["namesake"]], [4, 4, "الأسود", 504, ["namesake"]], [5, 1, "ابن علية", 423, ["namesake"]], [5, 4, "الأسود", 504, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4485, "wrong": [[1, 1, "سفيان", 8883, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 4523, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4540, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 16, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 37, "wrong": [[0, 5, "علي ﵁", 3954, ["name"]]]}
 {"book": "ibnmajah", "pos": 38, "wrong": [[0, 4, "الحكم", 1336, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 40, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 46, "wrong": [[0, 4, "ايوب", 9823, ["namesake"]]]}
@@ -6440,6 +6783,7 @@
 {"book": "ibnmajah", "pos": 632, "wrong": [[0, 2, "الحكم", 1336, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 654, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 662, "wrong": [[0, 3, "ابراهيم", 8601, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 687, "wrong": [[0, 2, "حجاج", 10032, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 717, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 731, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 739, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
@@ -6467,6 +6811,7 @@
 {"book": "ibnmajah", "pos": 1233, "wrong": [[0, 2, "هشام", 6022, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1250, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1256, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 1263, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1348, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1364, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1393, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
@@ -6536,6 +6881,7 @@
 {"book": "ibnmajah", "pos": 2633, "wrong": [[0, 5, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2662, "wrong": [[0, 4, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2664, "wrong": [[0, 3, "حنش", 1227, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 2689, "wrong": [[0, 3, "عطاء", 9811, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2695, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2701, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2712, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -6591,6 +6937,7 @@
 {"book": "ibnmajah", "pos": 3889, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3917, "wrong": [[0, 1, "اسماعيل", 446, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 4037, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 4041, "wrong": [[0, 0, "علي", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 4202, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 4210, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 4240, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
@@ -6634,6 +6981,7 @@
 {"book": "muslim", "pos": 632, "wrong": [[0, 0, "ابو عوانه", 9608, ["namesake"]]]}
 {"book": "muslim", "pos": 640, "wrong": [[0, 0, "ابو عوانه", 9608, ["namesake"]]]}
 {"book": "muslim", "pos": 671, "wrong": [[0, 0, "ابو عوانه", 9608, ["namesake"]]]}
+{"book": "muslim", "pos": 688, "wrong": [[1, 5, "علي (الا الضحاك وابن عجلان فانهما زادا:", 3954, ["name"]], [2, 5, "علي (الا الضحاك", 3954, ["name"]]]}
 {"book": "muslim", "pos": 699, "wrong": [[0, 0, "هشام", 6022, ["namesake"]]]}
 {"book": "muslim", "pos": 732, "wrong": [[0, 2, "الاسود", 504, ["namesake"]]]}
 {"book": "muslim", "pos": 733, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
@@ -6642,11 +6990,13 @@
 {"book": "muslim", "pos": 778, "wrong": [[0, 0, "هشام", 6013, ["namesake"]], [0, 1, "محمد", 9380, ["namesake"]]]}
 {"book": "muslim", "pos": 781, "wrong": [[0, 1, "يحيي", 9645, ["namesake"]]]}
 {"book": "muslim", "pos": 785, "wrong": [[0, 0, "ابن عليه", 423, ["namesake"]]]}
+{"book": "muslim", "pos": 804, "wrong": [[0, 1, "عطاء", 9811, ["namesake"]]]}
 {"book": "muslim", "pos": 817, "wrong": [[0, 1, "الحكم", 1336, ["namesake"]]]}
 {"book": "muslim", "pos": 824, "wrong": [[0, 0, "ايوب", 9823, ["namesake"]], [0, 1, "محمد", 9380, ["namesake"]]]}
 {"book": "muslim", "pos": 842, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "muslim", "pos": 845, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}
 {"book": "muslim", "pos": 852, "wrong": [[0, 0, "الاحوص", 8958, ["namesake"]], [0, 1, "اشعث", 529, ["namesake"]]]}
+{"book": "muslim", "pos": 857, "wrong": [[0, 5, "عاصم", 9064, ["namesake"]]]}
 {"book": "muslim", "pos": 869, "wrong": [[0, 6, "سعيد وابي سلمه", 8870, ["namesake"]]]}
 {"book": "muslim", "pos": 905, "wrong": [[0, 1, "هشام", 6013, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
 {"book": "muslim", "pos": 907, "wrong": [[1, 1, "الحكم", 1336, ["namesake"]]]}
@@ -6659,6 +7009,8 @@
 {"book": "muslim", "pos": 1028, "wrong": [[0, 0, "ابو عوانه", 9608, ["namesake"]]]}
 {"book": "muslim", "pos": 1033, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "muslim", "pos": 1045, "wrong": [[0, 1, "هشام", 6022, ["namesake"]], [0, 2, "يحيي", 9645, ["namesake"]]]}
+{"book": "muslim", "pos": 1046, "wrong": [[0, 1, "عطاء", 9811, ["namesake"]]]}
+{"book": "muslim", "pos": 1047, "wrong": [[0, 2, "عطاء", 9811, ["namesake"]]]}
 {"book": "muslim", "pos": 1072, "wrong": [[0, 0, "هشام", 6022, ["namesake"]], [0, 1, "يحيي", 9645, ["namesake"]]]}
 {"book": "muslim", "pos": 1076, "wrong": [[0, 1, "اشعث", 529, ["namesake"]]]}
 {"book": "muslim", "pos": 1082, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -6751,6 +7103,7 @@
 {"book": "muslim", "pos": 2235, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]]]}
 {"book": "muslim", "pos": 2244, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]], [1, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "muslim", "pos": 2245, "wrong": [[0, 7, "الاسود", 504, ["namesake"]]]}
+{"book": "muslim", "pos": 2247, "wrong": [[0, 1, "عاصم", 9064, ["namesake"]]]}
 {"book": "muslim", "pos": 2280, "wrong": [[0, 0, "ابو عوانه", 9608, ["namesake"]]]}
 {"book": "muslim", "pos": 2320, "wrong": [[0, 1, "محمد", 9380, ["namesake"]]]}
 {"book": "muslim", "pos": 2324, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]], [0, 2, "محمد", 9380, ["namesake"]]]}
@@ -6794,6 +7147,7 @@
 {"book": "muslim", "pos": 2964, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
 {"book": "muslim", "pos": 2975, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "muslim", "pos": 2976, "wrong": [[0, 1, "محمد", 9380, ["namesake"]]]}
+{"book": "muslim", "pos": 2991, "wrong": [[1, 1, "عطاء", 9811, ["namesake"]]]}
 {"book": "muslim", "pos": 3023, "wrong": [[0, 1, "نافع", 5837, ["namesake"]]]}
 {"book": "muslim", "pos": 3024, "wrong": [[0, 1, "نافع", 5837, ["namesake"]]]}
 {"book": "muslim", "pos": 3030, "wrong": [[0, 3, "الاسود", 504, ["namesake"]], [0, 6, "الاسود", 504, ["namesake"]]]}
@@ -6815,6 +7169,7 @@
 {"book": "muslim", "pos": 3269, "wrong": [[0, 0, "ابو عوانه", 9608, ["namesake"]]]}
 {"book": "muslim", "pos": 3284, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "muslim", "pos": 3296, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
+{"book": "muslim", "pos": 3306, "wrong": [[0, 1, "يزيد (وهو ابن عبد الله بن اسامه بن الهاد)", 6379, ["namesake"]]]}
 {"book": "muslim", "pos": 3313, "wrong": [[0, 0, "ابو عوانه", 9608, ["namesake"]], [0, 2, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "muslim", "pos": 3319, "wrong": [[0, 3, "الاسود", 504, ["namesake"]]]}
 {"book": "muslim", "pos": 3342, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
@@ -6893,6 +7248,7 @@
 {"book": "muslim", "pos": 4505, "wrong": [[1, 3, "سفيان", 8880, ["namesake"]]]}
 {"book": "muslim", "pos": 4507, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "muslim", "pos": 4543, "wrong": [[0, 1, "ايوب", 9823, ["namesake"]]]}
+{"book": "muslim", "pos": 4549, "wrong": [[0, 1, "عاصم", 9064, ["namesake"]]]}
 {"book": "muslim", "pos": 4550, "wrong": [[0, 1, "سفيان", 8880, ["namesake"]]]}
 {"book": "muslim", "pos": 4551, "wrong": [[1, 0, "ابو عوانه", 9608, ["namesake"]]]}
 {"book": "muslim", "pos": 4554, "wrong": [[1, 0, "نافع", 5837, ["namesake"]]]}
@@ -6958,6 +7314,7 @@
 {"book": "nasai", "pos": 241, "wrong": [[0, 5, "عائشه قالت: خرجنا مع", 8417, ["name"]]]}
 {"book": "nasai", "pos": 254, "wrong": [[0, 5, "الحكم", 1336, ["namesake"]], [0, 7, "الاسود", 504, ["namesake"]]]}
 {"book": "nasai", "pos": 258, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
+{"book": "nasai", "pos": 260, "wrong": [[0, 9, "علي ﵁", 3954, ["name"]]]}
 {"book": "nasai", "pos": 274, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]], [0, 5, "الاسود", 504, ["namesake"]]]}
 {"book": "nasai", "pos": 282, "wrong": [[0, 5, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 285, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
@@ -6985,6 +7342,7 @@
 {"book": "nasai", "pos": 514, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 517, "wrong": [[0, 5, "ابيه قال: جاء رجل الي", 8616, ["name"]]]}
 {"book": "nasai", "pos": 525, "wrong": [[0, 1, "محمد", 4807, ["namesake"]]]}
+{"book": "nasai", "pos": 529, "wrong": [[0, 1, "حجاج", 10035, ["namesake"]]]}
 {"book": "nasai", "pos": 542, "wrong": [[0, 1, "اسماعيل", 439, ["namesake"]]]}
 {"book": "nasai", "pos": 544, "wrong": [[0, 4, "عائشه قالت: كن النساء يصلين مع", 8417, ["name"]]]}
 {"book": "nasai", "pos": 546, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
@@ -6995,6 +7353,7 @@
 {"book": "nasai", "pos": 625, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "nasai", "pos": 627, "wrong": [[1, 1, "ابراهيم -", 233, ["namesake"]]]}
 {"book": "nasai", "pos": 632, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "nasai", "pos": 640, "wrong": [[0, 1, "يزيد", 6423, ["namesake"]]]}
 {"book": "nasai", "pos": 641, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 647, "wrong": [[0, 5, "الاسود", 504, ["namesake"]]]}
 {"book": "nasai", "pos": 667, "wrong": [[0, 1, "اسماعيل", 423, ["namesake"]]]}
@@ -7026,7 +7385,7 @@
 {"book": "nasai", "pos": 847, "wrong": [[0, 4, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 854, "wrong": [[0, 4, "ابيه قال: شهدت مع", 6334, ["name"]]]}
 {"book": "nasai", "pos": 877, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]]]}
-{"book": "nasai", "pos": 882, "wrong": [[0, 1, "اسماعيل", 423, ["namesake"]]]}
+{"book": "nasai", "pos": 882, "wrong": [[0, 1, "اسماعيل", 423, ["namesake"]], [0, 2, "حجاج", 1054, ["namesake"]]]}
 {"book": "nasai", "pos": 897, "wrong": [[0, 2, "حماد", 1376, ["namesake"]]]}
 {"book": "nasai", "pos": 901, "wrong": [[0, 3, "خالد", 8717, ["namesake"]]]}
 {"book": "nasai", "pos": 913, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
@@ -7043,6 +7402,7 @@
 {"book": "nasai", "pos": 1069, "wrong": [[0, 1, "سفيان قال: حفظناه من الزهري", 8883, ["namesake"]]]}
 {"book": "nasai", "pos": 1071, "wrong": [[0, 2, "هشام", 6022, ["namesake"]], [0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 1088, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]]]}
+{"book": "nasai", "pos": 1099, "wrong": [[0, 1, "يزيد - وهو ابن هارون -", 6423, ["name"]]]}
 {"book": "nasai", "pos": 1105, "wrong": [[0, 3, "خالد", 8717, ["namesake"]]]}
 {"book": "nasai", "pos": 1119, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 1121, "wrong": [[0, 1, "محمد", 4807, ["namesake"]]]}
@@ -7054,6 +7414,7 @@
 {"book": "nasai", "pos": 1192, "wrong": [[0, 3, "اشعث", 529, ["namesake"]]]}
 {"book": "nasai", "pos": 1198, "wrong": [[0, 4, "يحيي", 9645, ["namesake"]], [1, 4, "يحيي", 9645, ["namesake"]], [2, 4, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 1205, "wrong": [[0, 3, "محمد", 9380, ["namesake"]]]}
+{"book": "nasai", "pos": 1206, "wrong": [[0, 6, "علي قال: كان لي من", 3954, ["name"]]]}
 {"book": "nasai", "pos": 1208, "wrong": [[0, 4, "ابيه قال: قال علي: كانت لي منزله من", 5850, ["name"]]]}
 {"book": "nasai", "pos": 1231, "wrong": [[0, 2, "اشعث", 534, ["namesake"]]]}
 {"book": "nasai", "pos": 1249, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]], [0, 3, "الحكم", 1336, ["namesake"]]]}
@@ -7064,15 +7425,16 @@
 {"book": "nasai", "pos": 1293, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "nasai", "pos": 1303, "wrong": [[0, 3, "اشعث", 529, ["namesake"]]]}
 {"book": "nasai", "pos": 1306, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
+{"book": "nasai", "pos": 1308, "wrong": [[1, 3, "علي -", 4007, ["namesake"]]]}
 {"book": "nasai", "pos": 1311, "wrong": [[1, 2, "ابراهيم -", null, ["namesake"]]]}
 {"book": "nasai", "pos": 1329, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]], [0, 2, "سفيان", 8880, ["namesake"]]]}
-{"book": "nasai", "pos": 1333, "wrong": [[0, 1, "خالد", 1493, ["namesake"]]]}
+{"book": "nasai", "pos": 1333, "wrong": [[0, 1, "خالد", 1493, ["namesake"]], [0, 3, "عاصم", 9064, ["namesake"]]]}
 {"book": "nasai", "pos": 1355, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "nasai", "pos": 1361, "wrong": [[0, 2, "هشام", 6022, ["namesake"]], [1, 2, "هشام", 6022, ["namesake"]], [2, 2, "هشام", 6022, ["namesake"]]]}
 {"book": "nasai", "pos": 1366, "wrong": [[0, 5, "نافع", 5837, ["namesake"]]]}
 {"book": "nasai", "pos": 1378, "wrong": [[0, 3, "خالد", 8717, ["namesake"]]]}
 {"book": "nasai", "pos": 1399, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}
-{"book": "nasai", "pos": 1405, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]], [1, 3, "يحيي", 9645, ["namesake"]], [2, 3, "يحيي", 9645, ["namesake"]]]}
+{"book": "nasai", "pos": 1405, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]], [1, 2, "علي -", 3983, ["namesake"]], [1, 3, "يحيي", 9645, ["namesake"]], [2, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 1406, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 1426, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "nasai", "pos": 1440, "wrong": [[0, 5, "سفيان", 8880, ["namesake"]]]}
@@ -7080,6 +7442,7 @@
 {"book": "nasai", "pos": 1444, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "nasai", "pos": 1455, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]], [0, 2, "اسماعيل", 446, ["namesake"]]]}
 {"book": "nasai", "pos": 1463, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]]]}
+{"book": "nasai", "pos": 1464, "wrong": [[0, 4, "عطاء", 9811, ["namesake"]]]}
 {"book": "nasai", "pos": 1499, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]], [0, 4, "ابيه قال: ارسلني فلان الي ابن عباس اساله", null, ["name"]]]}
 {"book": "nasai", "pos": 1513, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 1519, "wrong": [[0, 1, "اسماعيل", 439, ["namesake"]]]}
@@ -7095,6 +7458,7 @@
 {"book": "nasai", "pos": 1602, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "nasai", "pos": 1607, "wrong": [[0, 1, "محمد", 4807, ["namesake"]]]}
 {"book": "nasai", "pos": 1613, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "nasai", "pos": 1619, "wrong": [[0, 1, "يزيد", 6423, ["namesake"]]]}
 {"book": "nasai", "pos": 1632, "wrong": [[0, 1, "يحيي", 9620, ["namesake"]]]}
 {"book": "nasai", "pos": 1642, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]]]}
 {"book": "nasai", "pos": 1651, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
@@ -7142,6 +7506,7 @@
 {"book": "nasai", "pos": 1927, "wrong": [[0, 2, "اشعث", 529, ["namesake"]]]}
 {"book": "nasai", "pos": 1929, "wrong": [[0, 3, "الحسن", 8664, ["namesake"]]]}
 {"book": "nasai", "pos": 1934, "wrong": [[0, 1, "اسماعيل", 423, ["namesake"]]]}
+{"book": "nasai", "pos": 1942, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "nasai", "pos": 1945, "wrong": [[0, 2, "هشام", 6022, ["namesake"]]]}
 {"book": "nasai", "pos": 1961, "wrong": [[0, 1, "اسماعيل", 423, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "nasai", "pos": 1967, "wrong": [[0, 1, "سويد", 2360, ["namesake"]]]}
@@ -7164,7 +7529,7 @@
 {"book": "nasai", "pos": 2109, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]], [0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "nasai", "pos": 2114, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 2123, "wrong": [[0, 2, "اسماعيل", 446, ["namesake"]]]}
-{"book": "nasai", "pos": 2125, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
+{"book": "nasai", "pos": 2125, "wrong": [[0, 2, "علي - هو ابن المبارك -", 3983, ["namesake"]], [0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 2126, "wrong": [[0, 1, "محمد", null, ["namesake"]]]}
 {"book": "nasai", "pos": 2128, "wrong": [[0, 1, "محمد", 4807, ["namesake"]]]}
 {"book": "nasai", "pos": 2130, "wrong": [[0, 1, "محمد", 4807, ["namesake"]]]}
@@ -7190,13 +7555,13 @@
 {"book": "nasai", "pos": 2239, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 2248, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 2251, "wrong": [[0, 4, "يحيي", 9645, ["namesake"]]]}
-{"book": "nasai", "pos": 2253, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
+{"book": "nasai", "pos": 2253, "wrong": [[0, 2, "علي", 3983, ["namesake"]], [0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 2254, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 2255, "wrong": [[0, 6, "ابيه قال: قدمت علي", 4153, ["name"]]]}
 {"book": "nasai", "pos": 2256, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 2257, "wrong": [[0, 4, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 2258, "wrong": [[0, 4, "يحيي", 9645, ["namesake"]]]}
-{"book": "nasai", "pos": 2260, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
+{"book": "nasai", "pos": 2260, "wrong": [[0, 2, "علي", 3983, ["namesake"]], [0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 2261, "wrong": [[0, 3, "ايوب", 9823, ["namesake"]]]}
 {"book": "nasai", "pos": 2263, "wrong": [[0, 3, "ايوب", 9823, ["namesake"]]]}
 {"book": "nasai", "pos": 2274, "wrong": [[0, 1, "سويد", 2360, ["namesake"]], [0, 4, "الحكم", 1336, ["namesake"]]]}
@@ -7227,9 +7592,11 @@
 {"book": "nasai", "pos": 2475, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "nasai", "pos": 2477, "wrong": [[0, 9, "سعيد وابي سلمه", 8870, ["namesake"]]]}
 {"book": "nasai", "pos": 2494, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "nasai", "pos": 2500, "wrong": [[0, 2, "يزيد", 9661, ["namesake"]]]}
 {"book": "nasai", "pos": 2502, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 2503, "wrong": [[0, 6, "نافع", 5837, ["namesake"]]]}
 {"book": "nasai", "pos": 2505, "wrong": [[0, 2, "شعيب", 2438, ["namesake"]]]}
+{"book": "nasai", "pos": 2506, "wrong": [[0, 1, "يزيد - وهو ابن زريع -", 6358, ["name"]]]}
 {"book": "nasai", "pos": 2511, "wrong": [[0, 2, "الحسين", 8677, ["namesake"]]]}
 {"book": "nasai", "pos": 2518, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "nasai", "pos": 2531, "wrong": [[0, 3, "خالد", 8717, ["namesake"]]]}
@@ -7318,10 +7685,12 @@
 {"book": "nasai", "pos": 3159, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 3178, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3179, "wrong": [[0, 1, "سفيان قال: حفظناه من عمرو", 8883, ["namesake"]]]}
+{"book": "nasai", "pos": 3180, "wrong": [[0, 4, "عطاء", 9811, ["namesake"]], [1, 4, "عطاء", 9811, ["namesake"]]]}
 {"book": "nasai", "pos": 3182, "wrong": [[0, 4, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "nasai", "pos": 3186, "wrong": [[0, 3, "ابراهيم", 8601, ["namesake"]]]}
 {"book": "nasai", "pos": 3194, "wrong": [[0, 1, "حماد", 1375, ["namesake"]]]}
 {"book": "nasai", "pos": 3205, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
+{"book": "nasai", "pos": 3209, "wrong": [[0, 2, "يزيد - وهو ابن كيسان -", 9672, ["name"]]]}
 {"book": "nasai", "pos": 3211, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3213, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "nasai", "pos": 3217, "wrong": [[0, 2, "هشام", 6013, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
@@ -7341,6 +7710,7 @@
 {"book": "nasai", "pos": 3351, "wrong": [[0, 3, "ايوب", 9823, ["namesake"]], [0, 4, "عكرمه", 9152, ["namesake"]]]}
 {"book": "nasai", "pos": 3352, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3357, "wrong": [[0, 1, "اسماعيل", 439, ["namesake"]]]}
+{"book": "nasai", "pos": 3359, "wrong": [[0, 4, "علي ﵁ قال: جهز", 3954, ["name"]]]}
 {"book": "nasai", "pos": 3367, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}
 {"book": "nasai", "pos": 3369, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3373, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
@@ -7350,6 +7720,7 @@
 {"book": "nasai", "pos": 3392, "wrong": [[1, 2, "سفيان", 8880, ["namesake"]], [2, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3393, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3406, "wrong": [[0, 3, "حماد", 8694, ["namesake"]], [0, 5, "عائشه", 8417, ["namesake"]]]}
+{"book": "nasai", "pos": 3416, "wrong": [[0, 3, "عاصم قال: قال الشعبي:", 9064, ["namesake"]]]}
 {"book": "nasai", "pos": 3423, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "nasai", "pos": 3424, "wrong": [[0, 5, "الاسود", 504, ["namesake"]]]}
 {"book": "nasai", "pos": 3449, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]], [0, 2, "ايوب", 9823, ["namesake"]]]}
@@ -7357,6 +7728,7 @@
 {"book": "nasai", "pos": 3478, "wrong": [[0, 3, "ايوب", 9823, ["namesake"]]]}
 {"book": "nasai", "pos": 3479, "wrong": [[0, 3, "ايوب", 9823, ["namesake"]]]}
 {"book": "nasai", "pos": 3482, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
+{"book": "nasai", "pos": 3485, "wrong": [[1, 2, "حجاج", 1054, ["namesake"]], [2, 2, "حجاج", 1054, ["namesake"]]]}
 {"book": "nasai", "pos": 3487, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3529, "wrong": [[0, 1, "محمد", 4807, ["namesake"]]]}
 {"book": "nasai", "pos": 3530, "wrong": [[0, 6, "نافع", 5837, ["namesake"]]]}
@@ -7390,7 +7762,7 @@
 {"book": "nasai", "pos": 3722, "wrong": [[0, 1, "اسماعيل", 439, ["namesake"]], [0, 2, "محمد", 9421, ["namesake"]]]}
 {"book": "nasai", "pos": 3724, "wrong": [[0, 1, "محمد", 4807, ["namesake"]]]}
 {"book": "nasai", "pos": 3735, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]]]}
-{"book": "nasai", "pos": 3744, "wrong": [[0, 2, "هشام", 6013, ["namesake"]]]}
+{"book": "nasai", "pos": 3744, "wrong": [[0, 1, "يزيد", 6423, ["namesake"]], [0, 2, "هشام", 6013, ["namesake"]]]}
 {"book": "nasai", "pos": 3763, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "nasai", "pos": 3772, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3777, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
@@ -7412,6 +7784,7 @@
 {"book": "nasai", "pos": 3904, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3910, "wrong": [[0, 3, "ايوب", 9823, ["namesake"]]]}
 {"book": "nasai", "pos": 3930, "wrong": [[0, 3, "عائشه تقول: الا ا", 8417, ["name"]]]}
+{"book": "nasai", "pos": 3932, "wrong": [[0, 2, "عاصم", 2646, ["namesake"]]]}
 {"book": "nasai", "pos": 3953, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3956, "wrong": [[0, 3, "يعلي", 6475, ["namesake"]]]}
 {"book": "nasai", "pos": 3957, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
@@ -7419,6 +7792,7 @@
 {"book": "nasai", "pos": 3971, "wrong": [[0, 1, "يعلي", 6470, ["namesake"]]]}
 {"book": "nasai", "pos": 3980, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3981, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "nasai", "pos": 3982, "wrong": [[0, 1, "يزيد", 6423, ["namesake"]]]}
 {"book": "nasai", "pos": 3983, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3984, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 3992, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
@@ -7502,6 +7876,7 @@
 {"book": "nasai", "pos": 4605, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "nasai", "pos": 4612, "wrong": [[0, 4, "الاسود", 504, ["namesake"]]]}
 {"book": "nasai", "pos": 4615, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
+{"book": "nasai", "pos": 4616, "wrong": [[0, 2, "عطاء", 9811, ["namesake"]]]}
 {"book": "nasai", "pos": 4627, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 4636, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 4645, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
@@ -7532,6 +7907,7 @@
 {"book": "nasai", "pos": 4894, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 4896, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 4897, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "nasai", "pos": 4903, "wrong": [[0, 4, "عطاء", 9811, ["namesake"]]]}
 {"book": "nasai", "pos": 4916, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 4917, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 4922, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
@@ -7563,6 +7939,8 @@
 {"book": "nasai", "pos": 5109, "wrong": [[0, 4, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 5115, "wrong": [[0, 1, "اسماعيل", 439, ["namesake"]]]}
 {"book": "nasai", "pos": 5117, "wrong": [[0, 2, "زكريا", 1855, ["namesake"]], [0, 4, "هبيره", 5994, ["namesake"]]]}
+{"book": "nasai", "pos": 5123, "wrong": [[0, 5, "علي قال: نهاني حبي صلي الله عليه وسلم", 3954, ["name"]]]}
+{"book": "nasai", "pos": 5129, "wrong": [[0, 4, "علي ﵁ قال: نهاني", 3954, ["name"]], [1, 4, "علي ﵁ قال: نهاني", 3954, ["name"]], [2, 4, "علي ﵁ قال: نهاني", 3954, ["name"]]]}
 {"book": "nasai", "pos": 5130, "wrong": [[0, 3, "ايوب", 9823, ["namesake"]]]}
 {"book": "nasai", "pos": 5131, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]], [1, 3, "يحيي", 9645, ["namesake"]], [2, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 5133, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]]]}
@@ -7596,7 +7974,7 @@
 {"book": "nasai", "pos": 5325, "wrong": [[0, 2, "هشام", 6022, ["namesake"]], [1, 2, "هشام", 6022, ["namesake"]], [2, 2, "هشام", 6022, ["namesake"]]]}
 {"book": "nasai", "pos": 5328, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 5334, "wrong": [[0, 1, "اسماعيل", 423, ["namesake"]]]}
-{"book": "nasai", "pos": 5343, "wrong": [[0, 2, "هشام", 6013, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
+{"book": "nasai", "pos": 5343, "wrong": [[0, 1, "يزيد", 6423, ["namesake"]], [0, 2, "هشام", 6013, ["namesake"]], [0, 3, "محمد", 9380, ["namesake"]]]}
 {"book": "nasai", "pos": 5347, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 5348, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "nasai", "pos": 5351, "wrong": [[0, 2, "شعيب", 2438, ["namesake"]]]}
@@ -7609,10 +7987,12 @@
 {"book": "nasai", "pos": 5392, "wrong": [[0, 2, "اسرائيل", 407, ["namesake"]]]}
 {"book": "nasai", "pos": 5428, "wrong": [[0, 6, "اسرائيل", 407, ["namesake"]]]}
 {"book": "nasai", "pos": 5437, "wrong": [[0, 3, "محمد", 9380, ["namesake"]]]}
+{"book": "nasai", "pos": 5446, "wrong": [[0, 3, "عاصم", 9064, ["namesake"]]]}
 {"book": "nasai", "pos": 5450, "wrong": [[0, 1, "يحيي", 9637, ["namesake"]]]}
 {"book": "nasai", "pos": 5451, "wrong": [[0, 1, "اسماعيل", 439, ["namesake"]]]}
 {"book": "nasai", "pos": 5486, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
-{"book": "nasai", "pos": 5499, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]], [1, 3, "يحيي", 9645, ["namesake"]], [2, 3, "يحيي", 9645, ["namesake"]]]}
+{"book": "nasai", "pos": 5499, "wrong": [[0, 3, "يحيي", 9645, ["namesake"]], [1, 2, "علي -", 3983, ["namesake"]], [1, 3, "يحيي", 9645, ["namesake"]], [2, 3, "يحيي", 9645, ["namesake"]]]}
+{"book": "nasai", "pos": 5505, "wrong": [[0, 1, "يزيد", 6423, ["namesake"]]]}
 {"book": "nasai", "pos": 5508, "wrong": [[0, 2, "هشام", 6022, ["namesake"]]]}
 {"book": "nasai", "pos": 5513, "wrong": [[0, 2, "هشام", 6022, ["namesake"]], [0, 3, "يحيي", 9645, ["namesake"]]]}
 {"book": "nasai", "pos": 5520, "wrong": [[0, 1, "ابن عليه", 423, ["namesake"]]]}
@@ -7677,6 +8057,7 @@
 {"book": "tirmidhi", "pos": 36, "wrong": [[0, 4, "ابيه قال: قال النب", null, ["name"]]]}
 {"book": "tirmidhi", "pos": 40, "wrong": [[0, 4, "سفيان", 8880, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 60, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 61, "wrong": [[0, 3, "عاصم", 9064, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 66, "wrong": [[0, 4, "مجاهد", 5337, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 103, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 110, "wrong": [[0, 3, "ابراهيم", 8601, ["namesake"]]]}
@@ -7684,6 +8065,7 @@
 {"book": "tirmidhi", "pos": 114, "wrong": [[0, 3, "نافع", 5837, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 124, "wrong": [[0, 2, "نافع", 5837, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 125, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]], [0, 5, "الاسود", 504, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 138, "wrong": [[0, 3, "علي قال: كان", 3954, ["name"]], [1, 3, "علي قال: كان", 3954, ["name"]], [2, 3, "علي قال: كان", 3954, ["name"]]]}
 {"book": "tirmidhi", "pos": 146, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 152, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 177, "wrong": [[0, 3, "حنش", 1227, ["namesake"]]]}
@@ -7717,6 +8099,7 @@
 {"book": "tirmidhi", "pos": 657, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 661, "wrong": [[0, 4, "نافع", 5837, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 665, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 679, "wrong": [[0, 9, "عاصم", 9064, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 680, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 684, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 703, "wrong": [[0, 3, "محمد", 5038, ["namesake"]], [0, 4, "نافع", 5837, ["namesake"]]]}
@@ -7734,7 +8117,7 @@
 {"book": "tirmidhi", "pos": 834, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 847, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 850, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
-{"book": "tirmidhi", "pos": 851, "wrong": [[0, 3, "ابراهيم", 8601, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 851, "wrong": [[0, 3, "ابراهيم", 8601, ["namesake"]], [0, 4, "عاصم", 9064, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 860, "wrong": [[0, 2, "سفيان", 8880, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 881, "wrong": [[0, 2, "ايوب", 9823, ["namesake"]], [0, 3, "عكرمه", 9152, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 887, "wrong": [[0, 3, "الحكم", 1336, ["namesake"]]]}

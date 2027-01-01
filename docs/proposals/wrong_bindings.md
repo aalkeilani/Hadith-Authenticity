@@ -165,7 +165,7 @@ father (511 pairs of name and row). I judged the 241 pairs with two links or mor
 | the row's man, called after his grandfather («right») | 286 |
 | open | 6 |
 
-The 2,612 stand on 2,422 hadiths, 2,018 of them scored. 2,480 name the man who is meant. 44,566 of the 60,842 scored hadiths now rest on at least one marked link (43,987 before).
+The 2,612 stand on 2,422 hadiths, 2,018 of them scored. 2,480 name the man who is meant. 44,705 of the 60,842 scored hadiths now rest on at least one marked link (44,127 without B38; counted again in B39).
 In 1,159 of the 2,018 the wrong man was the chain's low point, the link the score depends on most.
 
 | Written | Bound to | Meant | Links |

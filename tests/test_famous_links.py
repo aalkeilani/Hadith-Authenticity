@@ -57,9 +57,9 @@ class TestRules(unittest.TestCase):
 
 class TestDelivered(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual((REPORT["listed"], REPORT["total"]), (3244, {"links": 2997, "hadiths": 2689, "scored": 2464}))
-        self.assertEqual(REPORT["verdicts"], {"name": 2021, "namesake": 976, "open": 55, "right": 192})
-        self.assertEqual(sum(REPORT["places"]["last"].values()), 2633)             # B24 counted 1,849: it did not see «أبو هريرة»
+        self.assertEqual((REPORT["listed"], REPORT["total"]), (3243, {"links": 2996, "hadiths": 2688, "scored": 2463}))
+        self.assertEqual(REPORT["verdicts"], {"name": 2021, "namesake": 975, "open": 55, "right": 192})
+        self.assertEqual(sum(REPORT["places"]["last"].values()), 2632)             # B39 judges one more; B24 counted 1,849: it did not see «أبو هريرة»
         lines = [line for rules in T.read_table().values() for line in rules]
         self.assertEqual({v: sum(line[3] for line in lines if line[4] == v) for v in REPORT["verdicts"]}, REPORT["verdicts"])
         self.assertEqual((len(LINES), len(LINKS)), (REPORT["total"]["hadiths"], REPORT["total"]["links"]))

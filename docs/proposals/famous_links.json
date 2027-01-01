@@ -1,20 +1,20 @@
 {
- "listed": 3244,
+ "listed": 3243,
  "total": {
-  "links": 2997,
-  "hadiths": 2689,
-  "scored": 2464
+  "links": 2996,
+  "hadiths": 2688,
+  "scored": 2463
  },
  "verdicts": {
   "name": 2021,
-  "namesake": 976,
+  "namesake": 975,
   "open": 55,
   "right": 192
  },
  "places": {
   "last": {
    "name": 1736,
-   "namesake": 798,
+   "namesake": 797,
    "open": 47,
    "right": 52
   },
@@ -30,10 +30,10 @@
    "right": 128
   }
  },
- "likely row": 2993,
+ "likely row": 2992,
  "scored with any marked link": {
-  "before": 42833,
-  "now": 43218
+  "before": 42975,
+  "now": 43360
  },
  "books": {
   "bukhari": {
@@ -72,9 +72,9 @@
    "scored": 228
   },
   "darimi": {
-   "links": 294,
-   "hadiths": 273,
-   "scored": 263
+   "links": 293,
+   "hadiths": 272,
+   "scored": 262
   },
   "ibn_khuzayma": {
    "links": 488,
@@ -296,9 +296,6 @@
   },
   "عبد الله بن عباس 3116": {
    "9106": 1
-  },
-  "علي 9164": {
-   "3954": 1
   },
   "عمرو بن العاص 4187": {
    "4199": 1

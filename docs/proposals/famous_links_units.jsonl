@@ -693,7 +693,6 @@
 {"book": "darimi", "pos": 43, "wrong": [[0, 4, "أنس بن مالك", 574, ["namesake"]]]}
 {"book": "darimi", "pos": 77, "wrong": [[0, 4, "أبو سعيد الخدري", 8826, ["name"]]]}
 {"book": "darimi", "pos": 165, "wrong": [[0, 5, "ابن عمر", 3482, ["name"]]]}
-{"book": "darimi", "pos": 181, "wrong": [[0, 4, "علي", 3954, ["namesake"]]]}
 {"book": "darimi", "pos": 184, "wrong": [[0, 4, "ابن عمر", 3482, ["name"]]]}
 {"book": "darimi", "pos": 245, "wrong": [[0, 5, "أبو أمامة", 9028, ["namesake"]]]}
 {"book": "darimi", "pos": 256, "wrong": [[0, 4, "تميم الداري", 782, ["name"]]]}

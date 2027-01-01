@@ -1,4 +1,4 @@
-"""B23, B27, B32: one-word given names such as «الأسود» that go to a wrong man of that name (tools/audits/given_names.py)."""
+"""B23, B27, B32, B39: one-word given names such as «الأسود» that go to a wrong man of that name (tools/audits/given_names.py)."""
 import json
 import sys
 import tempfile
@@ -63,8 +63,8 @@ class TestJudge(unittest.TestCase):
 
 class TestDelivered(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual((REPORT["listed"], REPORT["total"]), (15965, {"links": 9248, "hadiths": 7928, "scored": 6520}))
-        self.assertEqual(REPORT["verdicts"], {"name": 79, "namesake": 9169, "open": 145, "right": 5439, "unread": 1133})
+        self.assertEqual((REPORT["listed"], REPORT["total"]), (16988, {"links": 9728, "hadiths": 8311, "scored": 6816}))
+        self.assertEqual(REPORT["verdicts"], {"name": 123, "namesake": 9605, "open": 148, "right": 5979, "unread": 1133})
         lines = [line for rules in TABLE.values() for line in rules]
         self.assertEqual({v: sum(line[3] for line in lines if line[4] == v) for v in REPORT["verdicts"]}, REPORT["verdicts"])
         self.assertEqual((len(LINES), len(LINKS)), (REPORT["total"]["hadiths"], REPORT["total"]["links"]))
@@ -113,10 +113,36 @@ class TestDelivered(unittest.TestCase):
         self.assertEqual((len(aisha), {w[0].split()[0] for w in aisha}), (47, {"عائشه"}))
 
     def test_a_father_who_is_a_stranger(self):
-        fathers = {k: w for k, w in LINKS.items() if w[2] == ["name"] and w[1] != 8417}
+        fathers = {k: w for k, w in LINKS.items() if w[2] == ["name"] and w[0].split()[0] in ("ابيه", "أبيه")}
         self.assertEqual({w[0].split()[0] for w in fathers.values()}, {"ابيه"})
         self.assertEqual((len(fathers), fathers["ahmad", 16209, 0, 3][1]), (32, 8899))          # Iyas from his father: Salama b. al-Akwa'
         self.assertEqual({line[4] for line in TABLE["ابيه", 6624]}, {"right"})                    # Abu Bakr b. 'Abd al-Rahman is the father there
+
+    def test_ali_yazid_ata_asim_and_hajjaj(self):                                  # B39
+        for key, likely in ((("bukhari", 139, 0, 0), 3960),            # Bukhari's teacher 'Ali from Sufyan: Ibn al-Madini
+                            (("ahmad", 8659, 0, 0), 9160),             # Ahmad's 'Ali from Warqa': b. Hafs
+                            (("ahmad", 24925, 0, 0), 9164),            # 'Ali from Khalid: b. 'Asim
+                            (("bukhari", 1869, 0, 2), 3983),           # 'Ali from Yahya: Ibn al-Mubarak
+                            (("ibn_hibban", 5950, 0, 1), 3908),        # the corrected text says b. Hujr
+                            (("bukhari", 10, 0, 2), 9661),             # al-Layth from Yazid: b. Abi Habib
+                            (("ahmad", 1208, 0, 0), 6423),             # Ahmad's Yazid: b. Harun
+                            (("bukhari", 1111, 0, 3), 9811),           # Ibn Jurayj from 'Ata' from 'Ubayd: b. Abi Rabah
+                            (("bukhari", 6169, 0, 2), 9064),           # 'Asim from Abu 'Uthman: al-Ahwal
+                            (("ahmad", 15404, 0, 2), 2646),            # 'Asim from Ibn 'Amir: b. 'Ubayd Allah
+                            (("ahmad", 136, 0, 0), 10035),             # Ahmad's Hajjaj from al-Layth: al-A'war
+                            (("bukhari", 713, 0, 0), 1057),            # Bukhari's Hajjaj: b. al-Minhal
+                            (("nasai", 882, 0, 2), 1054)):             # Ibn 'Ulayya from Hajjaj from Abu al-Zubayr: al-Sawwaf
+            self.assertEqual(LINKS[key][1:], [likely, ["namesake"]], key)
+        self.assertEqual(LINKS["bukhari", 6411, 0, 0][1:], [None, ["namesake"]])  # not Ibn al-Madini either
+        for key in (("abudawud", 2423, 0, 0),                          # here Yazid is b. Zuray', though the chain lacks his student
+                    ("ahmad", 14062, 0, 0),                            # the text has Nasr b. Bab before Hajjaj: b. Arta'a
+                    ("ahmad", 912, 0, 3), ("darimi", 2923, 0, 4), ("nasai", 1052, 0, 1)):
+            self.assertNotIn(key, LINKS)
+
+    def test_ali_on_a_row_of_somebody_else(self):
+        rows = {2565, 4160, 8085, 8088, 9123, 9152, 9214, 9722, 9807}
+        self.assertEqual({line[5] for row in rows for line in TABLE["علي", row]}, {3954, 3983})
+        self.assertEqual({line[4] for row in rows for line in TABLE["علي", row]}, {"name"})
 
 
 if __name__ == "__main__":

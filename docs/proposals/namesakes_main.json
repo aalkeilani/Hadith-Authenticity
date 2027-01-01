@@ -2,67 +2,67 @@
  "status": "a check of main, nothing canonical",
  "commit": "3adbc448ad71a902ace9be7c25b1bb99f85378af",
  "commit date": "2026-12-28",
- "links": 59056,
+ "links": 63980,
  "verdicts": {
-  "right": 50430,
-  "wrong": 5099,
-  "not read": 2844,
+  "right": 52041,
+  "not read": 6025,
+  "wrong": 5229,
   "second row": 494,
-  "open": 189
+  "open": 191
  },
  "wrong by table": {
-  "given names": 2772,
-  "main": 2143,
+  "given names": 2885,
+  "main": 2160,
   "by-names": 184
  },
- "hadiths with a wrong link": 4586,
- "of them scored with it": 3748,
+ "hadiths with a wrong link": 4673,
+ "of them scored with it": 3821,
  "scored hadiths": 63495,
- "likely row": 5047,
+ "likely row": 5172,
  "books": {
   "bukhari": {
-   "links": 6826,
-   "wrong": 407
+   "links": 7085,
+   "wrong": 416
   },
   "muslim": {
-   "links": 5880,
-   "wrong": 289
+   "links": 6152,
+   "wrong": 297
   },
   "abudawud": {
-   "links": 3916,
-   "wrong": 195
+   "links": 4124,
+   "wrong": 201
   },
   "tirmidhi": {
-   "links": 2561,
+   "links": 2730,
    "wrong": 207
   },
   "nasai": {
-   "links": 5488,
-   "wrong": 423
+   "links": 5910,
+   "wrong": 432
   },
   "ibnmajah": {
-   "links": 2352,
-   "wrong": 46
+   "links": 2539,
+   "wrong": 47
   },
   "ahmad": {
-   "links": 20207,
-   "wrong": 2880
+   "links": 22923,
+   "wrong": 2956
   },
   "muwatta": {
    "links": 666,
    "wrong": 3
   },
   "darimi": {
-   "links": 2872,
-   "wrong": 201
-  },
-  "ibn_khuzayma": {
-   "links": 3147,
+   "links": 3190,
    "wrong": 202
   },
+  "ibn_khuzayma": {
+   "links": 3341,
+   "wrong": 217
+  },
   "ibn_hibban": {
-   "links": 5141,
-   "wrong": 246
+   "links": 5320,
+   "wrong": 251
   }
  },
  "pairs": [
@@ -367,6 +367,20 @@
    "other": {}
   },
   {
+   "name": "عطاء",
+   "row": 9812,
+   "heading": "- خ : عطاء بن السايب بن مالك ، ويقال: ابن زيد، ويقال: ابن يز",
+   "wrong": 43,
+   "meant": {
+    "9811": 40,
+    "None": 3
+   },
+   "other": {
+    "right": 38,
+    "open": 1
+   }
+  },
+  {
    "name": "حسين",
    "row": 2948,
    "heading": "- ع: عبد الله بن عبد الرحمن بن ابي حسين بن الحارث بن عامر بن",
@@ -425,6 +439,32 @@
    },
    "other": {
     "right": 64
+   }
+  },
+  {
+   "name": "يزيد",
+   "row": 6358,
+   "heading": "- ع: يزيد بن زريع العيشي ، ابو معاويه البصري، من بكر بن وايل",
+   "wrong": 36,
+   "meant": {
+    "6423": 36
+   },
+   "other": {
+    "right": 82
+   }
+  },
+  {
+   "name": "حجاج",
+   "row": 9825,
+   "heading": "حجاج بن ارطاه بن ثور بن هبيره بن شراحيل بن كعب بن سلامان بن ",
+   "wrong": 35,
+   "meant": {
+    "10035": 25,
+    "10039": 6,
+    "10032": 4
+   },
+   "other": {
+    "right": 282
    }
   },
   {
@@ -685,6 +725,21 @@
    "other": {}
   },
   {
+   "name": "علي",
+   "row": 3954,
+   "heading": "- ع: علي بن ابي طالب ، واسمه عبد مناف بن عبد المطلب بن هاشم ",
+   "wrong": 10,
+   "meant": {
+    "9164": 5,
+    "3960": 2,
+    "None": 2,
+    "3908": 1
+   },
+   "other": {
+    "right": 904
+   }
+  },
+  {
    "name": "ابراهيم",
    "row": 212,
    "heading": "- ع: ابراهيم بن طهمان بن شعبه الخراساني، ابو سعيد الهروي . و",
@@ -871,6 +926,20 @@
    "other": {}
   },
   {
+   "name": "عاصم",
+   "row": 2635,
+   "heading": "- ع: عاصم بن بهدله ، وهو ابن ابي النجود الاسدي، مولاهم، الكو",
+   "wrong": 3,
+   "meant": {
+    "9064": 2,
+    "2653": 1
+   },
+   "other": {
+    "right": 299,
+    "open": 1
+   }
+  },
+  {
    "name": "عبده",
    "row": 3589,
    "heading": "- بخ س: عبده بن عبد الرحيم بن حسان المروزي ، ابو سعيد • نزيل",
@@ -963,6 +1032,16 @@
    "other": {
     "right": 32
    }
+  },
+  {
+   "name": "علي",
+   "row": 3986,
+   "heading": "- ت - علي بن مجاهد بن مسلم بن رفيع الكابلي ، ابو مجاهد الكند",
+   "wrong": 2,
+   "meant": {
+    "3954": 2
+   },
+   "other": {}
   },
   {
    "name": "ابراهيم",
@@ -1172,6 +1251,16 @@
    }
   },
   {
+   "name": "عطاء",
+   "row": 9815,
+   "heading": "- ع: عطاء بن ابي مسلم الخراساني ، ابو ايوب، ويقال: ابو عثمان",
+   "wrong": 1,
+   "meant": {
+    "9811": 1
+   },
+   "other": {}
+  },
+  {
    "name": "يحيي",
    "row": 9637,
    "heading": "- ع: يحيي بن سعيد بن فروخ القطان التميمي ، ابو سعيد البصري ا",
@@ -1185,14 +1274,14 @@
   }
  ],
  "marks of the Explorer": {
-  "marks": 10114,
-  "same wrong row": 1827,
-  "likely row": 6636,
+  "marks": 10594,
+  "same wrong row": 1909,
+  "likely row": 6942,
   "another wrong row": 556,
   "another row, right": 238,
-  "another row, not judged": 312,
-  "no row": 0,
-  "not compared": 545
+  "another row, not judged": 331,
+  "no row": 6,
+  "not compared": 612
  },
  "marks by name": {
   "سفيان": {
@@ -1291,6 +1380,12 @@
    "not compared": 4,
    "another wrong row": 2
   },
+  "يزيد": {
+   "likely row": 103,
+   "same wrong row": 30,
+   "another row, not judged": 5,
+   "not compared": 4
+  },
   "المسعودي": {
    "likely row": 122,
    "another row, not judged": 11,
@@ -1300,6 +1395,18 @@
    "same wrong row": 100,
    "another wrong row": 11,
    "not compared": 5
+  },
+  "حجاج": {
+   "likely row": 72,
+   "same wrong row": 19,
+   "not compared": 16,
+   "another row, not judged": 4
+  },
+  "علي": {
+   "likely row": 69,
+   "not compared": 15,
+   "another row, not judged": 7,
+   "same wrong row": 6
   },
   "المقبري": {
    "likely row": 82,
@@ -1343,6 +1450,11 @@
    "another row, not judged": 4,
    "not compared": 1
   },
+  "عطاء": {
+   "same wrong row": 27,
+   "likely row": 18,
+   "not compared": 4
+  },
   "عائشه": {
    "likely row": 41,
    "not compared": 4
@@ -1357,6 +1469,11 @@
    "another row, not judged": 1,
    "not compared": 1,
    "same wrong row": 1
+  },
+  "عاصم": {
+   "likely row": 34,
+   "not compared": 3,
+   "another row, not judged": 2
   },
   "اسرائيل": {
    "likely row": 31,

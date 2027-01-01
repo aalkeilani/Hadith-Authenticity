@@ -73,7 +73,7 @@ class TestDelivered(unittest.TestCase):
                               (("ahmad", 11614, 0, 0), [3771, ["namesake"]]),          # ... also where the reader dropped the man after him
                               (("tirmidhi", 1990, 0, 3), [9328, ["namesake"]]),        # Sharik from Layth: b. Abi Sulaym
                               (("ahmad", 19542, 0, 1), [8627, ["namesake"]]),          # Bahz from his father: b. Hakim
-                              (("ahmad", 6124, 0, 0), [None, ["namesake"]]),           # Ahmad's Hajjaj: al-A'war, who has no row
+                              (("ahmad", 6124, 0, 0), [10035, ["namesake"]]),           # Ahmad's Hajjaj: al-A'war, row 10035 (B39)
                               (("ibn_hibban", 5698, 0, 0), [None, ["name"]]),          # Ibn Hibban's teacher Ibn Qutayba, not al-Asma'i
                               (("bukhari", 2178, 0, 0), [463, ["namesake"]]),          # Bukhari's Isma'il from Malik: Ibn Abi Uways
                               (("bukhari", 18, 0, 0), [4936, ["namesake"]]),           # B37: his teacher Ibn Salam, not the younger one
