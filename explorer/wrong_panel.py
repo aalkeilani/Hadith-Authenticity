@@ -1,4 +1,4 @@
-"""A10, A11, A12, B13, A13, B15, B18, B22, B23, B28, B31: links that go to the wrong man (B10, B11, D6, B13, B14, B15, B18, B22, B23, B28 and B31 audits, NOT canonical), for display.
+"""A10, A11, A12, B13, A13, B15, B18, B22, B23, B28, B31, B38: links that go to the wrong man (B10, B11, D6, B13, B14, B15, B18, B22, B23, B28, B31 and B38 audits, NOT canonical), for display.
 
 Reads docs/proposals/wrong_bindings_units.jsonl: for each hadith the links whose
 written name cannot be the name of the row they go to, and the row that is likely
@@ -28,7 +28,8 @@ their likely rows were chosen by hand too. docs/proposals/by_name_links_units.js
 linked to an entry for unnamed people; its own check «self» says that the row opens with the person in the text, but is
 about the people that person does not name. docs/proposals/given_names_units.jsonl (B23) is the same as B18's file for
 one-word given names such as «al-Aswad» or «Ayyub», and docs/proposals/famous_links_units.jsonl (B28) for famous Companions such as «Ibn ʿUmar».
-docs/proposals/two_man_links_units.jsonl (B31) is the same for links to rows that hold two men, such as «Muḥammad b. Jaʿfar».
+docs/proposals/two_man_links_units.jsonl (B31) is the same for links to rows that hold two men, such as «Muḥammad b. Jaʿfar»,
+and docs/proposals/skipped_father_units.jsonl (B38) for names that fit their row only through the grandfather, such as «Aḥmad b. Manīʿ».
 
 Reads docs/proposals/namesakes_main_marks.jsonl (B33, A28): where the newer data on `main` sends the marked links of B18, B23, B27 and
 B32. `NEWER` holds what is shown of it; nothing is shown where a link was not compared or not judged there. The stored
@@ -45,7 +46,7 @@ from itertools import groupby
 from pathlib import Path
 
 DOCS = Path(__file__).resolve().parent.parent / "docs" / "proposals"
-FILES = tuple(DOCS / f"{name}_units.jsonl" for name in ("wrong_bindings", "namesake_bindings", "kin_words", "no_name", "grandfather_links", "phrase_links", "by_name_links", "unnamed_rows", "given_names", "famous_links", "two_man_links"))
+FILES = tuple(DOCS / f"{name}_units.jsonl" for name in ("wrong_bindings", "namesake_bindings", "kin_words", "no_name", "grandfather_links", "phrase_links", "by_name_links", "unnamed_rows", "given_names", "famous_links", "two_man_links", "skipped_father"))
 MAIN, MAIN_MARKS = DOCS / "namesakes_main.json", DOCS / "namesakes_main_marks.jsonl"
 NEWER = ("", "likely", "right", "same", "wrong")       # the browser build stores the place in this list
 KINDS = ("name", "namesake", "probable", "kin", "nobody", "grandfather", "self")      # the browser build stores the place in this list

@@ -151,11 +151,62 @@ The Explorer marks the 1,149 links. The other 44, and B17's 21, get a note inste
 
 Files: `unnamed_rows.tsv` (the verdicts), `unnamed_rows.json`, `unnamed_rows_units.jsonl` (marks), `unnamed_rows_notes.jsonl` (notes). Tool: `tools/audits/unnamed_rows.py`.
 
+## Names that fit only through the grandfather (B38, 2027-01-01)
+
+The check above lets «أحمد بن منيع» pass for Aḥmad b. al-Azhar **b. Manīʿ**, because people are often called after a grandfather: Aḥmad b. Ḥanbal is Aḥmad b. Muḥammad b. Ḥanbal.
+This follow-up asks how often that is what happened, and how often another man is meant whose father really is Manīʿ.
+
+**Nearly always another man is meant.** 4,576 links without a mark fit their row only through a later ancestor. For 3,174 of them another row opens with the same name and has that
+father (511 pairs of name and row). I judged the 241 pairs with two links or more, 2,904 links:
+
+| Verdict | Links |
+|---|---|
+| another man («namesake») | 2,612 |
+| the row's man, called after his grandfather («right») | 286 |
+| open | 6 |
+
+The 2,612 stand on 2,422 hadiths, 2,018 of them scored. 2,480 name the man who is meant. 44,566 of the 60,842 scored hadiths now rest on at least one marked link (43,987 before).
+In 1,159 of the 2,018 the wrong man was the chain's low point, the link the score depends on most.
+
+| Written | Bound to | Meant | Links |
+|---|---|---|---|
+| علي بن محمد | 3909, ʿAlī b. Ḥarb b. Muḥammad | Ibn Māja's teacher al-Ṭanāfisī (3987) | 269 |
+| أحمد بن منيع | 44, Aḥmad b. al-Azhar b. Manīʿ | al-Tirmidhī's teacher al-Baghawī (143) | 234 |
+| محمد بن المثنى | 5006 and 10684 | al-ʿAnazī (5168) | 199 |
+| عبد الله بن محمد | 9085, Aḥmad b. Ḥanbal's son, d. 290 | Bukhari's teacher al-Musnadī (3076), others | 105 |
+| عبيد الله بن عمر | 3631, ʿUbayd Allāh b. Muḥammad b. Ḥafṣ b. ʿUmar | al-ʿUmarī (3623), from Nāfiʿ | 104 |
+| إسماعيل بن جعفر | 459, grandson of Jaʿfar b. Abī Ṭālib | Ibn Abī Kathīr (9913) | 75 |
+| عبد العزيز بن عبد الله | 3478, ʿAbd al-ʿAzīz b. Abān | Bukhari's teacher al-Uwaysī (9768) | 39 |
+| سعيد بن جبير | 2096, his great-grandson's line | Saʿīd b. Jubayr himself (8832) | 38 |
+
+**Row 3478 matters most for the scores:** ʿAbd al-ʿAzīz b. Abān has honesty −2.06 and memory −0.68, al-Uwaysī 0.25 and 0.33. 36 links to al-Uwaysī carry the values of a man accused of lying. I did not rescore anything.
+
+**What is right.** Aḥmad b. Ḥanbal (218 links), Muḥammad b. Abī Yaʿqūb, Abū Bakr b. Ḥazm and a few more. Bukhari's own «محمد بن عبد الله» and «محمد بن خالد» are al-Dhuhlī (9452) in seven
+places: al-Mizzī says so in the entries of both names. The same words mean al-Anṣārī (5006) where the chain goes on with his father.
+
+### How sure is this
+
+- The verdicts are one reader's (Claude's), from the names before and after. The common pairs were judged by their neighbours as a group, the mixed ones link by link. 60 random verdicts were read again; all stand.
+- A test that had no part in the judging: every proposed row opens with the written name and has the written father (two are spelled otherwise). Of the 2,480, the stored row is two generations too late, or
+  six too early, for a neighbour in 165 cases, the proposed row in 92. I went through the 45 commonest kinds of the 92: what does not fit there is the neighbour, mostly two chains read as one.
+- «علي بن محمد» from Wakīʿ could in a few places be Ibn Māja's other teacher of that name, Ibn Abī al-Khaṣīb (3988), who heard Wakīʿ too. Bare, the name is given to al-Ṭanāfisī throughout.
+- 132 marks name nobody: Ibn Ḥibbān's and Ibn Khuzayma's own teachers have no row, and Aḥmad b. Sinān al-Qaṭṭān (25 links) has none that opens with his name; his biography stands in row 80 behind another heading.
+- **Not judged:** 270 pairs with one link each, and the 1,402 links for which no other row has that father (Yaḥyā b. Bukayr, Yazīd b. Mawhib: mostly right by the look of the list). Queued as B43.
+- `main` was not checked for these links.
+
+### The draft chains of Bukhari
+
+`bukhari_gold_dev.jsonl` gave row 3315 for «عثمان بن عمر» in hadith 876 (position 827). K2 had doubted it. It is now 3771. The marks of all audits were compared with both development files: no other row
+there is called wrong. The **held-out** file has the same slip in hadith 4464; I left it alone, since that file is not to be tuned on. It is Pax's or the owner's to correct.
+
+Files: `skipped_father.tsv` (the verdicts), `skipped_father.json`, `skipped_father_units.jsonl` (marks). Tool: `tools/audits/skipped_father.py`. Test: `tests/test_skipped_father.py`.
+
 ## For Pax
 
 0. **Should the binder leave rows 8141–8316, 11010–11020 and 11029–11046 out?** They are no person's own entry, and the wrong links to them outnumber the right ones by far (B17, B22). Why the table lacks Ḥumayd b. ʿAbd al-Raḥmān b. ʿAwf, a main teacher of al-Zuhrī, should be looked at as well.
 1. **Should the binder use this check?** It would refuse a row whose own name does not fit. The binder now gives points for any word found in a heading, and
    that is why descendants win.
+   It should also prefer a row whose father is the written one to a row whose grandfather is: 2,612 of 2,904 such links are wrong (B38).
 2. **Ten or so rows are worth fixing first:** the table above, and Mālik as the first link of the Muwaṭṭaʾ (row 9459, as `item6_fusion.py` says it intends).
 
 ## Not checked
@@ -173,6 +224,7 @@ python tools/audits/written_names.py --work DIR --workers 12
 python tools/audits/wrong_bindings.py DIR/written_names.jsonl --write --gold dev dev2 --sample 60
 python tools/audits/unnamed_entries.py DIR/written_names.jsonl
 python tools/audits/unnamed_rows.py DIR/written_names.jsonl --write
+python tools/audits/skipped_father.py DIR/written_names.jsonl --write
 ```
 
 The first step needs numpy and scipy and takes about 4 minutes; the second takes about 20 seconds. The third checks the table of the correction. Tests: `tests/test_wrong_bindings.py`, `tests/test_unnamed_entries.py`.

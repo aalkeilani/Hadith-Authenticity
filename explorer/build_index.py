@@ -466,7 +466,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "unit texts matched by position from docs/proposals/unit_texts (NOT canonical); "
         "rebuilt clusters from docs/proposals/clusters (NOT canonical); "
         "Companion badge from docs/proposals/companion_flag_rows.jsonl (NOT canonical); "
-        "wrong links marked from docs/proposals/wrong_bindings_units.jsonl, namesake_bindings_units.jsonl, kin_words_units.jsonl, no_name_units.jsonl, grandfather_links_units.jsonl, phrase_links_units.jsonl, by_name_links_units.jsonl, unnamed_rows_units.jsonl, given_names_units.jsonl, famous_links_units.jsonl and two_man_links_units.jsonl (NOT canonical); "
+        "wrong links marked from docs/proposals/wrong_bindings_units.jsonl, namesake_bindings_units.jsonl, kin_words_units.jsonl, no_name_units.jsonl, grandfather_links_units.jsonl, phrase_links_units.jsonl, by_name_links_units.jsonl, unnamed_rows_units.jsonl, given_names_units.jsonl, famous_links_units.jsonl, two_man_links_units.jsonl and skipped_father_units.jsonl (NOT canonical); "
         "what the newer data on main makes of these marks from docs/proposals/namesakes_main_marks.jsonl (NOT canonical); "
         "entries for unnamed people noted from docs/proposals/unnamed_rows_notes.jsonl (NOT canonical); "
         "chains that end too early marked from docs/proposals/short_chains_units.jsonl (NOT canonical); "

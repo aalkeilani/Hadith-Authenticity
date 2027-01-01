@@ -74,6 +74,7 @@ nasab-cut matches now stay unbound (precision over recall).
   says «عثمان بن عمر» (ʿUthmān b. ʿUmar b. Fāris). No row for him was found
   by a header search; v2.1 binds uid 9799 «عثمان بن عمر بن موسى» (خت), which
   is probably also wrong. Gold should likely be None or the right row.
+  **Corrected in B38:** he is row 3771, whose heading is misprinted («عثمانبن»).
 
 
 All tuning used only the dev split. The held-out split was scored once.

@@ -96,7 +96,7 @@ So **4,416 more links are wrong, on 4,183 hadiths, 3,318 of them scored**. 3,925
 ### How sure is this
 
 - 163 marks were read again, 55 at random and one from each of the 109 groups below 60 links (one mark came up twice). One was wrong and is corrected (Aḥmad 11614), and one lacked its likely row. This is the same reader twice.
-- Three marks fall on hand-read Bukhari chains (development half). Two agree. In the third, Bukhari 827, the draft itself has row 3315 for ʿUthmān b. ʿUmar; I think the draft is wrong.
+- Three marks fall on hand-read Bukhari chains (development half). Two agree. In the third, Bukhari 827, the draft itself has row 3315 for ʿUthmān b. ʿUmar; I think the draft is wrong (corrected in B38).
 - «محمد بن منصور» from Sufyān in al-Nasāʾī (94) is given to al-Jawwāz of Mecca. Al-Ṭūsī heard Sufyān too. Wherever al-Nasāʾī adds the town before Sufyān, it is «المكي».
 - **Not judged here:** 8,747 links of other names on these rows (see B37), and the 147 of «حماد».
 - `main` was not checked for these links.
