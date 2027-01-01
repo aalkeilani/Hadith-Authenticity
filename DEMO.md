@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B35 one critic, one name (2027-01-01), `automation/demos/2027-01-01-0843-B35.md`. Each automated run adds a note under
+**Latest demo:** B36 the right critic's name (2027-01-01), `automation/demos/2027-01-01-1143-B36.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -150,6 +150,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B36 (2027-01-01):** on the narrator page the note «the words of another critic» now names the right man in 32 places where it was wrong, is gone in 25 where it was mistaken, and stands on 43 more words. Try `#/narrator/3979`, ʿAlī b. Ghurāb: "truthful" is Ibn Maʿīn's word, not al-Dārimī's. In a new sample of 60 every name was right. Scores are unchanged. The hosted copy does not have this yet.
 - **B35 (2027-01-01):** a report, nothing new on screen. The scoring takes each spelling of a critic's name for another man: Ibn ʿAdī counts as two critics, and "his father" («أبيه») and "another time" («مرة») are critics too. 201 of the 538 names are like this. With one name per critic 42,088 scores change, nearly all very little. See `docs/proposals/critic_names.md`.
 - **A29 (2027-01-01):** the narrator page strikes out 722 more words that are no verdict on the man, on 514 narrators, each with the reason and the sentence of the book. On `#/narrator/6161`, al-Walīd b. Muslim, "liar" was said of somebody else; on `#/narrator/1376`, Ḥammād b. Salama, "a proof" is the month he died in. Scores are unchanged. The hosted copy does not have this yet.
 - **B34 (2026-12-31):** a report, nothing new on screen. 751 words in the narrator table count as a critic's judgement and are none: the month Dhū al-Ḥijja read as «حجة» ("a proof"), "if a trustworthy man narrates from him" as «ثقة», "Ibn Abī al-Safar was a liar" in the page of al-Walīd b. Muslim. The scoring uses 358 of them; without them 17,277 scores change, typically by about 1%. See `docs/proposals/negated_books.md`, section B34.

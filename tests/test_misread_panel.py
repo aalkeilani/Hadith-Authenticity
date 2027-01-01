@@ -244,7 +244,7 @@ class TestPanel(unittest.TestCase):
         self.assertIn("<b>1 of 9 verdicts here hold words of another critic than the one named.", both)
         self.assertNotIn("struck out", alone)
         self.assertIn("change only very little", alone)
-        self.assertIn("right in 57", alone)
+        self.assertIn("right every time", alone)
         self.assertIn("did not use these verdicts", unused)
         self.assertEqual(text, "The engine took this word from inside another word: «وقواه» (Mizan al-Iʿtidal)")
 

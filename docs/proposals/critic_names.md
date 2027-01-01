@@ -7,9 +7,9 @@ The fit takes the written name of a critic for the man. Ibn ʿAdī stands there 
 ## Answer
 
 1. **201 of the 538 names in the fit are not one critic's usual name.** 1,970 of the 19,329 verdicts stand under them.
-2. **On 338 narrators a critic counts more than once**, 439 verdicts too many. In 231 cases he says the same word under both names.
-3. **With one name per critic 1,040 narrators and 42,088 of the 60,842 stored scores change, nearly all very little.** 22,854 rise, 19,234 fall, the median is +0.02%. 824 fall by more than 5%, 53 by more than 20%.
-4. **Together with B21, B25, B30 and B34, 52,356 scores change**: 30,432 rise, 21,924 fall, 2,576 fall by more than 5%. Without the names it was 41,675.
+2. **On 338 narrators a critic counts more than once**, 438 verdicts too many. In 230 cases he says the same word under both names.
+3. **With one name per critic 1,039 narrators and 42,074 of the 60,842 stored scores change, nearly all very little.** 22,819 rise, 19,255 fall, the median is +0.02%. 824 fall by more than 5%, 53 by more than 20%.
+4. **Together with B21, B25, B30 and B34, 52,383 scores change**: 30,543 rise, 21,840 fall, 2,315 fall by more than 5%. Without the names it is 41,796.
 5. **No critic in the fit is strict or mild.** That number is 0 for every one of them. Critics differ only in how sharply their words count, and that differs wildly between two names of the same man (see below).
 6. **Found on the way: B21, B30 and B34 missed 974 rows**, among them Ibn ʿUyayna, al-Zuhrī and Hishām b. ʿUrwa. Their counts are too low. Queued as B41.
 7. **`main` (v49kt) has the same names**: 200 of the 201, with 1,635 of its 17,157 verdicts.
@@ -28,7 +28,7 @@ The fit takes the written name of a critic for the man. Ibn ʿAdī stands there 
 
 ### The names that only the sentence settles
 
-Words that B30 gives to somebody else, or that B34 calls no verdict, are left out here. That leaves 484 words in 423 verdicts:
+Words that B30 gives to somebody else, or that B34 calls no verdict, are left out here. That leaves 482 words in 421 verdicts:
 
 - **«أبيه» is always Aḥmad b. Ḥanbal** (all 100 verdicts). The speaker is his son ʿAbd Allāh or Ṣāliḥ each time.
 - **«يحيى» is Ibn Maʿīn** in 111 of 117 words. Once it is al-Qaṭṭān (row 5283), whom Ibn Maʿīn quotes: «وقال لي يحيى».
@@ -82,8 +82,9 @@ These rows hold 3,921 verdicts of the fit, and 38,658 of the 60,842 scored hadit
 
 - `critic_names.tsv` has one line per name, `critic_names_places.tsv` one line per place of a name that only the sentence settles. The tool stops when a name or place has no line, or when a line no longer fits the data.
 - The usual name is the most frequent one. Two verdicts of one man on one narrator become one, with the lower value on each axis, as the engine joins the words of one verdict.
-- Each part by itself: other spellings 27,839 scores, names settled by the sentence 22,794, several men in one name 8,261.
-- Narrators and scores were worked out as in B21, with the stored parameters and the engine's own `fuse_unit`. All 42,259 hadiths concerned (52,450 with the earlier repairs) first came out exactly as stored. The earlier repairs alone give B34's numbers again (41,675).
+- Each part by itself: other spellings 27,839 scores, names settled by the sentence 22,778, several men in one name 8,261.
+- Narrators and scores were worked out as in B21, with the stored parameters and the engine's own `fuse_unit`. All 42,247 hadiths concerned (52,476 with the earlier repairs) first came out exactly as stored. The earlier repairs alone give B34's numbers again (41,796).
+- The counts were renewed after B36, which corrected some of B30's names. The differences are small (42,088 scores before, 42,074 now).
 
       python tools/audits/critic_names.py --write --other-table <v49kt.jsonl from main>
 

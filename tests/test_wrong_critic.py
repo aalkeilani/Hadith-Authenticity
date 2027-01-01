@@ -62,6 +62,39 @@ class TestSpeaker(unittest.TestCase):
     def test_ibn_hibban(self):
         self.assertEqual(who("قال أبو حاتم : صدوق. وذكره ابن حبان في كتاب الثقات ، وقال: يخطئ", "يخطئ", "أبو حاتم"), (["ابن حبان"], "listed"))
 
+    def test_who_is_meant_by_him(self):
+        """B36: names that were wrong in B30."""
+        for text, critic, name, how in (
+                ("وقال أبو عبيد الآجري: سألت أبا داود عنه، فقال: سمعت يحيى ابن معين يحلف بالله الذي لا إله إلا هو: إنه ثقة", "أبو عبيد الآجري", "يحيى بن معين", "asked"),
+                ("وقال عثمان بن سعيد الدارمي : وسألته، يعني يحيى بن معين، عن علي بن غراب كيف هو؟ قال: ثقة", "عثمان بن سعيد الدارمي", "يحيى بن معين", "asked"),
+                ("وقال النسائي: صالح. وقال فلان الراوي، عن جده، قال: سمعت أحمد بن صالح، يقول في عبد الله بن صالح: ثقة", "النسائي", "أحمد بن صالح", "asked"),
+                ("وقال معمر: خير. وقال: ذكره أبي عن إسحاق بن منصور، عن يحيى بن معين أنه سئل عن مغيرة وحماد؟ قال: ثقة", "معمر", "يحيى بن معين", "asked"),
+                ("وقال البخاري : يهم. وقال عبد الله بن أحمد بن حنبل: ذكر أبي محمد بن كثير فضعفه، وقال: ثقة", "البخاري", "أحمد بن حنبل", "asked"),
+                ("وقال النسائي: صالح. ذكره محمد بن سعد في الكبير في الطبقة الرابعة. وذكره في الصغير في الطبقة الخامسة، قال: وكان ثقة", "النسائي", "محمد بن سعد", "listed")):
+            self.assertEqual(who(text, "ثقة", critic), ([name], how), text)
+
+    def test_my_father_without_the_son(self):
+        self.assertEqual(who("قال أبو الوليد: ضعيف، سألت أبا زرعة عنه، فقال: شيخ. وسألت أبي عنه فقال: ثقة", "ثقة", "أبو حاتم"), (["أبو حاتم"], "asked"))
+        self.assertEqual(who("وقال فلان: سألت أحمد بن حنبل عنه، فقال: شيخ. سمعت أبي يقول: ثقة", "ثقة", "فلان")[0], [W.SOMEBODY])
+
+    def test_two_men_asked_and_one_man_quoted_by_another(self):
+        self.assertEqual(who("وقال عبد الرحمن بن أبي حاتم: سألت أبي، وأبا زرعة عنه، فقالا: ثقة", "ثقة", "عبد الرحمن بن أبي حاتم"), (["أبو حاتم", "أبو زرعة"], "asked"))
+        text = "وقال عبد الرحمن بن أبي حاتم : سألت أبي عنه، فقال: قال وكيع: كان صدوقا. قلت: فما تقول فيه؟ قال: ثقة"
+        self.assertEqual(who(text, "صدوق", "عبد الرحمن بن أبي حاتم")[0], ["وكيع"])
+        self.assertEqual(who(text, "ثقة", "عبد الرحمن بن أبي حاتم"), (["أبو حاتم"], "asked"))
+
+    def test_the_question_itself_is_no_verdict(self):
+        for text, phrase in (("وقال أبو عبيد الآجري : قلت لأبي داود: يحيى بن أيوب ثقة؟ قال: هو صالح", "ثقة"), ("وقال المروذي : قلت له: أبو بدر ثقة هو؟ قال: أرجو", "ثقة")):
+            self.assertEqual(who(text, phrase, "x")[1], "question", text)
+        quoted = "وقال أبو بكر المروذي : سألته، يعني أحمد بن حنبل، عن عاصم، فقلت: إن يحيى بن معين قال: كل عاصم في الدنيا ضعيف. قال: ثقة"
+        self.assertEqual(who(quoted, "ضعيف", "أبو بكر المروذي"), (["يحيى بن معين"], "asked"))
+        self.assertEqual(who(quoted, "ثقة", "أبو بكر المروذي"), (["أحمد بن حنبل"], "asked"))
+        self.assertEqual(who("وقال محمد بن سعد : تحول إلى الري فقيل له الرازي، وكان ثقة", "ثقة", "محمد بن سعد")[1], "opener")      # a by-name, not a question
+
+    def test_open_places_get_no_name(self):
+        for text, critic in (("وقال أبو حاتم: صدوق. روى عنه: أبو داود، وقال: ثقة", "أبو حاتم"), ("وقال محمد بن سعد : قال محمد بن عمر: مات سنة أربع ومئة، وكان ثقة", "محمد بن سعد")):
+            self.assertEqual(who(text, "ثقة", critic), ([], "unclear"), text)
+
     def test_words_that_are_no_verdict(self):
         for text, phrase in (("مات في ذي الحجة سنة ستين", "حجة"), ("ولهم شيخ آخر يقال له", "شيخ")):
             self.assertTrue(W.no_verdict(text, text.index(phrase), phrase))
@@ -99,7 +132,8 @@ class TestReport(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.table = neg.flag.read_jsonl(neg.ce.FIT_INPUT)
-        cls.moves, cls.count, cls.every = W.find(W.passages(), cls.table)     # stops if the engine's extraction changed
+        cls.entries = W.passages()                                            # stops if the engine's extraction changed
+        cls.moves, cls.count, cls.every = W.find(cls.entries, cls.table)
         cls.stored = neg.flag.read_jsonl(W.OUT_ROWS)
         cls.summary = json.loads(W.OUT.read_text(encoding="utf-8"))
 
@@ -126,6 +160,20 @@ class TestReport(unittest.TestCase):
         at = {(m["uid"], m["critic"], m["phrase"]): m["to"] for m in self.stored}
         self.assertEqual(at[(4330, "البخاري", "ضعيف")], ["أبو داود"])          # ʿAwn b. ʿUmara
         self.assertEqual(at[(1892, "أبو حاتم", "ليس بشيء")], ["علي بن المديني"])   # «his father» of Ibn al-Madini's son
+        by_row = {(m["uid"], m["phrase"]): m["to"] for m in self.stored if m["kind"] != "name"}
+        self.assertEqual(by_row[118, "كذاب"], ["يحيى بن معين"])                 # B36: the four names that A27 had seen to be wrong
+        self.assertEqual(by_row[2527, "متروك"], ["الدارقطني"])
+        self.assertIn(["سفيان بن عيينة"], [m["to"] for m in self.stored if (m["uid"], m["phrase"]) == (3164, "شيخ")])
+        self.assertNotIn((3006, "شيخ"), by_row)                                # Abu Maʿmar, who is no known critic: left open
+
+    def test_every_place_read_by_hand_is_still_there(self):
+        used = set()
+        for _, tuples in self.entries:
+            for t in tuples:
+                text, clause = " ".join((t.get("segment") or "").split()), " ".join(t["clause"].split())
+                for place in [i for phrase in t["phrases"] for i in W.places_of(text, clause, phrase)] if text else []:
+                    used |= {pattern.pattern for pattern, _ in W.HAND if pattern.search(text[:place])}
+        self.assertEqual(used, {pattern.pattern for pattern, _ in W.HAND})
 
     def test_the_hadiths_were_scored_as_stored_first(self):
         for run in self.summary["effect"].values():

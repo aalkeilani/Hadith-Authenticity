@@ -395,7 +395,7 @@ function criticLine(ms, total) {
   return `<p><span class="badge warn">other critic</span> <b>${n} of ${total} verdicts here hold words of another critic than the one named.</b>
     <span>The passage of the source stands below them.</span>
     <span>${ms.some((m) => m.effect) ? "The model weighed the words as if the critic in the table had said them. With the right critics most scores would change only very little." : "The model did not use these verdicts, so his stored memory and honesty do not depend on them."}</span>
-    <span class="muted">In a sample of 60 words the critic in the table was wrong every time, and the name given here was right in 57.</span></p>`;
+    <span class="muted">In a new sample of 60 words the critic in the table was wrong every time, and the name given here was right every time. A few other names can still be wrong.</span></p>`;
 }
 function misreadLine(all, total) {
   const ms = (all || []).filter((m) => !byAnother(m)), critics = criticLine((all || []).filter(byAnother), total);
@@ -1169,7 +1169,7 @@ const AR_UI = {
   "Here the word has another meaning. It is not a verdict on him:": "للفظ هنا معنى آخر، وليس حكمًا عليه:",
   "The source only asks about this word, and the answer is not a yes:": "ورد هذا اللفظ في المصدر سؤالًا، ولم يكن الجواب بنعم:",
   "Those critics are:": "وهم النقاد:", "That critic is:": "وهو الناقد:", "other critic": "ناقد آخر",
-  "In a sample of 60 words the critic in the table was wrong every time, and the name given here was right in 57.": "وفي عينة من ٦٠ لفظًا كان الناقد المذكور في الجدول خطأً في كل مرة، وكان الاسم المذكور هنا صوابًا في ٥٧.",
+  "In a new sample of 60 words the critic in the table was wrong every time, and the name given here was right every time. A few other names can still be wrong.": "وفي عينة جديدة من ٦٠ لفظًا كان الناقد المذكور في الجدول خطأً في كل مرة، وكان الاسم المذكور هنا صوابًا في كل مرة. وقد يبقى الخطأ في أسماء قليلة أخرى.",
   "The passage of the source stands below them.": "وتحتها عبارة المصدر.",
   "The model weighed the words as if the critic in the table had said them. With the right critics most scores would change only very little.": "وقد وزن النموذج هذه الألفاظ كأن قائلها الناقد المذكور في الجدول. ولو نُسبت إلى قائليها لما تغيّر أكثر الدرجات إلا قليلًا جدًا.",
   "This row was put together from several books by likeness of names, so a verdict here can be about another man.": "جُمعت هذه الترجمة من كتب عدة بتشابه الأسماء، فقد يكون قول منها في رجل آخر.",

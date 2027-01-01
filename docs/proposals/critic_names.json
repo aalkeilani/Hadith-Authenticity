@@ -25,10 +25,10 @@
  },
  "critics_with_several_spellings": 65,
  "left_alone_b30_or_b34": {
-  "words": 231
+  "words": 233
  },
  "settled_by_place": {
-  "verdicts": 423,
+  "verdicts": 421,
   "by_name": {
    "يحيى": {
     "يحيى بن معين": 111,
@@ -72,6 +72,14 @@
     "الدارقطني": 1,
     "no verdict": 1
    },
+   "في موضع أخر": {
+    "النسائي": 7,
+    "يحيى بن معين": 2,
+    "الدارقطني": 1,
+    "عبد الرحمن بن يوسف بن خراش": 1,
+    "أبو زرعة": 1,
+    "another": 1
+   },
    "له": {
     "open": 3,
     "أحمد بن حنبل": 2,
@@ -81,20 +89,6 @@
     "علي بن المديني": 1,
     "محمد بن سعد": 1,
     "no verdict": 1
-   },
-   "في موضع أخر": {
-    "النسائي": 7,
-    "يحيى بن معين": 2,
-    "عبد الرحمن بن يوسف بن خراش": 1,
-    "أبو زرعة": 1,
-    "another": 1
-   },
-   "سفيان": {
-    "سفيان بن عيينة": 4,
-    "سفيان الثوري": 3,
-    "no verdict": 2,
-    "يعقوب بن شيبة": 2,
-    "محمد بن سعد": 1
    },
    "غيره": {
     "no verdict": 4,
@@ -106,11 +100,16 @@
     "أبو أحمد بن عدي": 10,
     "open": 1
    },
+   "سفيان": {
+    "سفيان بن عيينة": 4,
+    "سفيان الثوري": 3,
+    "no verdict": 2,
+    "يعقوب بن شيبة": 2
+   },
    "علي": {
     "open": 4,
     "علي بن المديني": 3,
-    "no verdict": 2,
-    "أحمد بن حنبل+يحيى بن معين+النسائي": 1
+    "no verdict": 2
    },
    "مرة أخرى": {
     "يحيى بن معين": 6,
@@ -137,7 +136,7 @@
    },
    "بعضهم": {
     "unnamed": 5,
-    "محمد بن سعد": 2
+    "محمد بن سعد": 1
    },
    "قال": {
     "محمد بن سعد": 5,
@@ -228,11 +227,11 @@
     "no verdict": 1
    }
   },
-  "words": 484,
+  "words": 482,
   "words_by_reason": {
    "name": 342,
    "open": 51,
-   "speaker": 42,
+   "speaker": 40,
    "no verdict": 25,
    "unnamed": 13,
    "another": 11
@@ -240,9 +239,9 @@
  },
  "counted_twice": {
   "narrators": 338,
-  "critic_and_narrator": 384,
-  "verdicts_too_many": 439,
-  "of_these_pairs_with_the_same_word_twice": 231,
+  "critic_and_narrator": 383,
+  "verdicts_too_many": 438,
+  "of_these_pairs_with_the_same_word_twice": 230,
   "by_critic": {
    "يحيى بن معين": 148,
    "أبو أحمد بن عدي": 81,
@@ -256,9 +255,9 @@
    "أبو داود": 5,
    "ابن حبان": 3,
    "البخاري": 3,
-   "محمد بن سعد": 3,
    "يحيى بن سعيد": 3,
-   "يعقوب بن سفيان": 3
+   "يعقوب بن سفيان": 3,
+   "محمد بن سعد": 2
   }
  },
  "blame_read_as_a_listing": [
@@ -2069,14 +2068,14 @@
    }
   },
   "by_place": {
-   "rows": 316,
-   "narrators": 290,
+   "rows": 314,
+   "narrators": 288,
    "memory": {
     "falls": 141,
-    "rises": 136
+    "rises": 134
    },
    "honesty": {
-    "falls": 43,
+    "falls": 42,
     "rises": 102
    },
    "largest_falls_of_memory": [
@@ -2325,30 +2324,30 @@
    ],
    "hadiths": {
     "layer3_check": {
-     "hops": 5292,
-     "within_0.02": 5292,
+     "hops": 5293,
+     "within_0.02": 5293,
      "largest_gap": 0.005
     },
-    "with_such_a_narrator": 22993,
-    "stored_score_reproduced": 22993,
-    "score_changes": 22794,
-    "falls": 11867,
-    "rises": 10927,
+    "with_such_a_narrator": 22976,
+    "stored_score_reproduced": 22976,
+    "score_changes": 22778,
+    "falls": 11913,
+    "rises": 10865,
     "falls_by_more_than_5_percent": 251,
     "falls_by_more_than_20_percent": 17,
-    "median_change": -0.0011,
+    "median_change": -0.0012,
     "by_book": {
-     "ahmad": 8585,
-     "ibn_hibban": 2666,
-     "bukhari": 2161,
-     "nasai": 1591,
-     "abudawud": 1375,
-     "darimi": 1223,
+     "ahmad": 8560,
+     "ibn_hibban": 2665,
+     "bukhari": 2157,
+     "nasai": 1620,
+     "abudawud": 1378,
+     "darimi": 1218,
      "muwatta": 1174,
-     "tirmidhi": 1123,
-     "ibnmajah": 1055,
-     "ibn_khuzayma": 949,
-     "muslim": 892
+     "tirmidhi": 1119,
+     "ibnmajah": 1052,
+     "ibn_khuzayma": 948,
+     "muslim": 887
     },
     "largest_falls": [
      {
@@ -2785,14 +2784,14 @@
    }
   },
   "all_names": {
-   "rows": 1279,
-   "narrators": 1040,
+   "rows": 1278,
+   "narrators": 1039,
    "memory": {
-    "falls": 495,
-    "rises": 475
+    "falls": 496,
+    "rises": 473
    },
    "honesty": {
-    "falls": 150,
+    "falls": 149,
     "rises": 351
    },
    "largest_falls_of_memory": [
@@ -3041,29 +3040,29 @@
    ],
    "hadiths": {
     "layer3_check": {
-     "hops": 17106,
-     "within_0.02": 17106,
+     "hops": 17107,
+     "within_0.02": 17107,
      "largest_gap": 0.005
     },
-    "with_such_a_narrator": 42259,
-    "stored_score_reproduced": 42259,
-    "score_changes": 42088,
-    "falls": 19234,
-    "rises": 22854,
+    "with_such_a_narrator": 42247,
+    "stored_score_reproduced": 42247,
+    "score_changes": 42074,
+    "falls": 19255,
+    "rises": 22819,
     "falls_by_more_than_5_percent": 824,
     "falls_by_more_than_20_percent": 53,
     "median_change": 0.0002,
     "by_book": {
-     "ahmad": 15099,
+     "ahmad": 15089,
      "ibn_hibban": 4731,
-     "bukhari": 3848,
+     "bukhari": 3846,
      "nasai": 3312,
-     "abudawud": 2707,
+     "abudawud": 2710,
      "ibnmajah": 2630,
-     "tirmidhi": 2456,
-     "darimi": 2363,
+     "tirmidhi": 2455,
+     "darimi": 2362,
      "ibn_khuzayma": 1890,
-     "muslim": 1859,
+     "muslim": 1856,
      "muwatta": 1193
     },
     "largest_falls": [
@@ -3143,15 +3142,15 @@
    }
   },
   "b21_b25_b30_b34": {
-   "rows": 1676,
-   "narrators": 1394,
+   "rows": 1688,
+   "narrators": 1402,
    "memory": {
-    "falls": 689,
-    "rises": 584
+    "falls": 688,
+    "rises": 592
    },
    "honesty": {
-    "falls": 474,
-    "rises": 455
+    "falls": 475,
+    "rises": 461
    },
    "largest_falls_of_memory": [
     {
@@ -3399,30 +3398,30 @@
    ],
    "hadiths": {
     "layer3_check": {
-     "hops": 18760,
-     "within_0.02": 18760,
+     "hops": 18927,
+     "within_0.02": 18927,
      "largest_gap": 0.005
     },
-    "with_such_a_narrator": 41803,
-    "stored_score_reproduced": 41803,
-    "score_changes": 41675,
-    "falls": 18580,
-    "rises": 23095,
-    "falls_by_more_than_5_percent": 1882,
+    "with_such_a_narrator": 41925,
+    "stored_score_reproduced": 41925,
+    "score_changes": 41796,
+    "falls": 18535,
+    "rises": 23261,
+    "falls_by_more_than_5_percent": 1608,
     "falls_by_more_than_20_percent": 306,
-    "median_change": 0.005,
+    "median_change": 0.0052,
     "by_book": {
-     "ahmad": 14822,
-     "ibn_hibban": 4483,
-     "bukhari": 4112,
-     "nasai": 3292,
-     "abudawud": 2828,
-     "ibnmajah": 2611,
-     "tirmidhi": 2562,
-     "darimi": 2240,
-     "ibn_khuzayma": 1826,
-     "muslim": 1680,
-     "muwatta": 1219
+     "ahmad": 14860,
+     "ibn_hibban": 4510,
+     "bukhari": 4113,
+     "nasai": 3301,
+     "abudawud": 2830,
+     "ibnmajah": 2625,
+     "tirmidhi": 2568,
+     "darimi": 2250,
+     "ibn_khuzayma": 1833,
+     "muslim": 1686,
+     "muwatta": 1220
     },
     "largest_falls": [
      {
@@ -3501,15 +3500,15 @@
    }
   },
   "all_names_with_b21_b25_b30_b34": {
-   "rows": 2458,
-   "narrators": 2086,
+   "rows": 2467,
+   "narrators": 2092,
    "memory": {
     "falls": 1042,
-    "rises": 940
+    "rises": 944
    },
    "honesty": {
     "falls": 571,
-    "rises": 740
+    "rises": 745
    },
    "largest_falls_of_memory": [
     {
@@ -3757,29 +3756,29 @@
    ],
    "hadiths": {
     "layer3_check": {
-     "hops": 29975,
-     "within_0.02": 29975,
+     "hops": 30126,
+     "within_0.02": 30126,
      "largest_gap": 0.005
     },
-    "with_such_a_narrator": 52450,
-    "stored_score_reproduced": 52450,
-    "score_changes": 52356,
-    "falls": 21924,
-    "rises": 30432,
-    "falls_by_more_than_5_percent": 2576,
+    "with_such_a_narrator": 52476,
+    "stored_score_reproduced": 52476,
+    "score_changes": 52383,
+    "falls": 21840,
+    "rises": 30543,
+    "falls_by_more_than_5_percent": 2315,
     "falls_by_more_than_20_percent": 289,
     "median_change": 0.0055,
     "by_book": {
-     "ahmad": 18831,
-     "ibn_hibban": 5599,
+     "ahmad": 18840,
+     "ibn_hibban": 5601,
      "bukhari": 4991,
-     "nasai": 4057,
-     "abudawud": 3485,
-     "ibnmajah": 3404,
-     "tirmidhi": 3116,
-     "darimi": 2871,
-     "muslim": 2509,
-     "ibn_khuzayma": 2246,
+     "nasai": 4061,
+     "abudawud": 3487,
+     "ibnmajah": 3412,
+     "tirmidhi": 3118,
+     "darimi": 2872,
+     "muslim": 2507,
+     "ibn_khuzayma": 2247,
      "muwatta": 1247
     },
     "largest_falls": [

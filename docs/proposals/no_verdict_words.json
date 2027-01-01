@@ -3,7 +3,7 @@
  "counts": {
   "clauses": 839,
   "the critic says the word elsewhere": 25,
-  "left alone: another book gives the verdict too": 1
+  "left alone: another book gives the verdict too": 2
  },
  "words_in_the_table": 751,
  "verdicts": 720,
@@ -85,11 +85,11 @@
   "a26_found_again": 202,
   "new": 383
  },
- "moved_by_b30_though_no_verdict": 99,
- "of_these_in_the_fit": 40,
+ "moved_by_b30_though_no_verdict": 94,
+ "of_these_in_the_fit": 38,
  "b30_words_outside_the_fit": {
-  "about_the_man_himself": 385,
-  "no_verdict": 41
+  "about_the_man_himself": 387,
+  "no_verdict": 37
  },
  "effect": {
   "alone": {
@@ -1023,15 +1023,15 @@
    }
   },
   "b30_with_all_sound_words": {
-   "rows": 1325,
-   "narrators": 958,
+   "rows": 1343,
+   "narrators": 972,
    "memory": {
-    "falls": 469,
-    "rises": 436
+    "falls": 465,
+    "rises": 454
    },
    "honesty": {
     "falls": 207,
-    "rises": 355
+    "rises": 365
    },
    "largest_falls_of_memory": [
     {
@@ -1068,18 +1068,6 @@
      "hon": [
       0.25,
       -1.6
-     ]
-    },
-    {
-     "uid": 5063,
-     "header": "٥٤٣٩ - محمد بن عبيد الله بن يزيد البغدادي أبو جعفر بن أبي دا",
-     "mem": [
-      1.08,
-      0.03
-     ],
-     "hon": [
-      0.29,
-      0.19
      ]
     },
     {
@@ -1128,6 +1116,18 @@
      "hon": [
       -0.4,
       -0.4
+     ]
+    },
+    {
+     "uid": 2891,
+     "header": "٣٣٠٥ - ت ق: عبد الله بن سعيد بن أبي سعيد ، واسمه كيسان، المق",
+     "mem": [
+      -1.55,
+      -2.35
+     ],
+     "hon": [
+      -1.24,
+      -1.38
      ]
     }
    ],
@@ -1231,29 +1231,29 @@
    ],
    "hadiths": {
     "layer3_check": {
-     "hops": 14789,
-     "within_0.02": 14789,
+     "hops": 15198,
+     "within_0.02": 15198,
      "largest_gap": 0.005
     },
-    "with_such_a_narrator": 37580,
-    "stored_score_reproduced": 37580,
-    "score_changes": 37442,
-    "falls": 16874,
-    "rises": 20568,
-    "falls_by_more_than_5_percent": 759,
+    "with_such_a_narrator": 38944,
+    "stored_score_reproduced": 38944,
+    "score_changes": 38803,
+    "falls": 16463,
+    "rises": 22340,
+    "falls_by_more_than_5_percent": 733,
     "falls_by_more_than_20_percent": 133,
-    "median_change": 0.0024,
+    "median_change": 0.0043,
     "by_book": {
-     "ahmad": 12569,
-     "ibn_hibban": 4205,
-     "bukhari": 3686,
-     "nasai": 3217,
-     "ibnmajah": 2465,
-     "abudawud": 2427,
-     "tirmidhi": 2383,
-     "darimi": 2027,
-     "ibn_khuzayma": 1737,
-     "muslim": 1509,
+     "ahmad": 13424,
+     "ibn_hibban": 4320,
+     "bukhari": 3714,
+     "nasai": 3287,
+     "abudawud": 2520,
+     "ibnmajah": 2493,
+     "tirmidhi": 2407,
+     "darimi": 2124,
+     "ibn_khuzayma": 1748,
+     "muslim": 1549,
      "muwatta": 1217
     },
     "largest_falls": [
@@ -1301,12 +1301,6 @@
      },
      {
       "book": "darimi",
-      "pos": 1210,
-      "stored": 0.7566,
-      "corrected": 0.6595
-     },
-     {
-      "book": "darimi",
       "pos": 634,
       "stored": 0.2316,
       "corrected": 0.1371
@@ -1328,20 +1322,26 @@
       "pos": 3069,
       "stored": 0.2074,
       "corrected": 0.1238
+     },
+     {
+      "book": "ahmad",
+      "pos": 9249,
+      "stored": 0.2002,
+      "corrected": 0.118
      }
     ]
    }
   },
   "with_b21_b25_and_b30": {
-   "rows": 1676,
-   "narrators": 1394,
+   "rows": 1688,
+   "narrators": 1402,
    "memory": {
-    "falls": 689,
-    "rises": 584
+    "falls": 688,
+    "rises": 592
    },
    "honesty": {
-    "falls": 474,
-    "rises": 455
+    "falls": 475,
+    "rises": 461
    },
    "largest_falls_of_memory": [
     {
@@ -1541,30 +1541,30 @@
    ],
    "hadiths": {
     "layer3_check": {
-     "hops": 18760,
-     "within_0.02": 18760,
+     "hops": 18927,
+     "within_0.02": 18927,
      "largest_gap": 0.005
     },
-    "with_such_a_narrator": 41803,
-    "stored_score_reproduced": 41803,
-    "score_changes": 41675,
-    "falls": 18580,
-    "rises": 23095,
-    "falls_by_more_than_5_percent": 1882,
+    "with_such_a_narrator": 41925,
+    "stored_score_reproduced": 41925,
+    "score_changes": 41796,
+    "falls": 18535,
+    "rises": 23261,
+    "falls_by_more_than_5_percent": 1608,
     "falls_by_more_than_20_percent": 306,
-    "median_change": 0.005,
+    "median_change": 0.0052,
     "by_book": {
-     "ahmad": 14822,
-     "ibn_hibban": 4483,
-     "bukhari": 4112,
-     "nasai": 3292,
-     "abudawud": 2828,
-     "ibnmajah": 2611,
-     "tirmidhi": 2562,
-     "darimi": 2240,
-     "ibn_khuzayma": 1826,
-     "muslim": 1680,
-     "muwatta": 1219
+     "ahmad": 14860,
+     "ibn_hibban": 4510,
+     "bukhari": 4113,
+     "nasai": 3301,
+     "abudawud": 2830,
+     "ibnmajah": 2625,
+     "tirmidhi": 2568,
+     "darimi": 2250,
+     "ibn_khuzayma": 1833,
+     "muslim": 1686,
+     "muwatta": 1220
     },
     "largest_falls": [
      {

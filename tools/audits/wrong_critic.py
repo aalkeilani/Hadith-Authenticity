@@ -44,15 +44,16 @@ ALIAS = {"أبو حاتم الرازي": "أبو حاتم", "أبو زرعة ا�
          "محمد بن إسماعيل": "البخاري", "ابن عدي": "أبو أحمد بن عدي", "ابن أبي حاتم": "عبد الرحمن بن أبي حاتم", "الحافظ أبو بكر الخطيب": "أبو بكر الخطيب",
          "الخطيب": "أبو بكر الخطيب", "أبو عبيد الأجري": "أبو عبيد الآجري", "أبو حاتم بن حبان": "ابن حبان", "الساجي": "زكريا بن يحيى الساجي",
          "مسلم بن الحجاج": "مسلم", "ابن نمير": "محمد بن عبد الله بن نمير", "الجوزجاني": "إبراهيم بن يعقوب الجوزجاني", "الأزدي": "أبو الفتح الأزدي",
-         "ابن يونس": "أبو سعيد بن يونس", "صالح بن محمد البغدادي": "صالح بن محمد الأسدي", "صالح بن محمد": "صالح بن محمد الأسدي",
+         "ابن يونس": "أبو سعيد بن يونس", "يحيى بن سعيد القطان": "يحيى بن سعيد", "يحيى القطان": "يحيى بن سعيد", "دحيما": "دحيم", "ابن حان": "ابن حبان",
+         "صالح بن محمد جزرة": "صالح بن محمد الأسدي", "الحاكم أبا عبد الله": "الحاكم أبو عبد الله", "صالح بن محمد البغدادي": "صالح بن محمد الأسدي", "صالح بن محمد": "صالح بن محمد الأسدي",
          "صالح بن محمد الحافظ": "صالح بن محمد الأسدي", "عبد الرحمن بن إبراهيم دحيم": "دحيم", "الدارمي": "عثمان بن سعيد الدارمي",
          "مالكا": "مالك", "محمد بن عمر": "الواقدي", "محمد بن عمر الواقدي": "الواقدي", "عبد الرحمن بن إبراهيم": "دحيم", "الواقدي وكاتبه محمد بن سعد": "محمد بن سعد", "محمد بن عبد الله بن عمار": "محمد بن عبد الله بن عمار الموصلي", "ابن عمار": "محمد بن عبد الله بن عمار الموصلي"}
 # «my father»: whose son is speaking
-FATHER = [(re.compile(r"^(?:ابنه )?(?:أبو محمد )?عبد الرحمن (?:بن|ابن) أبي حاتم|^ابن أبي حاتم|^عبد الرحمن$"), "أبو حاتم"),
+FATHER = [(re.compile(r"^(?:ابنه )?(?:أبو محمد |أبو )?عبد الرحمن (?:بن|ابن) أبي حاتم|^ابن أبي حاتم|^عبد الرحمن$"), "أبو حاتم"),
           (re.compile(r"^(?:عبد الله|صالح) (?:بن|ابن) أحمد|^عبد الله$"), "أحمد بن حنبل"), (re.compile(r"^عبد الله (?:بن|ابن) علي (?:بن|ابن) المديني"), "علي بن المديني"),
           (re.compile(r"^(?:محمد|جعفر) (?:بن|ابن) (?:عثمان|أبي عثمان)"), None)]
 PUPILS_OF_AHMAD = re.compile(r"المروذي|الأثرم|الميموني|حنبل بن إسحاق|أبو طالب|مهنا|الفضل بن زياد|بن هانئ|الخلال")
-PUPILS_OF_IBN_MAIN = re.compile(r"الدوري|الدارمي|بن الجنيد|أبي خيثمة|الغلابي|بن محرز|البادا|إسحاق بن منصور|معاوية بن صالح|بن أبي مريم|بن الهيثم|المفضل بن غسان")
+PUPILS_OF_IBN_MAIN = re.compile(r"الدوري|الدارمي|بن الجنيد|أبي خيثمة|الغلابي|بن محرز|البادا|إسحاق بن منصور|معاوية بن صالح|بن أبي مريم|بن الهيثم|المفضل بن غسان|عبد الخالق بن منصور|بن أبي عثمان الطيالسي|عبد الله بن شعيب")
 TAIL = re.compile(r"\s+(?:أيضا|في موضع آخر|في موضع|مرة(?: أخرى)?|في رواية.*|في كتاب.*|في الكنى.*|الحافظ|مرارا|غير مرة|بعد ذلك|وغيره|فيه|عنه|يعني.*)$")
 SAME = re.compile(r"^(?:أيضا|في|مرة|غير|بعد|عنه|هو|فيه|وغيره|له|لي|لنا|لهم|لها|ثم|ذلك|هذا|لل|ل[^ ]+ )")
 CASE = [(re.compile(r"^أبا |^أبي (?=\S)"), "أبو "), (re.compile(r"^أباه$|^أبيه$|^أبي$|^والدي$"), "أبي")]
@@ -95,15 +96,34 @@ def names_in(raw: str, opener: str) -> list:
 
 # ---------------------------------------------------------------- who is speaking
 
-SAID = r"(?P<said>(?:و|ف|ثم )?(?:كذلك |كذا |هكذا )?قال(?: لي| لنا)?|و?زاد)\s+(?P<who>[^:؟!]{2,95}?)\s*:"
-ASKED = r"(?P<asked>و?(?:سألت|سمعت|سألنا|سمعنا|سئل|ذاكرت)|(?:و|ف)?(?:قلت|قيل) (?=ل))(?=\s*(?P<whom>[^:؟!،.]{2,60}))"
-BARE = r"(?P<bare>(?:و|ف)?(?:قال|قالا|قلت|فقلت|قيل له|فقيل له|يقول|يقولان))\s*:"
+SAID = r"(?P<said>(?:و|ف|ثم )?(?:كذلك |كذا |هكذا )?قال(?: لي| لنا)?|و?زاد)\s+(?P<who>[^:؟!]{2,95}?|[^:؟!.]{96,150}?)\s*:"
+ASKED = r"(?P<asked>و?(?:سألت|سمعت|سألنا|سمعنا|سئل|ذاكرت)|(?:و|ف)?(?:قلت|قيل) (?=ل))(?=\s*(?P<whom>[^:؟!،.]{1,60}))"
+BARE = r"(?P<bare>(?:و|ف)?(?:قال|قالا|قلت|فقلت|قيل له|فقيل له|(?:يقول|يقولان)(?: (?:في|ل)[^:؟!.]{1,50}?)?|يحلف [^:؟!.]{1,60}?))\s*:"
 USED = r"(?:و|ف)?كان (?P<used>[^:.،؟]{3,40}?)\s+يقول\s*:"
-LISTED = r"(?P<listed>و?ذكره (?:أبو حاتم )?(?:محمد )?(?:بن|ابن) حبان)"
+LISTED = r"و?ذكره (?P<listed>(?:أبو حاتم )?(?:محمد )?(?:بن|ابن) حبان|[^:؟!،.]{3,40}?(?= في (?:الطبقة|الكبير|الصغير|الضعفاء|كتاب)))"
+TOLD = r"عن (?P<told>[^:؟!،.]{3,60}?)\s+أنه (?P<told_how>سئل|قال)(?=\s*[^\s])"     # «عن يحيى بن معين أنه سئل عن صدقة، فقال: …»
 FROM = r"وعن (?P<source>يحيى(?: بن معين)?|أبيه|أحمد بن حنبل|علي بن المديني|أبي زرعة|أبي حاتم)\s*:"
-EVENT = re.compile(r"(?:^|(?<=[\s.،(\-]))(?:" + "|".join((BARE, SAID, USED, ASKED, LISTED, FROM)) + ")")
-CUT = re.compile(r"\s+(?:عن|عنه|عنها|يقول|يقولان|يسأل|سئل|وسئل|وقيل|قال|قلت|فقال|وذكر|ذكر|عمن|غير|ما|من|أيما|هل|وأنا|وهو|يذكر|يثني|يوثق|يضعف|يحسن)(?=\s|$).*$")
+MENTIONED = r"(?<=: )ذكر (?P<mentioned>أحمد بن حنبل|أبو عبد الله|أبي|يحيى(?: بن معين)?)(?=\s)"      # «ذكر أبي محمد بن كثير فضعفه، وقال: …»
+EVENT = re.compile(r"(?:^|(?<=[\s.،(\-]))(?:" + "|".join((BARE, SAID, USED, ASKED, LISTED, FROM, TOLD, MENTIONED)) + ")")
+CUT = re.compile(r"\s+(?:عن|عنه|عنها|يقول|يقولان|يحلف|يسأل|سئل|وسئل|وقيل|قال|قلت|فقال|وذكرا?|ذكر|عمن|غير|ما|من|أيما|هل|وأنا|وهو|يذكر|يثني|يوثق|يضعف|يحسن)(?=\s|$).*$")
 NOT_A_NAME = re.compile(r"\.|\bثقة\b|\bروى\b|\bحدثنا\b|\bأخبرنا\b|\bحدثني\b|\bسمعت\b|\bسألت\b|رسول الله|النبي|\bكان\b|\bقلت\b|\bقال\b")
+MEANT = re.compile(r"(?:ه|ته|له|لهم)?\s*[،\-]?\s*يعني\s*:?\s*(?P<whom>[^:؟!،.\-]{2,40})")      # «وسألته، يعني يحيى بن معين، عن …»
+SECOND = re.compile(r"\s*،\s*و(?P<whom>(?:أبا|أبي|يحيى|أحمد|علي|محمد) [^:؟!،.]{2,40})")
+STUDENTS = re.compile(r"روى عنه\s*:|روى له (?:البخاري|مسلم|أبو داود|الترمذي|النسائي|ابن ماج|الجماعة|الباقون)|ومن الأوهام")
+SOMEBODY = "?"                                           # somebody else speaks, and the text does not let us say who
+
+# B36: places that no rule above can follow, read by eye.  The pattern ends where the word begins.
+HAND = [(re.compile(p + r"$"), man) for p, man in (
+    (r"شهدت ابن عيينة ومعه ابن وهب\..{0,80}هذا عبد الله بن وهب ", "سفيان بن عيينة"),
+    (r"حكايته عن الدارقطني\s*[;؛]\s*أنه ", "الدارقطني"),
+    (r"وجدت في كتاب أبي بخط يده\. قلت له: يعني يحيى بن معين: ابن عرعرة؟ - فقال: ", "يحيى بن معين"),
+    (r"وذكر له، يعني ليحيى بن معي[دن] .{0,330}", "يحيى بن معين"),
+    (r"وقال المفضل بن غسان الغلابي : حدثنا يحيى بن معين، عن أبي المنذر من تجار أهل واسط، ", "يحيى بن معين"),
+    (r"أن أبا عبد الله قيل له: أيما أحب إليك حماد بن زيد أو حماد بن سلمة؟ قال: ما منهما إلا ", "أحمد بن حنبل"),
+    (r"قلت: إن أبا مسهر قال: أنبل أصحاب مكحول ثابت بن ثوبان، .{0,90}فلم يدفعه عن ", "دحيم"),
+    (r"وقول يحيى بن معين \(هو ", "يحيى بن معين"),
+    (r"سئل أبي عن حديث: تبني مدينةقال: ما حدث به إنسان ", "أحمد بن حنبل"),
+    (r"حدثنا أبو داود الطيالسي، قال: حدثنا صاحب لنا يقال له أشرس من أهل الري ", SOMEBODY))]
 
 
 NOBODY = {"غيره", "مرة", "أبي", "يحيى", "", "بعضهم", "أبو أحمد", "رجل", "شيخ", "الشيخ", "الحسن", "عبد الله", "عبد الرحمن", "محمد", "سفيان", "الحافظ", "أبو محمد", "أبو بكر",
@@ -124,13 +144,26 @@ def one_of(short: str, before: str) -> list:
     return names_in(short, "") if len(short.split()) > 1 or short.startswith("ال") else []
 
 
+def my_father(before: str, now: list, answer: list | None) -> list:
+    """«سمعت أبي يقول» where the son is not named beside it: he who opened the passage, or the man already quoted as the father."""
+    if found := names_in("أبي", before.split(" عن ")[0].strip(" ،")):
+        return found
+    if set(answer or now) & {"أحمد بن حنبل", "أبو حاتم", "علي بن المديني"} and not answer:
+        return now
+    return ["أبو حاتم"] if (answer or now) == ["أبو زرعة"] else [SOMEBODY]      # «سألت أبا زرعة عنه … وسألت أبي»: only Ibn Abi Hatim asks both
+
+
 def speakers(text: str, place: int, opener: list) -> tuple:
     """-> (the men speaking at this place of the passage, how the speech came to them): 'opener', 'glued', 'asked', 'added', 'listed',
     'question', 'unclear'."""
-    now, how, asker, answer, before, way, since = list(opener), "opener", None, None, "", "asked", 0
+    for pattern, man in HAND:
+        if pattern.search(text[:place]):
+            return ([man], "asked") if man != SOMEBODY else ([], "unclear")
+    now, how, asker, answer, before, way, since, spoke, last, outer = list(opener), "opener", None, None, "", "asked", 0, 0, 0, None
     for m in EVENT.finditer(text[:place + 1]):
         if m.end() > place:
             break
+        between, last = text[last:m.start()], m.end()
         if m["said"]:
             who = m["who"].strip(" ،.")
             if m.start() < 3:                            # the opening of the passage: the engine's own reading of the name
@@ -147,11 +180,27 @@ def speakers(text: str, place: int, opener: list) -> tuple:
                 if how == "opener" and set(found) == set(now):       # «Yahya: …; ʿUthman added:» is Yahya again
                     continue
                 now, how = found, "added"
+            elif opener == ["محمد بن سعد"] and now == opener and one_name(who) in ("الواقدي", "الزهري"):
+                now, how = [], "unclear"                 # «قال محمد بن عمر: مات سنة أربع ومئة، وكان ثقة»: the date is al-Waqidi's, the verdict may be Ibn Saʿd's
             else:
+                outer = (answer, asker) if answer and m["said"] == "قال" else None        # the man asked quotes another: «فقال: قال وكيع: … قلت: فما تقول أنت؟»
                 now, how, before = names_in(who, now[0] if now else ""), "glued", who
-            answer = asker = None
+            answer, asker, spoke = None, None, m.end()
+        elif m["listed"] and re.match(r"في |أيضا", m["listed"]) and way == "listed" and answer:
+            continue                                     # «ذكره محمد بن سعد في الكبير … وذكره في الصغير»: still he
         elif m["listed"]:
-            asker, answer, way, since = None, ["ابن حبان"], "listed", m.end()
+            lister = "ابن حبان" if m["listed"].endswith("حبان") else one_name(m["listed"])
+            asker, answer, way, since = None, [lister], "listed", m.end()
+        elif m["mentioned"]:
+            found = names_in(m["mentioned"], one_name(before)) or (my_father(before, now, answer) if m["mentioned"] == "أبي" else [])
+            if found:
+                asker, answer, way = asker or now, found, "asked"
+        elif m["told"]:
+            found = names_in(m["told"], "") or (my_father(before, now, answer) if re.search(r"(?:^|عن )أبي$", m["told"]) else [SOMEBODY])
+            if m["told_how"] == "قال":
+                now, how, answer = found, "asked", None
+            else:
+                asker, answer, way = asker or now, found, "asked"
         elif m["used"]:                                  # «كان أبو نعيم يقول: …»
             found = names_in(m["used"], (asker or now or [""])[0])
             now, how, answer = ([], "unclear", None) if NOT_A_NAME.search(m["used"]) else (found, "asked", None)
@@ -161,20 +210,45 @@ def speakers(text: str, place: int, opener: list) -> tuple:
             whom = CUT.sub("", " " + m["whom"].strip()).strip()
             whom = re.sub(r"^(?:و|ف)?ل(?=[^ ]{3})", "", whom) if "قلت" in m["asked"] or "قيل" in m["asked"] else whom
             whom = re.sub(r"^ل(?=أبي)", "", whom)
+            if re.match(r"\s*عنه[اأ]?\s+(?=أب|ال|يحيى|أحمد|علي|ابن|محمد)", m["whom"]):          # «وسئل عنه أبو يحيى الأزهري، فقال: …»
+                whom = CUT.sub("", " " + re.sub(r"^\s*عنها?\s+", "", m["whom"])).strip()
             told = re.findall(r"(?:أخبرنا|حدثنا|حدثني|أخبرني|أخبرناه) ((?:عبد الله|صالح) بن أحمد)", text[:m.start()])
             found = names_in(re.sub(r"^لدارقطني", "الدارقطني", whom), told[-1] if told else (asker or now or [""])[0])
-            if whom.split()[:1] in (["له"], ["لهم"], ["لها"], ["ه"]) or not whom or not found:       # «سألته عنه», «قلت له»
+            saying, meant = "قلت" in m["asked"] or "قيل" in m["asked"], MEANT.match(text, m.end())
+            if whom == "أبي" and not found:
+                found = my_father(before, now, answer)
+            elif not whom and not saying and re.match(r"\s*يقول", text[m.end():]):
+                found = [SOMEBODY]                       # «فقال: سمعت يقول: هو ضعيف»: the name is lost in print
+            elif meant and (named := names_in(CUT.sub("", " " + meant["whom"]).strip(), "")):
+                found, whom = named, meant["whom"]
+            elif whom.split()[:1] in (["له"], ["لهم"], ["لها"], ["ه"]) or not whom or not found:       # «سألته عنه», «قلت له»
+                if saying and how != "question" and re.match(r"\s*ل(?:ه|هم|ها)\s*(?:[،-]?\s*يعني[^:]{0,40})?:", text[m.end():]):         # the question itself is nobody's verdict; then the same man goes on
+                    answer, way = (answer, way) if answer else (now, how)
+                    now, how = [], "question"
                 continue
+            if (second := SECOND.match(text, m.end("whom"))) and re.search(r"\s(?:ف?قالا|يقولان)\s*:", text[second.end():second.end() + 90]):
+                found = list(dict.fromkeys(found + names_in(CUT.sub("", " " + second["whom"]).strip(), "")))      # «سألت أبي، وأبا زرعة عنه، فقالا: …»
             asker, answer, way = asker or now, found, "asked"
+            if saying:
+                now, how = asker, "question"
         else:
-            word = m["bare"].lstrip("وف")
-            if answer and word in ("قال", "قالا", "يقول", "يقولان"):
+            word = re.sub(r"^(يقول|يقولان|يحلف) .*", r"\1", m["bare"].lstrip("وف")).replace("يحلف", "يقول")
+            if not answer and word == "قال" and STUDENTS.search(text[spoke:m.start()]):
+                now, how = [], "unclear"                 # «روى عنه: أبو داود، وقال: …»: one of those named says it
+            elif how == "question" and (quoted := re.fullmatch(r"\s*إن (?P<who>[^:؟.،]{3,40}?)\s*", between)) and word in ("قال", "يقول"):
+                now, how = names_in(quoted["who"], "") or [SOMEBODY], "asked"        # «فقلت: إن يحيى بن معين قال: … قال: ما أعلم منه إلا خيرا»
+            elif answer and word in ("قال", "قالا", "يقول", "يقولان"):
                 if way == "listed" and re.search(r"روى|\.\s.*\.", text[since:m.start()]):
                     now, how, answer = [], "unclear", None               # «… روى له الترمذي، وقال:»
                 else:
                     now, how = answer, way
+            elif word in ("قلت", "قيل له") and outer and not answer:
+                (answer, asker), way, outer = outer, "asked", None
+                now, how = asker or [], "question"
             elif answer and word in ("قلت", "قيل له"):
                 now, how = asker or [], "question"
+    if how == "question" and answer and re.search(r"(?:^|\s)فقال\s", text[last:place]):       # «قلت لأبي زرعة: … أو علي بن عاصم، فقال علي بن غراب هو صدوق»
+        now, how = answer, way
     return now, how
 
 
