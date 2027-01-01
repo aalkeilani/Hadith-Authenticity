@@ -127,7 +127,7 @@ About a minute. Every case is in `wrong_critic_rows.jsonl`, the counts in `wrong
 
 ### Also found
 
-- **Some words are no verdict at all.** The month «ذو الحجة» is read as «حجة», "a proof", the highest praise, and «ولهم شيخ آخر» ("there is another shaykh of this name") as «شيخ». 222 words, 224 verdicts in the table, 121 in the fit (34 times the month). Queued as B34.
+- **Some words are no verdict at all.** The month «ذو الحجة» is read as «حجة», "a proof", the highest praise, and «ولهم شيخ آخر» ("there is another shaykh of this name") as «شيخ». 222 words, 224 verdicts in the table, 121 in the fit (34 times the month). B34 below finds 751 in all.
 - **«مذاهب الحديث» ("schools of hadith") is read as «ذاهب الحديث»**, a severe rejection, in the row of ʿAbd al-Raḥmān b. Mahdī. It has no effect now, because it stands under a man whom the fit leaves out.
 - **One critic often has several names.** 34 critics of the fit stand under more than one spelling («أبو أحمد بن عدي» 398 and «ابن عدي» 355; «أحمد» 80 beside «أحمد بن حنبل»): 1,117 verdicts under the rarer one, each with a strictness of its own. «أبيه» ("his father", 100), «غيره» ("someone else", 23) and «مرة» ("another time", 21) are critics too. Queued as B35.
 
@@ -135,12 +135,78 @@ About a minute. Every case is in `wrong_critic_rows.jsonl`, the counts in `wrong
 
 - **It is not a new fit.** The strictness of each critic was fitted with the wrong words. Ibn Abī Ḥātim and al-Ājurrī, for example, would have fewer words of their own in it.
 - **441 words are open**: the speaker is not the stored critic, or his name could not be read. They stay where they are. 27 more stand inside a question («I said: is he trustworthy?») and are nobody's verdict.
-- **Words of critics the fit leaves out were not counted in point 4.** 385 words about the man himself stand under such a critic (a rare questioner, for example) and would enter the fit for the first time. Many are pieces of a story. Moving them as well changes 38,884 scores, 2,328 of them down by more than 5%; 852 without two narrators whose words are false readings (Ibn Mahdī's above, and ʿĪsā b. Yūnus, 4426, where "the liar" is somebody else). They have to be read first.
+- **Words of critics the fit leaves out were not counted in point 4.** 385 words about the man himself stand under such a critic (a rare questioner, for example) and would enter the fit for the first time. Many are pieces of a story. (Read since: B34 below; 344 are verdicts.) Moving them as well changes 38,884 scores, 2,328 of them down by more than 5%; 852 without two narrators whose words are false readings (Ibn Mahdī's above, and ʿĪsā b. Yūnus, 4426, where "the liar" is somebody else). They have to be read first.
 - **Four of the names given are known to be wrong** (seen in A27): «شيخ» on 3164, «كذاب» on 118, «متروك» on 2527, «شيخ» on 3006. In two of them the critic named here quotes an earlier one. Queued as B36.
 - 86 words belong to men whom the fit does not take as critics. Their word is lost to the fit when it is moved.
 - 37 words were left alone, because another book gives the first critic a verdict in the same group.
 - Two rare forms are listed but not moved: the critic named after the word («قاله النسائي», 7) and without a colon (14).
 - A word of Ibn Ḥibbān's joins his listing in the Thiqāt, as the engine does it, and the fit reads such a group as a listing only.
+
+## B34: words that are no verdict (2026-12-31)
+
+The extractor looks for the letters of a phrase anywhere in a sentence. So the month «ذو الحجة» counts as «حجة» ("a proof"), and «I wrote from a thousand shaykhs» as «شيخ». B30 saw 224 such verdicts. This section looks for all of them and
+measures the effect. Report only: no stored verdict or score changed.
+
+### Answer
+
+1. **751 words in the table are no verdict on the man, and the fit uses 358 of them**, on 301 rows. 383 of the 751 were on neither earlier list (B30's and A26's).
+2. **Without them 238 narrators and 17,277 of the 60,842 stored scores change**: 11,086 rise, 6,191 fall, the median is +1.0%. 314 fall by more than 5%, 8 by more than 20%. Most of the movement comes from a few men who stand in very many chains (see the examples).
+3. **The month and the namesakes alone, which B30 had found, change 4,048 scores.** The larger part comes from stories and from words about other people.
+4. **Together with B21, B25 and B30, 41,675 scores change**: 23,095 rise, 18,580 fall, 1,882 fall by more than 5%.
+5. **`main` (v49kt) has all 751**, under the same critics, and uses the same 358 in its fit.
+
+### What the words are
+
+| Kind | Words | In the fit | Example |
+|---|---|---|---|
+| A story: an old man, an unnamed shaykh, somebody's teacher | 231 | 82 | «كتبت عن ألف شيخ», "I wrote from a thousand shaykhs" |
+| Another man of the same name | 139 | 93 | «ولهم شيخ آخر يقال له», "they have another shaykh called …" |
+| Said of other people | 137 | 80 | «إذا روى عنه ثقة», "if a trustworthy man narrates from him" |
+| The month | 90 | 34 | «مات في ذي الحجة» |
+| A pilgrimage, or a year of a life | 30 | 16 | «حج ستين حجة», "he made sixty pilgrimages" |
+| An argument | 27 | 8 | «ما رأيت أحدا يتكلم فيه بحجة», "I saw nobody speak against him with an argument" |
+| Denied in a way B21 does not see | 26 | 20 | «أثقة هو؟ قال: لا»; «لا تقوم به الحجة» |
+| Part of a name | 25 | 8 | «سليمان بن أبي شيخ» |
+| Said of a hadith | 16 | 5 | «وإسناده ضعيف» |
+| Another sense | 16 | 4 | «فاختلط سيفه», "he drew his sword" |
+| Asked, and not answered with yes | 12 | 8 | «هو ثقة؟ قال: لا أدري» |
+| Letters inside another word | 2 | 0 | «مذاهب الحديث»; «فليس بذاكر» |
+
+By word: «شيخ» 399, «حجة» 160, «ثقة» 64, «ضعيف» 36, «كذاب» 26, all others 66.
+
+### Examples
+
+- **Al-Walīd b. Muslim (6161), in 603 scored hadiths.** «وكان ابن أبي السفر كذابا», "Ibn Abī al-Safar was a liar". Stored: Yaḥyā b. Maʿīn calls al-Walīd a liar. His honesty would go from −1.62 to 0.
+- **Rawḥ b. ʿUbāda (1803), in 721.** Ibn Maʿīn mocks a man who "narrates from twenty shaykhs who are liars" and then refuses Rawḥ. Stored: he calls Rawḥ a liar. Honesty from −0.62 to 0.32.
+- **Ḥammād b. Zayd (1375), in 1,100.** Ibn Ḥibbān: "we give every shaykh his due". Stored: he calls Ḥammād «شيخ», a weak word of praise. Memory from 0.37 to 0.59.
+- **Ḥammād b. Salama (1376), in 2,212.** He died in Dhū al-Ḥijja. Stored: Ibn Ḥibbān calls him «حجة». Honesty from 0.76 to 0.61.
+- **Wakīʿ (6123), in 2,297.** "My father told me from a shaykh he named", and "this is our shaykh Ḥammād b. Masʿada". Memory from 0.43 to 0.83.
+- **Abū Nuʿaym (4483).** «إذا رفعت أبا نعيم من الحديث فليس بشيء», "take Abū Nuʿaym out of hadith and nothing is left". Stored as «ليس بشيء», "he is nothing".
+
+### The 385 words that B30 left apart
+
+B30 did not count 385 words under critics whom the fit leaves out, because many seemed to be pieces of stories. They were read now: **41 are no verdict on the man, the other 344 are.** With all sound words moved, B30's repair changes 37,442 scores and 759 fall by more than 5%; with the 41 false ones it was 38,884 and 2,328. So the other 344
+can be moved without harm. The 41 are among the 751, and so are 58 more words that B30 would have moved (40 of them in the fit).
+
+### How it was measured
+
+- Every form of every phrase was listed (13,112 places). About 1,900 suspicious places were read by eye; 634 of them are in `no_verdict_words.tsv`, one line each, with the kind and the passage. Two rules of B30 find the month and «شيخ آخر» without a line.
+- A word is taken out only if the critic says it nowhere else on that row (25 times he does). One more verdict was left alone, because another book gives it too. «ثقة» that the text denies becomes «ليس بثقة», as in B21 (7 in the fit).
+- All 358 stored values follow the lexicon's rule, so the new values were worked out with the same rule. Narrators and scores as in B21. All 17,373 hadiths concerned first came out exactly as stored.
+- **The rest, sampled:** of 150 random words of the fit that are not on the list, 1 was no verdict either («ثقة؟ فأشار بيده أن لا», added since, with its two copies).
+
+    python tools/audits/no_verdict_words.py --write --other-table <v49kt.jsonl from main>
+
+Under a minute. Every case is in `no_verdict_words_rows.jsonl`, the counts in `no_verdict_words.json`.
+
+### What this section does not say
+
+- **It is not a new fit**, and the verdicts on the 634 places are one reader's (Claude's).
+- **Some words are left that are wrong.** At the rate of the sample (1 in 150 of about 10,100) some dozens, but one case is too few for a firm number.
+- 99 of the 358 stand in a biography that belongs to another man (B26) and would go with that repair too. Without them 16,671 scores change.
+- Kept as verdicts: «نعم الشيخ», «شيخنا», "a shaykh of the people of X called …" when it is the man himself, and «شيخ لشعبة» from Abū Ḥātim, which may only mean "a teacher of Shuʿba".
+- A26's list has 30 words that are not here: most are verdicts on another man, or the critic says the word elsewhere too.
+- The seven other books were not read for this.
 
 ## What the first part does not say
 
@@ -159,3 +225,5 @@ About a minute. Every case is in `wrong_critic_rows.jsonl`, the counts in `wrong
 3. Should every word be stored under the man who says it (B30: 1,879 words, in 546 of B25's clauses and many more)? Four small changes in `extract13.py` cover most of it: no joining of short statements,
    the answer of a question to the man asked, «his father» by whose son is speaking, and a cut at «وقال:».
 4. Should one critic have one name before the next fit (34 critics, 1,117 verdicts)?
+5. Should the 751 words of B34 be taken out (358 in the fit)? `no_verdict_words_rows.jsonl` names row, verdict and word. In `extract13.py` four small rules would stop most of it: no «حجة» after «ذي», «ذو» or a number,
+   no «شيخ» with «ال», before «آخر» or after a number, no «ثقة» or «ضعيف» after «روى عنه» or «حدث عنه», and no plural («الكذابين», «المتروكين»).
