@@ -1,4 +1,4 @@
-"""B23, B27, B32, B39: one-word given names such as «الأسود» that go to a wrong man of that name (tools/audits/given_names.py)."""
+"""B23, B27, B32, B39, B44: one-word given names such as «الأسود» that go to a wrong man of that name (tools/audits/given_names.py)."""
 import json
 import sys
 import tempfile
@@ -63,8 +63,8 @@ class TestJudge(unittest.TestCase):
 
 class TestDelivered(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual((REPORT["listed"], REPORT["total"]), (16988, {"links": 9728, "hadiths": 8311, "scored": 6816}))
-        self.assertEqual(REPORT["verdicts"], {"name": 123, "namesake": 9605, "open": 148, "right": 5979, "unread": 1133})
+        self.assertEqual((REPORT["listed"], REPORT["total"]), (18659, {"links": 9934, "hadiths": 8472, "scored": 6940}))
+        self.assertEqual(REPORT["verdicts"], {"name": 127, "namesake": 9807, "open": 160, "right": 7819, "unread": 746})
         lines = [line for rules in TABLE.values() for line in rules]
         self.assertEqual({v: sum(line[3] for line in lines if line[4] == v) for v in REPORT["verdicts"]}, REPORT["verdicts"])
         self.assertEqual((len(LINES), len(LINKS)), (REPORT["total"]["hadiths"], REPORT["total"]["links"]))
@@ -138,6 +138,32 @@ class TestDelivered(unittest.TestCase):
                     ("ahmad", 14062, 0, 0),                            # the text has Nasr b. Bab before Hajjaj: b. Arta'a
                     ("ahmad", 912, 0, 3), ("darimi", 2923, 0, 4), ("nasai", 1052, 0, 1)):
             self.assertNotIn(key, LINKS)
+
+    def test_the_rest_of_sufyan_and_hisham_and_the_usual_rows(self):               # B44
+        for key, likely in ((("muslim", 88, 0, 0), 8880),        # the text has Ibn Mahdi before Sufyan: al-Thawri
+                            (("muslim", 47, 0, 4), 2164),              # Ibn al-Mubarak's companion Sufyan b. 'Abd al-Malik
+                            (("nasai", 2279, 0, 1), 2155),             # Humayd b. Mas'ada's teacher Sufyan b. Habib
+                            (("nasai", 3940, 0, 2), 2156),             # Muhammad b. Yazid from Sufyan from al-Zuhri: b. Husayn
+                            (("nasai", 4636, 0, 3), 6021),             # Hisham from Ibn Abi Nu'm: b. 'A'idh
+                            (("muslim", 2113, 0, 1), 6022),            # Hisham from Yahya: al-Dastuwa'i
+                            (("darimi", 474, 0, 1), 6013),             # Hisham on Muhammad b. Sirin: b. Hassan
+                            (("bukhari", 121, 0, 0), 1057),            # Bukhari's own teacher Hajjaj: b. al-Minhal
+                            (("darimi", 863, 0, 0), 1057),             # al-Darimi's too
+                            (("abudawud", 1012, 0, 0), 1059),          # Abu Dawud's: b. Yusuf
+                            (("bukhari", 3961, 0, 1), 6394),           # Yazid from Salama b. al-Akwa': b. Abi 'Ubayd
+                            (("bukhari", 500, 0, 2), 6379),            # al-Darawardi from Yazid: b. al-Had
+                            (("bukhari", 6074, 0, 4), 3836),           # Sharik from 'Ata': b. Yasar
+                            (("ahmad", 11594, 0, 4), 3835),            # al-Zuhri from 'Ata': b. Yazid al-Laythi
+                            (("darimi", 2092, 0, 3), 3840)):           # the text says «not Ibn Abi Rabah»
+            self.assertEqual(LINKS[key][1:], [likely, ["namesake"]], key)
+        self.assertEqual(LINKS["bukhari", 2083, 0, 0][1:], [None, ["namesake"]])       # b. Yusuf or b. Sulayman: the scholars differ
+        self.assertEqual(LINKS["ibn_hibban", 6376, 0, 4][1:], [8993, ["name"]])         # «Sufyan» is a misprint for Shaqiq
+        self.assertEqual(LINKS["ibn_hibban", 7393, 0, 3][1:], [660, ["name"]])          # «Yazid» is a misprint for Burayd
+        for key in (("muslim", 200, 0, 0), ("bukhari", 2005, 0, 0),    # Ibn Abi 'Umar and al-Humaydi heard Ibn 'Uyayna
+                    ("bukhari", 228, 0, 1), ("nasai", 399, 0, 3),      # the scholars differ: open
+                    ("ahmad", 377, 0, 1), ("abudawud", 4120, 0, 0)):   # Hisham from his father; al-A'war behind two dropped students
+            self.assertNotIn(key, LINKS)
+        self.assertNotIn("unread", {line[4] for pair in (("سفيان", 8883), ("هشام", 9596)) for line in TABLE[pair]})
 
     def test_ali_on_a_row_of_somebody_else(self):
         rows = {2565, 4160, 8085, 8088, 9123, 9152, 9214, 9722, 9807}

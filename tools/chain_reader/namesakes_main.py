@@ -1,4 +1,4 @@
-"""B33: the verdicts of B18, B23, B27, B32 and B39 on short names against the stored chains of `main`.  Report only; read-only over data/.
+"""B33: the verdicts of B18, B23, B27, B32, B39 and B44 on short names against the stored chains of `main`.  Report only; read-only over data/.
 
     python tools/chain_reader/main_names.py --work DIR                     (the written names of main; numpy, scipy)
     python tools/audits/written_names.py --work DIR2                       (those of this branch; numpy, scipy)
@@ -7,7 +7,7 @@
 Which links behind these names go to a wrong man on `main`?  The table of `main` must have the same heading in every row, or the
 tool stops.  A link is judged by the first of these that knows its name and row:
     1. docs/proposals/namesakes_main.tsv: what only `main` has, or what the older rules left open there
-    2. docs/proposals/given_names.tsv (B23, B27, B32, B39), with its rules for the men before and after
+    2. docs/proposals/given_names.tsv (B23, B27, B32, B39, B44), with its rules for the men before and after
     3. docs/proposals/by_name_links.tsv (B18), per name and row
 Lines of 2 and 3 that hold for one link only are left out: the places on `main` are others.  A link nobody knows is «not read».
 The columns of namesakes_main.tsv: `book`, `before`, `after` and `link` (book@position:chain:link) may be empty; the first line that

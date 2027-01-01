@@ -97,10 +97,10 @@ class TestRealFile(unittest.TestCase):
                          {"wrong_links": sum(len(r["wrong"]) for r in lines), "wrong_links_units": len(units), "wrong_links_left_out": 0})
         self.assertEqual(self.stats["wrong_links_likely"] + self.stats["wrong_links_likely_hidden"],
                          sum(w[3] is not None for r in lines for w in r["wrong"]))
-        self.assertEqual((self.stats["wrong_links"], self.stats["wrong_links_units"]), (65207 + 10550 + 564 + 744 + 22 + 459 + 866 + 1149 + 9728 + 2996 + 5178 + 2612, REPORT["units: any"] + 147 + 283 + 5 + 179 + 367 + 316 + 2970 + 417 + 997 + 689 + 166))
+        self.assertEqual((self.stats["wrong_links"], self.stats["wrong_links_units"]), (65207 + 10550 + 564 + 744 + 22 + 459 + 866 + 1149 + 9934 + 2996 + 5178 + 2612, REPORT["units: any"] + 147 + 283 + 5 + 179 + 367 + 316 + 2970 + 417 + 997 + 689 + 166 + 56))
         self.assertEqual(self.stats["wrong_links_kin"], sum(b["bound"] for b in KIN.values()) + 2)            # D6 and B22
         self.assertEqual(self.stats["wrong_links_nobody"], NOBODY["bound"] + 124 + 112 + 3 + 11)   # B13, B15, B18 and B22
-        self.assertEqual(self.stats["wrong_links_namesake"] + self.stats["wrong_links_probable"], REPORT["wrong"] + 7 + 3 + 863 + 31 + 9605 + FAMOUS["verdicts"]["namesake"] + TWO_MEN["verdicts"]["namesake"] + SKIPPED["verdicts"]["namesake"])  # 7 men before a grandfather (B14), 3 of B15, B18, B22, B23, B27, B32 and B39, B28, B31, B38
+        self.assertEqual(self.stats["wrong_links_namesake"] + self.stats["wrong_links_probable"], REPORT["wrong"] + 7 + 3 + 863 + 31 + 9807 + FAMOUS["verdicts"]["namesake"] + TWO_MEN["verdicts"]["namesake"] + SKIPPED["verdicts"]["namesake"])  # 7 men before a grandfather (B14), 3 of B15, B18, B22, B23, B27, B32, B39 and B44, B28, B31, B38
         self.assertEqual(self.stats["wrong_links_self"], 602)
         self.assertEqual(self.stats["wrong_links_grandfather"], 15)
         self.assertEqual(self.stats["wrong_links_probable"], 778 + 670)
@@ -145,7 +145,7 @@ class TestRealFile(unittest.TestCase):
 
     def test_the_given_names_keep_their_likely_rows(self):
         rows = {r[:4]: r for r in self.rows if r[:4] in GIVEN_NAME}
-        self.assertEqual(len(rows), 9728)
+        self.assertEqual(len(rows), 9934)
         for key, (_, _, written, likely, checks) in GIVEN_NAME.items():          # chosen by hand: none is held back
             self.assertEqual(rows[key][4:], (written, likely, *checks))
 
@@ -183,7 +183,7 @@ class TestRealFile(unittest.TestCase):
         marks = ON_MAIN["marks of the Explorer"]
         self.assertEqual(len(found), marks["marks"])
         self.assertEqual({k: self.stats[f"wrong_links_newer_{k}"] for k in P.NEWER[1:]},
-                         {"likely": marks["likely row"], "right": marks["another row, right"], "same": marks["same wrong row"] - 8, "wrong": marks["another wrong row"]})   # 8: not called wrong on main
+                         {"likely": marks["likely row"], "right": marks["another row, right"], "same": marks["same wrong row"] - 15, "wrong": marks["another wrong row"]})   # 15: not called wrong on main (B44: 7 more, judged by one link only)
         said = {r[:4]: n for r, n in zip(self.rows, self.newer) if n}
         self.assertLessEqual(set(said), set(GIVEN_NAME) | set(BY_NAME))          # B33 followed only these two files
         self.assertEqual([k for k, n in said.items() if n == "likely" and {**GIVEN_NAME, **BY_NAME}[k][3] is None], [])

@@ -4,25 +4,25 @@
  "commit date": "2026-12-28",
  "links": 63980,
  "verdicts": {
-  "right": 52041,
-  "not read": 6025,
-  "wrong": 5229,
+  "right": 54026,
+  "wrong": 5243,
+  "not read": 4026,
   "second row": 494,
   "open": 191
  },
  "wrong by table": {
-  "given names": 2885,
-  "main": 2160,
+  "given names": 2889,
+  "main": 2170,
   "by-names": 184
  },
- "hadiths with a wrong link": 4673,
- "of them scored with it": 3821,
+ "hadiths with a wrong link": 4686,
+ "of them scored with it": 3833,
  "scored hadiths": 63495,
- "likely row": 5172,
+ "likely row": 5186,
  "books": {
   "bukhari": {
    "links": 7085,
-   "wrong": 416
+   "wrong": 423
   },
   "muslim": {
    "links": 6152,
@@ -38,7 +38,7 @@
   },
   "nasai": {
    "links": 5910,
-   "wrong": 432
+   "wrong": 433
   },
   "ibnmajah": {
    "links": 2539,
@@ -46,7 +46,7 @@
   },
   "ahmad": {
    "links": 22923,
-   "wrong": 2956
+   "wrong": 2957
   },
   "muwatta": {
    "links": 666,
@@ -54,7 +54,7 @@
   },
   "darimi": {
    "links": 3190,
-   "wrong": 202
+   "wrong": 206
   },
   "ibn_khuzayma": {
    "links": 3341,
@@ -62,7 +62,7 @@
   },
   "ibn_hibban": {
    "links": 5320,
-   "wrong": 251
+   "wrong": 252
   }
  },
  "pairs": [
@@ -725,6 +725,19 @@
    "other": {}
   },
   {
+   "name": "حجاج",
+   "row": 10035,
+   "heading": "حجاج ابن محمد المصيصي الاعور ابو محمد ترمذي الاصل نزل بغداد ",
+   "wrong": 10,
+   "meant": {
+    "1057": 10
+   },
+   "other": {
+    "right": 463,
+    "not read": 10
+   }
+  },
+  {
    "name": "علي",
    "row": 3954,
    "heading": "- ع: علي بن ابي طالب ، واسمه عبد مناف بن عبد المطلب بن هاشم ",
@@ -1022,6 +1035,19 @@
    }
   },
   {
+   "name": "عطاء",
+   "row": 9811,
+   "heading": "- ع: عطاء بن ابي رباح ، واسمه اسلم القرشي الفهري، ابو محمد ا",
+   "wrong": 2,
+   "meant": {
+    "3835": 2
+   },
+   "other": {
+    "right": 584,
+    "not read": 353
+   }
+  },
+  {
    "name": "عكرمه",
    "row": 3886,
    "heading": "- خت م : عكرمه بن عمار العجلي، ابو عمار اليمامي ، بصري الاصل",
@@ -1042,6 +1068,20 @@
     "3954": 2
    },
    "other": {}
+  },
+  {
+   "name": "يزيد",
+   "row": 6423,
+   "heading": "- ع: يزيد بن هارون بن زاذي ، ويقال: ابن زاذان، بن ثابت السلم",
+   "wrong": 2,
+   "meant": {
+    "6358": 1,
+    "6394": 1
+   },
+   "other": {
+    "right": 931,
+    "not read": 19
+   }
   },
   {
    "name": "ابراهيم",
@@ -1274,20 +1314,21 @@
   }
  ],
  "marks of the Explorer": {
-  "marks": 10594,
-  "same wrong row": 1909,
-  "likely row": 6942,
-  "another wrong row": 556,
-  "another row, right": 238,
-  "another row, not judged": 331,
+  "marks": 10800,
+  "same wrong row": 1937,
+  "likely row": 7061,
+  "another wrong row": 559,
+  "another row, right": 239,
+  "another row, not judged": 342,
   "no row": 6,
-  "not compared": 612
+  "not compared": 656
  },
  "marks by name": {
   "سفيان": {
-   "likely row": 1980,
-   "same wrong row": 205,
-   "not compared": 42
+   "likely row": 2039,
+   "same wrong row": 217,
+   "not compared": 70,
+   "another row, not judged": 4
   },
   "يحيي": {
    "likely row": 613,
@@ -1302,12 +1343,12 @@
    "not compared": 10
   },
   "هشام": {
-   "likely row": 378,
-   "same wrong row": 146,
+   "likely row": 388,
+   "same wrong row": 153,
    "another wrong row": 58,
-   "not compared": 45,
-   "another row, not judged": 7,
-   "another row, right": 1
+   "not compared": 52,
+   "another row, not judged": 8,
+   "another row, right": 2
   },
   "ايوب": {
    "likely row": 520,
@@ -1381,10 +1422,17 @@
    "another wrong row": 2
   },
   "يزيد": {
-   "likely row": 103,
-   "same wrong row": 30,
-   "another row, not judged": 5,
-   "not compared": 4
+   "likely row": 110,
+   "same wrong row": 32,
+   "another row, not judged": 12,
+   "not compared": 5
+  },
+  "حجاج": {
+   "likely row": 101,
+   "same wrong row": 26,
+   "not compared": 16,
+   "another row, not judged": 3,
+   "another wrong row": 3
   },
   "المسعودي": {
    "likely row": 122,
@@ -1395,12 +1443,6 @@
    "same wrong row": 100,
    "another wrong row": 11,
    "not compared": 5
-  },
-  "حجاج": {
-   "likely row": 72,
-   "same wrong row": 19,
-   "not compared": 16,
-   "another row, not judged": 4
   },
   "علي": {
    "likely row": 69,
@@ -1428,6 +1470,11 @@
    "not compared": 6,
    "another row, not judged": 3
   },
+  "عطاء": {
+   "likely row": 32,
+   "same wrong row": 27,
+   "not compared": 8
+  },
   "النفيلي": {
    "same wrong row": 27,
    "likely row": 17,
@@ -1449,11 +1496,6 @@
    "likely row": 45,
    "another row, not judged": 4,
    "not compared": 1
-  },
-  "عطاء": {
-   "same wrong row": 27,
-   "likely row": 18,
-   "not compared": 4
   },
   "عائشه": {
    "likely row": 41,

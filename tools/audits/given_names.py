@@ -1,4 +1,4 @@
-"""B23, B27, B32 and B39: one-word given names («الأسود», «الحكم», «أيوب») that go to a wrong man of that name.  Read-only over data/.
+"""B23, B27, B32, B39 and B44: one-word given names («الأسود», «الحكم», «أيوب») that go to a wrong man of that name.  Read-only over data/.
 
     python tools/audits/written_names.py --work DIR --workers 12         (about 5 minutes, needs numpy and scipy)
     python tools/audits/given_names.py DIR/written_names.jsonl [--late] [--list] [--write]
@@ -11,6 +11,7 @@ is said to have heard him.  That is a question, not a verdict: in about half of 
 B27 added men of the same or the next generation («يحيى» for Ibn Ma'in), which no such question finds.
 B32 added «سفيان» (al-Dhahabi's rule, Siyar 7:465-466: an old student who says only «Sufyan» means al-Thawri), «هشام», «عائشة» and part of «سعيد».
 B39 added «علي» (a Companion at the end of a chain, a collector's teacher at its start), «يزيد», «عطاء», «عاصم» and «حجاج».
+B44 read the text behind the «سفيان» and «هشام» that B32 left, and the usual rows of B39's names.
 The pairs of name and row that proved wrong there, or beside them, were read from the men before and after in all their
 chains.  The verdicts are in docs/proposals/given_names.tsv.  For each pair the FIRST line that fits a link counts:
     before, after   the name of the man before (the student) and after (the teacher): «a|b», «a*» for names that open so,

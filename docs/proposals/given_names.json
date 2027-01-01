@@ -1,53 +1,53 @@
 {
- "listed": 16988,
+ "listed": 18659,
  "total": {
-  "links": 9728,
-  "hadiths": 8311,
-  "scored": 6816
+  "links": 9934,
+  "hadiths": 8472,
+  "scored": 6940
  },
  "verdicts": {
-  "name": 123,
-  "namesake": 9605,
-  "open": 148,
-  "right": 5979,
-  "unread": 1133
+  "name": 127,
+  "namesake": 9807,
+  "open": 160,
+  "right": 7819,
+  "unread": 746
  },
- "first links": 2145,
- "likely row": 9617,
+ "first links": 2213,
+ "likely row": 9822,
  "scored with any marked link": {
   "before": 40439,
-  "now": 42975
+  "now": 43023
  },
  "books": {
   "bukhari": {
-   "links": 1285,
-   "hadiths": 1093,
-   "scored": 908
+   "links": 1307,
+   "hadiths": 1110,
+   "scored": 919
   },
   "muslim": {
-   "links": 392,
-   "hadiths": 330,
-   "scored": 272
+   "links": 434,
+   "hadiths": 363,
+   "scored": 298
   },
   "abudawud": {
-   "links": 669,
-   "hadiths": 581,
-   "scored": 467
+   "links": 678,
+   "hadiths": 587,
+   "scored": 472
   },
   "tirmidhi": {
-   "links": 291,
-   "hadiths": 258,
-   "scored": 219
+   "links": 302,
+   "hadiths": 268,
+   "scored": 227
   },
   "nasai": {
-   "links": 904,
-   "hadiths": 762,
-   "scored": 608
+   "links": 923,
+   "hadiths": 776,
+   "scored": 617
   },
   "ibnmajah": {
-   "links": 213,
-   "hadiths": 199,
-   "scored": 171
+   "links": 221,
+   "hadiths": 207,
+   "scored": 177
   },
   "muwatta": {
    "links": 18,
@@ -55,29 +55,33 @@
    "scored": 17
   },
   "darimi": {
-   "links": 667,
-   "hadiths": 535,
-   "scored": 503
+   "links": 699,
+   "hadiths": 559,
+   "scored": 526
   },
   "ibn_khuzayma": {
-   "links": 561,
-   "hadiths": 382,
-   "scored": 333
+   "links": 563,
+   "hadiths": 383,
+   "scored": 334
   },
   "ibn_hibban": {
-   "links": 580,
-   "hadiths": 504,
-   "scored": 463
+   "links": 596,
+   "hadiths": 518,
+   "scored": 470
   },
   "ahmad": {
-   "links": 4148,
-   "hadiths": 3650,
-   "scored": 2855
+   "links": 4193,
+   "hadiths": 3684,
+   "scored": 2883
   }
  },
  "pairs": {
   "سفيان 8883": {
-   "8880": 2124
+   "8880": 2224,
+   "8993": 1,
+   "2164": 1,
+   "2155": 1,
+   "2156": 1
   },
   "يحيي 6241": {
    "9637": 486,
@@ -101,11 +105,13 @@
    "None": 2
   },
   "هشام 9596": {
-   "6022": 302,
-   "6013": 116,
+   "6022": 314,
+   "6013": 131,
    "9595": 4,
    "6033": 3,
-   "6017": 1
+   "None": 1,
+   "6017": 1,
+   "6021": 1
   },
   "يحيي 9649": {
    "9637": 324,
@@ -274,6 +280,11 @@
    "9064": 38,
    "2646": 2
   },
+  "حجاج 10035": {
+   "1057": 35,
+   "9825": 2,
+   "1059": 1
+  },
   "عائشه 9748": {
    "8417": 37
   },
@@ -319,6 +330,21 @@
   },
   "مجاهد 5338": {
    "5337": 18
+  },
+  "يزيد 6423": {
+   "6394": 6,
+   "6379": 4,
+   "660": 3,
+   "6358": 2,
+   "9664": 1,
+   "9661": 1
+  },
+  "عطاء 10544": {
+   "3836": 7,
+   "9812": 5,
+   "3835": 2,
+   "3840": 1,
+   "3834": 1
   },
   "شعيب 8990": {
    "2438": 15
@@ -442,6 +468,9 @@
   },
   "عبده 3589": {
    "9779": 2
+  },
+  "عطاء 9811": {
+   "3835": 2
   },
   "علي 9807": {
    "3954": 2

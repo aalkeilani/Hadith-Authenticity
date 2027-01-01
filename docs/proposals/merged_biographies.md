@@ -119,7 +119,7 @@ Verdicts: `two_man_links.tsv`; links: `two_man_links_units.jsonl`; counts: `two_
 | the second man, and only this row holds his biography («second») | 6 |
 | open | 81 |
 
-So **762 more links are wrong**, 9.7% of those judged. With B31 that makes 5,178 links on 4,850 hadiths, 3,859 of them scored; 4,590 name the man who is meant (B39 added 41). Counted again in B39, 44,127 of the 60,842 scored hadiths rest on at least one mark of these audits (43,360 without B31 and B37).
+So **762 more links are wrong**, 9.7% of those judged. With B31 that makes 5,178 links on 4,850 hadiths, 3,859 of them scored; 4,590 name the man who is meant (B39 added 41). Counted again in B44, 44,173 of the 60,842 scored hadiths rest on at least one mark of these audits (43,408 without B31 and B37).
 
 What goes wrong, with the largest examples:
 

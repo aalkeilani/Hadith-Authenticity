@@ -309,19 +309,51 @@ chain (hadith 12, «يزيد»), and the hand-read row is the one named here. Th
 
 **Open: 3** (Bukhari position 4116; «يزيد» after Ibn Wahb, Aḥmad 17100; «عطاء» from ʿAṭāʾ, al-Nasāʾī 3842).
 
-**Not judged, queued as B44:** the 278 «سفيان» → 8883 and 109 «هشام» → 9596 left by B32, and the usual rows of the same names, which I did not check: «عطاء» → 10544 (775) and 9811 (56), «يزيد» → 6423 (540), «حجاج» → 10035 (298).
+**Not judged then, done in B44 below:** the 278 «سفيان» → 8883 and 109 «هشام» → 9596 left by B32, and the usual rows of the same names, which I did not check: «عطاء» → 10544 (775) and 9811 (56), «يزيد» → 6423 (540), «حجاج» → 10035 (298).
+
+## The rest of Sufyān and Hishām, and the usual rows (B44, 2027-01-01)
+
+B32 left 387 links of «سفيان» → Ibn ʿUyayna and «هشام» → Ibn ʿUrwa unread, because the chain lacks the student or ends with the name. B39 left the 1,671 links of its names on their usual rows. Every one of the 387 was read in the text, and the
+1,671 by the men beside them, with the text for all unusual neighbours. **206 more links are wrong**, on 195 hadiths; 1,840 are right and 12 open. In 46 hadiths the wrong man was the low point of the stored score.
+
+| Written | Bound to | Meant | Wrong links |
+|---|---|---|---|
+| سفيان | Ibn ʿUyayna (8883) | al-Thawrī (8880) 100; Sufyān b. ʿAbd al-Malik (2164), b. Ḥabīb (2155) and b. Ḥusayn (2156) once each; once a misprint for Shaqīq (8993) | 104 of 278 |
+| هشام | Ibn ʿUrwa (9596) | Ibn Ḥassān (6013) 15, al-Dastuwāʾī (6022) 12, Ibn ʿĀʾidh (6021) 1, no row named 1 | 29 of 109 |
+| حجاج | al-Aʿwar (10035) | Bukhari's and al-Dārimī's teacher Ibn al-Minhāl (1057) 35, Ibn Arṭāʾa (9825) 2, Abū Dāwūd's teacher Ibn Yūsuf (1059) 1 | 38 of 298 |
+| عطاء | Ibn Abī Rabāḥ (10544, 9811) | Ibn Yasār (3836) 7, Ibn al-Sāʾib (9812) 5, al-Laythī (3835) 4, al-Shāmī (3840) 1, al-Kaykhārānī (3834) 1 | 18 of 831 |
+| يزيد | Ibn Hārūn (6423) | Ibn Abī ʿUbayd (6394) 6, Ibn al-Hād (6379) 4, Ibn Zurayʿ (6358) 2, two others 2; a misprint for Burayd (660) 3 | 17 of 540 |
+| عاصم | al-Aḥwal (9064) | | 0 of 2 |
+
+- **The reader dropped two joined students** («حدثنا محمد بن المثنى وابن بشار، قالا: حدثنا عبد الرحمن، حدثنا سفيان»), above all in Muslim. The text has the student, and he decides by al-Dhahabī's rule (B32).
+- **The usual rows are good:** 2% of «عطاء» and 3% of «يزيد» are wrong. «حجاج» is the exception, for the same reason as «علي» in B39: at the head of a chain he is the collector's own teacher, and that is another man for Bukhari and al-Dārimī than for Aḥmad.
+- **Two names are misprints in our texts of Ibn Ḥibbān:** «سفيان» for Shaqīq (position 6376, al-Aʿmash from him from ʿAbd Allāh) and «يزيد» for Burayd b. ʿAbd Allāh (7393).
+
+**Looked up in the Qaf library:**
+
+- Bukhari position 4175, «وقال عبد الله: حدثنا سفيان»: al-Mizzī and Khalaf say al-Thawrī; Ibn Ḥajar holds Ibn ʿUyayna possible ([Fatḥ al-Bārī 8:188](https://qaf.ai/passages/fd1801b8-1d63-546e-bf05-aed38c30da9c)). Marked. Ibn al-Mulaqqin says Ibn ʿUyayna ([al-Tawḍīḥ 22:90](https://qaf.ai/passages/49284d2a-513d-54a2-be8b-fe3c1542a106)), so it is not beyond doubt.
+- Bukhari 2083, «هشام» from Ibn Jurayj: Ibn Yūsuf for Ibn Ḥajar, Ibn Sulaymān for al-Mizzī ([al-Qasṭallānī 4:92](https://qaf.ai/passages/9bbc1389-a920-5369-a21c-a4cc31000c2c)). Never Ibn ʿUrwa, so it is marked without a name.
+- Bukhari 6074, «عطاء» in «من عادى لي وليا»: some said Ibn Abī Rabāḥ, «والصحيح» Ibn Yasār ([Nihāyat al-sūl 7:2537](https://qaf.ai/passages/9cbfe685-8ac3-531d-8b27-5b2f96d30b8c)).
+- Ibn Māja 2128: al-Thawrī ([Tahdhīb al-Kamāl 6:314](https://qaf.ai/passages/edff51e5-a115-5d67-bad6-581d3dadda43)).
+- Left open because the scholars differ: Bukhari 228, Ibn Zurayʿ or Ibn Hārūn ([Fatḥ al-Bārī 1:333](https://qaf.ai/passages/7a256c7a-b979-5fc7-a1e3-5df61bbbafd1)), and al-Nasāʾī 399, where al-Ṭabarānī has heard that ʿAṭāʾ is Ibn al-Sāʾib ([al-Awsaṭ 8:141](https://qaf.ai/passages/cde45185-5d37-5a2c-8dce-a6ac76e2ee3c)).
+
+With all audits the Explorer now marks 100,281 links on 53,390 hadiths, and 44,751 of the 60,842 scored hadiths (74%) rest on at least one of them (44,705 before).
+
+**How sure is this.** 60 random new marks were read again with their text: no false alarm. That is the same reader twice. None falls on a hand-read Bukhari chain. `main` is a second opinion on 162 of the 206: its newer binder gives the man named here in 119 and keeps the old row in 28. Apart from the places above, the names rest on the text, the neighbours and usual practice. Nothing was rescored.
+
+**Open: 12.** «سفيان» after Ibn Wahb, who heard both (3), in Bukhari 8 (a story from his childhood) and in Muslim 4586; «هشام» in Ibn Khuzayma 1566 and 3616 and Ibn Ḥibbān 1121, where the text breaks off; «يزيد» in Bukhari 228 and Ibn Khuzayma 4175; «عطاء» in al-Nasāʾī 399 and Aḥmad 17836.
 
 ## `main` (B33, 2026-12-31)
 
 Which of these faults does `main` still have? Its binder is newer (commit 3adbc44, decision 139). B33 puts the verdicts of B18, B23, B27 and B32 to its stored chains.
-**Points 1 and 2 and the paragraphs «Of the rest» and «Not checked» were counted again in B39**, with its five names; point 3, the tables and «Repaired» are as B33 left them.
+**Points 1 and 2 and the paragraphs «Of the rest» and «Not checked» were counted again in B39 and B44**, with the names of B39; point 3, the tables and «Repaired» are as B33 left them.
 
-1. **`main` has repaired two thirds of what the Explorer marks.** Of the 10,594 marks of those five tasks, it now gives the likely man in 6,942 and another right row in 238.
-   It keeps the same wrong row in 1,909, takes another wrong one in 556 and a row I did not judge in 331. In 6 it has no row, and 612 could not be compared.
-2. **5,229 of the 63,980 links behind these names still go to a wrong man**, on 4,673 hadiths; 3,821 of the 63,495 scored hadiths use one. 2,885 come from the rules of `given_names.tsv`, 184 from `by_name_links.tsv`.
-   **2,160 are on rows or in places those tables did not judge**. 1,156 of these are pairs of name and row that this branch hardly has or does not have at all, such as «الأعرج» → 6383.
+1. **`main` has repaired two thirds of what the Explorer marks.** Of the 10,800 marks of those six tasks, it now gives the likely man in 7,061 and another right row in 239.
+   It keeps the same wrong row in 1,937, takes another wrong one in 559 and a row I did not judge in 342. In 6 it has no row, and 656 could not be compared.
+2. **5,243 of the 63,980 links behind these names still go to a wrong man**, on 4,686 hadiths; 3,833 of the 63,495 scored hadiths use one. 2,889 come from the rules of `given_names.tsv`, 184 from `by_name_links.tsv`.
+   **2,170 are on rows or in places those tables did not judge**. 1,156 of these are pairs of name and row that this branch hardly has or does not have at all, such as «الأعرج» → 6383.
 3. **2,055 of them are one case: the first man of a chain in Aḥmad's Musnad, written with one name.** That is Aḥmad's own teacher, and eight names cover 2,037 of the 2,055.
-   Aḥmad has 2,956 wrong links in all (2,880 before B39). B39 added «يزيد» → Ibn Zurayʿ and «حجاج» → Ibn Arṭāʾa as first men, and «الحجاج» after al-Aʿmash and ʿAwf, who mean the governor al-Ḥajjāj b. Yūsuf (10039), 6 times.
+   Aḥmad has 2,957 wrong links in all (2,880 before B39). B39 added «يزيد» → Ibn Zurayʿ and «حجاج» → Ibn Arṭāʾa as first men, and «الحجاج» after al-Aʿmash and ʿAwf, who mean the governor al-Ḥajjāj b. Yūsuf (10039), 6 times.
 
 | Written, first in Aḥmad | Goes on `main` to | Meant | Wrong links |
 |---|---|---|---|
@@ -362,9 +394,9 @@ group of twelve or more. For the rows they do not know, I judged the pairs with 
 random: all 90 are wrong, and in one the man named as meant was not the right one (Yaḥyā from Rishdīn is Ibn Ghaylān; corrected). That is the same reader twice, not a second reader. A mark was compared where the same name stands beside
 the same man in a ḥadīth with the same printed number.
 
-**Of the rest** 52,041 links are right, 494 go to a second row of the right man (al-Aʿmash 2296, Hāshim 10912, Yaḥyā al-Anṣārī 10949, Sharīk 10207, Zakariyyā 10130) and 191 are open. The big right groups were judged by their neighbours only.
+**Of the rest** 54,026 links are right, 494 go to a second row of the right man (al-Aʿmash 2296, Hāshim 10912, Yaḥyā al-Anṣārī 10949, Sharīk 10207, Zakariyyā 10130) and 191 are open. The big right groups were judged by their neighbours only.
 
-**Not checked.** 6,025 links were not read, 3,181 of them behind the five names of B39 (the usual rows of «يزيد», «عطاء», «حجاج» and «عاصم»). Of the others, the largest groups are «حماد» (655) and «سفيان» (278) where the student heard both men, and all pairs with fewer than 20 links on rows the tables do not know. «أبيه» and other words for relatives are left out. So are names
+**Not checked.** 4,026 links were not read (6,025 before B44, whose rules also hold here for the neighbours it read: «يزيد», «عطاء» and «حجاج» on their usual rows). The largest groups left are «حماد» (655) and «سفيان» (278) where the student heard both men, «عطاء» → 9811 beside neighbours this branch does not have (353), «عاصم» → 9064 (278), «حجاج» → 1057 (120), and all pairs with fewer than 20 links on rows the tables do not know. «أبيه» and other words for relatives are left out. So are names
 that no table lists, such as «جرير». Nothing was rescored, so I cannot say how much a score would change.
 
 ```
@@ -372,8 +404,8 @@ python tools/chain_reader/namesakes_main.py --work DIR --here DIR2/written_names
 ```
 
 `DIR` comes from `tools/chain_reader/main_names.py`, `DIR2` from `tools/audits/written_names.py`. Verdicts: `namesakes_main.tsv`; links: `namesakes_main_units.jsonl` (chain, place, written name, row, likely row; positions are those of `main`);
-counts: `namesakes_main.json`. `namesakes_main_marks.jsonl` has the fate of each of the 10,594 marks (chain, place, written name, fate, row and verdict on `main`; positions are those of this branch);
-the Explorer shows it under the mark (A28), except where a link was not compared or not judged, and at 8 links on the same row that the check on `main` does not call wrong. Test: `tests/test_namesakes_main.py`.
+counts: `namesakes_main.json`. `namesakes_main_marks.jsonl` has the fate of each of the 10,800 marks (chain, place, written name, fate, row and verdict on `main`; positions are those of this branch);
+the Explorer shows it under the mark (A28), except where a link was not compared or not judged, and at 15 links on the same row that the check on `main` does not call wrong. Test: `tests/test_namesakes_main.py`.
 
 ## For Pax
 

@@ -25,7 +25,9 @@
 {"book":"abudawud","pos":169,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"abudawud","pos":170,"marks":[[0,3,"خالد","likely row",1546,"not read"]]}
 {"book":"abudawud","pos":172,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
+{"book":"abudawud","pos":173,"marks":[[0,1,"سفيان","likely row",8880,"not read"]]}
 {"book":"abudawud","pos":175,"marks":[[0,5,"الثوري قال: ما","not compared",null,null]]}
+{"book":"abudawud","pos":180,"marks":[[0,3,"عطاء","not compared",null,null]]}
 {"book":"abudawud","pos":213,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"abudawud","pos":218,"marks":[[0,3,"الحكم","likely row",1336,"right"],[0,5,"الاسود","likely row",504,"right"]]}
 {"book":"abudawud","pos":222,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -131,7 +133,7 @@
 {"book":"abudawud","pos":999,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
 {"book":"abudawud","pos":1008,"marks":[[0,0,"النفيلي","same wrong row",8833,"namesake"]]}
 {"book":"abudawud","pos":1009,"marks":[[0,7,"يحيي","likely row",9645,"right"]]}
-{"book":"abudawud","pos":1012,"marks":[[0,1,"يعقوب","likely row",6441,"right"]]}
+{"book":"abudawud","pos":1012,"marks":[[0,0,"حجاج","likely row",1059,"not read"],[0,1,"يعقوب","likely row",6441,"right"]]}
 {"book":"abudawud","pos":1017,"marks":[[0,2,"المسعودي","likely row",9758,"right"]]}
 {"book":"abudawud","pos":1024,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"abudawud","pos":1031,"marks":[[0,1,"يحيي","likely row",9637,"right"]]}
@@ -251,6 +253,7 @@
 {"book":"abudawud","pos":1903,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"abudawud","pos":1908,"marks":[[0,1,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"abudawud","pos":1911,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"محمد","likely row",9380,"right"]]}
+{"book":"abudawud","pos":1913,"marks":[[0,3,"سفيان","not compared",null,null]]}
 {"book":"abudawud","pos":1914,"marks":[[0,1,"يحيي","likely row",9637,"right"]]}
 {"book":"abudawud","pos":1928,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"abudawud","pos":1929,"marks":[[0,0,"النفيلي","same wrong row",8833,"namesake"]]}
@@ -317,14 +320,14 @@
 {"book":"abudawud","pos":2252,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"abudawud","pos":2266,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"abudawud","pos":2267,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"abudawud","pos":2268,"marks":[[0,1,"حجاج","likely row",10035,"not read"]]}
+{"book":"abudawud","pos":2268,"marks":[[0,1,"حجاج","likely row",10035,"right"]]}
 {"book":"abudawud","pos":2277,"marks":[[0,1,"حماد","likely row",1375,"right"],[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"abudawud","pos":2285,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"abudawud","pos":2290,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"abudawud","pos":2294,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
 {"book":"abudawud","pos":2308,"marks":[[0,1,"خالد","likely row",8711,"right"]]}
 {"book":"abudawud","pos":2316,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
-{"book":"abudawud","pos":2321,"marks":[[0,5,"يحيي","likely row",9645,"right"]]}
+{"book":"abudawud","pos":2321,"marks":[[0,2,"هشام (ح) و","not compared",null,null],[0,5,"يحيي","likely row",9645,"right"]]}
 {"book":"abudawud","pos":2322,"marks":[[0,3,"يحيي","likely row",9645,"right"]]}
 {"book":"abudawud","pos":2326,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"عكرمه","likely row",9152,"right"]]}
 {"book":"abudawud","pos":2328,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
@@ -372,6 +375,7 @@
 {"book":"abudawud","pos":2737,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"abudawud","pos":2744,"marks":[[0,1,"خالد","likely row",8711,"right"]]}
 {"book":"abudawud","pos":2748,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
+{"book":"abudawud","pos":2749,"marks":[[0,2,"هشام","likely row",6022,"right"]]}
 {"book":"abudawud","pos":2751,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"abudawud","pos":2766,"marks":[[0,1,"يعقوب","likely row",6453,"right"]]}
 {"book":"abudawud","pos":2772,"marks":[[0,1,"حماد (ح) و","not compared",null,null]]}
@@ -398,6 +402,7 @@
 {"book":"abudawud","pos":2989,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"abudawud","pos":2992,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
 {"book":"abudawud","pos":3006,"marks":[[0,1,"الفريابي","likely row",9456,"right"],[1,1,"الفريابي","likely row",9456,"right"]]}
+{"book":"abudawud","pos":3025,"marks":[[0,2,"هشام","likely row",6013,"right"]]}
 {"book":"abudawud","pos":3034,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"abudawud","pos":3036,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
 {"book":"abudawud","pos":3038,"marks":[[0,4,"علي من غير وجه صحيح","not compared",null,null]]}
@@ -500,6 +505,7 @@
 {"book":"abudawud","pos":3818,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"abudawud","pos":3821,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"abudawud","pos":3822,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
+{"book":"abudawud","pos":3835,"marks":[[0,5,"سفيان","not compared",null,null]]}
 {"book":"abudawud","pos":3843,"marks":[[0,1,"حماد","likely row",1375,"right"],[0,2,"ايوب","likely row",9823,"right"],[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"abudawud","pos":3845,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"abudawud","pos":3855,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
@@ -574,7 +580,7 @@
 {"book":"abudawud","pos":4490,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"abudawud","pos":4493,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"abudawud","pos":4494,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"abudawud","pos":4495,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"abudawud","pos":4495,"marks":[[0,1,"سفيان","likely row",8880,"right"],[0,3,"سفيان","same wrong row",8883,"not read"]]}
 {"book":"abudawud","pos":4506,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"abudawud","pos":4511,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"abudawud","pos":4532,"marks":[[0,1,"حماد","not compared",null,null]]}
@@ -674,7 +680,7 @@
 {"book":"ahmad","pos":101,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":103,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":126,"marks":[[0,1,"خالد","likely row",8711,"right"]]}
-{"book":"ahmad","pos":136,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":136,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":143,"marks":[[0,0,"اسرائيل","likely row",407,"right"]]}
 {"book":"ahmad","pos":165,"marks":[[0,0,"سفيان","same wrong row",8880,"namesake"]]}
 {"book":"ahmad","pos":173,"marks":[[0,2,"ابراهيم","likely row",8601,"right"]]}
@@ -704,9 +710,9 @@
 {"book":"ahmad","pos":271,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":285,"marks":[[0,3,"محمد","not compared",null,null]]}
 {"book":"ahmad","pos":292,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
-{"book":"ahmad","pos":299,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":299,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":300,"marks":[[0,1,"يحيي","likely row",6241,"right"]]}
-{"book":"ahmad","pos":301,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":301,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":316,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":317,"marks":[[0,3,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":318,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
@@ -715,8 +721,8 @@
 {"book":"ahmad","pos":345,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":346,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"ahmad","pos":348,"marks":[[0,2,"الحكم","another row, not judged",1321,"not read"]]}
-{"book":"ahmad","pos":368,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":369,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":368,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":369,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":387,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":399,"marks":[[0,0,"يحيي","likely row",9637,"right"]]}
 {"book":"ahmad","pos":408,"marks":[[0,3,"ابراهيم","likely row",8601,"right"]]}
@@ -728,7 +734,7 @@
 {"book":"ahmad","pos":484,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":486,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":505,"marks":[[0,0,"اسماعيل","another row, not judged",460,"not read"]]}
-{"book":"ahmad","pos":511,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":511,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":512,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":530,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":562,"marks":[[0,1,"اسرائيل","likely row",407,"right"]]}
@@ -848,8 +854,8 @@
 {"book":"ahmad","pos":1491,"marks":[[0,3,"عكرمه","same wrong row",3882,"namesake"]]}
 {"book":"ahmad","pos":1494,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
 {"book":"ahmad","pos":1495,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
-{"book":"ahmad","pos":1496,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":1497,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":1496,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":1497,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":1499,"marks":[[0,0,"يعلي","likely row",6474,"right"]]}
 {"book":"ahmad","pos":1501,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":1519,"marks":[[0,2,"زكريا","likely row",1855,"right"]]}
@@ -869,6 +875,7 @@
 {"book":"ahmad","pos":1615,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":1629,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":1634,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
+{"book":"ahmad","pos":1644,"marks":[[0,2,"يزيد","likely row",6379,"not read"]]}
 {"book":"ahmad","pos":1652,"marks":[[0,6,"الحكم","not compared",null,null]]}
 {"book":"ahmad","pos":1667,"marks":[[0,1,"هشام","same wrong row",6013,"namesake"]]}
 {"book":"ahmad","pos":1676,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
@@ -878,7 +885,7 @@
 {"book":"ahmad","pos":1735,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":1736,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":1741,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":1750,"marks":[[0,0,"يزيد - هو ابن هارون -","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":1750,"marks":[[0,0,"يزيد - هو ابن هارون -","likely row",6423,"right"]]}
 {"book":"ahmad","pos":1752,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":1760,"marks":[[0,0,"يعقوب","likely row",6441,"right"]]}
 {"book":"ahmad","pos":1765,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
@@ -887,7 +894,7 @@
 {"book":"ahmad","pos":1781,"marks":[[0,0,"يعقوب","likely row",6441,"right"]]}
 {"book":"ahmad","pos":1786,"marks":[[0,2,"عطاء","likely row",9811,"not read"]]}
 {"book":"ahmad","pos":1787,"marks":[[0,3,"عطاء","likely row",9811,"not read"]]}
-{"book":"ahmad","pos":1791,"marks":[[0,0,"حجاج","likely row",10035,"not read"],[0,3,"عطاء","likely row",9811,"not read"]]}
+{"book":"ahmad","pos":1791,"marks":[[0,0,"حجاج","likely row",10035,"right"],[0,3,"عطاء","likely row",9811,"not read"]]}
 {"book":"ahmad","pos":1811,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":1842,"marks":[[0,1,"ايوب","likely row",9823,"right"],[0,2,"عكرمه","likely row",9152,"right"]]}
 {"book":"ahmad","pos":1848,"marks":[[0,1,"ايوب","likely row",9823,"right"],[0,2,"عكرمه","likely row",9152,"right"]]}
@@ -957,7 +964,7 @@
 {"book":"ahmad","pos":2087,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":2098,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":2099,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"]]}
-{"book":"ahmad","pos":2100,"marks":[[0,0,"يزيد - يعني ابن هارون -","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":2100,"marks":[[0,0,"يزيد - يعني ابن هارون -","likely row",6423,"right"]]}
 {"book":"ahmad","pos":2109,"marks":[[0,3,"عكرمه","likely row",9152,"right"]]}
 {"book":"ahmad","pos":2114,"marks":[[0,3,"عكرمه","likely row",9152,"right"]]}
 {"book":"ahmad","pos":2124,"marks":[[0,3,"عكرمه","likely row",9152,"right"]]}
@@ -1031,6 +1038,7 @@
 {"book":"ahmad","pos":2418,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"عكرمه","likely row",9152,"right"]]}
 {"book":"ahmad","pos":2419,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"عكرمه","likely row",9152,"right"]]}
 {"book":"ahmad","pos":2420,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"عكرمه","likely row",9152,"right"]]}
+{"book":"ahmad","pos":2425,"marks":[[0,1,"سفيان","likely row",8880,"not read"]]}
 {"book":"ahmad","pos":2429,"marks":[[0,1,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"ahmad","pos":2436,"marks":[[0,3,"عكرمه","likely row",9152,"right"]]}
 {"book":"ahmad","pos":2446,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
@@ -1087,7 +1095,7 @@
 {"book":"ahmad","pos":2835,"marks":[[0,1,"شريك","likely row",8983,"right"]]}
 {"book":"ahmad","pos":2843,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":2844,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
-{"book":"ahmad","pos":2846,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":2846,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":2854,"marks":[[0,0,"حجاج","another row, not judged",1057,"not read"],[0,1,"شريك","likely row",8983,"right"]]}
 {"book":"ahmad","pos":2857,"marks":[[0,3,"عكرمه","likely row",9152,"right"]]}
 {"book":"ahmad","pos":2858,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
@@ -1122,7 +1130,7 @@
 {"book":"ahmad","pos":3040,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":3050,"marks":[[1,3,"عكرمه","likely row",9152,"right"]]}
 {"book":"ahmad","pos":3051,"marks":[[0,1,"الشيباني","likely row",2250,"right"]]}
-{"book":"ahmad","pos":3064,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":3064,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":3078,"marks":[[0,1,"القواريري","likely row",9785,"right"]]}
 {"book":"ahmad","pos":3083,"marks":[[0,2,"عكرمه","likely row",9152,"right"]]}
 {"book":"ahmad","pos":3084,"marks":[[0,3,"عكرمه","likely row",9152,"right"]]}
@@ -1163,14 +1171,14 @@
 {"book":"ahmad","pos":3211,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":3219,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
 {"book":"ahmad","pos":3225,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
-{"book":"ahmad","pos":3226,"marks":[[0,0,"يزيد - يعني ابن هارون -","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":3226,"marks":[[0,0,"يزيد - يعني ابن هارون -","likely row",6423,"right"]]}
 {"book":"ahmad","pos":3227,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
-{"book":"ahmad","pos":3230,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":3230,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":3232,"marks":[[0,0,"يزيد","not compared",null,null]]}
 {"book":"ahmad","pos":3242,"marks":[[0,1,"سفيان","same wrong row",8880,"namesake"]]}
 {"book":"ahmad","pos":3247,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":3248,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
-{"book":"ahmad","pos":3251,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
+{"book":"ahmad","pos":3251,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
 {"book":"ahmad","pos":3261,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":3270,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":3274,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -1258,6 +1266,7 @@
 {"book":"ahmad","pos":3664,"marks":[[0,0,"محمد","another wrong row",9362,"namesake"]]}
 {"book":"ahmad","pos":3665,"marks":[[0,0,"محمد","another wrong row",9362,"namesake"],[0,4,"ابيه - قال شعبه: واحسبه قد رفعه الي","not compared",null,null]]}
 {"book":"ahmad","pos":3669,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":3670,"marks":[[0,1,"سفيان","likely row",8880,"not read"]]}
 {"book":"ahmad","pos":3671,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":3691,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":3692,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -1502,17 +1511,17 @@
 {"book":"ahmad","pos":4722,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":4726,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":4733,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
-{"book":"ahmad","pos":4738,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":4738,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":4745,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":4751,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":4752,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":4758,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":4769,"marks":[[0,0,"محمد","another wrong row",10795,"namesake"]]}
 {"book":"ahmad","pos":4789,"marks":[[0,1,"اسماعيل","same wrong row",474,"namesake"]]}
-{"book":"ahmad","pos":4791,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":4793,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":4791,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":4793,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":4795,"marks":[[0,1,"اسماعيل","same wrong row",474,"namesake"]]}
-{"book":"ahmad","pos":4797,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":4797,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":4800,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":4804,"marks":[[2,1,"محمد","likely row",9338,"right"]]}
 {"book":"ahmad","pos":4806,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
@@ -1526,7 +1535,7 @@
 {"book":"ahmad","pos":4912,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"ahmad","pos":4917,"marks":[[0,1,"يحيي","likely row",6241,"right"]]}
 {"book":"ahmad","pos":4918,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
-{"book":"ahmad","pos":4922,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":4922,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":4934,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":5004,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":5009,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -1600,6 +1609,7 @@
 {"book":"ahmad","pos":5153,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":5156,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":5157,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":5163,"marks":[[0,2,"عطاء","likely row",9812,"right"]]}
 {"book":"ahmad","pos":5169,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":5173,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":5178,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -1666,7 +1676,7 @@
 {"book":"ahmad","pos":5502,"marks":[[0,1,"شريك","likely row",8983,"right"]]}
 {"book":"ahmad","pos":5522,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":5538,"marks":[[0,0,"شريك","not compared",null,null]]}
-{"book":"ahmad","pos":5540,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":5540,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":5546,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":5558,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":5559,"marks":[[0,1,"شريك","likely row",8983,"right"]]}
@@ -1696,6 +1706,7 @@
 {"book":"ahmad","pos":5780,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":5784,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":5785,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":5786,"marks":[[0,1,"سفيان","another row, not judged",2169,"not read"]]}
 {"book":"ahmad","pos":5788,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":5789,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":5790,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -1708,8 +1719,10 @@
 {"book":"ahmad","pos":5841,"marks":[[0,1,"شريك","likely row",8983,"right"]]}
 {"book":"ahmad","pos":5843,"marks":[[0,1,"اسرائيل","likely row",407,"right"],[1,1,"اسرائيل","likely row",407,"right"],[2,1,"اسرائيل","likely row",407,"right"]]}
 {"book":"ahmad","pos":5849,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":5850,"marks":[[0,1,"سفيان","likely row",8880,"not read"]]}
 {"book":"ahmad","pos":5851,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":5852,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":5853,"marks":[[0,1,"سفيان","likely row",8880,"not read"]]}
 {"book":"ahmad","pos":5856,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":5880,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":5885,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
@@ -1769,14 +1782,14 @@
 {"book":"ahmad","pos":6078,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":6115,"marks":[[0,0,"اسماعيل","another row, not judged",468,"not read"]]}
 {"book":"ahmad","pos":6121,"marks":[[0,3,"مجاهد","likely row",5337,"right"]]}
-{"book":"ahmad","pos":6122,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":6123,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":6126,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":6127,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":6128,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":6129,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":6131,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":6132,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":6122,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":6123,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":6126,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":6127,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":6128,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":6129,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":6131,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":6132,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":6141,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":6146,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":6159,"marks":[[0,1,"نافع","likely row",5837,"right"]]}
@@ -1801,6 +1814,7 @@
 {"book":"ahmad","pos":6326,"marks":[[0,0,"هاشم","another row, not judged",5983,"not read"]]}
 {"book":"ahmad","pos":6336,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":6345,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
+{"book":"ahmad","pos":6352,"marks":[[0,3,"سفيان انه كان يقول: انما","not compared",null,null]]}
 {"book":"ahmad","pos":6358,"marks":[[0,1,"الحضرمي","not compared",null,null]]}
 {"book":"ahmad","pos":6370,"marks":[[0,0,"سفيان","same wrong row",8880,"namesake"]]}
 {"book":"ahmad","pos":6373,"marks":[[0,0,"يحيي","likely row",9637,"right"],[0,1,"سفيان","likely row",8880,"right"]]}
@@ -1817,7 +1831,7 @@
 {"book":"ahmad","pos":6402,"marks":[[0,0,"يعلي","likely row",6474,"right"]]}
 {"book":"ahmad","pos":6406,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":6408,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":6416,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":6416,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":6418,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":6435,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":6485,"marks":[[0,0,"يحيي","another row, not judged",6258,"not read"]]}
@@ -1922,16 +1936,16 @@
 {"book":"ahmad","pos":7316,"marks":[[0,1,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":7318,"marks":[[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":7319,"marks":[[0,1,"هشام","same wrong row",6013,"namesake"]]}
-{"book":"ahmad","pos":7321,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيي","likely row",9645,"right"]]}
+{"book":"ahmad","pos":7321,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":7324,"marks":[[0,2,"محمد","likely row",9380,"right"]]}
 {"book":"ahmad","pos":7331,"marks":[[0,1,"اسماعيل","likely row",446,"right"]]}
-{"book":"ahmad","pos":7332,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":7333,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":7334,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":7332,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":7333,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":7334,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":7340,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
-{"book":"ahmad","pos":7359,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيي","likely row",9645,"right"]]}
-{"book":"ahmad","pos":7360,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيي","likely row",9645,"right"]]}
-{"book":"ahmad","pos":7361,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيي","likely row",9645,"right"]]}
+{"book":"ahmad","pos":7359,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيي","likely row",9645,"right"]]}
+{"book":"ahmad","pos":7360,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيي","likely row",9645,"right"]]}
+{"book":"ahmad","pos":7361,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":7382,"marks":[[0,1,"ايوب","likely row",9823,"right"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":7398,"marks":[[0,0,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":7404,"marks":[[0,0,"يعلي","likely row",6474,"right"]]}
@@ -1966,9 +1980,9 @@
 {"book":"ahmad","pos":7756,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":7761,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":7762,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
-{"book":"ahmad","pos":7765,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":7765,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":7786,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
-{"book":"ahmad","pos":7794,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":7794,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":7810,"marks":[[0,0,"محمد","another wrong row",9362,"namesake"]]}
 {"book":"ahmad","pos":7862,"marks":[[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":7869,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -1990,7 +2004,7 @@
 {"book":"ahmad","pos":8126,"marks":[[0,1,"علي - يعني ابن المبارك -","likely row",3983,"not read"]]}
 {"book":"ahmad","pos":8153,"marks":[[0,2,"هشام","same wrong row",9596,"namesake"]]}
 {"book":"ahmad","pos":8171,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"عكرمه","likely row",9152,"right"]]}
-{"book":"ahmad","pos":8177,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":8177,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":8179,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":8180,"marks":[[0,1,"محمد","another row, not judged",9385,"not read"]]}
 {"book":"ahmad","pos":8210,"marks":[[0,2,"هشام","likely row",6013,"right"]]}
@@ -1999,6 +2013,7 @@
 {"book":"ahmad","pos":8302,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":8303,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":8306,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
+{"book":"ahmad","pos":8307,"marks":[[0,3,"عطاء","likely row",3836,"not read"]]}
 {"book":"ahmad","pos":8316,"marks":[[0,2,"محمد","likely row",5080,"not read"]]}
 {"book":"ahmad","pos":8317,"marks":[[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":8318,"marks":[[0,2,"محمد","same wrong row",9437,"namesake"]]}
@@ -2064,6 +2079,7 @@
 {"book":"ahmad","pos":8837,"marks":[[0,2,"محمد","another row, not judged",5119,"not read"]]}
 {"book":"ahmad","pos":8895,"marks":[[0,1,"اسرائيل","likely row",407,"right"],[0,3,"مجاهد","likely row",5337,"right"]]}
 {"book":"ahmad","pos":8898,"marks":[[0,6,"ابراهيم","not compared",null,null]]}
+{"book":"ahmad","pos":8900,"marks":[[0,1,"سفيان","another row, not judged",11005,"not read"]]}
 {"book":"ahmad","pos":8919,"marks":[[0,7,"يزيد","not compared",null,null]]}
 {"book":"ahmad","pos":8926,"marks":[[0,2,"محمد","likely row",9380,"right"]]}
 {"book":"ahmad","pos":8927,"marks":[[0,2,"محمد","likely row",9380,"right"]]}
@@ -2233,31 +2249,31 @@
 {"book":"ahmad","pos":9593,"marks":[[0,1,"المقبري","likely row",2072,"right"]]}
 {"book":"ahmad","pos":9594,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
 {"book":"ahmad","pos":9595,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
-{"book":"ahmad","pos":9604,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":9607,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":9609,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":9611,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":9612,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":9618,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":9604,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":9607,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":9609,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":9611,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":9612,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":9618,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":9629,"marks":[[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":9631,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
 {"book":"ahmad","pos":9632,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
 {"book":"ahmad","pos":9633,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
-{"book":"ahmad","pos":9634,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":9634,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":9637,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
-{"book":"ahmad","pos":9638,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":9639,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":9640,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":9638,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":9639,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":9640,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":9646,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
-{"book":"ahmad","pos":9648,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":9649,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":9650,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":9651,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":9652,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":9653,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":9655,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":9671,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":9672,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":9648,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":9649,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":9650,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":9651,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":9652,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":9653,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":9655,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":9671,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":9672,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":9739,"marks":[[0,5,"سفيان","not compared",null,null]]}
 {"book":"ahmad","pos":9741,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":9744,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -2340,9 +2356,11 @@
 {"book":"ahmad","pos":9967,"marks":[[0,1,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"ahmad","pos":9968,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":9973,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":9974,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":9991,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":10000,"marks":[[0,2,"محمد","another row, not judged",5119,"not read"]]}
 {"book":"ahmad","pos":10005,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":10019,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":10027,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":10032,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":10044,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -2379,33 +2397,34 @@
 {"book":"ahmad","pos":10255,"marks":[[0,0,"اسماعيل","another wrong row",9926,"namesake"]]}
 {"book":"ahmad","pos":10262,"marks":[[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":10263,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
-{"book":"ahmad","pos":10264,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":10264,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":10265,"marks":[[0,0,"محمد","another wrong row",9338,"namesake"]]}
 {"book":"ahmad","pos":10267,"marks":[[0,0,"محمد","another wrong row",9338,"namesake"]]}
 {"book":"ahmad","pos":10275,"marks":[[0,1,"الهجري","same wrong row",4325,"namesake"]]}
 {"book":"ahmad","pos":10281,"marks":[[0,0,"علي","likely row",9164,"right"]]}
 {"book":"ahmad","pos":10290,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
-{"book":"ahmad","pos":10300,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":10302,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":10311,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":10314,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":10316,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":10323,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":10324,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":10328,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":10292,"marks":[[0,1,"سفيان","same wrong row",8883,"not read"]]}
+{"book":"ahmad","pos":10300,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":10302,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":10311,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":10314,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":10316,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":10323,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":10324,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":10328,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":10336,"marks":[[0,1,"محمد","another wrong row",9338,"namesake"]]}
 {"book":"ahmad","pos":10339,"marks":[[0,1,"محمد","another row, right",9338,"right"]]}
 {"book":"ahmad","pos":10345,"marks":[[0,1,"اسماعيل","likely row",446,"right"]]}
 {"book":"ahmad","pos":10346,"marks":[[0,3,"عكرمه","likely row",9152,"right"]]}
-{"book":"ahmad","pos":10352,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":10356,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":10352,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":10356,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":10357,"marks":[[0,0,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":10359,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
 {"book":"ahmad","pos":10360,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
 {"book":"ahmad","pos":10368,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":10370,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
 {"book":"ahmad","pos":10372,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
-{"book":"ahmad","pos":10373,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":10373,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":10377,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":10378,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":10379,"marks":[[0,2,"محمد","same wrong row",9437,"namesake"]]}
@@ -2420,12 +2439,12 @@
 {"book":"ahmad","pos":10388,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":10389,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":10390,"marks":[[0,1,"هشام","another row, not judged",6015,"not read"]]}
-{"book":"ahmad","pos":10391,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"]]}
+{"book":"ahmad","pos":10391,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"]]}
 {"book":"ahmad","pos":10392,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":10402,"marks":[[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":10408,"marks":[[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":10410,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
-{"book":"ahmad","pos":10411,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":10411,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":10425,"marks":[[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":10455,"marks":[[0,2,"هشام","another wrong row",9596,"namesake"]]}
 {"book":"ahmad","pos":10465,"marks":[[0,0,"المسعودي","likely row",9758,"right"]]}
@@ -2532,9 +2551,10 @@
 {"book":"ahmad","pos":10998,"marks":[[0,0,"يحيي","likely row",9637,"right"],[0,2,"الحكم","likely row",1336,"right"]]}
 {"book":"ahmad","pos":10999,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":11000,"marks":[[0,0,"يحيي","likely row",9637,"right"],[0,1,"التيمي","another wrong row",9459,"namesake"]]}
+{"book":"ahmad","pos":11013,"marks":[[0,1,"يزيد","likely row",9664,"not read"]]}
 {"book":"ahmad","pos":11045,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":11057,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":11074,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":11074,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":11083,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":11084,"marks":[[0,1,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":11085,"marks":[[0,1,"علي","likely row",3983,"not read"],[0,2,"يحيي","likely row",9645,"right"]]}
@@ -2564,10 +2584,10 @@
 {"book":"ahmad","pos":11288,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":11297,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":11298,"marks":[[0,4,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":11331,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":11332,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":11331,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":11332,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":11333,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
-{"book":"ahmad","pos":11335,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":11335,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":11346,"marks":[[0,2,"حماد","another wrong row",1375,"namesake"],[0,3,"ابراهيم","another wrong row",200,"namesake"]]}
 {"book":"ahmad","pos":11348,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":11354,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -2578,8 +2598,8 @@
 {"book":"ahmad","pos":11388,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":11389,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":11408,"marks":[[0,1,"علي","likely row",9162,"not read"]]}
-{"book":"ahmad","pos":11412,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
-{"book":"ahmad","pos":11418,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":11412,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
+{"book":"ahmad","pos":11418,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":11423,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
 {"book":"ahmad","pos":11424,"marks":[[0,1,"هشام","another wrong row",9596,"namesake"]]}
 {"book":"ahmad","pos":11427,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -2605,7 +2625,7 @@
 {"book":"ahmad","pos":11526,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":11527,"marks":[[0,0,"يعقوب","likely row",6441,"right"]]}
 {"book":"ahmad","pos":11532,"marks":[[0,1,"سفيان","same wrong row",8883,"namesake"]]}
-{"book":"ahmad","pos":11541,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
+{"book":"ahmad","pos":11541,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
 {"book":"ahmad","pos":11567,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":11568,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":11569,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
@@ -2616,6 +2636,7 @@
 {"book":"ahmad","pos":11577,"marks":[[0,1,"شريك","likely row",8983,"right"]]}
 {"book":"ahmad","pos":11585,"marks":[[0,1,"خالد","likely row",8711,"right"]]}
 {"book":"ahmad","pos":11587,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
+{"book":"ahmad","pos":11594,"marks":[[0,4,"عطاء","likely row",3835,"not read"]]}
 {"book":"ahmad","pos":11619,"marks":[[0,0,"اسماعيل","same wrong row",474,"namesake"]]}
 {"book":"ahmad","pos":11640,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":11656,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
@@ -2672,9 +2693,9 @@
 {"book":"ahmad","pos":11950,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":11959,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"ahmad","pos":11960,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":11973,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":11973,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":11975,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
-{"book":"ahmad","pos":12001,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":12001,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":12006,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":12009,"marks":[[0,0,"يحيي","same wrong row",9649,"namesake"],[0,1,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"ahmad","pos":12032,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -2709,10 +2730,10 @@
 {"book":"ahmad","pos":12384,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":12385,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":12458,"marks":[[0,0,"يعلي","another row, not judged",6469,"not read"]]}
-{"book":"ahmad","pos":12464,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":12464,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":12465,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
 {"book":"ahmad","pos":12466,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
-{"book":"ahmad","pos":12474,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":12474,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":12522,"marks":[[0,0,"حجاج","not compared",null,null]]}
 {"book":"ahmad","pos":12555,"marks":[[0,0,"محمد","another wrong row",9362,"namesake"]]}
 {"book":"ahmad","pos":12564,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -2760,23 +2781,23 @@
 {"book":"ahmad","pos":12764,"marks":[[0,0,"حجاج","not compared",null,null]]}
 {"book":"ahmad","pos":12767,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
 {"book":"ahmad","pos":12776,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
-{"book":"ahmad","pos":12809,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":12810,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":12815,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":12818,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":12819,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":12820,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":12821,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,2,"الانصاري","another wrong row",6538,"namesake"]]}
-{"book":"ahmad","pos":12822,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":12824,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":12825,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":12826,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":12827,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
-{"book":"ahmad","pos":12830,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":12809,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":12810,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":12815,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":12818,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":12819,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":12820,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":12821,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,2,"الانصاري","another wrong row",6538,"namesake"]]}
+{"book":"ahmad","pos":12822,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":12824,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":12825,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":12826,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":12827,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
+{"book":"ahmad","pos":12830,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":12831,"marks":[[0,1,"هشام","same wrong row",6013,"namesake"]]}
-{"book":"ahmad","pos":12837,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":12837,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":12845,"marks":[[0,1,"حماد","likely row",8694,"right"]]}
-{"book":"ahmad","pos":12874,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":12874,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":12909,"marks":[[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":12947,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"ahmad","pos":12976,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
@@ -2828,7 +2849,7 @@
 {"book":"ahmad","pos":13237,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":13240,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":13263,"marks":[[0,2,"الزهري بن شهاب","likely row",9437,"not read"]]}
-{"book":"ahmad","pos":13330,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":13330,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":13411,"marks":[[0,1,"اسرائيل","likely row",407,"right"]]}
 {"book":"ahmad","pos":13458,"marks":[[0,1,"خالد","same wrong row",1493,"namesake"]]}
 {"book":"ahmad","pos":13480,"marks":[[0,2,"عاصم","likely row",9064,"not read"]]}
@@ -2845,7 +2866,7 @@
 {"book":"ahmad","pos":13632,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"ahmad","pos":13646,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":13652,"marks":[[0,0,"محمد","another wrong row",9362,"namesake"]]}
-{"book":"ahmad","pos":13672,"marks":[[0,1,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":13672,"marks":[[0,1,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":13684,"marks":[[0,2,"حجاج","not compared",null,null]]}
 {"book":"ahmad","pos":13692,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":13760,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
@@ -2854,6 +2875,8 @@
 {"book":"ahmad","pos":13865,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":13866,"marks":[[0,1,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"ahmad","pos":13872,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":13876,"marks":[[0,2,"سفيان","same wrong row",8883,"namesake"]]}
+{"book":"ahmad","pos":13877,"marks":[[0,2,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"ahmad","pos":13915,"marks":[[0,0,"حجاج","not compared",null,null]]}
 {"book":"ahmad","pos":13936,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":13941,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -2876,19 +2899,19 @@
 {"book":"ahmad","pos":14078,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":14079,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":14080,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
-{"book":"ahmad","pos":14091,"marks":[[0,3,"هشام","likely row",6022,"right"],[1,3,"هشام","likely row",6022,"right"]]}
+{"book":"ahmad","pos":14091,"marks":[[0,1,"هشام (ح) وعبد الصمد","not compared",null,null],[0,3,"هشام","likely row",6022,"right"],[1,3,"هشام","likely row",6022,"right"]]}
 {"book":"ahmad","pos":14092,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"ahmad","pos":14095,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":14136,"marks":[[0,0,"اسماعيل","same wrong row",474,"namesake"]]}
 {"book":"ahmad","pos":14137,"marks":[[0,0,"اسماعيل","same wrong row",474,"namesake"]]}
 {"book":"ahmad","pos":14143,"marks":[[0,0,"اسماعيل","same wrong row",474,"namesake"]]}
-{"book":"ahmad","pos":14161,"marks":[[0,0,"يحيي","not compared",null,null],[0,2,"هشام","same wrong row",6013,"namesake"]]}
+{"book":"ahmad","pos":14161,"marks":[[0,0,"يحيي","not compared",null,null],[0,1,"هشام (ح) وعبد الوهاب الخفاف","not compared",null,null],[0,2,"هشام","same wrong row",6013,"namesake"]]}
 {"book":"ahmad","pos":14164,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":14165,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":14172,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":14173,"marks":[[0,0,"يحيي","likely row",9637,"right"]]}
 {"book":"ahmad","pos":14174,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
-{"book":"ahmad","pos":14217,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":14217,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":14222,"marks":[[0,1,"هشام","same wrong row",9596,"namesake"]]}
 {"book":"ahmad","pos":14228,"marks":[[0,1,"يعقوب","another row, not judged",6443,"not read"]]}
 {"book":"ahmad","pos":14232,"marks":[[0,2,"عطاء","likely row",9811,"not read"]]}
@@ -2898,7 +2921,7 @@
 {"book":"ahmad","pos":14299,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"ahmad","pos":14363,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":14364,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":14382,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":14382,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":14443,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":14520,"marks":[[0,0,"هشام","not compared",null,null]]}
 {"book":"ahmad","pos":14537,"marks":[[0,0,"هاشم","likely row",5982,"not read"],[0,3,"الحسن","another row, not judged",10052,"not read"]]}
@@ -2952,9 +2975,12 @@
 {"book":"ahmad","pos":14765,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":14767,"marks":[[0,0,"ابراهيم - يعني ابن خالد -","likely row",195,"not read"]]}
 {"book":"ahmad","pos":14780,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":14813,"marks":[[0,1,"حجاج","another row, not judged",1057,"not read"]]}
+{"book":"ahmad","pos":14814,"marks":[[0,1,"حجاج","another row, not judged",1057,"not read"]]}
 {"book":"ahmad","pos":14822,"marks":[[0,2,"الحسن","likely row",8664,"right"]]}
 {"book":"ahmad","pos":14827,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
 {"book":"ahmad","pos":14828,"marks":[[0,0,"هشام","likely row",6022,"right"]]}
+{"book":"ahmad","pos":14829,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"ahmad","pos":14865,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":14889,"marks":[[0,0,"الخزاعي","same wrong row",5902,"namesake"]]}
 {"book":"ahmad","pos":14890,"marks":[[0,0,"الخزاعي","likely row",5686,"not read"]]}
@@ -2995,7 +3021,7 @@
 {"book":"ahmad","pos":15299,"marks":[[0,0,"اسماعيل","another wrong row",9926,"namesake"]]}
 {"book":"ahmad","pos":15345,"marks":[[0,0,"يحيي","likely row",6289,"not read"]]}
 {"book":"ahmad","pos":15364,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":15371,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":15371,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":15373,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":15375,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":15381,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
@@ -3003,10 +3029,11 @@
 {"book":"ahmad","pos":15390,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":15392,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":15399,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
-{"book":"ahmad","pos":15402,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":15402,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":15404,"marks":[[0,2,"عاصم","another row, not judged",9064,"not read"]]}
 {"book":"ahmad","pos":15406,"marks":[[0,0,"يعقوب","likely row",6441,"right"]]}
 {"book":"ahmad","pos":15409,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
+{"book":"ahmad","pos":15412,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":15413,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":15423,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":15428,"marks":[[0,0,"سفيان","same wrong row",8880,"namesake"]]}
@@ -3016,7 +3043,7 @@
 {"book":"ahmad","pos":15442,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":15473,"marks":[[0,1,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"ahmad","pos":15475,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":15478,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":15478,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":15504,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":15513,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":15521,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -3026,7 +3053,7 @@
 {"book":"ahmad","pos":15547,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":15568,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":15569,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":15575,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":15575,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":15599,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":15600,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":15604,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
@@ -3079,17 +3106,21 @@
 {"book":"ahmad","pos":16139,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":16151,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":16152,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
+{"book":"ahmad","pos":16185,"marks":[[0,1,"يزيد","another row, not judged",6333,"not read"]]}
 {"book":"ahmad","pos":16200,"marks":[[0,1,"يزيد","likely row",6394,"not read"]]}
 {"book":"ahmad","pos":16204,"marks":[[0,3,"ابيه قال: جاء عين للمشركين الي","not compared",null,null]]}
 {"book":"ahmad","pos":16209,"marks":[[0,3,"ابيه قال: غزونا مع","not compared",null,null]]}
 {"book":"ahmad","pos":16212,"marks":[[0,3,"ابيه قال: قدمنا المدينه زمن الحديبيه مع","not compared",null,null]]}
+{"book":"ahmad","pos":16215,"marks":[[0,1,"يزيد","another row, not judged",6383,"not read"]]}
+{"book":"ahmad","pos":16216,"marks":[[0,1,"يزيد","another row, not judged",6383,"not read"]]}
+{"book":"ahmad","pos":16218,"marks":[[0,1,"يزيد","another row, not judged",6383,"not read"]]}
 {"book":"ahmad","pos":16219,"marks":[[0,2,"يعلي","another row, not judged",6469,"not read"]]}
 {"book":"ahmad","pos":16247,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"ahmad","pos":16251,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":16254,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":16262,"marks":[[0,1,"الاشجعي","likely row",3178,"right"]]}
 {"book":"ahmad","pos":16264,"marks":[[0,0,"سفيان","likely row",8880,"not read"]]}
-{"book":"ahmad","pos":16270,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":16270,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":16277,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":16286,"marks":[[0,1,"شريك","likely row",8983,"right"]]}
 {"book":"ahmad","pos":16298,"marks":[[0,1,"علي","likely row",3983,"not read"]]}
@@ -3128,7 +3159,7 @@
 {"book":"ahmad","pos":16670,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":16678,"marks":[[0,5,"علقمه","likely row",9154,"right"]]}
 {"book":"ahmad","pos":16682,"marks":[[0,0,"يحيي","likely row",9637,"right"]]}
-{"book":"ahmad","pos":16683,"marks":[[0,2,"ابراهيم","not compared",null,null]]}
+{"book":"ahmad","pos":16683,"marks":[[0,2,"ابراهيم","not compared",null,null],[0,5,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":16684,"marks":[[0,0,"اسماعيل","likely row",446,"right"]]}
 {"book":"ahmad","pos":16688,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":16690,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -3206,7 +3237,7 @@
 {"book":"ahmad","pos":17293,"marks":[[0,1,"اسماعيل","likely row",446,"right"]]}
 {"book":"ahmad","pos":17295,"marks":[[0,0,"يعلي","likely row",6474,"right"],[0,1,"اسماعيل","likely row",446,"right"]]}
 {"book":"ahmad","pos":17299,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
-{"book":"ahmad","pos":17300,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":17300,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":17312,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":17315,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"ahmad","pos":17332,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
@@ -3247,7 +3278,7 @@
 {"book":"ahmad","pos":17661,"marks":[[0,2,"الحكم","likely row",1336,"right"],[0,5,"الحكم","likely row",1336,"right"]]}
 {"book":"ahmad","pos":17675,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":17682,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":17685,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
+{"book":"ahmad","pos":17685,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
 {"book":"ahmad","pos":17690,"marks":[[0,1,"ايوب","likely row",9823,"right"],[0,2,"محمد","likely row",9380,"right"]]}
 {"book":"ahmad","pos":17691,"marks":[[0,1,"اسماعيل","likely row",446,"right"]]}
 {"book":"ahmad","pos":17693,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -3256,7 +3287,7 @@
 {"book":"ahmad","pos":17708,"marks":[[0,2,"اسماعيل","likely row",446,"right"]]}
 {"book":"ahmad","pos":17712,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":17715,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
-{"book":"ahmad","pos":17716,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"]]}
+{"book":"ahmad","pos":17716,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"]]}
 {"book":"ahmad","pos":17731,"marks":[[0,0,"اسماعيل","same wrong row",474,"namesake"]]}
 {"book":"ahmad","pos":17732,"marks":[[0,0,"اسماعيل","another row, not judged",468,"not read"]]}
 {"book":"ahmad","pos":17754,"marks":[[0,0,"يحيي","another wrong row",10949,"namesake"],[0,1,"اسماعيل","likely row",446,"right"]]}
@@ -3366,7 +3397,7 @@
 {"book":"ahmad","pos":18460,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":18483,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":18495,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
-{"book":"ahmad","pos":18500,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":18500,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":18501,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":18505,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":18510,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -3464,6 +3495,7 @@
 {"book":"ahmad","pos":19124,"marks":[[0,0,"سفيان","same wrong row",8880,"namesake"]]}
 {"book":"ahmad","pos":19126,"marks":[[0,2,"ابراهيم","likely row",8601,"right"]]}
 {"book":"ahmad","pos":19127,"marks":[[0,0,"اسماعيل","likely row",423,"right"]]}
+{"book":"ahmad","pos":19128,"marks":[[0,3,"سفيان","not compared",null,null]]}
 {"book":"ahmad","pos":19136,"marks":[[0,0,"اسماعيل","another wrong row",9926,"namesake"]]}
 {"book":"ahmad","pos":19140,"marks":[[0,0,"اسماعيل","same wrong row",474,"namesake"]]}
 {"book":"ahmad","pos":19141,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -3495,16 +3527,16 @@
 {"book":"ahmad","pos":19398,"marks":[[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":19400,"marks":[[0,0,"يحيي","another wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":19402,"marks":[[0,0,"يحيي","another wrong row",6241,"namesake"]]}
-{"book":"ahmad","pos":19407,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
-{"book":"ahmad","pos":19408,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6013,"right"]]}
+{"book":"ahmad","pos":19407,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
+{"book":"ahmad","pos":19408,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6013,"right"]]}
 {"book":"ahmad","pos":19417,"marks":[[0,0,"علي","likely row",3960,"not read"]]}
 {"book":"ahmad","pos":19420,"marks":[[0,0,"علي","likely row",3960,"not read"]]}
 {"book":"ahmad","pos":19421,"marks":[[0,1,"هشام","likely row",6022,"right"],[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":19433,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":19446,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":19448,"marks":[[0,0,"ابو عوانه","not compared",null,null]]}
-{"book":"ahmad","pos":19459,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6013,"right"]]}
-{"book":"ahmad","pos":19461,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
+{"book":"ahmad","pos":19459,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6013,"right"]]}
+{"book":"ahmad","pos":19461,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6013,"right"],[0,2,"محمد","likely row",9380,"right"]]}
 {"book":"ahmad","pos":19462,"marks":[[0,2,"محمد","likely row",9380,"right"]]}
 {"book":"ahmad","pos":19481,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":19492,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -3535,7 +3567,7 @@
 {"book":"ahmad","pos":19782,"marks":[[0,0,"اسماعيل","another wrong row",9926,"namesake"]]}
 {"book":"ahmad","pos":19828,"marks":[[0,2,"الحسن","likely row",8664,"right"]]}
 {"book":"ahmad","pos":19829,"marks":[[0,2,"الحسن","likely row",8664,"right"]]}
-{"book":"ahmad","pos":19839,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":19839,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":19841,"marks":[[0,4,"الانصاري - قال يزيد:","not compared",null,null]]}
 {"book":"ahmad","pos":19851,"marks":[[0,1,"الجريري","likely row",8829,"right"]]}
 {"book":"ahmad","pos":19865,"marks":[[0,0,"يحيي","not compared",null,null]]}
@@ -3553,7 +3585,7 @@
 {"book":"ahmad","pos":19901,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":19932,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":19938,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
-{"book":"ahmad","pos":19954,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":19954,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":19955,"marks":[[0,0,"يعقوب","likely row",6441,"right"]]}
 {"book":"ahmad","pos":19958,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":19998,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
@@ -3644,7 +3676,7 @@
 {"book":"ahmad","pos":20897,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
 {"book":"ahmad","pos":20904,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":20910,"marks":[[0,0,"هشام","another row, right",6013,"right"]]}
-{"book":"ahmad","pos":20915,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":20915,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":20916,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
 {"book":"ahmad","pos":20926,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":20940,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -3652,14 +3684,14 @@
 {"book":"ahmad","pos":20946,"marks":[[0,1,"الاجلح","likely row",301,"right"]]}
 {"book":"ahmad","pos":20952,"marks":[[0,0,"يحيي","another wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":20971,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":20982,"marks":[[0,0,"يزيد - يعني ابن هارون -","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":20982,"marks":[[0,0,"يزيد - يعني ابن هارون -","likely row",6423,"right"]]}
 {"book":"ahmad","pos":20989,"marks":[[0,5,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":20991,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":20993,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":20994,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":21002,"marks":[[0,1,"سفيان","same wrong row",8883,"namesake"]]}
-{"book":"ahmad","pos":21003,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6013,"right"]]}
-{"book":"ahmad","pos":21005,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6013,"right"]]}
+{"book":"ahmad","pos":21003,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6013,"right"]]}
+{"book":"ahmad","pos":21005,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6013,"right"]]}
 {"book":"ahmad","pos":21007,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":21020,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":21039,"marks":[[0,0,"يحيي","likely row",9637,"right"],[0,1,"هشام","likely row",6022,"right"]]}
@@ -3672,7 +3704,7 @@
 {"book":"ahmad","pos":21074,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"ahmad","pos":21081,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":21092,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
-{"book":"ahmad","pos":21095,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":21095,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":21109,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"ahmad","pos":21112,"marks":[[0,2,"محمد","likely row",9380,"right"]]}
 {"book":"ahmad","pos":21121,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
@@ -3685,13 +3717,14 @@
 {"book":"ahmad","pos":21155,"marks":[[0,0,"يحيي","likely row",9637,"right"]]}
 {"book":"ahmad","pos":21158,"marks":[[0,0,"يحيي","likely row",9637,"right"],[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":21172,"marks":[[0,1,"معاويه - يعني ابن صالح -","likely row",9519,"right"]]}
+{"book":"ahmad","pos":21178,"marks":[[0,2,"عطاء","likely row",9812,"right"]]}
 {"book":"ahmad","pos":21201,"marks":[[0,0,"سفيان","same wrong row",8880,"namesake"]]}
 {"book":"ahmad","pos":21207,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":21211,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":21212,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":21213,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":21214,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
-{"book":"ahmad","pos":21220,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":21220,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":21229,"marks":[[0,0,"سفيان","not compared",null,null]]}
 {"book":"ahmad","pos":21232,"marks":[[0,0,"اسماعيل","same wrong row",474,"namesake"]]}
 {"book":"ahmad","pos":21234,"marks":[[0,1,"هشام","same wrong row",9596,"right"]]}
@@ -3715,7 +3748,7 @@
 {"book":"ahmad","pos":21328,"marks":[[0,2,"حماد","likely row",8694,"right"],[0,3,"ابراهيم","likely row",8601,"right"]]}
 {"book":"ahmad","pos":21332,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":21342,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":21347,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":21347,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":21370,"marks":[[0,1,"علي - يعني ابن مبارك -","no row",null,null],[0,2,"يحيي","another wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":21402,"marks":[[0,5,"السدوسي - يعني ابن الخصاصيه - قال: اتيت","not compared",null,null]]}
 {"book":"ahmad","pos":21410,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
@@ -3733,6 +3766,7 @@
 {"book":"ahmad","pos":21512,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":21517,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
 {"book":"ahmad","pos":21527,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
+{"book":"ahmad","pos":21533,"marks":[[0,1,"يزيد","not compared",null,null]]}
 {"book":"ahmad","pos":21559,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":21565,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":21594,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
@@ -3756,7 +3790,7 @@
 {"book":"ahmad","pos":21811,"marks":[[0,2,"عاصم","likely row",9064,"not read"]]}
 {"book":"ahmad","pos":21826,"marks":[[0,1,"هشام","another wrong row",6013,"namesake"]]}
 {"book":"ahmad","pos":21827,"marks":[[0,0,"اسماعيل","same wrong row",474,"namesake"]]}
-{"book":"ahmad","pos":21834,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":21834,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":21836,"marks":[[0,1,"معاويه - يعني ابن صالح -","likely row",9519,"right"]]}
 {"book":"ahmad","pos":21839,"marks":[[0,1,"حماد","same wrong row",1376,"namesake"],[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"ahmad","pos":21842,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
@@ -3813,8 +3847,8 @@
 {"book":"ahmad","pos":22247,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":22249,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":22266,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":22281,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":22282,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":22281,"marks":[[0,1,"سفيان","likely row",8880,"right"],[0,3,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":22282,"marks":[[0,1,"سفيان","likely row",8880,"right"],[0,3,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":22283,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":22357,"marks":[[0,2,"الاعرج","likely row",9128,"right"]]}
 {"book":"ahmad","pos":22359,"marks":[[0,0,"يعقوب","likely row",6441,"right"]]}
@@ -3839,6 +3873,7 @@
 {"book":"ahmad","pos":22527,"marks":[[0,0,"يزيد","not compared",null,null]]}
 {"book":"ahmad","pos":22528,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":22532,"marks":[[0,1,"يحيي","another row, right",10949,"second row"]]}
+{"book":"ahmad","pos":22533,"marks":[[0,3,"سفيان","another row, not judged",8182,"not read"]]}
 {"book":"ahmad","pos":22580,"marks":[[0,0,"يحيي","another wrong row",6241,"namesake"],[0,1,"ابراهيم - يعني ابن نافع -","likely row",280,"not read"]]}
 {"book":"ahmad","pos":22582,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":22589,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -3846,7 +3881,7 @@
 {"book":"ahmad","pos":22604,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":22615,"marks":[[0,1,"الاشجعي","likely row",3178,"right"]]}
 {"book":"ahmad","pos":22617,"marks":[[0,0,"سفيان","likely row",8880,"not read"]]}
-{"book":"ahmad","pos":22623,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":22623,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":22630,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
 {"book":"ahmad","pos":22640,"marks":[[0,1,"شريك","likely row",8983,"right"]]}
 {"book":"ahmad","pos":22652,"marks":[[0,1,"علي","likely row",3983,"not read"]]}
@@ -3911,13 +3946,14 @@
 {"book":"ahmad","pos":23041,"marks":[[0,1,"هشام","same wrong row",6013,"namesake"]]}
 {"book":"ahmad","pos":23054,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":23056,"marks":[[0,1,"اسماعيل","another row, right",440,"right"]]}
+{"book":"ahmad","pos":23063,"marks":[[0,2,"يزيد","likely row",6379,"not read"]]}
 {"book":"ahmad","pos":23073,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":23075,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":23077,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":23078,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":23084,"marks":[[0,2,"التيمي قال: طرا علينا رجل في مجلس ابي عثمان النهدي ف","not compared",null,null]]}
 {"book":"ahmad","pos":23092,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
-{"book":"ahmad","pos":23099,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":23099,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":23115,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":23129,"marks":[[0,1,"هشام","likely row",6022,"right"],[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"ahmad","pos":23137,"marks":[[0,1,"سفيان","likely row",8880,"right"],[0,3,"ابراهيم","likely row",8601,"right"]]}
@@ -3927,7 +3963,7 @@
 {"book":"ahmad","pos":23167,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":23188,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":23192,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
-{"book":"ahmad","pos":23197,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":23197,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":23207,"marks":[[0,2,"يزيد قال: قال محمد: ف","not compared",null,null]]}
 {"book":"ahmad","pos":23245,"marks":[[0,0,"يعقوب","likely row",6441,"right"]]}
 {"book":"ahmad","pos":23251,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
@@ -3945,11 +3981,13 @@
 {"book":"ahmad","pos":23309,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":23310,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":23323,"marks":[[0,1,"اسرائيل","likely row",407,"right"]]}
+{"book":"ahmad","pos":23326,"marks":[[0,2,"سفيان","not compared",null,null]]}
 {"book":"ahmad","pos":23344,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":23364,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":23389,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"],[0,5,"حنش","likely row",1447,"not read"]]}
 {"book":"ahmad","pos":23444,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
 {"book":"ahmad","pos":23452,"marks":[[0,4,"عائشه ان نبي الله صلي الله عليه وسلم","not compared",null,null]]}
+{"book":"ahmad","pos":23458,"marks":[[0,1,"سفيان","likely row",8880,"not read"],[0,2,"سفيان","not compared",null,null]]}
 {"book":"ahmad","pos":23463,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"ahmad","pos":23530,"marks":[[0,0,"سفيان","same wrong row",8880,"namesake"]]}
 {"book":"ahmad","pos":23533,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
@@ -4132,9 +4170,9 @@
 {"book":"ahmad","pos":24506,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ahmad","pos":24507,"marks":[[0,1,"يحيي","likely row",6241,"right"]]}
 {"book":"ahmad","pos":24508,"marks":[[0,1,"يحيي","another row, right",10949,"second row"]]}
-{"book":"ahmad","pos":24512,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":24512,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":24513,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"]]}
-{"book":"ahmad","pos":24521,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6022,"right"]]}
+{"book":"ahmad","pos":24521,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"ahmad","pos":24525,"marks":[[0,2,"حماد","likely row",8694,"right"],[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"ahmad","pos":24526,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"ahmad","pos":24529,"marks":[[0,2,"حماد","likely row",8694,"right"],[0,4,"الاسود","likely row",504,"right"]]}
@@ -4143,9 +4181,9 @@
 {"book":"ahmad","pos":24601,"marks":[[0,4,"عائشه","likely row",8417,"right"]]}
 {"book":"ahmad","pos":24622,"marks":[[0,2,"ابراهيم","likely row",276,"not read"],[0,3,"عطاء","likely row",9811,"not read"]]}
 {"book":"ahmad","pos":24629,"marks":[[0,5,"عائشه","likely row",8417,"right"]]}
-{"book":"ahmad","pos":24630,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":24631,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":24634,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":24630,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":24631,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":24634,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":24636,"marks":[[0,1,"عاصم","likely row",9064,"not read"]]}
 {"book":"ahmad","pos":24637,"marks":[[0,0,"هاشم","another row, right",10912,"second row"]]}
 {"book":"ahmad","pos":24639,"marks":[[0,0,"هاشم","another row, right",10912,"second row"],[0,4,"الاسود","likely row",504,"right"]]}
@@ -4185,7 +4223,7 @@
 {"book":"ahmad","pos":24895,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":24896,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":24897,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":24904,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":24904,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":24914,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"ahmad","pos":24916,"marks":[[0,1,"ايوب","likely row",9823,"right"],[0,2,"محمد","another row, not judged",9439,"not read"]]}
 {"book":"ahmad","pos":24919,"marks":[[0,0,"علي","same wrong row",3954,"namesake"]]}
@@ -4226,7 +4264,7 @@
 {"book":"ahmad","pos":25002,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":25004,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"ahmad","pos":25005,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"ahmad","pos":25006,"marks":[[0,8,"الاسود","not compared",null,null]]}
+{"book":"ahmad","pos":25006,"marks":[[0,5,"سفيان","not compared",null,null],[0,8,"الاسود","not compared",null,null]]}
 {"book":"ahmad","pos":25009,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":25010,"marks":[[0,2,"الحكم","likely row",1336,"right"],[0,4,"الاسود","not compared",null,null]]}
 {"book":"ahmad","pos":25014,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
@@ -4289,7 +4327,7 @@
 {"book":"ahmad","pos":25213,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":25215,"marks":[[0,1,"يحيي","not compared",null,null]]}
 {"book":"ahmad","pos":25216,"marks":[[0,1,"علي","likely row",3983,"not read"],[0,2,"يحيي","likely row",9645,"right"]]}
-{"book":"ahmad","pos":25220,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":25220,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":25221,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"ahmad","pos":25223,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"ahmad","pos":25225,"marks":[[0,0,"اسماعيل","another wrong row",9926,"namesake"]]}
@@ -4298,11 +4336,11 @@
 {"book":"ahmad","pos":25243,"marks":[[0,0,"اسماعيل","another wrong row",9926,"namesake"]]}
 {"book":"ahmad","pos":25257,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"ahmad","pos":25263,"marks":[[0,1,"شريك","likely row",8983,"right"],[0,2,"ابراهيم","another row, not judged",275,"not read"],[0,3,"مجاهد","likely row",5337,"right"]]}
-{"book":"ahmad","pos":25278,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":25279,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":25278,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":25279,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":25281,"marks":[[0,0,"حجاج","same wrong row",9825,"namesake"]]}
-{"book":"ahmad","pos":25282,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
-{"book":"ahmad","pos":25283,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":25282,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
+{"book":"ahmad","pos":25283,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":25284,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
 {"book":"ahmad","pos":25286,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
 {"book":"ahmad","pos":25287,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
@@ -4315,24 +4353,25 @@
 {"book":"ahmad","pos":25346,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
 {"book":"ahmad","pos":25376,"marks":[[0,2,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":25377,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
-{"book":"ahmad","pos":25393,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":25393,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":25394,"marks":[[0,1,"يحيي","likely row",6241,"right"]]}
 {"book":"ahmad","pos":25396,"marks":[[0,1,"سفيان","same wrong row",8880,"namesake"]]}
 {"book":"ahmad","pos":25397,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"]]}
-{"book":"ahmad","pos":25398,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6013,"right"]]}
+{"book":"ahmad","pos":25398,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6013,"right"]]}
 {"book":"ahmad","pos":25401,"marks":[[0,4,"عائشه","likely row",8417,"right"]]}
 {"book":"ahmad","pos":25402,"marks":[[0,1,"زكريا","likely row",1855,"right"]]}
-{"book":"ahmad","pos":25404,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":25404,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":25408,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":25410,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
-{"book":"ahmad","pos":25418,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"ahmad","pos":25418,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"ahmad","pos":25420,"marks":[[0,1,"سفيان","same wrong row",8880,"namesake"]]}
 {"book":"ahmad","pos":25421,"marks":[[0,1,"يحيي","likely row",6241,"right"]]}
 {"book":"ahmad","pos":25424,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
-{"book":"ahmad","pos":25427,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"]]}
-{"book":"ahmad","pos":25428,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"]]}
+{"book":"ahmad","pos":25427,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"]]}
+{"book":"ahmad","pos":25428,"marks":[[0,0,"يزيد","same wrong row",6358,"namesake"],[0,1,"هشام","same wrong row",9596,"namesake"]]}
 {"book":"ahmad","pos":25436,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
-{"book":"ahmad","pos":25440,"marks":[[0,0,"يزيد","likely row",6423,"not read"],[0,1,"هشام","likely row",6022,"right"]]}
+{"book":"ahmad","pos":25440,"marks":[[0,0,"يزيد","likely row",6423,"right"],[0,1,"هشام","likely row",6022,"right"]]}
+{"book":"ahmad","pos":25484,"marks":[[0,4,"هشام","likely row",6013,"not read"]]}
 {"book":"ahmad","pos":25490,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"ahmad","pos":25491,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"ahmad","pos":25531,"marks":[[0,0,"هشام","another wrong row",6025,"namesake"],[0,1,"يحيي","another wrong row",9649,"namesake"]]}
@@ -4457,7 +4496,7 @@
 {"book":"ahmad","pos":26040,"marks":[[0,3,"الحكم","likely row",1336,"right"]]}
 {"book":"ahmad","pos":26045,"marks":[[0,0,"اسماعيل","same wrong row",474,"namesake"]]}
 {"book":"ahmad","pos":26046,"marks":[[0,0,"اسماعيل","same wrong row",474,"namesake"]]}
-{"book":"ahmad","pos":26059,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":26059,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":26079,"marks":[[0,2,"الحسن","likely row",8664,"right"]]}
 {"book":"ahmad","pos":26088,"marks":[[0,0,"هشام","likely row",6022,"right"]]}
 {"book":"ahmad","pos":26089,"marks":[[0,3,"الحسن","likely row",8664,"right"]]}
@@ -4473,7 +4512,7 @@
 {"book":"ahmad","pos":26173,"marks":[[0,3,"عطاء انه","not compared",null,null]]}
 {"book":"ahmad","pos":26181,"marks":[[0,1,"علي - يعني ابن مبارك -","no row",null,null],[0,2,"يحيي","another wrong row",6241,"namesake"]]}
 {"book":"ahmad","pos":26202,"marks":[[0,1,"الشيباني","likely row",2250,"right"]]}
-{"book":"ahmad","pos":26223,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":26223,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":26243,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":26248,"marks":[[0,1,"الشيباني","likely row",2250,"right"]]}
 {"book":"ahmad","pos":26258,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -4518,7 +4557,7 @@
 {"book":"ahmad","pos":26618,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":26623,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":26641,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
-{"book":"ahmad","pos":26646,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":26646,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":26664,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":26681,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":26682,"marks":[[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"يحيي","same wrong row",6241,"namesake"]]}
@@ -4528,7 +4567,7 @@
 {"book":"ahmad","pos":26711,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":26725,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
 {"book":"ahmad","pos":26729,"marks":[[0,0,"يعقوب","same wrong row",9680,"namesake"]]}
-{"book":"ahmad","pos":26731,"marks":[[0,0,"حجاج","likely row",10035,"not read"]]}
+{"book":"ahmad","pos":26731,"marks":[[0,0,"حجاج","likely row",10035,"right"]]}
 {"book":"ahmad","pos":26788,"marks":[[0,0,"يحيي","likely row",9637,"right"]]}
 {"book":"ahmad","pos":26790,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"],[0,8,"سفيان","not compared",null,null]]}
 {"book":"ahmad","pos":26801,"marks":[[0,0,"يعقوب","likely row",6441,"right"]]}
@@ -4543,6 +4582,7 @@
 {"book":"ahmad","pos":26885,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":26886,"marks":[[0,2,"الحسين","likely row",1217,"right"]]}
 {"book":"ahmad","pos":26889,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"ahmad","pos":26890,"marks":[[0,4,"سفيان","not compared",null,null]]}
 {"book":"ahmad","pos":26891,"marks":[[0,2,"عاصم","likely row",9064,"not read"]]}
 {"book":"ahmad","pos":26894,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ahmad","pos":26895,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -4573,6 +4613,7 @@
 {"book":"bukhari","pos":88,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":96,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"bukhari","pos":112,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
+{"book":"bukhari","pos":121,"marks":[[0,0,"حجاج","same wrong row",10035,"namesake"]]}
 {"book":"bukhari","pos":133,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
 {"book":"bukhari","pos":136,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"bukhari","pos":138,"marks":[[0,2,"خالد","likely row",8717,"not read"]]}
@@ -4600,7 +4641,7 @@
 {"book":"bukhari","pos":316,"marks":[[0,1,"هشام","likely row",6022,"right"],[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"bukhari","pos":317,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"bukhari","pos":319,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"محمد","same wrong row",9437,"namesake"]]}
-{"book":"bukhari","pos":331,"marks":[[0,5,"الحكم","likely row",1336,"right"]]}
+{"book":"bukhari","pos":331,"marks":[[0,0,"حجاج","same wrong row",10035,"namesake"],[0,5,"الحكم","likely row",1336,"right"]]}
 {"book":"bukhari","pos":354,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":357,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"bukhari","pos":360,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -4609,6 +4650,7 @@
 {"book":"bukhari","pos":374,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
 {"book":"bukhari","pos":376,"marks":[[0,2,"يزيد","likely row",9661,"not read"]]}
 {"book":"bukhari","pos":385,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"]]}
+{"book":"bukhari","pos":386,"marks":[[0,5,"عطاء","not compared",null,null]]}
 {"book":"bukhari","pos":396,"marks":[[0,3,"الحكم","likely row",1336,"right"]]}
 {"book":"bukhari","pos":402,"marks":[[0,0,"علي","likely row",3960,"not read"]]}
 {"book":"bukhari","pos":419,"marks":[[0,1,"يحيي","likely row",9637,"right"],[0,3,"نافع","likely row",5837,"right"]]}
@@ -4627,6 +4669,7 @@
 {"book":"bukhari","pos":491,"marks":[[0,2,"الشيباني","likely row",2250,"right"]]}
 {"book":"bukhari","pos":496,"marks":[[0,1,"يحيي","likely row",9637,"right"],[0,2,"اسماعيل","likely row",446,"right"]]}
 {"book":"bukhari","pos":497,"marks":[[0,1,"يحيي","likely row",9637,"right"]]}
+{"book":"bukhari","pos":500,"marks":[[0,2,"يزيد","likely row",6379,"not read"]]}
 {"book":"bukhari","pos":503,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"bukhari","pos":522,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"bukhari","pos":523,"marks":[[0,2,"اسماعيل","likely row",446,"right"]]}
@@ -4663,7 +4706,7 @@
 {"book":"bukhari","pos":695,"marks":[[0,0,"محمد","another row, not judged",5133,"not read"]]}
 {"book":"bukhari","pos":696,"marks":[[0,3,"المقبري","likely row",2072,"right"]]}
 {"book":"bukhari","pos":707,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
-{"book":"bukhari","pos":713,"marks":[[0,0,"حجاج","another row, not judged",10035,"not read"]]}
+{"book":"bukhari","pos":713,"marks":[[0,0,"حجاج","another wrong row",10035,"namesake"]]}
 {"book":"bukhari","pos":714,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
 {"book":"bukhari","pos":723,"marks":[[0,1,"يحيي","likely row",9637,"right"]]}
 {"book":"bukhari","pos":724,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
@@ -4692,6 +4735,7 @@
 {"book":"bukhari","pos":852,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":880,"marks":[[0,1,"هشام","likely row",6022,"right"],[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"bukhari","pos":901,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
+{"book":"bukhari","pos":908,"marks":[[0,0,"حجاج","same wrong row",10035,"namesake"]]}
 {"book":"bukhari","pos":911,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"bukhari","pos":929,"marks":[[0,3,"محمد","another wrong row",9437,"namesake"],[0,4,"ايوب","not compared",null,null]]}
 {"book":"bukhari","pos":930,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
@@ -4783,9 +4827,10 @@
 {"book":"bukhari","pos":1363,"marks":[[0,1,"هشام","likely row",6030,"right"]]}
 {"book":"bukhari","pos":1393,"marks":[[0,1,"هشام","likely row",6022,"right"],[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"bukhari","pos":1394,"marks":[[0,5,"ابراهيم","not compared",null,null]]}
-{"book":"bukhari","pos":1414,"marks":[[0,0,"حجاج","another row, not judged",10035,"not read"]]}
+{"book":"bukhari","pos":1414,"marks":[[0,0,"حجاج","another wrong row",10035,"namesake"]]}
 {"book":"bukhari","pos":1421,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"bukhari","pos":1432,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"bukhari","pos":1435,"marks":[[0,0,"سفيان","likely row",8880,"not read"]]}
 {"book":"bukhari","pos":1436,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"bukhari","pos":1439,"marks":[[0,1,"يحيي","likely row",9637,"right"]]}
 {"book":"bukhari","pos":1442,"marks":[[0,0,"ابراهيم","another row, not judged",9900,"not read"]]}
@@ -4831,6 +4876,7 @@
 {"book":"bukhari","pos":1618,"marks":[[0,3,"عائشه ﵂ تقول: خرجنا مع","not compared",null,null]]}
 {"book":"bukhari","pos":1627,"marks":[[0,3,"عائشه ﵂ تقول: خرجنا مع","not compared",null,null]]}
 {"book":"bukhari","pos":1632,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
+{"book":"bukhari","pos":1638,"marks":[[0,0,"سفيان","likely row",8880,"not read"]]}
 {"book":"bukhari","pos":1653,"marks":[[0,1,"سفيان","likely row",8880,"right"],[0,3,"ابراهيم","likely row",8601,"right"]]}
 {"book":"bukhari","pos":1654,"marks":[[0,2,"الحكم","likely row",1336,"right"],[0,3,"ابراهيم","likely row",8601,"right"]]}
 {"book":"bukhari","pos":1662,"marks":[[0,3,"خالد","not compared",null,null]]}
@@ -4901,6 +4947,7 @@
 {"book":"bukhari","pos":2068,"marks":[[0,2,"الشيباني","likely row",2250,"right"]]}
 {"book":"bukhari","pos":2069,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"bukhari","pos":2073,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
+{"book":"bukhari","pos":2083,"marks":[[0,0,"هشام","another row, right",6030,"right"]]}
 {"book":"bukhari","pos":2091,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":2092,"marks":[[0,2,"محمد","another row, not judged",9445,"not read"]]}
 {"book":"bukhari","pos":2095,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
@@ -4908,6 +4955,7 @@
 {"book":"bukhari","pos":2122,"marks":[[0,2,"الشيباني","likely row",2250,"right"]]}
 {"book":"bukhari","pos":2124,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"bukhari","pos":2126,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"bukhari","pos":2130,"marks":[[0,0,"حجاج","same wrong row",10035,"namesake"]]}
 {"book":"bukhari","pos":2134,"marks":[[0,1,"هشام","likely row",6030,"right"]]}
 {"book":"bukhari","pos":2138,"marks":[[0,1,"حماد","same wrong row",1376,"namesake"],[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"bukhari","pos":2147,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -5052,6 +5100,7 @@
 {"book":"bukhari","pos":3080,"marks":[[0,3,"محمد","likely row",9380,"right"]]}
 {"book":"bukhari","pos":3098,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"bukhari","pos":3111,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
+{"book":"bukhari","pos":3117,"marks":[[0,0,"سفيان","likely row",8880,"not read"]]}
 {"book":"bukhari","pos":3125,"marks":[[0,1,"هشام","likely row",6030,"right"],[0,3,"ايوب","likely row",9823,"right"],[0,4,"عكرمه","likely row",9152,"right"]]}
 {"book":"bukhari","pos":3131,"marks":[[0,3,"ايوب","likely row",9823,"right"],[0,4,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"bukhari","pos":3132,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"محمد","same wrong row",9437,"namesake"]]}
@@ -5060,6 +5109,7 @@
 {"book":"bukhari","pos":3208,"marks":[[0,1,"هشام","likely row",6030,"right"]]}
 {"book":"bukhari","pos":3215,"marks":[[0,1,"سفيان","likely row",8883,"right"]]}
 {"book":"bukhari","pos":3224,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"bukhari","pos":3229,"marks":[[0,1,"حجاج","likely row",1057,"not read"]]}
 {"book":"bukhari","pos":3230,"marks":[[0,4,"محمد","another row, not judged",4755,"open"]]}
 {"book":"bukhari","pos":3238,"marks":[[0,0,"علي","likely row",3960,"not read"]]}
 {"book":"bukhari","pos":3248,"marks":[[0,1,"هشام","likely row",6030,"right"]]}
@@ -5070,7 +5120,7 @@
 {"book":"bukhari","pos":3277,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"bukhari","pos":3278,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":3281,"marks":[[0,1,"حماد","same wrong row",1376,"namesake"],[0,2,"ايوب","likely row",9823,"right"],[0,3,"محمد","same wrong row",9437,"namesake"]]}
-{"book":"bukhari","pos":3284,"marks":[[0,8,"ابراهيم","not compared",null,null]]}
+{"book":"bukhari","pos":3284,"marks":[[0,6,"سفيان","not compared",null,null],[0,8,"ابراهيم","not compared",null,null]]}
 {"book":"bukhari","pos":3289,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":3304,"marks":[[0,2,"اسماعيل","likely row",446,"right"]]}
 {"book":"bukhari","pos":3307,"marks":[[0,2,"خالد","likely row",8717,"not read"]]}
@@ -5159,6 +5209,7 @@
 {"book":"bukhari","pos":3951,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"bukhari","pos":3954,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":3955,"marks":[[0,1,"يحيي","likely row",9637,"right"],[0,2,"اسماعيل","likely row",446,"right"]]}
+{"book":"bukhari","pos":3961,"marks":[[0,1,"يزيد","likely row",6394,"not read"]]}
 {"book":"bukhari","pos":3966,"marks":[[0,5,"ايوب","not compared",null,null],[0,6,"عكرمه","not compared",null,null]]}
 {"book":"bukhari","pos":3975,"marks":[[0,3,"ايوب","likely row",9823,"right"],[0,4,"عكرمه","likely row",9152,"right"]]}
 {"book":"bukhari","pos":3982,"marks":[[0,2,"المقبري","likely row",2072,"right"]]}
@@ -5195,10 +5246,12 @@
 {"book":"bukhari","pos":4146,"marks":[[0,1,"يحيي","likely row",9637,"right"],[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":4153,"marks":[[0,1,"يحيي","likely row",9637,"right"]]}
 {"book":"bukhari","pos":4174,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"bukhari","pos":4175,"marks":[[0,0,"سفيان","likely row",8880,"not read"]]}
 {"book":"bukhari","pos":4176,"marks":[[0,1,"هشام","likely row",6030,"right"]]}
 {"book":"bukhari","pos":4179,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":4185,"marks":[[0,3,"محمد","likely row",9380,"right"]]}
 {"book":"bukhari","pos":4190,"marks":[[0,0,"ابراهيم","another row, not judged",9900,"not read"],[0,1,"هشام","likely row",6030,"right"]]}
+{"book":"bukhari","pos":4195,"marks":[[0,0,"سفيان","not compared",null,null]]}
 {"book":"bukhari","pos":4196,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":4197,"marks":[[0,0,"محمد","another row, not judged",4755,"open"],[0,1,"النفيلي","likely row",3081,"not read"]]}
 {"book":"bukhari","pos":4204,"marks":[[0,1,"هشام","likely row",6030,"right"]]}
@@ -5310,7 +5363,7 @@
 {"book":"bukhari","pos":4832,"marks":[[0,2,"التيمي","another wrong row",9459,"namesake"]]}
 {"book":"bukhari","pos":4836,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"bukhari","pos":4840,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"bukhari","pos":4849,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"bukhari","pos":4849,"marks":[[0,2,"سفيان","likely row",8880,"right"],[0,5,"سفيان","not compared",null,null]]}
 {"book":"bukhari","pos":4857,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"bukhari","pos":4858,"marks":[[0,2,"يحيي","not compared",null,null]]}
 {"book":"bukhari","pos":4860,"marks":[[0,1,"ابن عليه","another wrong row",10308,"namesake"]]}
@@ -5357,6 +5410,7 @@
 {"book":"bukhari","pos":5051,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":5055,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":5056,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
+{"book":"bukhari","pos":5059,"marks":[[0,4,"سفيان","not compared",null,null]]}
 {"book":"bukhari","pos":5067,"marks":[[0,3,"هشام","not compared",null,null],[0,4,"محمد","not compared",null,null]]}
 {"book":"bukhari","pos":5071,"marks":[[0,0,"علي","likely row",3960,"not read"]]}
 {"book":"bukhari","pos":5075,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -5531,8 +5585,10 @@
 {"book":"bukhari","pos":6059,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
 {"book":"bukhari","pos":6060,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":6062,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
+{"book":"bukhari","pos":6066,"marks":[[0,10,"عطاء","not compared",null,null]]}
 {"book":"bukhari","pos":6069,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"bukhari","pos":6071,"marks":[[0,2,"سفيان","likely row",8880,"right"],[0,4,"سفيان","likely row",8880,"right"]]}
+{"book":"bukhari","pos":6074,"marks":[[0,4,"عطاء","likely row",3836,"not read"]]}
 {"book":"bukhari","pos":6084,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
 {"book":"bukhari","pos":6092,"marks":[[0,2,"خالد","likely row",8717,"not read"]]}
 {"book":"bukhari","pos":6096,"marks":[[0,0,"علي","not compared",null,null]]}
@@ -5556,7 +5612,7 @@
 {"book":"bukhari","pos":6219,"marks":[[0,2,"اشعث","likely row",529,"right"],[0,8,"اشعث","likely row",529,"right"]]}
 {"book":"bukhari","pos":6221,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
 {"book":"bukhari","pos":6226,"marks":[[0,0,"الاويسي","another row, not judged",2500,"not read"]]}
-{"book":"bukhari","pos":6249,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"bukhari","pos":6249,"marks":[[0,1,"سفيان","likely row",8880,"right"],[0,4,"سفيان","not compared",null,null]]}
 {"book":"bukhari","pos":6265,"marks":[[0,4,"ايوب","likely row",9823,"right"],[0,5,"عكرمه","likely row",9152,"right"]]}
 {"book":"bukhari","pos":6268,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
 {"book":"bukhari","pos":6278,"marks":[[0,2,"الحكم","likely row",1336,"right"],[0,4,"الاسود","likely row",504,"right"]]}
@@ -5620,6 +5676,7 @@
 {"book":"bukhari","pos":6664,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
 {"book":"bukhari","pos":6667,"marks":[[0,2,"اسماعيل","likely row",446,"right"]]}
 {"book":"bukhari","pos":6669,"marks":[[0,1,"حماد","same wrong row",1376,"namesake"]]}
+{"book":"bukhari","pos":6677,"marks":[[0,2,"هشام","not compared",null,null]]}
 {"book":"bukhari","pos":6678,"marks":[[0,1,"خالد","likely row",8711,"right"]]}
 {"book":"bukhari","pos":6690,"marks":[[0,0,"الزهري","not compared",null,null]]}
 {"book":"bukhari","pos":6695,"marks":[[0,1,"ابراهيم","same wrong row",212,"namesake"]]}
@@ -5678,7 +5735,7 @@
 {"book":"bukhari","pos":6900,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"bukhari","pos":6907,"marks":[[0,1,"حماد","likely row",1375,"right"]]}
 {"book":"bukhari","pos":6911,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
-{"book":"bukhari","pos":6915,"marks":[[0,2,"ابراهيم","likely row",8601,"right"]]}
+{"book":"bukhari","pos":6915,"marks":[[0,0,"سفيان","same wrong row",8883,"namesake"],[0,2,"ابراهيم","likely row",8601,"right"]]}
 {"book":"bukhari","pos":6926,"marks":[[0,1,"ابراهيم","likely row",200,"right"]]}
 {"book":"bukhari","pos":6931,"marks":[[0,0,"اسماعيل","another wrong row",423,"namesake"]]}
 {"book":"bukhari","pos":6934,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -5708,6 +5765,7 @@
 {"book":"bukhari","pos":7055,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"bukhari","pos":7061,"marks":[[0,0,"علي","likely row",3960,"not read"],[0,1,"هشام","likely row",6030,"right"]]}
 {"book":"darimi","pos":0,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"darimi","pos":9,"marks":[[0,3,"عطاء","likely row",9812,"right"]]}
 {"book":"darimi","pos":10,"marks":[[0,3,"أيوب","likely row",9823,"right"]]}
 {"book":"darimi","pos":17,"marks":[[0,1,"الأجلح","likely row",301,"right"]]}
 {"book":"darimi","pos":21,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -5743,21 +5801,24 @@
 {"book":"darimi","pos":376,"marks":[[0,2,"هشام","likely row",6013,"right"]]}
 {"book":"darimi","pos":384,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":387,"marks":[[0,0,"يعلى","likely row",6474,"right"],[0,1,"المسعودي","another row, not judged",3718,"not read"]]}
+{"book":"darimi","pos":393,"marks":[[0,2,"سفيان","likely row",8880,"not read"]]}
 {"book":"darimi","pos":396,"marks":[[0,2,"هشام","likely row",6013,"right"]]}
 {"book":"darimi","pos":406,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":414,"marks":[[0,2,"هشام","likely row",6013,"right"],[1,2,"هشام","likely row",6013,"right"]]}
 {"book":"darimi","pos":421,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"darimi","pos":423,"marks":[[0,3,"عطاء","likely row",9812,"right"],[1,3,"عطاء","likely row",9812,"right"]]}
 {"book":"darimi","pos":433,"marks":[[0,3,"إبراهيم","another wrong row",8598,"namesake"]]}
 {"book":"darimi","pos":434,"marks":[[0,3,"إبراهيم","another wrong row",8598,"namesake"]]}
 {"book":"darimi","pos":442,"marks":[[0,2,"هشام","same wrong row",9596,"namesake"],[0,3,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"darimi","pos":450,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":470,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":473,"marks":[[0,3,"الحكم","likely row",1336,"right"],[0,4,"إبراهيم","likely row",8601,"right"]]}
+{"book":"darimi","pos":474,"marks":[[0,1,"هشام","same wrong row",9596,"not read"]]}
 {"book":"darimi","pos":477,"marks":[[0,4,"إبراهيم","likely row",8601,"right"]]}
 {"book":"darimi","pos":478,"marks":[[0,3,"الحكم","likely row",1336,"right"],[0,4,"إبراهيم","likely row",8601,"right"]]}
 {"book":"darimi","pos":479,"marks":[[0,4,"إبراهيم","likely row",8601,"right"]]}
 {"book":"darimi","pos":481,"marks":[[0,1,"سفيان","likely row",8880,"right"],[1,1,"سفيان","likely row",8880,"right"]]}
-{"book":"darimi","pos":485,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"darimi","pos":485,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"darimi","pos":492,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":536,"marks":[[0,3,"إبراهيم","another wrong row",8598,"namesake"]]}
 {"book":"darimi","pos":543,"marks":[[0,3,"إبراهيم","another wrong row",200,"namesake"]]}
@@ -5792,6 +5853,8 @@
 {"book":"darimi","pos":854,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":858,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":860,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"darimi","pos":863,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
+{"book":"darimi","pos":864,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":868,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":875,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":877,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -5799,35 +5862,44 @@
 {"book":"darimi","pos":883,"marks":[[0,1,"ابن علية","same wrong row",1365,"namesake"]]}
 {"book":"darimi","pos":888,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":891,"marks":[[0,1,"ابن علية","same wrong row",1365,"namesake"],[0,2,"أيوب","same wrong row",630,"namesake"]]}
+{"book":"darimi","pos":895,"marks":[[2,0,"حجاج","likely row",1057,"not read"],[3,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":896,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
+{"book":"darimi","pos":897,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
+{"book":"darimi","pos":898,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
+{"book":"darimi","pos":899,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":903,"marks":[[0,0,"يعلى","likely row",6474,"right"]]}
 {"book":"darimi","pos":907,"marks":[[0,2,"هشام","likely row",6013,"right"]]}
-{"book":"darimi","pos":914,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
+{"book":"darimi","pos":914,"marks":[[0,1,"حماد","likely row",1376,"right"],[1,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":915,"marks":[[0,2,"هشام","not compared",null,null],[1,2,"هشام","not compared",null,null]]}
 {"book":"darimi","pos":918,"marks":[[0,1,"حماد","likely row",1376,"right"],[1,1,"حماد","likely row",1376,"right"]]}
 {"book":"darimi","pos":919,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"darimi","pos":923,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"darimi","pos":927,"marks":[[1,1,"حماد","likely row",1376,"right"]]}
+{"book":"darimi","pos":927,"marks":[[0,0,"حجاج","likely row",1057,"not read"],[1,1,"حماد","likely row",1376,"right"]]}
 {"book":"darimi","pos":929,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":936,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"darimi","pos":939,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"darimi","pos":944,"marks":[[0,4,"عكرمة","same wrong row",3882,"namesake"]]}
 {"book":"darimi","pos":945,"marks":[[0,2,"هشام","another row, not judged",6024,"not read"],[0,3,"حماد","same wrong row",1376,"namesake"]]}
 {"book":"darimi","pos":955,"marks":[[0,2,"حماد","likely row",8694,"right"]]}
+{"book":"darimi","pos":959,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":961,"marks":[[0,2,"عاصم","likely row",9064,"not read"]]}
+{"book":"darimi","pos":963,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":964,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"darimi","pos":968,"marks":[[0,2,"هشام","likely row",6013,"right"]]}
 {"book":"darimi","pos":972,"marks":[[0,3,"إبراهيم","another wrong row",8598,"namesake"]]}
 {"book":"darimi","pos":976,"marks":[[0,3,"إبراهيم","another wrong row",8598,"namesake"]]}
 {"book":"darimi","pos":977,"marks":[[0,1,"هشام","likely row",6013,"right"]]}
 {"book":"darimi","pos":978,"marks":[[0,3,"إبراهيم","another wrong row",8598,"namesake"]]}
+{"book":"darimi","pos":979,"marks":[[0,0,"حجاج","likely row",1057,"not read"],[1,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":980,"marks":[[0,1,"حماد","likely row",1376,"right"]]}
 {"book":"darimi","pos":986,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":989,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"darimi","pos":992,"marks":[[0,1,"هشام","same wrong row",9596,"not read"]]}
 {"book":"darimi","pos":999,"marks":[[0,1,"سفيان","likely row",8880,"right"],[0,3,"إبراهيم","another wrong row",8598,"namesake"]]}
 {"book":"darimi","pos":1000,"marks":[[0,1,"سفيان","likely row",8880,"right"],[0,2,"هشام","likely row",6013,"right"]]}
 {"book":"darimi","pos":1002,"marks":[[0,3,"إبراهيم","another wrong row",8598,"namesake"]]}
 {"book":"darimi","pos":1003,"marks":[[0,1,"حماد","likely row",1376,"right"],[1,1,"حماد","likely row",1376,"right"]]}
+{"book":"darimi","pos":1004,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":1008,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":1010,"marks":[[0,0,"يعلى","likely row",6474,"right"]]}
 {"book":"darimi","pos":1012,"marks":[[0,1,"سفيان","same wrong row",8883,"namesake"],[0,2,"حماد","another wrong row",1375,"namesake"],[0,3,"إبراهيم","another wrong row",200,"namesake"]]}
@@ -5844,6 +5916,7 @@
 {"book":"darimi","pos":1028,"marks":[[0,2,"الحكم","likely row",1336,"right"],[0,3,"إبراهيم","likely row",8601,"right"]]}
 {"book":"darimi","pos":1029,"marks":[[0,2,"حماد","likely row",8694,"right"],[0,3,"إبراهيم","likely row",8601,"right"]]}
 {"book":"darimi","pos":1030,"marks":[[1,3,"عطاء","likely row",9811,"not read"],[2,3,"حماد","not compared",null,null],[2,4,"إبراهيم","another wrong row",200,"namesake"],[3,3,"حماد","not compared",null,null]]}
+{"book":"darimi","pos":1031,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":1033,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"darimi","pos":1035,"marks":[[0,0,"يعلى","likely row",6474,"right"]]}
 {"book":"darimi","pos":1036,"marks":[[0,2,"الجريري","likely row",8829,"right"]]}
@@ -5933,6 +6006,7 @@
 {"book":"darimi","pos":1447,"marks":[[0,2,"أيوب","likely row",9823,"right"]]}
 {"book":"darimi","pos":1449,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":1451,"marks":[[0,3,"نافع","likely row",5837,"right"],[1,3,"نافع","likely row",5837,"right"]]}
+{"book":"darimi","pos":1453,"marks":[[1,0,"حجاج","same wrong row",10035,"namesake"]]}
 {"book":"darimi","pos":1458,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":1476,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":1481,"marks":[[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","another row, not judged",9439,"not read"]]}
@@ -5984,7 +6058,7 @@
 {"book":"darimi","pos":1769,"marks":[[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيى","likely row",9645,"right"]]}
 {"book":"darimi","pos":1788,"marks":[[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيى","likely row",9645,"right"]]}
 {"book":"darimi","pos":1800,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
-{"book":"darimi","pos":1808,"marks":[[0,0,"يزيد","likely row",6423,"not read"]]}
+{"book":"darimi","pos":1808,"marks":[[0,0,"يزيد","likely row",6423,"right"]]}
 {"book":"darimi","pos":1814,"marks":[[0,1,"هشام","same wrong row",6013,"namesake"]]}
 {"book":"darimi","pos":1828,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":1838,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
@@ -6008,6 +6082,7 @@
 {"book":"darimi","pos":1951,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":1954,"marks":[[0,3,"الأسود","likely row",504,"right"]]}
 {"book":"darimi","pos":1955,"marks":[[0,2,"الحكم","likely row",1336,"right"],[0,4,"الأسود","likely row",504,"right"]]}
+{"book":"darimi","pos":1958,"marks":[[1,0,"حجاج","same wrong row",10035,"namesake"]]}
 {"book":"darimi","pos":1960,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
 {"book":"darimi","pos":1964,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":1965,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
@@ -6027,6 +6102,7 @@
 {"book":"darimi","pos":2056,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
 {"book":"darimi","pos":2060,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"darimi","pos":2081,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
+{"book":"darimi","pos":2092,"marks":[[0,3,"عطاء","likely row",3840,"not read"]]}
 {"book":"darimi","pos":2093,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":2095,"marks":[[0,1,"ابن علية","same wrong row",1365,"namesake"],[0,2,"أيوب","likely row",9823,"right"]]}
 {"book":"darimi","pos":2096,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -6054,7 +6130,7 @@
 {"book":"darimi","pos":2223,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":2229,"marks":[[0,2,"يحيى","same wrong row",6241,"namesake"]]}
 {"book":"darimi","pos":2230,"marks":[[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيى","likely row",9645,"right"]]}
-{"book":"darimi","pos":2245,"marks":[[1,0,"حجاج","another row, not judged",10035,"not read"]]}
+{"book":"darimi","pos":2245,"marks":[[1,0,"حجاج","another wrong row",10035,"namesake"]]}
 {"book":"darimi","pos":2248,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":2250,"marks":[[0,2,"أيوب","likely row",9823,"right"]]}
 {"book":"darimi","pos":2253,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
@@ -6083,7 +6159,7 @@
 {"book":"darimi","pos":2368,"marks":[[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيى","likely row",9645,"right"]]}
 {"book":"darimi","pos":2384,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":2385,"marks":[[0,2,"أيوب","likely row",9823,"right"],[0,3,"نافع","likely row",5837,"right"]]}
-{"book":"darimi","pos":2386,"marks":[[0,2,"أيوب","likely row",9823,"right"],[0,3,"نافع","likely row",5837,"right"]]}
+{"book":"darimi","pos":2386,"marks":[[0,0,"حجاج","likely row",1057,"not read"],[0,2,"أيوب","likely row",9823,"right"],[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":2393,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":2404,"marks":[[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيى","likely row",9645,"right"]]}
 {"book":"darimi","pos":2422,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -6121,6 +6197,7 @@
 {"book":"darimi","pos":2625,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":2634,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":2637,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"darimi","pos":2648,"marks":[[1,0,"حجاج","same wrong row",10035,"namesake"]]}
 {"book":"darimi","pos":2657,"marks":[[0,1,"يحيى","likely row",9637,"right"],[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":2664,"marks":[[0,1,"هشام","another wrong row",6013,"namesake"],[0,2,"يحيى","likely row",9645,"right"]]}
 {"book":"darimi","pos":2667,"marks":[[0,3,"المهري","another row, not judged",6669,"not read"]]}
@@ -6135,7 +6212,9 @@
 {"book":"darimi","pos":2745,"marks":[[0,2,"أنس","likely row",574,"right"]]}
 {"book":"darimi","pos":2773,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":2778,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"darimi","pos":2781,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":2783,"marks":[[0,1,"هشام","same wrong row",6013,"namesake"],[0,2,"يحيى","likely row",9645,"right"]]}
+{"book":"darimi","pos":2787,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":2790,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":2793,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":2798,"marks":[[1,2,"نافع","likely row",5837,"right"]]}
@@ -6147,6 +6226,7 @@
 {"book":"darimi","pos":2843,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":2860,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"darimi","pos":2865,"marks":[[0,2,"أيوب","likely row",9823,"right"]]}
+{"book":"darimi","pos":2892,"marks":[[0,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":2893,"marks":[[0,1,"الهجري","same wrong row",4325,"namesake"]]}
 {"book":"darimi","pos":2897,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":2899,"marks":[[0,1,"المسعودي","likely row",9758,"right"]]}
@@ -6180,7 +6260,7 @@
 {"book":"darimi","pos":2980,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":2995,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":2996,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
-{"book":"darimi","pos":3004,"marks":[[1,1,"حماد","likely row",1376,"right"]]}
+{"book":"darimi","pos":3004,"marks":[[0,0,"حجاج","likely row",1057,"not read"],[1,1,"حماد","likely row",1376,"right"]]}
 {"book":"darimi","pos":3005,"marks":[[0,1,"حماد","likely row",1376,"right"],[1,1,"حماد","likely row",1376,"right"]]}
 {"book":"darimi","pos":3007,"marks":[[0,1,"سفيان","likely row",8880,"right"],[0,2,"هشام","likely row",6013,"right"]]}
 {"book":"darimi","pos":3012,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
@@ -6199,7 +6279,7 @@
 {"book":"darimi","pos":3067,"marks":[[0,4,"إبراهيم","another wrong row",200,"namesake"]]}
 {"book":"darimi","pos":3073,"marks":[[0,2,"الشيباني","likely row",2250,"right"],[1,2,"الشيباني","likely row",2250,"right"]]}
 {"book":"darimi","pos":3077,"marks":[[0,3,"إبراهيم","another wrong row",8598,"namesake"]]}
-{"book":"darimi","pos":3079,"marks":[[0,3,"عطاء","likely row",9811,"not read"]]}
+{"book":"darimi","pos":3079,"marks":[[0,3,"عطاء","likely row",9811,"right"]]}
 {"book":"darimi","pos":3081,"marks":[[0,1,"سفيان","likely row",8880,"right"],[1,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":3084,"marks":[[0,3,"إبراهيم","another wrong row",8598,"namesake"]]}
 {"book":"darimi","pos":3085,"marks":[[0,3,"إبراهيم","another wrong row",8598,"namesake"]]}
@@ -6210,6 +6290,7 @@
 {"book":"darimi","pos":3107,"marks":[[0,0,"يعلى","likely row",6474,"right"]]}
 {"book":"darimi","pos":3116,"marks":[[0,3,"حماد","same wrong row",1376,"namesake"]]}
 {"book":"darimi","pos":3127,"marks":[[0,3,"الحكم","another row, right",1336,"right"]]}
+{"book":"darimi","pos":3139,"marks":[[0,0,"حجاج","likely row",1057,"not read"],[1,0,"حجاج","likely row",1057,"not read"]]}
 {"book":"darimi","pos":3142,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":3143,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"darimi","pos":3149,"marks":[[0,2,"هشام","likely row",6013,"right"]]}
@@ -6281,11 +6362,14 @@
 {"book":"ibn_hibban","pos":268,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
 {"book":"ibn_hibban","pos":276,"marks":[[0,2,"المقرىء","another wrong row",10349,"namesake"]]}
 {"book":"ibn_hibban","pos":288,"marks":[[0,0,"السامي","another row, not judged",256,"not read"]]}
+{"book":"ibn_hibban","pos":295,"marks":[[0,3,"سفيان","likely row",8880,"not read"]]}
+{"book":"ibn_hibban","pos":298,"marks":[[0,3,"سفيان","likely row",8880,"not read"]]}
 {"book":"ibn_hibban","pos":328,"marks":[[0,3,"الزهري بن شهاب","likely row",9437,"not read"]]}
 {"book":"ibn_hibban","pos":336,"marks":[[0,2,"سفيان","same wrong row",8880,"namesake"]]}
 {"book":"ibn_hibban","pos":340,"marks":[[0,2,"خالد","likely row",8711,"right"]]}
 {"book":"ibn_hibban","pos":341,"marks":[[0,0,"الصوفي","same wrong row",153,"namesake"]]}
 {"book":"ibn_hibban","pos":352,"marks":[[0,2,"ابن علية","another wrong row",6783,"namesake"]]}
+{"book":"ibn_hibban","pos":362,"marks":[[0,5,"عطاء","likely row",3836,"not read"]]}
 {"book":"ibn_hibban","pos":368,"marks":[[0,4,"يحيى","another wrong row",6241,"namesake"]]}
 {"book":"ibn_hibban","pos":373,"marks":[[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"ibn_hibban","pos":383,"marks":[[0,2,"المقرىء","another wrong row",10349,"namesake"]]}
@@ -6318,6 +6402,7 @@
 {"book":"ibn_hibban","pos":900,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
 {"book":"ibn_hibban","pos":905,"marks":[[0,0,"القطان","another row, not judged",5181,"not read"]]}
 {"book":"ibn_hibban","pos":913,"marks":[[0,2,"سفيان","same wrong row",8880,"namesake"],[0,4,"نافع","likely row",5837,"right"]]}
+{"book":"ibn_hibban","pos":935,"marks":[[0,3,"سفيان","likely row",8880,"not read"]]}
 {"book":"ibn_hibban","pos":940,"marks":[[0,0,"السختياني","another wrong row",9651,"namesake"]]}
 {"book":"ibn_hibban","pos":964,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
 {"book":"ibn_hibban","pos":966,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
@@ -6466,6 +6551,7 @@
 {"book":"ibn_hibban","pos":2629,"marks":[[0,2,"خالد","likely row",8711,"right"]]}
 {"book":"ibn_hibban","pos":2662,"marks":[[0,2,"خالد","likely row",8711,"right"],[1,2,"خالد","likely row",8711,"right"]]}
 {"book":"ibn_hibban","pos":2666,"marks":[[0,4,"الحكم","likely row",1336,"right"],[1,4,"الحكم","likely row",1336,"right"]]}
+{"book":"ibn_hibban","pos":2667,"marks":[[0,3,"سفيان","likely row",8880,"not read"]]}
 {"book":"ibn_hibban","pos":2673,"marks":[[0,3,"هشام","same wrong row",6013,"namesake"]]}
 {"book":"ibn_hibban","pos":2679,"marks":[[0,2,"خالد","likely row",8711,"right"],[1,2,"خالد","likely row",8711,"right"]]}
 {"book":"ibn_hibban","pos":2683,"marks":[[0,3,"أيوب","likely row",9823,"right"]]}
@@ -6505,6 +6591,7 @@
 {"book":"ibn_hibban","pos":3054,"marks":[[0,2,"المقرىء","another wrong row",10349,"namesake"]]}
 {"book":"ibn_hibban","pos":3064,"marks":[[0,2,"سفيان","not compared",null,null]]}
 {"book":"ibn_hibban","pos":3071,"marks":[[0,2,"المقرئ","likely row",9731,"right"]]}
+{"book":"ibn_hibban","pos":3080,"marks":[[0,3,"سفيان","likely row",8880,"not read"]]}
 {"book":"ibn_hibban","pos":3097,"marks":[[0,2,"المقرىء","another wrong row",10349,"namesake"]]}
 {"book":"ibn_hibban","pos":3099,"marks":[[0,3,"أيوب","likely row",9823,"right"]]}
 {"book":"ibn_hibban","pos":3103,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
@@ -6605,6 +6692,7 @@
 {"book":"ibn_hibban","pos":4285,"marks":[[0,3,"هشام","likely row",6022,"right"]]}
 {"book":"ibn_hibban","pos":4298,"marks":[[0,4,"أيوب","likely row",9823,"right"]]}
 {"book":"ibn_hibban","pos":4303,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
+{"book":"ibn_hibban","pos":4311,"marks":[[0,2,"يزيد","same wrong row",6423,"namesake"]]}
 {"book":"ibn_hibban","pos":4323,"marks":[[0,3,"أيوب","likely row",9823,"right"]]}
 {"book":"ibn_hibban","pos":4348,"marks":[[0,4,"يحيى","another wrong row",6241,"namesake"]]}
 {"book":"ibn_hibban","pos":4354,"marks":[[0,6,"الأسود","likely row",504,"right"]]}
@@ -6644,10 +6732,12 @@
 {"book":"ibn_hibban","pos":4591,"marks":[[0,0,"القطان","another row, not judged",5181,"not read"]]}
 {"book":"ibn_hibban","pos":4603,"marks":[[0,4,"المقبري","likely row",2072,"right"]]}
 {"book":"ibn_hibban","pos":4610,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
+{"book":"ibn_hibban","pos":4644,"marks":[[0,4,"عطاء","likely row",3836,"not read"]]}
 {"book":"ibn_hibban","pos":4653,"marks":[[0,4,"محمد","likely row",9380,"right"]]}
 {"book":"ibn_hibban","pos":4671,"marks":[[0,0,"السامي","another row, not judged",256,"not read"]]}
 {"book":"ibn_hibban","pos":4682,"marks":[[0,2,"المقرئ","likely row",9731,"right"]]}
 {"book":"ibn_hibban","pos":4689,"marks":[[0,0,"الصوفي","same wrong row",153,"namesake"]]}
+{"book":"ibn_hibban","pos":4710,"marks":[[0,3,"سفيان","likely row",8880,"not read"]]}
 {"book":"ibn_hibban","pos":4713,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
 {"book":"ibn_hibban","pos":4752,"marks":[[0,2,"المقرئ","likely row",9731,"right"]]}
 {"book":"ibn_hibban","pos":4759,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
@@ -6658,6 +6748,7 @@
 {"book":"ibn_hibban","pos":4815,"marks":[[0,3,"سفيان","likely row",8880,"right"],[1,3,"سفيان","likely row",8880,"right"],[2,3,"سفيان","likely row",8880,"right"]]}
 {"book":"ibn_hibban","pos":4816,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
 {"book":"ibn_hibban","pos":4820,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
+{"book":"ibn_hibban","pos":4845,"marks":[[0,3,"سفيان","likely row",8880,"not read"]]}
 {"book":"ibn_hibban","pos":4847,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"ibn_hibban","pos":4848,"marks":[[0,6,"نافع","likely row",5837,"right"]]}
 {"book":"ibn_hibban","pos":4859,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
@@ -6671,6 +6762,7 @@
 {"book":"ibn_hibban","pos":4965,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
 {"book":"ibn_hibban","pos":4966,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"ibn_hibban","pos":4967,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
+{"book":"ibn_hibban","pos":4999,"marks":[[0,3,"سفيان","likely row",8880,"not read"]]}
 {"book":"ibn_hibban","pos":5001,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
 {"book":"ibn_hibban","pos":5013,"marks":[[0,2,"خالد","likely row",8711,"right"]]}
 {"book":"ibn_hibban","pos":5016,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
@@ -6804,6 +6896,7 @@
 {"book":"ibn_hibban","pos":6357,"marks":[[0,1,"محمد","not compared",null,null]]}
 {"book":"ibn_hibban","pos":6359,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
 {"book":"ibn_hibban","pos":6366,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
+{"book":"ibn_hibban","pos":6376,"marks":[[0,4,"سفيان","another row, not judged",2169,"not read"]]}
 {"book":"ibn_hibban","pos":6395,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"ibn_hibban","pos":6412,"marks":[[0,4,"سعيد","likely row",2072,"right"]]}
 {"book":"ibn_hibban","pos":6416,"marks":[[2,0,"السختياني","same wrong row",9651,"namesake"]]}
@@ -6853,6 +6946,7 @@
 {"book":"ibn_hibban","pos":7050,"marks":[[0,5,"الأسود","likely row",504,"right"]]}
 {"book":"ibn_hibban","pos":7072,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
 {"book":"ibn_hibban","pos":7077,"marks":[[0,2,"خالد","likely row",8711,"right"]]}
+{"book":"ibn_hibban","pos":7084,"marks":[[0,4,"عطاء","likely row",3836,"not read"]]}
 {"book":"ibn_hibban","pos":7085,"marks":[[0,1,"علي","not compared",null,null]]}
 {"book":"ibn_hibban","pos":7098,"marks":[[0,4,"الحكم","likely row",1336,"right"]]}
 {"book":"ibn_hibban","pos":7118,"marks":[[0,3,"الأشجعي","likely row",3178,"right"]]}
@@ -6871,6 +6965,7 @@
 {"book":"ibn_hibban","pos":7377,"marks":[[0,5,"إسماعيل","likely row",446,"right"],[1,5,"إسماعيل","likely row",446,"right"],[2,5,"إسماعيل","likely row",446,"right"]]}
 {"book":"ibn_hibban","pos":7378,"marks":[[0,3,"إسماعيل","likely row",446,"right"]]}
 {"book":"ibn_hibban","pos":7384,"marks":[[0,2,"خالد","likely row",8711,"right"]]}
+{"book":"ibn_hibban","pos":7393,"marks":[[0,3,"يزيد","another row, not judged",6412,"not read"],[1,3,"يزيد","another row, not judged",6412,"not read"],[2,3,"يزيد","another row, not judged",6412,"not read"]]}
 {"book":"ibn_hibban","pos":7406,"marks":[[0,4,"إبراهيم","likely row",8601,"right"]]}
 {"book":"ibn_hibban","pos":7469,"marks":[[0,2,"خالد","likely row",8711,"right"]]}
 {"book":"ibn_hibban","pos":7478,"marks":[[0,3,"أيوب","likely row",9823,"right"],[0,4,"محمد","same wrong row",9437,"namesake"]]}
@@ -7005,7 +7100,7 @@
 {"book":"ibn_khuzayma","pos":1283,"marks":[[3,1,"خالد","likely row",8711,"right"]]}
 {"book":"ibn_khuzayma","pos":1310,"marks":[[0,2,"سفيان","same wrong row",8880,"namesake"],[1,2,"سفيان","same wrong row",8880,"namesake"],[2,2,"سفيان","same wrong row",8880,"namesake"],[3,2,"سفيان","same wrong row",8880,"namesake"]]}
 {"book":"ibn_khuzayma","pos":1311,"marks":[[0,2,"هشام","same wrong row",6013,"namesake"]]}
-{"book":"ibn_khuzayma","pos":1312,"marks":[[0,1,"ابن علية","same wrong row",1365,"namesake"]]}
+{"book":"ibn_khuzayma","pos":1312,"marks":[[0,1,"ابن علية","same wrong row",1365,"namesake"],[0,2,"هشام","another row, not judged",6024,"not read"]]}
 {"book":"ibn_khuzayma","pos":1349,"marks":[[0,3,"سعيد","likely row",2072,"right"]]}
 {"book":"ibn_khuzayma","pos":1353,"marks":[[0,2,"أيوب","likely row",9823,"right"],[1,2,"أيوب","likely row",9823,"right"]]}
 {"book":"ibn_khuzayma","pos":1369,"marks":[[1,1,"سفيان","likely row",8883,"right"]]}
@@ -7090,6 +7185,7 @@
 {"book":"ibn_khuzayma","pos":2075,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibn_khuzayma","pos":2077,"marks":[[0,2,"المسعودي","another row, not judged",3718,"not read"]]}
 {"book":"ibn_khuzayma","pos":2080,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"ibn_khuzayma","pos":2087,"marks":[[0,1,"حجاج","likely row",1057,"not read"]]}
 {"book":"ibn_khuzayma","pos":2091,"marks":[[0,2,"المسعودي","another row, not judged",3718,"not read"]]}
 {"book":"ibn_khuzayma","pos":2118,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"ibn_khuzayma","pos":2119,"marks":[[0,5,"نافع","likely row",5837,"right"]]}
@@ -7304,6 +7400,7 @@
 {"book":"ibnmajah","pos":40,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":46,"marks":[[0,4,"ايوب","likely row",9823,"right"]]}
 {"book":"ibnmajah","pos":56,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"ibnmajah","pos":94,"marks":[[0,3,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":99,"marks":[[0,2,"الجريري","likely row",8829,"right"]]}
 {"book":"ibnmajah","pos":116,"marks":[[0,0,"شريك","likely row",8983,"right"]]}
 {"book":"ibnmajah","pos":119,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
@@ -7326,6 +7423,7 @@
 {"book":"ibnmajah","pos":349,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"ibnmajah","pos":406,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":445,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"ibnmajah","pos":454,"marks":[[0,1,"حجاج","likely row",1057,"not read"]]}
 {"book":"ibnmajah","pos":468,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
 {"book":"ibnmajah","pos":504,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":531,"marks":[[0,3,"ابراهيم","likely row",8601,"right"]]}
@@ -7334,6 +7432,7 @@
 {"book":"ibnmajah","pos":552,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":572,"marks":[[0,0,"شريك","likely row",8983,"right"]]}
 {"book":"ibnmajah","pos":576,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"ibnmajah","pos":581,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":584,"marks":[[0,2,"الحكم","likely row",1336,"right"],[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"ibnmajah","pos":588,"marks":[[0,3,"نافع","likely row",5837,"right"],[0,8,"نافع","likely row",5837,"right"]]}
 {"book":"ibnmajah","pos":594,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -7342,6 +7441,7 @@
 {"book":"ibnmajah","pos":626,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":632,"marks":[[0,2,"الحكم","likely row",1336,"right"]]}
 {"book":"ibnmajah","pos":641,"marks":[[0,1,"المحاربي","likely row",3407,"right"]]}
+{"book":"ibnmajah","pos":648,"marks":[[0,1,"حجاج","likely row",1057,"not read"]]}
 {"book":"ibnmajah","pos":654,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":662,"marks":[[0,3,"ابراهيم","likely row",8601,"right"]]}
 {"book":"ibnmajah","pos":666,"marks":[[0,5,"الانصاري","not compared",null,null]]}
@@ -7438,6 +7538,8 @@
 {"book":"ibnmajah","pos":2108,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":2114,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
 {"book":"ibnmajah","pos":2122,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
+{"book":"ibnmajah","pos":2128,"marks":[[0,1,"سفيان","same wrong row",8883,"not read"]]}
+{"book":"ibnmajah","pos":2184,"marks":[[0,1,"حجاج","likely row",1057,"not read"]]}
 {"book":"ibnmajah","pos":2194,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
 {"book":"ibnmajah","pos":2196,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
 {"book":"ibnmajah","pos":2201,"marks":[[0,2,"حماد","likely row",1376,"right"]]}
@@ -7472,6 +7574,7 @@
 {"book":"ibnmajah","pos":2892,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":2898,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":2902,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"ibnmajah","pos":2934,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":2959,"marks":[[0,3,"الحكم","another row, not judged",1321,"not read"]]}
 {"book":"ibnmajah","pos":2971,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":2990,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
@@ -7516,6 +7619,7 @@
 {"book":"ibnmajah","pos":3723,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":3762,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":3787,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
+{"book":"ibnmajah","pos":3825,"marks":[[0,1,"سفيان","likely row",8880,"not read"]]}
 {"book":"ibnmajah","pos":3852,"marks":[[0,3,"يحيي","likely row",9645,"right"]]}
 {"book":"ibnmajah","pos":3853,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"ibnmajah","pos":3889,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"عكرمه","likely row",9152,"right"]]}
@@ -7531,18 +7635,23 @@
 {"book":"ibnmajah","pos":4274,"marks":[[0,2,"هشام","likely row",6022,"right"]]}
 {"book":"muslim","pos":1,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
 {"book":"muslim","pos":32,"marks":[[1,1,"سفيان","same wrong row",8883,"namesake"]]}
+{"book":"muslim","pos":39,"marks":[[0,6,"هشام","not compared",null,null]]}
 {"book":"muslim","pos":40,"marks":[[0,0,"ابن عليه","not compared",null,null]]}
+{"book":"muslim","pos":47,"marks":[[0,4,"سفيان","not compared",null,null]]}
 {"book":"muslim","pos":58,"marks":[[0,5,"الحكم","not compared",null,null]]}
 {"book":"muslim","pos":61,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"muslim","pos":75,"marks":[[0,1,"اسماعيل","same wrong row",474,"namesake"]]}
 {"book":"muslim","pos":77,"marks":[[0,1,"محمد","not compared",null,null]]}
 {"book":"muslim","pos":85,"marks":[[0,9,"عائشه","likely row",8417,"right"]]}
+{"book":"muslim","pos":88,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":92,"marks":[[0,0,"الاوزاعي","likely row",9760,"right"]]}
+{"book":"muslim","pos":95,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":117,"marks":[[1,0,"الاعمش","not compared",null,null]]}
 {"book":"muslim","pos":119,"marks":[[1,2,"المقبري","not compared",null,null]]}
 {"book":"muslim","pos":125,"marks":[[0,1,"الشيباني","likely row",2250,"right"]]}
 {"book":"muslim","pos":136,"marks":[[0,3,"ابراهيم","likely row",8601,"right"]]}
 {"book":"muslim","pos":145,"marks":[[0,1,"نافع","likely row",5837,"right"]]}
+{"book":"muslim","pos":180,"marks":[[0,0,"سفيان","not compared",null,null]]}
 {"book":"muslim","pos":202,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
 {"book":"muslim","pos":225,"marks":[[0,0,"الاوزاعي","not compared",null,null]]}
 {"book":"muslim","pos":244,"marks":[[0,1,"الشيباني","likely row",2250,"right"]]}
@@ -7553,8 +7662,9 @@
 {"book":"muslim","pos":324,"marks":[[0,0,"هشام","likely row",6013,"right"],[0,1,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"muslim","pos":334,"marks":[[0,0,"ابو عوانه","not compared",null,null]]}
 {"book":"muslim","pos":350,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"muslim","pos":352,"marks":[[0,0,"سفيان","not compared",null,null]]}
 {"book":"muslim","pos":356,"marks":[[0,1,"نافع","likely row",5837,"right"]]}
-{"book":"muslim","pos":360,"marks":[[0,7,"ابراهيم","likely row",8601,"right"]]}
+{"book":"muslim","pos":360,"marks":[[0,5,"سفيان","likely row",8880,"right"],[0,7,"ابراهيم","likely row",8601,"right"]]}
 {"book":"muslim","pos":365,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"muslim","pos":368,"marks":[[0,1,"اشعث","likely row",529,"right"]]}
 {"book":"muslim","pos":374,"marks":[[0,3,"ابراهيم","likely row",8601,"right"]]}
@@ -7588,12 +7698,13 @@
 {"book":"muslim","pos":700,"marks":[[0,0,"الاوزاعي","not compared",null,null]]}
 {"book":"muslim","pos":732,"marks":[[0,2,"الاسود","likely row",504,"right"]]}
 {"book":"muslim","pos":733,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
+{"book":"muslim","pos":742,"marks":[[0,0,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"muslim","pos":755,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"muslim","pos":763,"marks":[[0,2,"ابراهيم","likely row",8601,"right"]]}
 {"book":"muslim","pos":778,"marks":[[0,0,"هشام","same wrong row",9596,"namesake"],[0,1,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"muslim","pos":781,"marks":[[0,1,"يحيي","likely row",9645,"right"]]}
 {"book":"muslim","pos":785,"marks":[[0,0,"ابن عليه","same wrong row",1365,"namesake"]]}
-{"book":"muslim","pos":804,"marks":[[0,1,"عطاء","likely row",9811,"not read"]]}
+{"book":"muslim","pos":804,"marks":[[0,1,"عطاء","likely row",9811,"right"]]}
 {"book":"muslim","pos":817,"marks":[[0,1,"الحكم","likely row",1336,"right"]]}
 {"book":"muslim","pos":824,"marks":[[0,0,"ايوب","likely row",9823,"right"],[0,1,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"muslim","pos":842,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
@@ -7634,6 +7745,7 @@
 {"book":"muslim","pos":1279,"marks":[[0,0,"ايوب","likely row",9823,"right"],[0,1,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"muslim","pos":1299,"marks":[[0,1,"يحيي","likely row",6241,"right"]]}
 {"book":"muslim","pos":1302,"marks":[[0,0,"هشام","likely row",9596,"right"]]}
+{"book":"muslim","pos":1308,"marks":[[0,1,"سفيان","likely row",8880,"not read"]]}
 {"book":"muslim","pos":1309,"marks":[[0,0,"يحيي","not compared",null,null]]}
 {"book":"muslim","pos":1310,"marks":[[0,1,"يحيي","likely row",9645,"right"]]}
 {"book":"muslim","pos":1312,"marks":[[0,1,"اسماعيل","likely row",446,"right"]]}
@@ -7664,14 +7776,16 @@
 {"book":"muslim","pos":1566,"marks":[[0,1,"هشام","likely row",6022,"right"]]}
 {"book":"muslim","pos":1572,"marks":[[0,1,"الشيباني","likely row",2250,"right"]]}
 {"book":"muslim","pos":1573,"marks":[[0,1,"الشيباني","likely row",2250,"right"]]}
+{"book":"muslim","pos":1588,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":1616,"marks":[[0,5,"سفيان","not compared",null,null]]}
 {"book":"muslim","pos":1661,"marks":[[0,4,"ايوب","not compared",null,null]]}
 {"book":"muslim","pos":1664,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
 {"book":"muslim","pos":1679,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
 {"book":"muslim","pos":1687,"marks":[[0,1,"الشيباني","likely row",2250,"right"]]}
+{"book":"muslim","pos":1690,"marks":[[0,1,"يزيد","likely row",6379,"not read"]]}
 {"book":"muslim","pos":1692,"marks":[[0,0,"هشام","same wrong row",9596,"namesake"],[0,1,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"muslim","pos":1697,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
-{"book":"muslim","pos":1704,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
+{"book":"muslim","pos":1704,"marks":[[0,0,"سفيان","likely row",8880,"right"],[0,3,"الاسود","likely row",504,"right"]]}
 {"book":"muslim","pos":1705,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"muslim","pos":1732,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
 {"book":"muslim","pos":1733,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
@@ -7685,6 +7799,7 @@
 {"book":"muslim","pos":1799,"marks":[[0,4,"الاسود","likely row",504,"right"],[0,5,"عائشه ﵂ قالت: خرجنا مع","not compared",null,null]]}
 {"book":"muslim","pos":1800,"marks":[[0,3,"الاسود","likely row",504,"right"],[0,4,"عائشه ﵂ قالت: خرجنا مع","not compared",null,null]]}
 {"book":"muslim","pos":1801,"marks":[[0,1,"الحكم","likely row",1336,"right"]]}
+{"book":"muslim","pos":1815,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":1819,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":1821,"marks":[[0,1,"الحكم","another row, not judged",1321,"not read"]]}
 {"book":"muslim","pos":1837,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
@@ -7694,11 +7809,13 @@
 {"book":"muslim","pos":1887,"marks":[[0,0,"يحيي","not compared",null,null]]}
 {"book":"muslim","pos":1889,"marks":[[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"muslim","pos":1893,"marks":[[0,2,"ابراهيم","likely row",8601,"right"]]}
+{"book":"muslim","pos":1908,"marks":[[0,2,"سفيان","not compared",null,null]]}
 {"book":"muslim","pos":1915,"marks":[[1,1,"الحكم","likely row",1336,"right"]]}
 {"book":"muslim","pos":1925,"marks":[[0,2,"ابراهيم","likely row",8601,"right"]]}
 {"book":"muslim","pos":1926,"marks":[[0,1,"الحكم","likely row",1336,"right"],[0,2,"ابراهيم","likely row",8601,"right"]]}
 {"book":"muslim","pos":1935,"marks":[[0,1,"نافع","likely row",5837,"right"]]}
 {"book":"muslim","pos":1937,"marks":[[0,0,"هشام","likely row",6013,"right"],[0,1,"محمد","same wrong row",9437,"namesake"]]}
+{"book":"muslim","pos":1947,"marks":[[0,0,"سفيان","not compared",null,null]]}
 {"book":"muslim","pos":1969,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
 {"book":"muslim","pos":1970,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"muslim","pos":1971,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
@@ -7706,21 +7823,27 @@
 {"book":"muslim","pos":1973,"marks":[[1,0,"الشعبي","likely row",2667,"right"]]}
 {"book":"muslim","pos":2001,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":2027,"marks":[[0,0,"الاوزاعي","not compared",null,null]]}
+{"book":"muslim","pos":2037,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":2044,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":2053,"marks":[[0,1,"الشيباني","likely row",2250,"right"]]}
 {"book":"muslim","pos":2075,"marks":[[0,0,"الزبيدي","likely row",10837,"right"]]}
+{"book":"muslim","pos":2078,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":2082,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":2086,"marks":[[0,2,"ابراهيم","likely row",8601,"right"]]}
 {"book":"muslim","pos":2095,"marks":[[0,1,"اسماعيل","likely row",446,"right"],[1,1,"اسماعيل","likely row",446,"right"]]}
 {"book":"muslim","pos":2104,"marks":[[0,0,"ابن عليه","another wrong row",6783,"namesake"]]}
+{"book":"muslim","pos":2113,"marks":[[0,1,"هشام","not compared",null,null]]}
 {"book":"muslim","pos":2125,"marks":[[0,0,"يحيي","not compared",null,null]]}
 {"book":"muslim","pos":2131,"marks":[[0,0,"يحيي","same wrong row",6241,"namesake"],[0,2,"نافع","likely row",5837,"right"]]}
+{"book":"muslim","pos":2135,"marks":[[0,0,"هشام","not compared",null,null]]}
 {"book":"muslim","pos":2142,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
+{"book":"muslim","pos":2143,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":2156,"marks":[[0,0,"ايوب","likely row",9823,"right"],[0,1,"محمد","likely row",9380,"right"]]}
 {"book":"muslim","pos":2160,"marks":[[0,3,"هشام","not compared",null,null],[0,4,"محمد","not compared",null,null]]}
 {"book":"muslim","pos":2171,"marks":[[0,0,"الشيباني","not compared",null,null]]}
 {"book":"muslim","pos":2198,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"muslim","pos":2211,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"muslim","pos":2215,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":2230,"marks":[[0,1,"الزبيدي","not compared",null,null]]}
 {"book":"muslim","pos":2231,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":2235,"marks":[[0,1,"ابن عليه","same wrong row",1365,"namesake"]]}
@@ -7740,7 +7863,9 @@
 {"book":"muslim","pos":2441,"marks":[[0,2,"يحيي","likely row",9645,"right"]]}
 {"book":"muslim","pos":2455,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
 {"book":"muslim","pos":2456,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
+{"book":"muslim","pos":2475,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":2490,"marks":[[0,0,"الاوزاعي","likely row",9760,"right"]]}
+{"book":"muslim","pos":2509,"marks":[[0,0,"هشام","not compared",null,null]]}
 {"book":"muslim","pos":2511,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":2520,"marks":[[0,0,"الثقفي","likely row",3577,"right"]]}
 {"book":"muslim","pos":2521,"marks":[[0,3,"هشام","not compared",null,null],[0,4,"محمد","not compared",null,null]]}
@@ -7750,6 +7875,7 @@
 {"book":"muslim","pos":2571,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
 {"book":"muslim","pos":2577,"marks":[[0,3,"ابراهيم","likely row",8601,"right"]]}
 {"book":"muslim","pos":2593,"marks":[[0,0,"ابن عليه","not compared",null,null]]}
+{"book":"muslim","pos":2597,"marks":[[0,0,"يزيد","likely row",6358,"right"]]}
 {"book":"muslim","pos":2605,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":2608,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"muslim","pos":2615,"marks":[[0,5,"سفيان","likely row",8880,"right"]]}
@@ -7790,10 +7916,11 @@
 {"book":"muslim","pos":3093,"marks":[[0,4,"هشام","likely row",6022,"right"]]}
 {"book":"muslim","pos":3096,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
 {"book":"muslim","pos":3106,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"muslim","pos":3108,"marks":[[0,0,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"muslim","pos":3118,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":3131,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
 {"book":"muslim","pos":3139,"marks":[[0,1,"سفيان","same wrong row",8883,"namesake"]]}
-{"book":"muslim","pos":3143,"marks":[[0,1,"سفيان","not compared",null,null]]}
+{"book":"muslim","pos":3143,"marks":[[0,1,"سفيان","not compared",null,null],[0,3,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"muslim","pos":3151,"marks":[[0,1,"نافع","likely row",5837,"right"]]}
 {"book":"muslim","pos":3170,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"muslim","pos":3174,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -7811,6 +7938,7 @@
 {"book":"muslim","pos":3318,"marks":[[0,1,"الشيباني","likely row",2250,"right"]]}
 {"book":"muslim","pos":3319,"marks":[[0,3,"الاسود","likely row",504,"right"]]}
 {"book":"muslim","pos":3342,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
+{"book":"muslim","pos":3350,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":3377,"marks":[[0,0,"الاعمش","likely row",2282,"right"],[0,2,"الاسود","likely row",504,"right"]]}
 {"book":"muslim","pos":3378,"marks":[[0,0,"الاعمش","likely row",2282,"right"],[0,2,"الاسود","likely row",504,"right"]]}
 {"book":"muslim","pos":3393,"marks":[[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
@@ -7818,8 +7946,11 @@
 {"book":"muslim","pos":3420,"marks":[[0,0,"الاعمش","likely row",2282,"right"]]}
 {"book":"muslim","pos":3432,"marks":[[0,1,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"muslim","pos":3485,"marks":[[0,1,"هشام","likely row",9596,"right"]]}
+{"book":"muslim","pos":3536,"marks":[[0,1,"هشام","not compared",null,null]]}
 {"book":"muslim","pos":3562,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
+{"book":"muslim","pos":3565,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":3570,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
+{"book":"muslim","pos":3595,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":3612,"marks":[[0,1,"الحكم","likely row",1336,"right"]]}
 {"book":"muslim","pos":3619,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":3629,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
@@ -7832,6 +7963,7 @@
 {"book":"muslim","pos":3705,"marks":[[0,0,"خالد","likely row",8711,"right"]]}
 {"book":"muslim","pos":3731,"marks":[[0,0,"اسماعيل","same wrong row",474,"not read"]]}
 {"book":"muslim","pos":3738,"marks":[[0,1,"ايوب","likely row",9823,"right"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
+{"book":"muslim","pos":3742,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":3745,"marks":[[0,1,"ايوب","likely row",9823,"right"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"muslim","pos":3748,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":3749,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
@@ -7855,6 +7987,8 @@
 {"book":"muslim","pos":4060,"marks":[[0,1,"ابراهيم","likely row",8601,"right"]]}
 {"book":"muslim","pos":4084,"marks":[[0,1,"نافع","likely row",5837,"right"]]}
 {"book":"muslim","pos":4105,"marks":[[0,2,"ابراهيم","likely row",8601,"right"]]}
+{"book":"muslim","pos":4118,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
+{"book":"muslim","pos":4119,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":4120,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":4121,"marks":[[0,0,"ايوب","likely row",9823,"right"]]}
 {"book":"muslim","pos":4130,"marks":[[0,1,"ايوب","likely row",9823,"right"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
@@ -7883,22 +8017,25 @@
 {"book":"muslim","pos":4359,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":4362,"marks":[[0,1,"هشام","same wrong row",9596,"namesake"],[0,2,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"muslim","pos":4368,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"muslim","pos":4374,"marks":[[0,0,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":4399,"marks":[[0,0,"ابو عوانه","likely row",9608,"right"]]}
 {"book":"muslim","pos":4401,"marks":[[0,2,"ابراهيم","likely row",8601,"right"]]}
-{"book":"muslim","pos":4402,"marks":[[0,2,"ابراهيم","likely row",8601,"right"]]}
+{"book":"muslim","pos":4402,"marks":[[0,0,"سفيان","likely row",8880,"right"],[0,2,"ابراهيم","likely row",8601,"right"]]}
 {"book":"muslim","pos":4415,"marks":[[0,2,"الحكم","likely row",1336,"right"],[0,4,"الاسود","likely row",504,"right"],[1,1,"ابراهيم","likely row",8601,"right"]]}
 {"book":"muslim","pos":4418,"marks":[[0,2,"ابراهيم","another wrong row",8598,"namesake"]]}
-{"book":"muslim","pos":4427,"marks":[[3,0,"ابو عوانه","likely row",9608,"right"],[4,0,"ابو عوانه","likely row",9608,"right"]]}
+{"book":"muslim","pos":4427,"marks":[[3,0,"ابو عوانه","likely row",9608,"right"],[4,0,"ابو عوانه","likely row",9608,"right"],[6,0,"سفيان","not compared",null,null]]}
 {"book":"muslim","pos":4436,"marks":[[0,2,"نافع","likely row",5837,"right"]]}
 {"book":"muslim","pos":4438,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
+{"book":"muslim","pos":4444,"marks":[[0,0,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"muslim","pos":4447,"marks":[[0,3,"الاعرج","not compared",null,null]]}
 {"book":"muslim","pos":4464,"marks":[[0,4,"سفيان","likely row",8880,"right"]]}
 {"book":"muslim","pos":4470,"marks":[[0,1,"يحيي","not compared",null,null]]}
 {"book":"muslim","pos":4479,"marks":[[0,0,"ايوب","likely row",9823,"right"],[0,3,"ايوب","likely row",9823,"right"],[1,0,"ايوب","likely row",9823,"right"],[1,3,"ايوب","likely row",9823,"right"],[2,3,"ايوب","likely row",9823,"right"]]}
 {"book":"muslim","pos":4486,"marks":[[0,0,"ابو عوانه","not compared",null,null]]}
 {"book":"muslim","pos":4491,"marks":[[0,0,"الاوزاعي","not compared",null,null]]}
+{"book":"muslim","pos":4493,"marks":[[0,5,"هشام","not compared",null,null]]}
 {"book":"muslim","pos":4502,"marks":[[0,0,"ايوب","likely row",9823,"right"]]}
-{"book":"muslim","pos":4505,"marks":[[1,3,"سفيان","not compared",null,null]]}
+{"book":"muslim","pos":4505,"marks":[[1,0,"سفيان","not compared",null,null],[1,3,"سفيان","not compared",null,null]]}
 {"book":"muslim","pos":4507,"marks":[[0,2,"ايوب","not compared",null,null]]}
 {"book":"muslim","pos":4543,"marks":[[0,1,"ايوب","likely row",9823,"right"]]}
 {"book":"muslim","pos":4549,"marks":[[0,1,"عاصم","likely row",9064,"not read"]]}
@@ -7914,7 +8051,7 @@
 {"book":"muslim","pos":4572,"marks":[[2,2,"محمد","not compared",null,null]]}
 {"book":"muslim","pos":4573,"marks":[[1,0,"الاعمش","likely row",2282,"right"]]}
 {"book":"muslim","pos":4576,"marks":[[1,9,"الرقاشي وابو بكر بن نافع وعبد بن حميد قالوا:","not compared",null,null],[2,9,"الرقاشي","not compared",null,null],[6,2,"نافع","likely row",5837,"right"]]}
-{"book":"muslim","pos":4579,"marks":[[2,5,"اسماعيل","not compared",null,null],[3,5,"اسماعيل","not compared",null,null],[4,5,"اسماعيل","not compared",null,null],[6,2,"هشام","not compared",null,null]]}
+{"book":"muslim","pos":4579,"marks":[[2,0,"سفيان","not compared",null,null],[2,5,"اسماعيل","not compared",null,null],[3,0,"سفيان","not compared",null,null],[3,5,"اسماعيل","not compared",null,null],[4,0,"سفيان","not compared",null,null],[4,5,"اسماعيل","not compared",null,null],[6,2,"هشام","not compared",null,null]]}
 {"book":"muslim","pos":4581,"marks":[[0,0,"الاعمش","likely row",2282,"right"],[3,0,"الزهري","not compared",null,null],[4,1,"سفيان","not compared",null,null]]}
 {"book":"muslim","pos":4586,"marks":[[8,5,"ايوب","not compared",null,null]]}
 {"book":"muslim","pos":4587,"marks":[[4,5,"الرقاشي","not compared",null,null]]}
@@ -8057,6 +8194,7 @@
 {"book":"nasai","pos":937,"marks":[[0,1,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"nasai","pos":943,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":948,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"nasai","pos":963,"marks":[[0,4,"سفيان","not compared",null,null]]}
 {"book":"nasai","pos":964,"marks":[[0,2,"التيمي","another row, not judged",8227,"not read"],[1,2,"التيمي","another row, not judged",8227,"not read"],[2,2,"التيمي","another row, not judged",8227,"not read"]]}
 {"book":"nasai","pos":980,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":1020,"marks":[[0,1,"اسماعيل","likely row",423,"right"]]}
@@ -8082,10 +8220,11 @@
 {"book":"nasai","pos":1205,"marks":[[0,3,"محمد","likely row",9380,"right"]]}
 {"book":"nasai","pos":1206,"marks":[[0,6,"علي قال: كان لي من","not compared",null,null]]}
 {"book":"nasai","pos":1208,"marks":[[0,4,"ابيه قال: قال علي: كانت لي منزله من","not compared",null,null]]}
+{"book":"nasai","pos":1215,"marks":[[0,1,"سفيان","likely row",8880,"not read"]]}
 {"book":"nasai","pos":1231,"marks":[[0,2,"اشعث","likely row",534,"right"]]}
 {"book":"nasai","pos":1249,"marks":[[0,1,"يحيي","likely row",9637,"right"],[0,3,"الحكم","likely row",1336,"right"]]}
 {"book":"nasai","pos":1270,"marks":[[0,1,"يحيي","same wrong row",6241,"namesake"]]}
-{"book":"nasai","pos":1275,"marks":[[0,5,"هشام","likely row",6022,"right"]]}
+{"book":"nasai","pos":1275,"marks":[[0,2,"هشام","likely row",6022,"right"],[0,5,"هشام","likely row",6022,"right"]]}
 {"book":"nasai","pos":1277,"marks":[[0,4,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":1281,"marks":[[0,3,"محمد","likely row",9380,"right"]]}
 {"book":"nasai","pos":1293,"marks":[[0,1,"يحيي","another row, not judged",6234,"open"]]}
@@ -8161,6 +8300,7 @@
 {"book":"nasai","pos":1855,"marks":[[0,3,"ابراهيم","likely row",8601,"right"]]}
 {"book":"nasai","pos":1864,"marks":[[0,2,"محمد","likely row",9380,"right"]]}
 {"book":"nasai","pos":1866,"marks":[[0,3,"ايوب","likely row",9823,"right"]]}
+{"book":"nasai","pos":1873,"marks":[[0,2,"هشام","likely row",6013,"right"]]}
 {"book":"nasai","pos":1875,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"محمد","same wrong row",9437,"namesake"]]}
 {"book":"nasai","pos":1877,"marks":[[0,3,"محمد","likely row",9380,"right"]]}
 {"book":"nasai","pos":1878,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"محمد","same wrong row",9437,"namesake"]]}
@@ -8188,7 +8328,7 @@
 {"book":"nasai","pos":2005,"marks":[[0,3,"ايوب","likely row",9823,"right"]]}
 {"book":"nasai","pos":2016,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"nasai","pos":2018,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
-{"book":"nasai","pos":2026,"marks":[[0,1,"اسماعيل","another row, right",440,"right"],[1,1,"اسماعيل","another row, right",440,"right"],[2,1,"اسماعيل","another row, right",440,"right"]]}
+{"book":"nasai","pos":2026,"marks":[[0,1,"اسماعيل","another row, right",440,"right"],[0,3,"عطاء","likely row",3836,"not read"],[1,1,"اسماعيل","another row, right",440,"right"],[2,1,"اسماعيل","another row, right",440,"right"],[2,3,"عطاء","not compared",null,null]]}
 {"book":"nasai","pos":2031,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":2032,"marks":[[0,3,"خالد","another row, not judged",1530,"not read"]]}
 {"book":"nasai","pos":2041,"marks":[[0,2,"التيمي","another wrong row",9459,"namesake"]]}
@@ -8225,6 +8365,7 @@
 {"book":"nasai","pos":2231,"marks":[[0,1,"انس","likely row",573,"not read"]]}
 {"book":"nasai","pos":2233,"marks":[[0,3,"المقبري","likely row",2072,"right"]]}
 {"book":"nasai","pos":2239,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"nasai","pos":2240,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":2248,"marks":[[0,3,"يحيي","likely row",9645,"right"]]}
 {"book":"nasai","pos":2251,"marks":[[0,4,"يحيي","another wrong row",6241,"namesake"]]}
 {"book":"nasai","pos":2253,"marks":[[0,2,"علي","likely row",3983,"not read"],[0,3,"يحيي","likely row",9645,"right"]]}
@@ -8238,14 +8379,16 @@
 {"book":"nasai","pos":2263,"marks":[[0,3,"ايوب","likely row",9823,"right"]]}
 {"book":"nasai","pos":2274,"marks":[[0,1,"سويد","likely row",2360,"not read"],[0,4,"الحكم","likely row",1336,"right"]]}
 {"book":"nasai","pos":2276,"marks":[[0,4,"الحكم","likely row",1336,"right"]]}
+{"book":"nasai","pos":2279,"marks":[[0,1,"سفيان","likely row",2155,"not read"]]}
 {"book":"nasai","pos":2281,"marks":[[0,2,"هشام","likely row",6022,"right"]]}
 {"book":"nasai","pos":2292,"marks":[[0,1,"هشام","likely row",9596,"right"]]}
 {"book":"nasai","pos":2298,"marks":[[0,1,"القواريري","same wrong row",5350,"namesake"]]}
-{"book":"nasai","pos":2308,"marks":[[0,1,"يحيي","same wrong row",9649,"namesake"]]}
+{"book":"nasai","pos":2308,"marks":[[0,1,"يحيي","same wrong row",9649,"namesake"],[0,2,"يزيد","same wrong row",6423,"namesake"]]}
 {"book":"nasai","pos":2311,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":2312,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":2337,"marks":[[0,1,"محمد","likely row",4807,"right"]]}
 {"book":"nasai","pos":2338,"marks":[[0,6,"عائشه قالت: لم يكن","not compared",null,null]]}
+{"book":"nasai","pos":2346,"marks":[[0,2,"سفيان","same wrong row",8883,"not read"]]}
 {"book":"nasai","pos":2347,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":2361,"marks":[[0,2,"يحيي","likely row",9632,"not read"]]}
 {"book":"nasai","pos":2363,"marks":[[0,1,"اسماعيل","likely row",423,"right"]]}
@@ -8354,6 +8497,7 @@
 {"book":"nasai","pos":3050,"marks":[[0,3,"ابراهيم","another wrong row",8598,"namesake"]]}
 {"book":"nasai","pos":3063,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":3086,"marks":[[0,2,"المسعودي","likely row",9758,"right"]]}
+{"book":"nasai","pos":3104,"marks":[[0,1,"حجاج","likely row",1057,"not read"]]}
 {"book":"nasai","pos":3119,"marks":[[0,2,"هشام","likely row",6022,"right"]]}
 {"book":"nasai","pos":3132,"marks":[[0,6,"ابيه قال: جاء رجل الي","not compared",null,null]]}
 {"book":"nasai","pos":3152,"marks":[[0,1,"يعقوب","likely row",6453,"right"]]}
@@ -8443,9 +8587,10 @@
 {"book":"nasai","pos":3724,"marks":[[0,1,"محمد","another wrong row",9362,"namesake"]]}
 {"book":"nasai","pos":3735,"marks":[[0,1,"ابن عليه","same wrong row",1365,"namesake"]]}
 {"book":"nasai","pos":3738,"marks":[[0,2,"الزبيدي","likely row",10837,"right"],[1,2,"الزبيدي","likely row",10837,"right"],[2,2,"الزبيدي","likely row",10837,"right"]]}
-{"book":"nasai","pos":3744,"marks":[[0,1,"يزيد","likely row",6423,"not read"],[0,2,"هشام","likely row",6013,"right"]]}
+{"book":"nasai","pos":3744,"marks":[[0,1,"يزيد","likely row",6423,"right"],[0,2,"هشام","likely row",6013,"right"]]}
 {"book":"nasai","pos":3763,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
 {"book":"nasai","pos":3772,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"nasai","pos":3773,"marks":[[0,2,"سفيان","likely row",8880,"not read"]]}
 {"book":"nasai","pos":3777,"marks":[[0,1,"يحيي","likely row",9637,"right"]]}
 {"book":"nasai","pos":3783,"marks":[[0,3,"يحيي","likely row",9645,"right"]]}
 {"book":"nasai","pos":3789,"marks":[[0,1,"عبده","likely row",9779,"right"]]}
@@ -8466,6 +8611,7 @@
 {"book":"nasai","pos":3910,"marks":[[0,3,"ايوب","likely row",9823,"right"]]}
 {"book":"nasai","pos":3930,"marks":[[0,3,"عائشه تقول: الا ا","not compared",null,null]]}
 {"book":"nasai","pos":3932,"marks":[[0,2,"عاصم","another row, not judged",9064,"not read"]]}
+{"book":"nasai","pos":3940,"marks":[[0,2,"سفيان","same wrong row",8883,"not read"]]}
 {"book":"nasai","pos":3953,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":3956,"marks":[[0,3,"يعلي","likely row",6475,"not read"]]}
 {"book":"nasai","pos":3957,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
@@ -8485,6 +8631,7 @@
 {"book":"nasai","pos":4055,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":4059,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":4067,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"nasai","pos":4076,"marks":[[0,2,"سفيان","likely row",8880,"not read"]]}
 {"book":"nasai","pos":4082,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":4083,"marks":[[0,3,"الحسن","likely row",8664,"right"]]}
 {"book":"nasai","pos":4085,"marks":[[0,3,"هشام","likely row",6013,"right"]]}
@@ -8561,7 +8708,7 @@
 {"book":"nasai","pos":4615,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"nasai","pos":4616,"marks":[[0,2,"عطاء","not compared",null,null]]}
 {"book":"nasai","pos":4627,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
-{"book":"nasai","pos":4636,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"nasai","pos":4636,"marks":[[0,2,"سفيان","likely row",8880,"right"],[0,3,"هشام","likely row",6021,"not read"]]}
 {"book":"nasai","pos":4645,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":4646,"marks":[[0,1,"اسماعيل","another row, right",423,"right"]]}
 {"book":"nasai","pos":4657,"marks":[[0,1,"يحيي","likely row",9632,"not read"],[0,2,"الزبيدي","likely row",10837,"right"]]}
@@ -8588,8 +8735,10 @@
 {"book":"nasai","pos":4821,"marks":[[0,2,"محمد","another wrong row",9362,"namesake"]]}
 {"book":"nasai","pos":4859,"marks":[[0,0,"سويد","same wrong row",2352,"namesake"]]}
 {"book":"nasai","pos":4866,"marks":[[0,2,"سفيان","likely row",8880,"right"],[1,2,"سفيان","likely row",8880,"right"],[2,2,"سفيان","likely row",8880,"right"]]}
+{"book":"nasai","pos":4867,"marks":[[0,2,"هشام","likely row",6022,"right"]]}
 {"book":"nasai","pos":4868,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":4894,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"nasai","pos":4895,"marks":[[0,2,"سفيان","likely row",8880,"not read"]]}
 {"book":"nasai","pos":4896,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":4897,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":4903,"marks":[[0,4,"عطاء","likely row",9811,"not read"]]}
@@ -8662,6 +8811,7 @@
 {"book":"nasai","pos":5318,"marks":[[0,3,"محمد","likely row",9380,"right"]]}
 {"book":"nasai","pos":5325,"marks":[[0,2,"هشام","likely row",6022,"right"],[1,2,"هشام","likely row",6022,"right"],[2,2,"هشام","likely row",6022,"right"]]}
 {"book":"nasai","pos":5328,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"nasai","pos":5331,"marks":[[0,3,"سفيان","likely row",8880,"not read"]]}
 {"book":"nasai","pos":5334,"marks":[[0,1,"اسماعيل","likely row",423,"right"]]}
 {"book":"nasai","pos":5335,"marks":[[0,3,"المقبري","likely row",2072,"right"]]}
 {"book":"nasai","pos":5343,"marks":[[0,1,"يزيد","same wrong row",6358,"namesake"],[0,2,"هشام","same wrong row",9596,"namesake"],[0,3,"محمد","another row, not judged",9439,"not read"]]}
@@ -8683,7 +8833,7 @@
 {"book":"nasai","pos":5451,"marks":[[0,1,"اسماعيل","another row, right",440,"right"]]}
 {"book":"nasai","pos":5486,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"nasai","pos":5499,"marks":[[0,3,"يحيي","likely row",9645,"right"],[1,2,"علي -","not compared",null,null],[1,3,"يحيي","likely row",9645,"right"],[2,3,"يحيي","likely row",9645,"right"]]}
-{"book":"nasai","pos":5505,"marks":[[0,1,"يزيد","likely row",6423,"not read"]]}
+{"book":"nasai","pos":5505,"marks":[[0,1,"يزيد","likely row",6423,"right"]]}
 {"book":"nasai","pos":5508,"marks":[[0,2,"هشام","same wrong row",6013,"namesake"]]}
 {"book":"nasai","pos":5513,"marks":[[0,2,"هشام","same wrong row",9596,"namesake"],[0,3,"يحيي","same wrong row",6241,"namesake"]]}
 {"book":"nasai","pos":5520,"marks":[[0,1,"ابن عليه","same wrong row",1365,"namesake"]]}
@@ -8722,6 +8872,7 @@
 {"book":"nasai","pos":5659,"marks":[[0,0,"سويد","same wrong row",2352,"namesake"]]}
 {"book":"nasai","pos":5660,"marks":[[0,3,"ابراهيم","likely row",8601,"right"]]}
 {"book":"nasai","pos":5661,"marks":[[0,0,"سويد","same wrong row",2352,"namesake"]]}
+{"book":"nasai","pos":5662,"marks":[[0,2,"هشام","likely row",6013,"right"]]}
 {"book":"nasai","pos":5663,"marks":[[0,0,"سويد","same wrong row",2352,"namesake"]]}
 {"book":"nasai","pos":5666,"marks":[[0,0,"سويد","same wrong row",2352,"namesake"]]}
 {"book":"nasai","pos":5667,"marks":[[0,0,"سويد","same wrong row",2352,"namesake"]]}
@@ -8750,6 +8901,7 @@
 {"book":"tirmidhi","pos":26,"marks":[[0,2,"خالد","likely row",8711,"right"]]}
 {"book":"tirmidhi","pos":36,"marks":[[0,4,"ابيه قال: قال النب","not compared",null,null]]}
 {"book":"tirmidhi","pos":40,"marks":[[0,4,"سفيان","likely row",8880,"right"]]}
+{"book":"tirmidhi","pos":58,"marks":[[0,6,"سفيان","not compared",null,null]]}
 {"book":"tirmidhi","pos":60,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":61,"marks":[[0,3,"عاصم","likely row",9064,"not read"]]}
 {"book":"tirmidhi","pos":66,"marks":[[0,4,"مجاهد","not compared",null,null]]}
@@ -8786,6 +8938,7 @@
 {"book":"tirmidhi","pos":431,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"tirmidhi","pos":432,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":440,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
+{"book":"tirmidhi","pos":450,"marks":[[0,2,"هشام","likely row",6013,"right"]]}
 {"book":"tirmidhi","pos":459,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
 {"book":"tirmidhi","pos":461,"marks":[[0,3,"الحسن","likely row",8664,"right"]]}
 {"book":"tirmidhi","pos":516,"marks":[[0,3,"نافع","likely row",5837,"right"]]}
@@ -8807,6 +8960,7 @@
 {"book":"tirmidhi","pos":682,"marks":[[0,5,"المقبري","likely row",2072,"right"]]}
 {"book":"tirmidhi","pos":684,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":703,"marks":[[0,3,"محمد","same wrong row",9437,"namesake"],[0,4,"نافع","likely row",5837,"right"]]}
+{"book":"tirmidhi","pos":708,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":714,"marks":[[0,3,"ابراهيم","likely row",8601,"right"]]}
 {"book":"tirmidhi","pos":722,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":736,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"عكرمه","likely row",9152,"right"]]}
@@ -8816,6 +8970,7 @@
 {"book":"tirmidhi","pos":782,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":783,"marks":[[0,4,"الاسود","likely row",504,"right"]]}
 {"book":"tirmidhi","pos":784,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"tirmidhi","pos":801,"marks":[[0,1,"سفيان","likely row",8880,"not read"]]}
 {"book":"tirmidhi","pos":822,"marks":[[0,2,"سفيان","same wrong row",8883,"namesake"]]}
 {"book":"tirmidhi","pos":831,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"tirmidhi","pos":834,"marks":[[0,2,"ايوب","likely row",9823,"right"],[0,3,"عكرمه","likely row",9152,"right"]]}
@@ -8867,6 +9022,7 @@
 {"book":"tirmidhi","pos":1329,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"tirmidhi","pos":1369,"marks":[[0,0,"الانصاري","another wrong row",6538,"namesake"]]}
 {"book":"tirmidhi","pos":1401,"marks":[[0,5,"الانصاري","not compared",null,null]]}
+{"book":"tirmidhi","pos":1435,"marks":[[0,6,"سفيان","not compared",null,null]]}
 {"book":"tirmidhi","pos":1446,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":1491,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"tirmidhi","pos":1497,"marks":[[0,2,"سفيان","likely row",8880,"right"],[0,8,"سفيان","not compared",null,null]]}
@@ -8918,6 +9074,7 @@
 {"book":"tirmidhi","pos":2058,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":2059,"marks":[[0,2,"سفيان","likely row",8880,"right"],[0,4,"سفيان","not compared",null,null]]}
 {"book":"tirmidhi","pos":2070,"marks":[[0,3,"ايوب","likely row",9823,"right"]]}
+{"book":"tirmidhi","pos":2076,"marks":[[0,3,"عطاء","likely row",3834,"not read"]]}
 {"book":"tirmidhi","pos":2135,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":2136,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":2142,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
@@ -8925,9 +9082,10 @@
 {"book":"tirmidhi","pos":2216,"marks":[[0,3,"سعيد","same wrong row",8870,"namesake"]]}
 {"book":"tirmidhi","pos":2265,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":2281,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
+{"book":"tirmidhi","pos":2296,"marks":[[0,2,"هشام","same wrong row",9596,"namesake"]]}
 {"book":"tirmidhi","pos":2315,"marks":[[0,1,"سفيان","likely row",8883,"right"]]}
 {"book":"tirmidhi","pos":2358,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
-{"book":"tirmidhi","pos":2361,"marks":[[0,5,"العدوي","another row, not judged",8501,"not read"]]}
+{"book":"tirmidhi","pos":2361,"marks":[[0,5,"العدوي","another row, not judged",8501,"not read"],[0,7,"سفيان","not compared",null,null]]}
 {"book":"tirmidhi","pos":2373,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"tirmidhi","pos":2386,"marks":[[0,2,"ايوب","likely row",9823,"right"]]}
 {"book":"tirmidhi","pos":2398,"marks":[[0,0,"الانصاري","another wrong row",6538,"namesake"]]}
@@ -8977,6 +9135,7 @@
 {"book":"tirmidhi","pos":2862,"marks":[[0,0,"الانصاري","another wrong row",6538,"namesake"]]}
 {"book":"tirmidhi","pos":2865,"marks":[[0,0,"سويد","same wrong row",2352,"namesake"]]}
 {"book":"tirmidhi","pos":2866,"marks":[[0,0,"سويد","same wrong row",2352,"namesake"]]}
+{"book":"tirmidhi","pos":2867,"marks":[[0,2,"سفيان","likely row",8880,"not read"]]}
 {"book":"tirmidhi","pos":2868,"marks":[[0,1,"الاجلح","likely row",301,"right"]]}
 {"book":"tirmidhi","pos":2873,"marks":[[0,1,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":2877,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
@@ -8996,6 +9155,7 @@
 {"book":"tirmidhi","pos":2974,"marks":[[0,1,"سفيان","likely row",8883,"right"],[1,1,"سفيان","likely row",8883,"right"]]}
 {"book":"tirmidhi","pos":2984,"marks":[[0,4,"نافع","likely row",5837,"right"]]}
 {"book":"tirmidhi","pos":2995,"marks":[[1,4,"محمد","not compared",null,null]]}
+{"book":"tirmidhi","pos":3069,"marks":[[0,7,"سفيان","not compared",null,null],[0,9,"سفيان","not compared",null,null]]}
 {"book":"tirmidhi","pos":3078,"marks":[[0,2,"سفيان","likely row",8880,"right"]]}
 {"book":"tirmidhi","pos":3104,"marks":[[0,3,"ابراهيم","likely row",8601,"right"]]}
 {"book":"tirmidhi","pos":3105,"marks":[[0,2,"اسرائيل","likely row",407,"right"]]}
