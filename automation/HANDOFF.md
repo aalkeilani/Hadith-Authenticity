@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A29, B1–B6, C1, C2. R1–R17, C3, C4, B7–B34, D1–D6 done. Next: B35, B36, B37, B38, B39, B40, then D7.
+- Done: Track K (K1a–K10), A0–A29, B1–B6, C1, C2. R1–R17, C3, C4, B7–B35, D1–D6 done. Next: A30, B36, B37, B38, B39, B40, B41, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (487 tests; about 3 minutes in one go, or a minute and a half with one process per file and per class of
+  `python3 -m unittest discover -s tests` (501 tests; about 3 minutes in one go, or a minute and a half with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time with `PYTHONPATH=tests`, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -155,6 +155,9 @@ source of truth. This file holds what they do not say.
   Entry numbers there count the Tahdhib's entries, not the rows of the table. When you move B30's words, leave out those that stand in `no_verdict_words_rows.jsonl` too (99).
   The Explorer strikes them out (A29, `explorer/no_verdict_panel.py`). One mark per word: marks of A23, A24 and A26 stay, B30's give way (`skip` of `add_critics`). A new kind needs a line in `KIND` there, in `MISREAD` and `AR_UI` of both `app.js` files, and in `MISREAD_STATUS`.
   After a change to B34's table run its tool with --write before the index is built: the page takes the passage and `changes` from the rows file.
+- One critic, one name (B35): `tools/audits/critic_names.py` (under a minute with scores; always with `--other-table`, last of all, because it reads the files of `wrong_critic.py` and `no_verdict_words.py`). `critic_names.tsv` has one line per name, `critic_names_places.tsv` one per place; it stops when a name or place has no line.
+  A new wrong word in B30's or B34's files can make a line of the second table unused: the tool does not mind, unless the name has left the row. No critic has a strictness in the stored fit (all 0); only the sharpness (`alpha`) differs, from 0.01 to 294. Do not write that a critic is strict or mild.
+  Rows 8596–9830 hold 974 men whom B21, B30 and B34 never looked at (B41). Do not say of such a row that it has no misread word.
 - `run_demo.ps1 -Check` runs the whole test suite in one go, about 3 minutes: start it in the background.
 - Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
@@ -257,6 +260,7 @@ source of truth. This file holds what they do not say.
   The table on `main` (v49kt) has the same fault.
 - B25: should `map_phrase` look for whole words and refuse a denied one; should every word be stored under the man who says it (B30: 1,879 words, four small changes in `extract13.py`), and one critic have one name (`docs/proposals/negated_books.md`, «For Pax»). `main` still has the fault on ordinary rows.
 - B34: should 751 words that are no verdict be taken out, 358 of them in the fit (`docs/proposals/negated_books.md`, «For Pax», 5)? `main` has all of them.
+- B35: should each critic have one name before the next fit, should people without a name count as critics, and should the sharpness get a tighter prior (`docs/proposals/critic_names.md`, «For Pax»).
 - B26: should the Tahdhib be cut at the printed headings, and the 2,257 verdicts about another man be taken out; the 109 rows joined by a number printed twice, Ibn ʿUmar's among them, need splitting (`docs/proposals/merged_biographies.md`, «For Pax»). `main` has the same fault.
 - This branch still works on the stack of v61 / v49ks. `main` has moved on (decisions to 139: binder e22, v49kt, six_books_fused_v72), so the counts of B10 to B24 (B24's faults too) describe the older
   stack. The owner should say whether to bring `main` into this branch; until then check a finding against `origin/main` before calling it current.

@@ -50,7 +50,7 @@ under Abū Ḥātim (36), Abū Dāwūd (23), al-Bukhārī (21) and al-Tirmidhī 
 
 - B21 saw 11 of these, because it looked only at denied words.
 - In 72 of the 509 the right critic also holds the same word on that row, so the sentence counts twice. In the others he lacks it.
-- The fit gives each critic his own strictness, so the words count with the wrong weight. The effect on the scores is measured in B30 below, which also finds many more of them.
+- The fit gives each critic a weight of his own, so the words count with the wrong one. The effect on the scores is measured in B30 below, which also finds many more of them.
 - I read 40 at random; all 40 name the other critic. The list is `other_critic_rows.jsonl`.
 
 A sentence about another *man* is rarer: 20 clauses open with another man's name before the word, and I read all 20. Most of them are about that other man («شعيب بن أبي حمزة ثقة» in the row of Muḥammad b. al-Walīd). They belong to B26.
@@ -129,11 +129,12 @@ About a minute. Every case is in `wrong_critic_rows.jsonl`, the counts in `wrong
 
 - **Some words are no verdict at all.** The month «ذو الحجة» is read as «حجة», "a proof", the highest praise, and «ولهم شيخ آخر» ("there is another shaykh of this name") as «شيخ». 222 words, 224 verdicts in the table, 121 in the fit (34 times the month). B34 below finds 751 in all.
 - **«مذاهب الحديث» ("schools of hadith") is read as «ذاهب الحديث»**, a severe rejection, in the row of ʿAbd al-Raḥmān b. Mahdī. It has no effect now, because it stands under a man whom the fit leaves out.
-- **One critic often has several names.** 34 critics of the fit stand under more than one spelling («أبو أحمد بن عدي» 398 and «ابن عدي» 355; «أحمد» 80 beside «أحمد بن حنبل»): 1,117 verdicts under the rarer one, each with a strictness of its own. «أبيه» ("his father", 100), «غيره» ("someone else", 23) and «مرة» ("another time", 21) are critics too. Queued as B35.
+- **One critic often has several names.** 34 critics of the fit stand under more than one spelling («أبو أحمد بن عدي» 398 and «ابن عدي» 355; «أحمد» 80 beside «أحمد بن حنبل»): 1,117 verdicts under the rarer one, each with a weight of its own. «أبيه» ("his father", 100), «غيره» ("someone else", 23) and «مرة» ("another time", 21) are critics too. Done in B35 (`critic_names.md`), which finds 65 such critics.
 
 ### What this does not say
 
-- **It is not a new fit.** The strictness of each critic was fitted with the wrong words. Ibn Abī Ḥātim and al-Ājurrī, for example, would have fewer words of their own in it.
+- **974 rows were not looked at** (8596 to 9830, among them al-Zuhrī and Ibn ʿUyayna; found in B35). They were cut out of joined biographies later, and this tool does not reach them. The counts here are too low. The same holds for B21 and for B34 below. Queued as B41.
+- **It is not a new fit.** The weight of each critic was fitted with the wrong words. Ibn Abī Ḥātim and al-Ājurrī, for example, would have fewer words of their own in it.
 - **441 words are open**: the speaker is not the stored critic, or his name could not be read. They stay where they are. 27 more stand inside a question («I said: is he trustworthy?») and are nobody's verdict.
 - **Words of critics the fit leaves out were not counted in point 4.** 385 words about the man himself stand under such a critic (a rare questioner, for example) and would enter the fit for the first time. Many are pieces of a story. (Read since: B34 below; 344 are verdicts.) Moving them as well changes 38,884 scores, 2,328 of them down by more than 5%; 852 without two narrators whose words are false readings (Ibn Mahdī's above, and ʿĪsā b. Yūnus, 4426, where "the liar" is somebody else). They have to be read first.
 - **Four of the names given are known to be wrong** (seen in A27): «شيخ» on 3164, «كذاب» on 118, «متروك» on 2527, «شيخ» on 3006. In two of them the critic named here quotes an earlier one. Queued as B36.
@@ -225,6 +226,6 @@ The Explorer strikes these words out on the narrator page (A29).
 2. `main` still has 130 of the 132 cases on ordinary rows. A repair there needs the merge run again and then a new fit, best together with B21's.
 3. Should every word be stored under the man who says it (B30: 1,879 words, in 546 of B25's clauses and many more)? Four small changes in `extract13.py` cover most of it: no joining of short statements,
    the answer of a question to the man asked, «his father» by whose son is speaking, and a cut at «وقال:».
-4. Should one critic have one name before the next fit (34 critics, 1,117 verdicts)?
+4. Should one critic have one name before the next fit (B35: 201 names, 1,970 verdicts; `critic_names.md`)?
 5. Should the 751 words of B34 be taken out (358 in the fit)? `no_verdict_words_rows.jsonl` names row, verdict and word. In `extract13.py` four small rules would stop most of it: no «حجة» after «ذي», «ذو» or a number,
    no «شيخ» with «ال», before «آخر» or after a number, no «ثقة» or «ضعيف» after «روى عنه» or «حدث عنه», and no plural («الكذابين», «المتروكين»).
