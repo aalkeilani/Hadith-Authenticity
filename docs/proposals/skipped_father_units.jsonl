@@ -1,4 +1,5 @@
 {"book": "abudawud", "pos": 16, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
+{"book": "abudawud", "pos": 17, "wrong": [[0, 3, "خالد بن سلمه -يعني الفافاء-", 8710, ["namesake"]]]}
 {"book": "abudawud", "pos": 41, "wrong": [[0, 3, "ابراهيم بن ابي ميمونه", 279, ["namesake"]]]}
 {"book": "abudawud", "pos": 55, "wrong": [[0, 0, "محمد بن عيسي", 9425, ["namesake"]]]}
 {"book": "abudawud", "pos": 97, "wrong": [[0, 1, "عبد العزيز بن عبد الله بن ابي سلمه", 3010, ["namesake"]]]}
@@ -19,12 +20,19 @@
 {"book": "abudawud", "pos": 514, "wrong": [[0, 2, "اسماعيل ابن جعفر", 9913, ["namesake"]]]}
 {"book": "abudawud", "pos": 518, "wrong": [[0, 5, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "abudawud", "pos": 523, "wrong": [[0, 2, "ابراهيم بن المهاجر", 272, ["namesake"]]]}
+{"book": "abudawud", "pos": 536, "wrong": [[0, 2, "يزيد بن يزيد", 6425, ["namesake"]]]}
+{"book": "abudawud", "pos": 548, "wrong": [[0, 3, "عبد الله بن اوس", 2778, ["namesake"]]]}
 {"book": "abudawud", "pos": 573, "wrong": [[0, 3, "عمرو بن سلمه", 9219, ["namesake"]]]}
+{"book": "abudawud", "pos": 580, "wrong": [[0, 0, "محمد بن عبد الرحمن العنبري ابو عبد الله", 9403, ["namesake"]]]}
 {"book": "abudawud", "pos": 612, "wrong": [[0, 3, "ابي امامه بن سهل", 408, ["namesake"]]]}
+{"book": "abudawud", "pos": 616, "wrong": [[0, 2, "موسي ابن ابراهيم", 5722, ["namesake"]]]}
+{"book": "abudawud", "pos": 617, "wrong": [[0, 4, "محمد بن عبد الرحمن بن ابي بكر", 9400, ["namesake"]]]}
 {"book": "abudawud", "pos": 622, "wrong": [[0, 0, "موسي بن اسماعيل", 9547, ["namesake"]]]}
 {"book": "abudawud", "pos": 626, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
 {"book": "abudawud", "pos": 677, "wrong": [[0, 3, "محمد بن كعب القرظي قال: قلت له- يعني لعمر بن عبد العزيز-:", 5164, ["namesake"]]]}
-{"book": "abudawud", "pos": 678, "wrong": [[0, 8, "محمد بن سهل", null, ["namesake"]]]}
+{"book": "abudawud", "pos": 678, "wrong": [[0, 6, "محمد ابن سهل", null, ["namesake"]], [0, 8, "محمد بن سهل", null, ["namesake"]]]}
+{"book": "abudawud", "pos": 704, "wrong": [[0, 4, "ابي وائل بن حجر قال: صليت مع", 6104, ["name"]]]}
+{"book": "abudawud", "pos": 742, "wrong": [[0, 1, "شريح بن يزيد", null, ["namesake"]]]}
 {"book": "abudawud", "pos": 754, "wrong": [[0, 4, "علي بن علي", 3971, ["namesake"]]]}
 {"book": "abudawud", "pos": 775, "wrong": [[0, 4, "عمر بن الحكم", 4062, ["namesake"]]]}
 {"book": "abudawud", "pos": 864, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
@@ -46,20 +54,27 @@
 {"book": "abudawud", "pos": 1274, "wrong": [[0, 4, "سعيد بن جبير", 8832, ["namesake"]]]}
 {"book": "abudawud", "pos": 1325, "wrong": [[0, 0, "محمد بن عيسي", 9425, ["namesake"]]]}
 {"book": "abudawud", "pos": 1355, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
+{"book": "abudawud", "pos": 1383, "wrong": [[0, 2, "مصعب بن ثابت بن عبد الله بن الزبير", 5504, ["namesake"]]]}
 {"book": "abudawud", "pos": 1432, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "abudawud", "pos": 1457, "wrong": [[0, 2, "محمد بن كعب القرظي", 5164, ["namesake"]]]}
 {"book": "abudawud", "pos": 1486, "wrong": [[0, 0, "محمد بن عيسي", 9425, ["namesake"]]]}
+{"book": "abudawud", "pos": 1497, "wrong": [[0, 2, "ابي عمر بن مره", 4134, ["namesake"]]]}
+{"book": "abudawud", "pos": 1500, "wrong": [[0, 3, "ابي امامه بن سهل بن حنيف", 408, ["name"]]]}
 {"book": "abudawud", "pos": 1515, "wrong": [[0, 2, "عبد الرحمن بن زياد", 3300, ["namesake"]]]}
 {"book": "abudawud", "pos": 1527, "wrong": [[0, 0, "محمد بن العلاء", 5133, ["namesake"]]]}
 {"book": "abudawud", "pos": 1562, "wrong": [[0, 3, "سعد بن سنان", 8820, ["namesake"]]]}
 {"book": "abudawud", "pos": 1564, "wrong": [[0, 0, "محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
 {"book": "abudawud", "pos": 1589, "wrong": [[0, 2, "اسماعيل بن جعفر", 9913, ["namesake"]]]}
+{"book": "abudawud", "pos": 1596, "wrong": [[0, 3, "ثعلبه ابن ابي صعير", 818, ["name"]]]}
 {"book": "abudawud", "pos": 1600, "wrong": [[0, 1, "اسماعيل بن زكريا", 9917, ["namesake"]]]}
 {"book": "abudawud", "pos": 1624, "wrong": [[0, 3, "حماد بن زيد", 1375, ["namesake"]]]}
 {"book": "abudawud", "pos": 1722, "wrong": [[0, 2, "الحسن بن عبيد الله", 1158, ["namesake"]]]}
 {"book": "abudawud", "pos": 1754, "wrong": [[0, 2, "موسي بن اسماعيل", 9547, ["namesake"]]]}
+{"book": "abudawud", "pos": 1767, "wrong": [[0, 10, "عبد الحميد بن رافع", null, ["name"]]]}
 {"book": "abudawud", "pos": 1793, "wrong": [[0, 0, "محمد بن كثير", 9430, ["namesake"]]]}
+{"book": "abudawud", "pos": 1806, "wrong": [[0, 3, "ابي عثمان بن عفان يقول:", 9798, ["name"]]]}
 {"book": "abudawud", "pos": 1830, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
+{"book": "abudawud", "pos": 1922, "wrong": [[0, 0, "ابو بكر محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
 {"book": "abudawud", "pos": 1988, "wrong": [[0, 3, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "abudawud", "pos": 2006, "wrong": [[0, 1, "محمد بن خالد", null, ["namesake"]]]}
 {"book": "abudawud", "pos": 2029, "wrong": [[0, 6, "حجاج بن حجاج", 10031, ["namesake"]]]}
@@ -67,14 +82,19 @@
 {"book": "abudawud", "pos": 2052, "wrong": [[0, 2, "موسي بن اسماعيل", 9547, ["namesake"]]]}
 {"book": "abudawud", "pos": 2061, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
 {"book": "abudawud", "pos": 2070, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
+{"book": "abudawud", "pos": 2158, "wrong": [[0, 2, "عبد الرحمن ابن حبيب", 3278, ["namesake"]]]}
 {"book": "abudawud", "pos": 2272, "wrong": [[0, 2, "عمرو بن الحارث", 4163, ["namesake"]]]}
+{"book": "abudawud", "pos": 2273, "wrong": [[0, 0, "احمد بن محمد", 125, ["namesake"]]]}
+{"book": "abudawud", "pos": 2276, "wrong": [[0, 3, "سعيد بن عمرو -يعني ابن سعيد بن العاص-", 2104, ["namesake"]]]}
 {"book": "abudawud", "pos": 2279, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "abudawud", "pos": 2300, "wrong": [[0, 2, "محمد بن موسي", 5220, ["namesake"]]]}
+{"book": "abudawud", "pos": 2348, "wrong": [[0, 5, "عباد ابن عبد الله", 2706, ["namesake"]]]}
 {"book": "abudawud", "pos": 2375, "wrong": [[0, 0, "محمد بن كثير", 9430, ["namesake"]]]}
 {"book": "abudawud", "pos": 2401, "wrong": [[0, 0, "محمد بن كثير", 9430, ["namesake"]]]}
 {"book": "abudawud", "pos": 2408, "wrong": [[0, 3, "عبد الله بن الحارث", 9093, ["namesake"]]]}
-{"book": "abudawud", "pos": 2458, "wrong": [[0, 1, "عبد الله بن يزيد", 9731, ["namesake"]]]}
+{"book": "abudawud", "pos": 2458, "wrong": [[0, 0, "عبد الله بن الجراح", 2805, ["namesake"]], [0, 1, "عبد الله بن يزيد", 9731, ["namesake"]], [0, 4, "عبد العزيز بن مروان", 3502, ["namesake"]]]}
 {"book": "abudawud", "pos": 2471, "wrong": [[0, 4, "عبد الله بن ربيعه", 2855, ["namesake"]]]}
+{"book": "abudawud", "pos": 2491, "wrong": [[0, 2, "محمد ابن المهاجر", 5216, ["namesake"]]]}
 {"book": "abudawud", "pos": 2498, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "abudawud", "pos": 2510, "wrong": [[0, 2, "هشام بن زيد", 6017, ["namesake"]]]}
 {"book": "abudawud", "pos": 2571, "wrong": [[0, 1, "سعيد بن جبير", 8832, ["namesake"]]]}
@@ -85,6 +105,7 @@
 {"book": "abudawud", "pos": 2795, "wrong": [[0, 0, "محمد بن عيسي", 9425, ["namesake"]]]}
 {"book": "abudawud", "pos": 2803, "wrong": [[0, 2, "الحسن بن الحكم النخعي", 1138, ["namesake"]]]}
 {"book": "abudawud", "pos": 2825, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "abudawud", "pos": 2900, "wrong": [[0, 1, "محمد بن يسار", 5278, ["namesake"]]]}
 {"book": "abudawud", "pos": 2921, "wrong": [[0, 0, "عبيد الله بن عمر", 9785, ["namesake"]]]}
 {"book": "abudawud", "pos": 2936, "wrong": [[0, 1, "يعقوب بن عبد الرحمن الزهري", 6453, ["namesake"]]]}
 {"book": "abudawud", "pos": 2938, "wrong": [[0, 0, "محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
@@ -93,13 +114,16 @@
 {"book": "abudawud", "pos": 3013, "wrong": [[0, 3, "يحيي بن عروه", 6280, ["namesake"]]]}
 {"book": "abudawud", "pos": 3082, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "abudawud", "pos": 3084, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
+{"book": "abudawud", "pos": 3098, "wrong": [[0, 1, "محمد بن بشير", 4782, ["namesake"]]]}
 {"book": "abudawud", "pos": 3104, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
 {"book": "abudawud", "pos": 3126, "wrong": [[0, 3, "عباد بن عبد الله بن الزبير", 2706, ["namesake"]]]}
 {"book": "abudawud", "pos": 3134, "wrong": [[0, 2, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "abudawud", "pos": 3188, "wrong": [[0, 1, "اسماعيل بن جعفر المدني", 9913, ["namesake"]]]}
+{"book": "abudawud", "pos": 3190, "wrong": [[0, 2, "ابراهيم -يعني ابن ميمون الصائغ-", 276, ["namesake"]]]}
 {"book": "abudawud", "pos": 3201, "wrong": [[0, 1, "محمد بن هلال", 5245, ["namesake"]]]}
 {"book": "abudawud", "pos": 3247, "wrong": [[0, 3, "محمد بن العلاء", 5133, ["namesake"]]]}
 {"book": "abudawud", "pos": 3267, "wrong": [[0, 0, "محمد بن عيسي", 9425, ["namesake"]], [0, 2, "عباد بن راشد", 2698, ["namesake"]]]}
+{"book": "abudawud", "pos": 3303, "wrong": [[0, 0, "ابو بكر محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
 {"book": "abudawud", "pos": 3316, "wrong": [[0, 1, "محمد بن الزبرقان", 9368, ["namesake"]]]}
 {"book": "abudawud", "pos": 3329, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
 {"book": "abudawud", "pos": 3346, "wrong": [[0, 1, "محمد بن سابق", 9370, ["namesake"]]]}
@@ -116,19 +140,24 @@
 {"book": "abudawud", "pos": 3743, "wrong": [[0, 0, "محمد بن كثير", 9430, ["namesake"]]]}
 {"book": "abudawud", "pos": 3836, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "abudawud", "pos": 3882, "wrong": [[0, 0, "محمد بن عبد الله", null, ["namesake"]]]}
+{"book": "abudawud", "pos": 3886, "wrong": [[0, 0, "محمد بن عبد الرحمن ابو عبد الله العنبري", 9403, ["namesake"]]]}
 {"book": "abudawud", "pos": 3889, "wrong": [[0, 1, "الحسن بن الحكم النخعي", 1138, ["namesake"]]]}
 {"book": "abudawud", "pos": 3898, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
 {"book": "abudawud", "pos": 3911, "wrong": [[0, 1, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "abudawud", "pos": 3950, "wrong": [[0, 0, "يحيي بن حبيب", 6220, ["namesake"]]]}
 {"book": "abudawud", "pos": 3976, "wrong": [[0, 3, "جعفر بن عمرو بن حريث", 9993, ["namesake"]]]}
 {"book": "abudawud", "pos": 3985, "wrong": [[0, 0, "موسي بن اسماعيل", 9547, ["namesake"]]]}
+{"book": "abudawud", "pos": 4058, "wrong": [[0, 1, "خالد بن عبد الرحمن", 8713, ["namesake"]]]}
 {"book": "abudawud", "pos": 4087, "wrong": [[0, 0, "محمد بن العلاء", 5133, ["namesake"]]]}
 {"book": "abudawud", "pos": 4099, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
 {"book": "abudawud", "pos": 4154, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
+{"book": "abudawud", "pos": 4159, "wrong": [[0, 0, "عبد الرحمن بن عمرو الدمشقي", 3379, ["namesake"]]]}
 {"book": "abudawud", "pos": 4177, "wrong": [[0, 5, "عبد الله بن الحارث", 9093, ["namesake"]]]}
 {"book": "abudawud", "pos": 4195, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
+{"book": "abudawud", "pos": 4230, "wrong": [[0, 1, "عماره بن عمرو", 9180, ["namesake"]]]}
 {"book": "abudawud", "pos": 4266, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
 {"book": "abudawud", "pos": 4277, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
+{"book": "abudawud", "pos": 4304, "wrong": [[0, 2, "محمد بن خالد -يعني الوهبي-", 10700, ["namesake"]]]}
 {"book": "abudawud", "pos": 4310, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "abudawud", "pos": 4318, "wrong": [[0, 1, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "abudawud", "pos": 4375, "wrong": [[0, 0, "محمد بن العلاء", 5133, ["namesake"]]]}
@@ -141,14 +170,20 @@
 {"book": "abudawud", "pos": 4435, "wrong": [[0, 0, "اسحاق بن اسماعيل", 352, ["namesake"]]]}
 {"book": "abudawud", "pos": 4472, "wrong": [[0, 1, "عمرو بن عثمان", 9228, ["namesake"]]]}
 {"book": "abudawud", "pos": 4505, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
+{"book": "abudawud", "pos": 4516, "wrong": [[0, 2, "داود بن سليمان", null, ["namesake"]]]}
 {"book": "abudawud", "pos": 4532, "wrong": [[0, 4, "محمد بن المثني", 5168, ["namesake"]], [1, 4, "محمد بن المثني", 5168, ["namesake"]], [2, 4, "محمد بن المثني", 5168, ["namesake"]]]}
+{"book": "abudawud", "pos": 4580, "wrong": [[0, 1, "عبد الله بن يزيد المقري ابو عبد الرحمن", 9731, ["namesake"]]]}
+{"book": "abudawud", "pos": 4582, "wrong": [[0, 2, "محمد بن زياد", 9369, ["namesake"]]]}
 {"book": "abudawud", "pos": 4592, "wrong": [[0, 3, "عبد الله بن عميره", 10321, ["namesake"]]]}
 {"book": "abudawud", "pos": 4597, "wrong": [[0, 1, "عبد الله بن يزيد المقرئ", 9731, ["namesake"]]]}
 {"book": "abudawud", "pos": 4605, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "abudawud", "pos": 4636, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
+{"book": "abudawud", "pos": 4735, "wrong": [[0, 2, "عبد الرحمن ابن سعد", 9756, ["namesake"]]]}
 {"book": "abudawud", "pos": 4775, "wrong": [[0, 0, "محمد بن هلال", 5245, ["namesake"]]]}
 {"book": "abudawud", "pos": 4796, "wrong": [[0, 0, "موسي بن اسماعيل", 9547, ["namesake"]]]}
 {"book": "abudawud", "pos": 4807, "wrong": [[0, 3, "عمرو بن سعيد", 9216, ["namesake"]]]}
+{"book": "abudawud", "pos": 4844, "wrong": [[0, 1, "خالد -يعني ابن عبد الله-", 8711, ["namesake"]]]}
+{"book": "abudawud", "pos": 4854, "wrong": [[0, 1, "محمد بن الحسين", 4834, ["namesake"]]]}
 {"book": "abudawud", "pos": 4855, "wrong": [[0, 0, "موسي بن اسماعيل", 9547, ["namesake"]]]}
 {"book": "abudawud", "pos": 4857, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "abudawud", "pos": 4895, "wrong": [[0, 1, "عبد العزيز بن عبد الله بن ابي سلمه", 3010, ["namesake"]]]}
@@ -161,14 +196,19 @@
 {"book": "abudawud", "pos": 5099, "wrong": [[0, 1, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "abudawud", "pos": 5105, "wrong": [[0, 4, "القاسم بن عبد الرحمن", 4540, ["namesake"]]]}
 {"book": "abudawud", "pos": 5110, "wrong": [[0, 0, "محمد بن عبيد", 5065, ["namesake"]]]}
+{"book": "ahmad", "pos": 109, "wrong": [[0, 4, "علي بن يحيي الزيادي", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 112, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 233, "wrong": [[0, 1, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ahmad", "pos": 321, "wrong": [[0, 0, "عبد الله بن زيد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 420, "wrong": [[0, 1, "عبيد الله بن عمر", 9785, ["namesake"]]]}
 {"book": "ahmad", "pos": 481, "wrong": [[0, 4, "موسي بن طلحه", 5757, ["namesake"]]]}
 {"book": "ahmad", "pos": 483, "wrong": [[0, 2, "ابراهيم بن المهاجر", 272, ["namesake"]]]}
+{"book": "ahmad", "pos": 520, "wrong": [[0, 3, "ابي عبد الرحمن بن الحارث", 3274, ["name"]]]}
+{"book": "ahmad", "pos": 535, "wrong": [[0, 1, "محمد بن قيس الاسدي", 5157, ["namesake"]]]}
+{"book": "ahmad", "pos": 558, "wrong": [[0, 3, "ابي عبد الرحمن بن الحارث", 3274, ["name"]]]}
 {"book": "ahmad", "pos": 576, "wrong": [[0, 3, "القاسم بن عبد الرحمن", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 599, "wrong": [[0, 2, "داود بن عبد الرحمن", 1662, ["namesake"]]]}
+{"book": "ahmad", "pos": 622, "wrong": [[0, 2, "محمد بن عمر", 9419, ["namesake"]]]}
 {"book": "ahmad", "pos": 658, "wrong": [[0, 3, "اسماعيل بن زكريا", 9917, ["namesake"]]]}
 {"book": "ahmad", "pos": 663, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
 {"book": "ahmad", "pos": 690, "wrong": [[0, 1, "اسحاق بن اسماعيل", 352, ["namesake"]]]}
@@ -193,6 +233,10 @@
 {"book": "ahmad", "pos": 1210, "wrong": [[0, 1, "اسحاق بن اسماعيل", 352, ["namesake"]]]}
 {"book": "ahmad", "pos": 1211, "wrong": [[0, 1, "اسحاق بن اسماعيل", 352, ["namesake"]]]}
 {"book": "ahmad", "pos": 1333, "wrong": [[0, 1, "اسحاق بن اسماعيل", 352, ["namesake"]]]}
+{"book": "ahmad", "pos": 1354, "wrong": [[0, 2, "عثمان بن المغيره", 9802, ["namesake"]]]}
+{"book": "ahmad", "pos": 1404, "wrong": [[0, 2, "جبير بن عمرو", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 1474, "wrong": [[0, 3, "يحيي بن سعد", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 1510, "wrong": [[0, 2, "يحيي بن سعد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 1516, "wrong": [[0, 6, "عبد الله بن وهب", 3164, ["namesake"]]]}
 {"book": "ahmad", "pos": 1526, "wrong": [[0, 2, "عبد الله بن يزيد", 3180, ["namesake"]]]}
 {"book": "ahmad", "pos": 1534, "wrong": [[0, 2, "عبد الله بن يزيد", 3180, ["namesake"]]]}
@@ -206,6 +250,8 @@
 {"book": "ahmad", "pos": 1605, "wrong": [[0, 5, "محمد بن سعد", 10710, ["namesake"]]]}
 {"book": "ahmad", "pos": 1650, "wrong": [[0, 5, "يزيد بن عبد الرحمن", 6756, ["namesake"]]]}
 {"book": "ahmad", "pos": 1674, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
+{"book": "ahmad", "pos": 1686, "wrong": [[0, 3, "قيس بن زيد", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 1687, "wrong": [[0, 3, "قيس بن زيد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 1688, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 1696, "wrong": [[0, 0, "سليمان بن داود", 8913, ["namesake"]]]}
 {"book": "ahmad", "pos": 1701, "wrong": [[0, 3, "محمد بن علي", null, ["namesake"]]]}
@@ -230,7 +276,7 @@
 {"book": "ahmad", "pos": 2460, "wrong": [[0, 1, "عبيد الله بن عمرو", 3624, ["namesake"]]]}
 {"book": "ahmad", "pos": 2517, "wrong": [[0, 4, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "ahmad", "pos": 2552, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
-{"book": "ahmad", "pos": 2556, "wrong": [[0, 2, "محمد بن عقبه", 5085, ["namesake"]]]}
+{"book": "ahmad", "pos": 2556, "wrong": [[0, 2, "محمد بن عقبه", 5085, ["namesake"]], [0, 3, "اخيه ابراهيم بن عقبه", 238, ["name"]]]}
 {"book": "ahmad", "pos": 2572, "wrong": [[0, 0, "احمد بن عبد الملك", 100, ["namesake"]]]}
 {"book": "ahmad", "pos": 2585, "wrong": [[0, 7, "سعيد بن جبير", 8832, ["namesake"]]]}
 {"book": "ahmad", "pos": 2612, "wrong": [[0, 1, "داود بن ابي الفرات", 1669, ["namesake"]]]}
@@ -248,6 +294,7 @@
 {"book": "ahmad", "pos": 3775, "wrong": [[0, 0, "محمد بن سابق", 9370, ["namesake"]]]}
 {"book": "ahmad", "pos": 3888, "wrong": [[0, 2, "عبد الرحمن بن يزيد", 3445, ["namesake"]]]}
 {"book": "ahmad", "pos": 3932, "wrong": [[0, 0, "داود بن ابي الفرات", 1669, ["namesake"]]]}
+{"book": "ahmad", "pos": 4185, "wrong": [[0, 3, "عثمان بن حسان", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 4219, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 4239, "wrong": [[0, 3, "القاسم بن عبد الرحمن", 4540, ["namesake"]]]}
 {"book": "ahmad", "pos": 4258, "wrong": [[0, 2, "سعيد بن عمرو", null, ["namesake"]]]}
@@ -277,6 +324,7 @@
 {"book": "ahmad", "pos": 5476, "wrong": [[0, 2, "عبد الله بن عمر", 3482, ["namesake"]]]}
 {"book": "ahmad", "pos": 5481, "wrong": [[0, 0, "محمد بن يزيد الواسطي", 5272, ["namesake"]]]}
 {"book": "ahmad", "pos": 5521, "wrong": [[0, 3, "محمد بن عبد الله", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 5522, "wrong": [[0, 4, "عبد الله بن عمر بن الخطاب", 3482, ["namesake"]]]}
 {"book": "ahmad", "pos": 5548, "wrong": [[0, 1, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ahmad", "pos": 5613, "wrong": [[0, 2, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ahmad", "pos": 5619, "wrong": [[2, 2, "ابراهيم بن المهاجر", 272, ["namesake"]]]}
@@ -306,28 +354,36 @@
 {"book": "ahmad", "pos": 6437, "wrong": [[0, 2, "ابراهيم بن المهاجر", 272, ["namesake"]]]}
 {"book": "ahmad", "pos": 6514, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 6683, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
+{"book": "ahmad", "pos": 6767, "wrong": [[0, 2, "العلاء بن رافع", 4343, ["namesake"]]]}
 {"book": "ahmad", "pos": 6867, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 6871, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 6896, "wrong": [[0, 0, "محمد بن يزيد الواسطي", 5272, ["namesake"]]]}
+{"book": "ahmad", "pos": 6952, "wrong": [[0, 3, "عثمان بن قيس", 9144, ["namesake"]]]}
 {"book": "ahmad", "pos": 7116, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 7135, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 7145, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
+{"book": "ahmad", "pos": 7245, "wrong": [[0, 2, "ابي محمد بن عمرو", 7191, ["name"]]]}
 {"book": "ahmad", "pos": 7644, "wrong": [[0, 3, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "ahmad", "pos": 7726, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "ahmad", "pos": 7727, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "ahmad", "pos": 7728, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "ahmad", "pos": 7729, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "ahmad", "pos": 8096, "wrong": [[0, 0, "عبد الله بن يزيد المقرئ", 9731, ["namesake"]]]}
+{"book": "ahmad", "pos": 8140, "wrong": [[0, 2, "جدي سعيد بن عمرو بن سعيد", 2104, ["namesake"]]]}
+{"book": "ahmad", "pos": 8243, "wrong": [[0, 0, "يحيي بن يزيد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 8333, "wrong": [[0, 1, "عبد العزيز بن عبد الله", 3010, ["namesake"]]]}
+{"book": "ahmad", "pos": 8459, "wrong": [[0, 4, "عبد الرحمن بن مهران", 3427, ["namesake"]]]}
 {"book": "ahmad", "pos": 8529, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
 {"book": "ahmad", "pos": 8530, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
 {"book": "ahmad", "pos": 8531, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
 {"book": "ahmad", "pos": 8556, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 8624, "wrong": [[0, 2, "محمد بن عجلان", 5080, ["namesake"]]]}
+{"book": "ahmad", "pos": 8631, "wrong": [[0, 1, "خالد بن عبد الله المزني", 8711, ["namesake"]]]}
 {"book": "ahmad", "pos": 8662, "wrong": [[0, 2, "محمد بن عجلان", 5080, ["namesake"]]]}
 {"book": "ahmad", "pos": 8669, "wrong": [[0, 2, "الحسن بن الحكم النخعي", 1138, ["namesake"]]]}
 {"book": "ahmad", "pos": 8696, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 8703, "wrong": [[0, 3, "عمرو بن تميم", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 8774, "wrong": [[0, 3, "ثابت بن الحارث", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 8785, "wrong": [[0, 0, "يعقوب بن عبد الرحمن", 6453, ["namesake"]]]}
 {"book": "ahmad", "pos": 9033, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 9034, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
@@ -339,27 +395,36 @@
 {"book": "ahmad", "pos": 9500, "wrong": [[0, 0, "محمد بن عبيد", 5064, ["namesake"]]]}
 {"book": "ahmad", "pos": 9501, "wrong": [[0, 0, "محمد بن عبيد", 5064, ["namesake"]]]}
 {"book": "ahmad", "pos": 9594, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
+{"book": "ahmad", "pos": 9608, "wrong": [[0, 2, "ابي سلمه سئل انس بن مالك", 6869, ["name"]]]}
 {"book": "ahmad", "pos": 9677, "wrong": [[0, 3, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "ahmad", "pos": 9935, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 9970, "wrong": [[0, 1, "عبد العزيز بن عبد الله بن ابي سلمه", 3010, ["namesake"]]]}
 {"book": "ahmad", "pos": 10209, "wrong": [[0, 1, "عباد بن راشد", 2698, ["namesake"]]]}
 {"book": "ahmad", "pos": 10289, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
 {"book": "ahmad", "pos": 10292, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
+{"book": "ahmad", "pos": 10568, "wrong": [[0, 0, "عبد الملك بن عمرو", 3542, ["namesake"]]]}
 {"book": "ahmad", "pos": 10581, "wrong": [[0, 2, "عمرو بن تميم", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 10642, "wrong": [[0, 2, "عبد الله بن يزيد", 3180, ["namesake"]]]}
 {"book": "ahmad", "pos": 10718, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
 {"book": "ahmad", "pos": 10794, "wrong": [[0, 0, "محمد بن عبد الله الزبيري", 4988, ["namesake"]]]}
+{"book": "ahmad", "pos": 10923, "wrong": [[0, 1, "علي بن علي", 3971, ["namesake"]]]}
 {"book": "ahmad", "pos": 10929, "wrong": [[0, 2, "عبد الله بن محمد", 3080, ["namesake"]]]}
 {"book": "ahmad", "pos": 11025, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
+{"book": "ahmad", "pos": 11221, "wrong": [[0, 1, "يونس بن عمرو", 10993, ["namesake"]]]}
 {"book": "ahmad", "pos": 11305, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
+{"book": "ahmad", "pos": 11414, "wrong": [[0, 1, "سليمان بن علي", 2267, ["namesake"]]]}
 {"book": "ahmad", "pos": 11433, "wrong": [[0, 2, "علي بن علي", 3971, ["namesake"]]]}
 {"book": "ahmad", "pos": 11438, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
+{"book": "ahmad", "pos": 11541, "wrong": [[0, 3, "اخيه معبد بن سيرين", 5584, ["name"]]]}
 {"book": "ahmad", "pos": 11548, "wrong": [[0, 0, "عبد العزيز بن عبد الله بن ابي سلمه", 3010, ["namesake"]]]}
 {"book": "ahmad", "pos": 11852, "wrong": [[0, 2, "عمرو بن سعيد", 9216, ["namesake"]]]}
 {"book": "ahmad", "pos": 11911, "wrong": [[0, 2, "هشام بن زيد", 6017, ["namesake"]]]}
 {"book": "ahmad", "pos": 11932, "wrong": [[0, 2, "هشام بن زيد", 6017, ["namesake"]]]}
 {"book": "ahmad", "pos": 12040, "wrong": [[0, 4, "عمرو بن سلمه قال: كان تاتينا الركبان من قبل", 9219, ["namesake"]]]}
+{"book": "ahmad", "pos": 12201, "wrong": [[0, 2, "مصعب بن عبد الله", 9511, ["namesake"]]]}
 {"book": "ahmad", "pos": 12240, "wrong": [[0, 1, "عبد العزيز بن عبد الله بن ابي سلمه", 3010, ["namesake"]]]}
+{"book": "ahmad", "pos": 12334, "wrong": [[0, 0, "ابراهيم بن مهدي", 273, ["namesake"]]]}
+{"book": "ahmad", "pos": 12341, "wrong": [[0, 4, "عبد الله بن وهب", 3164, ["namesake"]]]}
 {"book": "ahmad", "pos": 12368, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 12494, "wrong": [[0, 1, "هشام بن زيد", 6017, ["namesake"]]]}
 {"book": "ahmad", "pos": 12495, "wrong": [[0, 1, "هشام بن زيد", 6017, ["namesake"]]]}
@@ -382,8 +447,10 @@
 {"book": "ahmad", "pos": 13216, "wrong": [[0, 0, "محمد بن عبد الله", 5006, ["namesake"]]]}
 {"book": "ahmad", "pos": 13217, "wrong": [[0, 0, "محمد بن عبد الله", 5006, ["namesake"]]]}
 {"book": "ahmad", "pos": 13218, "wrong": [[0, 0, "محمد بن عبد الله", 5006, ["namesake"]]]}
+{"book": "ahmad", "pos": 13220, "wrong": [[0, 2, "محمد بن عبد الله بن مسلم ابن اخي ابن شهاب", 5009, ["namesake"]]]}
 {"book": "ahmad", "pos": 13358, "wrong": [[0, 3, "عمرو بن عامر", 4203, ["namesake"]]]}
 {"book": "ahmad", "pos": 13435, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
+{"book": "ahmad", "pos": 13477, "wrong": [[0, 1, "عمرو بن عامر الانصاري", 4203, ["namesake"]]]}
 {"book": "ahmad", "pos": 13528, "wrong": [[0, 1, "اسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ahmad", "pos": 13648, "wrong": [[0, 0, "محمد بن يزيد الواسطي", 5272, ["namesake"]]]}
 {"book": "ahmad", "pos": 13718, "wrong": [[0, 3, "هشام بن زيد", 6017, ["namesake"]]]}
@@ -416,17 +483,22 @@
 {"book": "ahmad", "pos": 15141, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 15171, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 15179, "wrong": [[0, 3, "علقمه بن عبد الله", 3891, ["namesake"]]]}
+{"book": "ahmad", "pos": 15188, "wrong": [[0, 4, "عمي مجمع ابن جاريه يقول:", 5342, ["name"]]]}
 {"book": "ahmad", "pos": 15209, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 15235, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 15286, "wrong": [[0, 4, "عبد الله بن الحارث الهاشمي", 9093, ["namesake"]]]}
 {"book": "ahmad", "pos": 15287, "wrong": [[0, 1, "عمرو بن عثمان", 4213, ["namesake"]]]}
 {"book": "ahmad", "pos": 15389, "wrong": [[0, 5, "عامر بن ربيعه قال:", 9069, ["namesake"]]]}
+{"book": "ahmad", "pos": 15397, "wrong": [[0, 9, "عبيد الله بن معمر", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 15400, "wrong": [[0, 3, "ابيه عامر بن ربيعه يخبر", 9069, ["name"]]]}
 {"book": "ahmad", "pos": 15439, "wrong": [[0, 3, "حجاج بن حجاج", 10031, ["namesake"]], [1, 3, "حجاج بن حجاج", 10031, ["namesake"]], [2, 3, "حجاج بن حجاج", 10031, ["namesake"]]]}
 {"book": "ahmad", "pos": 15499, "wrong": [[0, 0, "محمد بن سابق", 9370, ["namesake"]]]}
 {"book": "ahmad", "pos": 15609, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
+{"book": "ahmad", "pos": 15671, "wrong": [[0, 3, "جدي الحارث بن عمرو انه لقي", null, ["name"]]]}
 {"book": "ahmad", "pos": 15710, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 15751, "wrong": [[0, 0, "محمد بن عبد الله الزبيري", 4988, ["namesake"]]]}
 {"book": "ahmad", "pos": 15757, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
+{"book": "ahmad", "pos": 15838, "wrong": [[0, 3, "عقبه بن الحارث او", 3856, ["namesake"]]]}
 {"book": "ahmad", "pos": 15859, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 15879, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 16015, "wrong": [[0, 3, "ابي امامه بن سهل", 408, ["namesake"]]]}
@@ -438,13 +510,17 @@
 {"book": "ahmad", "pos": 16630, "wrong": [[0, 2, "ابي بكر بن محمد", 6634, ["namesake"]]]}
 {"book": "ahmad", "pos": 16658, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]], [2, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 16665, "wrong": [[0, 1, "عبد الله بن يزيد ي", 10372, ["namesake"]]]}
+{"book": "ahmad", "pos": 16683, "wrong": [[0, 9, "عقبه بن عمرو", 9150, ["namesake"]]]}
 {"book": "ahmad", "pos": 16706, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 16741, "wrong": [[0, 3, "عبد الرحمن بن ميسره", 3429, ["namesake"]]]}
+{"book": "ahmad", "pos": 16788, "wrong": [[0, 2, "سعيد بن مرثد الرحبي", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 16883, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 16887, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 16888, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 16913, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
+{"book": "ahmad", "pos": 16981, "wrong": [[0, 2, "خالد بن عبيد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 17018, "wrong": [[0, 2, "عقبه بن عامر", 9820, ["namesake"]]]}
+{"book": "ahmad", "pos": 17054, "wrong": [[0, 6, "ابيه زيد بن حارثه", 8791, ["name"]]]}
 {"book": "ahmad", "pos": 17112, "wrong": [[0, 0, "محمد بن يزيد الواسطي", 5272, ["namesake"]]]}
 {"book": "ahmad", "pos": 17127, "wrong": [[0, 3, "حفص بن عبد الله", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 17128, "wrong": [[0, 3, "حفص بن عبد الله", null, ["namesake"]]]}
@@ -457,19 +533,24 @@
 {"book": "ahmad", "pos": 17340, "wrong": [[0, 4, "عمرو بن العاص يقول:", 4199, ["namesake"]]]}
 {"book": "ahmad", "pos": 17345, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 17369, "wrong": [[0, 3, "عمرو بن العاص قال: عقلت", 4199, ["namesake"]]]}
+{"book": "ahmad", "pos": 17381, "wrong": [[0, 3, "مالك بن عبد الله", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 17385, "wrong": [[0, 2, "عبد الله بن سليمان", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 17387, "wrong": [[0, 2, "محمد بن عبد الاعلي", 5022, ["namesake"]], [0, 5, "عمرو بن العاص قال: جاء", 4199, ["namesake"]]]}
+{"book": "ahmad", "pos": 17420, "wrong": [[0, 2, "عبد الله بن قيس", 3042, ["namesake"]]]}
 {"book": "ahmad", "pos": 17460, "wrong": [[0, 1, "عمرو بن عثمان", 4213, ["namesake"]]]}
 {"book": "ahmad", "pos": 17481, "wrong": [[0, 4, "عبد الله بن ربيعه", 2855, ["namesake"]]]}
 {"book": "ahmad", "pos": 17483, "wrong": [[0, 4, "عبد الله بن ربيعه", 2855, ["namesake"]]]}
-{"book": "ahmad", "pos": 17547, "wrong": [[0, 5, "مجمع بن جاريه", 5342, ["namesake"]]]}
+{"book": "ahmad", "pos": 17520, "wrong": [[0, 1, "عبد الله بن اميه", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 17547, "wrong": [[0, 3, "عبد الله بن عبد الله بن ثعلبه الانصاري", 10493, ["namesake"]], [0, 5, "مجمع بن جاريه", 5342, ["namesake"]]]}
 {"book": "ahmad", "pos": 17572, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 17580, "wrong": [[0, 2, "موسي بن علي", 9553, ["namesake"]]]}
+{"book": "ahmad", "pos": 17587, "wrong": [[0, 2, "اسماعيل بن اوسط", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 17661, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 17679, "wrong": [[0, 3, "عبد الله بن معقل", 3118, ["namesake"]]]}
 {"book": "ahmad", "pos": 17698, "wrong": [[0, 0, "محمد بن عبيد", 5064, ["namesake"]]]}
 {"book": "ahmad", "pos": 17775, "wrong": [[0, 3, "محمد بن كعب القرظي", 5164, ["namesake"]]]}
 {"book": "ahmad", "pos": 17822, "wrong": [[0, 3, "عبد الله بن معقل", 3118, ["namesake"]]]}
+{"book": "ahmad", "pos": 17864, "wrong": [[0, 2, "محمد بن عبد الله المرادي", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 18002, "wrong": [[0, 0, "محمد بن سابق", 9370, ["namesake"]]]}
 {"book": "ahmad", "pos": 18128, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 18140, "wrong": [[0, 1, "محمد بن مالك", 9432, ["namesake"]]]}
@@ -478,6 +559,8 @@
 {"book": "ahmad", "pos": 18286, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "ahmad", "pos": 18427, "wrong": [[0, 3, "عمر بن الحكم", 4062, ["namesake"]]]}
 {"book": "ahmad", "pos": 18454, "wrong": [[0, 7, "عباده بن الصامت ان", 2726, ["namesake"]]]}
+{"book": "ahmad", "pos": 18545, "wrong": [[0, 4, "عمرو بن مالك او مالك بن عمرو - كذا قال سفيان - قال:", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 18577, "wrong": [[0, 3, "عيسي بن عبد الرحمن بن ابي ليلي", 9276, ["namesake"]]]}
 {"book": "ahmad", "pos": 18719, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 18744, "wrong": [[0, 0, "محمد بن يزيد الواسطي", 5272, ["namesake"]]]}
 {"book": "ahmad", "pos": 18789, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
@@ -498,23 +581,34 @@
 {"book": "ahmad", "pos": 19158, "wrong": [[0, 0, "محمد بن سابق", 9370, ["namesake"]]]}
 {"book": "ahmad", "pos": 19184, "wrong": [[0, 4, "اسماعيل بن زكريا", 9917, ["namesake"]]]}
 {"book": "ahmad", "pos": 19190, "wrong": [[0, 3, "اسماعيل بن زكريا", 9917, ["namesake"]]]}
+{"book": "ahmad", "pos": 19312, "wrong": [[0, 1, "خالد بن رباح", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 19383, "wrong": [[0, 1, "محمد بن الزبير", 4888, ["namesake"]]]}
+{"book": "ahmad", "pos": 19409, "wrong": [[0, 1, "خالد بن رباح ابو الفضل", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 19439, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
+{"book": "ahmad", "pos": 19595, "wrong": [[0, 6, "اخيه عبد الله بن كعب بن مالك", 3048, ["name"]]]}
 {"book": "ahmad", "pos": 19627, "wrong": [[0, 11, "الحسن بن الحكم", 1138, ["namesake"]]]}
 {"book": "ahmad", "pos": 19702, "wrong": [[0, 0, "سليمان بن داود", 8913, ["namesake"]]]}
 {"book": "ahmad", "pos": 19793, "wrong": [[0, 0, "محمد بن عبد الله بن الزبير", 4988, ["namesake"]]]}
 {"book": "ahmad", "pos": 19823, "wrong": [[0, 4, "عمرو بن سلمه", 9219, ["namesake"]]]}
 {"book": "ahmad", "pos": 19828, "wrong": [[0, 1, "عباد بن راشد", 2698, ["namesake"]]]}
 {"book": "ahmad", "pos": 19829, "wrong": [[0, 1, "عباد بن راشد", 2698, ["namesake"]]]}
+{"book": "ahmad", "pos": 19944, "wrong": [[0, 2, "علي بن زيد وحميد في اخرين", 9162, ["name"]]]}
+{"book": "ahmad", "pos": 19946, "wrong": [[0, 0, "احمد بن عبد الملك", 100, ["namesake"]]]}
+{"book": "ahmad", "pos": 20358, "wrong": [[0, 1, "احمد بن ابراهيم", 40, ["namesake"]]]}
 {"book": "ahmad", "pos": 20381, "wrong": [[0, 1, "عثمان بن محمد", 3775, ["namesake"]]]}
+{"book": "ahmad", "pos": 20414, "wrong": [[0, 1, "ابو القاسم الزهري عبد الله بن سعد", 2883, ["name"]]]}
 {"book": "ahmad", "pos": 20418, "wrong": [[0, 1, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "ahmad", "pos": 20542, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 20548, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 20555, "wrong": [[0, 2, "سعيد بن جبير", 8832, ["namesake"]]]}
 {"book": "ahmad", "pos": 20570, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
+{"book": "ahmad", "pos": 20628, "wrong": [[0, 6, "عبد الرحمن بن الاسود", 3249, ["namesake"]]]}
 {"book": "ahmad", "pos": 20742, "wrong": [[0, 5, "يحيي بن عبد الله", 6262, ["namesake"]]]}
 {"book": "ahmad", "pos": 20748, "wrong": [[0, 1, "مصعب بن عبد الله الزبيري", 9511, ["namesake"]]]}
 {"book": "ahmad", "pos": 20772, "wrong": [[0, 0, "محمد بن سابق", 9370, ["namesake"]]]}
 {"book": "ahmad", "pos": 20844, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
+{"book": "ahmad", "pos": 20884, "wrong": [[0, 3, "سويد بن الحارث", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 20987, "wrong": [[0, 3, "سويد بن الحارث", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 21088, "wrong": [[0, 1, "عبد الله بن يزيد", 10372, ["namesake"]]]}
 {"book": "ahmad", "pos": 21103, "wrong": [[0, 3, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "ahmad", "pos": 21113, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
@@ -524,32 +618,46 @@
 {"book": "ahmad", "pos": 21316, "wrong": [[0, 3, "عبد الله بن علي", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 21338, "wrong": [[2, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "ahmad", "pos": 21387, "wrong": [[0, 1, "محمد بن عمرو", 9421, ["namesake"]]]}
+{"book": "ahmad", "pos": 21518, "wrong": [[0, 4, "عبيد الله بن مسلم", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 21539, "wrong": [[0, 3, "عبيد الله بن مسلم", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 21600, "wrong": [[0, 3, "يزيد بن شريح", 6373, ["namesake"]]]}
 {"book": "ahmad", "pos": 21603, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "ahmad", "pos": 21616, "wrong": [[0, 2, "القاسم بن عبد الرحمن", 4541, ["namesake"]]]}
 {"book": "ahmad", "pos": 21634, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 21665, "wrong": [[0, 2, "علي بن يزيد", 4008, ["namesake"]]]}
+{"book": "ahmad", "pos": 21676, "wrong": [[0, 2, "يحيي بن الحارث", 9628, ["namesake"]]]}
 {"book": "ahmad", "pos": 21680, "wrong": [[0, 2, "محمد بن سعد الانصاري", 4903, ["namesake"]]]}
+{"book": "ahmad", "pos": 21688, "wrong": [[0, 2, "يزيد بن شريح الحضرمي", 6373, ["namesake"]]]}
+{"book": "ahmad", "pos": 21702, "wrong": [[0, 2, "عامر بن جشيب", 2663, ["namesake"]]]}
+{"book": "ahmad", "pos": 21716, "wrong": [[0, 2, "محمد بن سعد الواسطي", 4903, ["namesake"]]]}
 {"book": "ahmad", "pos": 21717, "wrong": [[0, 4, "محمد بن سعد", 4903, ["namesake"]]]}
 {"book": "ahmad", "pos": 21724, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
+{"book": "ahmad", "pos": 21748, "wrong": [[0, 2, "عامر بن جشيب", 2663, ["namesake"]]]}
 {"book": "ahmad", "pos": 21754, "wrong": [[0, 2, "علي بن يزيد", 4008, ["namesake"]]]}
 {"book": "ahmad", "pos": 21756, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 21783, "wrong": [[0, 2, "محمد بن خالد", 4862, ["namesake"]]]}
 {"book": "ahmad", "pos": 21789, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 21792, "wrong": [[0, 3, "عبد الله بن يزيد", 10372, ["namesake"]]]}
+{"book": "ahmad", "pos": 21812, "wrong": [[0, 2, "محمد بن المهاجر", 5216, ["namesake"]]]}
 {"book": "ahmad", "pos": 21901, "wrong": [[0, 2, "عبد الله بن محمد", 3080, ["namesake"]]]}
+{"book": "ahmad", "pos": 21906, "wrong": [[0, 5, "ابيه سعد بن عباده قال:", 8822, ["name"]]]}
 {"book": "ahmad", "pos": 21958, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 22028, "wrong": [[0, 1, "محمد بن عمرو", 9421, ["namesake"]]]}
 {"book": "ahmad", "pos": 22065, "wrong": [[0, 3, "محمد بن كعب القرظي: لقد", 5164, ["namesake"]]]}
+{"book": "ahmad", "pos": 22105, "wrong": [[0, 3, "محمد بن يوسف", 5283, ["namesake"]]]}
 {"book": "ahmad", "pos": 22112, "wrong": [[0, 3, "عباده بن الصامت قال: اخذ", 2726, ["namesake"]]]}
+{"book": "ahmad", "pos": 22147, "wrong": [[0, 3, "ايوب بن زياد", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 22205, "wrong": [[0, 3, "عمرو بن الاسود", 4152, ["namesake"]]]}
 {"book": "ahmad", "pos": 22229, "wrong": [[0, 4, "عباده بن الصامت ان", 2726, ["namesake"]]]}
 {"book": "ahmad", "pos": 22232, "wrong": [[0, 5, "عباده بن الصامت قال: كان", 2726, ["namesake"]]]}
 {"book": "ahmad", "pos": 22296, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "ahmad", "pos": 22454, "wrong": [[0, 3, "القاسم بن عبد الرحمن", 4540, ["namesake"]]]}
 {"book": "ahmad", "pos": 22470, "wrong": [[0, 1, "عبد الله بن مسلم", 3101, ["namesake"]]]}
+{"book": "ahmad", "pos": 22600, "wrong": [[0, 2, "المغيره بن عبد الله", 5636, ["namesake"]]]}
 {"book": "ahmad", "pos": 22716, "wrong": [[0, 3, "عبد الله بن يزيد", 10372, ["namesake"]]]}
 {"book": "ahmad", "pos": 22754, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "ahmad", "pos": 22906, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
+{"book": "ahmad", "pos": 22943, "wrong": [[0, 3, "عمرو بن الاسود", null, ["namesake"]], [0, 8, "عمرو بن الاسود", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 22972, "wrong": [[0, 0, "محمد بن عبيد", 5064, ["namesake"]]]}
 {"book": "ahmad", "pos": 22980, "wrong": [[0, 3, "عبد الله بن يزيد", 10372, ["namesake"]]]}
 {"book": "ahmad", "pos": 22984, "wrong": [[0, 3, "عبد الله بن يزيد", 10372, ["namesake"]]]}
@@ -557,15 +665,20 @@
 {"book": "ahmad", "pos": 23019, "wrong": [[0, 2, "محمد بن عبد الرحمن بن ابي ليلي", 5038, ["namesake"]]]}
 {"book": "ahmad", "pos": 23071, "wrong": [[0, 1, "اسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ahmad", "pos": 23153, "wrong": [[0, 0, "داود بن ابي الفرات", 1669, ["namesake"]]]}
+{"book": "ahmad", "pos": 23272, "wrong": [[0, 3, "محمد بن شرحبيل", 4945, ["namesake"]]]}
 {"book": "ahmad", "pos": 23277, "wrong": [[0, 2, "سعيد بن يزيد", 2142, ["namesake"]]]}
 {"book": "ahmad", "pos": 23279, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]], [0, 2, "سعيد بن يزيد", 2142, ["namesake"]]]}
 {"book": "ahmad", "pos": 23282, "wrong": [[0, 2, "محمد بن سعد الانصاري", 4903, ["namesake"]]]}
+{"book": "ahmad", "pos": 23285, "wrong": [[0, 1, "عبد الله بن وهب", 3164, ["namesake"]]]}
 {"book": "ahmad", "pos": 23377, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 23391, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
+{"book": "ahmad", "pos": 23470, "wrong": [[0, 1, "يونس بن عمرو", 10993, ["namesake"]]]}
 {"book": "ahmad", "pos": 23592, "wrong": [[0, 2, "عبد الله بن محمد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 23625, "wrong": [[0, 1, "عبد الرحمن بن ابي بكر القرشي", 3258, ["namesake"]]]}
 {"book": "ahmad", "pos": 23641, "wrong": [[0, 3, "عباد بن عبد الله بن الزبير", 2706, ["namesake"]]]}
 {"book": "ahmad", "pos": 23673, "wrong": [[0, 2, "يحيي بن عبد الرحمن", 6266, ["namesake"]]]}
+{"book": "ahmad", "pos": 23696, "wrong": [[0, 1, "عبد الله بن محمد", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 23731, "wrong": [[0, 1, "مقاتل بن بشير", 5655, ["namesake"]]]}
 {"book": "ahmad", "pos": 23813, "wrong": [[0, 3, "عبد الله بن عميره", 10321, ["namesake"]]]}
 {"book": "ahmad", "pos": 23833, "wrong": [[0, 3, "خالد بن سلمه المخزومي", 8710, ["namesake"]]]}
 {"book": "ahmad", "pos": 23848, "wrong": [[0, 2, "ابراهيم بن المهاجر", 272, ["namesake"]]]}
@@ -573,6 +686,7 @@
 {"book": "ahmad", "pos": 23898, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 23899, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 23900, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
+{"book": "ahmad", "pos": 23908, "wrong": [[0, 1, "خالد بن سليمان الحضرمي", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 23914, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
 {"book": "ahmad", "pos": 23920, "wrong": [[0, 3, "عباد بن عبد الله بن الزبير", 2706, ["namesake"]]]}
 {"book": "ahmad", "pos": 23921, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
@@ -584,14 +698,20 @@
 {"book": "ahmad", "pos": 24518, "wrong": [[0, 2, "ابي بكر بن محمد", 6634, ["namesake"]]]}
 {"book": "ahmad", "pos": 24560, "wrong": [[0, 2, "ابراهيم بن المهاجر", 272, ["namesake"]]]}
 {"book": "ahmad", "pos": 24615, "wrong": [[0, 3, "خالد بن سلمه المخزومي", 8710, ["namesake"]]]}
+{"book": "ahmad", "pos": 24811, "wrong": [[0, 2, "محمد بن عبد الرحمن الانصاري", 10765, ["namesake"]]]}
+{"book": "ahmad", "pos": 24821, "wrong": [[0, 2, "ابراهيم بن ميمون", 278, ["namesake"]]]}
 {"book": "ahmad", "pos": 24933, "wrong": [[0, 0, "محمد بن عبيد", 5064, ["namesake"]]]}
 {"book": "ahmad", "pos": 24936, "wrong": [[0, 0, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "ahmad", "pos": 25088, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 25238, "wrong": [[0, 1, "الوليد بن ابي هشام", 6167, ["namesake"]]]}
 {"book": "ahmad", "pos": 25359, "wrong": [[0, 3, "عباد بن عبد الله بن الزبير", 2706, ["namesake"]]]}
 {"book": "ahmad", "pos": 25383, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
+{"book": "ahmad", "pos": 25400, "wrong": [[0, 1, "عمران بن يزيد العطار", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 25536, "wrong": [[0, 1, "محمد بن علي", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 25561, "wrong": [[0, 1, "يحيي بن قيس", 6294, ["namesake"]]]}
 {"book": "ahmad", "pos": 25687, "wrong": [[0, 0, "محمد بن يزيد", 5272, ["namesake"]]]}
+{"book": "ahmad", "pos": 25868, "wrong": [[0, 3, "عبد الله بن ابي سعيد المدني", null, ["namesake"]]]}
+{"book": "ahmad", "pos": 25869, "wrong": [[0, 3, "عبد الله بن ابي سعيد المدني", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 25928, "wrong": [[0, 4, "الحسن بن محمد", 10052, ["namesake"]]]}
 {"book": "ahmad", "pos": 25975, "wrong": [[0, 4, "عبد الرحمن بن شيبه", 10398, ["namesake"]]]}
 {"book": "ahmad", "pos": 25982, "wrong": [[0, 4, "عبد الله بن عبد الرحمن بن ابي بكر", 10288, ["namesake"]]]}
@@ -599,17 +719,22 @@
 {"book": "ahmad", "pos": 26011, "wrong": [[0, 4, "عبد الله بن عبد الرحمن بن ابي بكر", 10288, ["namesake"]]]}
 {"book": "ahmad", "pos": 26089, "wrong": [[0, 2, "علي بن زيد", 9162, ["namesake"]]]}
 {"book": "ahmad", "pos": 26148, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
+{"book": "ahmad", "pos": 26185, "wrong": [[2, 5, "مجمع ابني يزيد ابن جاريه", 5344, ["namesake"]]]}
 {"book": "ahmad", "pos": 26229, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 26270, "wrong": [[0, 3, "عبد الله بن الحارث الهاشمي", 9093, ["namesake"]]]}
+{"book": "ahmad", "pos": 26356, "wrong": [[0, 1, "عمران بن يزيد", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 26425, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
+{"book": "ahmad", "pos": 26516, "wrong": [[0, 2, "الربيع بن مالك", null, ["namesake"]]]}
 {"book": "ahmad", "pos": 26609, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ahmad", "pos": 26610, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
+{"book": "ahmad", "pos": 26741, "wrong": [[0, 4, "الحسن بن محمد بن علي", 10052, ["namesake"]]]}
 {"book": "ahmad", "pos": 26750, "wrong": [[0, 4, "المنذر بن المغيره", 5678, ["namesake"]]]}
 {"book": "ahmad", "pos": 26790, "wrong": [[0, 9, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ahmad", "pos": 26797, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 26822, "wrong": [[0, 3, "عبد الله بن عميره", 10321, ["namesake"]]]}
 {"book": "ahmad", "pos": 26823, "wrong": [[0, 3, "عبد الله بن عميره", 10321, ["namesake"]]]}
 {"book": "ahmad", "pos": 26926, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
+{"book": "ahmad", "pos": 26931, "wrong": [[0, 2, "خالد بن محمد", 1544, ["namesake"]]]}
 {"book": "ahmad", "pos": 26959, "wrong": [[0, 3, "محمود بن عمرو", 5370, ["namesake"]]]}
 {"book": "ahmad", "pos": 26968, "wrong": [[0, 1, "علي بن مسلم", 3993, ["namesake"]]]}
 {"book": "ahmad", "pos": 26994, "wrong": [[0, 3, "محمود بن عمرو", 5370, ["namesake"]]]}
@@ -635,6 +760,7 @@
 {"book": "bukhari", "pos": 435, "wrong": [[0, 0, "يحيي بن سليمان", 6246, ["namesake"]]]}
 {"book": "bukhari", "pos": 441, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 476, "wrong": [[0, 2, "عمرو بن عامر", 4203, ["namesake"]]]}
+{"book": "bukhari", "pos": 502, "wrong": [[0, 2, "عثمان بن ابي رواد اخي عبد العزيز", 3745, ["namesake"]]]}
 {"book": "bukhari", "pos": 511, "wrong": [[0, 2, "خالد بن عبد الرحمن", 1517, ["namesake"]]]}
 {"book": "bukhari", "pos": 526, "wrong": [[0, 0, "عبد العزيز بن عبد الله", 9768, ["namesake"]]]}
 {"book": "bukhari", "pos": 626, "wrong": [[0, 1, "اسماعيل بن جعفر", 9913, ["namesake"]]]}
@@ -645,7 +771,7 @@
 {"book": "bukhari", "pos": 853, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "bukhari", "pos": 859, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]], [0, 2, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "bukhari", "pos": 946, "wrong": [[0, 0, "يحيي بن سليمان", 6246, ["namesake"]]]}
-{"book": "bukhari", "pos": 962, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
+{"book": "bukhari", "pos": 962, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]], [0, 2, "ابي عبد الله بن المثني", 3065, ["name"]]]}
 {"book": "bukhari", "pos": 986, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "bukhari", "pos": 992, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 997, "wrong": [[0, 1, "حماد بن زيد", 1375, ["namesake"]]]}
@@ -701,22 +827,26 @@
 {"book": "bukhari", "pos": 2397, "wrong": [[0, 0, "محمد بن عبيد الله", 9407, ["namesake"]]]}
 {"book": "bukhari", "pos": 2398, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 2408, "wrong": [[0, 0, "عبد العزيز بن عبد الله", 9768, ["namesake"]]]}
+{"book": "bukhari", "pos": 2426, "wrong": [[0, 3, "عباد بن عبد الله", 2706, ["namesake"]]]}
 {"book": "bukhari", "pos": 2450, "wrong": [[0, 3, "هشام بن زيد", 6017, ["namesake"]]]}
 {"book": "bukhari", "pos": 2493, "wrong": [[0, 1, "عمر بن سعيد", 10590, ["namesake"]]]}
 {"book": "bukhari", "pos": 2534, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 2549, "wrong": [[0, 8, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 2596, "wrong": [[0, 1, "محمد بن سابق", 9370, ["namesake"]]]}
 {"book": "bukhari", "pos": 2617, "wrong": [[0, 0, "محمد بن عبد الله", null, ["namesake"]]]}
+{"book": "bukhari", "pos": 2635, "wrong": [[0, 3, "عنبسه بن سعيد", 9821, ["namesake"]]]}
 {"book": "bukhari", "pos": 2695, "wrong": [[0, 0, "عبد العزيز بن عبد الله", 9768, ["namesake"]]]}
 {"book": "bukhari", "pos": 2752, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 2822, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 2847, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 2894, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
+{"book": "bukhari", "pos": 2917, "wrong": [[0, 3, "القاسم بن عاصم الكليبي - وانا لحديث القاسم احفظ -", 4537, ["namesake"]]]}
 {"book": "bukhari", "pos": 2979, "wrong": [[0, 0, "يحيي بن سليمان", 6246, ["namesake"]]]}
 {"book": "bukhari", "pos": 2995, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 3005, "wrong": [[0, 0, "يحيي بن سليمان", 6246, ["namesake"]]]}
 {"book": "bukhari", "pos": 3033, "wrong": [[0, 0, "عبد العزيز بن عبد الله", 9768, ["namesake"]]]}
 {"book": "bukhari", "pos": 3038, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
+{"book": "bukhari", "pos": 3096, "wrong": [[0, 0, "علي بن عبد الله", 3960, ["namesake"]]]}
 {"book": "bukhari", "pos": 3100, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 3124, "wrong": [[0, 0, "يحيي بن سليمان", 6246, ["namesake"]]]}
 {"book": "bukhari", "pos": 3137, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
@@ -734,7 +864,7 @@
 {"book": "bukhari", "pos": 3408, "wrong": [[0, 0, "عبد العزيز بن عبد الله", 9768, ["namesake"]]]}
 {"book": "bukhari", "pos": 3437, "wrong": [[0, 0, "يحيي بن سليمان", 6246, ["namesake"]]]}
 {"book": "bukhari", "pos": 3444, "wrong": [[0, 0, "يحيي بن سليمان", 6246, ["namesake"]]]}
-{"book": "bukhari", "pos": 3460, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
+{"book": "bukhari", "pos": 3460, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]], [0, 2, "ابي عبد الله بن المثني", 3065, ["name"]]]}
 {"book": "bukhari", "pos": 3480, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "bukhari", "pos": 3484, "wrong": [[0, 5, "يحيي بن سليمان", 6246, ["namesake"]]]}
 {"book": "bukhari", "pos": 3512, "wrong": [[0, 0, "عبد العزيز بن عبد الله", 9768, ["namesake"]]]}
@@ -755,9 +885,11 @@
 {"book": "bukhari", "pos": 3762, "wrong": [[0, 1, "ابراهيم بن يوسف", 287, ["namesake"]]]}
 {"book": "bukhari", "pos": 3792, "wrong": [[0, 2, "عبد العزيز بن عبد الله بن ابي سلمه", 3010, ["namesake"]]]}
 {"book": "bukhari", "pos": 3883, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
+{"book": "bukhari", "pos": 3895, "wrong": [[0, 0, "محمد بن هشام ابو عبد الله", 9446, ["namesake"]]]}
 {"book": "bukhari", "pos": 3913, "wrong": [[0, 2, "يعقوب بن عبد الرحمن الزهري", 6453, ["namesake"]]]}
 {"book": "bukhari", "pos": 4010, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 4016, "wrong": [[0, 1, "معاذ بن معاذ", 5553, ["namesake"]]]}
+{"book": "bukhari", "pos": 4032, "wrong": [[0, 0, "عبد الله بن ابي شيبه العبسي", 3537, ["name"]]]}
 {"book": "bukhari", "pos": 4043, "wrong": [[0, 0, "يحيي بن سليمان", 6246, ["namesake"]]]}
 {"book": "bukhari", "pos": 4071, "wrong": [[0, 0, "يحيي بن سليمان", 6246, ["namesake"]]]}
 {"book": "bukhari", "pos": 4117, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
@@ -778,6 +910,7 @@
 {"book": "bukhari", "pos": 4689, "wrong": [[0, 3, "سعيد بن جبير", 8832, ["namesake"]]]}
 {"book": "bukhari", "pos": 4758, "wrong": [[0, 6, "الحسن بن محمد", 10052, ["namesake"]]]}
 {"book": "bukhari", "pos": 4768, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
+{"book": "bukhari", "pos": 4777, "wrong": [[2, 4, "مجمع ابني يزيد بن جاريه", 5344, ["namesake"]]]}
 {"book": "bukhari", "pos": 4821, "wrong": [[0, 0, "عبد العزيز بن عبد الله", 9768, ["namesake"]]]}
 {"book": "bukhari", "pos": 4826, "wrong": [[0, 0, "عبد الله بن محمد", 3076, ["namesake"]]]}
 {"book": "bukhari", "pos": 4853, "wrong": [[0, 0, "عبد العزيز بن عبد الله", 9768, ["namesake"]]]}
@@ -890,14 +1023,22 @@
 {"book": "darimi", "pos": 230, "wrong": [[0, 1, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "darimi", "pos": 236, "wrong": [[0, 0, "محمد بن عيسى", 9425, ["namesake"]]]}
 {"book": "darimi", "pos": 241, "wrong": [[3, 0, "محمد بن عبد الله", null, ["namesake"]]]}
+{"book": "darimi", "pos": 243, "wrong": [[0, 3, "محمد بن بشر", null, ["namesake"]]]}
 {"book": "darimi", "pos": 247, "wrong": [[0, 3, "عبد الله بن ربيعة", 2855, ["namesake"]]]}
+{"book": "darimi", "pos": 251, "wrong": [[0, 0, "أحمد بن أسد أبو عاصم", null, ["namesake"]]]}
+{"book": "darimi", "pos": 252, "wrong": [[0, 0, "أحمد بن أسد أبو عاصم", null, ["namesake"]]]}
 {"book": "darimi", "pos": 254, "wrong": [[0, 3, "عبد الله بن ربيعة", 2855, ["namesake"]]]}
 {"book": "darimi", "pos": 256, "wrong": [[0, 3, "عبد الرحمن بن ميسرة", 3429, ["namesake"]]]}
+{"book": "darimi", "pos": 260, "wrong": [[0, 2, "إبراهيم بن عيسى", null, ["namesake"]]]}
 {"book": "darimi", "pos": 284, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
+{"book": "darimi", "pos": 297, "wrong": [[0, 0, "أحمد بن أسد أبو عاصم", null, ["namesake"]]]}
+{"book": "darimi", "pos": 300, "wrong": [[0, 0, "أحمد بن أسد", null, ["namesake"]]]}
 {"book": "darimi", "pos": 315, "wrong": [[0, 0, "إبراهيم بن إسحاق", 173, ["namesake"]]]}
 {"book": "darimi", "pos": 316, "wrong": [[0, 0, "إبراهيم بن إسحاق", 173, ["namesake"]]]}
 {"book": "darimi", "pos": 326, "wrong": [[0, 0, "محمد بن أحمد", 9335, ["namesake"]]]}
 {"book": "darimi", "pos": 332, "wrong": [[0, 0, "بشر بن الحكم", 679, ["namesake"]]]}
+{"book": "darimi", "pos": 365, "wrong": [[0, 3, "عمرو بن كثير", null, ["namesake"]]]}
+{"book": "darimi", "pos": 385, "wrong": [[0, 0, "يحيى بن بسطام", null, ["namesake"]]]}
 {"book": "darimi", "pos": 392, "wrong": [[0, 0, "محمد بن أحمد", 9335, ["namesake"]]]}
 {"book": "darimi", "pos": 420, "wrong": [[0, 0, "إبراهيم بن إسحاق", 173, ["namesake"]]]}
 {"book": "darimi", "pos": 427, "wrong": [[0, 0, "محمد بن المبارك", 5166, ["namesake"]]]}
@@ -909,6 +1050,7 @@
 {"book": "darimi", "pos": 500, "wrong": [[0, 0, "محمد بن أحمد", 9335, ["namesake"]]]}
 {"book": "darimi", "pos": 503, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "darimi", "pos": 520, "wrong": [[0, 0, "محمد بن سعيد", 4908, ["namesake"]]]}
+{"book": "darimi", "pos": 540, "wrong": [[0, 3, "سليم بن حنظلة", null, ["namesake"]]]}
 {"book": "darimi", "pos": 567, "wrong": [[0, 0, "إبراهيم بن إسحاق", 173, ["namesake"]]]}
 {"book": "darimi", "pos": 570, "wrong": [[0, 0, "إبراهيم بن إسحاق", 173, ["namesake"]]]}
 {"book": "darimi", "pos": 578, "wrong": [[0, 1, "إسماعيل بن جعفر المدني", 9913, ["namesake"]]]}
@@ -945,7 +1087,9 @@
 {"book": "darimi", "pos": 1133, "wrong": [[0, 0, "محمد بن عيسى", 9425, ["namesake"]]]}
 {"book": "darimi", "pos": 1138, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "darimi", "pos": 1148, "wrong": [[0, 0, "عبيد الله بن موسى", 3639, ["namesake"]]]}
+{"book": "darimi", "pos": 1161, "wrong": [[0, 1, "خالد بن رباح", null, ["namesake"]]]}
 {"book": "darimi", "pos": 1182, "wrong": [[0, 0, "محمد بن يزيد", 9455, ["namesake"]], [1, 0, "محمد بن يزيد", 9455, ["namesake"]], [2, 0, "محمد بن يزيد", 9455, ["namesake"]], [3, 0, "محمد بن يزيد", 9455, ["namesake"]]]}
+{"book": "darimi", "pos": 1186, "wrong": [[0, 1, "يزيد بن زاذي", null, ["namesake"]]]}
 {"book": "darimi", "pos": 1210, "wrong": [[0, 0, "محمد بن يزيد", null, ["namesake"]]]}
 {"book": "darimi", "pos": 1214, "wrong": [[0, 0, "محمد بن المبارك", 5166, ["namesake"]]]}
 {"book": "darimi", "pos": 1272, "wrong": [[0, 2, "علي بن علي", 3971, ["namesake"]]]}
@@ -966,7 +1110,7 @@
 {"book": "darimi", "pos": 1612, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "darimi", "pos": 1629, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
 {"book": "darimi", "pos": 1675, "wrong": [[0, 1, "إسماعيل بن زكريا", 9917, ["namesake"]]]}
-{"book": "darimi", "pos": 1730, "wrong": [[0, 3, "أبو بكر بن نافع", 6637, ["namesake"]]]}
+{"book": "darimi", "pos": 1730, "wrong": [[0, 2, "يحيى بن سالم", 6260, ["namesake"]], [0, 3, "أبو بكر بن نافع", 6637, ["namesake"]]]}
 {"book": "darimi", "pos": 1739, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]], [0, 4, "عاصم بن عمر", 2649, ["namesake"]]]}
 {"book": "darimi", "pos": 1758, "wrong": [[0, 0, "محمد بن أحمد", 9335, ["namesake"]]]}
 {"book": "darimi", "pos": 1764, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
@@ -977,29 +1121,34 @@
 {"book": "darimi", "pos": 1843, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "darimi", "pos": 1848, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "darimi", "pos": 1908, "wrong": [[0, 0, "محمد بن أحمد", 9335, ["namesake"]]]}
+{"book": "darimi", "pos": 1909, "wrong": [[0, 0, "الأسود بن عامر", 498, ["namesake"]]]}
 {"book": "darimi", "pos": 1910, "wrong": [[0, 0, "محمد بن أحمد", 9335, ["namesake"]]]}
 {"book": "darimi", "pos": 1921, "wrong": [[0, 2, "عبد الله بن يزيد", 10372, ["namesake"]]]}
 {"book": "darimi", "pos": 1931, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
 {"book": "darimi", "pos": 1947, "wrong": [[0, 0, "محمد بن سعيد", 4908, ["namesake"]]]}
+{"book": "darimi", "pos": 1977, "wrong": [[0, 0, "عبد الله بن خالد", null, ["namesake"]]]}
 {"book": "darimi", "pos": 1982, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
 {"book": "darimi", "pos": 1987, "wrong": [[0, 0, "محمد بن أحمد", 9335, ["namesake"]]]}
 {"book": "darimi", "pos": 2051, "wrong": [[0, 0, "محمد بن المبارك", 5166, ["namesake"]]]}
 {"book": "darimi", "pos": 2074, "wrong": [[0, 4, "عبد الله بن كعب", 3048, ["namesake"]]]}
 {"book": "darimi", "pos": 2076, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
+{"book": "darimi", "pos": 2135, "wrong": [[0, 0, "محمد بن كثير البصري", 9430, ["namesake"]]]}
 {"book": "darimi", "pos": 2141, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
 {"book": "darimi", "pos": 2146, "wrong": [[0, 0, "محمد بن أحمد", 9335, ["namesake"]]]}
 {"book": "darimi", "pos": 2167, "wrong": [[0, 5, "حمزة بن عمرو الأسلمي", 1404, ["namesake"]]]}
 {"book": "darimi", "pos": 2172, "wrong": [[0, 4, "عبد الله بن عبد الرحمن بن أبي بكر", 10288, ["namesake"]]]}
+{"book": "darimi", "pos": 2198, "wrong": [[0, 3, "محمد بن قيس", null, ["namesake"]]]}
 {"book": "darimi", "pos": 2201, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
 {"book": "darimi", "pos": 2205, "wrong": [[0, 1, "يحيى بن عبد الرحمن", 10958, ["namesake"]]]}
 {"book": "darimi", "pos": 2241, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "darimi", "pos": 2256, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
 {"book": "darimi", "pos": 2298, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
+{"book": "darimi", "pos": 2346, "wrong": [[0, 0, "أحمد بن عبد الله", null, ["namesake"]]]}
 {"book": "darimi", "pos": 2377, "wrong": [[0, 4, "عبد الله بن مالك", 3064, ["namesake"]]]}
 {"book": "darimi", "pos": 2392, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "darimi", "pos": 2415, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "darimi", "pos": 2417, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
-{"book": "darimi", "pos": 2440, "wrong": [[0, 0, "القاسم بن كثير", 4553, ["namesake"]], [0, 2, "عبد الله بن سليمان", 2903, ["namesake"]]]}
+{"book": "darimi", "pos": 2440, "wrong": [[0, 0, "القاسم بن كثير", 4553, ["namesake"]], [0, 2, "عبد الله بن سليمان", 2903, ["namesake"]], [0, 3, "مالك بن عبد الله", null, ["namesake"]]]}
 {"book": "darimi", "pos": 2443, "wrong": [[0, 0, "القاسم بن كثير", 4553, ["namesake"]]]}
 {"book": "darimi", "pos": 2449, "wrong": [[0, 0, "القاسم بن كثير", 4553, ["namesake"]]]}
 {"book": "darimi", "pos": 2453, "wrong": [[0, 0, "محمد بن المبارك", 5166, ["namesake"]]]}
@@ -1011,6 +1160,7 @@
 {"book": "darimi", "pos": 2647, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
 {"book": "darimi", "pos": 2650, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
 {"book": "darimi", "pos": 2654, "wrong": [[0, 0, "عبد الله بن الزبير", 2863, ["namesake"]]]}
+{"book": "darimi", "pos": 2685, "wrong": [[0, 0, "يحيى بن بسطام", null, ["namesake"]]]}
 {"book": "darimi", "pos": 2687, "wrong": [[0, 0, "أحمد بن خالد", 9840, ["namesake"]]]}
 {"book": "darimi", "pos": 2691, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "darimi", "pos": 2702, "wrong": [[0, 2, "محمد بن عبد الرحمن بن أبي ليلى", 5038, ["namesake"]]]}
@@ -1020,31 +1170,44 @@
 {"book": "darimi", "pos": 2750, "wrong": [[0, 1, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "darimi", "pos": 2759, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "darimi", "pos": 2769, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
+{"book": "darimi", "pos": 2811, "wrong": [[0, 3, "سويد بن الحارث", null, ["namesake"]]]}
 {"book": "darimi", "pos": 2818, "wrong": [[0, 4, "عبد الله بن أبي طلحة", 2928, ["namesake"]]]}
 {"book": "darimi", "pos": 3055, "wrong": [[0, 0, "محمد بن عيسى", 9425, ["namesake"]], [1, 0, "محمد بن عيسى", 9425, ["namesake"]]]}
 {"book": "darimi", "pos": 3067, "wrong": [[0, 0, "محمد بن عيسى", 9425, ["namesake"]]]}
 {"book": "darimi", "pos": 3121, "wrong": [[0, 1, "محمد بن عبد الله", null, ["namesake"]]]}
 {"book": "darimi", "pos": 3124, "wrong": [[0, 3, "القاسم بن عبد الرحمن", null, ["namesake"]]]}
+{"book": "darimi", "pos": 3133, "wrong": [[0, 2, "محمد بن سالم", 4898, ["namesake"]]]}
 {"book": "darimi", "pos": 3182, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
 {"book": "darimi", "pos": 3188, "wrong": [[0, 0, "محمد بن عيسى", 9425, ["namesake"]]]}
 {"book": "darimi", "pos": 3189, "wrong": [[0, 0, "محمد بن عيسى", 9425, ["namesake"]]]}
 {"book": "darimi", "pos": 3207, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
+{"book": "darimi", "pos": 3231, "wrong": [[0, 3, "القاسم بن عمر", null, ["namesake"]]]}
 {"book": "darimi", "pos": 3263, "wrong": [[0, 1, "محمد بن عبد الله", null, ["namesake"]]]}
 {"book": "darimi", "pos": 3351, "wrong": [[0, 1, "خالد بن عبد الله", 8711, ["namesake"]], [0, 3, "القاسم بن عبد الرحمن", null, ["namesake"]]]}
 {"book": "darimi", "pos": 3355, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
 {"book": "darimi", "pos": 3368, "wrong": [[0, 2, "الحسن بن عبيد الله", 1158, ["namesake"]]]}
 {"book": "darimi", "pos": 3390, "wrong": [[0, 0, "محمد بن يزيد", 9455, ["namesake"]]]}
 {"book": "darimi", "pos": 3427, "wrong": [[0, 0, "محمد بن سعيد", 4908, ["namesake"]]]}
+{"book": "darimi", "pos": 3447, "wrong": [[0, 2, "أبو يحيى سليم بن عامر", 2224, ["name"]]]}
+{"book": "darimi", "pos": 3450, "wrong": [[0, 3, "سليم بن حنظلة البكري", null, ["namesake"]]]}
+{"book": "darimi", "pos": 3498, "wrong": [[0, 0, "يحيى بن بسطام", null, ["namesake"]]]}
+{"book": "darimi", "pos": 3499, "wrong": [[0, 0, "يحيى بن بسطام", null, ["namesake"]], [1, 0, "يحيى بن بسطام", null, ["namesake"]]]}
 {"book": "darimi", "pos": 3500, "wrong": [[0, 3, "محمد بن كعب القرظي", 5164, ["namesake"]]]}
+{"book": "darimi", "pos": 3503, "wrong": [[0, 0, "يحيى بن بسطام", null, ["namesake"]], [1, 0, "يحيى بن بسطام", null, ["namesake"]]]}
 {"book": "darimi", "pos": 3505, "wrong": [[0, 3, "محمد بن كعب القرظي", 5164, ["namesake"]]]}
+{"book": "darimi", "pos": 3506, "wrong": [[0, 0, "يحيى بن بسطام", null, ["namesake"]]]}
+{"book": "darimi", "pos": 3508, "wrong": [[0, 0, "يحيى بن بسطام", null, ["namesake"]], [1, 0, "يحيى بن بسطام", null, ["namesake"]]]}
+{"book": "darimi", "pos": 3518, "wrong": [[0, 0, "يحيى بن بسطام", null, ["namesake"]], [1, 0, "يحيى بن بسطام", null, ["namesake"]]]}
 {"book": "darimi", "pos": 3536, "wrong": [[0, 2, "يزيد بن عبد الرحمن", 6756, ["namesake"]], [1, 2, "يزيد بن عبد الرحمن", 6756, ["namesake"]]]}
 {"book": "darimi", "pos": 3542, "wrong": [[0, 0, "عثمان بن محمد", 3775, ["namesake"]]]}
 {"book": "darimi", "pos": 3558, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 27, "wrong": [[0, 1, "محمد بن خالد بن عبد الله", 4856, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 62, "wrong": [[0, 5, "عبد الرحمن بن يزيد", 3445, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 69, "wrong": [[0, 1, "محمد بن عبد الله بن يزيد", 5015, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 72, "wrong": [[0, 5, "عبد الرحمن بن عبد الله", 3348, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 74, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 75, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 88, "wrong": [[0, 0, "إبراهيم بن إسحاق الأنماطي الزاهد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 94, "wrong": [[0, 1, "محمد بن رافع", 4882, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 98, "wrong": [[0, 2, "أبو بكر بن نافع العمري", 6637, ["namesake"]], [1, 2, "أبو بكر بن نافع العمري", 6637, ["namesake"]], [2, 2, "أبو بكر بن نافع العمري", 6637, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 109, "wrong": [[0, 1, "الحسين بن الحسن المروزي", 8675, ["namesake"]]]}
@@ -1052,14 +1215,19 @@
 {"book": "ibn_hibban", "pos": 255, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 259, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 266, "wrong": [[0, 0, "أحمد بن علي", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 383, "wrong": [[0, 0, "علي بن سعيد العسكري", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 426, "wrong": [[0, 3, "عبد الله بن كيسان", 3055, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 466, "wrong": [[0, 1, "إسماعيل بن يزيد القطان", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 503, "wrong": [[0, 7, "محمد بن عبد الله", 5001, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 521, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 546, "wrong": [[0, 0, "بكر بن محمد بن عبد الوهاب القزاز", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 557, "wrong": [[0, 1, "الحسن بن محمد بن الصباح", 1185, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 587, "wrong": [[0, 2, "حماد بن زيد", 1375, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 639, "wrong": [[0, 0, "محمد بن المسيب بن إسحاق", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 650, "wrong": [[0, 3, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 686, "wrong": [[0, 5, "عامر بن عبد الله", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 699, "wrong": [[0, 1, "أحمد بن منيع", 143, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 704, "wrong": [[0, 3, "يونس بن عمرو", 10993, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 745, "wrong": [[1, 0, "عمر بن سعيد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 765, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 768, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
@@ -1068,26 +1236,37 @@
 {"book": "ibn_hibban", "pos": 785, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]], [1, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 789, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]], [1, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 811, "wrong": [[0, 1, "محمد بن رافع", 4882, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 818, "wrong": [[0, 0, "محمد بن المسيب بن إسحاق", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 841, "wrong": [[0, 1, "محمد بن عبد ربه", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 848, "wrong": [[0, 4, "محمد بن كعب القرظي", 5164, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 856, "wrong": [[0, 1, "موسى بن إسماعيل", 9547, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 867, "wrong": [[0, 2, "محمد بن الزبرقان", 9368, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 887, "wrong": [[0, 1, "موسى بن إسماعيل", 9547, ["namesake"]], [1, 1, "موسى بن إسماعيل", 9547, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 897, "wrong": [[0, 4, "عبد الله بن كيسان", 3056, ["namesake"]]]}
-{"book": "ibn_hibban", "pos": 922, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 922, "wrong": [[0, 0, "محمد بن يزيد الزرقي", null, ["namesake"]], [0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 925, "wrong": [[0, 0, "بكر بن محمد بن عبد الوهاب القزاز", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 942, "wrong": [[0, 2, "إبراهيم بن يزيد", 285, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 950, "wrong": [[0, 6, "عبد الرحمن بن يزيد", 3445, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 961, "wrong": [[0, 0, "محمد بن المسيب بن إسحاق", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 964, "wrong": [[0, 0, "إبراهيم بن إسحاق الأنماطي", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 973, "wrong": [[0, 1, "موسى بن إسماعيل", 9547, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 981, "wrong": [[0, 1, "محمد بن خنيس الغزي", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 997, "wrong": [[0, 1, "موسى بن إسماعيل", 9547, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1006, "wrong": [[0, 1, "موسى بن إسماعيل", 9547, ["namesake"]], [1, 1, "موسى بن إسماعيل", 9547, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1008, "wrong": [[0, 5, "يعقوب بن عبد الله", 6450, ["namesake"]], [1, 5, "يعقوب بن عبد الله", 6450, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1081, "wrong": [[0, 2, "عبد العزيز بن عبد الله بن أبي سلمة", 3010, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1137, "wrong": [[0, 5, "شرحبيل بن سعد الأنصاري", 8973, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 1158, "wrong": [[0, 1, "محمد بن عبد ربه", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1203, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1212, "wrong": [[0, 1, "محمد بن عبد الأعلى", 5022, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 1241, "wrong": [[0, 5, "عبد الله بن عبد الله", 9107, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 1264, "wrong": [[0, 0, "أبو بكر عمر بن سعيد بن سنان", null, ["name"]]]}
+{"book": "ibn_hibban", "pos": 1318, "wrong": [[0, 0, "إبراهيم بن محمد بن عباد الغزال", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1337, "wrong": [[0, 1, "محمد بن رافع", 4882, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1340, "wrong": [[0, 2, "داود بن أبي الفرات", 1669, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1349, "wrong": [[0, 1, "محمد بن خالد بن عبد الله", 4856, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 1359, "wrong": [[0, 1, "محمد بن خلاد", 4874, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 1464, "wrong": [[0, 0, "يحيى بن عمرو", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1487, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1518, "wrong": [[0, 3, "عمرو بن الحارث", 4163, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 1543, "wrong": [[0, 1, "محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
@@ -1112,7 +1291,9 @@
 {"book": "ibn_hibban", "pos": 1973, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2023, "wrong": [[0, 1, "موسى بن إسماعيل", 9547, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2075, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 2086, "wrong": [[0, 1, "أحمد بن إبراهيم النكري الدورقي", 51, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2197, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 2203, "wrong": [[1, 1, "عمر بن موسى الحادي", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2221, "wrong": [[0, 3, "عبد الله بن يزيد", 10372, ["namesake"]], [1, 3, "عبد الله بن يزيد", 10372, ["namesake"]], [2, 3, "عبد الله بن يزيد", 10372, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2222, "wrong": [[0, 5, "عبد الله بن يزيد", 10372, ["namesake"]], [1, 5, "عبد الله بن يزيد", 10372, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2279, "wrong": [[1, 2, "حماد بن زيد", 1375, ["namesake"]]]}
@@ -1124,6 +1305,7 @@
 {"book": "ibn_hibban", "pos": 2417, "wrong": [[0, 1, "موسى بن إسماعيل", 9547, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2425, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2430, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 2438, "wrong": [[1, 1, "عمر بن موسى الحادي", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2448, "wrong": [[0, 0, "إبراهيم بن إسحاق الأنماطي", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2467, "wrong": [[0, 1, "عمرو بن عثمان", 9228, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2470, "wrong": [[0, 3, "عمرو بن دينار", 9214, ["namesake"]]]}
@@ -1133,40 +1315,50 @@
 {"book": "ibn_hibban", "pos": 2569, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2626, "wrong": [[0, 1, "بشر بن الحكم", 679, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2663, "wrong": [[0, 3, "عبد الله بن كيسان", 3055, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 2665, "wrong": [[0, 2, "إبراهيم بن المغيرة", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2666, "wrong": [[1, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2676, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2696, "wrong": [[0, 3, "عبد الله بن كيسان", 3055, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2737, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2770, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2778, "wrong": [[0, 1, "الحسن بن محمد", 1185, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 2785, "wrong": [[0, 0, "أبو سعيد عبد الكبير بن عمر الخطابي", null, ["name"]]]}
 {"book": "ibn_hibban", "pos": 2876, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2903, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2926, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]], [1, 0, "عبد الله بن محمد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2948, "wrong": [[0, 0, "يحيى بن محمد بن عمرو", null, ["namesake"]], [0, 2, "عمرو بن الحارث", 4161, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 2990, "wrong": [[0, 1, "إبراهيم بن يوسف", 289, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 2998, "wrong": [[0, 0, "محمد بن المسيب بن إسحاق", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3021, "wrong": [[0, 0, "إبراهيم بن إسحاق الأنماطي", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3042, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3148, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3170, "wrong": [[0, 1, "محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3193, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3222, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 3277, "wrong": [[0, 0, "محمد بن المسيب بن إسحاق", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3291, "wrong": [[1, 1, "محمد بن المثنى", 5168, ["namesake"]], [3, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 3301, "wrong": [[0, 0, "محمد بن المسيب بن إسحاق", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3326, "wrong": [[0, 1, "محمد بن رافع", 4882, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3329, "wrong": [[0, 3, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3382, "wrong": [[0, 3, "عبد العزيز بن عبد الله بن أبي سلمة", 3010, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3389, "wrong": [[0, 1, "الحسن بن محمد بن الصباح", 1185, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 3421, "wrong": [[0, 2, "يحيى بن السكن", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3477, "wrong": [[0, 1, "محمد بن عبد الله بن يزيد", 5015, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 3483, "wrong": [[0, 4, "عبد الرحمن بن أبي بكر", 3260, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3486, "wrong": [[0, 4, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3498, "wrong": [[0, 1, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3500, "wrong": [[0, 0, "يحيى بن محمد بن عمرو", null, ["namesake"]], [0, 2, "عمرو بن الحارث", 4161, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3507, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3569, "wrong": [[0, 6, "عباد بن عبد الله بن الزبير", 2706, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3611, "wrong": [[0, 8, "حمزة بن عمرو الأسلمي", 1404, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 3691, "wrong": [[0, 1, "أحمد بن الوليد الكرخي", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3709, "wrong": [[0, 5, "موسى بن طلحة", 5757, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3713, "wrong": [[0, 1, "عمرو بن عثمان", 9228, ["namesake"]], [1, 1, "عمرو بن عثمان", 9228, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3733, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3735, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3823, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 3893, "wrong": [[0, 1, "محمد بن عبد الله بن يزيد", 5015, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 3914, "wrong": [[0, 0, "محمد بن سعيد بن سنان", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3953, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3956, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3961, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
@@ -1178,26 +1370,38 @@
 {"book": "ibn_hibban", "pos": 4032, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4037, "wrong": [[0, 1, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4040, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
-{"book": "ibn_hibban", "pos": 4120, "wrong": [[0, 3, "محمد بن موسى", 5220, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4117, "wrong": [[0, 3, "رجاء بن الحارث", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4120, "wrong": [[0, 3, "محمد بن موسى", 5220, ["namesake"]], [0, 4, "سعيد بن إسحاق", 2008, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4129, "wrong": [[0, 2, "عمر بن عاصم", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4149, "wrong": [[0, 3, "عبد الله بن الأسود", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4165, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4209, "wrong": [[0, 5, "عمر بن عبيد الله", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4212, "wrong": [[0, 5, "عمر بن عبيد الله بن معمر", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4225, "wrong": [[0, 5, "عمر بن عبيد الله", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4270, "wrong": [[0, 1, "محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4282, "wrong": [[0, 3, "عمر بن الحارث", 4163, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4323, "wrong": [[0, 5, "عبد الله بن الحارث بن نوفل", 9093, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4325, "wrong": [[0, 5, "حجاج بن حجاج", 10031, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4333, "wrong": [[0, 4, "عبد الله بن يزيد", 10372, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4334, "wrong": [[0, 5, "عبد الله بن يزيد", 10372, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4356, "wrong": [[0, 3, "عبد الله بن كيسان", 3055, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4358, "wrong": [[1, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4379, "wrong": [[0, 0, "عمر بن سعيد", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4461, "wrong": [[0, 5, "عبد الرحمن بن أبي بكر الصديق", 9748, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4472, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4473, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4491, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4512, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
-{"book": "ibn_hibban", "pos": 4513, "wrong": [[0, 2, "محمد بن سلمة", 4917, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4513, "wrong": [[0, 1, "محمد بن الحارث البزار", null, ["namesake"]], [0, 2, "محمد بن سلمة", 4917, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4579, "wrong": [[2, 4, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4612, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4634, "wrong": [[0, 1, "الحسين بن الحسن المروزي", 8675, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4671, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4709, "wrong": [[0, 5, "عبد الرحمن بن مسعود", null, ["namesake"]], [1, 5, "عبد الرحمن بن مسعود", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4739, "wrong": [[0, 0, "محمد بن عدي", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4786, "wrong": [[0, 2, "يحيى بن السكن", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4795, "wrong": [[0, 4, "عمرو بن سعيد", 9216, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 4797, "wrong": [[0, 0, "محمد بن المسيب بن إسحاق", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4815, "wrong": [[0, 4, "عبيد الله بن عمر", 3623, ["namesake"]], [1, 4, "عبيد الله بن عمر", 3623, ["namesake"]], [2, 4, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4829, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 4832, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
@@ -1220,17 +1424,26 @@
 {"book": "ibn_hibban", "pos": 5203, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5211, "wrong": [[0, 4, "عبد الله بن وهب", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5246, "wrong": [[0, 6, "عبد الله بن كعب", 3048, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5267, "wrong": [[0, 2, "إبراهيم بن المغيرة ختن بن المبارك", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5330, "wrong": [[0, 4, "الربيع بن عبد الله", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5337, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5356, "wrong": [[0, 0, "بكر بن محمد بن عبد الوهاب أبو عمر القزاز", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5369, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5383, "wrong": [[0, 0, "إبراهيم بن إسحاق الأنماطي الشيخ الصالح", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5388, "wrong": [[0, 0, "إبراهيم بن إسحاق الأنماطي", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5389, "wrong": [[0, 3, "عبد الله بن كيسان", 3055, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5390, "wrong": [[0, 4, "عامر بن جشيب", 2663, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5421, "wrong": [[0, 4, "شرحبيل بن سعد الأنصاري", 8973, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5430, "wrong": [[0, 0, "إبراهيم بن محمد بن عباد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5434, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5441, "wrong": [[0, 0, "أحمد بن علي بن علي بن المثنى", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5443, "wrong": [[0, 1, "الحسن بن محمد بن الصباح", 1185, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5449, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5464, "wrong": [[0, 0, "عمر بن سعيد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5477, "wrong": [[0, 1, "الحسن بن محمد بن الصباح", 1185, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5489, "wrong": [[0, 0, "احمد بن على المثنى", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5497, "wrong": [[2, 1, "أحمد بن منيع", 143, ["namesake"]], [3, 1, "أحمد بن منيع", 143, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5500, "wrong": [[0, 0, "محمد بن المسيب بن إسحاق", null, ["namesake"]], [1, 0, "محمد بن المسيب بن إسحاق", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5518, "wrong": [[0, 6, "عبد الله بن عبد الرحمن بن أبي بكر", 10288, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5519, "wrong": [[0, 5, "عبد الله بن عبد الرحمن بن أبي بكر الصديق", 10288, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5526, "wrong": [[0, 1, "محمد بن عبد الله", null, ["namesake"]]]}
@@ -1238,25 +1451,35 @@
 {"book": "ibn_hibban", "pos": 5557, "wrong": [[0, 1, "محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5590, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5659, "wrong": [[0, 1, "الحسن بن محمد بن الصباح", 1185, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5685, "wrong": [[0, 3, "يونس بن عمرو", 10993, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5692, "wrong": [[0, 1, "أحمد بن سيار", 45, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5729, "wrong": [[0, 4, "نافع بن الحارث", 9588, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5734, "wrong": [[0, 5, "عمرو بن سعيد", 9216, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5768, "wrong": [[0, 1, "عمرو بن عثمان القرشي", 9228, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5814, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5822, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5838, "wrong": [[1, 0, "عمر بن سعيد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5850, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5861, "wrong": [[0, 1, "محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5891, "wrong": [[0, 0, "محمد بن خالد الفارسي بدارا من ديار ربيعة", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5898, "wrong": [[0, 1, "موسى بن إسماعيل", 9547, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5904, "wrong": [[0, 4, "نافع بن الحارث", 9588, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5928, "wrong": [[0, 1, "موسى بن إسماعيل", 9547, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5929, "wrong": [[1, 1, "محمد بن سهل", 4928, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 5937, "wrong": [[0, 2, "حماد بن زيد", 1375, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 5941, "wrong": [[0, 6, "محمد بن جبير", 4801, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 6083, "wrong": [[0, 0, "محمد بن المسيب بن إسحاق الأرغياني", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6111, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6123, "wrong": [[0, 1, "أحمد بن سنان", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6150, "wrong": [[0, 4, "محمد بن المهاجر", 5216, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6202, "wrong": [[0, 0, "يحيى بن محمد بن عمرو", null, ["namesake"]], [0, 2, "عمرو بن الحارث", 4161, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 6223, "wrong": [[0, 1, "أبو الجوزاء أحمد بن عثمان", 110, ["name"]]]}
 {"book": "ibn_hibban", "pos": 6232, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6238, "wrong": [[0, 2, "محمد بن عبد الله الأسدي", 4988, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 6252, "wrong": [[0, 4, "خالد بن عبيد المعافري", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6265, "wrong": [[0, 1, "إبراهيم بن يوسف", 289, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6266, "wrong": [[0, 0, "يحيى بن محمد بن عمرو", null, ["namesake"]], [0, 2, "عمرو بن الحارث", 4161, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 6306, "wrong": [[0, 4, "محمد بن عباد المخزومي", 9387, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6337, "wrong": [[0, 2, "إسماعيل بن زكريا", 9917, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6353, "wrong": [[0, 2, "محمد بن عبد الله الزبيري", 4988, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6364, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
@@ -1265,6 +1488,7 @@
 {"book": "ibn_hibban", "pos": 6459, "wrong": [[0, 4, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6460, "wrong": [[0, 4, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6568, "wrong": [[0, 1, "موسى بن إسماعيل", 9547, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 6581, "wrong": [[0, 0, "بكر بن محمد بن عبد الوهاب القزاز", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6690, "wrong": [[0, 3, "عاصم بن عمر", 2648, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6696, "wrong": [[0, 1, "علي بن مسلم", 3993, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6738, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
@@ -1272,8 +1496,11 @@
 {"book": "ibn_hibban", "pos": 6775, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6790, "wrong": [[0, 4, "عباد بن عبد الله بن الزبير", 2706, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6812, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 6820, "wrong": [[0, 0, "محمد بن المسيب بن إسحاق", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6822, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 6858, "wrong": [[0, 5, "طلحة بن عمرو", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6870, "wrong": [[0, 0, "يحيى بن محمد بن عمرو", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 6890, "wrong": [[0, 1, "عثمان بن يحيى القرقساني", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6925, "wrong": [[1, 0, "عمر بن سعيد", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 6979, "wrong": [[0, 1, "أحمد بن سنان", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7019, "wrong": [[0, 5, "سعيد بن جبير", 8832, ["namesake"]]]}
@@ -1284,12 +1511,16 @@
 {"book": "ibn_hibban", "pos": 7221, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7236, "wrong": [[0, 1, "محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7251, "wrong": [[0, 4, "عبيد الله بن عمر", 3623, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 7297, "wrong": [[0, 5, "عبد لحاطب بن أبي بلتعة", null, ["name"]]]}
 {"book": "ibn_hibban", "pos": 7298, "wrong": [[0, 0, "أحمد بن علي", null, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 7319, "wrong": [[0, 0, "محمد بن المسيب بن إسحاق", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7357, "wrong": [[0, 1, "محمد بن عبيد الله", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7363, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7395, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7417, "wrong": [[0, 0, "يحيى بن محمد بن عمرو", null, ["namesake"]], [0, 2, "عمرو بن الحارث", 4161, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7443, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 7459, "wrong": [[0, 5, "أبو بكر بن أنس", 6608, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 7465, "wrong": [[0, 1, "مصعب بن عبد الله بن مصعب الزبيري", 9511, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7467, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7521, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7541, "wrong": [[0, 1, "محمد بن الحارث الحراني", null, ["namesake"]], [0, 2, "محمد بن سلمة", 4917, ["namesake"]]]}
@@ -1297,6 +1528,7 @@
 {"book": "ibn_hibban", "pos": 7552, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7566, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 7622, "wrong": [[0, 5, "جرير بن عبد الله البجلي", 879, ["namesake"]], [1, 5, "جرير بن عبد الله البجلي", 879, ["namesake"]]]}
+{"book": "ibn_hibban", "pos": 7668, "wrong": [[0, 4, "سليمان بن حميد", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 109, "wrong": [[0, 1, "عبد الأعلى بن عبد الأعلى", 9733, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 147, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 176, "wrong": [[0, 3, "عمرو بن عامر", 4203, ["namesake"]]]}
@@ -1305,6 +1537,7 @@
 {"book": "ibn_khuzayma", "pos": 299, "wrong": [[2, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 302, "wrong": [[1, 0, "علي بن مسلم", 3993, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 332, "wrong": [[0, 0, "محمد بن ميمون", 5232, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 345, "wrong": [[1, 0, "محمد بن الوليد", 9449, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 372, "wrong": [[0, 2, "محمد بن المهاجر", 5216, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 418, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 424, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
@@ -1315,6 +1548,7 @@
 {"book": "ibn_khuzayma", "pos": 532, "wrong": [[0, 0, "محمد بن علي", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 543, "wrong": [[0, 5, "عبد الله بن زيد", 2870, ["namesake"]], [1, 5, "عبد الله بن زيد", 2870, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 598, "wrong": [[0, 2, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 599, "wrong": [[0, 0, "محمد بن أسلم", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 703, "wrong": [[1, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 732, "wrong": [[2, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 761, "wrong": [[0, 1, "زياد بن عبد الله", 1896, ["namesake"]]]}
@@ -1325,6 +1559,7 @@
 {"book": "ibn_khuzayma", "pos": 821, "wrong": [[0, 2, "عمرو بن الحارث", 4161, ["namesake"]], [1, 2, "عمرو بن الحارث", 4161, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 830, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]], [1, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 839, "wrong": [[5, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 858, "wrong": [[0, 1, "عبد الله بن يزيد الأزدي", 9086, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 866, "wrong": [[0, 0, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 876, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 884, "wrong": [[2, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
@@ -1332,11 +1567,16 @@
 {"book": "ibn_khuzayma", "pos": 907, "wrong": [[1, 0, "أحمد بن سنان", null, ["namesake"]], [3, 0, "علي بن مسلم", 3993, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 969, "wrong": [[0, 0, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1077, "wrong": [[1, 0, "الحسن بن محمد", 1185, ["namesake"]], [3, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1107, "wrong": [[0, 5, "محمد بن سعد بن زرارة", 4902, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1142, "wrong": [[0, 2, "موسى بن إبراهيم", 5722, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1178, "wrong": [[1, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1195, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1244, "wrong": [[0, 4, "عباد بن عبد الله بن الزبير", 2706, ["namesake"]], [1, 4, "عباد بن عبد الله بن الزبير", 2706, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1348, "wrong": [[0, 0, "علي بن جعفر", null, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1388, "wrong": [[0, 2, "يحيى بن زياد", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1467, "wrong": [[2, 2, "سعيد بن يزيد", 8877, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1491, "wrong": [[0, 0, "محمد بن المثنى", 5168, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1499, "wrong": [[0, 0, "أحمد بن عبد الرحمن", 98, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1501, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1543, "wrong": [[0, 2, "عبد الله بن كيسان", 3055, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1579, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]]]}
@@ -1346,7 +1586,9 @@
 {"book": "ibn_khuzayma", "pos": 1704, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1753, "wrong": [[1, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1781, "wrong": [[0, 1, "محمد بن يزيد الواسطي", 5272, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1790, "wrong": [[0, 5, "عثمان بن حنيف", null, ["namesake"]], [1, 5, "عثمان بن حنيف", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1826, "wrong": [[0, 2, "الوليد بن أبي هشام", 6167, ["namesake"]], [1, 2, "الوليد بن أبي هشام", 6167, ["namesake"]], [2, 2, "الوليد بن أبي هشام", 6167, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1846, "wrong": [[0, 4, "عاصم بن عبد الله", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1859, "wrong": [[0, 1, "محمد بن دينار", 4879, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1864, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1877, "wrong": [[1, 0, "أحمد بن منيع", 143, ["namesake"]]]}
@@ -1354,6 +1596,7 @@
 {"book": "ibn_khuzayma", "pos": 1889, "wrong": [[0, 3, "عمرو بن عامر", 4203, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1919, "wrong": [[2, 1, "محمد بن يزيد الواسطي", 5272, ["namesake"]], [3, 1, "محمد بن يزيد الواسطي", 5272, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1922, "wrong": [[0, 2, "محمد بن إسحاق", 9338, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 1936, "wrong": [[0, 2, "محمد بن درهم", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1959, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 1966, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2111, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]]]}
@@ -1362,11 +1605,13 @@
 {"book": "ibn_khuzayma", "pos": 2234, "wrong": [[0, 0, "أحمد بن سنان الواسطي", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2255, "wrong": [[2, 0, "أحمد بن سنان الواسطي", null, ["namesake"]], [3, 0, "أحمد بن سنان الواسطي", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2262, "wrong": [[0, 0, "الحسين بن الحسن", 8675, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 2267, "wrong": [[0, 3, "شرحبيل بن سعد أبو سعد", 8973, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2297, "wrong": [[3, 0, "محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2301, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2331, "wrong": [[0, 0, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2348, "wrong": [[1, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2359, "wrong": [[0, 5, "حطان بن عبد الله", 1286, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 2362, "wrong": [[0, 2, "يحيى بن حميد", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2414, "wrong": [[1, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2427, "wrong": [[1, 0, "أحمد بن منيع", 143, ["namesake"]], [4, 0, "أحمد بن منيع", 143, ["namesake"]], [5, 0, "أحمد بن منيع", 143, ["namesake"]], [6, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 2453, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]], [6, 1, "عبيد الله بن عمر", 3623, ["namesake"]]]}
@@ -1390,12 +1635,15 @@
 {"book": "ibn_khuzayma", "pos": 3039, "wrong": [[0, 0, "الحسن بن محمد بن الصباح", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3053, "wrong": [[0, 5, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3075, "wrong": [[0, 4, "عاصم بن عمر بن الخطاب", 2649, ["namesake"]], [1, 4, "عاصم بن عمر بن الخطاب", 2649, ["namesake"]], [2, 4, "عاصم بن عمر بن الخطاب", 2649, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 3100, "wrong": [[0, 2, "عمرو بن مالك الشرعبي", 9203, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3160, "wrong": [[0, 4, "شرحبيل بن سعد", 8973, ["namesake"]], [1, 4, "شرحبيل بن سعد", 8973, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3172, "wrong": [[0, 5, "موسى بن طلحة", 5757, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3193, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3195, "wrong": [[0, 1, "محمد بن سعيد", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3198, "wrong": [[0, 5, "عامر بن مسعود", 2684, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 3217, "wrong": [[0, 3, "عامر بن جشيب", 2663, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3246, "wrong": [[0, 3, "سعيد بن جبير", 8832, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 3301, "wrong": [[0, 0, "علي بن سعيد التستري", 3939, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3365, "wrong": [[0, 0, "أحمد بن سنان الواسطي", null, ["namesake"]], [1, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3375, "wrong": [[1, 1, "محمد بن دينار", 4879, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3390, "wrong": [[0, 1, "محمد بن عبد الله", 5006, ["namesake"]], [1, 1, "محمد بن عبد الله", 5006, ["namesake"]], [2, 1, "محمد بن عبد الله", 5006, ["namesake"]], [3, 1, "محمد بن عبد الله", 5006, ["namesake"]]]}
@@ -1403,11 +1651,14 @@
 {"book": "ibn_khuzayma", "pos": 3402, "wrong": [[0, 1, "محمد بن عبد الله", 5006, ["namesake"]], [1, 1, "محمد بن عبد الله", 5006, ["namesake"]], [2, 1, "محمد بن عبد الله", 5006, ["namesake"]], [3, 1, "محمد بن عبد الله", 5006, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3416, "wrong": [[0, 0, "الحسين بن الحسن", 8675, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3422, "wrong": [[0, 1, "محمد بن عبد الله", 5006, ["namesake"]], [1, 1, "محمد بن عبد الله", 5006, ["namesake"]], [2, 1, "محمد بن عبد الله", 5006, ["namesake"]], [3, 1, "محمد بن عبد الله", 5006, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 3485, "wrong": [[0, 2, "عمر بن الحارث", 4163, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3494, "wrong": [[0, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]], [1, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]], [2, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]], [3, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]], [4, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]], [5, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]], [6, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]], [7, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]], [8, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]], [9, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]], [10, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]], [11, 4, "جرير بن عبد الله البجلي", 879, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3549, "wrong": [[0, 1, "خالد بن عبد الله", 8711, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3569, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 3745, "wrong": [[0, 0, "علي بن إبراهيم الغافقي", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3751, "wrong": [[0, 0, "علي بن مسلم", 3993, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3756, "wrong": [[3, 0, "علي بن سعيد", 3940, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 3812, "wrong": [[0, 0, "محمد بن أسلم", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3830, "wrong": [[0, 5, "يعقوب بن عبد الله", 6450, ["namesake"]], [1, 5, "يعقوب بن عبد الله", 6450, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3855, "wrong": [[1, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3866, "wrong": [[0, 1, "إسماعيل بن جعفر", 9913, ["namesake"]]]}
@@ -1420,8 +1671,11 @@
 {"book": "ibn_khuzayma", "pos": 3948, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]], [1, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3978, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 3998, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 4012, "wrong": [[0, 2, "عمر بن الحارث", 4163, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 4073, "wrong": [[1, 0, "علي بن سعيد المسروقي", 3940, ["namesake"]], [2, 2, "عبد الله بن أبي زياد", 3157, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4087, "wrong": [[2, 0, "أحمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4101, "wrong": [[0, 0, "عبد الله بن هاشم", 3148, ["namesake"]]]}
+{"book": "ibn_khuzayma", "pos": 4129, "wrong": [[1, 0, "أحمد بن منيع المخزومي", 143, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4147, "wrong": [[0, 2, "القاسم بن عبد الرحمن", null, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4205, "wrong": [[0, 0, "علي بن مسلم", 3993, ["namesake"]]]}
 {"book": "ibn_khuzayma", "pos": 4241, "wrong": [[0, 0, "أحمد بن منيع", 143, ["namesake"]], [1, 0, "أحمد بن منيع", 143, ["namesake"]]]}
@@ -1463,6 +1717,8 @@
 {"book": "ibnmajah", "pos": 225, "wrong": [[0, 3, "علي بن يزيد", 4008, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 234, "wrong": [[0, 0, "الحسين بن الحسن المروزي", 8675, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 243, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 252, "wrong": [[0, 3, "عبد الله بن ابي برده", 3637, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 268, "wrong": [[0, 4, "ابيه -واسمه اسامه بن عمير الهذلي- قال:", null, ["name"]]]}
 {"book": "ibnmajah", "pos": 269, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 272, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 274, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
@@ -1476,11 +1732,12 @@
 {"book": "ibnmajah", "pos": 351, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 352, "wrong": [[0, 3, "ابراهيم بن ابي ميمونه", 279, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 366, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 387, "wrong": [[0, 3, "ابيه عنبسه بن سعيد", 4312, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 392, "wrong": [[0, 3, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 400, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 403, "wrong": [[0, 2, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 417, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
-{"book": "ibnmajah", "pos": 460, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 460, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]], [0, 4, "محمد بن شرحبيل", 4945, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 477, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 502, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 503, "wrong": [[0, 2, "عمرو بن عامر", 4203, ["namesake"]]]}
@@ -1491,6 +1748,7 @@
 {"book": "ibnmajah", "pos": 524, "wrong": [[0, 1, "محمد بن عبد الله", 5006, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 529, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 530, "wrong": [[0, 2, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 534, "wrong": [[0, 0, "هشام بن خالد الازرق", 6015, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 536, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 542, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 546, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
@@ -1502,9 +1760,13 @@
 {"book": "ibnmajah", "pos": 609, "wrong": [[0, 3, "يزيد بن شريح", 6373, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 613, "wrong": [[0, 1, "حماد بن زيد (ح) و", 1375, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 650, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 655, "wrong": [[0, 1, "مسلم بن سعيد", 5429, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 667, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 678, "wrong": [[0, 0, "حفص بن عمرو", 1310, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 684, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 697, "wrong": [[0, 5, "يعقوب بن حميد", 6445, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 705, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 724, "wrong": [[0, 2, "ابي محمد بن عبيد الله", 5060, ["name"]]]}
 {"book": "ibnmajah", "pos": 734, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 738, "wrong": [[0, 1, "عبد الله بن يزيد", 9731, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 752, "wrong": [[0, 0, "احمد بن سنان", null, ["namesake"]]]}
@@ -1525,6 +1787,7 @@
 {"book": "ibnmajah", "pos": 922, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 937, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 983, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 990, "wrong": [[0, 3, "ابراهيم بن عبد الرحمن بن عوف", 229, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 992, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 997, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1061, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
@@ -1536,8 +1799,10 @@
 {"book": "ibnmajah", "pos": 1148, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1152, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1158, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 1170, "wrong": [[0, 0, "ابو عمر حفص بن عمرو", 1310, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1177, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1188, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 1190, "wrong": [[0, 0, "عمر بن هشام", 4142, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1196, "wrong": [[0, 0, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1203, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1205, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
@@ -1562,6 +1827,7 @@
 {"book": "ibnmajah", "pos": 1572, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1584, "wrong": [[0, 3, "سعد بن سنان", 8820, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1596, "wrong": [[0, 2, "الحسن بن الحكم النخعي", 1138, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 1617, "wrong": [[0, 1, "عبد الله بن الزبير ابو الزبير", 2864, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1618, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1632, "wrong": [[0, 1, "محمد بن بلال", 4789, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1649, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
@@ -1575,6 +1841,7 @@
 {"book": "ibnmajah", "pos": 1723, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1733, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1739, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 1740, "wrong": [[0, 2, "اسحاق ابن عبيد الله المدني", 376, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1765, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1770, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1772, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
@@ -1588,9 +1855,11 @@
 {"book": "ibnmajah", "pos": 1795, "wrong": [[0, 3, "سعد بن سنان", 8820, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1815, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1816, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 1820, "wrong": [[0, 2, "محمد ابن عبيد الله", 9406, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1821, "wrong": [[0, 6, "الحسن بن محمد بن الصباح", 1185, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1824, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1829, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 1833, "wrong": [[0, 2, "محمد ابن مسلم", 9436, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1863, "wrong": [[0, 0, "احمد بن سنان", null, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1892, "wrong": [[0, 1, "محمد بن عبد الله", 5006, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 1899, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
@@ -1607,22 +1876,28 @@
 {"book": "ibnmajah", "pos": 2107, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2112, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2119, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 2126, "wrong": [[0, 2, "عبد الله ابن سليمان", 2904, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2132, "wrong": [[0, 1, "محمد بن عبد الله", 5006, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2170, "wrong": [[0, 2, "القاسم بن عبد الرحمن", 4540, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2184, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2201, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2212, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 2244, "wrong": [[0, 2, "ابيه العباس بن عثمان بن شافع", 2748, ["name"]]]}
 {"book": "ibnmajah", "pos": 2246, "wrong": [[0, 3, "علقمه بن عبد الله", 3891, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2247, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 2255, "wrong": [[0, 2, "ابو عمر حفص بن عمرو", 1310, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2257, "wrong": [[0, 0, "عبد الله بن سعيد", 2889, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 2269, "wrong": [[0, 2, "سعيد بن هانئ", 2134, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2295, "wrong": [[0, 0, "احمد بن سنان", null, ["namesake"]], [0, 1, "محمد بن بلال", 4789, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2296, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2301, "wrong": [[0, 3, "الحسين بن ذكوان", 1217, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2310, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2316, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2365, "wrong": [[0, 2, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 2374, "wrong": [[0, 4, "عمر بن عبد الله بن عمر", null, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2376, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2379, "wrong": [[0, 2, "عبيد الله بن عمر", 3623, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 2392, "wrong": [[0, 3, "شعيب بن عمرو", 2443, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2398, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2455, "wrong": [[0, 0, "محمد بن عبد الله بن يزيد", 5015, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2467, "wrong": [[0, 3, "عمرو بن دينار", 9214, ["namesake"]]]}
@@ -1634,6 +1909,7 @@
 {"book": "ibnmajah", "pos": 2531, "wrong": [[0, 5, "حطان بن عبد الله", 1286, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2537, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2551, "wrong": [[0, 3, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 2556, "wrong": [[0, 11, "محمد بن كعب وموسي بن يسار", 5164, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2574, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]], [1, 0, "علي بن محمد", 3987, ["namesake"]], [2, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2577, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2584, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
@@ -1685,6 +1961,7 @@
 {"book": "ibnmajah", "pos": 2936, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2958, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 2973, "wrong": [[0, 1, "ابراهيم بن عثمان", 237, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 2981, "wrong": [[0, 4, "ام حكيم بنت اميه", 8354, ["name"]]]}
 {"book": "ibnmajah", "pos": 3007, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3009, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3010, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
@@ -1706,7 +1983,10 @@
 {"book": "ibnmajah", "pos": 3186, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3199, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3201, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 3229, "wrong": [[0, 2, "عمر بن زيد", 4076, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3236, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 3274, "wrong": [[0, 4, "الحسين بن علي", 8676, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 3317, "wrong": [[0, 3, "عثمان بن يحيي", 3784, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3332, "wrong": [[0, 1, "عبد الله بن ميمون", null, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3348, "wrong": [[0, 0, "الحسين بن الحسن المروزي", 8675, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3350, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
@@ -1722,7 +2002,7 @@
 {"book": "ibnmajah", "pos": 3555, "wrong": [[0, 2, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3559, "wrong": [[0, 3, "جعفر بن عمرو بن حريث", 9993, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3562, "wrong": [[0, 3, "جعفر بن عمرو بن حريث", 9993, ["namesake"]]]}
-{"book": "ibnmajah", "pos": 3579, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 3579, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]], [0, 4, "محمد بن شرحبيل", 4945, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3588, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3593, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 3637, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
@@ -1784,15 +2064,20 @@
 {"book": "ibnmajah", "pos": 4028, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 4031, "wrong": [[0, 2, "عبد الله بن معقل", 3119, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 4049, "wrong": [[0, 0, "علي بن محمد", 3987, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 4124, "wrong": [[0, 4, "عبد الله بن العباس", 9106, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 4166, "wrong": [[0, 3, "محمد بن مالك", 9432, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 4176, "wrong": [[0, 2, "عامر بن عبد الله", 2675, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 4182, "wrong": [[0, 0, "الحسين بن الحسن المروزي", 8675, ["namesake"]]]}
 {"book": "ibnmajah", "pos": 4222, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "ibnmajah", "pos": 4229, "wrong": [[0, 2, "نافع بن عبد الله", 5830, ["namesake"]]]}
 {"book": "muslim", "pos": 14, "wrong": [[0, 2, "موسي بن طلحه", 5757, ["namesake"]]]}
 {"book": "muslim", "pos": 99, "wrong": [[0, 0, "عبيد الله بن عمر", 3623, ["namesake"]], [0, 2, "اسماعيل بن جعفر", 9913, ["namesake"]]]}
+{"book": "muslim", "pos": 294, "wrong": [[0, 2, "زهير بن عمرو وقبيصه بن مخارق", 8766, ["name"]]]}
+{"book": "muslim", "pos": 360, "wrong": [[0, 4, "عبد الرحمن بن يزيد", 3445, ["namesake"]]]}
 {"book": "muslim", "pos": 372, "wrong": [[0, 0, "محمد بن المثني (واللفظ له)", 5168, ["namesake"]]]}
 {"book": "muslim", "pos": 421, "wrong": [[0, 3, "محمد بن علي", 9414, ["namesake"]]]}
 {"book": "muslim", "pos": 431, "wrong": [[0, 2, "هشام بن زيد", 6017, ["namesake"]]]}
+{"book": "muslim", "pos": 454, "wrong": [[0, 3, "جبير ابن مطعم", 868, ["namesake"]]]}
 {"book": "muslim", "pos": 473, "wrong": [[0, 0, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "muslim", "pos": 480, "wrong": [[0, 3, "الحسين بن ذكوان", 1217, ["namesake"]]]}
 {"book": "muslim", "pos": 487, "wrong": [[2, 0, "محمد بن علي", null, ["namesake"]]]}
@@ -1800,11 +2085,17 @@
 {"book": "muslim", "pos": 512, "wrong": [[0, 2, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "muslim", "pos": 514, "wrong": [[0, 1, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "muslim", "pos": 528, "wrong": [[0, 0, "اسماعيل بن جعفر", 9913, ["namesake"]]]}
+{"book": "muslim", "pos": 666, "wrong": [[0, 2, "عثمان بن ابي العاص قال: اخر ما عهد الي", 10528, ["namesake"]]]}
+{"book": "muslim", "pos": 741, "wrong": [[0, 2, "ابي سهل بن حنيف", 408, ["name"]]]}
 {"book": "muslim", "pos": 830, "wrong": [[0, 0, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "muslim", "pos": 949, "wrong": [[0, 1, "ابراهيم بن المهاجر", 272, ["namesake"]]]}
+{"book": "muslim", "pos": 980, "wrong": [[0, 1, "عمر بن مره", 4242, ["namesake"]]]}
 {"book": "muslim", "pos": 1025, "wrong": [[0, 2, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "muslim", "pos": 1061, "wrong": [[0, 1, "الوليد بن ابي هشام", 6167, ["namesake"]]]}
+{"book": "muslim", "pos": 1156, "wrong": [[0, 8, "عمر بن مالك وحيوه بن شريح", 9203, ["name"]]]}
 {"book": "muslim", "pos": 1164, "wrong": [[0, 3, "جعفر بن عمرو بن حريث", 9993, ["namesake"]]]}
+{"book": "muslim", "pos": 1287, "wrong": [[0, 3, "يحيي بن سعد", 9637, ["namesake"]]]}
+{"book": "muslim", "pos": 1380, "wrong": [[0, 0, "محمد ابن المثني (واللفظ له)", 5168, ["namesake"]]]}
 {"book": "muslim", "pos": 1386, "wrong": [[1, 1, "عمرو بن الحارث", 4163, ["namesake"]]]}
 {"book": "muslim", "pos": 1391, "wrong": [[0, 0, "محمد بن المثني (واللفظ له)", 5168, ["namesake"]]]}
 {"book": "muslim", "pos": 1463, "wrong": [[0, 3, "عمرو بن مره", 4242, ["namesake"]]]}
@@ -1827,13 +2118,21 @@
 {"book": "muslim", "pos": 2011, "wrong": [[0, 0, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "muslim", "pos": 2021, "wrong": [[1, 11, "عمرو بن عثمان", 4214, ["namesake"]]]}
 {"book": "muslim", "pos": 2032, "wrong": [[0, 2, "جعفر بن عمرو بن حريث", 9993, ["namesake"]]]}
+{"book": "muslim", "pos": 2033, "wrong": [[0, 2, "جعفر بن عمرو بن حريث)", 9993, ["namesake"]]]}
 {"book": "muslim", "pos": 2097, "wrong": [[0, 1, "عمرو بن دينار", 9214, ["namesake"]], [0, 2, "الحسن بن محمد", 10052, ["namesake"]]]}
 {"book": "muslim", "pos": 2122, "wrong": [[0, 0, "داود بن عبد الرحمن", 1662, ["namesake"]]]}
+{"book": "muslim", "pos": 2155, "wrong": [[0, 2, "عتبان بن مالك قال: قلت: يا", 3711, ["name"]]]}
 {"book": "muslim", "pos": 2160, "wrong": [[0, 2, "حماد بن زيد", 1375, ["namesake"]]]}
+{"book": "muslim", "pos": 2193, "wrong": [[0, 3, "عبد الله بن الحارث ابن نوفل", 9093, ["namesake"]]]}
+{"book": "muslim", "pos": 2315, "wrong": [[0, 0, "هشام بن سليمان", 6019, ["namesake"]]]}
+{"book": "muslim", "pos": 2372, "wrong": [[0, 1, "محمد بن عبد الرحمن", 5036, ["namesake"]]]}
 {"book": "muslim", "pos": 2383, "wrong": [[0, 1, "عبد الله بن كعب", 3048, ["namesake"]]]}
+{"book": "muslim", "pos": 2641, "wrong": [[0, 1, "عبد الرحمن ابن جابر", 3269, ["namesake"]]]}
+{"book": "muslim", "pos": 2673, "wrong": [[0, 1, "الحسين بن الوليد", 1253, ["namesake"]]]}
 {"book": "muslim", "pos": 2680, "wrong": [[0, 1, "اسماعيل ابن جعفر", 9913, ["namesake"]]]}
 {"book": "muslim", "pos": 2690, "wrong": [[0, 0, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "muslim", "pos": 2702, "wrong": [[0, 1, "عبيد الله بن عمر", 3623, ["namesake"]]]}
+{"book": "muslim", "pos": 2721, "wrong": [[1, 0, "عبد الله بن عباس", 9106, ["namesake"]]]}
 {"book": "muslim", "pos": 2793, "wrong": [[0, 4, "اسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "muslim", "pos": 2852, "wrong": [[0, 0, "عمرو بن سعيد", 9216, ["namesake"]]]}
 {"book": "muslim", "pos": 2950, "wrong": [[0, 1, "عمرو بن دينار", 9214, ["namesake"]]]}
@@ -1852,6 +2151,7 @@
 {"book": "muslim", "pos": 3548, "wrong": [[0, 2, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "muslim", "pos": 3576, "wrong": [[0, 0, "عبد العزيز بن عبد الله بن ابي سلمه", 3010, ["namesake"]]]}
 {"book": "muslim", "pos": 3587, "wrong": [[0, 0, "عمرو بن دينار", 9214, ["namesake"]]]}
+{"book": "muslim", "pos": 3604, "wrong": [[0, 2, "ابيه سعد بن ابراهيم", 8814, ["name"]]]}
 {"book": "muslim", "pos": 3670, "wrong": [[0, 2, "عباد بن عبد الله بن الزبير", 2706, ["namesake"]]]}
 {"book": "muslim", "pos": 3880, "wrong": [[0, 1, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "muslim", "pos": 3926, "wrong": [[0, 4, "محمد بن عباد بن جعفر المخزومي", 9387, ["namesake"]]]}
@@ -1859,19 +2159,24 @@
 {"book": "muslim", "pos": 4078, "wrong": [[0, 2, "عبد الله بن يزيد ي", 10372, ["namesake"]]]}
 {"book": "muslim", "pos": 4110, "wrong": [[0, 2, "سعيد بن جبير", 8832, ["namesake"]]]}
 {"book": "muslim", "pos": 4222, "wrong": [[0, 2, "عبد الله بن يزيد", 10372, ["namesake"]]]}
+{"book": "muslim", "pos": 4252, "wrong": [[0, 1, "عمر بن الحكم ي", 4063, ["namesake"]]]}
 {"book": "muslim", "pos": 4514, "wrong": [[0, 1, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "muslim", "pos": 4543, "wrong": [[1, 0, "يحيي بن سعيد", 6241, ["namesake"]]]}
+{"book": "muslim", "pos": 4568, "wrong": [[2, 11, "ابراهيم بن سعد بن مالك", 201, ["namesake"]]]}
 {"book": "muslim", "pos": 4576, "wrong": [[3, 9, "ابو بكر بن نافع وعبد بن حميد قالوا:", 4750, ["namesake"]]]}
+{"book": "muslim", "pos": 4586, "wrong": [[9, 1, "ابراهيم بن سعد", 201, ["namesake"]]]}
 {"book": "muslim", "pos": 4589, "wrong": [[1, 1, "عبيد الله بن عمرو", 3624, ["namesake"]], [2, 1, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "muslim", "pos": 4592, "wrong": [[1, 3, "عمرو بن الحارث", null, ["namesake"]]]}
 {"book": "muslim", "pos": 4605, "wrong": [[0, 1, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "muslim", "pos": 4610, "wrong": [[4, 3, "عبد الله بن حمران", 9095, ["namesake"]]]}
 {"book": "muslim", "pos": 4620, "wrong": [[2, 1, "عمرو بن الحارث", null, ["namesake"]]]}
+{"book": "muwatta", "pos": 174, "wrong": [[0, 3, "معاذ بن سعد", 5545, ["namesake"]]]}
 {"book": "muwatta", "pos": 389, "wrong": [[0, 3, "عمر بن الحكم", null, ["namesake"]]]}
 {"book": "muwatta", "pos": 395, "wrong": [[0, 2, "محمد بن كعب القرظي", 5164, ["namesake"]]]}
 {"book": "muwatta", "pos": 521, "wrong": [[0, 3, "عبد الله بن عبد الرحمن بن أبي بكر الصديق", 10288, ["namesake"]]]}
 {"book": "muwatta", "pos": 758, "wrong": [[0, 2, "محمد بن عمرو بن حزم", 5114, ["namesake"]]]}
 {"book": "muwatta", "pos": 891, "wrong": [[0, 3, "حمزة بن عمرو الأسلمي", 1404, ["namesake"]]]}
+{"book": "muwatta", "pos": 913, "wrong": [[1, 3, "مجمع بن يزيد بن جارية الأنصاري", 5344, ["namesake"]]]}
 {"book": "muwatta", "pos": 1059, "wrong": [[0, 2, "محمد بن عمرو بن حزم", 5114, ["namesake"]]]}
 {"book": "muwatta", "pos": 1251, "wrong": [[0, 2, "عباد بن عبد الله بن الزبير", 2706, ["namesake"]]]}
 {"book": "nasai", "pos": 9, "wrong": [[0, 0, "محمد بن عبد الاعلي", 5022, ["namesake"]]]}
@@ -1897,6 +2202,7 @@
 {"book": "nasai", "pos": 422, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 425, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "nasai", "pos": 435, "wrong": [[0, 5, "محمد بن علي", 9414, ["namesake"]]]}
+{"book": "nasai", "pos": 436, "wrong": [[0, 0, "احمد بن عيسي", 118, ["namesake"]]]}
 {"book": "nasai", "pos": 449, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
 {"book": "nasai", "pos": 485, "wrong": [[0, 1, "يحيي بن سعيد", 9637, ["namesake"]]]}
 {"book": "nasai", "pos": 522, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
@@ -1906,6 +2212,7 @@
 {"book": "nasai", "pos": 552, "wrong": [[0, 2, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "nasai", "pos": 560, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "nasai", "pos": 577, "wrong": [[0, 0, "محمد بن عبد الاعلي", 5022, ["namesake"]]]}
+{"book": "nasai", "pos": 729, "wrong": [[0, 5, "ابي سعيد بن المعلي قال: كنا نغدو الي السوق علي عهد", 6844, ["namesake"]]]}
 {"book": "nasai", "pos": 738, "wrong": [[0, 1, "اسماعيل بن عمر", 9926, ["namesake"]]]}
 {"book": "nasai", "pos": 743, "wrong": [[0, 1, "عبد الله بن يزيد", 9731, ["namesake"]]]}
 {"book": "nasai", "pos": 810, "wrong": [[0, 0, "ابو بكر بن نافع", 4750, ["namesake"]]]}
@@ -1915,6 +2222,7 @@
 {"book": "nasai", "pos": 895, "wrong": [[0, 3, "علي بن علي", 3971, ["namesake"]]]}
 {"book": "nasai", "pos": 896, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]], [0, 2, "علي بن علي", 3971, ["namesake"]]]}
 {"book": "nasai", "pos": 897, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
+{"book": "nasai", "pos": 918, "wrong": [[0, 1, "محمد بن سعد الانصاري", 4904, ["namesake"]]]}
 {"book": "nasai", "pos": 919, "wrong": [[0, 0, "هارون بن عبد الله", 5964, ["namesake"]]]}
 {"book": "nasai", "pos": 957, "wrong": [[0, 2, "عبد الله بن يزيد", 3180, ["namesake"]]]}
 {"book": "nasai", "pos": 1082, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
@@ -1930,6 +2238,7 @@
 {"book": "nasai", "pos": 1353, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
 {"book": "nasai", "pos": 1367, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
 {"book": "nasai", "pos": 1389, "wrong": [[0, 0, "محمد بن عبد الاعلي", 5022, ["namesake"]]]}
+{"book": "nasai", "pos": 1401, "wrong": [[0, 3, "عبد الله بن عبد الله", 9107, ["namesake"]]]}
 {"book": "nasai", "pos": 1402, "wrong": [[0, 0, "محمد بن عبد الله بن يزيد", 5015, ["namesake"]]]}
 {"book": "nasai", "pos": 1480, "wrong": [[1, 0, "محمد بن المثني", 5168, ["namesake"]], [2, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 1510, "wrong": [[0, 0, "محمد بن عبد الاعلي", 5022, ["namesake"]]]}
@@ -1944,14 +2253,17 @@
 {"book": "nasai", "pos": 1648, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
 {"book": "nasai", "pos": 1662, "wrong": [[0, 0, "موسي بن سعيد", 5747, ["namesake"]]]}
 {"book": "nasai", "pos": 1683, "wrong": [[0, 0, "الحسن بن محمد", 1185, ["namesake"]]]}
+{"book": "nasai", "pos": 1685, "wrong": [[0, 1, "خالد بن زياد", 1504, ["namesake"]]]}
 {"book": "nasai", "pos": 1694, "wrong": [[0, 4, "سعيد بن جبير", 8832, ["namesake"]]]}
 {"book": "nasai", "pos": 1697, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
 {"book": "nasai", "pos": 1701, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
+{"book": "nasai", "pos": 1728, "wrong": [[0, 0, "احمد بن محمد بن عبيد الله", null, ["namesake"]]]}
 {"book": "nasai", "pos": 1729, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
 {"book": "nasai", "pos": 1733, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 1737, "wrong": [[0, 4, "عبد الله بن علي", 2994, ["namesake"]]]}
 {"book": "nasai", "pos": 1745, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 1766, "wrong": [[0, 0, "محمد بن عبد الله بن يزيد", 5015, ["namesake"]]]}
+{"book": "nasai", "pos": 1791, "wrong": [[0, 5, "عمرو بن اوس", 4154, ["namesake"]]]}
 {"book": "nasai", "pos": 1815, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 1825, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 1853, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
@@ -1964,6 +2276,7 @@
 {"book": "nasai", "pos": 2087, "wrong": [[0, 0, "محمد بن خالد", 4854, ["namesake"]]]}
 {"book": "nasai", "pos": 2096, "wrong": [[0, 1, "يحيي بن سعيد", null, ["namesake"]]]}
 {"book": "nasai", "pos": 2105, "wrong": [[0, 0, "محمد بن عبد الله بن يزيد", 5015, ["namesake"]]]}
+{"book": "nasai", "pos": 2110, "wrong": [[0, 0, "ابو بكر بن علي - صاحب حمص -", null, ["namesake"]]]}
 {"book": "nasai", "pos": 2112, "wrong": [[0, 0, "محمد بن عبد الله بن يزيد", 5015, ["namesake"]]]}
 {"book": "nasai", "pos": 2123, "wrong": [[0, 3, "محمد بن سعد", 10710, ["namesake"]]]}
 {"book": "nasai", "pos": 2127, "wrong": [[0, 4, "سعيد بن عمرو", 2104, ["namesake"]]]}
@@ -2002,6 +2315,7 @@
 {"book": "nasai", "pos": 2723, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 2781, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 2824, "wrong": [[0, 0, "محمد بن عبد الله بن يزيد", 5015, ["namesake"]]]}
+{"book": "nasai", "pos": 2830, "wrong": [[0, 1, "محمد بن خالد - وهو ابن عثمه -", 4857, ["namesake"]]]}
 {"book": "nasai", "pos": 2834, "wrong": [[0, 4, "سعيد بن جبير", 8832, ["namesake"]]]}
 {"book": "nasai", "pos": 2863, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
 {"book": "nasai", "pos": 3006, "wrong": [[0, 4, "عبد الله بن يزيد", 10372, ["namesake"]]]}
@@ -2025,6 +2339,7 @@
 {"book": "nasai", "pos": 3370, "wrong": [[0, 0, "محمد بن عبد الاعلي", 5022, ["namesake"]], [0, 2, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "nasai", "pos": 3386, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 3410, "wrong": [[0, 0, "ابو بكر بن نافع", 4750, ["namesake"]]]}
+{"book": "nasai", "pos": 3422, "wrong": [[0, 0, "محمد بن ادم", 9336, ["name"]]]}
 {"book": "nasai", "pos": 3430, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 3433, "wrong": [[0, 1, "محمد بن عبد الاعلي", 5022, ["namesake"]]]}
 {"book": "nasai", "pos": 3441, "wrong": [[0, 0, "احمد بن علي", null, ["namesake"]]]}
@@ -2059,11 +2374,13 @@
 {"book": "nasai", "pos": 3900, "wrong": [[0, 0, "محمد بن عبد الاعلي", 5022, ["namesake"]]]}
 {"book": "nasai", "pos": 3922, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 3937, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
+{"book": "nasai", "pos": 3940, "wrong": [[0, 1, "محمد بن يزيد", 5272, ["namesake"]]]}
 {"book": "nasai", "pos": 3961, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
 {"book": "nasai", "pos": 3969, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 3973, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 3997, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 4004, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
+{"book": "nasai", "pos": 4037, "wrong": [[0, 4, "عبد الله بن قدامه بن عنزه", 3035, ["namesake"]]]}
 {"book": "nasai", "pos": 4040, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 4055, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
 {"book": "nasai", "pos": 4102, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
@@ -2074,6 +2391,7 @@
 {"book": "nasai", "pos": 4165, "wrong": [[0, 2, "اسماعيل بن جعفر", 9913, ["namesake"]]]}
 {"book": "nasai", "pos": 4202, "wrong": [[0, 2, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "nasai", "pos": 4239, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
+{"book": "nasai", "pos": 4247, "wrong": [[2, 0, "اسحاق بن منصور", 388, ["namesake"]]]}
 {"book": "nasai", "pos": 4292, "wrong": [[1, 3, "محمد بن علي", 9413, ["namesake"]], [2, 3, "محمد بن علي", 9413, ["namesake"]]]}
 {"book": "nasai", "pos": 4305, "wrong": [[0, 0, "محمد بن عبد الله بن يزيد", 5015, ["namesake"]]]}
 {"book": "nasai", "pos": 4332, "wrong": [[0, 3, "عبد الله بن سليمان", 2903, ["namesake"]]]}
@@ -2098,6 +2416,7 @@
 {"book": "nasai", "pos": 4764, "wrong": [[0, 0, "محمد بن ميمون", 5232, ["namesake"]]]}
 {"book": "nasai", "pos": 4768, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 4775, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
+{"book": "nasai", "pos": 4780, "wrong": [[0, 0, "علي بن محمد بن علي", 10580, ["namesake"]]]}
 {"book": "nasai", "pos": 4793, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
 {"book": "nasai", "pos": 4821, "wrong": [[0, 1, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 4829, "wrong": [[0, 3, "احمد بن سيار", 45, ["namesake"]]]}
@@ -2106,7 +2425,7 @@
 {"book": "nasai", "pos": 4956, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
 {"book": "nasai", "pos": 4992, "wrong": [[0, 0, "محمد بن عبد الاعلي", 5022, ["namesake"]]]}
 {"book": "nasai", "pos": 4998, "wrong": [[0, 0, "محمد بن عبد الاعلي", 5022, ["namesake"]]]}
-{"book": "nasai", "pos": 5002, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
+{"book": "nasai", "pos": 5002, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]], [0, 3, "عبيد الله ابن عمر", 3623, ["namesake"]]]}
 {"book": "nasai", "pos": 5030, "wrong": [[0, 1, "محمد بن عيسي", 9425, ["namesake"]]]}
 {"book": "nasai", "pos": 5033, "wrong": [[0, 0, "محمد بن عبد الاعلي", 5022, ["namesake"]]]}
 {"book": "nasai", "pos": 5039, "wrong": [[0, 0, "محمد بن عبد الاعلي", 5022, ["namesake"]]]}
@@ -2116,7 +2435,9 @@
 {"book": "nasai", "pos": 5104, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 5128, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "nasai", "pos": 5135, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
+{"book": "nasai", "pos": 5145, "wrong": [[0, 0, "ابو بكر احمد بن علي المروزي", null, ["namesake"]]]}
 {"book": "nasai", "pos": 5146, "wrong": [[0, 0, "احمد بن سليمان", 79, ["namesake"]]]}
+{"book": "nasai", "pos": 5148, "wrong": [[0, 1, "عباد بن موسي", 10235, ["namesake"]]]}
 {"book": "nasai", "pos": 5167, "wrong": [[0, 0, "محمد بن عبد الله بن يزيد", 5015, ["namesake"]]]}
 {"book": "nasai", "pos": 5206, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "nasai", "pos": 5223, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
@@ -2151,10 +2472,12 @@
 {"book": "tirmidhi", "pos": 57, "wrong": [[0, 1, "محمد بن يزيد الواسطي", 5272, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 107, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 111, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 137, "wrong": [[0, 3, "محمد بن خالد القرشي", 4864, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 157, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 158, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 160, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 172, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 183, "wrong": [[0, 3, "يحيي بن مسلم", 6307, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 203, "wrong": [[0, 2, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 207, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 231, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
@@ -2197,7 +2520,7 @@
 {"book": "tirmidhi", "pos": 653, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 655, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 662, "wrong": [[0, 2, "اسماعيل بن زكريا", 9917, ["namesake"]]]}
-{"book": "tirmidhi", "pos": 671, "wrong": [[0, 3, "محمد بن عمرو", 9421, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 671, "wrong": [[0, 1, "يحيي بن يحيي", 9656, ["namesake"]], [0, 3, "محمد بن عمرو", 9421, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 673, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 720, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 725, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
@@ -2205,6 +2528,7 @@
 {"book": "tirmidhi", "pos": 744, "wrong": [[0, 0, "ابو بكر بن نافع البصري", 4750, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 745, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 763, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 772, "wrong": [[0, 5, "جدته ام عماره بنت كعب", 8530, ["name"]]]}
 {"book": "tirmidhi", "pos": 784, "wrong": [[0, 5, "عامر بن مسعود", 2684, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 788, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 809, "wrong": [[0, 2, "عبيد الله بن عمر", 3623, ["namesake"]]]}
@@ -2228,6 +2552,7 @@
 {"book": "tirmidhi", "pos": 1021, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]], [0, 1, "ابراهيم بن عثمان", 237, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 1032, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 1054, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 1057, "wrong": [[0, 4, "ابي عبيده بن عبد الله بن مسعود", 2674, ["name"]]]}
 {"book": "tirmidhi", "pos": 1086, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 1087, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 1088, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
@@ -2295,6 +2620,7 @@
 {"book": "tirmidhi", "pos": 1885, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 1897, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 1898, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 1910, "wrong": [[0, 0, "يحيي بن موسي", 9651, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 1911, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 1924, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 1932, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
@@ -2309,10 +2635,11 @@
 {"book": "tirmidhi", "pos": 2101, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2104, "wrong": [[0, 2, "عبد العزيز بن عبد الله بن ابي سلمه", 3010, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2115, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
-{"book": "tirmidhi", "pos": 2133, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 2133, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]], [0, 4, "عبيد الله بن علي", 3621, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2151, "wrong": [[0, 2, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2156, "wrong": [[0, 2, "محمد بن عبد الرحمن بن ابي ليلي", 5038, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2169, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 2173, "wrong": [[0, 7, "سليمان بن جابر", 2233, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2234, "wrong": [[0, 1, "عبد الله بن ميمون", 9116, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2256, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2257, "wrong": [[0, 0, "ابو بكر بن نافع البصري", 4750, ["namesake"]]]}
@@ -2324,6 +2651,8 @@
 {"book": "tirmidhi", "pos": 2316, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2330, "wrong": [[0, 3, "عمر بن الحكم", null, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2343, "wrong": [[0, 2, "عبيد الله بن عمر", 3623, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 2346, "wrong": [[0, 3, "عمي مجمع بن جاريه الانصاري يقول:", 5342, ["name"]]]}
+{"book": "tirmidhi", "pos": 2361, "wrong": [[0, 6, "محمد بن عبد الوهاب", 5059, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2366, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2433, "wrong": [[0, 3, "علي بن زيد", 9162, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2506, "wrong": [[0, 3, "سعد بن سنان", 8820, ["namesake"]]]}
@@ -2336,6 +2665,7 @@
 {"book": "tirmidhi", "pos": 2617, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2648, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2726, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 2800, "wrong": [[0, 4, "اخيه وهو همام بن منبه", 6039, ["name"]]]}
 {"book": "tirmidhi", "pos": 2810, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2814, "wrong": [[0, 3, "علي بن زيد", 9162, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 2849, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
@@ -2352,6 +2682,7 @@
 {"book": "tirmidhi", "pos": 3071, "wrong": [[0, 3, "محمد بن كعب القرظي يقول:", 5164, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3074, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3076, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 3095, "wrong": [[0, 1, "عبد الله بن حفص", 2828, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3131, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3132, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3143, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
@@ -2374,6 +2705,7 @@
 {"book": "tirmidhi", "pos": 3435, "wrong": [[0, 2, "الحسن بن الحكم النخعي", 1138, ["namesake"]], [1, 2, "الحسن بن الحكم النخعي", 1138, ["namesake"]], [2, 2, "الحسن بن الحكم النخعي", 1138, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3459, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3477, "wrong": [[0, 6, "اسماعيل بن جعفر", 9913, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 3480, "wrong": [[0, 4, "مجمع بن جاريه", 5342, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3508, "wrong": [[0, 3, "محمد بن عباد بن جعفر المخزومي", 9387, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3513, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3530, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
@@ -2397,6 +2729,7 @@
 {"book": "tirmidhi", "pos": 3801, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3803, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3809, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 3814, "wrong": [[0, 3, "ابي عمر بن مره", 4134, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3900, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3935, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 3936, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
@@ -2410,6 +2743,7 @@
 {"book": "tirmidhi", "pos": 4125, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 4153, "wrong": [[0, 5, "الوليد بن ابي هشام", 6167, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 4158, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 4161, "wrong": [[0, 7, "محمد بن سعد", 10710, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 4176, "wrong": [[0, 2, "عبيد الله بن عمر", 3623, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 4194, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 4199, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}

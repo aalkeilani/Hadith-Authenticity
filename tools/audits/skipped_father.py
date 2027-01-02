@@ -1,4 +1,4 @@
-"""B38: names that fit their row only through the grandfather.  Read-only over data/.
+"""B38 and B43: names that fit their row only through the grandfather.  Read-only over data/.
 
     python tools/audits/written_names.py --work DIR --workers 12         (about 5 minutes, needs numpy and scipy)
     python tools/audits/skipped_father.py DIR/written_names.jsonl [--list] [--write]
@@ -7,10 +7,11 @@ B10 (wrong_bindings.py) accepts «Ahmad b. Maniʿ» for Ahmad b. al-Azhar b. Man
 grandfather: Ahmad b. Hanbal is Ahmad b. Muhammad b. Hanbal.  More often another man is meant, whose father has that name.
 This tool takes every link that no earlier audit marks or judges (B31, B37 and B42 judged the rows that hold two men) where the
 father written is only a later ancestor in the row's heading.  Where another row opens with the same name and has that
-father, the pair of name and row has a rival: those pairs with two links or more were judged, from the men before and after
-in the chains, and the verdicts stand in docs/proposals/skipped_father.tsv.  Its columns, the order of its lines and its
+father, the pair of name and row has a rival: those pairs with two links or more were judged first (B38), from the men before and
+after in the chains, then the rest and the pairs without a rival (B43).  The verdicts stand in docs/proposals/skipped_father.tsv.  Its columns, the order of its lines and its
 verdicts are those of two_man_links.tsv; «right» means here that the man is known by his grandfather's name.
-Pairs with a rival and one link are counted as «not listed», pairs without a rival as «no rival».
+«name» stands where the row's man has another first name (the row was found through a by-name or a word such as «his father»).
+Pairs that are not listed are counted as «not listed»: none now.
 --write fills docs/proposals/skipped_father.json and skipped_father_units.jsonl (one line per hadith, as in
 wrong_bindings_units.jsonl).  --list prints every listed link with its neighbours and its verdict.  Under a minute."""
 import argparse
@@ -98,16 +99,19 @@ def pairs_of(found):
 
 
 def report(verdicts, rivals, alone, chains, fused, before):
-    lines, result = gn.report(verdicts, {k: rivals[k] for k in verdicts}, chains, fused, before)
+    found = {**rivals, **alone}
+    lines, result = gn.report(verdicts, {k: found[k] for k in verdicts}, chains, fused, before)
     listed = defaultdict(set)
     for key, (verdict, _) in verdicts.items():
-        name, chain = rivals[key]
+        name, chain = found[key]
         listed[name, chain[key[3]][1]].add(verdict)
     more = {"links that fit through a later ancestor": len(rivals) + len(alone), "with a rival": len(rivals), "no rival": len(alone),
             "pairs with a rival": len(pairs_of(rivals)), "pairs without": len(pairs_of(alone)), "pairs listed": len(listed),
             "pairs by verdict": {"all right": sum(v == {"right"} for v in listed.values()), "all wrong": sum(v <= set(gn.WRONG) for v in listed.values()),
                                  "mixed or open": sum(v != {"right"} and not v <= set(gn.WRONG) for v in listed.values())},
-            "links not listed": len(rivals) - len(verdicts)}
+            "wrong by rival": {"with a rival": sum(v[0] in gn.WRONG for k, v in verdicts.items() if k in rivals),
+                               "without": sum(v[0] in gn.WRONG for k, v in verdicts.items() if k in alone)},
+            "links not listed": len(found) - len(verdicts)}
     return lines, {**more, **result}
 
 
@@ -123,10 +127,11 @@ def main():
     forms, marks = lru_cache(maxsize=None)(table.forms), marked(EARLIER)
     done = judged_before(units, forms, marked(tm.EARLIER) | rest)
     rivals, alone = find(units, forms, Rows(table), marks | rest | done)
-    verdicts = tm.judge(rivals, tm.read_table(TABLE))
+    found = {**rivals, **alone}
+    verdicts = tm.judge(found, tm.read_table(TABLE))
     if args.list:
         for key, (verdict, likely) in verdicts.items():
-            chain = rivals[key][1]
+            chain = found[key][1]
             print(f"{verdict}\t{link_id(key)} -> {chain[key[3]][1]} => {'' if likely is None else likely} |",
                   " < ".join(f"**{w}**" if k == key[3] else w for k, (w, *_) in enumerate(chain)))
     lines, result = report(verdicts, rivals, alone, {(u["book"], u["pos"]): u["chains"] for u in units}, scores(), marks)

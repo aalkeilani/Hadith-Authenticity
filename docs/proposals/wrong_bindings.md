@@ -166,6 +166,7 @@ father (511 pairs of name and row). I judged the 241 pairs with two links or mor
 | open | 6 |
 
 The 2,612 stand on 2,422 hadiths, 2,018 of them scored. 2,480 name the man who is meant. 44,751 of the 60,842 scored hadiths now rest on at least one marked link (44,173 without B38; counted again in B44). Since B42 (2027-01-02) seven of these marks stand in B42's table, so 2,605 on 2,417 hadiths are left here, and 44,858 scored hadiths rest on a marked link.
+B43 (below) judged the rest: 2,964 wrong links on 2,751 hadiths in all.
 In 1,159 of the 2,018 the wrong man was the chain's low point, the link the score depends on most.
 
 | Written | Bound to | Meant | Links |
@@ -191,8 +192,35 @@ places: al-Mizzī says so in the entries of both names. The same words mean al-A
   six too early, for a neighbour in 165 cases, the proposed row in 92. I went through the 45 commonest kinds of the 92: what does not fit there is the neighbour, mostly two chains read as one.
 - «علي بن محمد» from Wakīʿ could in a few places be Ibn Māja's other teacher of that name, Ibn Abī al-Khaṣīb (3988), who heard Wakīʿ too. Bare, the name is given to al-Ṭanāfisī throughout.
 - 132 marks name nobody: Ibn Ḥibbān's and Ibn Khuzayma's own teachers have no row, and Aḥmad b. Sinān al-Qaṭṭān (25 links) has none that opens with his name; his biography stands in row 80 behind another heading.
-- **Not judged:** 232 pairs with one link each (270 before B42), and the 1,386 links (1,402 before B42) for which no other row has that father (Yaḥyā b. Bukayr, Yazīd b. Mawhib: mostly right by the look of the list). Queued as B43.
+- Left then: 232 pairs with one link each, and the 1,386 links for which no other row has that father. They follow in the next section.
 - `main` was not checked for these links.
+
+### The rest (B43, 2027-01-02)
+
+**Every name that fits only through a later ancestor is now judged.** That is 1,618 more links:
+
+| Verdict | One link each, another row has the father (232) | No other row has the father (1,386) |
+|---|---|---|
+| another man («namesake», or «name» where the row's man has another first name) | 199 | 160 |
+| the row's man, called after his grandfather | 28 | 1,214 |
+| open | 5 | 12 |
+
+So 359 more links are wrong, and 223 of these marks name the man who is meant. With B38: 2,964 wrong links on 2,751 hadiths, 2,286 of them scored; 44,926 of the 60,842 scored hadiths rest on a marked link (44,858 before).
+
+- **Where no other row has the father, the row is right seven times in eight.** Yaḥyā b. Bukayr (181), Yazīd b. Mawhib (114), ʿĀṣim b. Abī al-Najūd, Bukayr b. al-Ashajj, Saʿīd b. ʿUfayr and Yazīd b. al-Hād are simply known by these names.
+  The rule for the binder («prefer the row whose father is the written one») would do them no harm, since there is no such row.
+- **The wrong ones there are mostly people without a row**, whom the binder gave to a stranger: al-Dārimī's teacher Yaḥyā b. Bisṭām went to Yaḥyā b. Maʿīn (12 links), Ibn Ḥibbān's teacher Muḥammad b. al-Musayyab al-Arghiyānī to Muḥammad b. Isḥāq al-Musayyabī (12),
+  Aḥmad b. Asad to Aḥmad b. Ḥanbal (4).
+- **«His father X», «my brother X»** and the like went to the son or a descendant of X 25 times: «أبيه سعد بن إبراهيم» to his son Ibrāhīm (200), «أبي عثمان بن عفان» to a great-grandson (2052).
+- **Slips of the printed text:** «عمر بن مرة» (Muslim, position 980) is ʿAmr b. Murra, «عمر بن الحارث» is ʿAmr b. al-Ḥārith, «مسلم بن سعيد» (Ibn Māja, position 655) is Mustalim, «محمد بن بشير» (Abū Dāwūd, position 3098) is Ibn Bishr.
+- **Ibn Khuzayma settles one himself** (position 858): «عبد الله بن يزيد الأزدي» is «ابن إدريس بن يزيد, traced to his grandfather», that is ʿAbd Allāh b. Idrīs (9086).
+
+Open, 17 links: ʿAbd Allāh b. Wadīʿa (8; row 10373 reads «b. Yazīd b. Wadīʿa», and the man al-Mizzī describes has no row that opens with his name), Bukhari's «علي بن إبراهيم» (position 4669: al-Mizzī names three men, one of them the row's), Bukhari's «محمد بن عبد الله»
+from Muḥammad b. Sābiq (position 6454), and seven more.
+
+How sure: all 232 pairs of the first group and all 325 of the second were seen with their neighbours and the row; the text or al-Mizzī's entry was read for about 110 of them. In the large pairs of the second group two sample chains and the count of neighbours known to
+the biographies were read, not each link. 60 random links judged right were read again; all stand. It is the same reader both times. Every verdict was then held against the death years and generations of the neighbours: nothing there speaks against one.
+136 of the new marks name nobody. Aḥmad b. Sinān al-Qaṭṭān still has no row of his own: that waits for Pax's word on row 80.
 
 ### The draft chains of Bukhari
 
@@ -206,7 +234,7 @@ Files: `skipped_father.tsv` (the verdicts), `skipped_father.json`, `skipped_fath
 0. **Should the binder leave rows 8141–8316, 11010–11020 and 11029–11046 out?** They are no person's own entry, and the wrong links to them outnumber the right ones by far (B17, B22). Why the table lacks Ḥumayd b. ʿAbd al-Raḥmān b. ʿAwf, a main teacher of al-Zuhrī, should be looked at as well.
 1. **Should the binder use this check?** It would refuse a row whose own name does not fit. The binder now gives points for any word found in a heading, and
    that is why descendants win.
-   It should also prefer a row whose father is the written one to a row whose grandfather is: 2,612 of 2,904 such links are wrong (B38).
+   It should also prefer a row whose father is the written one to a row whose grandfather is: 2,804 of 3,129 such links are wrong where another row has that father (B38, B43).
 2. **Ten or so rows are worth fixing first:** the table above, and Mālik as the first link of the Muwaṭṭaʾ (row 9459, as `item6_fusion.py` says it intends).
 
 ## Not checked

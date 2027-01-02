@@ -1,4 +1,4 @@
-"""B38: names that fit their row only through the grandfather (tools/audits/skipped_father.py)."""
+"""B38, B43: names that fit their row only through the grandfather (tools/audits/skipped_father.py)."""
 import json
 import sys
 import unittest
@@ -55,10 +55,15 @@ class TestDelivered(unittest.TestCase):
         for line in table:
             found[line[5]] += line[4]
         self.assertEqual(dict(found), REPORT["verdicts"])
-        self.assertEqual(REPORT["verdicts"], {"namesake": 2605, "open": 6, "right": 286})
-        self.assertEqual(REPORT["total"], {"links": 2605, "hadiths": 2417, "scored": 2015})
-        self.assertEqual((len(LINES), len(LINKS)), (2417, 2605))
-        self.assertEqual(REPORT["with a rival"], REPORT["listed"] + REPORT["links not listed"])
+        self.assertEqual(REPORT["verdicts"], {"name": 41, "namesake": 2923, "open": 23, "right": 1528})
+        self.assertEqual(REPORT["total"], {"links": 2964, "hadiths": 2751, "scored": 2286})
+        self.assertEqual((len(LINES), len(LINKS)), (2751, 2964))
+        self.assertEqual(REPORT["with a rival"] + REPORT["no rival"], REPORT["listed"])
+        self.assertEqual(REPORT["wrong by rival"], {"with a rival": 2804, "without": 160})
+
+    def test_every_pair_is_listed(self):                                           # B43
+        self.assertEqual((REPORT["links not listed"], REPORT["pairs listed"]), (0, REPORT["pairs with a rival"] + REPORT["pairs without"]))
+        self.assertEqual(len(S.tm.read_table(S.TABLE)), REPORT["pairs listed"])
         self.assertEqual(sum(w[1] is not None for w in LINKS.values()), REPORT["likely row"])
 
     def test_no_earlier_file_has_them(self):
@@ -67,9 +72,11 @@ class TestDelivered(unittest.TestCase):
     def test_the_likely_row_has_the_written_father(self):
         rows = S.load_table()
         spelled_otherwise = {3010, 5344}                      # «عبد العزييز» in the heading; «مجمع ابني يزيد» in the text
+        # B43: a slip of the text («عمر بن مرة» for ʿAmr), a name given to the grandfather, or a word of kinship before the name
+        chosen_by_hand = {201, 408, 818, 2008, 2104, 3065, 3157, 3260, 3274, 3637, 4134, 4163, 4242, 4312, 4343, 4782, 5342, 5429, 6260, 6869, 9086, 9150, 9203, 9637, 10993}
         for (name, _), rules in S.tm.read_table(S.TABLE).items():
-            for *_, likely in rules:
-                if likely is not None and likely not in spelled_otherwise:
+            for *_, verdict, likely in rules:
+                if likely is not None and verdict == "namesake" and likely not in spelled_otherwise | chosen_by_hand:
                     self.assertEqual(rows.check(name, likely), "fits", (name, likely))
                     self.assertIn(S.own_and_father(name)[1], S.ancestors(rows.texts[likely])[0], (name, likely))
 
@@ -79,7 +86,12 @@ class TestDelivered(unittest.TestCase):
                                (("احمد بن منيع", 44), {("namesake", 143)}),                      # al-Tirmidhi's teacher al-Baghawi
                                (("عبيد الله بن عمر", 3631), {("namesake", 3623), ("namesake", 9785)}),
                                (("احمد بن حنبل", 9828), {("right", None)}),                      # known by his grandfather's name
-                               (("محمد بن ابي يعقوب", 5016), {("right", None)})):
+                               (("محمد بن ابي يعقوب", 5016), {("right", None)}),
+                               (("يحيي بن بكير", 6258), {("right", None)}),                      # B43: always called after his grandfather
+                               (("يحيي بن بسطام", 9649), {("namesake", None)}),                  # al-Darimi's teacher is not Yahya b. Ma'in
+                               (("عبد الله بن يزيد الازدي", 9110), {("namesake", 9086)}),        # Ibn Khuzayma says it himself: 'Abd Allah b. Idris b. Yazid
+                               (("عمران بن يزيد", 9246), {("right", None), ("namesake", None)}),  # al-Nasa'i's teacher, but in Ahmad al-'Attar
+                               (("ابيه سعد بن ابراهيم", 200), {("name", 8814)})):
             self.assertEqual({line[5:] for line in rules[pair]}, expected, pair)
         # Bukhari's «Muhammad b. 'Abd Allah» is al-Dhuhli, whom he calls after his grandfather (al-Mizzi)
         for key in (("bukhari", 2519, 0, 0), ("bukhari", 3962, 0, 0), ("bukhari", 1847, 0, 0)):
