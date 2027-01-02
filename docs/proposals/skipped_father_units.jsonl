@@ -351,7 +351,6 @@
 {"book": "ahmad", "pos": 10794, "wrong": [[0, 0, "محمد بن عبد الله الزبيري", 4988, ["namesake"]]]}
 {"book": "ahmad", "pos": 10929, "wrong": [[0, 2, "عبد الله بن محمد", 3080, ["namesake"]]]}
 {"book": "ahmad", "pos": 11025, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
-{"book": "ahmad", "pos": 11160, "wrong": [[0, 1, "محمد بن ابراهيم", 4741, ["namesake"]]]}
 {"book": "ahmad", "pos": 11305, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
 {"book": "ahmad", "pos": 11433, "wrong": [[0, 2, "علي بن علي", 3971, ["namesake"]]]}
 {"book": "ahmad", "pos": 11438, "wrong": [[0, 0, "علي بن اسحاق", 3897, ["namesake"]]]}
@@ -577,7 +576,6 @@
 {"book": "ahmad", "pos": 23914, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
 {"book": "ahmad", "pos": 23920, "wrong": [[0, 3, "عباد بن عبد الله بن الزبير", 2706, ["namesake"]]]}
 {"book": "ahmad", "pos": 23921, "wrong": [[0, 0, "محمد بن عبد الله", 4988, ["namesake"]]]}
-{"book": "ahmad", "pos": 24042, "wrong": [[0, 3, "محمد بن ابراهيم", 4732, ["namesake"]]]}
 {"book": "ahmad", "pos": 24254, "wrong": [[0, 0, "محمد بن سابق", 9370, ["namesake"]]]}
 {"book": "ahmad", "pos": 24273, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
 {"book": "ahmad", "pos": 24276, "wrong": [[0, 0, "ابراهيم بن اسحاق", 173, ["namesake"]]]}
@@ -1148,7 +1146,6 @@
 {"book": "ibn_hibban", "pos": 2990, "wrong": [[0, 1, "إبراهيم بن يوسف", 289, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3021, "wrong": [[0, 0, "إبراهيم بن إسحاق الأنماطي", null, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3042, "wrong": [[0, 0, "عبد الله بن محمد", null, ["namesake"]]]}
-{"book": "ibn_hibban", "pos": 3095, "wrong": [[2, 5, "محمد بن إبراهيم", 4732, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3148, "wrong": [[0, 1, "محمد بن المثنى", 5168, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3170, "wrong": [[0, 1, "محمد بن خلاد الباهلي", 4874, ["namesake"]]]}
 {"book": "ibn_hibban", "pos": 3193, "wrong": [[0, 3, "عبيد الله بن عمر", 3623, ["namesake"]]]}
@@ -1808,7 +1805,6 @@
 {"book": "muslim", "pos": 1025, "wrong": [[0, 2, "عمرو بن دينار", 9214, ["namesake"]]]}
 {"book": "muslim", "pos": 1061, "wrong": [[0, 1, "الوليد بن ابي هشام", 6167, ["namesake"]]]}
 {"book": "muslim", "pos": 1164, "wrong": [[0, 3, "جعفر بن عمرو بن حريث", 9993, ["namesake"]]]}
-{"book": "muslim", "pos": 1355, "wrong": [[0, 2, "محمد بن ابراهيم", 4732, ["namesake"]]]}
 {"book": "muslim", "pos": 1386, "wrong": [[1, 1, "عمرو بن الحارث", 4163, ["namesake"]]]}
 {"book": "muslim", "pos": 1391, "wrong": [[0, 0, "محمد بن المثني (واللفظ له)", 5168, ["namesake"]]]}
 {"book": "muslim", "pos": 1463, "wrong": [[0, 3, "عمرو بن مره", 4242, ["namesake"]]]}
@@ -1833,7 +1829,6 @@
 {"book": "muslim", "pos": 2032, "wrong": [[0, 2, "جعفر بن عمرو بن حريث", 9993, ["namesake"]]]}
 {"book": "muslim", "pos": 2097, "wrong": [[0, 1, "عمرو بن دينار", 9214, ["namesake"]], [0, 2, "الحسن بن محمد", 10052, ["namesake"]]]}
 {"book": "muslim", "pos": 2122, "wrong": [[0, 0, "داود بن عبد الرحمن", 1662, ["namesake"]]]}
-{"book": "muslim", "pos": 2148, "wrong": [[0, 2, "محمد بن ابراهيم", 4732, ["namesake"]]]}
 {"book": "muslim", "pos": 2160, "wrong": [[0, 2, "حماد بن زيد", 1375, ["namesake"]]]}
 {"book": "muslim", "pos": 2383, "wrong": [[0, 1, "عبد الله بن كعب", 3048, ["namesake"]]]}
 {"book": "muslim", "pos": 2680, "wrong": [[0, 1, "اسماعيل ابن جعفر", 9913, ["namesake"]]]}
@@ -2165,7 +2160,7 @@
 {"book": "tirmidhi", "pos": 231, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 238, "wrong": [[0, 0, "محمد بن المثني", 5168, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 253, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
-{"book": "tirmidhi", "pos": 265, "wrong": [[0, 7, "محمد بن عجلان", 5080, ["namesake"]], [0, 8, "محمد بن ابراهيم", 4732, ["namesake"]], [0, 9, "محمد بن عجلان", 5080, ["namesake"]], [0, 10, "محمد بن ابراهيم", 4732, ["namesake"]]]}
+{"book": "tirmidhi", "pos": 265, "wrong": [[0, 7, "محمد بن عجلان", 5080, ["namesake"]], [0, 9, "محمد بن عجلان", 5080, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 286, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 295, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]]]}
 {"book": "tirmidhi", "pos": 325, "wrong": [[0, 0, "احمد بن منيع", 143, ["namesake"]], [1, 0, "احمد بن منيع", 143, ["namesake"]], [2, 0, "احمد بن منيع", 143, ["namesake"]]]}

@@ -1,32 +1,32 @@
 {
- "links that fit through a later ancestor": 4576,
- "with a rival": 3174,
- "no rival": 1402,
- "pairs with a rival": 511,
- "pairs without": 341,
- "pairs listed": 241,
+ "links that fit through a later ancestor": 4515,
+ "with a rival": 3129,
+ "no rival": 1386,
+ "pairs with a rival": 472,
+ "pairs without": 325,
+ "pairs listed": 240,
  "pairs by verdict": {
   "all right": 17,
-  "all wrong": 219,
+  "all wrong": 218,
   "mixed or open": 5
  },
- "links not listed": 270,
- "listed": 2904,
+ "links not listed": 232,
+ "listed": 2897,
  "total": {
-  "links": 2612,
-  "hadiths": 2422,
-  "scored": 2018
+  "links": 2605,
+  "hadiths": 2417,
+  "scored": 2015
  },
  "verdicts": {
-  "namesake": 2612,
+  "namesake": 2605,
   "open": 6,
   "right": 286
  },
  "first links": 1459,
- "likely row": 2480,
+ "likely row": 2473,
  "scored with any marked link": {
-  "before": 44173,
-  "now": 44751
+  "before": 44283,
+  "now": 44858
  },
  "books": {
   "bukhari": {
@@ -35,9 +35,9 @@
    "scored": 200
   },
   "muslim": {
-   "links": 84,
-   "hadiths": 81,
-   "scored": 63
+   "links": 82,
+   "hadiths": 79,
+   "scored": 62
   },
   "abudawud": {
    "links": 170,
@@ -45,7 +45,7 @@
    "scored": 124
   },
   "tirmidhi": {
-   "links": 280,
+   "links": 278,
    "hadiths": 267,
    "scored": 231
   },
@@ -75,14 +75,14 @@
    "scored": 116
   },
   "ibn_hibban": {
-   "links": 290,
-   "hadiths": 258,
-   "scored": 230
+   "links": 289,
+   "hadiths": 257,
+   "scored": 229
   },
   "ahmad": {
-   "links": 468,
-   "hadiths": 458,
-   "scored": 390
+   "links": 466,
+   "hadiths": 456,
+   "scored": 389
   }
  },
  "pairs": {
@@ -350,10 +350,6 @@
   },
   "علي بن زيد 9170": {
    "9162": 7
-  },
-  "محمد بن ابراهيم 9339": {
-   "4732": 6,
-   "4741": 1
   },
   "محمد بن مبارك 10753": {
    "5166": 7

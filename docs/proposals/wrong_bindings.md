@@ -165,7 +165,7 @@ father (511 pairs of name and row). I judged the 241 pairs with two links or mor
 | the row's man, called after his grandfather («right») | 286 |
 | open | 6 |
 
-The 2,612 stand on 2,422 hadiths, 2,018 of them scored. 2,480 name the man who is meant. 44,751 of the 60,842 scored hadiths now rest on at least one marked link (44,173 without B38; counted again in B44).
+The 2,612 stand on 2,422 hadiths, 2,018 of them scored. 2,480 name the man who is meant. 44,751 of the 60,842 scored hadiths now rest on at least one marked link (44,173 without B38; counted again in B44). Since B42 (2027-01-02) seven of these marks stand in B42's table, so 2,605 on 2,417 hadiths are left here, and 44,858 scored hadiths rest on a marked link.
 In 1,159 of the 2,018 the wrong man was the chain's low point, the link the score depends on most.
 
 | Written | Bound to | Meant | Links |
@@ -191,7 +191,7 @@ places: al-Mizzī says so in the entries of both names. The same words mean al-A
   six too early, for a neighbour in 165 cases, the proposed row in 92. I went through the 45 commonest kinds of the 92: what does not fit there is the neighbour, mostly two chains read as one.
 - «علي بن محمد» from Wakīʿ could in a few places be Ibn Māja's other teacher of that name, Ibn Abī al-Khaṣīb (3988), who heard Wakīʿ too. Bare, the name is given to al-Ṭanāfisī throughout.
 - 132 marks name nobody: Ibn Ḥibbān's and Ibn Khuzayma's own teachers have no row, and Aḥmad b. Sinān al-Qaṭṭān (25 links) has none that opens with his name; his biography stands in row 80 behind another heading.
-- **Not judged:** 270 pairs with one link each, and the 1,402 links for which no other row has that father (Yaḥyā b. Bukayr, Yazīd b. Mawhib: mostly right by the look of the list). Queued as B43.
+- **Not judged:** 232 pairs with one link each (270 before B42), and the 1,386 links (1,402 before B42) for which no other row has that father (Yaḥyā b. Bukayr, Yazīd b. Mawhib: mostly right by the look of the list). Queued as B43.
 - `main` was not checked for these links.
 
 ### The draft chains of Bukhari

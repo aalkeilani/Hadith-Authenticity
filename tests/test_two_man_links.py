@@ -1,4 +1,4 @@
-"""B31, B37: which man the chains mean where a narrator row holds two (tools/audits/two_man_links.py)."""
+"""B31, B37, B42: which man the chains mean where a narrator row holds two (tools/audits/two_man_links.py)."""
 import json
 import sys
 import tempfile
@@ -50,18 +50,18 @@ class TestRules(unittest.TestCase):
 
 class TestDelivered(unittest.TestCase):
     def test_counts(self):
-        self.assertEqual(REPORT["total"], {"links": 5178, "hadiths": 4850, "scored": 3859})
-        self.assertEqual(REPORT["verdicts"], {"name": 512, "namesake": 4666, "open": 232, "right": 23474, "second": 133, "unread": 147})
+        self.assertEqual(REPORT["total"], {"links": 5633, "hadiths": 5259, "scored": 4195})
+        self.assertEqual(REPORT["verdicts"], {"name": 687, "namesake": 4946, "open": 248, "right": 25040, "second": 137})
         self.assertEqual(REPORT["listed"] + REPORT["links not listed"], REPORT["unmarked links"])
         lines = [line for rules in T.read_table().values() for line in rules]
         self.assertEqual({v: sum(line[4] for line in lines if line[5] == v) for v in REPORT["verdicts"]}, REPORT["verdicts"])
         self.assertEqual((len(LINES), len(LINKS)), (REPORT["total"]["hadiths"], REPORT["total"]["links"]))
         self.assertEqual(sum(w[1] is not None for w in LINKS.values()), REPORT["likely row"])
 
-    def test_every_pair_with_two_links_is_listed(self):                            # B37
-        self.assertEqual(REPORT["links not listed"], 906)
+    def test_every_pair_is_listed(self):                                           # B37, B42
+        self.assertEqual(REPORT["links not listed"], 0)
         table = T.read_table()
-        self.assertEqual(len({(written, row) for written, row in table}), 955)
+        self.assertEqual(len({(written, row) for written, row in table}), 1894)
 
     def test_no_earlier_file_has_them(self):
         self.assertEqual(set(LINKS) & (T.marked(T.EARLIER) | set(T.pl.read_table()) | T.his_entry()), set())
@@ -79,13 +79,22 @@ class TestDelivered(unittest.TestCase):
                               (("bukhari", 18, 0, 0), [4936, ["namesake"]]),           # B37: his teacher Ibn Salam, not the younger one
                               (("ahmad", 14525, 0, 0), [5686, ["namesake"]]),          # Ahmad's Abu Salama: al-Khuza'i, not Ibn al-Majishun
                               (("ibn_khuzayma", 1085, 0, 3), [2406, ["namesake"]]),    # al-Awza'i's Abu 'Ammar: Shaddad, not 'Ikrima b. 'Ammar
-                              (("nasai", 3218, 0, 3), [3482, ["name"]])):              # «that 'Abd Allah b. 'Umar»: no name for the binder
+                              (("nasai", 3218, 0, 3), [3482, ["name"]]),
+                              (("bukhari", 452, 0, 0), [1375, ["namesake"]]),          # B42: Qutayba's Hammad from Ayyub: b. Zayd
+                              (("darimi", 3132, 0, 2), [8694, ["namesake"]]),          # Abu 'Awana's Hammad: b. Abi Sulayman
+                              (("ahmad", 6331, 0, 0), [1373, ["namesake"]]),           # Ahmad's own teacher Hammad, from Malik: al-Khayyat
+                              (("nasai", 487, 0, 0), [4761, ["namesake"]]),            # al-Nasa'i's teacher is Ibn 'Ulayya's son, not al-Bukhari
+                              (("darimi", 562, 0, 3), [5311, ["namesake"]]),           # al-Awza'i's Abu Kathir who asked Abu Dharr: Malik b. Marthad
+                              (("ibnmajah", 2137, 0, 1), [9205, ["namesake"]])):              # «that 'Abd Allah b. 'Umar»: no name for the binder
             self.assertEqual(LINKS[key][1:], expected, key)
         for key in (("ahmad", 26793, 0, 0),                    # al-Layth b. Sa'd himself
                     ("ahmad", 1668, 0, 2),                     # Nuh b. Qays from Nasr b. 'Ali: the grandfather himself
                     ("bukhari", 2133, 0, 1),                   # 'Amr b. Yahya b. Sa'id from his grandfather
                     ("ahmad", 1342, 0, 1),                     # B37: Ibn Lahi'a himself
                     ("muslim", 119, 0, 3),                     # Ibn 'Umar himself, among 11 links that mean al-'Umari
+                    ("nasai", 2083, 0, 0),                     # B42: here al-Nasa'i does write al-Bukhari's name
+                    ("muslim", 3549, 0, 0),                    # Bishr b. al-Sari heard Hammad b. Salama, as the row says
+                    ("ibnmajah", 3464, 0, 2),                  # 'Abd Allah b. 'Isma the unknown: his biography stands in this row only
                     ("tirmidhi", 625, 0, 1)):                  # Ibrahim b. Musa al-Razi: only this row holds his biography
             self.assertNotIn(key, LINKS)
 

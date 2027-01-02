@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** A30 one name per critic (2027-01-02), `automation/demos/2027-01-02-0839-A30.md`. Each automated run adds a note under
+**Latest demo:** B42 the last names on two-man rows (2027-01-02), `automation/demos/2027-01-02-1144-B42.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -150,6 +150,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B42 (2027-01-02):** 448 more links are marked where the chain means somebody else than the narrator it is linked to. «حماد» in Muslim is often Ḥammād b. Zayd, not Ibn Salama, and al-Nasāʾī's teacher Muḥammad b. Ismāʿīl b. Ibrāhīm is not al-Bukhārī. Try `#/hadith/bukhari/@452` and `#/hadith/nasai/@487`. Scores are unchanged; 44,858 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **A30 (2027-01-02):** the narrator page says who a critic is where the table hides it: «ابن عدي» is Abū Aḥmad b. ʿAdī, «أبيه» ("his father") is Aḥmad b. Ḥanbal, and «مرة» ("another time") is the critic of the sentence before. 2,150 lines on 1,418 narrators. A note "counted twice" on 318 narrators names the critics whom the model counts more than once. Try `#/narrator/3463`, ʿAbd al-Razzāq, and `#/narrator/9580`, Abū Ḥanīfa. Scores are unchanged. The hosted copy does not have this yet.
 - **B41 (2027-01-02):** The critics' words on about 1,000 more narrators were checked against the source, among them Ibn ʿUyayna, Hishām b. ʿUrwa and Yaḥyā al-Qaṭṭān. Yaḥyā b. Abī Kathīr's page showed «ضعيف» and «منكر الحديث»: these words are about the next man in the book, and are struck out now. Try `#/narrator/9645` and `#/narrator/9637`. Scores are unchanged; 51,622 of 60,842 would change if all these repairs were made. The hosted copy does not have this yet.
 - **B40 (2027-01-02):** A check of the newer data on `main`. 2,954 more links behind short names such as «حماد», «عطاء» and «عاصم» were judged there: 725 go to a wrong man. In the Explorer 132 more marks now say what the newer data makes of them. Try `#/hadith/bukhari/@695` and `#/hadith/darimi/@992`. No new marks, and scores are unchanged. The hosted copy does not have this yet.

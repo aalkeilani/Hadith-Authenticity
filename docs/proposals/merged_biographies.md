@@ -133,12 +133,38 @@ What goes wrong, with the largest examples:
 
 How sure: every wrong link was seen with the men beside it, and 60 random links judged right were read again; all 60 stand. It is the same reader both times. The rows of the men meant were chosen by heading and, where it was needed, by student or teacher. For pairs with a full name that only one row fits, the heading and the commonest neighbours were looked at, not every chain. The 64 links of «جده» → 5001 stay open (B14), as do the 10 of Abū Mālik al-Ashʿarī → 4690.
 
-Left: 906 names with one link each, and the 147 of «حماد» (B42).
+Left then: 906 names with one link each, and the 147 of «حماد». They follow in B42.
+
+## The last names (B42, 2027-01-02)
+
+**Every link to a row that holds two men is now judged.** That is 2,041 more links: the 906 names with one link each, the 147 of «حماد», and 988 links to seven rows that B41 added to the list, 863 of them to Yaḥyā b. Abī Kathīr (9645).
+
+| Verdict | One link each, and B41's rows | «حماد» |
+|---|---|---|
+| the row's own man | 1,470 | 96 |
+| somebody else of that name («namesake») | 233 | 47 |
+| the row cannot be this person at all («name») | 175 | – |
+| the second man, and only this row holds his biography | 4 | – |
+| open | 12 | 4 |
+
+So **455 more links are wrong**. Seven of them, «محمد بن إبراهيم» → al-Bukhārī (9339), were marked by B38 already, with the same verdicts; 448 are new, on 434 hadiths, and 373 of these name the man who is meant. Of the 906 single names 334 are wrong, nearly four in ten, far more than the «one in ten» B37 had expected: a name that occurs once is often not a name at all, but a cut sentence. In all, 5,633 links on 5,259 hadiths are wrong, 4,195 of them scored; 44,283 of the 60,842 scored hadiths rest on at least one mark up to here (43,408 without B31, B37 and B42).
+
+What goes wrong, with the largest examples:
+
+- **«حماد» is Ḥammād b. Zayd (1375) 36 times**, not Ibn Salama: in Muslim and Abū Dāwūd where Abū al-Rabīʿ, Qutayba, Musaddad or Sulaymān b. Ḥarb heard him. The reader had dropped the student («حدثنا أبو الربيع وأبو كامل قالا: حدثنا حماد»), so the chain could not tell; the text does. Aḥmad's own teacher «حماد» is al-Khayyāṭ (1373) from Mālik, Ibn Abī Dhiʾb and Aflaḥ, 6 times, and Abū Usāma (1364) from Hishām, 4 times. Once it is Ḥammād b. Abī Sulaymān (8694, misspelt «سلميان» in the heading).
+- **Al-Nasāʾī's teacher «محمد بن إسماعيل بن إبراهيم»** is Ibn ʿUlayya's son (4761), 27 times, not al-Bukhārī (9339). Al-Tirmidhī's «محمد بن إسماعيل» is al-Bukhārī.
+- **«أبو كثير» goes to Yaḥyā b. Abī Kathīr**, whose by-name is Abū Naṣr: 22 of 22 wrong. Al-Suḥaymī (7167) is meant 16 times.
+- **A name cut in the verb or in a remark:** «أبا مجلز يـ» → 807, «عبد الله قلت» → 2573, «ابن» for «ابن علية».
+- «عمرو بن هارون» in Ibn Māja 2137 (position) is a slip of the printed text for ʿUmar b. Hārūn (9205); the row it found belongs to a man who is not in Ibn Māja.
+
+How sure: every link was seen with its neighbours, and the text was read for all 147 of «حماد» and for about 110 others. 60 random links judged right were read again; all 60 stand. It is the same reader both times. For Yaḥyā b. Abī Kathīr's own full name (805 links) only the list of students and teachers was read, not each chain.
+
+Open, 16 links: among them «وقال محمد بن عيسى: حدثنا حماد» (al-Bukhārī, position 1672), where I could not settle which Ḥammād it is, and two «محمد بن الوليد» / «الملائي» whom two men fit equally well.
 
 ## What this does not say
 
 - **It is not a new fit**, which would also change the critics' own parameters. The 92 narrators left without any verdict are given the average value here; the engine has a rule of its own for them.
-- Which man the chains mean was checked later, in B31 and B37 (sections above).
+- Which man the chains mean was checked later, in B31, B37 and B42 (sections above).
 - 99 rows begin in the middle of a text and name nobody. Their verdicts are not judged here.
 - 21 verdicts that also come from another book were left alone, and so were 521 words whose sentence stands under both men.
 - Verdicts added in a later stage (`STAGE2`) keep no sentence. They were compared by critic and word only.

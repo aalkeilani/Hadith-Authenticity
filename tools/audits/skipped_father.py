@@ -5,7 +5,7 @@
 
 B10 (wrong_bindings.py) accepts «Ahmad b. Maniʿ» for Ahmad b. al-Azhar b. Maniʿ, because people are often called after a
 grandfather: Ahmad b. Hanbal is Ahmad b. Muhammad b. Hanbal.  More often another man is meant, whose father has that name.
-This tool takes every link that no earlier audit marks or judges (B31 and B37 judged the rows that hold two men) where the
+This tool takes every link that no earlier audit marks or judges (B31, B37 and B42 judged the rows that hold two men) where the
 father written is only a later ancestor in the row's heading.  Where another row opens with the same name and has that
 father, the pair of name and row has a rival: those pairs with two links or more were judged, from the men before and after
 in the chains, and the verdicts stand in docs/proposals/skipped_father.tsv.  Its columns, the order of its lines and its

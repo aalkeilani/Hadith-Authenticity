@@ -55,9 +55,9 @@ class TestDelivered(unittest.TestCase):
         for line in table:
             found[line[5]] += line[4]
         self.assertEqual(dict(found), REPORT["verdicts"])
-        self.assertEqual(REPORT["verdicts"], {"namesake": 2612, "open": 6, "right": 286})
-        self.assertEqual(REPORT["total"], {"links": 2612, "hadiths": 2422, "scored": 2018})
-        self.assertEqual((len(LINES), len(LINKS)), (2422, 2612))
+        self.assertEqual(REPORT["verdicts"], {"namesake": 2605, "open": 6, "right": 286})
+        self.assertEqual(REPORT["total"], {"links": 2605, "hadiths": 2417, "scored": 2015})
+        self.assertEqual((len(LINES), len(LINKS)), (2417, 2605))
         self.assertEqual(REPORT["with a rival"], REPORT["listed"] + REPORT["links not listed"])
         self.assertEqual(sum(w[1] is not None for w in LINKS.values()), REPORT["likely row"])
 
