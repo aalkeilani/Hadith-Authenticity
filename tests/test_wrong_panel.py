@@ -183,7 +183,7 @@ class TestRealFile(unittest.TestCase):
         marks = ON_MAIN["marks of the Explorer"]
         self.assertEqual(len(found), marks["marks"])
         self.assertEqual({k: self.stats[f"wrong_links_newer_{k}"] for k in P.NEWER[1:]},
-                         {"likely": marks["likely row"], "right": marks["another row, right"], "same": marks["same wrong row"] - 15, "wrong": marks["another wrong row"]})   # 15: not called wrong on main (B44: 7 more, judged by one link only)
+                         {"likely": marks["likely row"], "right": marks["another row, right"], "same": marks["same wrong row"] - 7, "wrong": marks["another wrong row"]})   # 7: not called wrong on main (judged by one link only)
         said = {r[:4]: n for r, n in zip(self.rows, self.newer) if n}
         self.assertLessEqual(set(said), set(GIVEN_NAME) | set(BY_NAME))          # B33 followed only these two files
         self.assertEqual([k for k, n in said.items() if n == "likely" and {**GIVEN_NAME, **BY_NAME}[k][3] is None], [])

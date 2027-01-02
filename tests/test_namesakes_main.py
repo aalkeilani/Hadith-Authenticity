@@ -1,4 +1,4 @@
-"""B33: the verdicts on short names against the stored chains of `main` (tools/chain_reader/namesakes_main.py)."""
+"""B33, B40: the verdicts on short names against the stored chains of `main` (tools/chain_reader/namesakes_main.py)."""
 import json
 import re
 import sys
@@ -34,7 +34,8 @@ class TestJudge(unittest.TestCase):
     def test_a_first_sufyan_depends_on_the_book(self):
         links = ("سفيان", 8880), ("عمرو", 1)
         self.assertEqual(self.verdict("ahmad", 0, *links), ("main", "namesake", 8883))
-        self.assertEqual(self.verdict("muslim", 0, *links)[1], nm.NOT_READ)
+        self.assertEqual(self.verdict("muslim", 0, *links), ("main", "namesake", 8883))   # B40: 'Amr b. Dinar is Ibn 'Uyayna's teacher
+        self.assertEqual(self.verdict("tirmidhi", 0, ("سفيان", 8880), ("زيد", 1))[1], nm.NOT_READ)
         self.assertEqual(self.verdict("ahmad", 0, *links, pos=4705)[1], "right")          # the text has a student before him
 
     def test_the_older_rules_count_where_main_has_no_line(self):
@@ -46,6 +47,19 @@ class TestJudge(unittest.TestCase):
         self.assertEqual(self.verdict("nasai", 1, ("مغيرة", 1), ("إبراهيم", 8598))[1:], ("namesake", 8601))
         self.assertEqual(self.verdict("muslim", 1, ("مالك", 1), ("نافع", 5832), ("نبيه بن وهب", 2))[1:], ("namesake", 5837))
         self.assertEqual(self.verdict("ahmad", 1, ("سريج", 1), ("نافع", 5832), ("ابن أبي مليكة", 2970))[1:], ("right", None))
+
+    def test_the_usual_rows(self):                                               # B40
+        for book, i, links, expected in (
+                ("ahmad", 0, (("حجاج", 1057), ("شريك", 1)), ("namesake", 10035)),                        # Ahmad's own teacher: al-A'war
+                ("darimi", 0, (("حجاج", 1057), ("حماد", 1)), ("right", None)),                          # al-Darimi's: b. al-Minhal
+                ("muslim", 1, (("أبو الربيع", 1), ("حماد", 1376), ("أيوب", 2)), ("namesake", 1375)),     # al-Zahrani heard Ibn Zayd
+                ("bukhari", 0, (("محمد", 5133), ("عبدة", 1)), ("namesake", 4936)),                      # Ibn Salam, as in B37
+                ("ibn_khuzayma", 0, (("المخزومي", 7007), ("سفيان", 8883)), ("second row", 8855)),
+                ("ahmad", 2, (("أسود", 1), ("أبو بكر", 2), ("عاصم", 2653), ("أبي صالح", 3)), ("namesake", 2635)),
+                ("ahmad", 1, (("شعبة", 1), ("عاصم", 9064), ("الشعبي", 2)), ("right", None)),
+                ("nasai", 1, (("الزهري", 1), ("سعيد", 8664), ("أبي هريرة", 2)), ("namesake", 8870)),
+                ("ibn_hibban", 0, (("القطان", 5181), ("هشام بن عمار", 1)), ("namesake", None))):          # his teacher has no row
+            self.assertEqual(self.verdict(book, i, *links)[1:], expected, links)
 
     def test_another_number_of_links_stops_the_tool(self):
         with self.assertRaises(ValueError):

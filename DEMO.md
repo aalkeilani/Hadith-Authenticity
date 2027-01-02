@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B44 the rest of Sufyān and Hishām (2027-01-01), `automation/demos/2027-01-01-2341-B44.md`. Each automated run adds a note under
+**Latest demo:** B40 the short names on `main` (2027-01-02), `automation/demos/2027-01-02-0241-B40.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -150,6 +150,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B40 (2027-01-02):** A check of the newer data on `main`. 2,954 more links behind short names such as «حماد», «عطاء» and «عاصم» were judged there: 725 go to a wrong man. In the Explorer 132 more marks now say what the newer data makes of them. Try `#/hadith/bukhari/@695` and `#/hadith/darimi/@992`. No new marks, and scores are unchanged. The hosted copy does not have this yet.
 - **B44 (2027-01-01):** 206 more links are marked. In Muslim the engine lost the students before «سفيان» and took Ibn ʿUyayna for al-Thawrī; Bukhari's and al-Dārimī's own teacher «حجاج» was taken for another man. Try `#/hadith/muslim/@88` and `#/hadith/bukhari/@121`. Scores are unchanged; 44,751 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **B39 (2027-01-01):** 480 more links are marked. Where Bukhari's chain opens with «علي», the engine took his teacher ʿAlī b. al-Madīnī for the Companion ʿAlī b. Abī Ṭālib; «يزيد», «حجاج», «عطاء» and «عاصم» had the same fault. Try `#/hadith/bukhari/@139` and `#/hadith/ahmad/@8659`. Scores are unchanged; 44,705 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **B38 (2027-01-01):** 2,612 more links are marked. The engine took «Aḥmad b. Manīʿ» for a man whose grandfather was Manīʿ, and Ibn Māja's commonest teacher, ʿAlī b. Muḥammad al-Ṭanāfisī, for ʿAlī b. Ḥarb b. Muḥammad. Try `#/hadith/ibnmajah/@60` and `#/hadith/bukhari/@145`. Scores are unchanged; 44,566 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
