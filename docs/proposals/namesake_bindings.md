@@ -346,14 +346,14 @@ With all audits the Explorer now marks 100,281 links on 53,390 hadiths, and 44,7
 ## `main` (B33, 2026-12-31)
 
 Which of these faults does `main` still have? Its binder is newer (commit 3adbc44, decision 139). B33 puts the verdicts of B18, B23, B27 and B32 to its stored chains.
-**Points 1 and 2 and the paragraphs «Of the rest» and «Not checked» were counted again in B39, B44 and B40**, with the names of B39; point 3, the first two tables and «Repaired» are as B33 left them. What B40 read stands below them.
+**Points 1 and 2 and the paragraphs «Of the rest» and «Not checked» were counted again in B39, B44, B40 and B45**, with the names of B39; point 3, the first two tables and «Repaired» are as B33 left them. What B40 and B45 read stands below them.
 
-1. **`main` has repaired two thirds of what the Explorer marks.** Of the 10,800 marks of those six tasks, it now gives the likely man in 7,061 and another right row in 252.
-   It keeps the same wrong row in 1,937, takes another wrong one in 670 and a row I did not judge in 218. In 6 it has no row, and 656 could not be compared.
-2. **5,968 of the 63,980 links behind these names still go to a wrong man**, on 5,292 hadiths; 4,363 of the 63,495 scored hadiths use one. 2,889 come from the rules of `given_names.tsv`, 184 from `by_name_links.tsv`.
-   **2,895 are on rows or in places those tables did not judge**. 1,156 of B33's are pairs of name and row that this branch hardly has or does not have at all, such as «الأعرج» → 6383.
+1. **`main` has repaired two thirds of what the Explorer marks.** Of the 10,800 marks of those six tasks, it now gives the likely man in 7,061 and another right row in 272.
+   It keeps the same wrong row in 1,937, takes another wrong one in 831 and a row that is open in 37. In 6 it has no row, and 656 could not be compared.
+2. **6,675 of the 63,980 links behind these names still go to a wrong man**, on 5,851 hadiths; 4,846 of the 63,495 scored hadiths use one. 2,889 come from the rules of `given_names.tsv`, 184 from `by_name_links.tsv`.
+   **3,602 are on rows or in places those tables did not judge**. 1,156 of B33's are pairs of name and row that this branch hardly has or does not have at all, such as «الأعرج» → 6383.
 3. **2,055 of them are one case: the first man of a chain in Aḥmad's Musnad, written with one name.** That is Aḥmad's own teacher, and eight names cover 2,037 of the 2,055.
-   Aḥmad has 3,261 wrong links in all (2,957 before B40, 2,880 before B39). B39 added «يزيد» → Ibn Zurayʿ and «حجاج» → Ibn Arṭāʾa as first men, and «الحجاج» after al-Aʿmash and ʿAwf, who mean the governor al-Ḥajjāj b. Yūsuf (10039), 6 times.
+   Aḥmad has 3,549 wrong links in all (3,261 before B45, 2,957 before B40, 2,880 before B39). B39 added «يزيد» → Ibn Zurayʿ and «حجاج» → Ibn Arṭāʾa as first men, and «الحجاج» after al-Aʿmash and ʿAwf, who mean the governor al-Ḥajjāj b. Yūsuf (10039), 6 times.
 
 | Written, first in Aḥmad | Goes on `main` to | Meant | Wrong links |
 |---|---|---|---|
@@ -412,6 +412,30 @@ Links where it agreed clearly with the row were accepted by their neighbours. A 
 *Checks.* 90 verdicts drawn at random were read again, and all stand. Of 685 links where an earlier audit names a man, 611 agree, 3 are open and 71 differ. 70 of the 71 rest on a guess that a program made in B10 or on two rows of one man; I looked at each kind. This check and a full
 read of «حماد» outside Aḥmad corrected four links and eight second rows. Ibn Ḥibbān's teacher «القطان» (11 links) and the Companion al-Agharr al-Muzanī (6) have no row of their own.
 
+**The small pairs (B45, 2027-01-02).** B45 judged what B40 had left: 546 pairs of name and row with seven links or fewer, 1,072 links. **707 are wrong** (on 657 hadiths, 567 of them scored), 334 are right, 22 go to a second row of the right man and 9 are open.
+Every link behind the names of these tables now has a verdict. In 367 of the 546 pairs every link is wrong: a rare namesake took a few links of a well-known man. The largest groups by the man who is meant:
+
+| Written | Meant | Wrong links | Typical wrong rows |
+|---|---|---|---|
+| يحيى, mostly first in Aḥmad or after Ibn Bashshār | al-Qaṭṭān, 9637 | 35 | Yaḥyā b. al-ʿAlāʾ (6288), Ibn Maʿīn (9649) |
+| إبراهيم and النخعي | al-Nakhaʿī, 8601 | 29 | Ibrāhīm b. ʿAbd Allāh al-Harawī (216), al-Ḥārith b. Qays (986) |
+| إسماعيل | Ibn ʿUlayya, 423 | 22 | Ismāʿīl b. ʿAbd al-Malik (468), al-Tarjumānī (419) |
+| الزهري and ابن شهاب | al-Zuhrī, 9437 | 21 | Ḥajjāj b. Abī Manīʿ (1058), Kulayb b. Shihāb (4703) |
+| الحسن | al-Baṣrī, 8664 | 19 | al-Ḥasan b. ʿAṭiyya (1160), al-Ḥasan b. ʿAlī (1164) |
+| يزيد | Yazīd b. Hārūn, 6423 | 19 | Yazīd b. Muḥammad (6408), al-Waḍḍāḥ (9608) |
+| حسن, first in Aḥmad | al-Ashyab, 1189 | 18 | Abū al-Ṣalt (6935) |
+| حسين, first in Aḥmad | al-Ḥusayn b. Muḥammad, 1238 | 16 | Muḥammad b. ʿAbd al-Raḥmān (5030) |
+| أيوب | al-Sakhtiyānī, 9823 | 15 | ʿAṭāʾ al-Khurāsānī (9815), Ibn Anʿum (3300) |
+
+**Two names in one link.** 223 of the 1,072 links hold two or more men joined by «و» («يحيى ومحمد بن جعفر», «حسن وعفان»), and 185 of them are wrong: the binder looks for one row that fits all the words and finds a third man. «أيوب وعبيد الله» goes to ʿAṭāʾ al-Khurāsānī,
+«سعيد وعباد بن تميم» to a man called Abū Saʿīd. In these links the table names the first man of the two.
+
+*How.* I read the text round every link where the comparison of full names (as in B40) pointed to another man, to none or only weakly (for 39 the text was not found; there I had the chain only), and the names beside the man in the 279 where it clearly agreed with the row. About 50 doubtful ones were read in the whole isnad. Forty-two of the 279 were wrong all the same:
+the full name leads to the same wrong row there, as with Ismāʿīl b. Jaʿfar (459).
+*Checks.* 70 verdicts drawn at random were read again, and all stand. Of 302 links where an earlier audit names a man, 286 agree. I looked at the other 16; most are guesses a program made in B10. This check first corrected seven rows named as meant (Ismāʿīl b. Jaʿfar is 439 in these tables) and gave
+al-Mājishūn his own row (3010). 23 of the wrong links name nobody: Ibn Ḥibbān's teachers al-Sāmī, al-Thaqafī, al-Qaṭṭān and al-Janadī have no row, and in others the man is not clear. Where the name after the link is the only evidence, the man meant is the usual one, not a proven one (Bukhari's «محمد» before ʿAbd Allāh: Ibn Muqātil,
+who stands there with his full name 54 times, Ibn Salām twice).
+
 **Repaired on `main`:** «سفيان» 1,980 of 2,227 marks, «نافع» 660 of 670, «أيوب» 520 of 544, «الأسود» 351 of 362, «الحكم» 221 of 236. **Hardly repaired:** «يعقوب» (353 of 431 still on the same wrong row), «ابن علية» (100 of 116),
 «سويد» (72 of 83), «محمد» (226 of 475), «يحيى» (455 of 1,269).
 
@@ -420,10 +444,10 @@ group of twelve or more. For the rows they do not know, I judged the pairs with 
 random: all 90 are wrong, and in one the man named as meant was not the right one (Yaḥyā from Rishdīn is Ibn Ghaylān; corrected). That is the same reader twice, not a second reader. A mark was compared where the same name stands beside
 the same man in a ḥadīth with the same printed number.
 
-**Of the rest** 56,168 links are right, 520 go to a second row of the right man (al-Aʿmash 2296, Hāshim 10912, Yaḥyā al-Anṣārī 10949, Sharīk 10207, Zakariyyā 10130, al-Awzāʿī 8221) and 252 are open. The big right groups were judged by their neighbours only.
+**Of the rest** 56,502 links are right, 542 go to a second row of the right man (al-Aʿmash 2296, Hāshim 10912, Yaḥyā al-Anṣārī 10949, Sharīk 10207, Zakariyyā 10130, al-Awzāʿī 8221, Yazīd b. Abī Ziyād 9826) and 261 are open. The big right groups were judged by their neighbours only.
 
-**Not checked.** 1,072 links were not read (4,026 before B40): 546 pairs of name and row with seven links or fewer. In about half of them the men beside the name point to somebody else. «أبيه» and other words for relatives are left out. So are 720 one-word names
-that no table lists, with 64,485 links: «شعبة», «مالك», «قتادة», «جرير». Most of them have one usual man. B45 is to look at both. Nothing was rescored, so I cannot say how much a score would change.
+**Not checked.** «أبيه» and other words for relatives are left out. So are 720 one-word names
+that no table lists, with 64,485 links: «شعبة», «مالك», «قتادة», «جرير». Most of them have one usual man. B47 is to look at them. Nothing was rescored, so I cannot say how much a score would change.
 
 ```
 python tools/chain_reader/namesakes_main.py --work DIR --here DIR2/written_names.jsonl --write
@@ -431,13 +455,14 @@ python tools/chain_reader/namesakes_main.py --work DIR --here DIR2/written_names
 
 `DIR` comes from `tools/chain_reader/main_names.py`, `DIR2` from `tools/audits/written_names.py`. Verdicts: `namesakes_main.tsv`; links: `namesakes_main_units.jsonl` (chain, place, written name, row, likely row; positions are those of `main`);
 counts: `namesakes_main.json`. `namesakes_main_marks.jsonl` has the fate of each of the 10,800 marks (chain, place, written name, fate, row and verdict on `main`; positions are those of this branch);
-the Explorer shows it under the mark (A28), except where a link was not compared or not judged, and at 7 links on the same row that the check on `main` does not call wrong. Test: `tests/test_namesakes_main.py`.
+the Explorer shows it under the mark (A28), except where a link was not compared or not judged, and at 6 links on the same row that the check on `main` does not call wrong. Test: `tests/test_namesakes_main.py`.
 
 ## For Pax
 
 1. **Should the binder get a list of by-names?** Ten names repair 6,886 links, and it is the safest of the four checks. The table in B18 gives more names; «الأنصاري» and «الماجشون» need the neighbour too.
 2. **Rows 3482 and the like:** relink their Taqrib entries before the next fit?
-3. **Should the binder get a table of Aḥmad's own teachers** (B33)? Eight one-word names as the first man of a chain in the Musnad repair 2,037 links on `main`. A dropped student must be ruled out first: nine of the 405 «سفيان».
+3. **Should the binder split joined names** («يحيى ومحمد بن جعفر») before it looks for a row (B45)? 185 of 223 such links were wrong. The same happens in names outside these tables, which were not counted.
+4. **Should the binder get a table of Aḥmad's own teachers** (B33)? Eight one-word names as the first man of a chain in the Musnad repair 2,037 links on `main`. A dropped student must be ruled out first: nine of the 405 «سفيان».
 
 ## Not checked
 

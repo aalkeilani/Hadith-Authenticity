@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A30, B1–B6, C1, C2. R1–R17, C3, C4, B7–B44, D1–D6 done. Next: B45, B46, then D7.
+- Done: Track K (K1a–K10), A0–A30, B1–B6, C1, C2. R1–R17, C3, C4, B7–B45, D1–D6 done. Next: B47, B46, B48, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (545 tests; about 3 minutes in one go, or a minute and a half with one process per file and per class of
+  `python3 -m unittest discover -s tests` (547 tests; about 3 minutes in one go, or a minute and a half with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time with `PYTHONPATH=tests`, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -49,9 +49,9 @@ source of truth. This file holds what they do not say.
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, A27, B12, B13, B15, B17, B18, B22, B23, B27, B28, B31, B32, A28, A29, B36, B37, B38, B39, B44, B40, B41, A30, B42 and B43 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, A27, B12, B13, B15, B17, B18, B22, B23, B27, B28, B31, B32, A28, A29, B36, B37, B38, B39, B44, B40, B41, A30, B42, B43 and B45 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13, B15, B17, B18, B22, B23, B27, B28, B31, B32, A28, B37, B38, B39, B44, B40, B42 and B43; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `middle_names.json` (new, A21; the same), `misread.json` (new, A23, A24, A26, A27, A29, B36 and B41; the same), `other_men.json` (new, A26; the same), `critic_names.json` (new, A30; the same), `row_notes.json` (new, B22; the same), `style.css` (R16, A10, A14, A15, A16, A17, A20, A21, A23, B22, A30), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`), `verdicts.json`, `cand_bukhari.json` and all eleven `texts_` files (A25; only with the new `app.js`: the old one shows «0» for a section and no verdicts).
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13, B15, B17, B18, B22, B23, B27, B28, B31, B32, A28, B37, B38, B39, B44, B40, B42, B43 and B45; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `middle_names.json` (new, A21; the same), `misread.json` (new, A23, A24, A26, A27, A29, B36 and B41; the same), `other_men.json` (new, A26; the same), `critic_names.json` (new, A30; the same), `row_notes.json` (new, B22; the same), `style.css` (R16, A10, A14, A15, A16, A17, A20, A21, A23, B22, A30), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`), `verdicts.json`, `cand_bukhari.json` and all eleven `texts_` files (A25; only with the new `app.js`: the old one shows «0» for a section and no verdicts).
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Arabic page: `ltrNumbers` in both `app.js` files keeps every signed number, percentage, range or fraction left to right (A17). It works on one text node, so a value split over two
@@ -131,7 +131,9 @@ source of truth. This file holds what they do not say.
   `namesakes_main_marks.jsonl`, which the Explorer shows under each mark with the date of the commit (A28, `newer_marks` in `explorer/wrong_panel.py`), and `tests/test_wrong_panel.py` fails when a mark is missing there.
   A new file of marks or a new panel must also go into the lists of inputs in `run_demo.ps1` and `run_demo.sh`, or an old index is not rebuilt.
   A one-word name that opens a chain in Aḥmad is his own teacher unless the reader dropped a student: the text's opening settles it.
-  B40 judged every pair on `main` with eight links or more; B45 has the rest. Its scripts are in `C:\Claude-Jobs\tmp\hadith\b40`: `ev.py` counts the full names beside the same student and teacher, `txt.py` prints the text round a link, `verd.py` holds the verdicts
+  B45 judged the small pairs, so every link behind the names of these tables has a verdict on `main` and a new one shows as «not read». Its scripts are in `C:\Claude-Jobs\tmp\hadith\b45`: `sheet.py` prints numbered reading sheets, `verd45.py` holds the verdicts by number, `lines.py` makes the lines, `agree45.py`
+  compares them with the earlier audits (do this before the tool runs: it found seven wrong rows). Ismāʿīl b. Jaʿfar is 439 as the man meant (440 is the rest of his entry), al-Mājishūn is 3010, and his heading is misspelt «العزييز». A link that holds two names («حسن وعفان») is judged by the first.
+  B40 judged every pair on `main` with eight links or more. Its scripts are in `C:\Claude-Jobs\tmp\hadith\b40`: `ev.py` counts the full names beside the same student and teacher, `txt.py` prints the text round a link, `verd.py` holds the verdicts
   and turns them into lines, `apply.py` checks that no older verdict changed. `judged.pkl` there is the state before B40: delete it first. That count is a question, not a verdict: full names are written where they are unusual, so it misleads for «عطاء» and the two Sufyāns.
   Lines that hold for a student or teacher must fit no link judged by an older table, or they take it over silently.
 - `written_names.py` can take 10 minutes when other jobs use the PC. Start it in the background first and read the task meanwhile. On the owner's PC the

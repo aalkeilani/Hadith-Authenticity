@@ -4,7 +4,7 @@ The Explorer is a local web app over the frozen canonical stack. It shows
 what the engine says about any hadith in the eleven scored books, and why.
 It is read-only: it never changes `data/`.
 
-**Latest demo:** B43 the last names that fit only through a grandfather (2027-01-02), `automation/demos/2027-01-02-1439-B43.md`. Each automated run adds a note under
+**Latest demo:** B45 the last short names on `main` (2027-01-02), `automation/demos/2027-01-02-1741-B45.md`. Each automated run adds a note under
 `automation/demos/` and updates the "What's new" section below.
 
 ## What the end user gets
@@ -150,6 +150,7 @@ To check that everything works, run `./run_demo.sh --check`.
 
 ## What's new
 
+- **B45 (2027-01-02):** The check of the newer data on `main` is complete for the short names listed so far: the last 1,072 links were judged, and 707 of them go to a wrong person. In the Explorer 182 more marks now say what the newer data makes of them. Try `#/hadith/bukhari/@3731` and `#/hadith/ahmad/@6485`. No new marks, and scores are unchanged. The hosted copy does not have this yet.
 - **B43 (2027-01-02):** 359 more links are marked where a name fitted its narrator only through a grandfather and another person is meant, for example Bukhari's teacher ʿAlī b. ʿAbd Allāh (Ibn al-Madīnī). Try `#/hadith/bukhari/@3096` and `#/hadith/muslim/@3604`. 1,242 such names were checked and are right, among them Yaḥyā b. Bukayr. Scores are unchanged; 44,926 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **B42 (2027-01-02):** 448 more links are marked where the chain means somebody else than the narrator it is linked to. «حماد» in Muslim is often Ḥammād b. Zayd, not Ibn Salama, and al-Nasāʾī's teacher Muḥammad b. Ismāʿīl b. Ibrāhīm is not al-Bukhārī. Try `#/hadith/bukhari/@452` and `#/hadith/nasai/@487`. Scores are unchanged; 44,858 of the 60,842 scored hadiths now rest on a marked link. The hosted copy does not have this yet.
 - **A30 (2027-01-02):** the narrator page says who a critic is where the table hides it: «ابن عدي» is Abū Aḥmad b. ʿAdī, «أبيه» ("his father") is Aḥmad b. Ḥanbal, and «مرة» ("another time") is the critic of the sentence before. 2,150 lines on 1,418 narrators. A note "counted twice" on 318 narrators names the critics whom the model counts more than once. Try `#/narrator/3463`, ʿAbd al-Razzāq, and `#/narrator/9580`, Abū Ḥanīfa. Scores are unchanged. The hosted copy does not have this yet.

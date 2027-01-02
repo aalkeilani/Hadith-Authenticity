@@ -508,3 +508,620 @@ name	row	book	before	after	link	links	verdict	likely
 حماد	1381					7	namesake	1373
 محمد	5119		يزيد			1	namesake	5116
 محمد	5119					7	namesake	4891
+محمد	5189		اشعث|هشام			3	namesake	9380
+محمد	5189					4	namesake	9452
+يحيي	6258					7	namesake	6203
+حسن	6935					7	namesake	1189
+يزيد	6395	ahmad	^			1	namesake	6423
+يزيد	6395					6	right	
+سعيد	8818					7	namesake	2072
+حجاج	1050		محمد بن يزيد			1	namesake	9825
+حجاج	1050			حماد		2	namesake	9825
+حجاج	1050		عاصم			1	namesake	10039
+حجاج	1050					3	right	
+عبده	9780					7	right	
+عطاء	8725					7	namesake	9811
+عاصم	2644					7	right	
+الحكم	1321					7	namesake	1336
+معاويه	5577		شعبه			2	right	
+معاويه	5577		حاتم وهو ابن اسماعيل			1	namesake	5578
+معاويه	5577					4	namesake	5569
+الرقاشي	7159					7	namesake	8798
+الشيباني	7081					7	namesake	2250
+النخعي	986					7	namesake	8601
+الاسود	501					7	right	
+محمد	4949	nasai	^			1	namesake	9393
+محمد	4949					5	namesake	5209
+محمد	4821					6	right	
+محمد	5145		هارون بن عبد الله			1	namesake	5064
+محمد	5145		يزيد			1	namesake	9338
+محمد	5145	ibn_khuzayma	^			1	namesake	9452
+محمد	5145					3	namesake	9380
+محمد	5080					6	right	
+يحيي	9656		عبيد الله بن فضاله بن ابراهيم			1	right	
+يحيي	9656	ahmad	^			1	namesake	9637
+يحيي	9656					4	namesake	6258
+ابراهيم	216					6	namesake	8601
+ابراهيم	276					6	right	
+اسماعيل	466		حسن|سفيان			2	namesake	446
+اسماعيل	466		ايوب بن محمد الوزان			1	namesake	423
+اسماعيل	466					3	namesake	463
+اسماعيل	468					6	namesake	423
+سعيد	8847			محمد بن المنكدر		1	namesake	
+سعيد	8847	darimi	^			1	namesake	2124
+سعيد	8847					4	namesake	8861
+حسين	8677					6	right	
+يعقوب	6443		اسماعيل بن ابان ابو اسحاق|مالك بن اسماعيل			2	namesake	6451
+يعقوب	6443		عقبه بن مكرم العمي			1	right	
+يعقوب	6443					3	namesake	6441
+هشام	6024		احمد بن منيع|يعقوب بن ابراهيم الدورقي			2	namesake	6033
+هشام	6024					4	namesake	6022
+خالد	8717					6	right	
+المخزومي	2810					6	namesake	9529
+المسعودي	7092					6	namesake	9758
+الافريقي	3300					6	right	
+محمد	9456	bukhari	^			1	namesake	4936
+محمد	9456					4	right	
+محمد	9385					5	right	
+حسن	1160					5	namesake	8664
+ابراهيم	207					5	namesake	8601
+ابراهيم	195					5	right	
+يزيد	9660		يزيد بن زريع واللفظ لابي كامل			1	namesake	6358
+يزيد	9660					4	right	
+يزيد	6408					5	namesake	6423
+حسين	4349					5	namesake	1233
+ايوب	628		اسماعيل بن عليه			2	namesake	9823
+ايوب	628					3	right	
+هشام	6017					5	right	
+زكريا	4082					5	right	
+ابن ابي مليكه	3258					5	namesake	2970
+علقمه	9153					5	right	
+العمري	2998					5	right	
+النجراني	7734					5	right	
+محمد	4780					4	right	
+محمد	4956	darimi	^			1	namesake	9361
+محمد	4956					3	namesake	4936
+محمد	4917					4	right	
+محمد	5166					4	right	
+يحيي	6222					4	right	
+يحيي	6675					4	namesake	9637
+يحيي	6205					4	right	
+حسن	9159					4	namesake	10052
+ابراهيم	280					4	right	
+ابراهيم	208					4	namesake	173
+يزيد	9826					4	second row	9664
+اسماعيل	9913					4	second row	439
+اسماعيل	459					4	namesake	439
+اسماعيل	419		سليمان بن داود			1	namesake	439
+اسماعيل	419					3	namesake	423
+حسين	5030					4	namesake	1238
+حسين	4504					4	namesake	1238
+سفيان	2169		مسدد وابن ابي خلف			1	namesake	8883
+سفيان	2169		الاعمش			1	namesake	8993
+سفيان	2169					2	namesake	8880
+علي	3994					4	right	
+علي	9164		ابي البختري			3	namesake	3954
+علي	9164		ابي			1	right	
+علي	9162		ابو عامر			1	namesake	3971
+علي	9162					3	right	
+يعقوب	6451					4	right	
+هشام	6016					4	namesake	9596
+عبده	9024					4	namesake	9779
+هاشم	5984					4	right	
+عاصم	2646		شعبه			1	namesake	9064
+عاصم	2646					3	right	
+الزهري	1058					4	namesake	9437
+حمزه	2573					4	namesake	8697
+سويد	8957	ibnmajah	^			1	right	
+سويد	8957		عبد الله			1	right	
+سويد	8957					2	namesake	2360
+سويد	2355					4	right	
+اسرائيل	2433					4	namesake	407
+مطرفا	5520					4	namesake	5521
+الصنعاني	3463					4	namesake	5022
+الدورقي	51					4	namesake	6442
+محمد	9347					3	right	
+يحيي	9638					3	namesake	9637
+يحيي	6288					3	namesake	9637
+حسن	1158		سليمان بن حيان			1	right	
+حسن	1158					2	namesake	8664
+ابراهيم	272					3	right	
+يزيد	6359					3	right	
+يزيد	9608					3	namesake	6423
+يزيد	6335					3	right	
+يزيد	6383					3	namesake	6394
+يزيد	6412					3	namesake	660
+اسماعيل	4804					3	namesake	423
+اسماعيل	9843		موسي بن محمد الانصاري			1	namesake	9931
+اسماعيل	9843					2	namesake	423
+سعيد	8829		محمد بن عمرو			1	namesake	
+سعيد	8829					2	namesake	8861
+حسين	678					3	namesake	1213
+حسين	1436					3	namesake	1238
+سفيان	8182	bukhari	^			2	namesake	8883
+سفيان	8182		ابي نضره			1	namesake	8880
+سفيان	2170		ابو عمار|عبد الله بن محمد			2	namesake	8883
+سفيان	2170		عبد الله بن الوليد			1	namesake	8880
+علي	3909	ibnmajah	^			1	namesake	3987
+علي	3909	ibn_khuzayma	^			1	namesake	3932
+علي	3909					1	namesake	3960
+علي	9157		عبد الله			1	namesake	3926
+علي	9157					2	namesake	3960
+ايوب	9815					3	namesake	9823
+ايوب	3300					3	namesake	9823
+ايوب	631					3	right	
+يعقوب	200	muslim	^			1	namesake	6441
+يعقوب	200					2	namesake	6453
+حجاج	1059	abudawud	^			1	right	
+حجاج	1059					2	namesake	10039
+عبده	3143					3	right	
+هاشم	617					3	namesake	5982
+الحكم	10073					3	namesake	1336
+يعلي	6477		عبد الله بن حفص			1	right	
+يعلي	6477					2	namesake	6468
+يعلي	6469		ابو احمد الزبيري			1	right	
+يعلي	6469					2	namesake	6474
+حماد	1373					3	right	
+ابن شهاب	4703					3	namesake	9437
+ابن شهاب	3099					3	namesake	9437
+حمزه	1398					3	namesake	1404
+الماجشون	7486		عبد العزيز			1	namesake	6448
+الماجشون	7486					2	second row	3010
+الماجشون	6448					3	right	
+شعيب	8986					3	right	
+الاعرج	955					3	namesake	9128
+الشعبي	10007					3	namesake	2667
+الاسلمي	2573					3	namesake	10284
+السامي	256					3	namesake	
+الاويسي	2500					3	namesake	9768
+الطفاوي	7616					3	right	
+البهزي	7559					3	right	
+الحوضي	9484					3	namesake	1298
+محمد	8664		صفوان بن سليم			1	namesake	4828
+محمد	8664					1	namesake	
+محمد	5107					2	namesake	
+محمد	5198					2	right	
+محمد	5184	nasai	^			1	namesake	9393
+محمد	5184					1	namesake	4807
+محمد	4820					2	right	
+محمد	4847					2	namesake	4820
+محمد	5136					2	right	
+محمد	4797					2	right	
+محمد	5038					2	right	
+محمد	1937		هشام			1	namesake	9380
+محمد	1937					1	namesake	4807
+محمد	5254					2	namesake	9421
+يحيي	9795					2	namesake	9637
+يحيي	9649		محمد بن حاتم ويعقوب بن ابراهيم|محمد بن حاتم ويعقوب بن ابراهيم الدورقي			2	namesake	9637
+يحيي	6266		هشام وعبد الصمد			1	namesake	9645
+يحيي	6266					1	namesake	6273
+يحيي	6270					2	namesake	9637
+يحيي	9654		ابي حصين			1	right	
+يحيي	9654					1	namesake	2725
+يحيي	6225					2	namesake	9637
+يحيي	8859					2	namesake	9637
+يحيي	6226		يحيي			1	namesake	6241
+يحيي	6226					1	namesake	9637
+يحيي	6303		رجل			1	namesake	6241
+يحيي	6303					1	namesake	9637
+حسن	1170					2	right	
+حسن	1156					2	right	
+حسن	1151					2	namesake	1154
+حسن	1182					2	right	
+حسن	1189		اسماعيل			1	namesake	8664
+حسن	1189					1	right	
+حسن	1164					2	namesake	8664
+حسن	1687					2	namesake	8664
+حسن	9244					2	namesake	1189
+حسن	6024					2	namesake	1189
+حسن	10572					2	namesake	1154
+حسن	7044					2	namesake	1189
+حسن	975					2	namesake	1189
+حسن	9397					2	namesake	1154
+ابراهيم	176					2	namesake	200
+ابراهيم	284					2	right	
+ابراهيم	218		مغيره			1	namesake	8601
+ابراهيم	218					1	right	
+ابراهيم	181					2	namesake	8601
+يزيد	9577					2	namesake	6423
+يزيد	3020					2	namesake	6423
+يزيد	6380					2	right	
+يزيد	6390	ahmad	^			1	namesake	6423
+يزيد	6390					1	right	
+اسماعيل	1365					2	namesake	423
+اسماعيل	462					2	right	
+اسماعيل	449					2	namesake	446
+اسماعيل	457					2	right	
+اسماعيل	483		ابن عيينه			1	namesake	446
+اسماعيل	483					1	right	
+اسماعيل	422	darimi	^			1	open	
+اسماعيل	422					1	namesake	439
+اسماعيل	486					2	namesake	439
+اسماعيل	469		ابو هاشم زياد بن ايوب			1	namesake	423
+اسماعيل	469					1	namesake	446
+سعيد	9660					2	namesake	8870
+سعيد	8871					2	namesake	8861
+حسين	2156					2	namesake	1217
+حسين	4988					2	namesake	1238
+سفيان	2158					2	namesake	8883
+سفيان	9328					2	namesake	8880
+سفيان	4122					2	namesake	8880
+سفيان	6858		مؤمل			1	namesake	8880
+سفيان	6858		ابن عجلان			1	namesake	8883
+علي	3908					2	right	
+ايوب	617					2	namesake	9823
+يعقوب	6463					2	namesake	6453
+يعقوب	203					2	namesake	6441
+يعقوب	6466					2	namesake	6453
+يعقوب	6442					2	namesake	6441
+هشام	6026		الوليد			1	right	
+هشام	6026					1	namesake	9596
+حجاج	1055		ابراهيم ابن طهمان			1	namesake	10032
+حجاج	1055					1	namesake	10035
+عبده	2432	ahmad	^			1	namesake	9779
+عبده	2432					1	namesake	9780
+عطاء	3835					2	right	
+عطاء	10544		ابن جريج فذكر حديثا|هشام			2	second row	9811
+عطاء	9814					2	namesake	9811
+هاشم	5982					2	right	
+هاشم	5978					2	right	
+هاشم	5983	ahmad	^			1	namesake	5982
+هاشم	5983					1	namesake	
+عاصم	9066					2	right	
+الحكم	1320					2	right	
+الحكم	1342					2	right	
+خالد	1513					2	right	
+معاويه	5560		معاويه بن حديج			1	namesake	5569
+معاويه	5560					1	right	
+معاويه	5564					2	right	
+الزهري	2573					2	namesake	9437
+الزهري	751					2	namesake	9437
+الزهري	8814					2	namesake	9437
+يعلي	6468					2	right	
+الشيباني	9828					2	namesake	2250
+النخعي	3251					2	namesake	8601
+حماد	1385		الاشعث			1	namesake	8694
+حماد	1385					1	namesake	1376
+ابن شهاب	2916					2	namesake	9437
+الماجشون	9132					2	right	
+شعيب	8987		احمد بن الصباح			1	right	
+شعيب	8987					1	namesake	2438
+شريك	2415					2	namesake	8983
+اسرائيل	6561					2	namesake	407
+عائشه	8420					2	right	
+التيمي	9439					2	namesake	8922
+مجاهد	3986		عبد الرحمن بن الاصبهاني			1	namesake	5339
+مجاهد	3986					1	namesake	5337
+انس	572		الضحاك القرشي			1	namesake	574
+انس	572					1	right	
+سعدي	7603					2	right	
+النفيلي	7745					2	second row	3081
+الفزاري	249		محمد بن سلمه			1	open	
+الفزاري	249					1	right	
+المقبري	2073		سعيد بن ابي سعيد المقبري			1	second row	2072
+المقبري	2073					1	namesake	2891
+الزهري بن شهاب	9437					2	right	
+البياضي	3026					2	namesake	7561
+الصغاني	7615	ibn_khuzayma	^			1	namesake	5022
+الصغاني	7615					1	namesake	4757
+اليشكري	5161					2	namesake	1993
+الاعمش سليمان	2296					2	second row	2282
+الاشعري ابو موسي	222					2	namesake	9722
+محمد	5209					1	right	
+محمد	9445					1	namesake	4936
+محمد	9425					1	namesake	4936
+محمد	5591					1	namesake	9366
+محمد	9056					1	namesake	5009
+محمد	5261					1	namesake	5198
+محمد	3164					1	namesake	9338
+محمد	5074					1	right	
+محمد	8907					1	namesake	5064
+محمد	5123					1	namesake	5072
+محمد	9387					1	namesake	5072
+محمد	5173					1	namesake	9437
+محمد	4988					1	namesake	4807
+محمد	4941					1	namesake	5166
+محمد	8017					1	second row	4807
+محمد	3771					1	namesake	4807
+محمد	9345					1	right	
+محمد	2945					1	namesake	4807
+محمد	8851					1	namesake	4807
+محمد	8883					1	namesake	4807
+محمد	8859					1	namesake	5272
+محمد	10711					1	namesake	9365
+محمد	5245					1	namesake	5220
+محمد	4879					1	namesake	4790
+محمد	4769					1	right	
+محمد	9457					1	namesake	5283
+محمد	9392					1	right	
+محمد	5169					1	namesake	9338
+محمد	4948					1	right	
+محمد	5064					1	namesake	9380
+محمد	9357					1	namesake	9338
+محمد	4862					1	namesake	
+محمد	4757					1	namesake	9452
+محمد	4880					1	namesake	5203
+يحيي	9626					1	right	
+يحيي	3169					1	namesake	9637
+يحيي	6858					1	namesake	9637
+يحيي	9657					1	namesake	9637
+يحيي	6215					1	namesake	9637
+يحيي	9635					1	namesake	9637
+يحيي	6210					1	namesake	9637
+يحيي	9020					1	namesake	6241
+يحيي	9624					1	right	
+يحيي	6305					1	namesake	9645
+يحيي	4570					1	namesake	9637
+يحيي	6289					1	right	
+يحيي	6286					1	right	
+يحيي	6272					1	namesake	9637
+يحيي	6218					1	namesake	9637
+يحيي	9629					1	namesake	9637
+يحيي	6310					1	namesake	9637
+يحيي	6299					1	namesake	9637
+حسن	1134					1	namesake	8664
+حسن	9608					1	namesake	8664
+حسن	1188					1	right	
+حسن	3839					1	namesake	8664
+حسن	8670					1	right	
+حسن	5202					1	namesake	1182
+حسن	3343					1	namesake	1189
+حسن	8647					1	namesake	10052
+حسن	1169					1	right	
+حسن	7942					1	namesake	8664
+حسن	3750					1	namesake	1189
+حسن	8667					1	open	
+حسن	3114					1	namesake	1189
+حسن	1135					1	namesake	8664
+حسن	1161					1	namesake	8664
+حسن	678					1	namesake	1154
+حسن	1159					1	namesake	1185
+حسن	1132					1	namesake	8664
+حسن	1185					1	right	
+حسن	1145					1	namesake	
+ابراهيم	287					1	right	
+ابراهيم	193					1	namesake	
+ابراهيم	233					1	right	
+ابراهيم	226					1	right	
+ابراهيم	224					1	namesake	8601
+ابراهيم	2664					1	namesake	200
+ابراهيم	220					1	namesake	270
+ابراهيم	263					1	namesake	173
+ابراهيم	188					1	right	
+ابراهيم	275					1	namesake	272
+ابراهيم	270					1	right	
+ابراهيم	271					1	right	
+ابراهيم	202					1	namesake	8601
+ابراهيم	253					1	namesake	8601
+ابراهيم	273					1	namesake	9900
+ابراهيم	228					1	namesake	8601
+ابراهيم	255					1	namesake	8601
+يزيد	9671					1	namesake	6394
+يزيد	9128					1	namesake	6424
+يزيد	9674					1	right	
+يزيد	2720					1	namesake	6423
+يزيد	9675					1	namesake	6423
+يزيد	5941					1	namesake	6423
+يزيد	6333					1	namesake	6394
+يزيد	6382					1	right	
+يزيد	6351					1	namesake	9664
+يزيد	9668					1	namesake	6423
+يزيد	6364					1	right	
+يزيد	9673					1	namesake	
+يزيد	6429					1	namesake	6423
+اسماعيل	3202					1	namesake	439
+اسماعيل	6040					1	namesake	423
+اسماعيل	482					1	right	
+اسماعيل	475					1	namesake	
+اسماعيل	447					1	right	
+اسماعيل	452					1	namesake	446
+اسماعيل	865					1	namesake	423
+اسماعيل	461					1	namesake	446
+اسماعيل	418					1	namesake	423
+اسماعيل	436					1	namesake	423
+سعيد	2039					1	namesake	8832
+سعيد	8997					1	namesake	8870
+سعيد	2042					1	right	
+سعيد	8867					1	right	
+سعيد	10163					1	namesake	8861
+سعيد	8842					1	right	
+سعيد	2094					1	namesake	8870
+سعيد	2096					1	right	
+سعيد	2573					1	namesake	8870
+سعيد	8831					1	right	
+سعيد	3034					1	namesake	8861
+سعيد	2051					1	right	
+سعيد	10164					1	second row	2091
+سعيد	2150					1	namesake	8859
+سعيد	2130					1	right	
+سعيد	8872					1	namesake	2072
+سعيد	8841					1	right	
+سعيد	10165					1	right	
+سعيد	6855					1	namesake	2072
+سعيد	2112					1	open	
+سعيد	8851					1	right	
+سعيد	2041					1	right	
+حسين	1241					1	right	
+حسين	1231					1	namesake	1217
+حسين	6024					1	namesake	1238
+حسين	1204					1	namesake	1238
+حسين	3164					1	namesake	1238
+حسين	8675					1	right	
+سفيان	2573					1	namesake	8883
+سفيان	1493					1	namesake	8883
+سفيان	4610					1	namesake	8880
+سفيان	2162					1	right	
+سفيان	6226					1	namesake	8880
+سفيان	2160					1	namesake	8883
+سفيان	615					1	namesake	8880
+سفيان	247					1	namesake	2165
+سفيان	8934					1	namesake	8880
+سفيان	8893					1	namesake	8880
+سفيان	2168					1	namesake	8883
+سفيان	11005					1	namesake	8880
+سفيان	2598					1	namesake	
+علي	7057					1	namesake	3960
+علي	4003					1	namesake	3954
+علي	538					1	namesake	3954
+علي	4007					1	right	
+علي	3973					1	namesake	3954
+علي	9159					1	namesake	3954
+علي	9156					1	namesake	3954
+علي	6971					1	namesake	3954
+علي	9165					1	namesake	3954
+علي	3934					1	namesake	3954
+ايوب	8908					1	namesake	9823
+ايوب	625					1	right	
+ايوب	9848					1	right	
+ايوب	9951					1	namesake	9823
+ايوب	1886					1	namesake	9823
+ايوب	9775					1	namesake	
+ايوب	610					1	namesake	9823
+ايوب	633					1	right	
+ايوب	8704					1	namesake	9823
+يعقوب	6465					1	open	
+يعقوب	6457					1	right	
+هشام	9320					1	namesake	6030
+هشام	6019					1	right	
+هشام	9719					1	namesake	6013
+هشام	6021					1	right	
+هشام	6015					1	namesake	6013
+حجاج	10032					1	right	
+حجاج	1744					1	namesake	9825
+حجاج	8726					1	namesake	10035
+حجاج	1436					1	namesake	10035
+حجاج	6444					1	namesake	10035
+حجاج	4071					1	namesake	10035
+حجاج	1052					1	namesake	10035
+حجاج	4256					1	namesake	10035
+عبده	7900					1	namesake	9779
+عبده	642					1	namesake	9779
+عطاء	3828					1	namesake	9811
+عطاء	3834					1	right	
+عطاء	9813					1	namesake	9811
+عطاء	9816					1	right	
+عطاء	3840					1	right	
+هاشم	5980					1	right	
+هاشم	7295					1	namesake	5984
+هاشم	9220					1	namesake	5982
+هاشم	8715					1	namesake	5982
+عاصم	2639					1	namesake	9064
+عاصم	2651					1	namesake	2649
+عاصم	2640					1	right	
+عاصم	9065					1	right	
+الحكم	1330					1	namesake	1336
+الحكم	1326					1	right	
+الحكم	9176					1	namesake	1336
+خالد	68					1	namesake	1493
+خالد	9620					1	namesake	8711
+خالد	1505					1	namesake	1548
+خالد	8709					1	right	
+خالد	7508					1	namesake	1493
+خالد	8713					1	namesake	1493
+معاويه	5574					1	namesake	5578
+معاويه	8088					1	namesake	9521
+الزهري	5097					1	namesake	9437
+الزهري	9238					1	namesake	9437
+الرقاشي	3053					1	namesake	8798
+الرقاشي	8798					1	right	
+الرقاشي	8907					1	namesake	8798
+الرقاشي	6332					1	namesake	8798
+الرقاشي	6333					1	right	
+يعلي	6472					1	namesake	6468
+يعلي	9024					1	namesake	6474
+يعلي	7354					1	namesake	6474
+يعلي	7355					1	namesake	6474
+الشيباني	6115					1	namesake	2250
+النخعي	9154					1	namesake	8601
+حماد	7612					1	namesake	1375
+حماد	9823					1	namesake	1375
+حماد	445					1	namesake	8694
+حماد	1372					1	namesake	
+حماد	8678					1	namesake	1373
+ابن شهاب	748					1	namesake	9437
+حمزه	10077					1	second row	1398
+حمزه	1404					1	right	
+شعيب	8991					1	namesake	2438
+شعيب	8988					1	right	
+زكريا	1857					1	namesake	1855
+زكريا	6222					1	namesake	1855
+ابن ابي مليكه	6446					1	namesake	2970
+شريك	7610					1	namesake	8983
+شريك	2981					1	namesake	8983
+شريك	8859					1	namesake	8983
+شريك	8522					1	namesake	8983
+نافع	516					1	namesake	5837
+نافع	5833					1	namesake	5837
+نافع	5830					1	namesake	5837
+نافع	5835					1	namesake	5837
+نافع	3140					1	namesake	
+الاعرج	8893					1	namesake	9128
+الاعرج	1330					1	namesake	9128
+عائشه	9073					1	namesake	8417
+عائشه	2841					1	namesake	8417
+عائشه	9757					1	namesake	8417
+الشعبي	2000					1	namesake	2667
+الشعبي	10131					1	namesake	2667
+الاسلمي	2786					1	namesake	10284
+التيمي	9065					1	namesake	8922
+التيمي	8189					1	second row	8922
+السامي	9733					1	namesake	
+مجاهد	2022					1	namesake	5337
+انس	9757					1	namesake	574
+المقرئ	732					1	namesake	9731
+المقرئ	6632					1	namesake	9731
+المقرئ	2635					1	namesake	9731
+الزبيدي	897					1	namesake	10837
+الزبيدي	9268					1	namesake	10837
+الثقفي	9812					1	namesake	3577
+الثقفي	5797					1	namesake	
+اشعث	535					1	right	
+اشعث	530					1	open	
+عكرمه	2286					1	namesake	9152
+عكرمه	8710					1	namesake	9152
+الاعمش	7485					1	namesake	2282
+الاعمش	9467					1	namesake	2282
+المحاربي	10434					1	namesake	3407
+المحاربي	753					1	namesake	3407
+ابو عوانه	1436					1	namesake	9608
+ابو عوانه	6310					1	namesake	9608
+الاغر	3787					1	namesake	2185
+الاغر	6869					1	namesake	2185
+الهاشمي	2287					1	namesake	2238
+الهاشمي	2747					1	namesake	2238
+الخزاعي	6855					1	namesake	5686
+الخزاعي	1419					1	namesake	5686
+احوص	8958					1	right	
+الاعشي	9802					1	namesake	2282
+المقدمي	6630					1	namesake	9348
+السلولي	7606					1	right	
+الانصاري	7549					1	right	
+المدني	9384					1	namesake	5207
+العدوي	8501					1	namesake	2660
+الاغر ابي عبد الله	2573					1	namesake	2185
+الزنجي بن خالد	8116					1	namesake	9499
+الاغر الرقاشي	9845					1	right	
+الغفاري	6783					1	namesake	5207
+الاشجعي	7017					1	right	
+الخزاعي -يعني ابا سلمه	5686					1	right	
+الخزاعي ابو سلمه	5686					1	right	
+حضرمي	1285					1	open	
+الحنظلي	541					1	namesake	
+الاشعري	8997					1	namesake	9722
+الحمصي	4318					1	open	
+السدي	5184					1	namesake	466
+المرادي	2044					1	namesake	558
+المعمري ابو سفيان محمد بن حميد	8883					1	namesake	4844
+المهري	6669					1	open	
+القطعي محمد بن يحيي	5255					1	right	
+الصنعاني محمد بن عبد الاعلي	9733					1	namesake	5022
+الماجشون عبد العزيز بن عبد الله بن ابي سلمه	7486					1	second row	3010
+الجوهري	202					1	right	
+المخرمي	4978					1	right	
+عبدي	3145					1	namesake	5710
+القشيري	8627					1	namesake	8643
+القطان	6272					1	namesake	
+الطيالسي	8913					1	namesake	6024
+الليثي	573					1	namesake	4727
+المخزومي المغيره بن سلمه	2810					1	namesake	9529
+الجندي	4859					1	namesake	

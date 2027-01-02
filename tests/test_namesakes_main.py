@@ -1,4 +1,4 @@
-"""B33, B40: the verdicts on short names against the stored chains of `main` (tools/chain_reader/namesakes_main.py)."""
+"""B33, B40, B45: the verdicts on short names against the stored chains of `main` (tools/chain_reader/namesakes_main.py)."""
 import json
 import re
 import sys
@@ -60,6 +60,19 @@ class TestJudge(unittest.TestCase):
                 ("nasai", 1, (("الزهري", 1), ("سعيد", 8664), ("أبي هريرة", 2)), ("namesake", 8870)),
                 ("ibn_hibban", 0, (("القطان", 5181), ("هشام بن عمار", 1)), ("namesake", None))):          # his teacher has no row
             self.assertEqual(self.verdict(book, i, *links)[1:], expected, links)
+
+    def test_the_small_pairs(self):                                              # B45
+        for book, i, links, expected in (
+                ("ahmad", 0, (("حسن", 6935), ("حماد بن سلمة", 1376)), ("namesake", 1189)),                 # written «حسن وعفان»: the first man
+                ("ahmad", 0, (("يزيد", 6395), ("عبد الله بن عمر", 2998)), ("namesake", 6423)),            # Ahmad's own teacher: b. Harun
+                ("ahmad", 1, (("حسين بن محمد", 1238), ("يزيد", 6395), ("يزيد بن أبي زياد", 9664)), ("right", None)),
+                ("nasai", 1, (("الليث", 4727), ("سعيد", 8818), ("شريك", 2430)), ("namesake", 2072)),
+                ("ibn_hibban", 0, (("السامي", 256), ("يحيى بن أيوب", 1)), ("namesake", None)),            # his teacher has no row
+                ("bukhari", 1, (("أبو نعيم", 1), ("الماجشون", 7486), ("عبد الرحمن", 2)), ("second row", 3010))):
+            self.assertEqual(self.verdict(book, i, *links), ("main", *expected), links)
+
+    def test_every_link_has_a_verdict(self):                                     # B45
+        self.assertEqual(set(RESULT["verdicts"]), {"right", "wrong", "second row", "open"})
 
     def test_another_number_of_links_stops_the_tool(self):
         with self.assertRaises(ValueError):
