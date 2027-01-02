@@ -420,6 +420,35 @@ function otherMenLine(men, code, href) {
     ${men.some((m) => m.row != null) ? "<span class=\"muted\">A link leads to the man's own row, where one was found.</span>" : ""}</p>`;
 }
 // end A23
+// A30: who is meant by a critic's name (B35 audit, not canonical). Same code in both builds.
+// kind -> what stands before the usual name; the last four have no name
+const CRITIC_IS = {
+  spelling: "This is another name of:",
+  pupil: "A pupil and his teacher stand in one name here. The words are the teacher's:",
+  several: "Several critics stand in one name here:",
+  second: "Two names were run together here. The words are those of:",
+  father: "«His father»: a son quotes him. The critic is:",
+  passage: "The name alone does not say who this is. From the passage it is:",
+  speaker: "The passage shows that these are the words of:",
+  unnamed: "The source does not name this critic.",
+  unclear: "It is not clear which critic is meant.",
+  unknown: "The source means somebody who is not among the critics of the table.",
+  none: "In the source this is not the verdict of a critic.",
+};
+const criticIsAt = (xs, i) => (xs || []).filter((x) => x.verdict === i);
+const criticIsText = (x) => `${CRITIC_IS[x.kind]}${x.men ? ` ${x.men}` : ""}${x.words ? ` («${x.words.join("، ")}»)` : ""}`;
+function criticIsRow(xs) {
+  if (!xs.length) return "";
+  return `<tr class="critic-is"><td colspan="4">${xs.map((x) => `<div>${x.words ? `<b class="ar" dir="rtl">${esc(x.words.join("، "))}</b> · ` : ""}<span>${CRITIC_IS[x.kind]}</span>${x.men ? ` <b class="ar" dir="rtl">${esc(x.men)}</b>` : ""}</div>`).join("")}</td></tr>`;
+}
+function twiceLine(twice) {
+  if (!twice || !twice.length) return "";
+  const who = twice.map((t) => `<b class="ar" dir="rtl">${esc(t.man)}</b> <span class="ar" dir="rtl">(${t.names.map((n) => `«${esc(n)}»`).join("، ")})</span>`).join(" · ");
+  return `<p class="twice"><span class="badge warn">counted twice</span> <b>A critic stands here under more than one name, so the model counts him more than once:</b> ${who}.
+    <span>With one name for each critic most scores would change only very little.</span>
+    <span class="muted">One reader settled who is meant, and a few names can be wrong.</span></p>`;
+}
+// end A30
 // A20: plain words for the engine's codes; the code itself stands in the tooltip. Same code in both builds.
 // Meanings: docs/claude_round9_spec.md and SEMANTIC_DEFAULT / SEMANTIC_OVERRIDE in engine/extract13.py (readings), clause_records there (scope),
 // engine/graph_rebuild_g8.py (graph edges). POS_MID and NEG_SEVERE, on three phrases, are recorded nowhere, so they stay codes.
@@ -644,7 +673,8 @@ function cardMarkdown(c) {
       if (rn) L.push(`   - **Shared entry:** the text says «${rn.written}». ${ROW_WHY[rn.kind]}${rn.own_uid != null ? ` Own entry: ${rn.own_name} (uid ${rn.own_uid}).` : ""}`);
       if (companionInfo(n.companion_status)[2]) L.push(`   - ${companionInfo(n.companion_status)[2]}`);
       if (n.also_holds) L.push(`   - **This row also holds the biography of:** ${n.also_holds.map((m) => m.name + (m.uid == null ? "" : ` (uid ${m.uid})`)).join(" · ")}`);
-      (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}${(v.misread || []).map((m) => ` **«${m.word}» ${byAnother(m) ? "stored under the wrong critic" : "misread"}.** ${misreadText(m)}`).join("")}`));
+      if (n.counted_twice) L.push(`   - **Counted more than once:** ${n.counted_twice.map((t) => `${t.man} (${t.names.map((x) => `«${x}»`).join("، ")})`).join(" · ")}`);
+      (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}${(v.misread || []).map((m) => ` **«${m.word}» ${byAnother(m) ? "stored under the wrong critic" : "misread"}.** ${misreadText(m)}`).join("")}${(v.critic_is || []).map((x) => ` **Critic's name.** ${criticIsText(x)}`).join("")}`));
       if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
     });
     const sh = shortAt((c.short_chains || {}).chains, i);
@@ -781,7 +811,7 @@ async function viewNarrator(uid) {
   const n = await api(`/api/narrator?uid=${uid}`);
   if (n.error) { $app.innerHTML = `<p>${esc(n.error)}</p>`; return; }
   const verdicts = (n.groups || []).map((g, i) => `<tr><td dir="rtl" class="ar">${esc(g.critic)}</td><td dir="rtl" class="ar">${misreadWords(g.phrases || [], misreadAt(n.misread, i))}</td>
-    <td>${codeTags(READING, g.semantics)}</td><td>${scopeHtml(g.scope_kind, g.scope_teacher)}</td></tr>${misreadRow(misreadAt(n.misread, i), n.other_men, (u) => `#/narrator/${u}`)}`).join("");
+    <td>${codeTags(READING, g.semantics)}</td><td>${scopeHtml(g.scope_kind, g.scope_teacher)}</td></tr>${misreadRow(misreadAt(n.misread, i), n.other_men, (u) => `#/narrator/${u}`)}${criticIsRow(criticIsAt(n.critic_names, i))}`).join("");
   const people = (xs) => xs.length ? xs.map((p) => `<a class="ar" href="#/narrator/${p.uid}">${esc(p.name)}</a>`).join(" · ") : '<span class="muted">none in graph</span>';
   $app.innerHTML = `<h2 class="ar" dir="rtl">${esc(n.name)}</h2>
     <div class="muted ar" dir="rtl">${esc(n.header)}</div>
@@ -795,7 +825,7 @@ async function viewNarrator(uid) {
       <div class="card"><div class="muted">Ibn Ḥajar's Taqrīb grade <span class="badge" title="Held-out benchmark: never used to fit the model">held out</span></div><div class="ar" dir="rtl">${esc(n.taqrib_grade ?? "—")}</div></div>
     </div>
     <h3>What the critics said (verdict groups the model was fitted on)</h3>
-    ${misreadLine(n.misread, (n.groups || []).length)}${verdicts ? `<table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${verdicts}</table>` : '<p class="muted">No extracted verdicts — this narrator\'s score rests on priors, which is why the uncertainty is wide.</p>'}
+    ${misreadLine(n.misread, (n.groups || []).length)}${twiceLine(n.counted_twice)}${verdicts ? `<table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${verdicts}</table>` : '<p class="muted">No extracted verdicts — this narrator\'s score rests on priors, which is why the uncertainty is wide.</p>'}
     <h3>Network</h3>${egoSvg({ name: n.name, mem: n.mem_mean, comp: n.companion_status },
       n.teachers.map((t) => ({ uid: t.uid, comp: t.companion_status, name: t.name, mem: t.mem_mean, prov: t.prov, n: t.n_units })),
       n.students.map((t) => ({ uid: t.uid, comp: t.companion_status, name: t.name, mem: t.mem_mean, prov: t.prov, n: t.n_units })),
@@ -1168,6 +1198,22 @@ const AR_UI = {
   "The source says this of a hadith, not of him:": "المصدر يقول هذا في حديث، لا في الراوي:",
   "Here the word has another meaning. It is not a verdict on him:": "للفظ هنا معنى آخر، وليس حكمًا عليه:",
   "The source only asks about this word, and the answer is not a yes:": "ورد هذا اللفظ في المصدر سؤالًا، ولم يكن الجواب بنعم:",
+  // A30: who is meant by a critic's name
+  "This is another name of:": "هذا اسم آخر للناقد:",
+  "A pupil and his teacher stand in one name here. The words are the teacher's:": "اجتمع هنا اسم التلميذ واسم شيخه، والكلام للشيخ، وهو:",
+  "Several critics stand in one name here:": "اجتمع هنا عدة نقاد في اسم واحد، وهم:",
+  "Two names were run together here. The words are those of:": "دُمج هنا اسمان، وصاحب الكلام:",
+  "«His father»: a son quotes him. The critic is:": "«أبيه» هنا في كلام ينقله عنه ابنه، والناقد هو:",
+  "The name alone does not say who this is. From the passage it is:": "الاسم وحده لا يبيّن المقصود، ويتبيّن من السياق أنه:",
+  "The passage shows that these are the words of:": "يتبيّن من السياق أن هذا كلام:",
+  "The source does not name this critic.": "لا يسمّي المصدر هذا الناقد.",
+  "It is not clear which critic is meant.": "لم يتبيّن أيّ ناقد هو المقصود.",
+  "The source means somebody who is not among the critics of the table.": "المقصود في المصدر شخص ليس من نقاد الجدول.",
+  "In the source this is not the verdict of a critic.": "ليس هذا في المصدر حكمَ ناقد.",
+  "counted twice": "محسوب مرتين",
+  "A critic stands here under more than one name, so the model counts him more than once:": "ورد هنا ناقد بأكثر من اسم، فيحسبه النموذج أكثر من مرة:",
+  "With one name for each critic most scores would change only very little.": "ولو كان لكل ناقد اسم واحد لما تغيّر أكثر الدرجات إلا قليلًا جدًا.",
+  "One reader settled who is meant, and a few names can be wrong.": "وعيّن المقصودَ قارئ واحد، وقد يقع الخطأ في أسماء قليلة.",
   "Those critics are:": "وهم النقاد:", "That critic is:": "وهو الناقد:", "other critic": "ناقد آخر",
   "In a new sample of 60 words the critic in the table was wrong every time, and the name given here was right every time. A few other names can still be wrong.": "وفي عينة جديدة من ٦٠ لفظًا كان الناقد المذكور في الجدول خطأً في كل مرة، وكان الاسم المذكور هنا صوابًا في كل مرة. وقد يبقى الخطأ في أسماء قليلة أخرى.",
   "The passage of the source stands below them.": "وتحتها عبارة المصدر.",

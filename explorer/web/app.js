@@ -245,6 +245,13 @@ async function otherMenOf(uid) {
   return (D.otherMen[uid] || []).map(([name, row = null, companion = 0]) => ({ name, row, companion }));
 }
 // end A23 data
+// A30: who is meant by a critic's name, one file for all narrators (critic_panel.py `pack`)
+async function criticNamesOf(uid) {
+  if (D.criticNames === undefined) { try { D.criticNames = await getJSON("critic_names.json"); } catch (e) { D.criticNames = { names: {}, twice: {} }; } }
+  const names = (D.criticNames.names[uid] || []).map(([verdict, kind, men, words = null]) => ({ verdict, words, kind, men }));
+  return { names, twice: (D.criticNames.twice[uid] || []).map(([man, under]) => ({ man, names: under })) };
+}
+// end A30 data
 async function clusterOf(book, pos) {
   if (D.cl === undefined) { try { D.cl = await getJSON("clusters.json"); } catch (e) { D.cl = null; } }
   if (!D.cl) return null;
@@ -572,7 +579,8 @@ function cardMarkdown(c) {
       if (rn) L.push(`   - **Shared entry:** the text says «${rn.written}». ${ROW_WHY[rn.kind]}${rn.own_uid != null ? ` Own entry: ${rn.own_name} (uid ${rn.own_uid}).` : ""}`);
       if (companionInfo(n.companion_status)[2]) L.push(`   - ${companionInfo(n.companion_status)[2]}`);
       if (n.also_holds) L.push(`   - **This row also holds the biography of:** ${n.also_holds.map((m) => m.name + (m.uid == null ? "" : ` (uid ${m.uid})`)).join(" · ")}`);
-      (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}${(v.misread || []).map((m) => ` **«${m.word}» ${byAnother(m) ? "stored under the wrong critic" : "misread"}.** ${misreadText(m)}`).join("")}`));
+      if (n.counted_twice) L.push(`   - **Counted more than once:** ${n.counted_twice.map((t) => `${t.man} (${t.names.map((x) => `«${x}»`).join("، ")})`).join(" · ")}`);
+      (n.verdicts || []).slice(0, 12).forEach((v) => L.push(`   - ${v.critic}: «${(v.words || []).join("، ")}»${(v.reading || []).length ? ` [${v.reading.join(", ")}]` : ""}${(v.misread || []).map((m) => ` **«${m.word}» ${byAnother(m) ? "stored under the wrong critic" : "misread"}.** ${misreadText(m)}`).join("")}${(v.critic_is || []).map((x) => ` **Critic's name.** ${criticIsText(x)}`).join("")}`));
       if ((n.verdicts || []).length > 12) L.push(`   - … ${n.verdicts.length - 12} more verdict(s) in the JSON card`);
     });
     const sh = shortAt((c.short_chains || {}).chains, i);
@@ -617,13 +625,15 @@ const ROW_STATUS = "B17 and B22 audits, not canonical. The row of this link is a
 const SHORT_STATUS = "B16 audit, not canonical. The stored chain stops there; names: the names the text goes on with, found by a program, spelling simplified. from_heading: the last person of the stored chain comes from the section heading of the Musnad, not from the name read there, so one of the names may be in the chain after all. chain counts from 0. Where chain_faults has a «run-on» for the chain, the names stand after the end of the isnad. A chain that is not listed can be too short as well.";
 const MIDDLE_STATUS = "B19 audit, not canonical. Places where the stored chain does not follow the text; names: the names left out there, found by a program, spelling simplified, not looked up. link: the narrator before the place, -1 before the first; chain and link count from 0. kind «start»: the first names are missing. «gap»: a name is left out. «joined»: a new route begins there. «run-on»: the isnad is over there at the latest, and the narrators after it are no part of it. About one mark in twelve can be wrong, and a chain that is not listed can have a fault as well.";
 const MISREAD_STATUS = "B21 and A23 audits, not canonical. misread: a word of this verdict that the source does not say of this narrator; source: the sentence. kind «denied»: the sentence denies the word. «inside»: the word is part of a longer phrase. «doubted»: the critic doubts it. «others»: it is not said of him. «asked»: it stands in a question that was answered otherwise. «named»: it is said of meant. «man»: the sentence stands in the biography of meant, which the engine joined to this row. A24 (B25 audit): «piece»: the letters stand inside another word. A27 (B30 audit): the words are said of him, but by the critic in meant and not by the one they are stored under; source is the passage from the stored critic on. «critic»: another critic is quoted there. «asker»: the stored critic asked or reported, and meant answered. «joined»: the engine joined several names into one critic. In a new sample of 60 (B36) the name in meant was right every time; a few others can still be wrong. A29 (B34 audit): the word is no verdict on him. «month»: it is the month Dhu al-Hijja. «pilgrimage»: it means a pilgrimage or a year. «namesake»: the words introduce another man of the same name. «story»: the word belongs to what is being told. «name»: it is part of a name. «argument»: it means an argument. «hadith»: it is said of a hadith. «sense»: it has another meaning. «open»: it stands in a question that was not answered with yes. Some words of this audit have the kinds «others», «denied» and «piece». book: the book in which the sentence stands, where it is not the Tahdhib. made 1: the row was put together from several books by name, so the verdict may be about another man. also_holds (B26 audit): the men whose biographies the engine joined to this row; uid: the man's own row, where there is one; companion_mark: the engine's Companion mark comes from words about him. The stored values were not changed. A verdict without such a mark can be wrong too.";
+const NAMES_STATUS = "B35 audit, not canonical. critic_is: who is meant by the name a verdict stands under, where that is not one critic's usual name; men: his usual name; words: null, or the words it holds for. kind «spelling»: another name of the critic. «pupil»: a pupil is named before his teacher, whose words these are. «several»: several critics in one name. «second»: two names run together, and the words are the second man's. «father»: «his father», quoted by his son. «passage»: only the passage shows who it is. «speaker»: the passage shows that the man in men says it. «unnamed»: the source names nobody. «unclear»: not settled. «unknown»: somebody the table of critics does not know. «none»: no verdict of a critic. counted_twice: critics whom the model counts more than once on this narrator, with the names they stand under. One reader settled the names, and a few can be wrong. The stored values were not changed.";
 async function cardNarrator(uid) {
   if (uid == null) return null;
   const n = narrator(uid); if (!n) return null;
-  const vs = await verdicts(uid), marks = await misreadOf(uid), men = await otherMenOf(uid);
+  const vs = await verdicts(uid), marks = await misreadOf(uid), men = await otherMenOf(uid), critics = await criticNamesOf(uid);
   const misread = (i) => { const ms = misreadAt(marks, i).map(({ word, kind, source, meant, book, made }) => ({ word, kind, source, meant, book, made })); return ms.length ? { misread: ms } : {}; };
+  const meant = (i) => { const xs = criticIsAt(critics.names, i).map(({ words, kind, men: who }) => ({ words, kind, men: who })); return xs.length ? { critic_is: xs } : {}; };
   return { uid, name: n.name, death_ah: n.death, companion: isCompanion(n.companion_status), companion_status: n.companion_status, companion_engine_mark: !!n.is_sahabi, synthesis_row: uid > 9830, memory: [n.mem_mean, n.mem_sd], honesty: [n.hon_mean, n.hon_sd],
-    critic_observations: n.n_obs || 0, ...(men.length ? { also_holds: men.map((m) => ({ name: m.name, uid: m.row, companion_mark: !!m.companion })) } : {}), verdicts: vs.map((g, i) => ({ critic: g[0], words: g[1], reading: g[2], scope: g[3], ...misread(i) })) };
+    critic_observations: n.n_obs || 0, ...(men.length ? { also_holds: men.map((m) => ({ name: m.name, uid: m.row, companion_mark: !!m.companion })) } : {}), ...(critics.twice.length ? { counted_twice: critics.twice } : {}), verdicts: vs.map((g, i) => ({ critic: g[0], words: g[1], reading: g[2], scope: g[3], ...misread(i), ...meant(i) })) };
 }
 async function buildCard(book, pos) {
   const u = unit(book, pos); const [section, body, note] = (await texts(book))[pos] || ["", ""];
@@ -647,6 +657,7 @@ async function buildCard(book, pos) {
   const ms = await middleOf(book, pos);
   if (ms && ms.length) card.chain_faults = { status: MIDDLE_STATUS, faults: ms };
   if (card.chains.flat().some((n) => n && (n.also_holds || n.verdicts.some((v) => v.misread)))) card.misread_status = MISREAD_STATUS;
+  if (card.chains.flat().some((n) => n && (n.counted_twice || n.verdicts.some((v) => v.critic_is)))) card.critic_names_status = NAMES_STATUS;
   const cl = await clusterOf(book, pos);
   if (cl && !cl.ambiguous) card.corroboration = { cluster: cl.cluster, cluster_score: cl.fused, best_single_book: cl.best_single, members: cl.members.map((m) => ({ book: m.book, printed_number: m.num, score: m.fused, status: m.status })) };
   const pc = await proposedOf(book, pos);
@@ -851,6 +862,35 @@ function otherMenLine(men, code, href) {
     ${men.some((m) => m.row != null) ? "<span class=\"muted\">A link leads to the man's own row, where one was found.</span>" : ""}</p>`;
 }
 // end A23
+// A30: who is meant by a critic's name (B35 audit, not canonical). Same code in both builds.
+// kind -> what stands before the usual name; the last four have no name
+const CRITIC_IS = {
+  spelling: "This is another name of:",
+  pupil: "A pupil and his teacher stand in one name here. The words are the teacher's:",
+  several: "Several critics stand in one name here:",
+  second: "Two names were run together here. The words are those of:",
+  father: "«His father»: a son quotes him. The critic is:",
+  passage: "The name alone does not say who this is. From the passage it is:",
+  speaker: "The passage shows that these are the words of:",
+  unnamed: "The source does not name this critic.",
+  unclear: "It is not clear which critic is meant.",
+  unknown: "The source means somebody who is not among the critics of the table.",
+  none: "In the source this is not the verdict of a critic.",
+};
+const criticIsAt = (xs, i) => (xs || []).filter((x) => x.verdict === i);
+const criticIsText = (x) => `${CRITIC_IS[x.kind]}${x.men ? ` ${x.men}` : ""}${x.words ? ` («${x.words.join("، ")}»)` : ""}`;
+function criticIsRow(xs) {
+  if (!xs.length) return "";
+  return `<tr class="critic-is"><td colspan="4">${xs.map((x) => `<div>${x.words ? `<b class="ar" dir="rtl">${esc(x.words.join("، "))}</b> · ` : ""}<span>${CRITIC_IS[x.kind]}</span>${x.men ? ` <b class="ar" dir="rtl">${esc(x.men)}</b>` : ""}</div>`).join("")}</td></tr>`;
+}
+function twiceLine(twice) {
+  if (!twice || !twice.length) return "";
+  const who = twice.map((t) => `<b class="ar" dir="rtl">${esc(t.man)}</b> <span class="ar" dir="rtl">(${t.names.map((n) => `«${esc(n)}»`).join("، ")})</span>`).join(" · ");
+  return `<p class="twice"><span class="badge warn">counted twice</span> <b>A critic stands here under more than one name, so the model counts him more than once:</b> ${who}.
+    <span>With one name for each critic most scores would change only very little.</span>
+    <span class="muted">One reader settled who is meant, and a few names can be wrong.</span></p>`;
+}
+// end A30
 // A20: plain words for the engine's codes; the code itself stands in the tooltip. Same code in both builds.
 // Meanings: docs/claude_round9_spec.md and SEMANTIC_DEFAULT / SEMANTIC_OVERRIDE in engine/extract13.py (readings), clause_records there (scope),
 // engine/graph_rebuild_g8.py (graph edges). POS_MID and NEG_SEVERE, on three phrases, are recorded nowhere, so they stay codes.
@@ -1110,7 +1150,7 @@ async function viewNarrator(uid) {
   const inv = inverted();
   const units = (inv.get(uid) || []).map(([b, p]) => ({ b, p, r: D.units[b][p] }));
   units.sort((x, y) => (y.r[3] === uid) - (x.r[3] === uid) || (x.r[1] ?? 2) - (y.r[1] ?? 2));
-  const vs = await verdicts(uid), wrong = await wrongTo(uid), misread = await misreadOf(uid), men = await otherMenOf(uid);
+  const vs = await verdicts(uid), wrong = await wrongTo(uid), misread = await misreadOf(uid), men = await otherMenOf(uid), critics = await criticNamesOf(uid);
   const people = (xs) => xs && xs.length ? xs.slice(0, 200).map(([u]) => `<a class="ar" href="#narrator-${u}">${esc(narrator(u).name)}</a>`).join(" · ") : '<span class="muted">none in graph</span>';
   const T = D.teachers.get(uid) || [], S = D.students.get(uid) || [];
   $app.innerHTML = `<h2 class="ar" dir="rtl">${esc(n.name)}</h2>
@@ -1124,7 +1164,7 @@ async function viewNarrator(uid) {
       <div class="card"><div class="muted">Ibn Ḥajar's Taqrīb grade <span class="badge" title="Held-out benchmark: never used to fit the model">held out</span></div><div class="ar" dir="rtl">${esc(n.taqrib_grade ?? "—")}</div></div>
     </div>
     <h3>What the critics said (the verdicts the model was fitted on)</h3>
-    ${misreadLine(misread, vs.length)}${vs.length ? `<div class="scroll"><table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${vs.map((g, i) => `<tr><td dir="rtl" class="ar">${esc(g[0])}</td><td dir="rtl" class="ar">${misreadWords(g[1], misreadAt(misread, i))}</td><td>${codeTags(READING, g[2])}</td><td>${scopeHtml(g[3], g[4])}</td></tr>${misreadRow(misreadAt(misread, i), men, (u) => `#narrator-${u}`)}`).join("")}</table></div>`
+    ${misreadLine(misread, vs.length)}${twiceLine(critics.twice)}${vs.length ? `<div class="scroll"><table><tr><th>Critic</th><th>Words</th><th>Reading</th><th>Scope</th></tr>${vs.map((g, i) => `<tr><td dir="rtl" class="ar">${esc(g[0])}</td><td dir="rtl" class="ar">${misreadWords(g[1], misreadAt(misread, i))}</td><td>${codeTags(READING, g[2])}</td><td>${scopeHtml(g[3], g[4])}</td></tr>${misreadRow(misreadAt(misread, i), men, (u) => `#narrator-${u}`)}${criticIsRow(criticIsAt(critics.names, i))}`).join("")}</table></div>`
       : '<p class="muted">No extracted verdicts. This narrator\'s score rests on priors, which is why the uncertainty is wide.</p>'}
     <h3>Network</h3>${egoSvg({ name: n.name, mem: n.mem_mean, comp: n.companion_status },
       T.map(([u, p]) => { const x = narrator(u); return { uid: u, comp: x.companion_status, name: x.name, mem: x.mem_mean, prov: p, n: x.n_units }; }),
@@ -1498,6 +1538,22 @@ const AR_UI = {
   "The source says this of a hadith, not of him:": "المصدر يقول هذا في حديث، لا في الراوي:",
   "Here the word has another meaning. It is not a verdict on him:": "للفظ هنا معنى آخر، وليس حكمًا عليه:",
   "The source only asks about this word, and the answer is not a yes:": "ورد هذا اللفظ في المصدر سؤالًا، ولم يكن الجواب بنعم:",
+  // A30: who is meant by a critic's name
+  "This is another name of:": "هذا اسم آخر للناقد:",
+  "A pupil and his teacher stand in one name here. The words are the teacher's:": "اجتمع هنا اسم التلميذ واسم شيخه، والكلام للشيخ، وهو:",
+  "Several critics stand in one name here:": "اجتمع هنا عدة نقاد في اسم واحد، وهم:",
+  "Two names were run together here. The words are those of:": "دُمج هنا اسمان، وصاحب الكلام:",
+  "«His father»: a son quotes him. The critic is:": "«أبيه» هنا في كلام ينقله عنه ابنه، والناقد هو:",
+  "The name alone does not say who this is. From the passage it is:": "الاسم وحده لا يبيّن المقصود، ويتبيّن من السياق أنه:",
+  "The passage shows that these are the words of:": "يتبيّن من السياق أن هذا كلام:",
+  "The source does not name this critic.": "لا يسمّي المصدر هذا الناقد.",
+  "It is not clear which critic is meant.": "لم يتبيّن أيّ ناقد هو المقصود.",
+  "The source means somebody who is not among the critics of the table.": "المقصود في المصدر شخص ليس من نقاد الجدول.",
+  "In the source this is not the verdict of a critic.": "ليس هذا في المصدر حكمَ ناقد.",
+  "counted twice": "محسوب مرتين",
+  "A critic stands here under more than one name, so the model counts him more than once:": "ورد هنا ناقد بأكثر من اسم، فيحسبه النموذج أكثر من مرة:",
+  "With one name for each critic most scores would change only very little.": "ولو كان لكل ناقد اسم واحد لما تغيّر أكثر الدرجات إلا قليلًا جدًا.",
+  "One reader settled who is meant, and a few names can be wrong.": "وعيّن المقصودَ قارئ واحد، وقد يقع الخطأ في أسماء قليلة.",
   "Those critics are:": "وهم النقاد:", "That critic is:": "وهو الناقد:", "other critic": "ناقد آخر",
   "In a new sample of 60 words the critic in the table was wrong every time, and the name given here was right every time. A few other names can still be wrong.": "وفي عينة جديدة من ٦٠ لفظًا كان الناقد المذكور في الجدول خطأً في كل مرة، وكان الاسم المذكور هنا صوابًا في كل مرة. وقد يبقى الخطأ في أسماء قليلة أخرى.",
   "The passage of the source stands below them.": "وتحتها عبارة المصدر.",

@@ -8,6 +8,7 @@ critics as well.  Two tables, read by eye, say who is meant:
   docs/proposals/critic_names_places.tsv   one line per place of such a name: the man, or «-» with the reason.
 «أبيه» follows from whose son speaks, and «يحيى» is Yahya b. Maʿin where the second table does not say otherwise.
 The tool stops when a name or a place is missing from the tables, or a line no longer fits the data.
+critic_names_rows.jsonl says for each verdict under such a name who is meant; the Explorer shows it (A30).
 
 Words that B30 gives to another critic, or that B34 calls no verdict, are left alone when the names are counted by themselves; the last
 measurement makes those repairs first.  The weight of each critic is the stored one of his usual name: this is not a new fit.
@@ -30,7 +31,7 @@ import no_verdict_words as words  # noqa: E402
 critic, neg = words.critic, words.neg
 PROPOSALS = neg.ROOT / "docs" / "proposals"
 NAMES, PLACES = PROPOSALS / "critic_names.tsv", PROPOSALS / "critic_names_places.tsv"
-OUT = PROPOSALS / "critic_names.json"
+OUT, OUT_ROWS = PROPOSALS / "critic_names.json", PROPOSALS / "critic_names_rows.jsonl"
 KINDS = ("spelling", "pupil", "several", "second", "place")
 WHY = ("name", "speaker", "unnamed", "another", "no verdict", "open")
 SONS_OF_AHMAD = re.compile(r"^(?:عبد الله|صالح) (?:بن )?أحمد")
@@ -210,16 +211,46 @@ def blame_read_as_listing(table: list) -> list:
             and any("الثقات" in p for p in g["phrases"]) and not any(listed.search(p) for p in g["phrases"])]
 
 
+def verdicts_by_man(uid: int, row: dict, names: dict, places: dict, skip: set) -> dict:
+    """{(man, scope): his verdicts in the fit on this narrator, under whatever name}"""
+    his = defaultdict(list)
+    for i, g in enumerate(row.get("groups") or []):
+        if neg.in_fit(g):
+            for man in {m for w in g["phrases"] if (uid, i, w) not in skip for m in settle(uid, g, w, names, places)[1]}:
+                his[man, g["scope_kind"]].append(g)
+    return his
+
+
+def who_is_meant(table: list) -> list:
+    """One line per verdict and man meant, for every verdict under a name of the tables.  `also`: the names under which the fit counts the same man
+    on this narrator, his own name first, where there are two or more.  A verdict the fit does not take is there only when its name alone settles it."""
+    names, places, skip, out = read_names(), read_places(), not_his(table), []
+    for uid, row in enumerate(table):
+        groups = row.get("groups") or []
+        if not any(g["critic"] in names for g in groups):
+            continue
+        his = verdicts_by_man(uid, row, names, places, skip)
+        for i, g in enumerate(groups):
+            used = neg.in_fit(g)
+            if g["critic"] not in names or (not used and names[g["critic"]][0] == "place"):
+                continue
+            by_men = defaultdict(list)
+            for word in dict.fromkeys(g["phrases"]):
+                if (uid, i, word) not in skip:
+                    kind, men, why = settle(uid, g, word, names, places)
+                    by_men[kind, why, tuple(men)].append(word)
+            for (kind, why, men), phrases in by_men.items():
+                also = {m: sorted({v["critic"] for v in his[m, g["scope_kind"]]}, key=lambda n, m=m: (n != m, n)) for m in men} if used else {}
+                out.append({"uid": uid, "header": row["header"].strip()[:60], "group": i, "critic": g["critic"], "scope": g["scope_kind"], "phrases": phrases,
+                            "kind": kind, "why": why, "men": list(men), "in_fit": used, "also": {m: n for m, n in also.items() if len(n) > 1}})
+    return out
+
+
 def counted_twice(table: list, names: dict, places: dict, skip: set) -> dict:
     """Narrators on whom one man has two or more verdicts in the fit, under different names."""
     extra, same, by_man, rows, mine = 0, 0, Counter(), set(), 0
     for uid, r in enumerate(table):
-        his = defaultdict(list)
-        for i, g in enumerate(r.get("groups") or []):
-            if neg.in_fit(g):
-                for man in {m for w in g["phrases"] if (uid, i, w) not in skip for m in settle(uid, g, w, names, places)[1]}:
-                    his[man, g["scope_kind"]].append(g)
-        for (man, _), gs in his.items():
+        for (man, _), gs in verdicts_by_man(uid, r, names, places, skip).items():
             if len({g["critic"] for g in gs}) > 1:
                 rows.add(uid)
                 mine += 1
@@ -295,15 +326,17 @@ def measure(table: list, scores: bool, other: Path | None) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--write", action="store_true", help=f"write {OUT.relative_to(neg.ROOT)}")
+    ap.add_argument("--write", action="store_true", help=f"write {OUT.relative_to(neg.ROOT)} and {OUT_ROWS.name}")
     ap.add_argument("--no-scores", action="store_true")
     ap.add_argument("--other-table", type=Path, help="another version of the narrator table, same row numbers")
     args = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
-    text = json.dumps(measure(neg.flag.read_jsonl(neg.ce.FIT_INPUT), not args.no_scores, args.other_table), ensure_ascii=False, indent=1)
+    table = neg.flag.read_jsonl(neg.ce.FIT_INPUT)
+    text = json.dumps(measure(table, not args.no_scores, args.other_table), ensure_ascii=False, indent=1)
     print(text)
     if args.write:
         OUT.write_text(text + "\n", encoding="utf-8", newline="\n")
+        OUT_ROWS.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in who_is_meant(table)), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

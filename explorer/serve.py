@@ -219,6 +219,26 @@ def other_men_of(uid):
     return [rowdict(r) for r in rows]
 
 
+def critic_names_of(uid):
+    """A30: who is meant by the critics' names on this row (B35 audit, not canonical); None in an older index or one without the audit."""
+    try:
+        rows = db().execute("SELECT verdict, words, kind, men FROM critic_names WHERE uid=? ORDER BY verdict, rowid", (uid,)).fetchall()
+        if not rows and db().execute("SELECT 1 FROM critic_names LIMIT 1").fetchone() is None:
+            return None
+    except sqlite3.OperationalError:   # index built before A30
+        return None
+    return [rowdict(r) | {"words": json.loads(r["words"]) if r["words"] else None} for r in rows]
+
+
+def counted_twice_of(uid):
+    """A30: the critics whom the model counts more than once on this row, with the names they stand under."""
+    try:
+        rows = db().execute("SELECT man, names FROM critic_twice WHERE uid=? ORDER BY rowid", (uid,)).fetchall()
+    except sqlite3.OperationalError:   # index built before A30
+        return []
+    return [{"man": r["man"], "names": json.loads(r["names"])} for r in rows]
+
+
 def wrong_links_to(uid):
     """A10: how often the text means someone else where the engine links to this row, or None."""
     try:
@@ -349,20 +369,29 @@ MIDDLE_STATUS = ("B19 audit, not canonical. Places where the stored chain does n
 MISREAD_STATUS = ("B21 and A23 audits, not canonical. misread: a word of this verdict that the source does not say of this narrator; source: the sentence. kind «denied»: the sentence denies the word. «inside»: the word is part of a longer phrase. «doubted»: the critic doubts it. «others»: it is not said of him. «asked»: it stands in a question that was answered otherwise. «named»: it is said of meant. «man»: the sentence stands in the biography of meant, which the engine joined to this row. A24 (B25 audit): «piece»: the letters stand inside another word. A27 (B30 audit): the words are said of him, but by the critic in meant and not by the one they are stored under; source is the passage from the stored critic on. «critic»: another critic is quoted there. «asker»: the stored critic asked or reported, and meant answered. «joined»: the engine joined several names into one critic. In a new sample of 60 (B36) the name in meant was right every time; a few others can still be wrong. A29 (B34 audit): the word is no verdict on him. «month»: it is the month Dhu al-Hijja. «pilgrimage»: it means a pilgrimage or a year. «namesake»: the words introduce another man of the same name. «story»: the word belongs to what is being told. «name»: it is part of a name. «argument»: it means an argument. «hadith»: it is said of a hadith. «sense»: it has another meaning. «open»: it stands in a question that was not answered with yes. Some words of this audit have the kinds «others», «denied» and «piece». book: the book in which the sentence stands, where it is not the Tahdhib. made 1: the row was put together from several books by name, so the verdict may be about another man. also_holds (B26 audit): the men whose biographies the engine joined to this row; uid: the man's own row, where there is one; companion_mark: the engine's Companion mark comes from words about him. The stored values were not changed. A verdict without such a mark can be wrong too.")
 
 
+NAMES_STATUS = ("B35 audit, not canonical. critic_is: who is meant by the name a verdict stands under, where that is not one critic's usual name; men: his usual name; words: null, or the words it holds for. kind «spelling»: another name of the critic. «pupil»: a pupil is named before his teacher, whose words these are. «several»: several critics in one name. «second»: two names run together, and the words are the second man's. «father»: «his father», quoted by his son. «passage»: only the passage shows who it is. «speaker»: the passage shows that the man in men says it. «unnamed»: the source names nobody. «unclear»: not settled. «unknown»: somebody the table of critics does not know. «none»: no verdict of a critic. counted_twice: critics whom the model counts more than once on this narrator, with the names they stand under. One reader settled the names, and a few can be wrong. The stored values were not changed.")
+
+
 def card_verdicts(uid, groups):
     """The critics' words of a row; A23: with the sentence of the source where a word was misread."""
-    marks = misread_of(uid) or []
+    marks, who = misread_of(uid) or [], critic_names_of(uid) or []
     out = []
     for i, g in enumerate(groups):
         v = {"critic": g.get("critic"), "words": g.get("phrases") or [], "reading": g.get("semantics") or [], "scope": g.get("scope_kind")}
         mine = [{k: m[k] for k in ("word", "kind", "source", "meant", "book", "made")} for m in marks if m["verdict"] == i]
-        out.append(v | {"misread": mine} if mine else v)
+        meant = [{k: m[k] for k in ("words", "kind", "men")} for m in who if m["verdict"] == i]
+        out.append(v | ({"misread": mine} if mine else {}) | ({"critic_is": meant} if meant else {}))
     return out
 
 
 def also_holds(uid):
     men = [{"name": m["name"], "uid": m["row"], "companion_mark": bool(m["companion"])} for m in other_men_of(uid)]
     return {"also_holds": men} if men else {}
+
+
+def counted_twice(uid):
+    twice = counted_twice_of(uid)
+    return {"counted_twice": twice} if twice else {}
 
 
 def card_narrator(uid):
@@ -379,7 +408,7 @@ def card_narrator(uid):
             "companion_engine_mark": bool(r["is_sahabi"]),
             "synthesis_row": uid > 9830, "memory": [r["mem_mean"], r["mem_sd"]], "honesty": [r["hon_mean"], r["hon_sd"]],
             "critic_observations": r["n_obs"] or 0,
-            **also_holds(uid),
+            **also_holds(uid), **counted_twice(uid),
             "verdicts": card_verdicts(uid, json.loads(r["groups"] or "[]"))}
 
 
@@ -419,6 +448,8 @@ def api_card(q):
         card["chain_faults"] = {"status": MIDDLE_STATUS, "faults": u["chain_faults"]}
     if any("also_holds" in n or any("misread" in v for v in n["verdicts"]) for ch in card["chains"] for n in ch if n):
         card["misread_status"] = MISREAD_STATUS
+    if any("counted_twice" in n or any("critic_is" in v for v in n["verdicts"]) for ch in card["chains"] for n in ch if n):
+        card["critic_names_status"] = NAMES_STATUS
     cl = u.get("cluster")
     if cl and not cl.get("ambiguous"):
         card["corroboration"] = {"cluster": cl["cluster"], "cluster_score": cl.get("fused"),
@@ -459,6 +490,7 @@ def api_narrator(q):
         (uid, uid, uid))]
     n["misread"] = misread_of(uid)
     n["other_men"] = other_men_of(uid)
+    n["critic_names"], n["counted_twice"] = critic_names_of(uid), counted_twice_of(uid)
     n["wrong_links"] = wrong_links_to(uid)
     if n["wrong_links"]:
         marked = {(b, p): "probable" if probable else "sure" for b, p, probable in con.execute(

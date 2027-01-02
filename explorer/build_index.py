@@ -100,6 +100,10 @@ CREATE TABLE misread (uid INTEGER, verdict INTEGER, word TEXT, kind TEXT, source
 CREATE INDEX misread_uid ON misread(uid);
 CREATE TABLE other_men (uid INTEGER, name TEXT, row INTEGER, companion INTEGER);
 CREATE INDEX other_men_uid ON other_men(uid);
+CREATE TABLE critic_names (uid INTEGER, verdict INTEGER, words TEXT, kind TEXT, men TEXT);
+CREATE INDEX critic_names_uid ON critic_names(uid);
+CREATE TABLE critic_twice (uid INTEGER, man TEXT, names TEXT);
+CREATE INDEX critic_twice_uid ON critic_twice(uid);
 CREATE TABLE cluster_members (cluster INTEGER, unit_id INTEGER, book TEXT, num TEXT, status TEXT);
 CREATE TABLE clusters (cluster INTEGER PRIMARY KEY, books TEXT, n_units INTEGER,
     fused REAL, best_single REAL, bottleneck INTEGER, book_scores TEXT);
@@ -305,6 +309,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
     import no_verdict_panel   # A29: words that are no verdict at all (B34 audit, not canonical)
     stats.update(misread_panel.add(con) | misread_panel.add_books(con) | merged_panel.add(con)
                  | no_verdict_panel.add(con) | misread_panel.add_critics(con, skip=no_verdict_panel.words()))   # A24: the other books; A27: the wrong critics
+    import critic_panel   # A30: who is meant by a critic's name (B35 audit, not canonical); after all marks of misread
+    stats.update(critic_panel.add(con))
 
     con.executemany(
         "INSERT INTO edges VALUES (?,?,?)",
@@ -472,7 +478,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
         "chains that end too early marked from docs/proposals/short_chains_units.jsonl (NOT canonical); "
         "faults inside chains marked from docs/proposals/middle_names_units.jsonl (NOT canonical); "
         "misread words of critics marked from docs/proposals/negated_readings_rows.jsonl, negated_readings_about.tsv, negated_books_rows.jsonl, wrong_critic_rows.jsonl and no_verdict_words_rows.jsonl (NOT canonical); "
-        "verdicts about another man marked from docs/proposals/merged_biographies_rows.jsonl, merged_biographies_companions.jsonl and merged_biographies_no_verdict.tsv (NOT canonical)",))
+        "verdicts about another man marked from docs/proposals/merged_biographies_rows.jsonl, merged_biographies_companions.jsonl and merged_biographies_no_verdict.tsv (NOT canonical); "
+        "critics' names explained from docs/proposals/critic_names_rows.jsonl (NOT canonical)",))
     con.commit()
     con.close()
     return stats

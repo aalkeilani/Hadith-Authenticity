@@ -94,6 +94,9 @@ class TestStored(unittest.TestCase):
         now = json.loads(json.dumps(C.summary(self.table), ensure_ascii=False))      # stops when a name or a place has no line
         self.assertEqual({k: self.stored[k] for k in now}, now)
 
+    def test_the_rows_for_the_explorer_follow_from_the_tables(self):
+        self.assertEqual(C.neg.flag.read_jsonl(C.OUT_ROWS), C.who_is_meant(self.table))
+
     def test_no_critic_of_the_fit_has_a_strictness(self):
         params = json.loads(neg.ce.PARAMS.read_text(encoding="utf-8"))
         self.assertEqual(max(abs(c["beta"]) for a in ("mem", "hon") for c in params[a]["critics"].values()), 0)

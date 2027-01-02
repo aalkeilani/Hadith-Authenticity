@@ -21,6 +21,7 @@ import short_panel  # noqa: E402
 import table_pack  # noqa: E402
 import middle_panel  # noqa: E402
 import merged_panel  # noqa: E402
+import critic_panel  # noqa: E402
 import misread_panel  # noqa: E402
 import unnamed_panel  # noqa: E402
 import wrong_panel  # noqa: E402
@@ -195,6 +196,16 @@ def main():
         rows = con.execute("SELECT uid, name, row, companion FROM other_men ORDER BY uid, rowid").fetchall()
         if rows:
             sizes["other_men.json"] = dump("other_men.json", merged_panel.pack(rows))
+    except sqlite3.OperationalError:
+        pass
+
+    # critic_names.json (A30): who is meant by a critic's name, see critic_panel.pack
+    (OUT / "critic_names.json").unlink(missing_ok=True)
+    try:
+        names = con.execute("SELECT uid, verdict, words, kind, men FROM critic_names ORDER BY uid, verdict, rowid").fetchall()
+        twice = con.execute("SELECT uid, man, names FROM critic_twice ORDER BY uid, rowid").fetchall()
+        if names:
+            sizes["critic_names.json"] = dump("critic_names.json", critic_panel.pack(names, twice))
     except sqlite3.OperationalError:
         pass
 

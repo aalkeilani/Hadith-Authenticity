@@ -96,7 +96,7 @@ B21, B30 and B34 went from the entries of the Tahdhīb to the rows by the headin
 - The men in both tables are one reader's judgement (Claude's). I read the passages of the names that only the sentence settles. The other spellings were joined by the name, not read one by one.
 - Short names from the other books («ابن عمار», «يحيى بن سعيد», «الحاكم») were taken for the famous man of that name.
 - Names of pupils who mostly hand on a teacher's words («عثمان بن سعيد الدارمي», «أبو عبيد الآجري») stay critics of their own. Where the teacher says the word, B30 has it.
-- The Explorer still shows the old names. Queued as A30.
+- Since A30 (2027-01-02) the narrator page says below such a verdict who is meant, and names the critics who count twice. `critic_names_rows.jsonl` holds the lines. It also covers verdicts the fit does not take, where the name alone settles who is meant; this report did not look at those.
 
 ## For Pax
 
