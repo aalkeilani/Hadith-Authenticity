@@ -78,6 +78,12 @@ def judge(t: dict, lines: list) -> dict:
     return out
 
 
+def lines_for(k: int, lines: dict) -> list:
+    """The lines of entry k; a later entry (B41) also has those of the entry of the man before, in which it stands."""
+    later = neg.later_entries.entries()[k - neg.FIRST_CUT].parents if k >= neg.FIRST_CUT else ()
+    return [line for e in (k, *later) for line in lines.get(e, [])]
+
+
 def check_lines(entries: list, lines: dict) -> None:
     """Every line of the table must still be a place where the extractor finds the word."""
     for k, mine in lines.items():
@@ -101,9 +107,10 @@ def find(entries: list, table: list) -> tuple:
     check_lines(entries, lines)
     seen, count = defaultdict(list), Counter()
     for k, uids in enumerate(neg.rows_of_entries(entries, table)):
+        mine = lines_for(k, lines)
         for t in entries[k][1]:
-            for phrase, how in judge(t, lines.get(k, [])).items():
-                count["clauses"] += how in KINDS
+            for phrase, how in judge(t, mine).items():
+                count["clauses"] += how in KINDS and not t.get("again")
                 for uid in uids:
                     for i in critic.in_row(table[uid], t["critic"], phrase, t["scope_kind"]):
                         seen[(uid, i, phrase)].append((how, shown(" ".join(t["clause"].split()), phrase, " ".join((t.get("segment") or "").split()))))
@@ -222,7 +229,7 @@ def rest(entries: list, table: list, number: int, seed: int) -> None:
     lines, pool = hand(), []
     for k, uids in enumerate(neg.rows_of_entries(entries, table)):
         for t in entries[k][1]:
-            for phrase, how in judge(t, lines.get(k, [])).items():
+            for phrase, how in judge(t, lines_for(k, lines)).items():
                 if how == "said" and t.get("segment") and any(neg.in_fit(table[u]["groups"][i]) for u in uids for i in critic.in_row(table[u], t["critic"], phrase, t["scope_kind"])):
                     text, clause = " ".join(t["segment"].split()), " ".join(t["clause"].split())
                     at = critic.places_of(text, clause, phrase)[0]

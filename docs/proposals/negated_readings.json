@@ -3,22 +3,22 @@
   {
    "phrase": "ثقة",
    "how": "denied",
-   "clauses": 302
+   "clauses": 333
   },
   {
    "phrase": "يكتب حديثه",
    "how": "inside",
-   "clauses": 111
+   "clauses": 122
   },
   {
    "phrase": "حجة",
    "how": "denied",
-   "clauses": 34
+   "clauses": 37
   },
   {
    "phrase": "متروك",
    "how": "denied",
-   "clauses": 14
+   "clauses": 15
   },
   {
    "phrase": "منكر الحديث",
@@ -28,12 +28,12 @@
   {
    "phrase": "ثقة",
    "how": "others",
-   "clauses": 4
+   "clauses": 5
   },
   {
    "phrase": "كذاب",
    "how": "denied",
-   "clauses": 4
+   "clauses": 5
   },
   {
    "phrase": "ثقة",
@@ -69,6 +69,11 @@
    "phrase": "ضعيف",
    "how": "denied",
    "clauses": 1
+  },
+  {
+   "phrase": "يخطئ",
+   "how": "denied",
+   "clauses": 1
   }
  ],
  "stored_pairs": {
@@ -76,45 +81,45 @@
   "يكتب حديثه ولا يحتج به + يكتب حديثه": 48,
   "ليس من كبار أصحاب + من كبار أصحاب": 1
  },
- "clauses_that_name_another_critic": 11,
- "clauses_without_a_group": 14,
- "groups_with_a_false_reading": 404,
- "narrators": 274,
- "groups_in_the_fit": 361,
- "groups_in_the_fit_whose_value_or_weight_changes": 298,
- "stored_value_follows_the_rule": 400,
+ "clauses_that_name_another_critic": 16,
+ "clauses_without_a_group": 16,
+ "groups_with_a_false_reading": 530,
+ "narrators": 357,
+ "groups_in_the_fit": 476,
+ "groups_in_the_fit_whose_value_or_weight_changes": 397,
+ "stored_value_follows_the_rule": 518,
  "not_trustworthy_read_as_trustworthy": {
-  "groups": 270,
-  "narrators": 210,
-  "in_the_fit": 248,
+  "groups": 355,
+  "narrators": 271,
+  "in_the_fit": 329,
   "stored_values": [
    [
     "[2, 4]",
-    103
+    136
    ],
    [
     "[2, 1]",
-    62
-   ],
-   [
-    "[0, 1]",
-    30
+    77
    ],
    [
     "[0, 4]",
-    30
+    44
+   ],
+   [
+    "[0, 1]",
+    38
    ],
    [
     "[2, 2]",
-    9
+    15
    ],
    [
     "[2, 3]",
-    6
+    9
    ],
    [
     "[2, 0]",
-    4
+    5
    ],
    [
     "[0, 3]",
@@ -122,7 +127,7 @@
    ],
    [
     "[0, 2]",
-    1
+    2
    ],
    [
     "[0, 0]",
@@ -132,52 +137,53 @@
   "critics": [
    [
     "النسائي",
-    138
+    177
    ],
    [
     "يحيى بن معين",
-    43
+    56
    ],
    [
     "إبراهيم بن يعقوب الجوزجاني",
-    13
+    17
    ],
    [
     "الترمذي",
-    11
+    13
    ],
    [
     "البخاري",
-    8
+    12
    ],
    [
     "يحيى",
-    6
+    10
    ],
    [
     "أبو بشر الدولابي",
-    4
+    7
    ],
    [
     "أحمد بن حنبل",
-    3
+    4
    ]
   ]
  },
  "only_inside_a_longer_phrase": {
-  "no change": 54,
-  "weight changes": 4
+  "no change": 66,
+  "weight changes": 6,
+  "value changes": 1
  },
- "narrators_whose_value_changes": 224,
+ "narrators_whose_value_changes": 296,
  "memory": {
-  "falls": 176,
-  "rises": 26,
-  "median": -0.048
+  "falls": 227,
+  "rises": 37,
+  "median": -0.046
  },
  "honesty": {
-  "falls": 190,
-  "rises": 14,
-  "median": -0.404
+  "falls": 248,
+  "rises": 17,
+  "median": -0.372
  },
  "largest_falls_of_memory": [
   {
@@ -289,6 +295,18 @@
    ]
   },
   {
+   "uid": 9406,
+   "header": "٥٤٣٤ - ت ق: محمد بن عبيد الله بن أبي سليمان العرزمي الفزاري،",
+   "mem": [
+    0.11,
+    -0.87
+   ],
+   "hon": [
+    -0.74,
+    -1.67
+   ]
+  },
+  {
    "uid": 2352,
    "header": "٢٦٤٤ - ت ق: سويد بن عبد العزيز بن نمير السلمي ، مولاهم، أبو ",
    "mem": [
@@ -310,18 +328,6 @@
    "hon": [
     0.59,
     -0.26
-   ]
-  },
-  {
-   "uid": 4898,
-   "header": "٥٢٣١ - ت: محمد بن سالم الهمداني ، أبو سهل الكوفي.",
-   "mem": [
-    0.04,
-    -0.89
-   ],
-   "hon": [
-    -1.27,
-    -1.92
    ]
   }
  ],
@@ -363,11 +369,11 @@
      2
     ],
     [
-     "وذمه على ذلك",
+     "بكلام ينكر على سنيد",
      1
     ],
     [
-     "بكلام ينكر على سنيد",
+     "وذمه على ذلك",
      1
     ],
     [
@@ -394,38 +400,38 @@
   "read_as_trustworthy": 1531,
   "denied_in_the_window": 29
  },
- "groups_where_the_critic_also_says_it": 35,
+ "groups_where_the_critic_also_says_it": 44,
  "hadiths": {
   "layer3_check": {
-   "hops": 2802,
-   "within_0.02": 2802,
+   "hops": 3972,
+   "within_0.02": 3972,
    "largest_gap": 0.005
   },
-  "with_such_a_narrator": 5320,
-  "stored_score_reproduced": 5320,
-  "score_changes": 5227,
-  "falls": 3675,
-  "rises": 1552,
-  "falls_by_more_than_5_percent": 863,
-  "falls_by_more_than_20_percent": 204,
+  "with_such_a_narrator": 7533,
+  "stored_score_reproduced": 7533,
+  "score_changes": 7232,
+  "falls": 5260,
+  "rises": 1972,
+  "falls_by_more_than_5_percent": 948,
+  "falls_by_more_than_20_percent": 218,
   "median_change": -0.0138,
   "with_a_man_called_not_trustworthy": {
-   "hadiths": 2524,
-   "falls": 2321,
-   "rises": 182,
-   "median_change": -0.0397
+   "hadiths": 3242,
+   "falls": 2995,
+   "rises": 223,
+   "median_change": -0.0307
   },
   "by_book": {
-   "ahmad": 1278,
-   "ibn_hibban": 785,
-   "bukhari": 645,
-   "ibnmajah": 474,
-   "abudawud": 473,
-   "nasai": 424,
-   "ibn_khuzayma": 423,
-   "tirmidhi": 298,
-   "darimi": 244,
-   "muslim": 164,
+   "ahmad": 2018,
+   "ibn_hibban": 964,
+   "bukhari": 813,
+   "abudawud": 694,
+   "ibnmajah": 678,
+   "ibn_khuzayma": 526,
+   "nasai": 515,
+   "tirmidhi": 422,
+   "darimi": 368,
+   "muslim": 215,
    "muwatta": 19
   },
   "largest_falls": [
@@ -504,8 +510,8 @@
   ]
  },
  "other_table": {
-  "cases": 404,
-  "same_words_there": 395,
-  "same_value_there": 394
+  "cases": 530,
+  "same_words_there": 515,
+  "same_value_there": 513
  }
 }

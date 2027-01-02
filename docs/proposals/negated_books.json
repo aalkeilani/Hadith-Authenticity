@@ -342,16 +342,16 @@
  },
  "faulty_verdicts": 1054,
  "faulty_verdicts_not_in_the_table": 788,
- "groups_kept_because_another_source_says_it": 22,
+ "groups_kept_because_another_source_says_it": 19,
  "groups_with_a_fault": {
-  "groups": 377,
-  "narrators": 317,
-  "in_the_fit": 349,
-  "value_or_weight_changes": 332,
+  "groups": 380,
+  "narrators": 319,
+  "in_the_fit": 352,
+  "value_or_weight_changes": 335,
   "denied": {
-   "groups": 172,
-   "narrators": 158,
-   "in_the_fit": 159,
+   "groups": 175,
+   "narrators": 160,
+   "in_the_fit": 162,
    "stored_values": [
     [
      "[2, 3]",
@@ -359,7 +359,7 @@
     ],
     [
      "[2, 4]",
-     37
+     40
     ],
     [
      "[2, 1]",
@@ -403,17 +403,17 @@
    "narrators": 192
   },
   "not_trustworthy_read_as_trustworthy": {
-   "groups": 119,
-   "narrators": 110,
-   "in_the_fit": 111
+   "groups": 122,
+   "narrators": 112,
+   "in_the_fit": 114
   }
  },
- "of_these_also_in_b21": 17,
+ "of_these_also_in_b21": 24,
  "stored_value_made_with": {
   "book": 308,
-  "lexicon": 69
+  "lexicon": 72
  },
- "groups_of_b21_added": 387,
+ "groups_of_b21_added": 505,
  "cross_book_rows": {
   "entries": 1716,
   "given_to_more_than_one_row": 794,
@@ -421,41 +421,41 @@
   "entries_given_to_that_many": 61
  },
  "tahdhib_under_another_critic": {
-  "clauses": 546,
-  "in_the_table": 509,
-  "narrators": 439,
-  "in_the_fit": 436,
-  "also_under_the_right_critic": 72,
+  "clauses": 605,
+  "in_the_table": 569,
+  "narrators": 563,
+  "in_the_fit": 491,
+  "also_under_the_right_critic": 94,
   "most_frequent": [
-   {
-    "stored_under": "أبو حاتم",
-    "said_by": "النسائي",
-    "clauses": 36
-   },
    {
     "stored_under": "أبو زرعة",
     "said_by": "أبو حاتم",
-    "clauses": 33
+    "clauses": 40
+   },
+   {
+    "stored_under": "أبو حاتم",
+    "said_by": "النسائي",
+    "clauses": 37
    },
    {
     "stored_under": "يحيى بن معين",
     "said_by": "أبو حاتم",
-    "clauses": 27
+    "clauses": 30
    },
    {
     "stored_under": "أبو داود",
     "said_by": "النسائي",
-    "clauses": 23
+    "clauses": 29
    },
    {
     "stored_under": "البخاري",
     "said_by": "النسائي",
-    "clauses": 21
+    "clauses": 25
    },
    {
     "stored_under": "الترمذي",
     "said_by": "النسائي",
-    "clauses": 16
+    "clauses": 19
    },
    {
     "stored_under": "يحيى بن معين",
@@ -463,20 +463,20 @@
     "clauses": 11
    },
    {
-    "stored_under": "أبي داود",
+    "stored_under": "أبو عبيد الآجري",
     "said_by": "النسائي",
     "clauses": 11
    }
   ]
  },
  "books_alone": {
-  "narrators": 279,
+  "narrators": 281,
   "memory": {
-   "falls": 102,
+   "falls": 104,
    "rises": 111
   },
   "honesty": {
-   "falls": 113,
+   "falls": 115,
    "rises": 135
   },
   "largest_falls_of_memory": [
@@ -677,34 +677,34 @@
   ],
   "hadiths": {
    "layer3_check": {
-    "hops": 2766,
-    "within_0.02": 2766,
+    "hops": 2771,
+    "within_0.02": 2771,
     "largest_gap": 0.005
    },
-   "with_such_a_narrator": 5731,
-   "stored_score_reproduced": 5731,
-   "score_changes": 5685,
-   "falls": 1187,
-   "rises": 4498,
-   "falls_by_more_than_5_percent": 110,
+   "with_such_a_narrator": 5740,
+   "stored_score_reproduced": 5740,
+   "score_changes": 5694,
+   "falls": 1197,
+   "rises": 4497,
+   "falls_by_more_than_5_percent": 131,
    "falls_by_more_than_20_percent": 13,
    "median_change": 0.0157,
    "with_a_man_called_not_trustworthy": {
-    "hadiths": 415,
-    "falls": 376,
+    "hadiths": 425,
+    "falls": 386,
     "rises": 29,
     "median_change": -0.0294,
     "note": "among the narrators of this count"
    },
    "by_book": {
-    "ahmad": 2578,
+    "ahmad": 2583,
     "ibn_hibban": 486,
     "bukhari": 448,
-    "abudawud": 445,
+    "abudawud": 446,
     "ibn_khuzayma": 336,
     "nasai": 333,
     "tirmidhi": 331,
-    "ibnmajah": 289,
+    "ibnmajah": 292,
     "darimi": 281,
     "muslim": 134,
     "muwatta": 24
@@ -786,13 +786,13 @@
   }
  },
  "denied_alone": {
-  "narrators": 135,
+  "narrators": 137,
   "memory": {
-   "falls": 101,
+   "falls": 103,
    "rises": 16
   },
   "honesty": {
-   "falls": 104,
+   "falls": 106,
    "rises": 15
   },
   "largest_falls_of_memory": [
@@ -993,34 +993,34 @@
   ],
   "hadiths": {
    "layer3_check": {
-    "hops": 1276,
-    "within_0.02": 1276,
+    "hops": 1281,
+    "within_0.02": 1281,
     "largest_gap": 0.005
    },
-   "with_such_a_narrator": 1452,
-   "stored_score_reproduced": 1452,
-   "score_changes": 1434,
-   "falls": 1130,
+   "with_such_a_narrator": 1462,
+   "stored_score_reproduced": 1462,
+   "score_changes": 1444,
+   "falls": 1140,
    "rises": 304,
-   "falls_by_more_than_5_percent": 98,
+   "falls_by_more_than_5_percent": 120,
    "falls_by_more_than_20_percent": 13,
-   "median_change": -0.006,
+   "median_change": -0.0094,
    "with_a_man_called_not_trustworthy": {
-    "hadiths": 415,
-    "falls": 383,
+    "hadiths": 425,
+    "falls": 393,
     "rises": 22,
-    "median_change": -0.0294,
+    "median_change": -0.0295,
     "note": "among the narrators of this count"
    },
    "by_book": {
-    "ahmad": 584,
+    "ahmad": 590,
     "ibn_hibban": 207,
-    "ibnmajah": 116,
+    "ibnmajah": 119,
     "tirmidhi": 98,
     "ibn_khuzayma": 96,
     "bukhari": 73,
+    "abudawud": 72,
     "nasai": 72,
-    "abudawud": 71,
     "darimi": 49,
     "muslim": 48,
     "muwatta": 20
@@ -1734,14 +1734,14 @@
   }
  },
  "with_b21_after_a23": {
-  "narrators": 473,
+  "narrators": 539,
   "memory": {
-   "falls": 254,
-   "rises": 136
+   "falls": 302,
+   "rises": 146
   },
   "honesty": {
-   "falls": 278,
-   "rises": 146
+   "falls": 331,
+   "rises": 148
   },
   "largest_falls_of_memory": [
    {
@@ -1941,36 +1941,36 @@
   ],
   "hadiths": {
    "layer3_check": {
-    "hops": 5104,
-    "within_0.02": 5104,
+    "hops": 6219,
+    "within_0.02": 6219,
     "largest_gap": 0.005
    },
-   "with_such_a_narrator": 10193,
-   "stored_score_reproduced": 10193,
-   "score_changes": 10073,
-   "falls": 4251,
-   "rises": 5822,
-   "falls_by_more_than_5_percent": 904,
-   "falls_by_more_than_20_percent": 210,
-   "median_change": 0.004,
+   "with_such_a_narrator": 12191,
+   "stored_score_reproduced": 12191,
+   "score_changes": 11870,
+   "falls": 5682,
+   "rises": 6188,
+   "falls_by_more_than_5_percent": 1000,
+   "falls_by_more_than_20_percent": 224,
+   "median_change": 0.0011,
    "with_a_man_called_not_trustworthy": {
-    "hadiths": 2489,
-    "falls": 2241,
-    "rises": 224,
-    "median_change": -0.0294,
+    "hadiths": 3194,
+    "falls": 2886,
+    "rises": 281,
+    "median_change": -0.0254,
     "note": "among the narrators of this count"
    },
    "by_book": {
-    "ahmad": 3575,
-    "ibn_hibban": 1138,
-    "bukhari": 1050,
-    "abudawud": 860,
-    "nasai": 728,
-    "ibn_khuzayma": 684,
-    "ibnmajah": 683,
-    "tirmidhi": 571,
-    "darimi": 484,
-    "muslim": 266,
+    "ahmad": 4232,
+    "ibn_hibban": 1305,
+    "bukhari": 1211,
+    "abudawud": 1050,
+    "ibnmajah": 872,
+    "nasai": 813,
+    "ibn_khuzayma": 774,
+    "tirmidhi": 677,
+    "darimi": 586,
+    "muslim": 316,
     "muwatta": 34
    },
    "largest_falls": [

@@ -23,7 +23,7 @@ SIGLA = r"[خمدتسقبصفلعزيرنهجو٤٦() ]{0,28}"
 HEADING = re.compile(r"(?:(?<=[ .])|^)(?:[٠-٩]{1,4} ?-?\)? ?-? ?(?:" + SIGLA + r"|تمييز ?):? ?-? ?|- ?" + SIGLA + r": ?)(?=[ء-ي]{3,})")
 BIOGRAPHY = re.compile(r"روى عن(?:ه)? ?:|(?<=\. )عن ?:")
 # read and found to be about the man of the row: the pattern stopped at a dash or a page number inside his own entry
-HIS_OWN = {(259, 9), (2856, 1), (3016, 4), (5144, 4)}
+HIS_OWN = {(259, 9), (2856, 1), (3016, 4), (5144, 4), (9519, 8)}
 
 
 def flat(s: str) -> str:
@@ -41,6 +41,8 @@ def texts() -> dict:
         if not reference:
             section, *_ = x.extract_entry(text)
             out.setdefault(neg.header_key(section["header"]), []).append(flat(text))
+    for e in neg.later_entries.entries():
+        out.setdefault(neg.header_key(e.header), []).append(flat(e.text))
     return out
 
 

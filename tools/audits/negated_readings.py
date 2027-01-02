@@ -25,6 +25,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import companion_effect as ce  # noqa: E402
 import companion_flag as flag  # noqa: E402
+import later_entries  # noqa: E402
 
 ROOT = flag.ROOT
 ART, ENGINE = ROOT / "data" / "artifacts", ROOT / "engine"
@@ -36,6 +37,7 @@ WRITTEN, NOT_WRITTEN, WRITTEN_NOT_PROOF = "يكتب حديثه", "لا يكتب 
 GREAT, NOT_GREAT = "من كبار أصحاب", "ليس من كبار أصحاب"
 INSIDE = {WRITTEN: (NOT_WRITTEN,), GREAT: (NOT_GREAT,)}      # phrase -> the longer phrase that holds and denies it
 
+FIRST_CUT = 10456                                             # entries of the first cutting; the later ones follow them in every list (B41)
 START, END = r"(?:^|[\s:؟])[وف]?", r"\s+(?:بال|ب|ح)?$"
 BETWEEN = r"(?:\s+(?:هو|هذا|هؤلاء|ذاك|عندهم|عندي|عندنا|عنده|حديث\S*))*"
 DENIED = re.compile("|".join([
@@ -80,7 +82,7 @@ def extractor():
 
 
 def replay() -> list:
-    """-> [(header, tuples)] per entry of the Tahdhib; stops unless the stored extraction comes out exactly."""
+    """-> [(header, tuples)] per entry of the Tahdhib, then the later entries (B41); stops unless the stored extraction comes out exactly."""
     x = extractor()
     stored = flag.read_jsonl(ART / "tahdhib_stage1_v13_raw.jsonl")
     out = []
@@ -94,7 +96,7 @@ def replay() -> list:
         out.append((old["header"], tuples))
     if len(out) != len(stored):
         raise SystemExit("entries missing")
-    return out
+    return out + [(e.header, later_entries.mark_again(x.extract_entry(e.text)[1], e.parents, out)) for e in later_entries.entries()]
 
 
 # ---------------------------------------------------------------- from a clause to the stored verdict
@@ -104,12 +106,13 @@ def header_key(header: str) -> str:
 
 
 def rows_of_entries(entries: list, table: list) -> list:
-    """For each entry the rows of the table made from it, by the header of the row and of its member rows."""
+    """For each entry the rows of the table made from it, by the header of the row and of its member rows; later entries know theirs (B41)."""
     by_key, members = defaultdict(set), flag.read_jsonl(ART / "tahdhib_stage1_v24_raw.jsonl")
     for uid, row in enumerate(table):
         for header in [row.get("header"), *(members[m]["header"] for m in row.get("member_rows") or [] if m < len(members))]:
             by_key[header_key(header)].add(uid)
-    return [by_key.get(header_key(h), set()) for h, _ in entries]
+    later = later_entries.entries() if entries[FIRST_CUT:] else ()
+    return [by_key.get(header_key(h), set()) for h, _ in entries[:FIRST_CUT]] + [set(e.rows) for e in later]
 
 
 def critic_names(critic: str) -> set:
@@ -141,10 +144,10 @@ def false_groups(entries: list, table: list) -> tuple:
                     for k in keys:
                         said[k].add(phrase)
                     continue
-                clauses[(phrase, how)] += 1
+                clauses[(phrase, how)] += not t.get("again")
                 for k in keys:
                     false[k].append({"phrase": phrase, "how": how, "clause": t["clause"]})
-                if not keys:
+                if not keys and not t.get("again"):
                     lost.append({"header": header.strip()[:60], "critic": t["critic"], "phrase": phrase, "how": how, "clause": t["clause"]})
     out = []
     for (uid, i), found in sorted(false.items()):

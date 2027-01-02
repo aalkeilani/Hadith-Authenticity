@@ -99,11 +99,13 @@ class TestStored(unittest.TestCase):
         self.assertEqual(max(abs(c["beta"]) for a in ("mem", "hon") for c in params[a]["critics"].values()), 0)
 
     def test_the_rows_the_earlier_audits_did_not_reach(self):
-        self.assertEqual(C.uncovered(self.table), self.stored["rows_the_earlier_audits_did_not_reach"])
-        first = self.stored["rows_the_earlier_audits_did_not_reach"]["first"]
-        last = self.stored["rows_the_earlier_audits_did_not_reach"]["last"]
+        left = C.uncovered(self.table)
+        self.assertEqual(left, self.stored["rows_the_earlier_audits_did_not_reach"])
+        self.assertEqual({m["uid"] for m in left["most_used"]}, {9827, 9830})       # 974 rows before B41; these two have no text in the book we can cut
         for path in (neg.OUT_ROWS, C.critic.OUT_ROWS, C.words.OUT_ROWS):
-            self.assertFalse([r["uid"] for r in neg.flag.read_jsonl(path) if first <= r["uid"] <= last], path.name)
+            uids = {r["uid"] for r in neg.flag.read_jsonl(path)}
+            self.assertGreater(sum(8595 <= u < 9831 for u in uids), 50, path.name)
+            self.assertFalse(uids & {9827, 9830}, path.name)
 
     def test_the_repairs_before_this_one_give_b34s_numbers(self):
         b34 = json.loads(C.words.OUT.read_text(encoding="utf-8"))["effect"]["with_b21_b25_and_b30"]

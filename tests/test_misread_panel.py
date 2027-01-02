@@ -71,7 +71,7 @@ class TestRealFile(unittest.TestCase):
             self.assertEqual(bool(meant), kind in ("man", "named"))
             self.assertIn(effect, (0, 1, 2))
         kinds = Counter(h["kind"] for h in self.hand.values())
-        self.assertEqual((kinds["man"], kinds["named"], kinds["right"]), (91, 3, 1))
+        self.assertEqual((kinds["man"], kinds["named"], kinds["right"]), (92, 3, 1))
 
     def test_the_known_cases(self):
         at = {(r[0], r[1]): r[2:] for r in self.rows}

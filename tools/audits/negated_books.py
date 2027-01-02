@@ -262,7 +262,7 @@ def other_critic(entries: list, table: list) -> tuple:
     named = Counter(g["critic"] for r in table for g in r.get("groups") or [])
     names = sorted({c for c, n in named.items() if n >= 25 and len(c) >= 5 and "[" not in c} | {"ابن معين"}, key=lambda c: (-len(c), c))
     says = re.compile(r"(?:^|\s)و?قال\s+(" + "|".join(map(re.escape, names)) + r")\s*(?:في [^:]{2,25})?:\s*[^:]{0,60}$")
-    out, own = [], defaultdict(set)                  # own: (row, phrase) -> the critics who say it there in a clause of their own
+    out, seen, own = [], {}, defaultdict(set)        # own: (row, phrase) -> the critics who say it there in a clause of their own
     for (header, tuples), uids in zip(entries, neg.rows_of_entries(entries, table)):
         for t in tuples:
             for phrase in dict.fromkeys(t["phrases"]):
@@ -278,9 +278,17 @@ def other_critic(entries: list, table: list) -> tuple:
                             if neg.critic_names(g["critic"]) & neg.critic_names(t["critic"]):
                                 places.append([uid, i])
                             held |= bool(last_name(g["critic"]) & last_name(m.group(1)))
+                same = (t["critic"], m.group(1), phrase, " ".join(t["clause"].split()))
+                if t.get("again") and same in seen:      # the clause stands in the entry of the man before too: one clause, more places (B41)
+                    old = seen[same]
+                    old["groups"] += [p for p in places if p not in old["groups"]]
+                    old["in_fit"] = any(neg.in_fit(table[u]["groups"][i]) for u, i in old["groups"])
+                    old["also_under_the_right_critic"] |= held
+                    continue
                 out.append({"header": " ".join(header.split())[:60], "stored_under": t["critic"], "said_by": m.group(1), "phrase": phrase,
                             "groups": places, "in_fit": any(neg.in_fit(table[u]["groups"][i]) for u, i in places), "also_under_the_right_critic": held,
                             "clause": " ".join(t["clause"].split())[:110]})
+                seen[same] = out[-1]
     for c in out:                                    # one entry per place in "groups" (A24)
         at = [(u, i, table[u]["groups"][i]) for u, i in c["groups"]]
         c["places"] = [{"uid": u, "group": i, "critic": g["critic"], "in_fit": neg.in_fit(g),

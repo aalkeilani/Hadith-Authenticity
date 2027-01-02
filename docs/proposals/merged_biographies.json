@@ -3,17 +3,17 @@
   "entries": 10456,
   "in_the_book_itself": 10415,
   "begin_in_the_middle_of_a_text": 63,
-  "with_another_man": 4409,
-  "with_another_biography_of_its_own_number_or_sigla": 2825,
-  "of_these_two_titles_on_one_page": 1371,
-  "of_these_a_man_without_an_entry": 1444,
-  "men_with_a_heading_but_no_entry": 1570,
+  "with_another_man": 4416,
+  "with_another_biography_of_its_own_number_or_sigla": 2831,
+  "of_these_two_titles_on_one_page": 1372,
+  "of_these_a_man_without_an_entry": 1450,
+  "men_with_a_heading_but_no_entry": 1575,
   "of_them_with_a_row_in_the_table": 1319,
   "numbers_printed_for_two_men": {
-   "numbers": 606,
+   "numbers": 607,
    "most_between": [
     3416,
-    3983
+    3984
    ]
   }
  },
@@ -24,25 +24,25 @@
   "of_these_the_same_printed_number": 109
  },
  "verdicts": {
-  "of_another_man": 2257,
-  "rows": 709,
-  "in_the_fit": 1620,
-  "rows_in_the_fit": 610,
-  "nothing_left_of_the_verdict": 2050,
-  "words": 2780,
+  "of_another_man": 2294,
+  "rows": 721,
+  "in_the_fit": 1645,
+  "rows_in_the_fit": 620,
+  "nothing_left_of_the_verdict": 2085,
+  "words": 2825,
   "words_by_cause": {
-   "same page": 185,
-   "joined": 131,
-   "no title": 2464
+   "same page": 198,
+   "joined": 137,
+   "no title": 2490
   },
-  "words_of_a_man_with_a_row": 2483,
-  "words_his_row_holds_too": 2298,
-  "men_without_a_row": 121,
-  "sentences: his": 12334,
-  "other man's words not in the row": 369,
-  "sentences: other": 3413,
-  "sentences: his and another's": 511,
-  "verdicts that both men have": 236,
+  "words_of_a_man_with_a_row": 2494,
+  "words_his_row_holds_too": 2306,
+  "men_without_a_row": 125,
+  "sentences: his": 16695,
+  "other man's words not in the row": 377,
+  "sentences: other": 3475,
+  "sentences: his and another's": 521,
+  "verdicts that both men have": 245,
   "verdicts also taken from another book (left alone)": 21
  },
  "companions": {
@@ -57,51 +57,51 @@
   "rows_of_companions_with_verdicts_of_others": 42
  },
  "graph": {
-  "rows": 428,
-  "links_of_these_rows": 4983,
+  "rows": 429,
+  "links_of_these_rows": 4990,
   "rows_whose_other_man_has_a_row": 271,
   "links_of_those": 3008,
   "of_them_also_links_of_the_other_man": 888
  },
  "effect": {
   "b21_again": {
-   "verdicts": 404,
-   "in_the_fit": 361,
-   "narrators_whose_value_changes": 231,
+   "verdicts": 530,
+   "in_the_fit": 476,
+   "narrators_whose_value_changes": 303,
    "narrators_left_without_a_verdict": 0,
    "memory": {
-    "falls": 168,
-    "rises": 44
+    "falls": 219,
+    "rises": 55
    },
    "honesty": {
-    "falls": 179,
-    "rises": 24
+    "falls": 237,
+    "rises": 27
    },
    "hadiths": {
     "layer3_check": {
-     "hops": 2802,
-     "within_0.02": 2802,
+     "hops": 3972,
+     "within_0.02": 3972,
      "largest_gap": 0.005
     },
-    "with_such_a_narrator": 5320,
-    "stored_score_reproduced": 5320,
-    "score_changes": 5232,
-    "falls": 3550,
-    "rises": 1682,
-    "falls_by_more_than_5_percent": 806,
-    "falls_by_more_than_20_percent": 203,
-    "median_change": -0.0138,
+    "with_such_a_narrator": 7533,
+    "stored_score_reproduced": 7533,
+    "score_changes": 7238,
+    "falls": 5136,
+    "rises": 2102,
+    "falls_by_more_than_5_percent": 891,
+    "falls_by_more_than_20_percent": 217,
+    "median_change": -0.0133,
     "by_book": {
-     "ahmad": 1281,
-     "ibn_hibban": 785,
-     "bukhari": 645,
-     "ibnmajah": 476,
-     "abudawud": 473,
-     "ibn_khuzayma": 423,
-     "nasai": 421,
-     "tirmidhi": 301,
-     "darimi": 244,
-     "muslim": 164,
+     "ahmad": 2021,
+     "ibn_hibban": 964,
+     "bukhari": 813,
+     "abudawud": 694,
+     "ibnmajah": 680,
+     "ibn_khuzayma": 526,
+     "nasai": 513,
+     "tirmidhi": 425,
+     "darimi": 368,
+     "muslim": 215,
      "muwatta": 19
     },
     "largest_falls": [
@@ -181,43 +181,43 @@
    }
   },
   "other_men": {
-   "verdicts": 2257,
-   "in_the_fit": 1620,
-   "narrators_whose_value_changes": 595,
-   "narrators_left_without_a_verdict": 90,
+   "verdicts": 2294,
+   "in_the_fit": 1645,
+   "narrators_whose_value_changes": 603,
+   "narrators_left_without_a_verdict": 92,
    "memory": {
-    "falls": 368,
-    "rises": 217
+    "falls": 373,
+    "rises": 220
    },
    "honesty": {
-    "falls": 373,
-    "rises": 79
+    "falls": 377,
+    "rises": 80
    },
    "hadiths": {
     "layer3_check": {
-     "hops": 5869,
-     "within_0.02": 5869,
+     "hops": 6062,
+     "within_0.02": 6062,
      "largest_gap": 0.005
     },
-    "with_such_a_narrator": 14922,
-    "stored_score_reproduced": 14922,
-    "score_changes": 14774,
-    "falls": 7274,
-    "rises": 7500,
-    "falls_by_more_than_5_percent": 964,
+    "with_such_a_narrator": 15625,
+    "stored_score_reproduced": 15625,
+    "score_changes": 15480,
+    "falls": 7417,
+    "rises": 8063,
+    "falls_by_more_than_5_percent": 961,
     "falls_by_more_than_20_percent": 45,
-    "median_change": 0.0008,
+    "median_change": 0.001,
     "by_book": {
-     "ahmad": 6569,
-     "ibn_hibban": 1629,
-     "nasai": 1006,
-     "darimi": 888,
-     "tirmidhi": 851,
-     "abudawud": 850,
-     "bukhari": 823,
-     "ibnmajah": 753,
-     "ibn_khuzayma": 674,
-     "muslim": 655,
+     "ahmad": 6775,
+     "ibn_hibban": 1865,
+     "nasai": 1056,
+     "tirmidhi": 911,
+     "darimi": 909,
+     "abudawud": 872,
+     "bukhari": 849,
+     "ibnmajah": 795,
+     "ibn_khuzayma": 696,
+     "muslim": 676,
      "muwatta": 76
     },
     "largest_falls": [
@@ -297,43 +297,43 @@
    }
   },
   "both": {
-   "verdicts": 2565,
-   "in_the_fit": 1892,
-   "narrators_whose_value_changes": 755,
-   "narrators_left_without_a_verdict": 90,
+   "verdicts": 2726,
+   "in_the_fit": 2032,
+   "narrators_whose_value_changes": 835,
+   "narrators_left_without_a_verdict": 92,
    "memory": {
-    "falls": 493,
-    "rises": 235
+    "falls": 550,
+    "rises": 249
    },
    "honesty": {
-    "falls": 515,
-    "rises": 88
+    "falls": 577,
+    "rises": 92
    },
    "hadiths": {
     "layer3_check": {
-     "hops": 8200,
-     "within_0.02": 8200,
+     "hops": 9552,
+     "within_0.02": 9552,
      "largest_gap": 0.005
     },
-    "with_such_a_narrator": 18511,
-    "stored_score_reproduced": 18511,
-    "score_changes": 18307,
-    "falls": 9837,
-    "rises": 8470,
-    "falls_by_more_than_5_percent": 1825,
-    "falls_by_more_than_20_percent": 249,
-    "median_change": -0.0055,
+    "with_such_a_narrator": 20706,
+    "stored_score_reproduced": 20706,
+    "score_changes": 20435,
+    "falls": 11219,
+    "rises": 9216,
+    "falls_by_more_than_5_percent": 1933,
+    "falls_by_more_than_20_percent": 263,
+    "median_change": -0.0046,
     "by_book": {
-     "ahmad": 7336,
-     "ibn_hibban": 2191,
-     "bukhari": 1323,
-     "nasai": 1316,
-     "abudawud": 1147,
-     "ibnmajah": 1093,
-     "tirmidhi": 1060,
-     "darimi": 1023,
-     "ibn_khuzayma": 951,
-     "muslim": 775,
+     "ahmad": 8055,
+     "ibn_hibban": 2462,
+     "bukhari": 1497,
+     "nasai": 1441,
+     "abudawud": 1344,
+     "ibnmajah": 1301,
+     "tirmidhi": 1210,
+     "darimi": 1146,
+     "ibn_khuzayma": 1048,
+     "muslim": 839,
      "muwatta": 92
     },
     "largest_falls": [
@@ -414,8 +414,8 @@
   }
  },
  "other_table": {
-  "verdicts": 2257,
-  "same_words_there": 2239,
-  "used_by_the_fit_there": 1606
+  "verdicts": 2294,
+  "same_words_there": 2276,
+  "used_by_the_fit_there": 1631
  }
 }

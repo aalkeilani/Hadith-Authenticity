@@ -7,11 +7,11 @@ The fit takes the written name of a critic for the man. Ibn ʿAdī stands there 
 ## Answer
 
 1. **201 of the 538 names in the fit are not one critic's usual name.** 1,970 of the 19,329 verdicts stand under them.
-2. **On 338 narrators a critic counts more than once**, 438 verdicts too many. In 230 cases he says the same word under both names.
-3. **With one name per critic 1,039 narrators and 42,074 of the 60,842 stored scores change, nearly all very little.** 22,819 rise, 19,255 fall, the median is +0.02%. 824 fall by more than 5%, 53 by more than 20%.
-4. **Together with B21, B25, B30 and B34, 52,383 scores change**: 30,543 rise, 21,840 fall, 2,315 fall by more than 5%. Without the names it is 41,796.
+2. **On 318 narrators a critic counts more than once**, 414 verdicts too many. In 218 cases he says the same word under both names.
+3. **With one name per critic 1,003 narrators and 39,869 of the 60,842 stored scores change, nearly all very little.** 22,566 rise, 17,303 fall, the median is +0.03%. 754 fall by more than 5%, 46 by more than 20%.
+4. **Together with B21, B25, B30 and B34, 54,989 scores change**: 32,416 rise, 22,573 fall, 2,926 fall by more than 5%. Without the names it is 51,622.
 5. **No critic in the fit is strict or mild.** That number is 0 for every one of them. Critics differ only in how sharply their words count, and that differs wildly between two names of the same man (see below).
-6. **Found on the way: B21, B30 and B34 missed 974 rows**, among them Ibn ʿUyayna, al-Zuhrī and Hishām b. ʿUrwa. Their counts are too low. Queued as B41.
+6. **Found on the way: B21, B30 and B34 missed 974 rows**, among them Ibn ʿUyayna, al-Zuhrī and Hishām b. ʿUrwa. Done in B41 (`negated_books.md`). The numbers here were renewed after it: more words now belong to B30 and B34, so fewer are left to the names.
 7. **`main` (v49kt) has the same names**: 200 of the 201, with 1,635 of its 17,157 verdicts.
 
 ## The names
@@ -28,13 +28,13 @@ The fit takes the written name of a critic for the man. Ibn ʿAdī stands there 
 
 ### The names that only the sentence settles
 
-Words that B30 gives to somebody else, or that B34 calls no verdict, are left out here. That leaves 482 words in 421 verdicts:
+Words that B30 gives to somebody else, or that B34 calls no verdict, are left out here. That leaves 440 words in 384 verdicts:
 
 - **«أبيه» is always Aḥmad b. Ḥanbal** (all 100 verdicts). The speaker is his son ʿAbd Allāh or Ṣāliḥ each time.
-- **«يحيى» is Ibn Maʿīn** in 111 of 117 words. Once it is al-Qaṭṭān (row 5283), whom Ibn Maʿīn quotes: «وقال لي يحيى».
+- **«يحيى» is Ibn Maʿīn** in 106 of 112 words. Once it is al-Qaṭṭān (row 5283), whom Ibn Maʿīn quotes: «وقال لي يحيى».
 - **«مرة», «مرة أخرى» and «في موضع أخر»** ("and he said another time", "elsewhere") are the critic of the sentence before: Ibn Maʿīn, al-Nasāʾī, Aḥmad, Abū Ḥātim and others.
 - **«قال» and «زاد»** ("he said", "he added") are mostly Ibn Saʿd or Ibn Maʿīn, cut off from their names.
-- **100 words keep their name.** 51 are open, 25 are no verdict, 13 come from unnamed people («بعضهم», "some of them"), and 11 are said by someone the table does not know. «أبو نعيم» is among the open ones: the name joins al-Faḍl b. Dukayn and Abū Nuʿaym al-Iṣbahānī, two centuries apart.
+- **76 words keep their name.** 47 are open, 6 are no verdict, 13 come from unnamed people («بعضهم», "some of them"), and 10 are said by someone the table does not know. «أبو نعيم» is among the open ones: the name joins al-Faḍl b. Dukayn and Abū Nuʿaym al-Iṣbahānī, two centuries apart.
 
 ## What the fit learned about each name
 
@@ -75,16 +75,16 @@ So a large part of the movement in point 3 comes from these numbers, not from th
 
 ## The rows the earlier audits did not reach
 
-B21, B30 and B34 go from the entries of the Tahdhīb to the rows by the heading of the entry. 974 rows (8596 to 9830) were cut out of joined biographies later, and their headings are not among those entries. The same words therefore stand there unmarked, also in the Explorer.
-These rows hold 3,921 verdicts of the fit, and 38,658 of the 60,842 scored hadiths have one of these men as a student. In this report their names are settled like all others. Words that stand under the wrong man there were corrected only where the name itself had to be looked up.
+B21, B30 and B34 went from the entries of the Tahdhīb to the rows by the heading of the entry. 974 rows (8596 to 9830), with 3,921 verdicts of the fit, were cut out of joined biographies later, and their headings are not among those entries. 38,658 of the 60,842 scored hadiths have one of these men as a student.
+**Since B41 (2027-01-02) they are read**, in the three audits and in the Explorer. Two rows are left, 9827 and 9830, with 10 verdicts and 128 scored hadiths: the book has no text that could be cut for them.
 
 ## How it was measured
 
 - `critic_names.tsv` has one line per name, `critic_names_places.tsv` one line per place of a name that only the sentence settles. The tool stops when a name or place has no line, or when a line no longer fits the data.
 - The usual name is the most frequent one. Two verdicts of one man on one narrator become one, with the lower value on each axis, as the engine joins the words of one verdict.
-- Each part by itself: other spellings 27,839 scores, names settled by the sentence 22,778, several men in one name 8,261.
-- Narrators and scores were worked out as in B21, with the stored parameters and the engine's own `fuse_unit`. All 42,247 hadiths concerned (52,476 with the earlier repairs) first came out exactly as stored. The earlier repairs alone give B34's numbers again (41,796).
-- The counts were renewed after B36, which corrected some of B30's names. The differences are small (42,088 scores before, 42,074 now).
+- Each part by itself: other spellings 26,103 scores, names settled by the sentence 20,857, several men in one name 8,104.
+- Narrators and scores were worked out as in B21, with the stored parameters and the engine's own `fuse_unit`. All 40,060 hadiths concerned (55,068 with the earlier repairs) first came out exactly as stored. The earlier repairs alone give B34's numbers again (51,622).
+- The counts were renewed after B36 (42,088 scores before, 42,074 then) and after B41 (39,869).
 
       python tools/audits/critic_names.py --write --other-table <v49kt.jsonl from main>
 

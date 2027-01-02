@@ -344,7 +344,8 @@ def passages() -> list:
             out.append((old["header"], tuples))
     if len(out) != len(stored):
         raise SystemExit("entries missing")
-    return out
+    later = neg.later_entries                            # B41
+    return out + [(e.header, later.mark_again(extract(e.text)[1], e.parents, out)) for e in later.entries()]
 
 
 REMAP = {"عبد الله بن أحمد بن حنبل": "أحمد بن حنبل", "صالح بن أحمد بن حنبل": "أحمد بن حنبل", "عباس الدوري": "يحيى بن معين", "حنبل بن إسحاق": "أحمد بن حنبل",
@@ -381,10 +382,10 @@ def find(entries: list, table: list) -> tuple:
                     continue
                 men, how = wrong[phrase]
                 every.append({"entry": k, "header": " ".join(header.split())[:60], "critic": t["critic"], "said_by": men, "how": how, "phrase": phrase, "scope": t["scope_kind"],
-                              "clause": " ".join(t["clause"].split())[:130], "passage": " ".join(t["segment"].split()), "uids": sorted(uids_of[k])})
+                              "clause": " ".join(t["clause"].split())[:130], "passage": " ".join(t["segment"].split()), "uids": sorted(uids_of[k]), "again": t.get("again", False)})
     moves, count = {}, Counter()
     for e in every:
-        count[f"words: {e['how']}"] += 1
+        count[f"words: {e['how']}"] += not e["again"]
         if e["how"] in ("question", "unclear", "no verdict") or not set(e["said_by"]) <= known:
             continue
         placed = False
@@ -406,7 +407,7 @@ def find(entries: list, table: list) -> tuple:
                 moves[key] = {"uid": uid, "group": i, "critic": g["critic"], "scope": e["scope"], "phrase": e["phrase"], "how": neg.reading(e["phrase"], e["clause"]),
                               "to": list(e["said_by"]), "kind": e["how"], "cause": cause(e["passage"], e["how"]), "in_fit": neg.in_fit(g),
                               "he_says_it_too": keeps, "clause": e["clause"], "passage": passage_part(e)}
-        count["words in the table" if placed else "words not in the table"] += 1
+        count["words in the table" if placed else "words not in the table"] += not e["again"]
     foreign = {(r["uid"], r["group"], f["phrase"]) for r in neg.flag.read_jsonl(merged.OUT_ROWS) for f in r["others"]}
     for m in moves.values():
         m["about_another_man"] = (m["uid"], m["group"], m["phrase"]) in foreign
@@ -418,7 +419,7 @@ def find(entries: list, table: list) -> tuple:
 def words_that_are_no_verdict(every: list, table: list) -> dict:
     """The month «ذو الحجة» and «شيخ آخر», where they stand in the table as a critic's word."""
     at = sorted({(u, i, e["phrase"]) for e in every if e["how"] == "no verdict" for u in e["uids"] for i in in_row(table[u], e["critic"], e["phrase"], e["scope"])})
-    return {"words": dict(Counter(e["phrase"] for e in every if e["how"] == "no verdict")), "in_the_table": len(at), "in_the_fit": sum(neg.in_fit(table[u]["groups"][i]) for u, i, _ in at),
+    return {"words": dict(Counter(e["phrase"] for e in every if e["how"] == "no verdict" and not e["again"])), "in_the_table": len(at), "in_the_fit": sum(neg.in_fit(table[u]["groups"][i]) for u, i, _ in at),
             "in_the_fit_by_word": dict(Counter(p for u, i, p in at if neg.in_fit(table[u]["groups"][i]))),
             "nothing_else_in_the_verdict": sum(table[u]["groups"][i]["phrases"] == [p] for u, i, p in at), "row_group_word": [list(a) for a in at]}
 
@@ -429,7 +430,7 @@ def other_forms(entries: list, known: set) -> dict:
     after, bare = [], []
     for header, tuples in entries:
         for t in tuples:
-            if not t.get("segment"):
+            if not t.get("segment") or t.get("again"):
                 continue
             text, clause = " ".join(t["segment"].split()), " ".join(t["clause"].split())
             for phrase in dict.fromkeys(t["phrases"]):

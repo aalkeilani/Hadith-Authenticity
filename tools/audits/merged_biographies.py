@@ -33,8 +33,8 @@ OUT_COMPANIONS = neg.ROOT / "docs" / "proposals" / "merged_biographies_companion
 BODY = "١- دفق: أحمد بن إبراهيم بن خالد الموصلي"          # the first biography; before it stands the editor's introduction
 DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 SIGLA = r"[(\[]?(?:تمييز|[خمدتسقبصفلعزيرنهجكو٤٦() ]{1,28})[)\]]? ?:"
-LINE = re.compile(r"^[ \t]*(?:([٠-٩]{1,4}) ?:? ?- ?|([٠-٩]{1,4}) ?:? (?=" + SIGLA + r")|(•) ?-? ?|- ?(?=" + SIGLA + "))(" + SIGLA + ")?", re.M)
-NUMBER = re.compile(r"(?:^|(?<=[\s.]))([٠-٩]{1,4}) ?-(?!\d)", re.M)
+LINE = re.compile(r"^[ \t]*(?:\(?([٠-٩]{1,4}) ?:? ?- ?\)? ?|([٠-٩]{1,4}) ?:? (?=" + SIGLA + r")|(•) ?-? ?|- ?(?=" + SIGLA + "))(" + SIGLA + ")?", re.M)
+NUMBER = re.compile(r"(?:^|(?<=[\s.])|(?<=\n\())([٠-٩]{1,4}) ?-(?!\d)", re.M)
 SECTION = re.compile(r"^(?:باب|من اسمه|ومن الأوهام|وممن يسمى|ومنهم|ولهم شيخ آخر)[^.]{0,190}$|^[ء-ي]{2,12}(?: و[ء-ي ]{2,14})*$")     # a title over several men
 LEAST = 40                                                   # fewer letters than this under a heading are not a biography
 
@@ -79,6 +79,7 @@ def headings(text: str, start: int = 0) -> list:
     counted, out = rising(numbers), {}
     for m in LINE.finditer(text, start):
         place, number = m.start() + len(m[0]) - len(m[0].lstrip()), m[1] or m[2]
+        place += m[0].lstrip().startswith("(") and bool(number)      # «(٦٩٠٨ -) مق د: …» is printed 19 times (B41)
         if number and not (place in counted or m[4]):
             continue
         out[place] = ("number" if number else "bullet" if m[3] else "dash", int(number.translate(DIGITS)) if number else None, m.end())
@@ -296,6 +297,17 @@ def said_in(book: Book, k: int, extract) -> list:
     return [(t, men_of_sentence(book, k, t)) for t in extract(book.entries[k][1])[1]]
 
 
+def said_in_later(book: Book, e, extract) -> list:
+    """The same for a later entry (B41), which begins at `e.start` of the book."""
+    out = []
+    for t in extract(e.text)[1]:
+        clause, segment = " ".join(t["clause"].split()), " ".join((t.get("segment") or "").split())
+        head = segment[:max(segment.find(clause), 0) + len(clause)] if segment else clause
+        places = [m.end() - 1 for m in spaced(head).finditer(e.text)] or [m.end() - 1 for m in spaced(clause).finditer(e.text)]
+        out.append((t, {neg.later_entries.man_at(book, e.start + p, e.start) for p in places}))
+    return out
+
+
 def own_texts(book: Book, i: int) -> list:
     """The text under the man's heading (or headings, if it is printed twice)."""
     ends = book.places[1:] + [len(book.text)]
@@ -314,16 +326,18 @@ def from_other_books(g: dict) -> bool:
 
 def verdicts_of_others(book: Book, rows: Rows, table: list, extract) -> tuple:
     """-> (the verdicts of the table that hold a word said of another man only, counts)"""
-    out, count, pure = [], Counter(), {}
+    out, count, pure, later = [], Counter(), {}, defaultdict(list)
+    for e in neg.later_entries.entries():
+        for uid in e.rows:
+            later[uid].append((e.member, e))
     for uid, row in enumerate(table):
         own, joined = rows.own[uid], rows.joined[uid]
         if not own or not row.get("groups"):
             continue
         his, others = defaultdict(list), defaultdict(list)
-        for m in row.get("member_rows") or []:
-            if m >= len(book.entries):
-                continue
-            for t, men in said_in(book, m, extract):
+        texts = [(m, said_in(book, m, extract)) for m in row.get("member_rows") or [] if m < len(book.entries)]
+        for m, said in texts + [(m, said_in_later(book, e, extract)) for m, e in later[uid]]:
+            for t, men in said:
                 for phrase in dict.fromkeys(t["phrases"]):
                     kind = "his" if men & own or not men - {None} else "other"
                     count["sentences: " + (kind if len(men) < 2 or kind == "other" else "his and another's")] += 1
@@ -363,7 +377,7 @@ def case(book, rows, table, uid, n, words) -> dict:
         his_rows = sorted(rows.rows.get(i, set()) - {uid})
         found.append({"phrase": phrase, "how": "man", "clause": t["clause"], "man": man(book, i), "rows": his_rows,
                       "held_there": any(holds(table[r], t, phrase) for r in his_rows),
-                      "why": "joined" if m in rows.joined[uid] else "same page" if any(book.own(k) == i for k in range(max(m - 6, 0), min(m + 7, len(book.entries)))) else "no title"})
+                      "why": "joined" if m in rows.joined[uid] else "same page" if m is not None and any(book.own(k) == i for k in range(max(m - 6, 0), min(m + 7, len(book.entries)))) else "no title"})
     return {"uid": uid, "group": n, "false": found, "also_said": []}
 
 

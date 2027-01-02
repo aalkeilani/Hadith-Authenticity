@@ -271,9 +271,9 @@ def other_table(path: Path) -> dict:
 
 
 def uncovered(table: list) -> dict:
-    """Rows cut out of joined biographies later (from 8596 on): `rows_of_entries` never reaches them, so B21, B30 and B34 did not look at them."""
+    """Rows with verdicts of the fit that no entry of the Tahdhib leads to.  B21, B30 and B34 missed 974 rows until B41 (later_entries.py)."""
     stored = neg.flag.read_jsonl(neg.ART / "tahdhib_stage1_v13_raw.jsonl")
-    reached = set().union(*neg.rows_of_entries([(r["header"], None) for r in stored], table))
+    reached = set().union(*neg.rows_of_entries([(r["header"], None) for r in stored] + [(e.header, None) for e in neg.later_entries.entries()], table))
     mine = {u: [g for g in table[u].get("groups") or [] if neg.in_fit(g)] for u in range(9831) if u not in reached}
     rows = {u for u, gs in mine.items() if gs}
     student, _, by_unit = neg.ce.chain_use(neg.ce.scored_units())

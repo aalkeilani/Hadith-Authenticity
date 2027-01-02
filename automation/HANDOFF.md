@@ -7,7 +7,7 @@ source of truth. This file holds what they do not say.
 
 - Branch `claude/eloquent-fermi-z300ek`. Push only there. Never main, never a
   pull request, never force-push.
-- Done: Track K (K1a–K10), A0–A29, B1–B6, C1, C2. R1–R17, C3, C4, B7–B40, B44, D1–D6 done. Next: B41, B42, B43, B45, A30 (best after B41), then D7.
+- Done: Track K (K1a–K10), A0–A29, B1–B6, C1, C2. R1–R17, C3, C4, B7–B41, B44, D1–D6 done. Next: A30, B42, B43, B45, B46, then D7.
 - Owner decisions on record: Bukhari first (2026-12-11); re-cut the other
   Six Books before the rest of the queue (2026-12-23).
 - Everything from Track K and Track R is a proposal for Pax to adopt or
@@ -33,7 +33,7 @@ source of truth. This file holds what they do not say.
   `docs/proposals/unscored_units_census.md` and
   `docs/proposals/bottleneck_position_audit.md`.
 - Tests: `python3 explorer/build_index.py` then
-  `python3 -m unittest discover -s tests` (522 tests; about 3 minutes in one go, or a minute and a half with one process per file and per class of
+  `python3 -m unittest discover -s tests` (528 tests; about 3 minutes in one go, or a minute and a half with one process per file and per class of
   `tests/test_explorer.py`, 5 at a time with `PYTHONPATH=tests`, after the export; keep the `test_a2*` files one after another). GitHub Actions runs
   them on every push (`.github/workflows/tests.yml`).
 - One test requires the Arabic tables (`AR_UI` … `UI_LANG`) to be identical
@@ -43,15 +43,15 @@ source of truth. This file holds what they do not say.
   `python3 explorer/export_static.py`, then update it with the
   claude-artifacts tools (`guide` topic pages, `list_files`, `get_artifact`
   for the base version, `publish_files` with only the changed files). Data
-  total is 62.43 MB; the limit is 64 MiB (67.11 MB), so about 4.47 MB is left (`app.js` and the other page files included, B44). `texts_`, `verdicts.json` and `cand_bukhari.json` are packed (`explorer/table_pack.py`, A25): read them with its `unpack_` functions, never as plain rows. Easy to gain next: the units files repeat the score in up to three columns. A
+  total is 62.65 MB; the limit is 64 MiB (67.11 MB), so about 4.25 MB is left (`app.js` and the other page files included, B44). `texts_`, `verdicts.json` and `cand_bukhari.json` are packed (`explorer/table_pack.py`, A25): read them with its `unpack_` functions, never as plain rows. Easy to gain next: the units files repeat the score in up to three columns. A
   corrected-text panel for another book must be packed (explorer/recut_panel.py `pack_book`): `PACKED` where the stored text is the
   proposal's old text (R12), `NUMBERED` where it is only the matn (R17).
   `narrators.json`, `meta.json` and `index.html` differ slightly between the
   hosted copy and an export made here; R7 and R8 did not overwrite them
   (`narrators.json` matches again). Publish `app.js` with LF line endings.
-  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, A27, B12, B13, B15, B17, B18, B22, B23, B27, B28, B31, B32, A28, A29, B36, B37, B38, B39, B44 and B40 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
+  **R8, R10, B8, B9, R12, R15, R16, R17, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, A27, B12, B13, B15, B17, B18, B22, B23, B27, B28, B31, B32, A28, A29, B36, B37, B38, B39, B44, B40 and B41 are not in the hosted copy (still R7, version 1798079346-7484):** the scheduled
   session may not attach files from the job folder until the owner approves it. To publish:
-  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13, B15, B17, B18, B22, B23, B27, B28, B31, B32, A28, B37, B38, B39, B44 and B40; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `middle_names.json` (new, A21; the same), `misread.json` (new, A23, A24, A26, A27, A29 and B36; the same), `other_men.json` (new, A26; the same), `row_notes.json` (new, B22; the same), `style.css` (R16, A10, A14, A15, A16, A17, A20, A21, A23, B22), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`), `verdicts.json`, `cand_bukhari.json` and all eleven `texts_` files (A25; only with the new `app.js`: the old one shows «0» for a section and no verdicts).
+  `app.js` and `narrators.json` (together, B8), `clusters_prop.json` (new, R10), `wrong_links.json` (new, A10 to A13, B12, B13, B15, B17, B18, B22, B23, B27, B28, B31, B32, A28, B37, B38, B39, B44 and B40; only with the new `app.js`), `recut_ibn_hibban.json` (new, R12), `recut_ahmad.json` (new, R15), `chapters.json`, `recut_darimi.json`, `recut_ibn_khuzayma.json` and `recut_muwatta.json` (new, R16), `short_chains.json` (new, A14; only with the new `app.js`), `middle_names.json` (new, A21; the same), `misread.json` (new, A23, A24, A26, A27, A29, B36 and B41; the same), `other_men.json` (new, A26; the same), `row_notes.json` (new, B22; the same), `style.css` (R16, A10, A14, A15, A16, A17, A20, A21, A23, B22), `recut_` muslim, abudawud, tirmidhi, nasai, ibnmajah (R17; only with the new `app.js`), `verdicts.json`, `cand_bukhari.json` and all eleven `texts_` files (A25; only with the new `app.js`: the old one shows «0» for a section and no verdicts).
 - Screenshots: Playwright is pre-installed (`require('playwright')`). Do not
   commit screenshots.
 - Arabic page: `ltrNumbers` in both `app.js` files keeps every signed number, percentage, range or fraction left to right (A17). It works on one text node, so a value split over two
@@ -167,7 +167,9 @@ source of truth. This file holds what they do not say.
   After a change to B34's table run its tool with --write before the index is built: the page takes the passage and `changes` from the rows file.
 - One critic, one name (B35): `tools/audits/critic_names.py` (under a minute with scores; always with `--other-table`, last of all, because it reads the files of `wrong_critic.py` and `no_verdict_words.py`). `critic_names.tsv` has one line per name, `critic_names_places.tsv` one per place; it stops when a name or place has no line.
   A new wrong word in B30's or B34's files can make a line of the second table unused: the tool does not mind, unless the name has left the row. No critic has a strictness in the stored fit (all 0); only the sharpness (`alpha`) differs, from 0.01 to 294. Do not write that a critic is strict or mild.
-  Rows 8596–9830 hold 974 men whom B21, B30 and B34 never looked at (B41). Do not say of such a row that it has no misread word.
+  Rows 8596–9830 are read since B41: `tools/audits/later_entries.py` cuts their biographies as the engine did and adds them behind the 10,456 entries, in every tool that uses `replay` or `passages`. Entry numbers from 10456 on in `no_verdict_words.tsv` are these. `again` marks a sentence that the entry of the man before holds too: count it once.
+  Run the six tools in this order: `negated_readings.py` and `negated_books.py` (side by side), `merged_biographies.py`, `wrong_critic.py`, `no_verdict_words.py`, `critic_names.py`; all but the second with `--other-table`.
+  A heading of the kind «bare» is often only the top of a page in the middle of a biography (`a_new_life` there tells them apart). These tools read the fit's input: a verdict that only the canonical table has is not checked (B46).
 - `run_demo.ps1 -Check` runs the whole test suite in one go, about 3 minutes: start it in the background.
 - Do not run `run_a2.py names` and `tests/test_a2d_names.py` at the same time: the test reads the file the first one writes.
 - F1 parsers: `tools/f1/score_dev.py` scores the dev goldens only. They miss most error classes, so compare the output of
